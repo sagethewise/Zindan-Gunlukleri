@@ -1,5 +1,6 @@
 import Link from "next/link";
 import {Shield} from "lucide-react";
+import {candidateSlotFamily} from "@/lib/forge-equipment-compatibility";
 import type {CatalogEntry} from "@/lib/forge-catalog";
 import {localizedPath,type Locale} from "@/lib/i18n";
 const copy={
@@ -10,7 +11,9 @@ const copy={
 export default function EquipmentReferencePanel({entry,locale}:{entry:CatalogEntry;locale:Locale}){
  const d=entry.equipmentReference;if(!entry.reference||!d)return null;
  const c=copy[locale],stats=locale==="tr"&&d.stats.tr.length?d.stats.tr:d.stats.en.length?d.stats.en:d.stats.tr,effect=locale==="tr"?d.effect.tr||d.effect.en:d.effect.en||d.effect.tr;
- const fields:[string,string|number|undefined][]=[[c.rarity,c[d.rarity]],[c.type,d.itemType],[c.slot,d.slot],[c.boss,d.boss],[c.drop,d.dropType],...(d.rarity==="aspect"?[[c.category,d.category] as [string,string|undefined]]:[]),...(d.rarity==="unique_variant"?[[c.variant,d.variantIndex] as [string,number|undefined]]:[])];
+ const candidate=candidateSlotFamily(entry);
+ const candidateLabel={en:"Candidate slot group (unverified)",tr:"Aday yuva grubu (doğrulanmadı)",de:"Mögliche Platzgruppe (ungeprüft)"}[locale];
+ const fields:[string,string|number|undefined][]=[[c.rarity,c[d.rarity]],[c.type,d.itemType],[c.slot,d.slot],[candidateLabel,candidate],[c.boss,d.boss],[c.drop,d.dropType],...(d.rarity==="aspect"?[[c.category,d.category] as [string,string|undefined]]:[]),...(d.rarity==="unique_variant"?[[c.variant,d.variantIndex] as [string,number|undefined]]:[])];
  return <details className="mt-3 border-t border-stone-200 pt-3">
  <summary className="cursor-pointer font-semibold text-sm"><Shield size={15} className="inline mr-2"/>{c.open}</summary>
  <div className="mt-3 space-y-3 text-sm">

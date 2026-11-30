@@ -11,8 +11,8 @@ export type Kind=typeof groups[Group][number];
 export type Lang="tr"|"en"|"de";
 export type EquipmentReferenceDetails={rarity:"unique"|"unique_variant"|"aspect";itemType?:string;slot?:string;boss?:string;dropType?:string;category?:string;variantIndex?:number;stats:{en:string[];tr:string[]};effect:{en?:string;tr?:string}};
 export type CatalogEntry={id:string;kind:Kind;patch:string;channel:"live"|"ptr"|"historical";classKey?:string;source:{name:string;url:string;reviewedDate:string};texts:Partial<Record<Lang,{name:string;description?:string}>>;reference?:true;aliases?:string[];equipmentReference?:EquipmentReferenceDetails};
-export type CatalogFilter={group:Group|"all";kind:Kind|"all";patch:string;channel:string;classKey:string;query:string};
-export const defaultFilter:CatalogFilter={group:"all",kind:"all",patch:"",channel:"",classKey:"",query:""};
+export type CatalogFilter={group:Group|"all";kind:Kind|"all";patch:string;channel:string;classKey:string;query:string;equipmentType?:string;slotFamily?:string;affixQuery?:string;aspectCategory?:string};
+export const defaultFilter:CatalogFilter={group:"all",kind:"all",patch:"",channel:"",classKey:"",query:"",equipmentType:"",slotFamily:"",affixQuery:"",aspectCategory:""};
 export const allKinds=Object.values(groups).flat() as Kind[];
 export function filterCatalog(entries:CatalogEntry[],locale:Lang,f:CatalogFilter){
  const query=f.query.trim().toLocaleLowerCase(locale);

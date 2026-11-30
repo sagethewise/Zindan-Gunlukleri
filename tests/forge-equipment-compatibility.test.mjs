@@ -1,0 +1,6 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {candidateSlotFamily,matchesRecordedEquipment} from "../src/lib/forge-equipment-compatibility.ts";
+const ref=(itemType,stats=[],category)=>({reference:true,equipmentReference:{itemType,stats:{en:stats,tr:[]},category}});
+test("slot grouping stays broad and uses exact recorded types",()=>{assert.equal(candidateSlotFamily(ref("Ring")),"ring");assert.equal(candidateSlotFamily(ref("2h Sword")),"weapon");assert.equal(candidateSlotFamily(ref("Focus")),"offhand");assert.equal(candidateSlotFamily(ref("unknown")),undefined);assert.equal(candidateSlotFamily(ref("constructor")),undefined);assert.equal(candidateSlotFamily({...ref("Boots"),reference:undefined}),undefined)});
+test("filters match actual affix strings and recorded types",()=>{const e=ref("Helm",["+10 Life"]);assert.ok(matchesRecordedEquipment(e,{equipmentType:"Helm",slotFamily:"helm",affixQuery:"life"}));assert.ok(!matchesRecordedEquipment(e,{affixQuery:"damage"}));assert.ok(!matchesRecordedEquipment(e,{slotFamily:"boots"}));assert.ok(!matchesRecordedEquipment(ref("Helm"),{affixQuery:"life"}));assert.ok(matchesRecordedEquipment(ref(undefined,[],"Offensive"),{aspectCategory:"Offensive"}));assert.ok(matchesRecordedEquipment({},{}));});
