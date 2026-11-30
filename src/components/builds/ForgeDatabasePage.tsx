@@ -1,7 +1,7 @@
 import ForgeDatabase from "./ForgeDatabase";
 import catalog from "../../../content/forge/public-catalog.json";
 import {parsePublicCatalog} from "@/lib/forge-catalog";
-import {previewEnabled,referenceTables,referenceEntries} from "@/lib/forge-preview-catalog";
+import {previewEnabled,referenceTables,referenceEntries,referenceSelect} from "@/lib/forge-preview-catalog";
 import type {Locale} from "@/lib/i18n";
 
 export default async function ForgeDatabasePage({locale}:{locale:Locale}){
@@ -12,7 +12,7 @@ export default async function ForgeDatabasePage({locale}:{locale:Locale}){
  const batches=await Promise.all(referenceTables.map(async table=>{
   try{
    const endpoint=new URL("/rest/v1/"+table.table,url);
-   endpoint.searchParams.set("select","id,name_en,name_tr"+(table.hasClass?",class_key":""));
+   endpoint.searchParams.set("select",referenceSelect(table));
    endpoint.searchParams.set("order","id.asc");
    endpoint.searchParams.set("limit","1000");
    const response=await fetch(endpoint,{headers:{apikey:key,Authorization:"Bearer "+key},cache:"no-store",signal:AbortSignal.timeout(8000)});
