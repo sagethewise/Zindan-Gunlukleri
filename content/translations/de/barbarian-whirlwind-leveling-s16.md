@@ -12,7 +12,7 @@ Verbessere Waffenschaden und Überlebensfähigkeit. Prüfe legendäre Ausrüstun
 
 ## Übergang ins Endgame
 
-Prüfe auf Stufe 70 Widerstände, Leben und Rüstung vor Torment. Whirlwind hat eine eigene Endgame-Konfiguration; unser Ancients-Guide bietet eine Alternative.
+Prüfe auf Stufe 70 Widerstände, Leben und Rüstung vor Torment. Nächster Schritt: [S-Tier Whirlwind-Endgame-Guide](/de/spiele/barbarian-whirlwind-endgame-s16).
 
 ## Quellen
 

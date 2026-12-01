@@ -23,7 +23,7 @@ Lunging Strike ile yaklaş ve Fury oluştur; Whirlwind ile grupları temizle. Ca
 
 ## Endgame'e geçiş
 
-70. seviyede Torment içeriklerine hazırlanırken dirençlerini, canını ve zırhını gözden geçir. Whirlwind endgame kurulumu ayrı ilerler; istersen önce Ancients rehberimizi de incele. 
+70. seviyede Torment içeriklerine hazırlanırken dirençlerini, canını ve zırhını gözden geçir. Bir sonraki adım: [S-tier Whirlwind Endgame rehberi](/oyun/barbarian-whirlwind-endgame-s16).
 
 ## Kaynaklar
 

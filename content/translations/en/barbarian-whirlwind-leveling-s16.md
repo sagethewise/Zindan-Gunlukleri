@@ -12,7 +12,7 @@ Take weapon damage and survivability upgrades as you progress. Consider legendar
 
 ## Transition to endgame
 
-At level 70, check resistances, life and armor before progressing into Torment. Whirlwind endgame has its own setup; explore our Ancients guide for an alternative.
+At level 70, check resistances, life and armor before progressing into Torment. Next step: [S-tier Whirlwind Endgame guide](/en/games/barbarian-whirlwind-endgame-s16).
 
 ## Sources
 
