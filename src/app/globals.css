@@ -294,3 +294,33 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-mtg-hub{background:#191411}.dd-mtg-art{position:relative;flex:1;min-height:0;background:#191411}.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:220px}.dd-reader-cover.dd-mtg-news-cover{aspect-ratio:16/9;background:#191411}.dd-reader-cover.dd-mtg-news-cover img{object-fit:contain}@media(max-width:767px){.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:135px}}
 
 .dd-shadowheart-cover{background:#17141c}.dd-shadowheart-cover img{object-fit:contain!important}.dd-reader-cover.dd-shadowheart-cover{aspect-ratio:16/9;max-height:480px}.dd-guide-image.dd-shadowheart-cover img{padding:5px}
+
+
+/* Homepage editorial feed — scoped to keep the game hubs unchanged. */
+.dd-home .dd-hero{min-height:380px;padding-top:40px;padding-bottom:40px}
+.dd-home .dd-hero-art{height:280px}
+.dd-home .dd-hero:before{animation:dd-home-glow 12s ease-in-out infinite alternate}
+@keyframes dd-home-glow{from{opacity:.65;transform:scale(1)}to{opacity:1;transform:scale(1.08)}}
+.dd-home-jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0}
+.dd-home-jump a{display:flex;align-items:center;gap:10px;min-width:0;border:1px solid var(--dd-border);border-radius:10px;padding:14px 16px;background:#fffdfa;color:var(--dd-green);font-size:14px;font-weight:650;text-decoration:none;transition:background .2s,border .2s,transform .2s}
+.dd-home-jump a span{color:var(--dd-muted);font-size:11px;letter-spacing:1px}
+.dd-home-jump a svg{margin-left:auto;flex-shrink:0;transition:transform .2s}
+.dd-home-jump a:hover{background:#f2efe6;border-color:#b9bea9;transform:translateY(-2px)}
+.dd-home-jump a:hover svg{transform:translateX(3px)}
+.dd-home .dd-section{margin-top:48px;scroll-margin-top:100px}
+.dd-home .dd-section-head{padding-bottom:14px;border-bottom:1px solid var(--dd-border)}
+.dd-home .dd-guide-grid,.dd-home .dd-video-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.dd-home .dd-guide-info{padding:16px;gap:8px}
+.dd-home .dd-guide-info h3{font-size:19px;line-height:1.28}
+.dd-home .dd-guide-info p{font-size:13px;-webkit-line-clamp:3}
+.dd-home .dd-guide-card:focus-visible,.dd-home-jump a:focus-visible{outline:3px solid #a99258;outline-offset:3px}
+.dd-home .dd-guide-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px #29291c1a}
+.dd-home .dd-guide-card:hover .dd-text-link svg{transform:translate(2px,-2px)}
+.dd-home .dd-text-link svg,.dd-home .dd-video-play{transition:transform .2s}
+.dd-home .dd-video-card:hover .dd-video-play,.dd-home .dd-video-grid a:hover .dd-video-play{transform:translate(-50%,-50%) scale(1.1)}
+.dd-home-videos{background:#eeeae0;border:1px solid var(--dd-border);border-radius:16px;padding:24px}
+.dd-home-videos .dd-section-head{border-bottom:0;padding-bottom:0}
+@media(max-width:1023px){.dd-home .dd-guide-grid,.dd-home .dd-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.dd-home .dd-hero{min-height:335px;padding:30px 24px}.dd-home .dd-section{margin-top:38px}.dd-home-jump{gap:6px}.dd-home-jump a{flex-wrap:wrap;gap:4px;padding:10px;font-size:12px}.dd-home-jump a svg{display:none}.dd-home-jump a span{width:100%}.dd-home .dd-guide-info{padding:12px}.dd-home .dd-guide-info h3{font-size:17px}.dd-home-videos{padding:16px}.dd-home .dd-section-head{align-items:flex-start}}
+@media(max-width:480px){.dd-home .dd-guide-grid,.dd-home .dd-video-grid{grid-template-columns:1fr}.dd-home .dd-section-head h2{font-size:26px}.dd-home .dd-section-head .dd-text-link{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.dd-home .dd-hero:before{animation:none}.dd-home .dd-guide-card,.dd-home-jump a,.dd-home .dd-text-link svg,.dd-home .dd-video-play,.dd-home .dd-guide-image img{transition:none!important}.dd-home .dd-guide-card:hover,.dd-home-jump a:hover,.dd-home .dd-guide-card:hover .dd-guide-image img{transform:none!important}}
