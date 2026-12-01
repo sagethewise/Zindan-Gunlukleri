@@ -5,7 +5,7 @@ featured: true
 summary: "Druid, Hunter ve Warlock değişiklikleri ile görevler, zindanlar ve mesleklerdeki düzeltmeler."
 tags: ["World of Warcraft","News","Forever"]
 slug: "wow-forever-hotfixes-november-25-2026"
-coverImage: "/images/wow1.jpeg"
+coverImage: "/images/wow-forever-cover.webp"
 category: "World of Warcraft"
 ---
 
@@ -28,3 +28,5 @@ Forever oyuncuları için 25 Kasım tarihli hotfix listesi özellikle sınıf se
 ## Kaynaklar
 
 - [Blizzard – November 25 Forever hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-25-2026)
+
+- [Kapak görseli: Blizzard — World of Warcraft at BlizzCon 2026](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

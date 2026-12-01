@@ -17,3 +17,5 @@ Druid and Hunter players may want to review their talents. If a quest or recipe 
 ## Sources
 
 - [Blizzard – November 25 Forever hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-25-2026)
+
+- [Cover artwork: Blizzard — World of Warcraft at BlizzCon 2026](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

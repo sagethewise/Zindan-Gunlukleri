@@ -257,3 +257,6 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-editorial-reader .markdown-body pre.dd-compact-code code[hidden]{display:none}
 .dd-editorial-reader .markdown-body pre.dd-compact-code button{position:static;color:var(--dd-green);background:#fffdfa;border:1px solid var(--dd-border);border-radius:6px;padding:8px 12px;cursor:pointer;font-size:13px}
 .dd-editorial-reader .markdown-body pre.dd-compact-code .dd-code-label{flex:1;min-width:100px;font:600 13px Arial,sans-serif}
+
+/* Preserve the full official Forever logo in its article cover. */
+.dd-editorial-reader .dd-reader-cover.dd-forever-cover{aspect-ratio:16/9}
