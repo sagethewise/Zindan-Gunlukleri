@@ -39,7 +39,7 @@ For Onyxia, complete the attunement and **carry the Drakefire Amulet in your bag
 These are our preparation suggestions:
 
 - Set aside a budget for raid consumables, repairs and travel.
-- Verify Winter Veil recipe materials in game. Note your required quantities before collecting ingredients such as Small Egg and Woolen Cloth from community lists.
+- Verify Winter Veil recipe materials in game. Note your required quantities before collecting ingredients such as Small Egg and Bolt of Woolen Cloth from community lists.
 - Compare Auction House unit prices with your own needs. A price increase or a successful sale is not guaranteed.
 
 Roleplayers and explorers can include a Faire stop in their travels too. Continue researching zones and professions in [Everpath](https://everpath.zindangunlukleri.com/), and follow these dates alongside your in-game calendar.

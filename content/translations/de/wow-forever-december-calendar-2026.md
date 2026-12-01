@@ -39,7 +39,7 @@ Der [WoWCalc-Kalender](https://wowcalc.net/en/forever/wiki/calendar?day=2026-12-
 Das sind unsere Vorbereitungstipps:
 
 - Plant ein Budget für Raid-Verbrauchsgüter, Reparaturen und Reisen ein.
-- Prüft die Zutaten der Winterhauchfest-Rezepte im Spiel. Notiert die benötigten Mengen, bevor ihr Materialien wie Small Egg und Woolen Cloth aus Community-Listen sammelt.
+- Prüft die Zutaten der Winterhauchfest-Rezepte im Spiel. Notiert die benötigten Mengen, bevor ihr Materialien wie Small Egg und Bolt of Woolen Cloth aus Community-Listen sammelt.
 - Vergleicht im Auktionshaus Stückpreise mit eurem Bedarf. Steigende Preise oder erfolgreiche Verkäufe sind nicht garantiert.
 
 Auch Rollenspieler und Entdecker können einen Jahrmarktsbesuch in ihre Reise einbauen. In [Everpath](https://everpath.zindangunlukleri.com/) könnt ihr Regionen und Berufe erkunden; prüft die Termine zusätzlich im Spielkalender.

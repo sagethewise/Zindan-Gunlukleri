@@ -50,7 +50,7 @@ Onyxia için attunement zincirini tamamlayıp **Drakefire Amulet'i çantanızda 
 Buradaki gold hazırlığı, bizim oyuncular için önerimiz:
 
 - Raid sarfları, tamir ve yolculuk için ayrı bir bütçe ayırın.
-- Winter Veil tariflerinin malzemelerini oyundan doğrulayın; topluluk listelerindeki Small Egg ve Woolen Cloth gibi malzemeleri ihtiyaç miktarıyla birlikte not edin.
+- Winter Veil tariflerinin malzemelerini oyundan doğrulayın; topluluk listelerindeki Small Egg ve Bolt of Woolen Cloth gibi malzemeleri ihtiyaç miktarıyla birlikte not edin.
 - Auction House'ta tek bir ilanın fiyatıyla karar vermeyin; adet fiyatını ve kendi kullanımınızı karşılaştırın. Fiyatların artacağı veya satış yapabileceğiniz garanti değil.
 
 Roleplay ve keşif odaklı oynayanlar da rotalarına panayır molası ekleyebilir. [Everpath](https://everpath.zindangunlukleri.com/) üzerinden bölge ve meslek araştırmanızı sürdürebilirsiniz; bu haberin tarihlerini oyun içi takvimle birlikte takip edin.
