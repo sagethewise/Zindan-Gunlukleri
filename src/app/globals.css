@@ -228,3 +228,38 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 /* Source references sit in a slim band directly above the site footer. */
 .forge-sources-band{width:100%;background:#e8e5da;border-top:1px solid var(--dd-border);color:var(--dd-ink);padding:15px 24px}.forge-sources-inner{max-width:1152px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.forge-sources-heading h2{font-size:13px;font-weight:700;color:var(--dd-green)}.forge-sources-heading p{font-size:11px;margin-top:3px;color:var(--dd-muted)}.forge-sources-links{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}.forge-sources-links a{font-size:13px;font-weight:600;color:var(--dd-green);display:inline-flex;gap:5px;align-items:center}.forge-sources-links a:hover{text-decoration:underline}.forge-sources-links a span{color:var(--dd-muted)}.forge-sources-band+.dd-footer{margin-top:0}
 @media(max-width:600px){.forge-sources-band{padding:13px 16px}.forge-sources-inner{gap:10px}.forge-sources-links{gap:8px 14px}}
+
+/* Desktop editorial guide experience — scoped to Games and markdown readers */
+.dd-editorial-reader .dd-reader-head{max-width:1180px;margin-bottom:32px;padding:26px 0;border-bottom:1px solid var(--dd-border)}
+.dd-editorial-reader .dd-reader-head h1{max-width:1000px;font-size:clamp(32px,4vw,56px)}
+.dd-editorial-reader .dd-reader-cover{aspect-ratio:3.25;border-radius:16px}
+.dd-reader-tags,.dd-guide-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.dd-reader-tags span,.dd-guide-tags span{font-size:12px;font-weight:600;padding:5px 9px;border:1px solid var(--dd-border);border-radius:5px;background:#f4f0e7;color:var(--dd-green)}
+.dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(210px,265px) minmax(0,1fr);gap:28px;max-width:1180px;margin:auto}
+.dd-editorial-reader .dd-reader-nav{padding:20px;background:#fffdfa;border:1px solid var(--dd-border);border-radius:12px}
+.dd-reader-nav-title{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dd-reader-nav-title span{font-size:12px;color:var(--dd-green);font-weight:700}
+.dd-editorial-reader .dd-reader-nav nav{gap:3px;font-size:14px}
+.dd-editorial-reader .dd-reader-nav nav a{padding:8px 10px;border-left:2px solid transparent;border-radius:0 5px 5px 0}
+.dd-editorial-reader .dd-reader-nav nav a[aria-current=location]{background:#e9eee5;border-color:var(--dd-green);color:var(--dd-green);font-weight:700}
+.dd-editorial-reader .dd-reader-nav nav a.dd-toc-sub{padding-left:22px;font-size:13px}
+.dd-editorial-reader .dd-reader-body{padding:clamp(22px,4vw,48px)}
+.dd-editorial-reader .markdown-body{line-height:1.85;font-size:17px;overflow-wrap:break-word}
+.dd-editorial-reader .markdown-body h2{border-bottom:1px solid var(--dd-border);padding-bottom:12px;margin-top:42px;font-size:clamp(23px,2.3vw,30px)}
+.dd-editorial-reader .markdown-body h2:first-child{margin-top:0}
+.dd-editorial-reader .markdown-body h3{margin-top:27px}
+.dd-editorial-reader .markdown-body ul{list-style:disc}.dd-editorial-reader .markdown-body ol{list-style:decimal}
+.dd-editorial-reader .markdown-body blockquote{background:#f4efe4;border-left:4px solid var(--dd-gold);padding:14px 18px;border-radius:0 8px 8px 0;font-style:normal}
+.dd-editorial-reader .markdown-body blockquote p{margin:0}
+.dd-editorial-reader .markdown-body table{display:table;table-layout:auto;box-shadow:none;border:1px solid var(--dd-border);font-size:14px;overflow-wrap:anywhere}
+.dd-editorial-reader .markdown-body th{background:var(--dd-green);color:white}
+.dd-editorial-reader .markdown-body td,.dd-editorial-reader .markdown-body th{padding:12px 14px;border-color:var(--dd-border)}
+.dd-editorial-reader .markdown-body tr:nth-child(even){background:#f6f3ec}
+.dd-editorial-reader .markdown-body pre{position:relative;white-space:pre;overflow:auto;padding:46px 18px 18px;background:#242c25;border-radius:9px;color:#f5efda;max-width:100%;font-size:13px}
+.dd-editorial-reader .markdown-body pre code{background:transparent;color:inherit;padding:0;overflow-wrap:normal}
+.dd-code-copy{position:absolute;top:8px;left:12px;padding:5px 12px;border:1px solid #a1ae96;border-radius:5px;color:#fff;background:#38483a;font:600 12px Arial,sans-serif;cursor:pointer}
+.dd-games-index .dd-page-head{background:linear-gradient(120deg,#26382b,#424c35);padding:42px 44px;border-radius:16px;color:white;border:0}
+.dd-games-index .dd-page-head p{color:#dfd9c6}.dd-games-index .dd-page-head .dd-kicker{color:#d6b780}
+.dd-games-index .dd-filter{padding:15px;background:#fffdfa;border:1px solid var(--dd-border);border-radius:12px}
+@media(min-width:1024px){.dd-games-index .dd-hub-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.dd-games-index .dd-hub-card{grid-column:span 2;height:230px}.dd-games-index .dd-hub-card:first-child{grid-column:span 4;height:260px}.dd-games-index .dd-hub-card:nth-child(2){height:260px}.dd-games-index .dd-hub-info h3{font-size:25px}.dd-games-index .dd-hub-info p{font-size:14px}.dd-games-index .dd-guide-info,.dd-games-hub .dd-guide-info{padding:22px}}
+@media(max-width:767px){.dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(0,1fr);gap:14px}.dd-editorial-reader .dd-reader-nav{max-height:230px;padding:14px}.dd-editorial-reader .dd-reader-cover{aspect-ratio:1.8}.dd-editorial-reader .markdown-body table{display:block;overflow-x:auto}.dd-editorial-reader .dd-reader-body{padding:20px}.dd-editorial-reader .markdown-body{font-size:16px}.dd-games-index .dd-page-head{padding:28px 22px}}
