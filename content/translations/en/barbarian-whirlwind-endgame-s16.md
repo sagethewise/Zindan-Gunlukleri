@@ -97,28 +97,6 @@ This table describes the Selig target setup. Other variants do not require every
 
 May your whirlwind never stop!
 
-## Loot filter codes
-
-These import codes were supplied from Mobalytics/Cliptis. Copy into the in-game filter importer and check compatibility with the current patch.
-
-### Early endgame · Torment 1 (70+ / item level 850)
-
-```text
-Cg8QAB0AAP//IgQIASAwKAEKDxAAHQAA//8iBAgDMAEoAQodEAAdAAD//yIECAEgeCIMCAUVgH4jABUF7SIAKAEKJhAAHQAA//8iGwgJFRX7IgAV5jEjABWTPCMAFYovIwAVQlkjACgBCiYQAB0AAP//IhsICRXp/CIAFUH7IgAVIFEjABXr/CIAFe78IgAoAQoPEAEdAAD//yIECAIgASgBEg9DbGlwdGlzIFN0YXJ0ZXIYASAB
-```
-
-### Midgame · Torment 4–8
-
-```text
-ChEQAB0AAP//IgYIBCABMAEoAQodEAAdAAD//yIECAEgeCIMCAUVgH4jABUF7SIAKAEKJhAAHQAA//8iGwgJFRX7IgAV5jEjABWTPCMAFYovIwAVQlkjACgBCjsQAB0AAP//IgUIACiEByIECAMwASIbCAkV6fwiABVB+yIAFSBRIwAV6/wiABXu/CIAIgYIBCABMAEoAQoPEAMdAAD//yIECAEgDygBEg9DbGlwdGlzIE1pZGdhbWUYAiAC
-```
-
-### Late endgame · Torment 8–12
-
-```text
-CiAKCUFuY2VzdHJhbBAAHQAA//8iBAgBIDgiBAgCIAQoAQoeCg1Db2RleCBVcGdyYWRlEAAdAAD//yIECAMwASgBCh8KDi8gU2hvdyBNeXRoaWNzEAId6CLM/yIECAIgICgBCk8KDlVuaXF1ZSBTZWxlY3RzEAAdAAD//yI0CAgViOcTABWeuhYAFV3TJQAVe8sXABVCqx0AFT4iGgAVrAQdABW/lgQAFViQJwAVOucTACgBCioKDlNlbGVjdGVkIEl0ZW1zEAIdAAD//yIJCAYVOF4dACABIgQIAiAEKAEKIAoNR3JlYXRlciBBZmZpeBAAHQAA//8iBggEIAEwASgBCi0KDkNoYXJtcyAmIFNlYWxzEAAdAAD//yIECAEgeCIMCAUVgH4jABUF7SIAKAEKMgoKVGFsaXNtYW4gMhAAHQAA//8iGwgJFRX7IgAV5jEjABWTPCMAFYovIwAVQlkjACgBCjIKClRhbGlzbWFuIDEQAB0AAP//IhsICRXp/CIAFUH7IgAVIFEjABXr/CIAFe78IgAoAQoWCgVJdGVtcxADHQAA//8iBAgBIB8oARIPQ2xpcHRpcyBFbmRnYW1lGAMgAg==
-```
-
 ## Sources
 
 - [Cliptis / Mobalytics – Whirlwind Endgame](https://mobalytics.gg/diablo-4/builds/barbarian-whirl-wind-barb)

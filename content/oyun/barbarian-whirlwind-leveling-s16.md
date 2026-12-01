@@ -2,7 +2,7 @@
 title: "Diablo IV Sezon 16: Whirlwind Barbarian Leveling"
 date: "2026-12-01"
 featured: true
-summary: "Dönen Kasırga: 1–70 S-tier Barbarian rehberi. Rotasyon, 12 Aspect, Arsenal, Talisman ve Fury yönetimi."
+summary: "Dönen Kasırga: 1–70 S-tier Barbarian rehberi. Skill Leveling Path, rotasyon, 12 Aspect, Arsenal ve Fury yönetimi."
 tags: ["Diablo IV","Season 16","Barbarian","Leveling","S Tier","Whirlwind"]
 slug: "barbarian-whirlwind-leveling-s16"
 coverImage: "/images/diablo4.jpg"
@@ -41,6 +41,20 @@ Lunging Strike ile kaynak üretimini öğren; Whirlwind'i özellikle kalabalık 
 ### Seviye 15–70
 
 Tornado Whirlwind'i açtıktan sonra alan hasarına odaklan. Fury Regeneration ve kaynak geri kazanımı sağlayan Tempers ile daha uzun süre dönmeyi hedefle. Zorluk seviyesini, düşmanları rahat temizleyebildiğin ölçüde yükselt.
+
+## Skill Leveling Path
+
+Bu bölüm, yetenek ağacında ilerlerken hangi yeteneklere öncelik vereceğini gösterir. Puan harcama sırası ile savaş rotasyonu farklıdır.
+
+| Seviye / aşama | Öncelikli yetenek | Hedef |
+|---|---|---|
+| 1–14 | Lunging Strike → Whirlwind | Temel Fury üretimi ve ana alan hasarı |
+| 15 civarı | Tornado Whirlwind | Açıldığında kasırga yükseltmesini seç |
+| 15–20 | Leap, Rallying Cry, War Cry | Mobilite, Fury ve hasar desteğini uygun düğümler açıldıkça ekle |
+| 20–69 | Whirlwind, mevcut destek yetenekleri, Call of the Ancients | Ana hasarı geliştir; kaynak ve dayanıklılık eksiklerini kapat |
+| 70 | Endgame yetenek düzeni | [Whirlwind Endgame rehberine](/oyun/barbarian-whirlwind-endgame-s16) geç |
+
+> Bu tablo bir aşama rehberidir; kesin puan bazlı sıra henüz doğrulanmadı. InfinityBuilds'in etkileşimli **Leveling Path** görünümü için [Skill Tree planını aç](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree). Bu dış plan farklı bir yetenek/Arsenal varyantı kullanabilir; kendi build'indeki seçimlerle karşılaştır.
 
 ## Ekipman ve Aspect dizilimi
 

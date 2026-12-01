@@ -31,6 +31,20 @@ Lerne die Fury-Erzeugung mit Lunging Strike und nutze Whirlwind gegen Gruppen. N
 
 Sobald Tornado Whirlwind verfügbar ist, konzentriere dich auf Flächenschaden. Fury-Regeneration und Ressourcen-Tempers ermöglichen längere Rotationen. Erhöhe den Schwierigkeitsgrad entsprechend deiner Ausrüstung und Räumgeschwindigkeit.
 
+## Skill-Leveling-Pfad
+
+Diese Meilensteine zeigen, welche Fertigkeiten beim Leveln Priorität haben. Die Punktevergabe ist nicht dasselbe wie die Kampfrotation.
+
+| Stufe / Phase | Fertigkeitspriorität | Ziel |
+|---|---|---|
+| 1–14 | Lunging Strike → Whirlwind | Fury-Aufbau und Flächenschaden |
+| Etwa 15 | Tornado Whirlwind | Tornado-Upgrade wählen, sobald verfügbar |
+| 15–20 | Leap, Rallying Cry, War Cry | Mobilität, Fury und Schaden beim Freischalten ergänzen |
+| 20–69 | Whirlwind, vorhandene Unterstützung, Call of the Ancients | Hauptschaden steigern und Ressourcen sowie Verteidigung ausbauen |
+| 70 | Endgame-Fertigkeiten | Zum [Whirlwind-Endgame-Guide](/de/spiele/barbarian-whirlwind-endgame-s16) wechseln |
+
+> Dies ist eine Meilensteinübersicht, keine verifizierte Reihenfolge einzelner Fertigkeitspunkte. Öffne den [Skill Tree und Leveling Path bei InfinityBuilds](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree). Der externe Plan kann eine andere Fertigkeits- oder Arsenal-Variante verwenden; vergleiche ihn mit deinem Build.
+
 ## Ausrüstung und Aspekte
 
 Legendäre Gegenstände bieten zusätzliche Werte. Verzichte jedoch nicht allein wegen eines Aspekts auf eine deutliche DPS-Verbesserung deiner aktiven Waffe. Die Tabelle zeigt die Zielausrüstung, nicht eine Voraussetzung für den Start.

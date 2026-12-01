@@ -2,7 +2,7 @@
 title: "Diablo IV Sezon 16: Whirlwind Barbarian Endgame"
 date: "2026-12-01"
 featured: true
-summary: "S-tier Endgame: Selig eşikleri, 12 ekipman yuvası, rotasyon, Arsenal, Talisman ve Loot Filter."
+summary: "S-tier Endgame: Selig eşikleri, 12 ekipman yuvası, rotasyon, Arsenal, Talisman ve Fury yönetimi."
 tags: ["Diablo IV", "Season 16", "Barbarian", "Endgame", "S Tier", "Whirlwind"]
 slug: "barbarian-whirlwind-endgame-s16"
 coverImage: "/images/diablo4.jpg"
@@ -107,28 +107,6 @@ Aşağıdaki tablo Selig varyantının hedef ekipmanıdır. Diğer varyantlarda 
 - Paragon savunma düğümlerine öncelik ver; Selig eşikleri sağlanmadan yüksek Torment'e geçme.
 
 Kasırgan hiç durmasın, Sanctuary'de bol şans!
-
-## Loot Filter kodları
-
-Aşağıdaki filtreler Mobalytics/Cliptis tarafından paylaşılan import kodlarıdır. Kopyalayıp oyun içindeki filtre içe aktarma alanına yapıştır; güncel yamada uyumluluğu oyunda kontrol et.
-
-### Erken Endgame · Torment 1 (70+ / 850 eşya)
-
-```text
-Cg8QAB0AAP//IgQIASAwKAEKDxAAHQAA//8iBAgDMAEoAQodEAAdAAD//yIECAEgeCIMCAUVgH4jABUF7SIAKAEKJhAAHQAA//8iGwgJFRX7IgAV5jEjABWTPCMAFYovIwAVQlkjACgBCiYQAB0AAP//IhsICRXp/CIAFUH7IgAVIFEjABXr/CIAFe78IgAoAQoPEAEdAAD//yIECAIgASgBEg9DbGlwdGlzIFN0YXJ0ZXIYASAB
-```
-
-### Orta aşama · Torment 4–8
-
-```text
-ChEQAB0AAP//IgYIBCABMAEoAQodEAAdAAD//yIECAEgeCIMCAUVgH4jABUF7SIAKAEKJhAAHQAA//8iGwgJFRX7IgAV5jEjABWTPCMAFYovIwAVQlkjACgBCjsQAB0AAP//IgUIACiEByIECAMwASIbCAkV6fwiABVB+yIAFSBRIwAV6/wiABXu/CIAIgYIBCABMAEoAQoPEAMdAAD//yIECAEgDygBEg9DbGlwdGlzIE1pZGdhbWUYAiAC
-```
-
-### Geç Endgame · Torment 8–12
-
-```text
-CiAKCUFuY2VzdHJhbBAAHQAA//8iBAgBIDgiBAgCIAQoAQoeCg1Db2RleCBVcGdyYWRlEAAdAAD//yIECAMwASgBCh8KDi8gU2hvdyBNeXRoaWNzEAId6CLM/yIECAIgICgBCk8KDlVuaXF1ZSBTZWxlY3RzEAAdAAD//yI0CAgViOcTABWeuhYAFV3TJQAVe8sXABVCqx0AFT4iGgAVrAQdABW/lgQAFViQJwAVOucTACgBCioKDlNlbGVjdGVkIEl0ZW1zEAIdAAD//yIJCAYVOF4dACABIgQIAiAEKAEKIAoNR3JlYXRlciBBZmZpeBAAHQAA//8iBggEIAEwASgBCi0KDkNoYXJtcyAmIFNlYWxzEAAdAAD//yIECAEgeCIMCAUVgH4jABUF7SIAKAEKMgoKVGFsaXNtYW4gMhAAHQAA//8iGwgJFRX7IgAV5jEjABWTPCMAFYovIwAVQlkjACgBCjIKClRhbGlzbWFuIDEQAB0AAP//IhsICRXp/CIAFUH7IgAVIFEjABXr/CIAFe78IgAoAQoWCgVJdGVtcxADHQAA//8iBAgBIB8oARIPQ2xpcHRpcyBFbmRnYW1lGAMgAg==
-```
 
 ## Kaynaklar
 

@@ -31,6 +31,20 @@ Learn to generate resources with Lunging Strike and use Whirlwind against groups
 
 Once Tornado Whirlwind is available, focus on area clearing. Fury regeneration and resource restoration tempers help extend channeling. Raise difficulty as your gear and clear speed allow.
 
+## Skill leveling path
+
+Use these milestones to prioritize skills as you progress. Allocation order and combat rotation are different things.
+
+| Level / stage | Skill priority | Aim |
+|---|---|---|
+| 1–14 | Lunging Strike → Whirlwind | Initial Fury generation and area damage |
+| Around 15 | Tornado Whirlwind | Select the tornado upgrade when available |
+| 15–20 | Leap, Rallying Cry, War Cry | Add mobility, Fury and damage support as nodes unlock |
+| 20–69 | Whirlwind, existing support skills, Call of the Ancients | Develop main damage and address resource and defense gaps |
+| 70 | Endgame skill setup | Transition to the [Whirlwind Endgame guide](/en/games/barbarian-whirlwind-endgame-s16) |
+
+> This is a milestone guide, not a verified point-by-point allocation. Open the [InfinityBuilds Skill Tree and Leveling Path](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree) for the interactive reference. The external planner may use a different skill/Arsenal variant; compare it with your current build.
+
 ## Equipment and aspects
 
 Legendary items offer valuable extra stats, but do not delay a meaningful DPS upgrade for your active weapon solely because of an aspect. This is the target setup; collecting every aspect immediately is unnecessary.
