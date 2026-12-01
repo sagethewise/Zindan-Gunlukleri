@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   images: {
     domains: ["img.youtube.com"],
     remotePatterns: [
+      {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/gallery/st/STYGBO236XGJ1789168924426.jpg"},
+      {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/page_media/LTGRRLFRUDS21788460872853.png"},
       {"protocol":"https","hostname":"images2.penguinrandomhouse.com","pathname":"/cover/9798217298518"},
       {"protocol":"https","hostname":"store-images.s-microsoft.com","pathname":"/image/apps.4974.13550459053619040.81610713-4c64-470c-b543-bcffffaa6ea3.efb7c846-2f32-4a2d-b2d4-cd8109721332"},
       {"protocol":"https","hostname":"media.nichegamer.com","pathname":"/wp-content/uploads/2025/12/divinity-12-11-25-2.jpg"},
