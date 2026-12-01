@@ -4,7 +4,7 @@ import publishedNews from "../../content/editorial/published-news.json";
 import type { Post } from "./types";
 const translations: Record<string, {en:[string,string];de:[string,string]}> = {
 "barbarian-whirlwind-endgame-s16": {en:["Diablo IV Season 16: Whirlwind Barbarian Endgame","S-tier endgame: Legendary, Unique, Mythic and Selig variants."],de:["Diablo IV Saison 16: Whirlwind-Barbar Endgame","S-Tier-Endgame: Legendary-, Unique-, Mythic- und Selig-Varianten."]},
-"barbarian-whirlwind-leveling-s16": {en:["Diablo IV Season 16: Whirlwind Barbarian Leveling","S-tier leveling from 1–70."],de:["Diablo IV Saison 16: Whirlwind-Barbar Leveling","S-Tier-Leveling von 1–70."]},
+"barbarian-whirlwind-leveling-s16": {en:["Diablo IV Season 16: Whirlwind Barbarian Leveling","S-tier leveling from 1–70: rotation, 12 aspects, Arsenal, Talisman and Fury management."],de:["Diablo IV Saison 16: Whirlwind-Barbar Leveling","S-Tier-Leveling von 1–70: Rotation, 12 Aspekte, Arsenal, Talisman und Fury-Management."]},
 "bg3patch8": {en:["Baldur’s Gate 3: Patch 8","A look at the eighth major update."],de:["Baldur’s Gate 3: Patch 8","Ein Blick auf das achte große Update."]},
 "diablo-4": {en:["Diablo IV review","Our look at Diablo IV."],de:["Diablo IV im Test","Unser Blick auf Diablo IV."]},
 "diablo4-2-5-0-PTR": {en:["Diablo IV 2.5.0 PTR: Major changes before Season 11","Tempering, Masterworking, new armour systems, the Tower dungeon and the return of Lesser Evils."],de:["Diablo IV 2.5.0 PTR: Große Änderungen vor Saison 11","Tempering, Masterworking, neue Rüstungssysteme, der Tower-Dungeon und die Rückkehr der Lesser Evils."]},
