@@ -36,7 +36,50 @@ Use Claw: Dash to enter packs and Cataclysm plus Lightning Storm to clear them. 
 | 32–70 | Improve Spirit Boons and sustain; consider Omnibolt for bosses |
 | 60–70 | Prepare Lair Keys and uniques |
 
-> The exact 83-point Lightning Storm Claw sequence is not yet verified. The Trample allocation below is a separate transition setup, not this leveling path.
+### Detailed skill point allocation
+
+**83/83 points (69 + 14), 0 unspent.** Steps 71–84 represent bonus points, not character levels.
+
+| Step | Skill / upgrade | Parent skill | Points change |
+|---:|---|---|---:|
+| 2 | **Claw** | — | +1 |
+| 3 | **Lightning Storm** | — | +1 |
+| 4 | **Earthen Bulwark** | — | +1 |
+| 5 | **Spirit** | Claw | +1 |
+| 6 | **Damage Bonus** | Lightning Storm | +1 |
+| 7 | **Fortify and Healing** | Earthen Bulwark | +1 |
+| 8 | **Cyclone Armor** | — | +1 |
+| 9 | **Cast Speed** | Claw | +1 |
+| 10 | **Minimum Strikes** | Lightning Storm | +1 |
+| 11 | **Resistance** | Cyclone Armor | +1 |
+| 12 | **Overpower** | Earthen Bulwark | +1 |
+| 13 | **Lightning Claw** | Claw | +1 |
+| 14 | **Omnibolt** | Lightning Storm | +1 |
+| 15 | **Greater Cyclone Armor** | Cyclone Armor | +1 |
+| 16 | **Reconstruction** | Earthen Bulwark | +1 |
+| 17–19 | **Cataclysm** | — | +3 |
+| 20 | **Duration** | Cataclysm | +1 |
+| 21 | **Cataclysm** | — | +1 |
+| 22 | **Vulnerable** | Cataclysm | +1 |
+| 23 | **Severe Storm** | Cataclysm | +1 |
+| 24–28 | **Cataclysm** | — | +5 |
+| ↳ | **Lightning Claw** | Claw | −1 |
+| ↳ | **Dash** | Claw | +1 |
+| 29 | **Cataclysm** | — | +1 |
+| 30 | **Lightning Storm** | — | +1 |
+| ↳ | **Omnibolt** | Lightning Storm | −1 |
+| ↳ | **Cataclysm** | — | +1 |
+| 31–34 | **Cataclysm** | — | +4 |
+| 35–47 | **Lightning Storm** | — | +13 |
+| 48–61 | **Cyclone Armor** | — | +14 |
+| 62–75 | **Earthen Bulwark** | — | +14 |
+| 76 | **Omnibolt** | Lightning Storm | +1 |
+| 77 | **Blood Howl** | — | +1 |
+| 78 | **Healing** | Blood Howl | +1 |
+| 79 | **Spirit Howl** | Blood Howl | +1 |
+| 80–84 | **Blood Howl** | — | +5 |
+
+After step 28 switch Lightning Claw to Dash; after step 30 refund Omnibolt and allocate that point to Cataclysm. Step 76 restores Omnibolt. This allocation shows the Omnibolt variant; Hero of the Storm is an alternative for area farming.
 
 ## Gear and aspects
 
@@ -65,47 +108,9 @@ Use Claw: Dash to enter packs and Cataclysm plus Lightning Storm to clear them. 
 - Avian Wrath is low priority early with low critical chance.
 - Cataclysm: Vulnerable and an eligible weapon temper, Lucky Hit: Chance to Poison, support Vulnerable and poison interactions.
 
-## Leap Druid transition — skill allocation
+## Transition to endgame
 
-This is a **separate Trample / Leap setup**, not the Lightning Storm Claw leveling rotation. Steps 2–83 account for 82 visible points; the planner shows 69 + 14, but step 84 is not visible and has not been guessed. This is not a complete endgame guide.
-
-| Step | Skill / upgrade | Parent skill | Points |
-|---:|---|---|---:|
-| 2–13 | **Earthen Bulwark** | — | +12 |
-| 14 | **Fortify and Healing** | Earthen Bulwark | +1 |
-| 15 | **Travertine Bulwark** | Earthen Bulwark | +1 |
-| 16 | **Overpower** | Earthen Bulwark | +1 |
-| 17–31 | **Cyclone Armor** | — | +15 |
-| 32 | **Increased Range** | Cyclone Armor | +1 |
-| 33 | **Reversal** | Cyclone Armor | +1 |
-| 34 | **Resistance** | Cyclone Armor | +1 |
-| 35 | **Debilitating Roar** | — | +1 |
-| 36 | **Booming Roar** | Debilitating Roar | +1 |
-| 37 | **Hurricane** | — | +1 |
-| 38 | **Derecho** | Hurricane | +1 |
-| 39 | **Weaken** | Hurricane | +1 |
-| 40–51 | **Trample** | — | +12 |
-| 52 | **Spirit** | Trample | +1 |
-| 53 | **Stun** | Trample | +1 |
-| 54 | **Brunt Force** | Trample | +1 |
-| 55 | **Grizzly Rage** | — | +1 |
-| 56 | **Cornered Beast** | Grizzly Rage | +1 |
-| 57 | **Cooldown Reduction** | Grizzly Rage | +1 |
-| 58 | **Lightning Storm** | — | +1 |
-| 59 | **Hero of the Storm** | Lightning Storm | +1 |
-| 60 | **Additional Strikes** | Lightning Storm | +1 |
-| 61 | **Earthen Bulwark** | — | +1 |
-| 62–64 | **Trample** | — | +3 |
-| 65–67 | **Debilitating Roar** | — | +3 |
-| 68 | **Resolve** | Grizzly Rage | +1 |
-| 69–74 | **Debilitating Roar** | — | +6 |
-| 75 | **Minimum Strikes** | Lightning Storm | +1 |
-| 76 | **Cooldown** | Debilitating Roar | +1 |
-| 77 | **Increased Duration** | Debilitating Roar | +1 |
-| 78–79 | **Earthen Bulwark** | — | +2 |
-| 80–83 | **Debilitating Roar** | — | +4 |
-
-At levels 60–70, collect Greater Lair Keys and the necessary uniques before transitioning to Leap Druid.
+Collect Greater Lair Keys and the necessary uniques around levels 60–70, then follow the [Leap (Trample) Druid Endgame guide](/en/games/druid-leap-trample-endgame-s16).
 
 ## Sources
 

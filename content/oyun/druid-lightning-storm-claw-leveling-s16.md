@@ -47,7 +47,50 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 | 32–70 | Spirit Boons ve kaynak sürekliliğini geliştir; boss için Omnibolt alternatifini kullan |
 | 60–70 | Lair Key ve Unique eşya hazırlığını tamamla |
 
-> Lightning Storm Claw'ın kesin 83 puanlık sırası henüz doğrulanmadı. Aşağıdaki Trample dizilimi farklı bir geçiş kurulumudur, leveling path olarak kullanılmamalıdır.
+### Ayrıntılı puan dağılımı
+
+**83/83 puan (69 + 14), 0 boş.** 71–84 ek puan adımlarıdır, karakter seviyesi değildir.
+
+| Adım | Yetenek / geliştirme | Ana yetenek | Puan değişimi |
+|---:|---|---|---:|
+| 2 | **Claw** | — | +1 |
+| 3 | **Lightning Storm** | — | +1 |
+| 4 | **Earthen Bulwark** | — | +1 |
+| 5 | **Spirit** | Claw | +1 |
+| 6 | **Damage Bonus** | Lightning Storm | +1 |
+| 7 | **Fortify and Healing** | Earthen Bulwark | +1 |
+| 8 | **Cyclone Armor** | — | +1 |
+| 9 | **Cast Speed** | Claw | +1 |
+| 10 | **Minimum Strikes** | Lightning Storm | +1 |
+| 11 | **Resistance** | Cyclone Armor | +1 |
+| 12 | **Overpower** | Earthen Bulwark | +1 |
+| 13 | **Lightning Claw** | Claw | +1 |
+| 14 | **Omnibolt** | Lightning Storm | +1 |
+| 15 | **Greater Cyclone Armor** | Cyclone Armor | +1 |
+| 16 | **Reconstruction** | Earthen Bulwark | +1 |
+| 17–19 | **Cataclysm** | — | +3 |
+| 20 | **Duration** | Cataclysm | +1 |
+| 21 | **Cataclysm** | — | +1 |
+| 22 | **Vulnerable** | Cataclysm | +1 |
+| 23 | **Severe Storm** | Cataclysm | +1 |
+| 24–28 | **Cataclysm** | — | +5 |
+| ↳ | **Lightning Claw** | Claw | −1 |
+| ↳ | **Dash** | Claw | +1 |
+| 29 | **Cataclysm** | — | +1 |
+| 30 | **Lightning Storm** | — | +1 |
+| ↳ | **Omnibolt** | Lightning Storm | −1 |
+| ↳ | **Cataclysm** | — | +1 |
+| 31–34 | **Cataclysm** | — | +4 |
+| 35–47 | **Lightning Storm** | — | +13 |
+| 48–61 | **Cyclone Armor** | — | +14 |
+| 62–75 | **Earthen Bulwark** | — | +14 |
+| 76 | **Omnibolt** | Lightning Storm | +1 |
+| 77 | **Blood Howl** | — | +1 |
+| 78 | **Healing** | Blood Howl | +1 |
+| 79 | **Spirit Howl** | Blood Howl | +1 |
+| 80–84 | **Blood Howl** | — | +5 |
+
+28. adımdan sonra Lightning Claw → Dash; 30. adımdan sonra Omnibolt puanını Cataclysm'e aktar. 76. adımda Omnibolt tekrar seçilir. Bu dağılım Omnibolt varyantını gösterir; Hero of the Storm, alan farmı için ayrı bir yetenek tercihidir.
 
 ## Ekipman ve Aspect dizilimi
 
@@ -76,47 +119,9 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 - Avian Wrath erken oyunda düşük kritik şansı nedeniyle öncelikli değil.
 - Cataclysm: Vulnerable ve uygun silah Temper'ı Lucky Hit: Chance to Poison ile Vulnerable ve zehir sinerjilerini destekle.
 
-## Leap Druid geçişi — yetenek dağılımı
+## Endgame'e geçiş
 
-Bu **ayrı Trample / Leap kurulumudur**, Lightning Storm Claw leveling rotasyonunun yerine kullanılmaz. Görünen 2–83 adımları 82 puan eder; planlayıcı 69 + 14 gösteriyor, ancak 84. adım görünmediği için tahmin edilmedi. Bu tam bir endgame rehberi değildir.
-
-| Adım | Yetenek / geliştirme | Ana yetenek | Puan |
-|---:|---|---|---:|
-| 2–13 | **Earthen Bulwark** | — | +12 |
-| 14 | **Fortify and Healing** | Earthen Bulwark | +1 |
-| 15 | **Travertine Bulwark** | Earthen Bulwark | +1 |
-| 16 | **Overpower** | Earthen Bulwark | +1 |
-| 17–31 | **Cyclone Armor** | — | +15 |
-| 32 | **Increased Range** | Cyclone Armor | +1 |
-| 33 | **Reversal** | Cyclone Armor | +1 |
-| 34 | **Resistance** | Cyclone Armor | +1 |
-| 35 | **Debilitating Roar** | — | +1 |
-| 36 | **Booming Roar** | Debilitating Roar | +1 |
-| 37 | **Hurricane** | — | +1 |
-| 38 | **Derecho** | Hurricane | +1 |
-| 39 | **Weaken** | Hurricane | +1 |
-| 40–51 | **Trample** | — | +12 |
-| 52 | **Spirit** | Trample | +1 |
-| 53 | **Stun** | Trample | +1 |
-| 54 | **Brunt Force** | Trample | +1 |
-| 55 | **Grizzly Rage** | — | +1 |
-| 56 | **Cornered Beast** | Grizzly Rage | +1 |
-| 57 | **Cooldown Reduction** | Grizzly Rage | +1 |
-| 58 | **Lightning Storm** | — | +1 |
-| 59 | **Hero of the Storm** | Lightning Storm | +1 |
-| 60 | **Additional Strikes** | Lightning Storm | +1 |
-| 61 | **Earthen Bulwark** | — | +1 |
-| 62–64 | **Trample** | — | +3 |
-| 65–67 | **Debilitating Roar** | — | +3 |
-| 68 | **Resolve** | Grizzly Rage | +1 |
-| 69–74 | **Debilitating Roar** | — | +6 |
-| 75 | **Minimum Strikes** | Lightning Storm | +1 |
-| 76 | **Cooldown** | Debilitating Roar | +1 |
-| 77 | **Increased Duration** | Debilitating Roar | +1 |
-| 78–79 | **Earthen Bulwark** | — | +2 |
-| 80–83 | **Debilitating Roar** | — | +4 |
-
-60–70 bandında Greater Lair Key ve gereken Unique parçaları topladıktan sonra Leap Druid'e geçişi planla.
+60–70 bandında Greater Lair Key ve gerekli Unique parçaları topla; ardından [Leap (Trample) Druid Endgame rehberine](/oyun/druid-leap-trample-endgame-s16) geç.
 
 ## Kaynaklar
 
