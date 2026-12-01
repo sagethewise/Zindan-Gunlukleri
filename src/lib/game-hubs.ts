@@ -6,6 +6,7 @@ export const hubs=[
  {id:"path-of-exile",name:"Path of Exile",image:"/images/pathofexile.jpg",category:null,accent:"#a07852",slugs:["path-of-exile","poe2-full-release-death-recap-2026"],text:{tr:"Wraeclast, başlangıç ve oyun sistemleri.",en:"Wraeclast, getting started and game systems.",de:"Wraeclast, Einstieg und Spielsysteme."}},
  {id:"elder-scrolls",name:"The Elder Scrolls",image:"/images/oblivion2.jpg",category:null,accent:"#b59970",slugs:["the-elder-scrolls-IV-oblivion","the-elder-scrolls-IV-oblivion-remastered"],text:{tr:"Tamriel'in dünyaları ve RPG incelemeleri.",en:"The worlds of Tamriel and RPG reviews.",de:"Die Welten Tamriels und RPG-Reviews."}},
  {id:"world-of-darkness",name:"World of Darkness",image:"/images/worldofdarkness.webp",category:null,accent:"#8d94a0",slugs:["wod-giris-rehberi"],text:{tr:"Gotik hikâyeler ve masaüstü rol yapma.",en:"Gothic stories and tabletop role-playing.",de:"Gotische Geschichten und Pen-&-Paper-Rollenspiel."}},
+ {"id":"magic-the-gathering","name":"Magic: The Gathering","image":"/images/mtg-logo.webp","category":null,"accent":"#de914f","slugs":["mtg-banned-restricted-november-2026","mtg-arena-november-30-2026-news","mtg-arena-ranked-december-2026","mtg-making-magic-joy-of-others-2026"],"text":{"tr":"Kart oyunları, MTG Arena, Commander ve güncel Magic haberleri.","en":"Trading card games, MTG Arena, Commander and Magic news.","de":"Sammelkartenspiel, MTG Arena, Commander und aktuelle Magic-News."}},
 ] as const;
 export type Hub=typeof hubs[number];
 export const designText={

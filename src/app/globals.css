@@ -290,3 +290,5 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-editorial-reader .dd-reader-cover.dd-poe-news-cover{aspect-ratio:920/150;background:#15120f}
 .dd-guide-image.dd-poe-news-cover{background:radial-gradient(ellipse,#38221a,#100e0c)}
 .dd-guide-image.dd-poe-news-cover img,.dd-reader-cover.dd-poe-news-cover img{object-fit:contain}
+
+.dd-mtg-hub{background:#191411}.dd-mtg-art{position:relative;flex:1;min-height:0;background:#191411}.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:220px}.dd-reader-cover.dd-mtg-news-cover{aspect-ratio:16/9;background:#191411}.dd-reader-cover.dd-mtg-news-cover img{object-fit:contain}@media(max-width:767px){.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:135px}}
