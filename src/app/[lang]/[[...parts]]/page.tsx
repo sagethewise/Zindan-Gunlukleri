@@ -14,7 +14,7 @@ import {TARGET_D4_SEASON,isKnownSeason} from "@/lib/constants";
 import BuildDetailPage from "@/components/builds/BuildDetailContent";
 import ForgeDatabasePage from "@/components/builds/ForgeDatabasePage";
 import {catalogCopy} from "@/lib/forge-catalog-copy";
-import ForgePlanner from "@/components/builds/ForgePlanner";
+import ForgePlanner from "@/components/builds/ForgePlannerPage";
 import {forgeCopy} from "@/lib/forge-copy";
 import {buildText} from "@/lib/build-i18n";
 type Params=Promise<{lang:string;parts?:string[]}>;
