@@ -45,39 +45,48 @@ Diese Meilensteine zeigen, welche Fertigkeiten beim Leveln Priorität haben. Die
 
 ### Detaillierte Fertigkeitspunkte
 
-**80/83 Punkte vergeben · 3 offen.** Die Tabelle folgt den in beiden Screenshots sichtbaren Nummern **2–81**. Das sind Reihenfolgenummern des Planers, keine Charakterstufen. Nummer 1 ist nicht sichtbar und wurde nicht ergänzt.
+**83/83 Punkte vergeben (69 + 14) · 0 offen.** Der erste Punkt wird bei Schritt 2 vergeben. Schritte 2–70 umfassen 69 Punkte, Schritte 71–84 die zusätzlichen 14 Punkte und keine Charakterstufen über 70. Aufeinanderfolgende Ränge sind gruppiert.
 
-Dies ist eine eigenständige InfinityBuilds-Whirlwind-Variante mit Wrath of the Berserker und Challenging Shout statt des oben beschriebenen Call-of-the-Ancients-Setups. Ausrüstung und Rotation nicht automatisch mischen.
-
-| Reihenfolge | Fertigkeit / Upgrade | Hauptfertigkeit | Punkte |
+| Schritt | Fertigkeit / Upgrade | Hauptfertigkeit | Punkteänderung |
 |---:|---|---|---:|
-| 2–16 | **Whirlwind** | — | 15 |
-| 17 | **Tornado** | Whirlwind | 1 |
-| 18 | **Movement Speed** | Whirlwind | 1 |
-| 19 | **Channel Damage Bonus** | Whirlwind | 1 |
-| 20 | **Rallying Cry** | — | 1 |
-| 21 | **Booming** | Rallying Cry | 1 |
-| 22–35 | **Rallying Cry** | — | 14 |
-| 36 | **Fortify** | Rallying Cry | 1 |
-| 37 | **Potency** | Rallying Cry | 1 |
-| 38 | **Challenging Shout** | — | 1 |
-| 39 | **Bawl** | Challenging Shout | 1 |
-| 40 | **Duration Bonus** | Challenging Shout | 1 |
-| 41 | **Damage Bonus** | Challenging Shout | 1 |
-| 42–55 | **Challenging Shout** | — | 14 |
-| 56 | **War Cry** | — | 1 |
-| 57 | **Mighty Roar** | War Cry | 1 |
-| 58 | **Vulnerable** | War Cry | 1 |
-| 59 | **Ferocity** | War Cry | 1 |
-| 60 | **Leap** | — | 1 |
-| 61 | **Mosh** | Leap | 1 |
-| 62 | **Pull** | Leap | 1 |
-| 63 | **Arsenal Bonus** | Leap | 1 |
-| 64–78 | **Wrath of the Berserker** | — | 15 |
-| 79 | **Full Throttle** | Wrath of the Berserker | 1 |
-| 80 | **Duration Bonus** | Wrath of the Berserker | 1 |
-| 81 | **Fury Generation** | Wrath of the Berserker | 1 |
+| 2 | **Lunging Strike** | — | +1 |
+| 3 | **Whirlwind** | — | +1 |
+| 4 | **Rallying Cry** | — | +1 |
+| 5 | **Fury Generation** | Lunging Strike | +1 |
+| 6 | **Cost Damage Bonus** | Whirlwind | +1 |
+| 7 | **Fortify** | Rallying Cry | +1 |
+| 8 | **War Cry** | — | +1 |
+| 9 | **Berserking** | Lunging Strike | +1 |
+| 10 | **Channel Damage Bonus** | Whirlwind | +1 |
+| 11 | **Potency** | Rallying Cry | +1 |
+| 12 | **Ferocity** | War Cry | +1 |
+| 13 | **Whirlwind** | — | +1 |
+| 14 | **Skewer** | Lunging Strike | +1 |
+| 15 | **Tornado** | Whirlwind | +1 |
+| 16 | **Booming** | Rallying Cry | +1 |
+| 17 | **Duration Increase** | War Cry | +1 |
+| 18 | **Whirlwind** | — | +1 |
+| 19 | **Call of the Ancients** | — | +1 |
+| 20 | **Mighty Roar** | War Cry | +1 |
+| 21 | **Whirlwind** | — | +1 |
+| 22 | **Attack Speed and Damage Bonus** | Call of the Ancients | +1 |
+| 23 | **Whirlwind** | — | +1 |
+| 24 | **Damage Bonus** | Call of the Ancients | +1 |
+| 25 | **Empowered** | Call of the Ancients | +1 |
+| 26 | **Leap** | — | +1 |
+| 27 | **Pull** | Leap | +1 |
+| 28 | **Fury Generation** | Leap | +1 |
+| 29 | **Earthshatter** | Leap | +1 |
+| 30–36 | **Whirlwind** | — | +7 |
+| ↳ | **Earthshatter** | Leap | −1 |
+| ↳ | **Mosh** | Leap | +1 |
+| 37–39 | **Whirlwind** | — | +3 |
+| 40–53 | **Rallying Cry** | — | +14 |
+| 54–67 | **Call of the Ancients** | — | +14 |
+| 68–81 | **War Cry** | — | +14 |
+| 82–84 | **Leap** | — | +3 |
 
+**Nach Schritt 36:** Leap: Earthshatter zurücksetzen und denselben Punkt in Leap: Mosh investieren. Netto-Punkteänderung: null.
 
 ## Ausrüstung und Aspekte
 
