@@ -285,3 +285,8 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-hub-hero.dd-wow-hub .dd-wow-edition img{padding:12px}
 .dd-editorial-reader .dd-reader-cover.dd-twitch-cover{aspect-ratio:16/9}
 @media(max-width:767px){.dd-hub-card.dd-wow-hub .dd-wow-collage{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}.dd-hub-card.dd-wow-hub .dd-wow-classic{grid-column:span 2}.dd-wow-hub .dd-hub-info{padding:9px 11px}.dd-wow-hub .dd-hub-hero-content{padding:18px 20px 8px}.dd-hub-hero.dd-wow-hub .dd-wow-collage{min-height:135px}.dd-hub-hero.dd-wow-hub .dd-wow-edition img{padding:4px}}
+
+/* Preserve the original wide Death Recap announcement banner. */
+.dd-editorial-reader .dd-reader-cover.dd-poe-news-cover{aspect-ratio:920/150;background:#15120f}
+.dd-guide-image.dd-poe-news-cover{background:radial-gradient(ellipse,#38221a,#100e0c)}
+.dd-guide-image.dd-poe-news-cover img,.dd-reader-cover.dd-poe-news-cover img{object-fit:contain}
