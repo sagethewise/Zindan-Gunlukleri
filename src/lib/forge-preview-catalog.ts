@@ -1,4 +1,4 @@
-import type {CatalogEntry,Kind,EquipmentReferenceDetails} from "./forge-catalog";
+import type {CatalogEntry,Kind,EquipmentReferenceDetails,SkillReferenceDetails} from "./forge-catalog";
 
 // Existing anonymous legacy tables only; all equipment fields remain unverified preview references.
 // Never pass raw JSON, images, or an inferred patch assignment.
@@ -23,6 +23,7 @@ export function referenceSelect(table:ReferenceTable){
  case "d4_uniques":return base+",type,slot_key,boss,drop_type,effect_en,effect_tr,secondary_stats_en,secondary_stats_tr,tertiary_stats_en,tertiary_stats_full_en,tertiary_stats_tr";
  case "d4_unique_variants":return base+",type_en,variant_index";
  case "d4_legendary_aspects":return base+",category";
+ case "d4_skills_tr":return base+",description_en,description_tr";
  default:return base;
  }
 }
@@ -36,6 +37,11 @@ export function equipmentDetails(table:ReferenceTable,row:Record<string,unknown>
  if(table.table==="d4_unique_variants")return {rarity:"unique_variant",itemType:name(row.type_en)||undefined,variantIndex:typeof row.variant_index==="number"&&Number.isInteger(row.variant_index)?row.variant_index:undefined,stats,effect};
  if(table.table==="d4_legendary_aspects")return {rarity:"aspect",category:name(row.category)||undefined,stats,effect};
 }
+export function skillDetails(table:ReferenceTable,row:Record<string,unknown>):SkillReferenceDetails|undefined{
+ if(table.table!=="d4_skills_tr")return undefined;
+ // The legacy table does not specify active/passive, rank, tree or prerequisites.
+ return {classification:"unclassified",descriptions:{en:detailText(row.description_en)||undefined,tr:detailText(row.description_tr)||undefined}};
+}
 export function referenceEntries(table:ReferenceTable,rows:unknown):CatalogEntry[]{
  if(!Array.isArray(rows))return [];
  const seen=new Set<string>();const result:CatalogEntry[]=[];
@@ -46,7 +52,7 @@ export function referenceEntries(table:ReferenceTable,rows:unknown):CatalogEntry
   const id="reference:"+table.table+":"+row.id;if(seen.has(id))continue;seen.add(id);
   const classKey=table.hasClass?name(row.class_key).toLowerCase():"";
   result.push({id,kind:table.kind,patch:"Unverified",channel:"historical",
-   classKey:classKey||undefined,reference:true,equipmentReference:equipmentDetails(table,row),aliases:[en,tr].filter(Boolean),
+   classKey:classKey||undefined,reference:true,equipmentReference:equipmentDetails(table,row),skillReference:skillDetails(table,row),aliases:[en,tr].filter(Boolean),
    source:{name:table.table,url:"",reviewedDate:""},
    texts:{en:{name:en||tr},tr:{name:tr||en},de:{name:en||tr}}});
  }
