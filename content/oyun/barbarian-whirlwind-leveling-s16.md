@@ -54,7 +54,7 @@ Bu bölüm, yetenek ağacında ilerlerken hangi yeteneklere öncelik vereceğini
 | 20–69 | Whirlwind, mevcut destek yetenekleri, Call of the Ancients | Ana hasarı geliştir; kaynak ve dayanıklılık eksiklerini kapat |
 | 70 | Endgame yetenek düzeni | [Whirlwind Endgame rehberine](/oyun/barbarian-whirlwind-endgame-s16) geç |
 
-### InfinityBuilds — ayrıntılı puan dağılımı
+### Ayrıntılı puan dağılımı
 
 **80/83 puan harcanmış · 3 puan boş.** Aşağıdaki liste, iki ekran görüntüsünde görünen **2–81** sıra numaralarını birebir takip eder. Bunlar karakter seviyesi değil, planlayıcının puan sırası etiketleridir. 1 numaralı satır görünmediğinden eklenmedi.
 
@@ -89,7 +89,6 @@ Bu dağılım InfinityBuilds'in ayrı Whirlwind varyantına aittir; yukarıdaki 
 | 80 | **Duration Bonus** | Wrath of the Berserker | 1 |
 | 81 | **Fury Generation** | Wrath of the Berserker | 1 |
 
-[InfinityBuilds Skill Tree / Leveling Path](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree) · Kaynak: kullanıcı tarafından iletilen ekran görüntüleri.
 
 ## Ekipman ve Aspect dizilimi
 

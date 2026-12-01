@@ -43,7 +43,7 @@ Diese Meilensteine zeigen, welche Fertigkeiten beim Leveln Priorität haben. Die
 | 20–69 | Whirlwind, vorhandene Unterstützung, Call of the Ancients | Hauptschaden steigern und Ressourcen sowie Verteidigung ausbauen |
 | 70 | Endgame-Fertigkeiten | Zum [Whirlwind-Endgame-Guide](/de/spiele/barbarian-whirlwind-endgame-s16) wechseln |
 
-### InfinityBuilds — detaillierte Fertigkeitspunkte
+### Detaillierte Fertigkeitspunkte
 
 **80/83 Punkte vergeben · 3 offen.** Die Tabelle folgt den in beiden Screenshots sichtbaren Nummern **2–81**. Das sind Reihenfolgenummern des Planers, keine Charakterstufen. Nummer 1 ist nicht sichtbar und wurde nicht ergänzt.
 
@@ -78,7 +78,6 @@ Dies ist eine eigenständige InfinityBuilds-Whirlwind-Variante mit Wrath of the 
 | 80 | **Duration Bonus** | Wrath of the Berserker | 1 |
 | 81 | **Fury Generation** | Wrath of the Berserker | 1 |
 
-[InfinityBuilds Skill Tree / Leveling Path](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree) · Quelle: bereitgestellte Screenshots.
 
 ## Ausrüstung und Aspekte
 

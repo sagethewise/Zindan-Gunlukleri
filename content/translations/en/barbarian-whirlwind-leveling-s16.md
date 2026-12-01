@@ -43,7 +43,7 @@ Use these milestones to prioritize skills as you progress. Allocation order and 
 | 20–69 | Whirlwind, existing support skills, Call of the Ancients | Develop main damage and address resource and defense gaps |
 | 70 | Endgame skill setup | Transition to the [Whirlwind Endgame guide](/en/games/barbarian-whirlwind-endgame-s16) |
 
-### InfinityBuilds — detailed skill point allocation
+### Detailed skill point allocation
 
 **80/83 points spent · 3 unspent.** The table follows labels **2–81** visible across the two screenshots. These are planner ordering labels, not character levels. Label 1 is not visible and has not been invented.
 
@@ -78,7 +78,6 @@ This is a separate InfinityBuilds Whirlwind variant. It uses Wrath of the Berser
 | 80 | **Duration Bonus** | Wrath of the Berserker | 1 |
 | 81 | **Fury Generation** | Wrath of the Berserker | 1 |
 
-[InfinityBuilds Skill Tree / Leveling Path](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree) · Source: user-provided screenshots.
 
 ## Equipment and aspects
 
