@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {referenceEntries,referenceTables,referenceSelect,previewEnabled} from "../src/lib/forge-preview-catalog.ts";
+import {filterCatalog,defaultFilter,parsePublicCatalog} from "../src/lib/forge-catalog.ts";
+test("unique details use explicit fields and preserve stored ranges",()=>{
+ const [e]=referenceEntries(referenceTables[0],[{id:1,name_en:"Sample helm",type:"Helm",secondary_stats_en:["+10–20 Life"],tertiary_stats_full_en:["+3 Skill"],tertiary_stats_en:["discard shorthand"],effect_en:"Sample effect",data:{secret:"never"}}]);
+ assert.equal(e.equipmentReference.itemType,"Helm");assert.equal(e.equipmentReference.slot,undefined);assert.equal(e.equipmentReference.boss,undefined);assert.deepEqual(e.equipmentReference.stats.en,["+10–20 Life","+3 Skill"]);assert.equal(e.equipmentReference.effect.en,"Sample effect");assert.ok(!JSON.stringify(e).includes("never"));assert.equal(e.patch,"Unverified");assert.equal(filterCatalog([e],"en",{...defaultFilter,query:"helm"}).length,1);
+});
+test("variants and aspects do not inherit uncertain details",()=>{const [v]=referenceEntries(referenceTables[1],[{id:1,name_en:"Variant",type_en:"Ring",variant_index:0,raw:{effect:"wrong"}}]);const [a]=referenceEntries(referenceTables[2],[{id:1,name_en:"Aspect",category:"Offensive",description_en:"not projected"}]);assert.equal(v.equipmentReference.variantIndex,0);assert.equal(v.equipmentReference.effect.en,undefined);assert.equal(a.equipmentReference.category,"Offensive");assert.equal(a.equipmentReference.slot,undefined);assert.equal(a.equipmentReference.effect.en,undefined)});
+test("explicit projections and preview isolation",()=>{assert.ok(!referenceSelect(referenceTables[0]).includes(",data"));assert.ok(!referenceSelect(referenceTables[1]).includes(",raw"));assert.equal(previewEnabled("production"),false);const [r]=referenceEntries(referenceTables[0],[{id:1,name_en:"Sample"}]);assert.throws(()=>parsePublicCatalog({version:1,entries:[r]}));});
