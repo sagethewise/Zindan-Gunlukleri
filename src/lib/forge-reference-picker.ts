@@ -26,3 +26,8 @@ export function referenceRuneSelection(entry:CatalogEntry,locale:Lang,position:"
  const name=entry.texts[locale]!.name.slice(0,120);
  return position==="first"?{first:name,firstReference:entry.id}:{second:name,secondReference:entry.id};
 }
+
+// Manual edits detach historical provenance without discarding user-entered affixes.
+export function manualGearEdit(field:"item"|"aspect",value:string):Partial<Gear>{
+ return field==="item"?{item:value,itemReference:undefined,archiveRef:undefined,archiveStats:undefined}:{aspect:value,aspectReference:undefined,archiveRef:undefined};
+}
