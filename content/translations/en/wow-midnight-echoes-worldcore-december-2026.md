@@ -15,3 +15,4 @@ Lore lovers and collectors have plenty to explore in Talebound and Lorewalking. 
 
 - [Blizzard – Echoes of the Worldcore update notes](https://news.blizzard.com/en-us/article/24317868/midnight-echoes-of-the-worldcore-content-update-notes)
 - [Blizzard – Content overview](https://news.blizzard.com/en-us/article/24310659/midnight-echoes-of-the-worldcore-overview)
+- [Cover artwork: Blizzard — World of Warcraft: Midnight](https://worldofwarcraft.blizzard.com/fr-fr/midnight)

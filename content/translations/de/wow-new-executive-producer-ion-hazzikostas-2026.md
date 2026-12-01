@@ -13,3 +13,4 @@ Wir verfolgen, welche Auswirkungen der Wechsel für Forever und das moderne WoW 
 ## Quellen
 
 - [Blizzard – A Note from Holly Longdale and Ion Hazzikostas](https://news.blizzard.com/en-gb/article/24315284/a-note-from-holly-longdale-and-ion-hazzikostas)
+- [Titelbild: Mamytwink — Azeroth world map (World of Warcraft: Midnight beta)](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth)

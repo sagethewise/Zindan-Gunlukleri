@@ -260,3 +260,11 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 
 /* Preserve the full official Forever logo in its article cover. */
 .dd-editorial-reader .dd-reader-cover.dd-forever-cover{aspect-ratio:16/9}
+
+/* Keep the Azeroth map and Midnight emblem legible without cropping. */
+.dd-editorial-reader .dd-reader-cover.dd-azeroth-cover{aspect-ratio:1515/1014}
+.dd-guide-image.dd-azeroth-cover{background:#a58a52}
+.dd-guide-image.dd-azeroth-cover img,.dd-reader-cover.dd-azeroth-cover img{object-fit:contain}
+.dd-editorial-reader .dd-reader-cover.dd-midnight-cover{aspect-ratio:16/9}
+.dd-guide-image.dd-midnight-cover,.dd-reader-cover.dd-midnight-cover{background:radial-gradient(ellipse at center,#201153 0%,#110c2e 65%,#090718 100%)}
+.dd-guide-image.dd-midnight-cover img,.dd-reader-cover.dd-midnight-cover img{object-fit:contain;padding:12px}

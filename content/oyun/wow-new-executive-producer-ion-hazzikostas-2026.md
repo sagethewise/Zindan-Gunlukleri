@@ -5,7 +5,7 @@ featured: true
 summary: "Holly Longdale Blizzard'da yeni bir görev üstleniyor; WoW'un yapım ekiplerinin devam edeceği açıklandı."
 tags: ["World of Warcraft","News","WoW"]
 slug: "wow-new-executive-producer-ion-hazzikostas-2026"
-coverImage: "/images/wow1.jpeg"
+coverImage: "/images/wow-world-map.webp"
 category: "World of Warcraft"
 ---
 
@@ -24,3 +24,4 @@ Dungeon Diaries olarak bu geçişin özellikle Forever ve Modern WoW'un geleceğ
 ## Kaynaklar
 
 - [Blizzard – A Note from Holly Longdale and Ion Hazzikostas](https://news.blizzard.com/en-gb/article/24315284/a-note-from-holly-longdale-and-ion-hazzikostas)
+- [Kapak görseli: Mamytwink — Azeroth world map (World of Warcraft: Midnight beta)](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth)
