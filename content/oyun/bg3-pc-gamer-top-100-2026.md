@@ -5,7 +5,7 @@ featured: true
 summary: "Çıkışından üç yıl sonra Larian’ın RPG’si PC Gamer’ın yıllık en iyi 100 PC oyunu listesinde birinci sırada."
 tags: ["BG3","News","RPG"]
 slug: "bg3-pc-gamer-top-100-2026"
-coverImage: "/images/bg3.jpg"
+coverImage: "https://store-images.s-microsoft.com/image/apps.4974.13550459053619040.81610713-4c64-470c-b543-bcffffaa6ea3.efb7c846-2f32-4a2d-b2d4-cd8109721332?h=1080&mode=scale&q=90&w=1920"
 category: "BG3"
 ---
 

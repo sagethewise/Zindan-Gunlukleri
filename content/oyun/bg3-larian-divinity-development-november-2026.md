@@ -5,7 +5,7 @@ featured: true
 summary: "Swen Vincke, yeni RPG'nin önceki Larian oyunlarının deneyimi üzerine kurulduğunu ancak geliştirme aşamasında olduğunu belirtti."
 tags: ["BG3","News","Divinity"]
 slug: "bg3-larian-divinity-development-november-2026"
-coverImage: "/images/bg3.jpg"
+coverImage: "https://media.nichegamer.com/wp-content/uploads/2025/12/divinity-12-11-25-2.jpg"
 category: "BG3"
 ---
 

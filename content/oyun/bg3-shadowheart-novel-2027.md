@@ -5,7 +5,7 @@ featured: true
 summary: "Tasha Suri'nin yeni Forgotten Realms romanı, Baldur’s Gate 3 öncesinde Shadowheart'ın geçmişine ışık tutuyor."
 tags: ["BG3","News","Lore"]
 slug: "bg3-shadowheart-novel-2027"
-coverImage: "/images/bg3.jpg"
+coverImage: "https://images2.penguinrandomhouse.com/cover/9798217298518"
 category: "BG3"
 ---
 

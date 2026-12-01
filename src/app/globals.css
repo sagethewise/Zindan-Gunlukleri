@@ -292,3 +292,5 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-guide-image.dd-poe-news-cover img,.dd-reader-cover.dd-poe-news-cover img{object-fit:contain}
 
 .dd-mtg-hub{background:#191411}.dd-mtg-art{position:relative;flex:1;min-height:0;background:#191411}.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:220px}.dd-reader-cover.dd-mtg-news-cover{aspect-ratio:16/9;background:#191411}.dd-reader-cover.dd-mtg-news-cover img{object-fit:contain}@media(max-width:767px){.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:135px}}
+
+.dd-shadowheart-cover{background:#17141c}.dd-shadowheart-cover img{object-fit:contain!important}.dd-reader-cover.dd-shadowheart-cover{aspect-ratio:16/9;max-height:480px}.dd-guide-image.dd-shadowheart-cover img{padding:5px}
