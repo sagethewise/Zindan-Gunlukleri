@@ -5,7 +5,7 @@ featured: true
 summary: "Bethesda beş Verified Creator içeriğiyle Skyrim'in 15. yılını kutluyor."
 tags: ["The Elder Scrolls","News","Skyrim"]
 slug: "skyrim-15-anniversary-creation-bundle-2026"
-coverImage: "/images/oblivion2.jpg"
+coverImage: "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--AW-W6VWc--/c_lfill%2Cw_640/f_auto%3Aimage%2Cq_auto/v1/cms/Skyrim-AnniversaryBundle_ExpandedGallery_3240x1823-01.jpg-accd570e16f1fa7e37a3d4fe6af47f4c"
 category: "The Elder Scrolls"
 ---
 

@@ -5,7 +5,7 @@ featured: true
 summary: "Aralık Survival Guide ve Crown Store Showcase yayımlandı; kış temalı koleksiyonlar duyuruldu."
 tags: ["The Elder Scrolls","News","ESO"]
 slug: "eso-december-2026-events-collectibles"
-coverImage: "/images/oblivion2.jpg"
+coverImage: "https://esosslfiles-a.akamaihd.net/ape/uploads/2026/11/b55ba3a732acd8bdc4128c361d688c71.jpg"
 category: "The Elder Scrolls"
 ---
 

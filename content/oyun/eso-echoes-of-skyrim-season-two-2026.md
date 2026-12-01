@@ -5,7 +5,7 @@ featured: true
 summary: "Greymoor ve Markarth temel oyuna katılıyor; solo zindanlar ve Tamriel Tome ödülleri öne çıkıyor."
 tags: ["The Elder Scrolls","News","Season Two"]
 slug: "eso-echoes-of-skyrim-season-two-2026"
-coverImage: "/images/oblivion2.jpg"
+coverImage: "https://esosslfiles-a.akamaihd.net/ape/uploads/2026/09/bfa293e6b05b93e49b8c47c25f278eb9.png"
 category: "The Elder Scrolls"
 ---
 

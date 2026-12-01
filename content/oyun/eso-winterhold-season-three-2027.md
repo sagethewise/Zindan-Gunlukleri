@@ -5,7 +5,7 @@ featured: true
 summary: "ESO'nun üçüncü sezonunda Winterhold bölgesinin keşfe açılması duyuruldu."
 tags: ["The Elder Scrolls","News","ESO"]
 slug: "eso-winterhold-season-three-2027"
-coverImage: "/images/oblivion2.jpg"
+coverImage: "https://us.v-cdn.net/5020507/uploads/editor/a1/m3csealbgr6t.jpg"
 category: "The Elder Scrolls"
 ---
 
