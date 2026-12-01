@@ -4,7 +4,7 @@ import Link from "next/link";
 import {usePathname} from "next/navigation";
 import {FaInstagram,FaYoutube} from "react-icons/fa";
 import {localeFromPath,localizedPath,messages,type Section} from "@/lib/i18n";
-const sections:Section[]=["about","games","forge","videos","contact"];
+const sections:Section[]=["about","games","videos","contact"];
 export default function Footer(){
   const locale=localeFromPath(usePathname()); const m=messages[locale];
   return <footer className="dd-footer">

@@ -5,7 +5,7 @@ import BrandMark from "./BrandMark";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { localeFromPath, localizedPath, switchLocale, messages, locales, type Section } from "@/lib/i18n";
-const sections: Section[] = ["home","games","forge","videos","about","contact"];
+const sections: Section[] = ["home","games","videos","about","contact"];
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
