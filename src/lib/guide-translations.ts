@@ -3,6 +3,7 @@ import previewNews from "../../content/editorial/preview-news.json";
 import publishedNews from "../../content/editorial/published-news.json";
 import type { Post } from "./types";
 const translations: Record<string, {en:[string,string];de:[string,string]}> = {
+"barbarian-whirlwind-endgame-s16": {en:["Diablo IV Season 16: Whirlwind Barbarian Endgame","S-tier endgame: Legendary, Unique, Mythic and Selig variants."],de:["Diablo IV Saison 16: Whirlwind-Barbar Endgame","S-Tier-Endgame: Legendary-, Unique-, Mythic- und Selig-Varianten."]},
 "barbarian-ancients-leap-endgame": {en:["Diablo IV Season 16: Ancients (The Bro'Barian) Endgame","Gear, aspects, rotation, Fury management and loot filters."],de:["Diablo IV Saison 16: Ancients (The Bro'Barian) Endgame","Ausrüstung, Aspekte, Rotation, Fury und Lootfilter."]},
 "barbarian-whirlwind-leveling-s16": {en:["Diablo IV Season 16: Whirlwind Barbarian Leveling","S-tier leveling from 1–70."],de:["Diablo IV Saison 16: Whirlwind-Barbar Leveling","S-Tier-Leveling von 1–70."]},
 "bg3patch8": {en:["Baldur’s Gate 3: Patch 8","A look at the eighth major update."],de:["Baldur’s Gate 3: Patch 8","Ein Blick auf das achte große Update."]},
