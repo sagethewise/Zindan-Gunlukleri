@@ -1,4 +1,5 @@
 import ForgeDatabase from "./ForgeDatabase";
+import ReconciliationCoverage from "./ReconciliationCoverage";
 import catalog from "../../../content/forge/public-catalog.json";
 import {parsePublicCatalog} from "@/lib/forge-catalog";
 import {previewEnabled,referenceTables,referenceEntries,referenceSelect} from "@/lib/forge-preview-catalog";
@@ -21,5 +22,5 @@ export default async function ForgeDatabasePage({locale}:{locale:Locale}){
   }catch{return null;}
  }));
  const references=batches.flatMap(rows=>rows??[]);
- return <ForgeDatabase locale={locale} entries={[...entries,...references]} previewUnavailable={!references.length||batches.some(rows=>rows===null)}/>;
+ return <><div className="dd-shell pb-0"><ReconciliationCoverage locale={locale}/></div><ForgeDatabase locale={locale} entries={[...entries,...references]} previewUnavailable={!references.length||batches.some(rows=>rows===null)}/></>;
 }
