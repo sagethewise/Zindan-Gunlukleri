@@ -5,7 +5,7 @@ featured: true
 summary: "S-tier Endgame: Selig eşikleri, 12 ekipman yuvası, rotasyon, Arsenal, Talisman ve Fury yönetimi."
 tags: ["Diablo IV", "Season 16", "Barbarian", "Endgame", "S Tier", "Whirlwind"]
 slug: "barbarian-whirlwind-endgame-s16"
-coverImage: "/images/diablo4.jpg"
+coverImage: "https://diablo.4fansites.de/bilder/diablo-4/guides/builds/diablo-4-season-13-whirlwind-barbarian-build/diablo-4-season-13-whirlwind-barbarian-build-guide.webp"
 category: "Diablo IV"
 ---
 

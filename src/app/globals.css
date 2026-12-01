@@ -324,3 +324,37 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 @media(max-width:767px){.dd-home .dd-hero{min-height:335px;padding:30px 24px}.dd-home .dd-section{margin-top:38px}.dd-home-jump{gap:6px}.dd-home-jump a{flex-wrap:wrap;gap:4px;padding:10px;font-size:12px}.dd-home-jump a svg{display:none}.dd-home-jump a span{width:100%}.dd-home .dd-guide-info{padding:12px}.dd-home .dd-guide-info h3{font-size:17px}.dd-home-videos{padding:16px}.dd-home .dd-section-head{align-items:flex-start}}
 @media(max-width:480px){.dd-home .dd-guide-grid,.dd-home .dd-video-grid{grid-template-columns:1fr}.dd-home .dd-section-head h2{font-size:26px}.dd-home .dd-section-head .dd-text-link{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.dd-home .dd-hero:before{animation:none}.dd-home .dd-guide-card,.dd-home-jump a,.dd-home .dd-text-link svg,.dd-home .dd-video-play,.dd-home .dd-guide-image img{transition:none!important}.dd-home .dd-guide-card:hover,.dd-home-jump a:hover,.dd-home .dd-guide-card:hover .dd-guide-image img{transform:none!important}}
+
+
+/* Homepage motion: visible by default, progressive scroll reveal, no layout shift. */
+@media(prefers-reduced-motion:no-preference){
+ .dd-home .dd-hero-content{animation:dd-hero-enter .8s cubic-bezier(.2,.8,.2,1) both}
+ .dd-home .dd-hero-mark{animation:dd-hero-mark-enter .9s cubic-bezier(.2,.8,.2,1) both}
+ .dd-home .dd-hero-art .orbit-one{animation:dd-orbit-one 22s linear infinite}
+ .dd-home .dd-hero-art .orbit-two{animation:dd-orbit-two 27s linear infinite}
+ .dd-home .dd-hero-art .orbit-three{animation:dd-orbit-three 32s linear infinite}
+ .dd-home-jump a{animation:dd-home-enter .55s cubic-bezier(.2,.8,.2,1) both}
+ .dd-home-jump a:nth-child(1){animation-delay:120ms}
+ .dd-home-jump a:nth-child(2){animation-delay:200ms}
+ .dd-home-jump a:nth-child(3){animation-delay:280ms}
+ .dd-home [data-reveal="pending"] .dd-section-head,.dd-home [data-reveal="pending"] .dd-guide-card{opacity:0;transform:translateY(22px)}
+ .dd-home [data-reveal="pending"] .dd-guide-card:focus-visible{opacity:1;transform:none}
+ .dd-home [data-reveal="visible"] .dd-section-head{animation:dd-home-enter .65s cubic-bezier(.2,.8,.2,1) both}
+ .dd-home [data-reveal="visible"] .dd-guide-card{animation:dd-home-enter .7s cubic-bezier(.2,.8,.2,1) backwards}
+ .dd-home [data-reveal="visible"] .dd-guide-card:nth-child(1){animation-delay:100ms}
+ .dd-home [data-reveal="visible"] .dd-guide-card:nth-child(2){animation-delay:180ms}
+ .dd-home [data-reveal="visible"] .dd-guide-card:nth-child(3){animation-delay:260ms}
+ .dd-home [data-reveal="visible"] .dd-guide-card:nth-child(4){animation-delay:340ms}
+ .dd-home .dd-section-head{position:relative}
+ .dd-home .dd-section-head:after{content:"";position:absolute;height:2px;width:54px;left:0;bottom:-1px;background:#b19a62;transform-origin:left}
+ .dd-home [data-reveal="pending"] .dd-section-head:after{transform:scaleX(0)}
+ .dd-home [data-reveal="visible"] .dd-section-head:after{animation:dd-accent-grow .8s .15s ease-out both}
+}
+@keyframes dd-home-enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes dd-hero-enter{from{opacity:0;transform:translateX(-22px)}to{opacity:1;transform:translateX(0)}}
+@keyframes dd-hero-mark-enter{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:scale(1)}}
+@keyframes dd-orbit-one{from{transform:rotate(-28deg)}to{transform:rotate(332deg)}}
+@keyframes dd-orbit-two{from{transform:rotate(32deg)}to{transform:rotate(-328deg)}}
+@keyframes dd-orbit-three{from{transform:rotate(55deg)}to{transform:rotate(415deg)}}
+@keyframes dd-accent-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.dd-home [data-reveal] .dd-section-head,.dd-home [data-reveal] .dd-guide-card,.dd-home .dd-hero-content,.dd-home .dd-hero-art .dd-orbit,.dd-home .dd-hero-mark,.dd-home-jump a{opacity:1!important;transform:none!important;animation:none!important}}

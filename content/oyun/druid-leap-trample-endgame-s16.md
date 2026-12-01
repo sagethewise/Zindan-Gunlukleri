@@ -5,7 +5,7 @@ featured: true
 summary: "S-tier Druid: Tower 150 hedefi, Trample döngüsü, ekipman, breakpoint ve yetenek dağılımı."
 tags: ["Diablo IV","Season 16","Druid","Endgame","S Tier","Trample"]
 slug: "druid-leap-trample-endgame-s16"
-coverImage: "/images/diablo4.jpg"
+coverImage: "https://wow.zamimg.com/uploads/blog/images/48681-too-much-complexity-means-players-arent-playing-state-of-druids-in-diablo-4.jpg"
 category: "Diablo IV"
 ---
 

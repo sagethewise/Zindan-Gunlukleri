@@ -6,6 +6,10 @@ const nextConfig: NextConfig = {
   images: {
     domains: ["img.youtube.com"],
     remotePatterns: [
+      {"protocol":"https","hostname":"cdn.mos.cms.futurecdn.net","pathname":"/v2/t%3A0%2Cl%3A320%2Ccw%3A1920%2Cch%3A1440%2Cq%3A80%2Cw%3A1920/zHAEppaqEmNpLUtnSExpdE.jpg"},
+      {"protocol":"https","hostname":"diablo.4fansites.de","pathname":"/bilder/diablo-4/guides/builds/diablo-4-season-13-whirlwind-barbarian-build/diablo-4-season-13-whirlwind-barbarian-build-guide.webp"},
+      {"protocol":"https","hostname":"static.inven.co.kr","pathname":"/column/2024/02/16/news/i8253980140.jpg"},
+      {"protocol":"https","hostname":"wow.zamimg.com","pathname":"/uploads/blog/images/48681-too-much-complexity-means-players-arent-playing-state-of-druids-in-diablo-4.jpg"},
       {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/gallery/st/STYGBO236XGJ1789168924426.jpg"},
       {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/page_media/LTGRRLFRUDS21788460872853.png"},
       {"protocol":"https","hostname":"images2.penguinrandomhouse.com","pathname":"/cover/9798217298518"},

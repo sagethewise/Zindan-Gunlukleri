@@ -7,6 +7,7 @@ import {getAllPostsByType} from "@/lib/posts";
 import {fetchYouTubeVideos,fetchLatestChannelVideos,fetchPublicChannelVideos,type VideoItem,type ChannelVideo} from "@/lib/youtube";
 import GuideCatalog,{GuideCards} from "./GuideCatalog";
 import BrandMark from "./BrandMark";
+import HomeMotion from "./HomeMotion";
 const youtube="https://www.youtube.com/@gg_asli";
 async function getVideos(){const apiVideos=await fetchLatestChannelVideos();const latest=apiVideos.length>=4?apiVideos:await fetchPublicChannelVideos();if(latest.length>=4)return Array.from(new Map(latest.map(v=>[v.id,v])).values()).slice(0,4);const fallback=(await Promise.all([fetchYouTubeVideos("DnD"),fetchYouTubeVideos("BG3"),fetchYouTubeVideos("Diablo")])).flat();return Array.from(new Map([...apiVideos,...latest,...fallback].map(v=>[v.id,v])).values()).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).slice(0,4);}
 function WowCollage(){
@@ -30,7 +31,7 @@ export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
  const posts=getAllPostsByType("oyun"),news=posts.filter(p=>p.metadata.tags?.includes("News")).slice(0,4),guides=posts.filter(p=>!p.metadata.tags?.includes("News")).slice(0,4);
  const videos=await getVideos();
- return <div className="dd-shell dd-home">
+ return <div className="dd-shell dd-home"><HomeMotion/>
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
   <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#latest-videos"><span>03</span>{copy.videos}<ArrowRight size={15}/></a></nav>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale}/></section>

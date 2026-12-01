@@ -5,7 +5,7 @@ featured: true
 summary: "S-tier Druid: Lightning Storm Claw, 1–70 leveling, Spirit Boons ve Leap Druid geçişi."
 tags: ["Diablo IV","Season 16","Druid","Leveling","S Tier","Lightning Storm"]
 slug: "druid-lightning-storm-claw-leveling-s16"
-coverImage: "/images/diablo4.jpg"
+coverImage: "https://static.inven.co.kr/column/2024/02/16/news/i8253980140.jpg"
 category: "Diablo IV"
 ---
 
