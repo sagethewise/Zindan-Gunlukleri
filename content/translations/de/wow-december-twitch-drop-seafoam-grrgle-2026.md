@@ -18,3 +18,4 @@ Weitere Exemplare lassen sich nach dem Erhalt bei teilnehmenden Stadthändlern e
 ## Quellen
 
 - [Blizzard – December Twitch Drop](https://news.blizzard.com/en-us/article/24316570/twitch-drop-get-the-cuddly-seafoam-grrgle-housing-decor-item-december-1)
+- [Titelbild: Blizzard — Cuddly Seafoam Grrgle](https://worldofwarcraft.blizzard.com/en-gb/news/24316570)

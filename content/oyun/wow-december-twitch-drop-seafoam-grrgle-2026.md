@@ -5,7 +5,7 @@ featured: true
 summary: "1–29 Aralık arasında dört saatlik uygun WoW yayınıyla ev dekorasyonu ödülü kazanılabiliyor."
 tags: ["World of Warcraft","News","Midnight"]
 slug: "wow-december-twitch-drop-seafoam-grrgle-2026"
-coverImage: "/images/wow1.jpeg"
+coverImage: "/images/wow-twitch-grrgle.webp"
 category: "World of Warcraft"
 ---
 
@@ -29,3 +29,4 @@ Dekorun ek kopyaları, ödülü aldıktan sonra ilgili şehir satıcılarından 
 ## Kaynaklar
 
 - [Blizzard – December Twitch Drop](https://news.blizzard.com/en-us/article/24316570/twitch-drop-get-the-cuddly-seafoam-grrgle-housing-decor-item-december-1)
+- [Kapak görseli: Blizzard — Cuddly Seafoam Grrgle](https://worldofwarcraft.blizzard.com/en-gb/news/24316570)

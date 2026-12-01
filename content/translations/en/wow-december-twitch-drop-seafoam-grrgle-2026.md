@@ -18,3 +18,4 @@ After claiming it, additional copies can be purchased from participating city ve
 ## Sources
 
 - [Blizzard – December Twitch Drop](https://news.blizzard.com/en-us/article/24316570/twitch-drop-get-the-cuddly-seafoam-grrgle-housing-decor-item-december-1)
+- [Cover artwork: Blizzard — Cuddly Seafoam Grrgle](https://worldofwarcraft.blizzard.com/en-gb/news/24316570)
