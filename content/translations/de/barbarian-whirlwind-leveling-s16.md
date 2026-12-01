@@ -43,7 +43,42 @@ Diese Meilensteine zeigen, welche Fertigkeiten beim Leveln Priorität haben. Die
 | 20–69 | Whirlwind, vorhandene Unterstützung, Call of the Ancients | Hauptschaden steigern und Ressourcen sowie Verteidigung ausbauen |
 | 70 | Endgame-Fertigkeiten | Zum [Whirlwind-Endgame-Guide](/de/spiele/barbarian-whirlwind-endgame-s16) wechseln |
 
-> Dies ist eine Meilensteinübersicht, keine verifizierte Reihenfolge einzelner Fertigkeitspunkte. Öffne den [Skill Tree und Leveling Path bei InfinityBuilds](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree). Der externe Plan kann eine andere Fertigkeits- oder Arsenal-Variante verwenden; vergleiche ihn mit deinem Build.
+### InfinityBuilds — detaillierte Fertigkeitspunkte
+
+**80/83 Punkte vergeben · 3 offen.** Die Tabelle folgt den in beiden Screenshots sichtbaren Nummern **2–81**. Das sind Reihenfolgenummern des Planers, keine Charakterstufen. Nummer 1 ist nicht sichtbar und wurde nicht ergänzt.
+
+Dies ist eine eigenständige InfinityBuilds-Whirlwind-Variante mit Wrath of the Berserker und Challenging Shout statt des oben beschriebenen Call-of-the-Ancients-Setups. Ausrüstung und Rotation nicht automatisch mischen.
+
+| Reihenfolge | Fertigkeit / Upgrade | Hauptfertigkeit | Punkte |
+|---:|---|---|---:|
+| 2–16 | **Whirlwind** | — | 15 |
+| 17 | **Tornado** | Whirlwind | 1 |
+| 18 | **Movement Speed** | Whirlwind | 1 |
+| 19 | **Channel Damage Bonus** | Whirlwind | 1 |
+| 20 | **Rallying Cry** | — | 1 |
+| 21 | **Booming** | Rallying Cry | 1 |
+| 22–35 | **Rallying Cry** | — | 14 |
+| 36 | **Fortify** | Rallying Cry | 1 |
+| 37 | **Potency** | Rallying Cry | 1 |
+| 38 | **Challenging Shout** | — | 1 |
+| 39 | **Bawl** | Challenging Shout | 1 |
+| 40 | **Duration Bonus** | Challenging Shout | 1 |
+| 41 | **Damage Bonus** | Challenging Shout | 1 |
+| 42–55 | **Challenging Shout** | — | 14 |
+| 56 | **War Cry** | — | 1 |
+| 57 | **Mighty Roar** | War Cry | 1 |
+| 58 | **Vulnerable** | War Cry | 1 |
+| 59 | **Ferocity** | War Cry | 1 |
+| 60 | **Leap** | — | 1 |
+| 61 | **Mosh** | Leap | 1 |
+| 62 | **Pull** | Leap | 1 |
+| 63 | **Arsenal Bonus** | Leap | 1 |
+| 64–78 | **Wrath of the Berserker** | — | 15 |
+| 79 | **Full Throttle** | Wrath of the Berserker | 1 |
+| 80 | **Duration Bonus** | Wrath of the Berserker | 1 |
+| 81 | **Fury Generation** | Wrath of the Berserker | 1 |
+
+[InfinityBuilds Skill Tree / Leveling Path](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree) · Quelle: bereitgestellte Screenshots.
 
 ## Ausrüstung und Aspekte
 

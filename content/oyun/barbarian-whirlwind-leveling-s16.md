@@ -54,7 +54,42 @@ Bu bölüm, yetenek ağacında ilerlerken hangi yeteneklere öncelik vereceğini
 | 20–69 | Whirlwind, mevcut destek yetenekleri, Call of the Ancients | Ana hasarı geliştir; kaynak ve dayanıklılık eksiklerini kapat |
 | 70 | Endgame yetenek düzeni | [Whirlwind Endgame rehberine](/oyun/barbarian-whirlwind-endgame-s16) geç |
 
-> Bu tablo bir aşama rehberidir; kesin puan bazlı sıra henüz doğrulanmadı. InfinityBuilds'in etkileşimli **Leveling Path** görünümü için [Skill Tree planını aç](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree). Bu dış plan farklı bir yetenek/Arsenal varyantı kullanabilir; kendi build'indeki seçimlerle karşılaştır.
+### InfinityBuilds — ayrıntılı puan dağılımı
+
+**80/83 puan harcanmış · 3 puan boş.** Aşağıdaki liste, iki ekran görüntüsünde görünen **2–81** sıra numaralarını birebir takip eder. Bunlar karakter seviyesi değil, planlayıcının puan sırası etiketleridir. 1 numaralı satır görünmediğinden eklenmedi.
+
+Bu dağılım InfinityBuilds'in ayrı Whirlwind varyantına aittir; yukarıdaki Cliptis oynanışında yer alan Call of the Ancients yerine Wrath of the Berserker ve Challenging Shout kullanır. Ekipman ve yetenek rotasyonunu iki varyant arasında otomatik olarak birleştirme.
+
+| Puan sırası | Yetenek / geliştirme | Ana yetenek | Eklenen puan |
+|---:|---|---|---:|
+| 2–16 | **Whirlwind** | — | 15 |
+| 17 | **Tornado** | Whirlwind | 1 |
+| 18 | **Movement Speed** | Whirlwind | 1 |
+| 19 | **Channel Damage Bonus** | Whirlwind | 1 |
+| 20 | **Rallying Cry** | — | 1 |
+| 21 | **Booming** | Rallying Cry | 1 |
+| 22–35 | **Rallying Cry** | — | 14 |
+| 36 | **Fortify** | Rallying Cry | 1 |
+| 37 | **Potency** | Rallying Cry | 1 |
+| 38 | **Challenging Shout** | — | 1 |
+| 39 | **Bawl** | Challenging Shout | 1 |
+| 40 | **Duration Bonus** | Challenging Shout | 1 |
+| 41 | **Damage Bonus** | Challenging Shout | 1 |
+| 42–55 | **Challenging Shout** | — | 14 |
+| 56 | **War Cry** | — | 1 |
+| 57 | **Mighty Roar** | War Cry | 1 |
+| 58 | **Vulnerable** | War Cry | 1 |
+| 59 | **Ferocity** | War Cry | 1 |
+| 60 | **Leap** | — | 1 |
+| 61 | **Mosh** | Leap | 1 |
+| 62 | **Pull** | Leap | 1 |
+| 63 | **Arsenal Bonus** | Leap | 1 |
+| 64–78 | **Wrath of the Berserker** | — | 15 |
+| 79 | **Full Throttle** | Wrath of the Berserker | 1 |
+| 80 | **Duration Bonus** | Wrath of the Berserker | 1 |
+| 81 | **Fury Generation** | Wrath of the Berserker | 1 |
+
+[InfinityBuilds Skill Tree / Leveling Path](https://infinitybuilds.gg/en/builds/bHDqKTXUth?tab=skilltree) · Kaynak: kullanıcı tarafından iletilen ekran görüntüleri.
 
 ## Ekipman ve Aspect dizilimi
 
