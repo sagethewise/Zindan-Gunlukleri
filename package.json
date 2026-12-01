@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test:forge": "node --experimental-strip-types --test tests/forge-equipment-compatibility.test.mjs tests/forge-equipment-reference.test.mjs tests/forge-navigation-regression.test.mjs tests/forge-planner.test.mjs tests/forge-preview-catalog.test.mjs tests/forge-reconciliation-snapshot.test.mjs tests/forge-reference-picker.test.mjs tests/forge-season.test.mjs tests/forge-skill-reference.test.mjs tests/forge-paragon-runes.test.mjs",
+    "prebuild": "node scripts/build-forge/preview-regression.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
