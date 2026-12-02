@@ -1,6 +1,7 @@
 ---
 title: "WoW Forever: 25 Kasım hotfix'lerinde sınıflar ve keşif dengesi"
 date: "2026-11-25"
+eventDate: "2026-11-25"
 featured: true
 summary: "Druid, Hunter ve Warlock değişiklikleri ile görevler, zindanlar ve mesleklerdeki düzeltmeler."
 tags: ["World of Warcraft","News","Forever"]

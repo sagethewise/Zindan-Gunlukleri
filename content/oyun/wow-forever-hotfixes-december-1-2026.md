@@ -1,6 +1,7 @@
 ---
 title: "WoW Forever’da 1 Aralık güncellemesi: Sağlık, açık dünya ve mesleklerde neler değişti?"
 date: "2026-12-02T06:50:02Z"
+eventDate: "2026-12-01"
 featured: true
 summary: "Stamina hesabı, tüketilebilirler, düşman hasarı ve tarif düzeltmeleri: 1 Aralık hotfix’inin keşif ve dungeon oyuncularına etkileri."
 tags: ["World of Warcraft", "News", "Forever"]

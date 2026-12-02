@@ -7,6 +7,9 @@
 export interface PostMetadata {
   title: string;
   date: string;
+  publishedAt?: string;
+  updatedAt?: string;
+  eventDate?: string;
   summary: string;
   category: string;
   tags?: string[];
@@ -21,6 +24,9 @@ export type Post = {
     summary: string;
     title: string;
     date: string;
+    publishedAt?: string;
+    updatedAt?: string;
+    eventDate?: string;
     tags?: string[];
     category?: string;
     coverImage?: string;

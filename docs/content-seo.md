@@ -1,0 +1,22 @@
+# Content dates and search metadata
+
+The shared article templates produce canonical/hreflang links, Open Graph and Twitter cards, NewsArticle or BlogPosting data, and breadcrumbs for TR, EN and DE. The visible author is Dungeon Diaries, the actual editorial organization. Do not invent a personal author, review, rating or credential.
+
+## Frontmatter dates
+
+- `date`: legacy publication date, retained for existing content.
+- `publishedAt`: optional explicit publication date; takes precedence over `date`. Keep `date` aligned when adding this field.
+- `updatedAt`: optional date of a substantive editorial update. Leave absent for SEO changes, deployments, theme changes and source checks that did not change the article.
+- `eventDate`: optional date of the patch or event being discussed. It never replaces the publication or modification date. Explain that date in the visible article.
+
+Use ISO dates (`2026-12-02`) or timestamps with an explicit offset (`2026-12-02T09:50:00+03:00`). Invalid dates, future publication dates and updates earlier than publication are omitted from structured data. Existing publication dates are not rewritten during deployment.
+
+Synchronize substantial updates across the available translations before setting the shared `updatedAt`. A missing translation retains its Turkish canonical, remains noindex and receives no Article structured data. Only existing translations appear in the article sitemap/hreflang set.
+
+## Sitemap and social previews
+
+Article `lastmod` uses a valid `updatedAt`, otherwise its publication date. Do not use build time or the current date for all URLs. Hub/static pages omit `lastmod` when no editorial date is known. Intentionally unpublished Build Forge routes remain excluded.
+
+Use a representative `coverImage` for each article; the shared `/social-image` PNG is a brand fallback. The social title, description and image reflect the language of the shared page. No AI-specific text file or special crawler-only article is required.
+
+Run `node --test tests/seo.test.cjs`, the TypeScript check and the production build. Validate published HTML for each language, the XML sitemap and a representative social image after deployment. Search Console and Bing ownership verification/submission are separate account operations; source changes do not establish or claim indexing.

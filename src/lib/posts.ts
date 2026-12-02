@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 import { Post } from './types';
+import { isoContentDate } from './seo';
 
 export function getAllPosts(): Post[] {
   const contentDirs = ['oyun'];
@@ -26,7 +27,10 @@ export function getAllPosts(): Post[] {
         content,
         metadata: {
           title: data.title,
-          date: data.date,
+          date: isoContentDate(data.publishedAt) ?? isoContentDate(data.date) ?? '',
+          publishedAt: isoContentDate(data.publishedAt),
+          updatedAt: isoContentDate(data.updatedAt),
+          eventDate: isoContentDate(data.eventDate),
           tags: data.tags || [],
           category: data.category || '',
           coverImage: data.coverImage || '',
@@ -63,7 +67,10 @@ export function getPostBySlug(slug: string): Post | null {
         content,
         metadata: {
           title: data.title,
-          date: data.date,
+          date: isoContentDate(data.publishedAt) ?? isoContentDate(data.date) ?? '',
+          publishedAt: isoContentDate(data.publishedAt),
+          updatedAt: isoContentDate(data.updatedAt),
+          eventDate: isoContentDate(data.eventDate),
           tags: data.tags || [],
           category: data.category || '',
           coverImage: data.coverImage || '',
@@ -100,7 +107,10 @@ export function getAllPostsByType(type: 'oyun' | 'gundem'): Post[] {
       content,
       metadata: {
         title: data.title,
-        date: data.date,
+        date: isoContentDate(data.publishedAt) ?? isoContentDate(data.date) ?? '',
+        publishedAt: isoContentDate(data.publishedAt),
+        updatedAt: isoContentDate(data.updatedAt),
+        eventDate: isoContentDate(data.eventDate),
         tags: data.tags || [],
         category: data.category || '',
         coverImage: data.coverImage || '',
