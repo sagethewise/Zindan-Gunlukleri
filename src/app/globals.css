@@ -538,3 +538,27 @@ body{background:radial-gradient(ellipse at 50% 0,#202a352e 0%,transparent 45rem)
 .dd-game-portal{background:transparent;box-shadow:none}
 .dd-game-portal .dd-warcraft-hero{box-shadow:inset 0 0 0 2px #ffffff09}
 .dd-game-portal .dd-warcraft-catalog .dd-section-head p:not(.dd-kicker){color:#c1ccd7}
+
+/* Portal polish — keep the compact editorial layout, give the hero more breathing room. */
+.dd-game-portal .dd-warcraft-hero{min-height:226px}
+.dd-game-portal .dd-warcraft-hero-center{padding:20px 20px 22px;gap:6px}
+.dd-game-portal .dd-warcraft-everpath{margin-top:6px;padding:7px 14px}
+.dd-game-portal .dd-warcraft-hero-scene{background-position:center,center 45%}
+.dd-game-portal .dd-content-switch a{min-height:48px;font-size:clamp(13px,1.2vw,15px);line-height:1.25;gap:6px;padding:8px 9px}
+.dd-game-portal .dd-content-switch a svg{width:16px;height:16px;flex-shrink:0}
+.dd-game-portal .dd-content-switch a span{font-size:10px;line-height:1.2;padding:2px 5px;flex-shrink:0}
+.dd-game-portal .dd-content-switch a:hover:not([aria-current="page"]){background:linear-gradient(145deg,color-mix(in srgb,var(--portal-accent) 28%,var(--portal-panel)),var(--portal-base))}
+.dd-game-portal .dd-content-switch a[aria-current="page"]{box-shadow:inset 0 0 0 1px var(--portal-line),inset 0 -4px 12px color-mix(in srgb,var(--portal-accent) 22%,transparent)}
+.dd-game-portal .dd-content-switch a[aria-current="page"]:after{width:6px;height:6px;left:calc(50% - 3px);bottom:-4px;box-shadow:0 1px 4px var(--portal-accent)}
+.dd-game-portal .dd-content-switch a:focus-visible{outline:2px solid var(--portal-light);outline-offset:2px}
+.dd-content-catalog .dd-filter{align-items:stretch}
+.dd-content-catalog .dd-filter select{appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b8c5d3' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px 16px;padding-right:35px;line-height:1.3;cursor:pointer}
+.dd-game-portal .dd-filter{gap:8px;align-items:stretch}
+.dd-game-portal .dd-filter select,.dd-game-portal .dd-search{box-sizing:border-box;height:38px;min-height:38px;line-height:1.3;font-size:13px}
+.dd-game-portal .dd-filter select{min-width:112px;padding:0 35px 0 11px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b8c5d3' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-position:right 10px center;background-repeat:no-repeat;background-size:16px 16px}
+.dd-game-portal .dd-search{padding:0 11px;gap:9px}
+.dd-game-portal .dd-search input{height:100%;line-height:1.3;padding:0}
+.dd-game-portal .dd-search svg{width:17px;height:17px;flex-shrink:0}
+.dd-game-portal .dd-filter select:focus-visible{outline:2px solid var(--portal-light);outline-offset:2px}
+@media(max-width:700px){.dd-game-portal .dd-warcraft-hero{min-height:190px}.dd-game-portal .dd-warcraft-hero-center{padding:15px 14px 17px;gap:5px}.dd-game-portal .dd-content-switch a{font-size:13px;min-height:44px;padding:7px 5px;gap:5px}.dd-game-portal .dd-content-switch a svg{width:15px;height:15px}.dd-game-portal .dd-filter select{flex:0 0 auto;max-width:48%}.dd-game-portal .dd-search{min-width:130px}}
+@media(forced-colors:active){.dd-content-catalog .dd-filter select,.dd-game-portal .dd-filter select{appearance:auto;-webkit-appearance:auto;background-image:none;padding-right:10px}.dd-game-portal .dd-content-switch a[aria-current="page"]{border:2px solid Highlight}}
