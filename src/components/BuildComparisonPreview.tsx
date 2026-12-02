@@ -298,6 +298,28 @@ const guides:Record<string,Guide>={
               "Practiced Technique",
               "Practiced Technique"
             ]
+          },
+          {
+            "label": [
+              "Farklı silah Aspect’i",
+              "Different weapon aspect",
+              "Alternativer Waffenaspekt"
+            ],
+            "values": [
+              "Aspect of Limitless Rage",
+              "Accelerating Aspect"
+            ]
+          },
+          {
+            "label": [
+              "Unique hedefleri (70+)",
+              "Unique targets (70+)",
+              "Unique-Ziele (70+)"
+            ],
+            "values": [
+              "Gohr's Devastating Grips / Tibault's Will",
+              "Gohr's Devastating Grips / Tuskhelm"
+            ]
           }
         ]
       },
@@ -358,7 +380,7 @@ const guides:Record<string,Guide>={
             ],
             "values": [
               "—",
-              "—"
+              "Poc + Qua"
             ]
           },
           {
@@ -369,7 +391,18 @@ const guides:Record<string,Guide>={
             ],
             "values": [
               "—",
-              "—"
+              "Cir + Gar"
+            ]
+          },
+          {
+            "label": [
+              "Amaç",
+              "Purpose",
+              "Zweck"
+            ],
+            "values": [
+              "—",
+              "Movement Speed / Critical Strike Chance"
             ]
           }
         ]
@@ -415,12 +448,43 @@ const guides:Record<string,Guide>={
             ]
           }
         ]
+      },
+      {
+        "title": [
+          "Paragon",
+          "Paragon",
+          "Paragon"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Board hedefleri",
+              "Board targets",
+              "Tafelziele"
+            ],
+            "values": [
+              "—",
+              "Weapons Master / Force of Nature / Warbringer / Flawless Technique"
+            ]
+          },
+          {
+            "label": [
+              "Glyph",
+              "Glyph",
+              "Glyphe"
+            ],
+            "values": [
+              "—",
+              "Challenger / Brawl"
+            ]
+          }
+        ]
       }
     ],
     "note": [
-      "15. seviye Tornado açılımı, 25. seviye tam kurulum hedefidir. D4Guides Mercenary için açıklama metni esas alındı. Rune seçimleri doğrulanmadı; zorunlu başlangıç Unique yok.",
-      "Level 15 unlocks Tornado; level 25 is the full setup. D4Guides mercenaries follow the guide text. Rune choices unverified; no mandatory starting Unique.",
-      "Stufe 15 schaltet Tornado frei; Stufe 25 kompletter Build. Söldner nach Guide-Text. Runen nicht verifiziert; kein Pflicht-Unique."
+      "15. seviye Tornado açılımı, 25. seviye tam kurulum hedefidir. D4Guides Mercenary için açıklama metni esas alındı. Rune önerileri D4Guides varyantına aittir; başlangıçta zorunlu Unique yok.",
+      "Level 15 unlocks Tornado; level 25 is the full setup. D4Guides mercenaries follow the written guide. Its rune pairs are variant-specific; no mandatory starting Unique.",
+      "Stufe 15 schaltet Tornado frei; Stufe 25 kompletter Build. Söldner nach Guide-Text. Runen gehören zur D4Guides-Variante; kein Pflicht-Unique."
     ]
   },
   "barbarian-whirlwind-endgame-s16": {
@@ -589,7 +653,7 @@ const guides:Record<string,Guide>={
             ],
             "values": [
               "—",
-              "—"
+              "Poc + Gar (Midgame)"
             ]
           },
           {
@@ -600,7 +664,18 @@ const guides:Record<string,Guide>={
             ],
             "values": [
               "—",
-              "—"
+              "Cir + Mot"
+            ]
+          },
+          {
+            "label": [
+              "İleri aşama",
+              "Later stage",
+              "Spätere Phase"
+            ],
+            "values": [
+              "—",
+              "Igni + Gar (Endgame)"
             ]
           }
         ]
@@ -646,12 +721,43 @@ const guides:Record<string,Guide>={
             ]
           }
         ]
+      },
+      {
+        "title": [
+          "Paragon",
+          "Paragon",
+          "Paragon"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Board hedefleri",
+              "Board targets",
+              "Tafelziele"
+            ],
+            "values": [
+              "—",
+              "Warbringer / Weapons Master / Carnage / Decimator"
+            ]
+          },
+          {
+            "label": [
+              "Glyph",
+              "Glyph",
+              "Glyphe"
+            ],
+            "values": [
+              "Marshal",
+              "Challenger / Wrath / Marshal / Twister / Exploit"
+            ]
+          }
+        ]
       }
     ],
     "note": [
-      "Selig'e özel Maximum Life kaldırma kuralını standart varyanta uygulama. D4Guides build sayfasında A Tier, sınıf özetinde S Tier gösteriyor; ortak tier ilan edilmedi. Rune çiftleri doğrulanmadı.",
-      "Never apply Selig life removal to the standard variant. D4Guides shows A Tier on its build page and S Tier on its class overview; no shared tier assigned. Rune pairs unverified.",
-      "Selig-Lebensregeln nicht auf Standard anwenden. D4Guides zeigt A-Tier im Build, S-Tier in der Klassenübersicht. Runen nicht verifiziert."
+      "Selig'e özel Maximum Life kaldırma kuralını standart varyanta uygulama. D4Guides build sayfasında A Tier, sınıf özetinde S Tier gösteriyor; ortak tier ilan edilmedi. Rune çiftleri Selig için doğrulanmadı.",
+      "Never apply Selig life removal to the standard variant. D4Guides shows A Tier on its build page and S Tier on its class overview; no shared tier assigned. Rune pairs not verified for Selig.",
+      "Selig-Lebensregeln nicht auf Standard anwenden. D4Guides zeigt A-Tier im Build, S-Tier in der Klassenübersicht. Runen für Selig nicht verifiziert."
     ]
   },
   "druid-lightning-storm-claw-leveling-s16": {
@@ -1053,6 +1159,17 @@ const guides:Record<string,Guide>={
               "—",
               "Cir + Zec"
             ]
+          },
+          {
+            "label": [
+              "Amaç",
+              "Purpose",
+              "Zweck"
+            ],
+            "values": [
+              "—",
+              "Barrier / Grizzly Rage cooldown"
+            ]
           }
         ]
       },
@@ -1094,6 +1211,37 @@ const guides:Record<string,Guide>={
             "values": [
               "Temu → Standard → Endgame / Push",
               "Midgame → Endgame"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Paragon",
+          "Paragon",
+          "Paragon"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Board hedefleri",
+              "Board targets",
+              "Tafelziele"
+            ],
+            "values": [
+              "Inner Beast / Howling Thunder",
+              "Inner Beast / Howling Thunder / Ancestral Guidance / Devastation"
+            ]
+          },
+          {
+            "label": [
+              "Glyph",
+              "Glyph",
+              "Glyphe"
+            ],
+            "values": [
+              "—",
+              "Fang and Claw / Headhunter / Werewolf / Spirit / Tectonic"
             ]
           }
         ]
