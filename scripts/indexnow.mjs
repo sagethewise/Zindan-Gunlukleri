@@ -46,7 +46,7 @@ for(const [url,exists] of candidates) {
   if(exists && response.ok && live.has(url)) urls.push(url);
   else if(!exists && !live.has(url) && ([404,410].includes(response.status) || (response.ok && /<meta\\b[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(await response.text())))) urls.push(url);
   else throw new Error("Production does not match expected publication state: "+url+" ("+response.status+")");
-  await response.body?.cancel();
+  if (!response.bodyUsed) await response.body?.cancel();
 }
 for(let i=0;i<urls.length;i+=10000){
   const response=await fetch("https://api.indexnow.org/indexnow",{method:"POST",headers:{"Content-Type":"application/json; charset=utf-8"},body:JSON.stringify({host,key,keyLocation,urlList:urls.slice(i,i+10000)}),signal:AbortSignal.timeout(30000)});
