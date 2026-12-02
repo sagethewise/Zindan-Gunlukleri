@@ -48,23 +48,52 @@ Stingerborn combines poison-themed melee combat with mobility and Vigor manageme
 
 D4Guides uses Thrash and Touch of Death in its alternative. This is a priority plan, not a verified point-by-point tree.
 
-## Equipment and aspects
+## Equipment and aspect layout
 
-| Slot | Baseline |
-|---|---|
-| Helm | Aspect of Debilitating Toxins |
-| Chest | Aspect of Might |
-| Gloves | Conceited Aspect |
-| Pants | Undying Aspect |
-| Boots | Aspect of Haste |
-| Amulet | Aspect of Supremacy |
-| Ring 1 | Sapping Aspect |
-| Ring 2 | Neurotoxic Aspect |
-| Weapon | Insatiable Aspect |
+### Baseline – Mobalytics (levels 1–14 starter setup)
 
-Alternatives include Accelerating Aspect, Aspect of Disobedience and Aspect of Binding Morass. Halls of the Damned is a potential Codex target for Disobedience; verify before release.
+These nine slots follow the accessible level 1–14 setup in Imortilize's Season 16 guide dated November 24. Upgrade weapons and aspects as you level; do not assume this exact layout is optimal for levels 15–29 or 30–70.
 
-Prioritize weapon damage, attack and movement speed, Dexterity, maximum life, Vigor support and defensive gaps. Full slot-specific tempering remains unverified.
+| Equipment slot | Aspect | Purpose |
+|---|---|---|
+| **Helm** | Aspect of Debilitating Toxins | Improves defense against poisoned targets. |
+| **Chest** | Aspect of Might | Reduces incoming damage after Withering Fist. |
+| **Gloves** | Conceited Aspect | Increases damage with an active Barrier; conditional on Barrier uptime. |
+| **Pants** | Undying Aspect | Healing on skill use supports sustained combat. |
+| **Boots** | Aspect of Haste | Movement builds speed, shortening travel between packs. |
+| **Amulet** | Aspect of Supremacy | Ultimate-related damage stacks; depends on the Ultimate cycle. |
+| **Ring 1** | Sapping Aspect | Supports Vigor recovery around enemies affected by DoT. |
+| **Ring 2** | Neurotoxic Aspect | Boosts non-physical damage against Hindered or Weakened targets. |
+| **Weapon** | Insatiable Aspect | Boosts Centipede damage, especially against controlled targets. |
+
+### Alternative – D4Guides (Centipede / Jaguar)
+
+Chrix's Season 16 Thrash/Centipede setup is a separate configuration. Do not mix the two layouts without checking the interactions.
+
+| Equipment slot | Aspect | Purpose |
+|---|---|---|
+| **Helm** | Aspect of Disobedience | Stacking mitigation from DoT. |
+| **Chest** | Juggernaut's Aspect | Extra Armor at the expense of Evade cooldown. |
+| **Gloves** | Aspect of the Moonrise | Attack speed through Thrash use. |
+| **Pants** | Aspect of Heavenly Strength | Defense with a two-handed weapon. |
+| **Boots** | Undying Aspect | Healing when casting skills. |
+| **Amulet** | Aspect of Binding Morass | Slows nearby enemies and supports control synergy. |
+| **Ring 1** | Accelerating Aspect | Attack speed from Core critical strikes. |
+| **Ring 2** | Ferocious Aspect | Supports a higher Ferocity cap. |
+| **Weapon** | Insatiable Aspect | Improves Centipede damage against controlled targets. |
+
+### Aspect farming and gear upgrades
+
+- **Insatiable Aspect:** Unlock via salvaging a suitable Legendary. Maintain Centipede and control synergy.
+- **Aspect of Disobedience:** Halls of the Damned, Kehjistan (D4Guides).
+- **Aspect of Might:** Dark Ravine, Dry Steppes (D4Guides).
+- **Other aspects:** Check eligible slots and acquisition in the Codex. Do not keep a significantly weaker weapon solely for its aspect.
+
+### Affix priorities
+
+Weapon DPS first, then Maximum Life, Dexterity, Armor/Resistances, Vigor uptime, movement and attack speed. Evaluate poison, Vulnerable and skill ranks for the chosen variant. Exact slot-specific affixes and tempering remain unverified.
+
+Sources: [Mobalytics – Season 16](https://mobalytics.gg/diablo-4/builds/spiritborn-stinger-leveling-build-guide) · [D4Guides – Stinger](https://d4guides.gg/en/build/spiritborn-stinger-leveling) · [Insatiable Aspect](https://d4guides.gg/en/database/aspects/insatiable-aspect) · [Aspect of Supremacy](https://d4guides.gg/en/database/aspects/aspect-of-supremacy) · [Neurotoxic Aspect](https://d4guides.gg/en/database/aspects/neurotoxic-aspect)
 
 ## Optional Unique items
 
