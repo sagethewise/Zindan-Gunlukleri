@@ -5,7 +5,7 @@ featured: true
 summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
 tags: ["Diablo IV", "Season 16", "Warlock", "Leveling", "Blazing Scream"]
 slug: "warlock-blazing-scream-leveling-s16"
-coverImage: "/images/diablo4.jpg"
+coverImage: "/images/builds/warlock-blazing-scream-leveling-s16.webp"
 category: "Diablo IV"
 ---
 
