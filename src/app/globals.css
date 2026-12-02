@@ -185,7 +185,7 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-hub-hero h1{font:400 clamp(36px,6vw,74px)/1 Georgia,serif;margin:10px 0}
 .dd-hub-hero p:not(.dd-kicker){margin-bottom:20px;color:#eee}
 .dd-reader-head{max-width:920px;margin:0 auto 30px}
-.dd-reader-cover{position:relative;aspect-ratio:2.15;overflow:hidden;margin-top:25px;border-radius:14px}
+.dd-reader-cover{position:relative;height:363px;overflow:hidden;margin-top:25px;border-radius:14px}
 .dd-reader-layout{display:grid;grid-template-columns:220px minmax(0,780px);gap:35px;justify-content:center;align-items:start}
 .dd-reader-nav{position:sticky;top:95px;padding:14px 0;max-height:75vh;overflow:auto}
 .dd-reader-nav nav{display:flex;flex-direction:column;gap:8px;font-size:12px;line-height:1.5;margin-top:15px;color:var(--dd-muted)}
@@ -223,7 +223,7 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 /* Desktop editorial guide experience — scoped to Games and markdown readers */
 .dd-editorial-reader .dd-reader-head{max-width:1180px;margin-bottom:32px;padding:26px 0;border-bottom:1px solid var(--dd-border)}
 .dd-editorial-reader .dd-reader-head h1{max-width:1000px;font-size:clamp(32px,4vw,56px)}
-.dd-editorial-reader .dd-reader-cover{aspect-ratio:3.25;border-radius:16px}
+.dd-editorial-reader .dd-reader-cover{border-radius:16px}
 .dd-reader-tags,.dd-guide-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
 .dd-guide-tool-link{margin-top:28px;padding-top:18px;border-top:1px solid var(--dd-border);font-size:15px;line-height:1.7;color:var(--dd-muted)}
 .dd-guide-tool-link a{color:var(--dd-green);font-weight:600;text-decoration:underline;text-underline-offset:3px}
@@ -256,7 +256,7 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-games-index .dd-page-head p{color:#dfd9c6}.dd-games-index .dd-page-head .dd-kicker{color:#d6b780}
 .dd-games-index .dd-filter{padding:15px;background:#fffdfa;border:1px solid var(--dd-border);border-radius:12px}
 @media(min-width:1024px){.dd-games-index .dd-hub-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.dd-games-index .dd-hub-card{grid-column:span 2;height:230px}.dd-games-index .dd-hub-card:first-child{grid-column:span 4;height:260px}.dd-games-index .dd-hub-card:nth-child(2){height:260px}.dd-games-index .dd-hub-info h3{font-size:25px}.dd-games-index .dd-hub-info p{font-size:14px}.dd-games-index .dd-guide-info,.dd-games-hub .dd-guide-info{padding:22px}}
-@media(max-width:767px){.dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(0,1fr);gap:14px}.dd-editorial-reader .dd-reader-nav{max-height:230px;padding:14px}.dd-editorial-reader .dd-reader-cover{aspect-ratio:1.8}.dd-editorial-reader .markdown-body table{display:block;overflow-x:auto}.dd-editorial-reader .dd-reader-body{padding:20px}.dd-editorial-reader .markdown-body{font-size:16px}.dd-games-index .dd-page-head{padding:28px 22px}}
+@media(max-width:767px){.dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(0,1fr);gap:14px}.dd-editorial-reader .dd-reader-nav{max-height:230px;padding:14px}.dd-editorial-reader .markdown-body table{display:block;overflow-x:auto}.dd-editorial-reader .dd-reader-body{padding:20px}.dd-editorial-reader .markdown-body{font-size:16px}.dd-games-index .dd-page-head{padding:28px 22px}}
 
 /* Headings are navigation anchors, not inline hyperlinks. */
 .dd-editorial-reader .markdown-body :is(h1,h2,h3,h4,h5,h6) .anchor-link{color:inherit;text-decoration:none}
@@ -270,13 +270,11 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-editorial-reader .markdown-body pre.dd-compact-code .dd-code-label{flex:1;min-width:100px;font:600 13px Arial,sans-serif}
 
 /* Preserve the full official Forever logo in its article cover. */
-.dd-editorial-reader .dd-reader-cover.dd-forever-cover{aspect-ratio:16/9}
-
+.dd-reader-cover.dd-forever-cover{background:#07576e}
+.dd-reader-cover.dd-forever-cover img{object-fit:contain}
 /* Keep the Azeroth map and Midnight emblem legible without cropping. */
-.dd-editorial-reader .dd-reader-cover.dd-azeroth-cover{aspect-ratio:1515/1014}
 .dd-guide-image.dd-azeroth-cover{background:#a58a52}
 .dd-guide-image.dd-azeroth-cover img,.dd-reader-cover.dd-azeroth-cover img{object-fit:contain}
-.dd-editorial-reader .dd-reader-cover.dd-midnight-cover{aspect-ratio:16/9}
 .dd-guide-image.dd-midnight-cover,.dd-reader-cover.dd-midnight-cover{background:radial-gradient(ellipse at center,#201153 0%,#110c2e 65%,#090718 100%)}
 .dd-guide-image.dd-midnight-cover img,.dd-reader-cover.dd-midnight-cover img{object-fit:contain;padding:12px}
 
@@ -294,17 +292,16 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-wow-edition img{object-fit:contain;padding:3px}
 .dd-hub-hero.dd-wow-hub .dd-wow-collage{min-height:220px}
 .dd-hub-hero.dd-wow-hub .dd-wow-edition img{padding:12px}
-.dd-editorial-reader .dd-reader-cover.dd-twitch-cover{aspect-ratio:16/9}
 @media(max-width:767px){.dd-hub-card.dd-wow-hub .dd-wow-collage{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}.dd-hub-card.dd-wow-hub .dd-wow-classic{grid-column:span 2}.dd-wow-hub .dd-hub-info{padding:9px 11px}.dd-wow-hub .dd-hub-hero-content{padding:18px 20px 8px}.dd-hub-hero.dd-wow-hub .dd-wow-collage{min-height:135px}.dd-hub-hero.dd-wow-hub .dd-wow-edition img{padding:4px}}
 
 /* Preserve the original wide Death Recap announcement banner. */
-.dd-editorial-reader .dd-reader-cover.dd-poe-news-cover{aspect-ratio:920/150;background:#15120f}
+.dd-editorial-reader .dd-reader-cover.dd-poe-news-cover{background:#15120f}
 .dd-guide-image.dd-poe-news-cover{background:radial-gradient(ellipse,#38221a,#100e0c)}
 .dd-guide-image.dd-poe-news-cover img,.dd-reader-cover.dd-poe-news-cover img{object-fit:contain}
 
-.dd-mtg-hub{background:#191411}.dd-mtg-art{position:relative;flex:1;min-height:0;background:#191411}.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:220px}.dd-reader-cover.dd-mtg-news-cover{aspect-ratio:16/9;background:#191411}.dd-reader-cover.dd-mtg-news-cover img{object-fit:contain}@media(max-width:767px){.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:135px}}
+.dd-mtg-hub{background:#191411}.dd-mtg-art{position:relative;flex:1;min-height:0;background:#191411}.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:220px}.dd-reader-cover.dd-mtg-news-cover{background:#191411}.dd-reader-cover.dd-mtg-news-cover img{object-fit:contain}@media(max-width:767px){.dd-hub-hero.dd-mtg-hub .dd-mtg-art{min-height:135px}}
 
-.dd-shadowheart-cover{background:#17141c}.dd-shadowheart-cover img{object-fit:contain!important}.dd-reader-cover.dd-shadowheart-cover{aspect-ratio:16/9;max-height:480px}.dd-guide-image.dd-shadowheart-cover img{padding:5px}
+.dd-shadowheart-cover{background:#17141c}.dd-shadowheart-cover img{object-fit:contain!important}.dd-guide-image.dd-shadowheart-cover img{padding:5px}
 
 
 /* Homepage editorial feed — scoped to keep the game hubs unchanged. */
