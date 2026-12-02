@@ -1252,6 +1252,922 @@ const guides:Record<string,Guide>={
       "Insatiable Fury is required by both. Raheir cannot fill both roles. D4Guides uses written guide; Tower targets not guaranteed.",
       "Insatiable Fury ist gemeinsam erforderlich. Raheir kann nicht beide Rollen belegen. D4Guides nach Guide-Text; Tower-Ziele nicht garantiert."
     ]
+  },
+  "warlock-blazing-scream-leveling-s16": {
+    "mode": "leveling",
+    "sources": [
+      {
+        "name": "Mobalytics",
+        "author": "AceOfSpades",
+        "url": "https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream-leveling",
+        "focus": [
+          "Ana yaklaşım",
+          "Baseline approach",
+          "Hauptvariante"
+        ]
+      },
+      {
+        "name": "D4Guides",
+        "author": "Chrix",
+        "url": "https://d4guides.gg/en/build/warlock-blazing-scream-leveling",
+        "focus": [
+          "Alternatif yaklaşım",
+          "Alternative approach",
+          "Alternative"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": [
+          "Skill & Class",
+          "Skill & Class",
+          "Skills & Klasse"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Ana yetenek",
+              "Core skill",
+              "Hauptfertigkeit"
+            ],
+            "values": [
+              "Blazing Scream",
+              "Blazing Scream"
+            ]
+          },
+          {
+            "label": [
+              "Sınıf mekaniği",
+              "Class mechanic",
+              "Klassenmechanik"
+            ],
+            "values": [
+              "Orbital Scream + Abodian",
+              "Orbital Scream + Impact Velocity"
+            ]
+          },
+          {
+            "label": [
+              "Basic / destek",
+              "Basic / support",
+              "Basis / Unterstützung"
+            ],
+            "values": [
+              "Dread Claws",
+              "Command Fallen"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Ekipman & Unique",
+          "Gear & Uniques",
+          "Ausrüstung & Uniques"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Silah Aspect’i",
+              "Weapon aspect",
+              "Waffenaspekt"
+            ],
+            "values": [
+              "—",
+              "Demonic Aspect"
+            ]
+          },
+          {
+            "label": [
+              "İsteğe bağlı hedefler",
+              "Optional targets",
+              "Optionale Ziele"
+            ],
+            "values": [
+              "Elegy / Infernal Homunculus / Moloch's Beating Flame / The Eightfold Idol / Hellhound's Sabatons",
+              "—"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Mercenary",
+          "Mercenaries",
+          "Söldner"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Primary",
+              "Primary",
+              "Hauptsöldner"
+            ],
+            "values": [
+              "—",
+              "Subo – Wire Trap / Trip Mines"
+            ]
+          },
+          {
+            "label": [
+              "Reinforcement",
+              "Reinforcement",
+              "Verstärkung"
+            ],
+            "values": [
+              "—",
+              "Raheir – Bastion"
+            ]
+          },
+          {
+            "label": [
+              "Tetiklenme",
+              "Trigger",
+              "Auslöser"
+            ],
+            "values": [
+              "—",
+              "Injured"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Rune",
+          "Runes",
+          "Runen"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Seçenek 1",
+              "Option 1",
+              "Option 1"
+            ],
+            "values": [
+              "—",
+              "Cir + Kel"
+            ]
+          },
+          {
+            "label": [
+              "Seçenek 2",
+              "Option 2",
+              "Option 2"
+            ],
+            "values": [
+              "—",
+              "Poc + Qua"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Gelişim & Rotasyon",
+          "Progression & Rotation",
+          "Fortschritt & Rotation"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Geçiş aşaması",
+              "Transition",
+              "Übergang"
+            ],
+            "values": [
+              "Orbital Scream + Summon Abodian",
+              "Orbital Scream + Impact Velocity"
+            ]
+          },
+          {
+            "label": [
+              "Son aşama",
+              "Final stage",
+              "Letzte Phase"
+            ],
+            "values": [
+              "Blazing Scream / support",
+              "Nether Step / Dark Prison / Command Fallen"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Paragon",
+          "Paragon",
+          "Paragon"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Board / Glyph hedefleri",
+              "Board / glyph targets",
+              "Tafel-/Glyphenziele"
+            ],
+            "values": [
+              "—",
+              "Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter"
+            ]
+          }
+        ]
+      }
+    ],
+    "note": [
+      "Ana build'de zorunlu Aspect yok. D4Guides ekipman tablosu alternatif optimizasyondur. Unique hedefleri önceki endgame incelemesinden; güncel düşüş/uyumluluk doğrulanmalı.",
+      "No required aspect in the baseline. D4Guides gear is an alternative optimization. Unique targets from earlier endgame research; drops and compatibility need verification.",
+      "Kein Pflichtaspekt im Hauptbuild. D4Guides-Ausrüstung ist eine Alternative. Unique-Ziele aus früherer Endgame-Recherche; Drops und Synergien prüfen."
+    ]
+  },
+  "rogue-dance-of-knives-leveling-s16": {
+    "mode": "leveling",
+    "sources": [
+      {
+        "name": "Mobalytics",
+        "author": "M1PY",
+        "url": "https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling",
+        "focus": [
+          "Ana yaklaşım",
+          "Baseline approach",
+          "Hauptvariante"
+        ]
+      },
+      {
+        "name": "D4Guides",
+        "author": "Chrix",
+        "url": "https://d4guides.gg/en/build/rogue-dance-of-knives-leveling",
+        "focus": [
+          "Alternatif yaklaşım",
+          "Alternative approach",
+          "Alternative"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": [
+          "Skill & Class",
+          "Skill & Class",
+          "Skills & Klasse"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Ana yetenek",
+              "Core skill",
+              "Hauptfertigkeit"
+            ],
+            "values": [
+              "Dance of Knives",
+              "Dance of Knives"
+            ]
+          },
+          {
+            "label": [
+              "Sınıf mekaniği",
+              "Class mechanic",
+              "Klassenmechanik"
+            ],
+            "values": [
+              "Poison Imbuement",
+              "Shadow Imbuement / Inner Sight"
+            ]
+          },
+          {
+            "label": [
+              "Basic / destek",
+              "Basic / support",
+              "Basis / Unterstützung"
+            ],
+            "values": [
+              "Blade Shift",
+              "Puncture"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Ekipman & Unique",
+          "Gear & Uniques",
+          "Ausrüstung & Uniques"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Silah Aspect’i",
+              "Weapon aspect",
+              "Waffenaspekt"
+            ],
+            "values": [
+              "Aspect of Channeling",
+              "Aspect of Channeling"
+            ]
+          },
+          {
+            "label": [
+              "İsteğe bağlı hedefler",
+              "Optional targets",
+              "Optionale Ziele"
+            ],
+            "values": [
+              "Asheara's Khanjar / Stone of Jordan",
+              "—"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Mercenary",
+          "Mercenaries",
+          "Söldner"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Primary",
+              "Primary",
+              "Hauptsöldner"
+            ],
+            "values": [
+              "—",
+              "Subo – Wire Trap / Cover Fire"
+            ]
+          },
+          {
+            "label": [
+              "Reinforcement",
+              "Reinforcement",
+              "Verstärkung"
+            ],
+            "values": [
+              "—",
+              "Varyana – Bloodthirst"
+            ]
+          },
+          {
+            "label": [
+              "Tetiklenme",
+              "Trigger",
+              "Auslöser"
+            ],
+            "values": [
+              "—",
+              "Dance of Knives"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Rune",
+          "Runes",
+          "Runen"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Seçenek 1",
+              "Option 1",
+              "Option 1"
+            ],
+            "values": [
+              "—",
+              "Cir + Gar"
+            ]
+          },
+          {
+            "label": [
+              "Seçenek 2",
+              "Option 2",
+              "Option 2"
+            ],
+            "values": [
+              "—",
+              "Poc + Qua"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Gelişim & Rotasyon",
+          "Progression & Rotation",
+          "Fortschritt & Rotation"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Geçiş aşaması",
+              "Transition",
+              "Übergang"
+            ],
+            "values": [
+              "Dark Shroud / Poison Imbuement",
+              "Dark Shroud + Concealment (8) / Shadow Imbuement (13)"
+            ]
+          },
+          {
+            "label": [
+              "Son aşama",
+              "Final stage",
+              "Letzte Phase"
+            ],
+            "values": [
+              "Energy / attack speed",
+              "Dance of Knives / Shadow Imbuement / Concealment"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Paragon",
+          "Paragon",
+          "Paragon"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Board / Glyph hedefleri",
+              "Board / glyph targets",
+              "Tafel-/Glyphenziele"
+            ],
+            "values": [
+              "—",
+              "Eldritch Bounty → Leyrana's Instinct → Danse Macabre → Exploit Weakness; Chip / Pride"
+            ]
+          }
+        ]
+      }
+    ],
+    "note": [
+      "Poison ve Shadow ayrı Imbuement seçimleridir. Ana ekipman tablosu eski önbellekten, alternatif tablo güncel Season 16 metninden; eski tabloyu güncel oyunla kontrol et.",
+      "Poison and Shadow are separate Imbuement choices. The baseline gear is cached; the alternate table is from Season 16 text. Recheck old values in game.",
+      "Poison und Shadow sind getrennte Imbuements. Hauptausrüstung aus Cache, Alternative aus Saison-16-Text. Alte Werte im Spiel prüfen."
+    ]
+  },
+  "sorcerer-static-field-blizzard-leveling-s16": {
+    "mode": "leveling",
+    "sources": [
+      {
+        "name": "Mobalytics",
+        "author": "hellomischa",
+        "url": "https://mobalytics.gg/diablo-4/builds/sorcerer-blizzard-leveling",
+        "focus": [
+          "Ana yaklaşım",
+          "Baseline approach",
+          "Hauptvariante"
+        ]
+      },
+      {
+        "name": "D4Guides",
+        "author": "Chrix",
+        "url": "https://d4guides.gg/en/build/sorcerer-blizzard-static-field-leveling",
+        "focus": [
+          "Alternatif yaklaşım",
+          "Alternative approach",
+          "Alternative"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": [
+          "Skill & Class",
+          "Skill & Class",
+          "Skills & Klasse"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Ana yetenek",
+              "Core skill",
+              "Hauptfertigkeit"
+            ],
+            "values": [
+              "Static Field Blizzard",
+              "Static Field Blizzard"
+            ]
+          },
+          {
+            "label": [
+              "Sınıf mekaniği",
+              "Class mechanic",
+              "Klassenmechanik"
+            ],
+            "values": [
+              "Frozen Orb enchantment / Shock",
+              "Fireball enchantment / Shock"
+            ]
+          },
+          {
+            "label": [
+              "Basic / destek",
+              "Basic / support",
+              "Basis / Unterstützung"
+            ],
+            "values": [
+              "Fire Bolt",
+              "Blizzard: Static Field"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Ekipman & Unique",
+          "Gear & Uniques",
+          "Ausrüstung & Uniques"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Silah Aspect’i",
+              "Weapon aspect",
+              "Waffenaspekt"
+            ],
+            "values": [
+              "Aspect of Splintering Energy",
+              "Aspect of Splintering Energy"
+            ]
+          },
+          {
+            "label": [
+              "İsteğe bağlı hedefler",
+              "Optional targets",
+              "Optionale Ziele"
+            ],
+            "values": [
+              "Esadora's Overflowing Cameo / Stone of Jordan",
+              "—"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Mercenary",
+          "Mercenaries",
+          "Söldner"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Primary",
+              "Primary",
+              "Hauptsöldner"
+            ],
+            "values": [
+              "Subo",
+              "Subo – Wire Trap / Cover Fire"
+            ]
+          },
+          {
+            "label": [
+              "Reinforcement",
+              "Reinforcement",
+              "Verstärkung"
+            ],
+            "values": [
+              "Aldkin",
+              "Aldkin – Field of Languish"
+            ]
+          },
+          {
+            "label": [
+              "Tetiklenme",
+              "Trigger",
+              "Auslöser"
+            ],
+            "values": [
+              "—",
+              "Skill Cast"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Rune",
+          "Runes",
+          "Runen"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Seçenek 1",
+              "Option 1",
+              "Option 1"
+            ],
+            "values": [
+              "—",
+              "Cir + Thul"
+            ]
+          },
+          {
+            "label": [
+              "Seçenek 2",
+              "Option 2",
+              "Option 2"
+            ],
+            "values": [
+              "—",
+              "Poc + Qua"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Gelişim & Rotasyon",
+          "Progression & Rotation",
+          "Fortschritt & Rotation"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Geçiş aşaması",
+              "Transition",
+              "Übergang"
+            ],
+            "values": [
+              "Incinerate / Hydra",
+              "Hydra / Familiar (8) → Blizzard (13)"
+            ]
+          },
+          {
+            "label": [
+              "Son aşama",
+              "Final stage",
+              "Letzte Phase"
+            ],
+            "values": [
+              "Lightning / Frost Nova / Unstable Currents",
+              "Blizzard / Fireball enchantment / Ice Armor / Inferno"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Paragon",
+          "Paragon",
+          "Paragon"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Board / Glyph hedefleri",
+              "Board / glyph targets",
+              "Tafel-/Glyphenziele"
+            ],
+            "values": [
+              "—",
+              "Static Surge → Enchantment Master → Frigid Fate → Ceaseless Conduit; Elementalist / Unleash"
+            ]
+          }
+        ]
+      }
+    ],
+    "note": [
+      "D4Guides 38. seviyede Static Field açılımı veriyor; yaklaşık 30 önerisi kesin eşik değil. Ana ekipman tablosu Season 14 önbelleği, alternatif güncel Season 16. Eski FAQ Rune verileri kullanılmadı.",
+      "D4Guides gives level 38 for Static Field; around 30 is not a guaranteed threshold. Baseline gear is cached Season 14; alternative is Season 16. Old FAQ runes excluded.",
+      "D4Guides nennt Stufe 38 für Static Field; etwa 30 ist keine feste Schwelle. Hauptausrüstung Saison-14-Cache, Alternative Saison 16. Alte FAQ-Runen ausgeschlossen."
+    ]
+  },
+  "necromancer-minion-leveling-s16": {
+    "mode": "leveling",
+    "sources": [
+      {
+        "name": "Mobalytics",
+        "author": "Kay",
+        "url": "https://mobalytics.gg/diablo-4/builds/necromancer-minion-leveling",
+        "focus": [
+          "Ana yaklaşım",
+          "Baseline approach",
+          "Hauptvariante"
+        ]
+      },
+      {
+        "name": "D4Guides",
+        "author": "Chrix",
+        "url": "https://d4guides.gg/en/build/necromancer-minionmancer-leveling",
+        "focus": [
+          "Alternatif yaklaşım",
+          "Alternative approach",
+          "Alternative"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": [
+          "Skill & Class",
+          "Skill & Class",
+          "Skills & Klasse"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Ana yetenek",
+              "Core skill",
+              "Hauptfertigkeit"
+            ],
+            "values": [
+              "Minion",
+              "Minion"
+            ]
+          },
+          {
+            "label": [
+              "Sınıf mekaniği",
+              "Class mechanic",
+              "Klassenmechanik"
+            ],
+            "values": [
+              "Skirmishers / Shadow Mages / Bone Golem",
+              "Skirmishers / Cold Mages / Blood Golem"
+            ]
+          },
+          {
+            "label": [
+              "Basic / destek",
+              "Basic / support",
+              "Basis / Unterstützung"
+            ],
+            "values": [
+              "Skeletal Warriors",
+              "Skeletal Warriors"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Ekipman & Unique",
+          "Gear & Uniques",
+          "Ausrüstung & Uniques"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Silah Aspect’i",
+              "Weapon aspect",
+              "Waffenaspekt"
+            ],
+            "values": [
+              "Hellbent Commander Aspect",
+              "Hellbent Commander Aspect"
+            ]
+          },
+          {
+            "label": [
+              "İsteğe bağlı hedefler",
+              "Optional targets",
+              "Optionale Ziele"
+            ],
+            "values": [
+              "Deathgrip / Bloodless Scream",
+              "—"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Mercenary",
+          "Mercenaries",
+          "Söldner"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Primary",
+              "Primary",
+              "Hauptsöldner"
+            ],
+            "values": [
+              "—",
+              "Subo"
+            ]
+          },
+          {
+            "label": [
+              "Reinforcement",
+              "Reinforcement",
+              "Verstärkung"
+            ],
+            "values": [
+              "—",
+              "Varyana – Bloodthirst"
+            ]
+          },
+          {
+            "label": [
+              "Tetiklenme",
+              "Trigger",
+              "Auslöser"
+            ],
+            "values": [
+              "—",
+              "Skill Cast"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Rune",
+          "Runes",
+          "Runen"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Seçenek 1",
+              "Option 1",
+              "Option 1"
+            ],
+            "values": [
+              "—",
+              "Cir + Qua"
+            ]
+          },
+          {
+            "label": [
+              "Seçenek 2",
+              "Option 2",
+              "Option 2"
+            ],
+            "values": [
+              "—",
+              "Ur + Ceh"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Gelişim & Rotasyon",
+          "Progression & Rotation",
+          "Fortschritt & Rotation"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Geçiş aşaması",
+              "Transition",
+              "Übergang"
+            ],
+            "values": [
+              "Service and Sacrifice / Skirmishers",
+              "Skirmishers / Cold Mages"
+            ]
+          },
+          {
+            "label": [
+              "Son aşama",
+              "Final stage",
+              "Letzte Phase"
+            ],
+            "values": [
+              "Skeletal Warriors → Golem → Mages",
+              "Summon ranks / defense"
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "Paragon",
+          "Paragon",
+          "Paragon"
+        ],
+        "rows": [
+          {
+            "label": [
+              "Board / Glyph hedefleri",
+              "Board / glyph targets",
+              "Tafel-/Glyphenziele"
+            ],
+            "values": [
+              "—",
+              "Cult Leader / Hulking Monstrosity / Scent of Death / Frailty"
+            ]
+          }
+        ]
+      }
+    ],
+    "note": [
+      "Book of the Dead'de ana minion'ı Sacrifice etme. Reaper Unique'leri Skirmisher'a doğrudan takma. Ana ekipman tablosu önbellek, alternatif güncel sezon metni; minion'a Attack Speed aktarımı test edilmedi.",
+      "Do not sacrifice your core minion in Book of the Dead. Reaper Uniques are not direct Skirmisher upgrades. Baseline cached; alternative current. Minion attack-speed inheritance not tested.",
+      "Hauptminion im Book of the Dead nicht opfern. Reaper-Uniques nicht direkt auf Skirmisher übertragen. Haupttabelle Cache, Alternative aktuell; Angriffstempo-Vererbung nicht getestet."
+    ]
   }
 };
 const ui={tr:{season:"SEZON 16",level:"LEVEL 1–70",end:"ENDGAME · 70+",title:"Community Build Comparison",intro:"Farklı kaynakların önerilerini oyun tarzına göre karşılaştır.",note:"Editoryal karşılaştırmadır; oyun içi test değildir. Varyantları kontrol etmeden birleştirme. — = doğrulanmış veri yok.",source:"Kaynağı incele"},en:{season:"SEASON 16",level:"LEVEL 1–70",end:"ENDGAME · 70+",title:"Community Build Comparison",intro:"Compare source recommendations by playstyle.",note:"Editorial comparison, not an in-game test. Check synergy before mixing variants. — = no verified data.",source:"View source"},de:{season:"SAISON 16",level:"STUFE 1–70",end:"ENDGAME · 70+",title:"Community-Build-Vergleich",intro:"Vergleiche Empfehlungen nach Spielstil.",note:"Redaktioneller Vergleich, kein Spieltest. Synergien vor dem Mischen prüfen. — = keine verifizierten Daten.",source:"Quelle ansehen"}};
