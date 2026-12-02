@@ -1,4 +1,5 @@
 import Image from "next/image";
+import {Suspense} from "react";
 import Link from "next/link";
 import {ArrowRight,ArrowUpRight,Play} from "lucide-react";
 import {hubs,designText,type Hub} from "@/lib/game-hubs";
@@ -25,6 +26,13 @@ function VideoCards({videos,locale,imageSizes=GUIDE_CARD_SIZES}:{videos:(VideoIt
  if(!videos.length)return <div className="dd-empty">{m.empty} <a className="dd-text-link" href={youtube} target="_blank" rel="noreferrer">{m.watch} <ArrowUpRight size={15}/></a></div>;
  return <div className="dd-video-grid">{videos.map(v=><a key={v.id} href={"https://www.youtube.com/watch?v="+v.id} target="_blank" rel="noreferrer" className="dd-guide-card group"><div className="dd-guide-image"><Image fill sizes={imageSizes} alt={v.title} src={"https://img.youtube.com/vi/"+v.id+"/hqdefault.jpg"} className="object-cover"/><span className="dd-video-play"><Play size={20} fill="currentColor"/></span></div><div className="dd-guide-info"><span className="dd-kicker">{d.videoLabel}{v.category!=="YouTube"?" · "+v.category:""}{v.date&&" · "+new Date(v.date).toLocaleDateString(locale,{month:"short",day:"numeric",year:"numeric"})}</span><h3>{v.title}</h3></div></a>)}</div>
 }
+function HomeVideoFallback({locale}:{locale:Locale}){
+ const loading={tr:"Videolar yükleniyor…",en:"Loading videos…",de:"Videos werden geladen…"}[locale];
+ return <div role="status" aria-busy="true"><span className="sr-only">{loading}</span><div className="dd-video-grid" aria-hidden="true">{Array.from({length:4},(_,i)=><div key={i} className="dd-guide-card"><div className="dd-guide-image" style={{background:"#e1dbcf"}}/><div className="dd-guide-info" style={{minHeight:104}}><span className="block h-3 w-1/2 rounded bg-stone-200"/><span className="block h-4 w-5/6 rounded bg-stone-200"/></div></div>)}</div></div>;
+}
+async function HomeLatestVideos({locale}:{locale:Locale}){
+ return <VideoCards videos={await getVideos()} locale={locale} imageSizes={HOME_VIDEO_SIZES}/>;
+}
 const homeCopy={
  tr:{news:"Diyarlardan Haberler",newsIntro:"Oyun dünyalarından en yeni gelişmeler, duyurular ve sezon haberleri.",guides:"Oyuncu Rehberleri",guideIntro:"Build’ler, başlangıç rehberleri ve maceralarını kolaylaştıracak ipuçları.",videos:"YouTube'da İzle",videoIntro:"Kanalımıza yüklenen son videolar. Birlikte keşfetmeye devam ediyoruz.",newsLabel:"HABERLER",guideLabel:"REHBERLER",videoLabel:"VİDEOLAR"},
  en:{news:"News from the Realms",newsIntro:"The latest updates, announcements and seasons across gaming worlds.",guides:"Player Guides",guideIntro:"Builds, beginner guides and tips for your next adventure.",videos:"Watch on YouTube",videoIntro:"The newest uploads from our channel. Keep exploring with us.",newsLabel:"NEWS",guideLabel:"GUIDES",videoLabel:"VIDEOS"},
@@ -33,13 +41,12 @@ const homeCopy={
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
  const posts=getAllPostsByType("oyun"),news=posts.filter(p=>isNews(p)).slice(0,4),guides=posts.filter(isGuide).slice(0,4);
- const videos=await getVideos();
  return <div className="dd-shell dd-home"><HomeMotion/>
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
   <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#latest-videos"><span>03</span>{copy.videos}<ArrowRight size={15}/></a></nav>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=news#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <section id="player-guides" className="dd-section dd-home-guides"><div className="dd-section-head"><div><p className="dd-kicker">02 / {copy.guideLabel}</p><h2>{copy.guides}</h2><p>{copy.guideIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=guides#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={guides} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
-  <section id="latest-videos" className="dd-section dd-home-videos"><div className="dd-section-head"><div><p className="dd-kicker">03 / {copy.videoLabel}</p><h2>{copy.videos}</h2><p>{copy.videoIntro}</p></div><a className="dd-text-link" href={youtube} target="_blank" rel="noreferrer">{m.watch}<ArrowUpRight size={16}/></a></div><VideoCards videos={videos} locale={locale} imageSizes={HOME_VIDEO_SIZES}/></section>
+  <section id="latest-videos" className="dd-section dd-home-videos"><div className="dd-section-head"><div><p className="dd-kicker">03 / {copy.videoLabel}</p><h2>{copy.videos}</h2><p>{copy.videoIntro}</p></div><a className="dd-text-link" href={youtube} target="_blank" rel="noreferrer">{m.watch}<ArrowUpRight size={16}/></a></div><Suspense fallback={<HomeVideoFallback locale={locale}/>}><HomeLatestVideos locale={locale}/></Suspense></section>
  </div>
 }
 export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){const d=designText[locale];return <div className="dd-shell dd-games-index"><section className="dd-page-head"><p className="dd-kicker">{d.gameLabel} / {hubs.length}</p><h1>{d.hubTitle}</h1><p>{d.hubIntro}</p></section><HubCards locale={locale}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
