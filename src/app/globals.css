@@ -198,7 +198,7 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-hub-hero h1{font:400 clamp(36px,6vw,74px)/1 Georgia,serif;margin:10px 0}
 .dd-hub-hero p:not(.dd-kicker){margin-bottom:20px;color:#eee}
 .dd-reader-head{max-width:920px;margin:0 auto 30px}
-.dd-reader-cover{position:relative;height:363px;overflow:hidden;margin-top:25px;border-radius:14px}
+.dd-reader-cover{position:relative;width:min(100%,1180px);height:363px;overflow:hidden;margin:25px auto 0;border-radius:14px}
 .dd-reader-layout{display:grid;grid-template-columns:220px minmax(0,780px);gap:35px;justify-content:center;align-items:start}
 .dd-reader-nav{position:sticky;top:95px;padding:14px 0;max-height:75vh;overflow:auto}
 .dd-reader-nav nav{display:flex;flex-direction:column;gap:8px;font-size:12px;line-height:1.5;margin-top:15px;color:var(--dd-muted)}
@@ -286,7 +286,7 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-reader-cover.dd-forever-cover{background:#07576e}
 .dd-reader-cover.dd-forever-cover img{object-fit:contain}
 /* Keep the Azeroth map and Midnight emblem legible without cropping. */
-.dd-guide-image.dd-azeroth-cover{background:#a58a52}
+.dd-guide-image.dd-azeroth-cover,.dd-reader-cover.dd-azeroth-cover{background:#a58a52}
 .dd-guide-image.dd-azeroth-cover img,.dd-reader-cover.dd-azeroth-cover img{object-fit:contain}
 .dd-guide-image.dd-midnight-cover,.dd-reader-cover.dd-midnight-cover{background:radial-gradient(ellipse at center,#201153 0%,#110c2e 65%,#090718 100%)}
 .dd-guide-image.dd-midnight-cover img,.dd-reader-cover.dd-midnight-cover img{object-fit:contain;padding:12px}
