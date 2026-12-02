@@ -116,6 +116,14 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-lang a{padding:6px 7px;font-size:11px;font-weight:700;color:var(--dd-muted);border-radius:4px}
 .dd-lang a.active{background:var(--dd-green);color:white}
 .dd-mobile-nav{background:var(--dd-bg)}
+.dd-language-suggestion{border-top:1px solid var(--dd-border);background:#edf0e9;font-size:.875rem;color:var(--dd-green)}
+.dd-language-suggestion-inner{max-width:1300px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 36px}
+.dd-language-suggestion p{margin:0;line-height:1.5}
+.dd-language-suggestion a{display:inline-block;margin-left:6px;padding:8px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.dd-language-suggestion button{display:grid;place-items:center;flex-shrink:0;width:36px;height:36px;border-radius:6px}
+.dd-language-suggestion button:hover{background:#dfe5d9}
+.dd-language-suggestion a:focus-visible,.dd-language-suggestion button:focus-visible{outline:2px solid var(--dd-green);outline-offset:3px}
+@media(max-width:767px){.dd-language-suggestion-inner{padding:2px 16px}}
 .dd-hero{position:relative;overflow:hidden;min-height:465px;border-radius:20px;background:linear-gradient(112deg,#202a23 0%,#26382b 53%,#3e4b37 100%);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;padding:66px 62px;isolation:isolate}
 .dd-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 40%,#c5aa7550,transparent 52%);pointer-events:none;z-index:-1}
 .dd-hero-content{z-index:2;max-width:650px}

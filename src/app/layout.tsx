@@ -1,11 +1,12 @@
 import "./globals.css";
 import { ReactNode } from "react";
-import { headers } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { isLocale, messages,localizedPath,locales,type Section } from "@/lib/i18n";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/react";
 import { pageMetadata, serializeJsonLd, siteSchema, SITE_NAME } from "@/lib/seo";
+import { LANGUAGE_CHOICE_COOKIE, LANGUAGE_DISMISSED_COOKIE, suggestedLanguage } from "@/lib/language-preference";
 
 export async function generateMetadata() {
   const value = (await headers()).get("x-dd-locale") ?? "tr";
@@ -17,12 +18,15 @@ export async function generateMetadata() {
 }
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
-  const value = (await headers()).get("x-dd-locale") ?? "tr";
+  const requestHeaders = await headers();
+  const value = requestHeaders.get("x-dd-locale") ?? "tr";
+  const preferences = await cookies();
+  const suggestedLocale = suggestedLanguage(requestHeaders.get("accept-language"), preferences.get(LANGUAGE_CHOICE_COOKIE)?.value, preferences.get(LANGUAGE_DISMISSED_COOKIE)?.value);
   return (
     <html lang={isLocale(value) ? value : "tr"}>
       <body className="overflow-x-hidden">
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(siteSchema())}} />
-        <Header />
+        <Header suggestedLocale={suggestedLocale} />
         <Analytics />
         <main>{children}</main>
         <Footer />

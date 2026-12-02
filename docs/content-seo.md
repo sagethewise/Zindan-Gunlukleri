@@ -20,3 +20,9 @@ Article `lastmod` uses a valid `updatedAt`, otherwise its publication date. Do n
 Use a representative `coverImage` for each article; the shared `/social-image` PNG is a brand fallback. The social title, description and image reflect the language of the shared page. No AI-specific text file or special crawler-only article is required.
 
 Run `node --test tests/seo.test.cjs`, the TypeScript check and the production build. Validate published HTML for each language, the XML sitemap and a representative social image after deployment. Search Console and Bing ownership verification/submission are separate account operations; source changes do not establish or claim indexing.
+
+## Language entry behavior
+
+The root URL remains Turkish; `/en` and `/de` retain their own content, canonicals and language alternates. Never redirect a visitor away from an explicit language URL based on their browser language or preference.
+
+On Turkish pages, the server can render a compact English or German suggestion using the highest-priority supported `Accept-Language` entry. This leaves article content and SEO metadata unchanged and avoids adding the suggestion after hydration. A language selection stores a first-party functional preference for one year; dismissing the suggestion suppresses it for 90 days. Both cookies work without analytics, accounts or external requests. Explicit language links continue to work if storage is unavailable.
