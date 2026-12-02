@@ -176,6 +176,19 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-page-head h1,.dd-reader-head h1{font:400 clamp(38px,5vw,65px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:12px 0}
 .dd-page-head>p:not(.dd-kicker),.dd-reader-head>p{color:var(--dd-muted);max-width:760px;line-height:1.7;font-size:16px}
 .dd-filter{display:flex;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.dd-content-catalog{scroll-margin-top:110px}
+.dd-content-switch{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--dd-border);border-radius:10px;background:#eae6dc;margin-bottom:18px;max-width:100%}
+.dd-content-switch a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 18px;border-radius:7px;font-size:14px;font-weight:600;color:var(--dd-ink)}
+.dd-content-switch a[aria-current="page"]{background:var(--dd-green);color:#fff;box-shadow:0 1px 3px #0002}
+.dd-content-switch a span{font-size:12px;opacity:.8;font-variant-numeric:tabular-nums}
+.dd-content-switch a:focus-visible,.dd-content-catalog button:focus-visible{outline:2px solid var(--dd-green);outline-offset:3px}
+.dd-gossip-filter{display:flex;align-items:center;gap:9px;min-height:44px;font-size:14px;color:var(--dd-ink);cursor:pointer}
+.dd-gossip-filter input{width:17px;height:17px;accent-color:#79530c}
+.dd-content-catalog .dd-empty{flex-direction:column;align-items:flex-start;gap:12px}
+.dd-overlay-tag.dd-gossip-badge,.dd-reader-tags .dd-gossip-badge{background:#fff0c9;color:#684109;border-color:#d9b66c}
+.dd-overlay-tag.dd-gossip-badge{max-width:calc(100% - 24px);line-height:1.5;white-space:normal}
+.dd-gossip-note{margin-top:18px;max-width:800px;padding:14px 16px;border:1px solid #d9b66c;border-radius:8px;background:#fff7e3;color:#684109;font-size:14px;line-height:1.65}
+@media(max-width:480px){.dd-content-switch{display:flex}.dd-content-switch a{flex:1;padding:10px 12px}.dd-gossip-filter{width:100%}}
 .dd-filter select,.dd-search{border:1px solid var(--dd-border);background:#fffdfa;border-radius:8px;color:var(--dd-ink);padding:12px 14px;font-size:14px}
 .dd-search{display:flex;align-items:center;gap:10px;flex:1;min-width:220px}
 .dd-search input{outline:none;min-width:0;width:100%}

@@ -1,0 +1,79 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const Module = require('node:module');
+const ts = require('typescript');
+
+const cache = new Map();
+function load(name) {
+  const filename = path.resolve(__dirname, '../src/lib', name + '.ts');
+  if (cache.has(filename)) return cache.get(filename).exports;
+  const runtime = new Module(filename, module);
+  cache.set(filename, runtime);
+  runtime.require = id => id.startsWith('./') ? load(path.relative(path.resolve(__dirname, '../src/lib'), path.resolve(path.dirname(filename), id))) : require(id);
+  runtime._compile(ts.transpileModule(fs.readFileSync(filename, 'utf8'), {compilerOptions: {module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true}}).outputText, filename);
+  return runtime.exports;
+}
+const kind = load('content-kind');
+const posts = load('posts').getAllPostsByType('oyun');
+const {hubs} = load('game-hubs');
+const gossip = posts.find(p => p.slug === 'warcraft-2028-2029-roadmap-gossip');
+
+test('every published article belongs to exactly one shelf without losing older content', () => {
+  const guides = kind.contentInView(posts, 'guides');
+  const news = kind.contentInView(posts, 'news');
+  assert.equal(guides.length + news.length, posts.length);
+  assert.equal(new Set([...guides, ...news].map(p => p.slug)).size, posts.length);
+  assert.ok(guides.some(p => p.slug === 'barbarian-whirlwind-leveling-s16'));
+  assert.ok(news.some(p => p.slug === 'wow-forever-hotfixes-december-1-2026'));
+  assert.ok(news.some(p => p.slug === gossip.slug));
+  for (const hub of hubs) {
+    const pool = posts.filter(p => hub.slugs.includes(p.slug));
+    assert.equal(pool.length, hub.slugs.length, `Missing hub content: ${hub.id}`);
+    assert.equal(kind.contentInView(pool, 'guides').length + kind.contentInView(pool, 'news').length, pool.length);
+  }
+});
+
+test('only explicit Gossip is a rumor; official future announcements stay ordinary news', () => {
+  assert.ok(kind.isGossip(gossip));
+  assert.ok(kind.isNews({...gossip, metadata: {...gossip.metadata, tags: ['Gossip']}}));
+  assert.deepEqual(kind.contentInView(posts, 'news', true).map(p => p.slug), [gossip.slug]);
+  assert.ok(!kind.isGossip(posts.find(p => p.slug === 'diablo-v-spring-2029-announcement')));
+  assert.ok(!kind.isGossip(posts.find(p => p.slug === 'wow-forever-ptr-battle-net-2026')));
+  assert.ok(!kind.isGossip({slug: 'example', metadata: {}}));
+});
+
+test('default shelves handle news-only hubs, explicit entry links and Gossip links', () => {
+  assert.equal(kind.catalogView(posts, new URLSearchParams()), 'guides');
+  const diabloV = posts.filter(p => hubs.find(h => h.id === 'diablo-v').slugs.includes(p.slug));
+  assert.equal(kind.catalogView(diabloV, new URLSearchParams()), 'news');
+  assert.equal(kind.catalogView([], new URLSearchParams()), 'guides');
+  assert.equal(kind.catalogView(posts, new URLSearchParams('view=news')), 'news');
+  assert.equal(kind.catalogView(posts, new URLSearchParams('view=invalid')), 'guides');
+  assert.equal(kind.catalogView(posts, new URLSearchParams('view=guides&gossip=1')), 'news');
+  const query = {view: 'news', q: 'Arthas & Azeroth', sort: 'oldest', gossip: '1', utm_source: ['one', 'two'], absent: undefined};
+  const roundTrip = new URLSearchParams(kind.catalogQueryString(query));
+  assert.equal(roundTrip.get('q'), query.q);
+  assert.deepEqual(roundTrip.getAll('utm_source'), query.utm_source);
+  assert.equal(roundTrip.has('absent'), false);
+});
+
+test('Gossip article has full localized text, sources and ordinary clean canonicals', () => {
+  const translate = load('guide-translations').guideTranslation;
+  const content = load('translated-content').getTranslatedContent;
+  const seo = load('seo');
+  for (const locale of ['tr', 'en', 'de']) {
+    const body = locale === 'tr' ? gossip.content : content(locale, gossip.slug);
+    const t = translate(gossip, locale);
+    assert.ok(body && body.includes('2025') && body.includes('2028') && body.includes('2029'));
+    assert.match(body, /https:\/\/news\.blizzard\.com/);
+    assert.match(body, /https:\/\/www\.pcgamer\.com/);
+    assert.ok(t.title && t.summary && kind.contentLabel(gossip, locale).startsWith('Gossip'));
+    assert.ok(kind.contentText[locale].notice.length > 80);
+    const article = seo.articleSchema({post:gossip,title:t.title,description:t.summary,locale,path:'/example',breadcrumbs:[]})['@graph'][0];
+    assert.equal(article['@type'], 'NewsArticle');
+    assert.equal(article.dateModified, undefined);
+    assert.ok(!('startDate' in article) && !('reviewRating' in article));
+  }
+});

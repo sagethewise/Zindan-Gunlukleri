@@ -29,6 +29,10 @@ On Turkish pages, the server can render a compact English or German suggestion u
 
 ## Delivery and related reading
 
+Game hubs and the full catalog separate Guides and News through two visible links. `view=guides|news` selects the shelf; news includes posts tagged `News` or `Gossip`. Only an explicit `Gossip` tag marks a rumor: an upcoming official announcement is still ordinary news. Keep `News` alongside `Gossip` in article metadata for compatible NewsArticle structured data. Use a conditional title and summary, visible localized rumor badge, the shared explanatory note, source links and a dated research context for rumor analysis. Separate the claim, its original evidence and what the publisher has actually announced. Never infer `ClaimReview` markup or a confirmed release event from a rumor.
+
+Catalog search (`q`), game (`game`), order (`sort=oldest`), view and optional `gossip=1` live in the URL. Browser back/forward restores them; explicit entry links open the intended shelf. Canonicals and sitemaps retain the clean page URL. A hub with only news opens News by default; visitors can still select either shelf. The Gossip filter is shown only in news pools containing a Gossip article. Keep all content available through these links and preserve older article slugs and dates.
+
 Static article cards render on the server. The interactive catalog receives only slugs and metadata, not full article bodies. Build comparison data stays on the server; only the selected guide is passed to the existing interactive comparison. Keep all comparison sources, sections and values intact when updating that data.
 
 Image `sizes` values in `src/lib/image-sizes.ts` match the existing CSS grids. Reader covers load with priority; card images remain lazy. Layout or breakpoint changes should update the corresponding `sizes` values as well.
