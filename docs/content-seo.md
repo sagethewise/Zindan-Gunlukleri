@@ -26,3 +26,11 @@ Run `node --test tests/seo.test.cjs`, the TypeScript check and the production bu
 The root URL remains Turkish; `/en` and `/de` retain their own content, canonicals and language alternates. Never redirect a visitor away from an explicit language URL based on their browser language or preference.
 
 On Turkish pages, the server can render a compact English or German suggestion using the highest-priority supported `Accept-Language` entry. This leaves article content and SEO metadata unchanged and avoids adding the suggestion after hydration. A language selection stores a first-party functional preference for one year; dismissing the suggestion suppresses it for 90 days. Both cookies work without analytics, accounts or external requests. Explicit language links continue to work if storage is unavailable.
+
+## Delivery and related reading
+
+Static article cards render on the server. The interactive catalog receives only slugs and metadata, not full article bodies. Build comparison data stays on the server; only the selected guide is passed to the existing interactive comparison. Keep all comparison sources, sections and values intact when updating that data.
+
+Image `sizes` values in `src/lib/image-sizes.ts` match the existing CSS grids. Reader covers load with priority; card images remain lazy. Layout or breakpoint changes should update the corresponding `sizes` values as well.
+
+Related reading favors explicit editorial connections, then shared tags and recency within the same game. Current-season guides stay within their season. Candidates without a translation are omitted on that language's article pages. Maintain `guideConnections` when introducing a series, and link to real existing articles only. A small contextual Everpath link is provided on relevant Forever guides; it must point to an existing tool, not promise unverified data.

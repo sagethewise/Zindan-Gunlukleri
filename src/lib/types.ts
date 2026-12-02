@@ -36,6 +36,9 @@ export type Post = {
   };
 };
 
+/** Card and filter data excludes article bodies from client component props. */
+export type PostSummary = Pick<Post, "slug" | "metadata">;
+
 // 🔹 Sınıf key union’u
 export type D4ClassId =
   | "barbarian"

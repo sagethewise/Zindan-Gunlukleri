@@ -1,5 +1,5 @@
 import type { Locale } from "./i18n";
-import type { Post } from "./types";
+import type { PostSummary } from "./types";
 const translations: Record<string, {en:[string,string];de:[string,string]}> = {
 "warlock-blazing-scream-leveling-s16": {en:["Diablo IV Season 16: Blazing Scream Warlock Leveling","Levels 1–70: skills, slot-specific aspects, Unique targets, runes, mercenaries and source comparisons."],de:["Diablo IV Saison 16: Blazing Scream Warlock Leveling","Stufen 1–70: Skills, platzbezogene Aspekte, Unique-Ziele, Runen, Söldner und Quellenvergleich."]},
 "rogue-dance-of-knives-leveling-s16": {en:["Diablo IV Season 16: Dance of Knives Rogue Leveling","Levels 1–70: skills, slot-specific aspects, Unique targets, runes, mercenaries and source comparisons."],de:["Diablo IV Saison 16: Dance of Knives Rogue Leveling","Stufen 1–70: Skills, platzbezogene Aspekte, Unique-Ziele, Runen, Söldner und Quellenvergleich."]},
@@ -61,7 +61,7 @@ const translations: Record<string, {en:[string,string];de:[string,string]}> = {
 "valve": {en:["What does the 2026 Steam Machine offer?","Steam Machine, Steam Controller and Steam Frame: which device will shape the future?"],de:["Was bietet die Steam Machine 2026?","Steam Machine, Steam Controller oder Steam Frame: Welches Gerät prägt die Zukunft?"]},
 "wod-giris-rehberi": {en:["Getting started with World of Darkness","A guide for new World of Darkness players."],de:["Einstieg in World of Darkness","Ein Guide für neue World-of-Darkness-Spieler."]},
 };
-export function guideTranslation(post:Post,locale:Locale){
+export function guideTranslation(post:PostSummary,locale:Locale){
   if(locale==="tr") return {title:post.metadata.title,summary:post.metadata.summary};
   const t=translations[post.slug]?.[locale];
   return {title:t?.[0]??post.metadata.title,summary:t?.[1]??""};

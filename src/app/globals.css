@@ -225,6 +225,9 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-editorial-reader .dd-reader-head h1{max-width:1000px;font-size:clamp(32px,4vw,56px)}
 .dd-editorial-reader .dd-reader-cover{aspect-ratio:3.25;border-radius:16px}
 .dd-reader-tags,.dd-guide-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.dd-guide-tool-link{margin-top:28px;padding-top:18px;border-top:1px solid var(--dd-border);font-size:15px;line-height:1.7;color:var(--dd-muted)}
+.dd-guide-tool-link a{color:var(--dd-green);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.dd-guide-tool-link a:focus-visible{outline:2px solid var(--dd-green);outline-offset:3px}
 .dd-reader-tags span,.dd-guide-tags span{font-size:12px;font-weight:600;padding:5px 9px;border:1px solid var(--dd-border);border-radius:5px;background:#f4f0e7;color:var(--dd-green)}
 .dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(210px,265px) minmax(0,1fr);gap:28px;max-width:1180px;margin:auto}
 .dd-editorial-reader .dd-reader-nav{padding:20px;background:#fffdfa;border:1px solid var(--dd-border);border-radius:12px}

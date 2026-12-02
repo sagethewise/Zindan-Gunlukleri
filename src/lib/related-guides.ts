@@ -1,0 +1,75 @@
+import {hubForGuide} from "./game-hubs";
+import type {Locale} from "./i18n";
+import type {PostSummary} from "./types";
+
+// Editorial connections take precedence over recency within the same game.
+export const guideConnections: Record<string, readonly string[]> = {
+  "wow-forever-camping-guide": ["wow-forever-crafted-raid-gear-professions-2026", "wow-forever-legacy-system-guide", "wow-forever-pouch-violet-dust-december-2026"],
+  "wow-forever-crafted-raid-gear-professions-2026": ["wow-forever-camping-guide", "wow-forever-hotfixes-december-1-2026", "wow-forever-december-calendar-2026"],
+  "wow-forever-legacy-system-guide": ["wow-forever-camping-guide", "wow-forever-al-aketh-rising-2026", "wow-forever-december-calendar-2026"],
+  "wow-forever-december-calendar-2026": ["wow-forever-crafted-raid-gear-professions-2026", "wow-forever-camping-guide", "wow-forever-pouch-violet-dust-december-2026"],
+  "wow-forever-hotfixes-december-1-2026": ["wow-forever-crafted-raid-gear-professions-2026", "wow-forever-camping-guide", "wow-forever-hotfixes-november-25-2026"],
+  "wow-forever-hotfixes-november-25-2026": ["wow-forever-hotfixes-december-1-2026", "wow-forever-camping-guide", "wow-forever-crafted-raid-gear-professions-2026"],
+  "wow-forever-pouch-violet-dust-december-2026": ["wow-forever-camping-guide", "wow-forever-december-calendar-2026", "wow-forever-legacy-system-guide"],
+  "wow-forever-al-aketh-rising-2026": ["wow-forever-legacy-system-guide", "wow-forever-camping-guide", "wow-forever-december-calendar-2026"],
+  "wow-forever-ptr-battle-net-2026": ["wow-forever-hotfixes-december-1-2026", "wow-forever-hotfixes-november-25-2026", "wow-forever-december-calendar-2026"],
+  "barbarian-whirlwind-leveling-s16": ["barbarian-whirlwind-endgame-s16", "diablo-iv-season-16-tyraels-gambit"],
+  "barbarian-whirlwind-endgame-s16": ["barbarian-whirlwind-leveling-s16", "diablo-iv-season-16-tyraels-gambit"],
+  "druid-lightning-storm-claw-leveling-s16": ["druid-leap-trample-endgame-s16", "diablo-iv-season-16-tyraels-gambit"],
+  "druid-leap-trample-endgame-s16": ["druid-lightning-storm-claw-leveling-s16", "diablo-iv-season-16-tyraels-gambit"],
+};
+
+const genericTags = new Set(["News", "Guide", "World of Warcraft", "Diablo IV", "Diablo 4"]);
+
+export function relatedGuides(current: PostSummary, posts: PostSummary[], limit = 3): PostSummary[] {
+  if (limit <= 0) return [];
+  const hub = hubForGuide(current.slug)?.id;
+  const season = current.metadata.tags?.find(tag => /^Season \d+$/.test(tag));
+  const candidates = Array.from(new Map(posts.map(post => [post.slug, post])).values())
+    .filter(post => post.slug !== current.slug && (!hub || hubForGuide(post.slug)?.id === hub) && (!season || post.metadata.tags?.includes(season)));
+  const tags = new Set(current.metadata.tags?.filter(tag => !genericTags.has(tag)));
+  const ordered = guideConnections[current.slug] ?? [];
+  function score(post: PostSummary) {
+    return (post.metadata.tags ?? []).reduce((value, tag) => value + (tags.has(tag) ? 1 : 0), 0);
+  }
+  candidates.sort((a, b) => {
+    const aIndex = ordered.indexOf(a.slug), bIndex = ordered.indexOf(b.slug);
+    if (aIndex >= 0 || bIndex >= 0) return (aIndex < 0 ? Infinity : aIndex) - (bIndex < 0 ? Infinity : bIndex);
+    return score(b) - score(a) || (Date.parse(b.metadata.date) || 0) - (Date.parse(a.metadata.date) || 0) || a.slug.localeCompare(b.slug);
+  });
+  return candidates.slice(0, limit);
+}
+
+const tools = {
+  professions: {
+    path: "professions",
+    tr: ["Tariflerini ve gerekli malzemeleri planlamak için", "Everpath meslek araçlarını aç"],
+    en: ["Plan recipes and required materials with", "Everpath’s profession tools"],
+    de: ["Plane Rezepte und benötigte Materialien mit", "den Berufswerkzeugen von Everpath"],
+  },
+  pets: {
+    path: "pets",
+    tr: ["Evcil hayvan koleksiyonunu takip etmek için", "Everpath Pets’i aç"],
+    en: ["Keep track of your pet collection with", "Everpath Pets"],
+    de: ["Behalte deine Begleitersammlung im Blick mit", "Everpath Pets"],
+  },
+  atlas: {
+    path: "atlas",
+    tr: ["Keşif rotanı hazırlarken", "Everpath Living Atlas’a göz at"],
+    en: ["Plan your exploration with", "Everpath’s Living Atlas"],
+    de: ["Plane deine Erkundung mit", "dem Living Atlas von Everpath"],
+  },
+} as const;
+const toolForGuide: Record<string, keyof typeof tools> = {
+  "wow-forever-camping-guide": "professions",
+  "wow-forever-crafted-raid-gear-professions-2026": "professions",
+  "wow-forever-legacy-system-guide": "pets",
+  "wow-forever-december-calendar-2026": "atlas",
+};
+
+export function guideTool(slug: string, locale: Locale) {
+  const key = toolForGuide[slug];
+  if (!key) return null;
+  const tool = tools[key], [lead, label] = tool[locale];
+  return {href: `https://everpath.zindangunlukleri.com/#/${tool.path}`, lead, label};
+}
