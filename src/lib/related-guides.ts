@@ -4,6 +4,7 @@ import type {PostSummary} from "./types";
 
 // Editorial connections take precedence over recency within the same game.
 export const guideConnections: Record<string, readonly string[]> = {
+  "azeroth-warcraft-universe-lore-guide": ["wow-forever-al-aketh-rising-2026", "wow-midnight-echoes-worldcore-december-2026", "wow-forever-legacy-system-guide"],
   "warcraft-2028-2029-roadmap-gossip": ["wow-new-executive-producer-ion-hazzikostas-2026", "wow-forever-legacy-system-guide", "wow-forever-al-aketh-rising-2026"],
   "wow-forever-camping-guide": ["wow-forever-crafted-raid-gear-professions-2026", "wow-forever-legacy-system-guide", "wow-forever-pouch-violet-dust-december-2026"],
   "wow-forever-crafted-raid-gear-professions-2026": ["wow-forever-camping-guide", "wow-forever-hotfixes-december-1-2026", "wow-forever-december-calendar-2026"],
@@ -12,7 +13,7 @@ export const guideConnections: Record<string, readonly string[]> = {
   "wow-forever-hotfixes-december-1-2026": ["wow-forever-crafted-raid-gear-professions-2026", "wow-forever-camping-guide", "wow-forever-hotfixes-november-25-2026"],
   "wow-forever-hotfixes-november-25-2026": ["wow-forever-hotfixes-december-1-2026", "wow-forever-camping-guide", "wow-forever-crafted-raid-gear-professions-2026"],
   "wow-forever-pouch-violet-dust-december-2026": ["wow-forever-camping-guide", "wow-forever-december-calendar-2026", "wow-forever-legacy-system-guide"],
-  "wow-forever-al-aketh-rising-2026": ["wow-forever-legacy-system-guide", "wow-forever-camping-guide", "wow-forever-december-calendar-2026"],
+  "wow-forever-al-aketh-rising-2026": ["azeroth-warcraft-universe-lore-guide", "wow-forever-legacy-system-guide", "wow-forever-camping-guide"],
   "wow-forever-ptr-battle-net-2026": ["wow-forever-hotfixes-december-1-2026", "wow-forever-hotfixes-november-25-2026", "wow-forever-december-calendar-2026"],
   "barbarian-whirlwind-leveling-s16": ["barbarian-whirlwind-endgame-s16", "diablo-iv-season-16-tyraels-gambit"],
   "barbarian-whirlwind-endgame-s16": ["barbarian-whirlwind-leveling-s16", "diablo-iv-season-16-tyraels-gambit"],
