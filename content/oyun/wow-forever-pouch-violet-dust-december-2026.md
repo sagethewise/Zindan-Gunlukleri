@@ -34,6 +34,8 @@ Roleplay grubunuzla kısa bir kamp sahnesi hazırlamak da hoş bir kullanım fik
 
 Bilgi kontrolü: **1 Aralık 2026**.
 
+Kamp kurma, meslek katkıları ve buff koşulları için [Camping rehberimizi](https://zindangunlukleri.com/oyun/wow-forever-camping-guide) inceleyebilirsiniz.
+
 ## Kaynak
 
 [Blizzard: Pouch of Violet Dust koşulları ve resmî görsel](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust)

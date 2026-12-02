@@ -23,6 +23,8 @@ A short camp scene with your roleplaying group could be another enjoyable use. W
 
 Information checked: **1 December 2026**.
 
+For camp setup, profession features and buff conditions, read our [Camping guide](https://zindangunlukleri.com/en/games/wow-forever-camping-guide).
+
 ## Source
 
 [Blizzard: Pouch of Violet Dust conditions and official image](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust)

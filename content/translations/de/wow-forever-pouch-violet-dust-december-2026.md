@@ -23,6 +23,8 @@ Auch eine kurze Lagerszene mit der Rollenspielgruppe bietet sich an. Einen EP-Bo
 
 Informationsstand: **1. Dezember 2026**.
 
+Lageraufbau, Berufsbeiträge und Buff-Bedingungen erklärt unser [Camping-Guide](https://zindangunlukleri.com/de/spiele/wow-forever-camping-guide).
+
 ## Quelle
 
 [Blizzard: Bedingungen für Pouch of Violet Dust und offizielles Bild](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust)
