@@ -59,25 +59,52 @@ Stingerborn, zehir temalı yakın dövüşü hareketlilik ve kaynak yönetimiyle
 
 D4Guides alternatifinde Thrash ve Touch of Death bulunur. Tam puan dağılımı ve upgrade açılma sırası doğrulanana kadar bu tablo öncelik planıdır, eksiksiz Skill Tree değildir.
 
-## Ekipman ve Aspect
+## Ekipman ve Aspect dizilimi
 
-| Slot | Ana yapı (Mobalytics taslağı) |
-|---|---|
-| Helm | Aspect of Debilitating Toxins |
-| Chest | Aspect of Might |
-| Gloves | Conceited Aspect |
-| Pants | Undying Aspect |
-| Boots | Aspect of Haste |
-| Amulet | Aspect of Supremacy |
-| Ring 1 | Sapping Aspect |
-| Ring 2 | Neurotoxic Aspect |
-| Weapon | Insatiable Aspect |
+### Ana build – Mobalytics (1–14 başlangıç düzeni)
 
-Alternatif yaklaşımda Accelerating Aspect, Aspect of Disobedience ve Aspect of Binding Morass değerlendirilebilir. Aspect of Disobedience için Halls of the Damned bir kaynak hedefidir; güncel Codex bilgisi yayın öncesinde kontrol edilecek.
+Aşağıdaki dokuz yuva, Imortilize'ın 24 Kasım tarihli Season 16 rehberinin erişilebilen 1–14 varyantına dayanır. Leveling boyunca iyi silahları ve uygun Aspect'leri düştükçe değiştir; 15–29 ve 30–70 için aynı dizilimin kesin optimal olduğunu varsayma.
+
+| Eşya yuvası | Aspect | Ne işe yarar? |
+|---|---|---|
+| **Kask** | Aspect of Debilitating Toxins | Zehirlenen hedeflere karşı savunmayı güçlendirir. |
+| **Zırh** | Aspect of Might | Withering Fist sonrasında hasar azaltma sağlar. |
+| **Eldiven** | Conceited Aspect | Bariyer aktifken hasarı artırır; bariyer yoksa bonus çalışmaz. |
+| **Pantolon** | Undying Aspect | Yetenek kullanırken can yeniler ve sürekli saldırıyı destekler. |
+| **Çizme** | Aspect of Haste | Hareket ettikçe hız kazanımı, gruplar arasında daha kısa geçiş. |
+| **Kolye** | Aspect of Supremacy | Ultimate ile ilişkili hasar yükleri; etkin Ultimate döngüsüne bağlı. |
+| **Yüzük 1** | Sapping Aspect | Yakındaki DoT etkisindeki hedeflerden Vigor kazanımını destekler. |
+| **Yüzük 2** | Neurotoxic Aspect | Hindered veya Weakened hedeflere fiziksel olmayan hasarı güçlendirir. |
+| **Silah** | Insatiable Aspect | Centipede hasarı; kontrol altındaki hedeflere daha güçlü etki. |
+
+### Alternatif build – D4Guides (Centipede / Jaguar)
+
+Chrix'in Thrash ve Centipede odaklı Season 16 düzeni. Bu ikinci tablo ayrı bir kurulumdur; iki tablodaki parçaları koşulsuz karıştırma.
+
+| Eşya yuvası | Aspect | Ne işe yarar? |
+|---|---|---|
+| **Kask** | Aspect of Disobedience | DoT uyguladıkça biriken hasar azaltma. |
+| **Zırh** | Juggernaut's Aspect | Armor karşılığında Evade bekleme süresi uzar. |
+| **Eldiven** | Aspect of the Moonrise | Thrash kullanımından saldırı hızı kazanımı. |
+| **Pantolon** | Aspect of Heavenly Strength | Çift el silah kullanırken savunma desteği. |
+| **Çizme** | Undying Aspect | Yetenek kullanımıyla iyileşme. |
+| **Kolye** | Aspect of Binding Morass | Yakındaki düşmanları yavaşlatır; kontrol sinerjisi. |
+| **Yüzük 1** | Accelerating Aspect | Core kritik vuruşlarından saldırı hızı kazanımı. |
+| **Yüzük 2** | Ferocious Aspect | Ferocity üst sınırını destekler. |
+| **Silah** | Insatiable Aspect | Centipede hasarını artırır; kontrol altındaki hedeflerde güçlenir. |
+
+### Aspect farm ve ekipman değiştirme
+
+- **Insatiable Aspect:** Uyumlu Legendary eşya düşürüp salvage ederek Codex'e ekle. Centipede ve kontrol sinerjisini koru.
+- **Aspect of Disobedience:** Halls of the Damned, Kehjistan (D4Guides).
+- **Aspect of Might:** Dark Ravine, Dry Steppes (D4Guides).
+- **Diğer Aspect'ler:** Codex ekranından uygun yuva ve elde etme koşulunu kontrol et. Yeni silahın DPS artışı yüksekse sırf Aspect uğruna eski silahı tutma.
 
 ### Affix öncelikleri
 
-Silah hasarı, Attack Speed, Movement Speed, Dexterity, Maximum Life, Vigor desteği ve savunma eksiklerine öncelik ver. Tam slot bazlı Tempering listesi henüz doğrulanmadı.
+Önce silah DPS; ardından Maximum Life, Dexterity, Armor/Resistances, Vigor sürekliliği, Movement Speed ve Attack Speed. Poison, Vulnerable ve skill rank yatırımlarını kullandığın varyanta göre değerlendir. Bu bir genel öncelik planıdır; kesin slot bazlı affix ve Tempering dağılımı henüz doğrulanmadı.
+
+Kaynaklar: [Mobalytics – Season 16](https://mobalytics.gg/diablo-4/builds/spiritborn-stinger-leveling-build-guide) · [D4Guides – Stinger](https://d4guides.gg/en/build/spiritborn-stinger-leveling) · [Insatiable Aspect](https://d4guides.gg/en/database/aspects/insatiable-aspect) · [Aspect of Supremacy](https://d4guides.gg/en/database/aspects/aspect-of-supremacy) · [Neurotoxic Aspect](https://d4guides.gg/en/database/aspects/neurotoxic-aspect)
 
 ## İsteğe bağlı Unique Items
 
