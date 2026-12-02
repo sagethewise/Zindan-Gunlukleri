@@ -286,7 +286,8 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:Arial,Helvetica,san
 .dd-reader-cover.dd-forever-cover{background:#07576e}
 .dd-reader-cover.dd-forever-cover img{object-fit:contain}
 /* Keep the Azeroth map and Midnight emblem legible without cropping. */
-.dd-guide-image.dd-azeroth-cover,.dd-reader-cover.dd-azeroth-cover{background:#a58a52}
+.dd-guide-image.dd-azeroth-cover{background:#a58a52}
+.dd-reader-cover.dd-azeroth-cover{background:linear-gradient(120deg,#071b30 0%,#16486a 50%,#0b2845 100%)}
 .dd-guide-image.dd-azeroth-cover img,.dd-reader-cover.dd-azeroth-cover img{object-fit:contain}
 .dd-guide-image.dd-midnight-cover,.dd-reader-cover.dd-midnight-cover{background:radial-gradient(ellipse at center,#201153 0%,#110c2e 65%,#090718 100%)}
 .dd-guide-image.dd-midnight-cover img,.dd-reader-cover.dd-midnight-cover img{object-fit:contain;padding:12px}
