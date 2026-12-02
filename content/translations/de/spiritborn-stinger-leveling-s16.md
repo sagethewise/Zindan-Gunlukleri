@@ -48,23 +48,52 @@ Stingerborn verbindet giftbasierten Nahkampf mit Mobilität und Vigor-Management
 
 D4Guides nutzt Thrash und Touch of Death als Alternative. Dies ist eine Prioritätenliste, keine vollständig verifizierte Punkteverteilung.
 
-## Ausrüstung und Aspekte
+## Ausrüstung und Aspektbelegung
 
-| Platz | Hauptvariante |
-|---|---|
-| Helm | Aspect of Debilitating Toxins |
-| Brust | Aspect of Might |
-| Handschuhe | Conceited Aspect |
-| Hose | Undying Aspect |
-| Stiefel | Aspect of Haste |
-| Amulett | Aspect of Supremacy |
-| Ring 1 | Sapping Aspect |
-| Ring 2 | Neurotoxic Aspect |
-| Waffe | Insatiable Aspect |
+### Hauptvariante – Mobalytics (Startaufbau Stufe 1–14)
 
-Alternativen sind Accelerating Aspect, Aspect of Disobedience und Aspect of Binding Morass. Halls of the Damned ist ein mögliches Codex-Ziel für Disobedience; vor Veröffentlichung prüfen.
+Diese neun Plätze folgen dem zugänglichen Aufbau für Stufe 1–14 aus Imortilize' Saison-16-Guide vom 24. November. Waffen und Aspekte beim Leveln verbessern; die Belegung ist nicht automatisch optimal für Stufe 15–29 oder 30–70.
 
-Priorität: Waffenschaden, Angriffs- und Bewegungstempo, Dexterity, maximales Leben, Vigor und fehlende Defensive. Die vollständige Tempering-Liste ist noch offen.
+| Ausrüstungsplatz | Aspekt | Zweck |
+|---|---|---|
+| **Helm** | Aspect of Debilitating Toxins | Verbessert die Defensive gegen vergiftete Ziele. |
+| **Brust** | Aspect of Might | Reduziert eingehenden Schaden nach Withering Fist. |
+| **Handschuhe** | Conceited Aspect | Erhöht Schaden bei aktiver Barriere; abhängig von ihrer Verfügbarkeit. |
+| **Hose** | Undying Aspect | Heilung beim Fertigkeitseinsatz unterstützt längere Kämpfe. |
+| **Stiefel** | Aspect of Haste | Bewegung steigert Tempo und verkürzt Wege zwischen Gruppen. |
+| **Amulett** | Aspect of Supremacy | Ultimate-abhängige Schadensstapel; abhängig vom Ultimate-Zyklus. |
+| **Ring 1** | Sapping Aspect | Unterstützt Vigor-Regeneration bei nahen Gegnern mit DoT. |
+| **Ring 2** | Neurotoxic Aspect | Verstärkt nichtphysischen Schaden gegen Hindered- oder Weakened-Ziele. |
+| **Waffe** | Insatiable Aspect | Verstärkt Centipede-Schaden, besonders gegen kontrollierte Ziele. |
+
+### Alternative – D4Guides (Centipede / Jaguar)
+
+Chrix' Saison-16-Aufbau mit Thrash und Centipede ist eine eigenständige Variante. Beide Belegungen nicht ohne Synergieprüfung mischen.
+
+| Ausrüstungsplatz | Aspekt | Zweck |
+|---|---|---|
+| **Helm** | Aspect of Disobedience | Kumulativer Schutz durch DoT. |
+| **Brust** | Juggernaut's Aspect | Mehr Rüstung auf Kosten der Evade-Abklingzeit. |
+| **Handschuhe** | Aspect of the Moonrise | Angriffstempo durch Thrash. |
+| **Hose** | Aspect of Heavenly Strength | Defensive mit Zweihandwaffe. |
+| **Stiefel** | Undying Aspect | Heilung beim Fertigkeitseinsatz. |
+| **Amulett** | Aspect of Binding Morass | Verlangsamt nahe Gegner und unterstützt Kontrolle. |
+| **Ring 1** | Accelerating Aspect | Angriffstempo durch kritische Core-Treffer. |
+| **Ring 2** | Ferocious Aspect | Unterstützt ein höheres Ferocity-Limit. |
+| **Waffe** | Insatiable Aspect | Verstärkt Centipede-Schaden gegen kontrollierte Ziele. |
+
+### Aspekte farmen und Ausrüstung wechseln
+
+- **Insatiable Aspect:** Durch Zerlegen eines passenden legendären Gegenstands freischalten. Centipede- und Kontrollsynergie beachten.
+- **Aspect of Disobedience:** Halls of the Damned, Kehjistan (D4Guides).
+- **Aspect of Might:** Dark Ravine, Dry Steppes (D4Guides).
+- **Weitere Aspekte:** Plätze und Bezugsquellen im Kodex prüfen. Eine deutlich schwächere Waffe nicht allein wegen ihres Aspekts behalten.
+
+### Affix-Prioritäten
+
+Zuerst Waffen-DPS, dann maximales Leben, Dexterity, Rüstung/Widerstände, Vigor-Verfügbarkeit, Bewegungs- und Angriffstempo. Gift, Vulnerable und Fertigkeitsränge passend zur Variante wählen. Genaue platzbezogene Affixe und Tempering sind noch nicht verifiziert.
+
+Quellen: [Mobalytics – Season 16](https://mobalytics.gg/diablo-4/builds/spiritborn-stinger-leveling-build-guide) · [D4Guides – Stinger](https://d4guides.gg/en/build/spiritborn-stinger-leveling) · [Insatiable Aspect](https://d4guides.gg/en/database/aspects/insatiable-aspect) · [Aspect of Supremacy](https://d4guides.gg/en/database/aspects/aspect-of-supremacy) · [Neurotoxic Aspect](https://d4guides.gg/en/database/aspects/neurotoxic-aspect)
 
 ## Optionale Unique-Gegenstände
 
