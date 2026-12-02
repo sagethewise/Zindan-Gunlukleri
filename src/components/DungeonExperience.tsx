@@ -9,7 +9,7 @@ import GuideCatalog from "./GuideCatalog";
 import GuideCards from "./GuideCards";
 import {GUIDE_CARD_SIZES,HOME_CARD_SIZES,HOME_VIDEO_SIZES,CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
 import BrandMark from "./BrandMark";
-import {isNews,type CatalogQuery} from "@/lib/content-kind";
+import {isGuide,isNews,type CatalogQuery} from "@/lib/content-kind";
 import HomeMotion from "./HomeMotion";
 const youtube="https://www.youtube.com/@gg_asli";
 async function getVideos(){const apiVideos=await fetchLatestChannelVideos();const latest=apiVideos.length>=4?apiVideos:await fetchPublicChannelVideos();if(latest.length>=4)return Array.from(new Map(latest.map(v=>[v.id,v])).values()).slice(0,4);const fallback=(await Promise.all([fetchYouTubeVideos("DnD"),fetchYouTubeVideos("BG3"),fetchYouTubeVideos("Diablo")])).flat();return Array.from(new Map([...apiVideos,...latest,...fallback].map(v=>[v.id,v])).values()).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).slice(0,4);}
@@ -32,7 +32,7 @@ const homeCopy={
 } as const;
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
- const posts=getAllPostsByType("oyun"),news=posts.filter(p=>isNews(p)).slice(0,4),guides=posts.filter(p=>!isNews(p)).slice(0,4);
+ const posts=getAllPostsByType("oyun"),news=posts.filter(p=>isNews(p)).slice(0,4),guides=posts.filter(isGuide).slice(0,4);
  const videos=await getVideos();
  return <div className="dd-shell dd-home"><HomeMotion/>
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>

@@ -23,15 +23,19 @@ const gossip = posts.find(p => p.slug === 'warcraft-2028-2029-roadmap-gossip');
 test('every published article belongs to exactly one shelf without losing older content', () => {
   const guides = kind.contentInView(posts, 'guides');
   const news = kind.contentInView(posts, 'news');
-  assert.equal(guides.length + news.length, posts.length);
-  assert.equal(new Set([...guides, ...news].map(p => p.slug)).size, posts.length);
+  const lore = kind.contentInView(posts, 'lore');
+  assert.equal(guides.length + news.length + lore.length, posts.length);
+  assert.equal(new Set([...guides, ...news, ...lore].map(p => p.slug)).size, posts.length);
+  assert.ok(lore.some(p => p.slug === 'wow-forever-al-aketh-rising-2026'));
+  assert.ok(!news.some(p => p.slug === 'wow-forever-al-aketh-rising-2026'));
+  assert.ok(!guides.some(p => p.slug === 'wow-forever-al-aketh-rising-2026'));
   assert.ok(guides.some(p => p.slug === 'barbarian-whirlwind-leveling-s16'));
   assert.ok(news.some(p => p.slug === 'wow-forever-hotfixes-december-1-2026'));
   assert.ok(news.some(p => p.slug === gossip.slug));
   for (const hub of hubs) {
     const pool = posts.filter(p => hub.slugs.includes(p.slug));
     assert.equal(pool.length, hub.slugs.length, `Missing hub content: ${hub.id}`);
-    assert.equal(kind.contentInView(pool, 'guides').length + kind.contentInView(pool, 'news').length, pool.length);
+    assert.equal(kind.contentViews.reduce((total, view) => total + kind.contentInView(pool, view).length, 0), pool.length);
   }
 });
 
@@ -44,14 +48,17 @@ test('only explicit Gossip is a rumor; official future announcements stay ordina
   assert.ok(!kind.isGossip({slug: 'example', metadata: {}}));
 });
 
-test('default shelves handle news-only hubs, explicit entry links and Gossip links', () => {
+test('default shelves handle news-only and lore-only hubs, explicit views and Gossip links', () => {
   assert.equal(kind.catalogView(posts, new URLSearchParams()), 'guides');
   const diabloV = posts.filter(p => hubs.find(h => h.id === 'diablo-v').slugs.includes(p.slug));
   assert.equal(kind.catalogView(diabloV, new URLSearchParams()), 'news');
   assert.equal(kind.catalogView([], new URLSearchParams()), 'guides');
   assert.equal(kind.catalogView(posts, new URLSearchParams('view=news')), 'news');
   assert.equal(kind.catalogView(posts, new URLSearchParams('view=invalid')), 'guides');
-  assert.equal(kind.catalogView(posts, new URLSearchParams('view=guides&gossip=1')), 'news');
+  assert.equal(kind.catalogView(posts, new URLSearchParams('view=guides&gossip=1')), 'guides');
+  assert.equal(kind.catalogView(posts, new URLSearchParams('gossip=1')), 'news');
+  assert.equal(kind.catalogView(posts, new URLSearchParams('view=lore&gossip=1')), 'lore');
+  assert.equal(kind.catalogView(kind.contentInView(posts, 'lore'), new URLSearchParams()), 'lore');
   const query = {view: 'news', q: 'Arthas & Azeroth', sort: 'oldest', gossip: '1', utm_source: ['one', 'two'], absent: undefined};
   const roundTrip = new URLSearchParams(kind.catalogQueryString(query));
   assert.equal(roundTrip.get('q'), query.q);
@@ -76,4 +83,21 @@ test('Gossip article has full localized text, sources and ordinary clean canonic
     assert.equal(article.dateModified, undefined);
     assert.ok(!('startDate' in article) && !('reviewRating' in article));
   }
+});
+
+
+test('Lore labels and reader destinations agree; Gossip theories remain in News', () => {
+  const alAketh = posts.find(p => p.slug === 'wow-forever-al-aketh-rising-2026');
+  assert.ok(alAketh.metadata.tags.includes('News') && alAketh.metadata.tags.includes('Lore'));
+  assert.equal(kind.contentKind(alAketh), 'lore');
+  assert.ok(kind.isLore(alAketh) && !kind.isNews(alAketh) && !kind.isGuide(alAketh));
+  for (const locale of ['tr', 'en', 'de']) {
+    assert.equal(kind.contentLabel(alAketh, locale), 'Lore');
+    assert.ok(kind.contentText[locale].readLore && kind.contentText[locale].loreEmpty);
+  }
+  const theory = {...gossip, metadata: {...gossip.metadata, tags: ['News', 'Lore', 'Gossip']}};
+  assert.equal(kind.contentKind(theory), 'news');
+  assert.ok(!kind.isLore(theory));
+  assert.deepEqual(kind.contentInView([theory, alAketh], 'lore', true), [alAketh]);
+  assert.deepEqual(kind.contentInView([theory, alAketh], 'news', true), [theory]);
 });
