@@ -5,7 +5,7 @@ featured: true
 summary: "1–70 leveling: Stinger, Spirit Hall, ekipman, Unique hedefleri, Rune ve Mercenary karşılaştırmaları."
 tags: ["Diablo IV", "Season 16", "Spiritborn", "Leveling", "Stinger"]
 slug: "spiritborn-stinger-leveling-s16"
-coverImage: "/images/diablo4.jpg"
+coverImage: "/images/builds/spiritborn-stinger-leveling-s16.webp"
 category: "Diablo IV"
 ---
 
