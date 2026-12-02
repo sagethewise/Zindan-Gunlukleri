@@ -1,5 +1,5 @@
 import Image from "next/image";
-import {Suspense} from "react";
+import {Suspense,type CSSProperties} from "react";
 import Link from "next/link";
 import {ArrowRight,ArrowUpRight,Play} from "lucide-react";
 import {hubs,designText,type Hub} from "@/lib/game-hubs";
@@ -51,7 +51,21 @@ export async function DungeonHome({locale}:{locale:Locale}){
 }
 export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){const d=designText[locale];return <div className="dd-shell dd-games-index"><section className="dd-page-head"><p className="dd-kicker">{d.gameLabel} / {hubs.length}</p><h1>{d.hubTitle}</h1><p>{d.hubIntro}</p></section><HubCards locale={locale}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
 export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query?:CatalogQuery}){
- const d=designText[locale],posts=getAllPostsByType("oyun").filter(p=>(hub.slugs as readonly string[]).includes(p.slug));const videos=hub.category?await fetchYouTubeVideos(hub.category):[];
- if(hub.id==="world-of-warcraft")return <div className="dd-shell dd-games-hub dd-warcraft-hub"><Link href={localizedPath(locale,"games")} className="dd-text-link dd-warcraft-back">← {d.back}</Link><section className="dd-warcraft-hero" aria-labelledby="warcraft-hub-title"><div className="dd-warcraft-hero-scene" aria-hidden="true"><div className="dd-warcraft-faction alliance"/><div className="dd-warcraft-faction horde"/></div><div className="dd-warcraft-hero-center"><div className="dd-warcraft-logo" aria-hidden="true"/><h1 id="warcraft-hub-title" className="sr-only">{hub.name}</h1><p className="dd-warcraft-brand">DUNGEON DIARIES</p><p className="dd-warcraft-subtitle">{hub.text[locale]}</p><a className="dd-warcraft-everpath" href="https://everpath.zindangunlukleri.com/" target="_blank" rel="noopener noreferrer">{({tr:"Everpath’i aç",en:"Open Everpath",de:"Everpath öffnen"}[locale])}<ArrowUpRight size={15}/></a></div></section><GuideCatalog posts={posts.map(({slug,metadata})=>({slug,metadata}))} locale={locale} hubId={hub.id} query={query}/></div>;
- return <div className="dd-shell dd-games-hub"><Link href={localizedPath(locale,"games")} className="dd-text-link">← {d.back}</Link><section className={"dd-hub-hero"+((hub.id==="magic-the-gathering"||hub.id==="diablo-v")?" dd-wow-hub dd-mtg-hub":"")}>{(hub.id==="magic-the-gathering"||hub.id==="diablo-v")?<div className="dd-mtg-art"><Image src={hub.image} alt={hub.name} fill sizes="(max-width:767px) 100vw, 850px" className="object-contain"/></div>:<Image priority src={hub.image} alt={hub.name} fill sizes={CONTENT_IMAGE_SIZES} className="object-cover"/>}<div className="dd-hub-fade"/><div className="dd-hub-hero-content"><p className="dd-kicker">{d.gameLabel}</p><h1>{hub.name}</h1><p>{hub.text[locale]}</p></div></section><GuideCatalog posts={posts.map(({slug,metadata})=>({slug,metadata}))} locale={locale} hubId={hub.id} query={query}/>{hub.category&&<section className="dd-section"><div className="dd-section-head"><div><h2>{d.videos}</h2><p>{d.videoNote}</p></div></div><VideoCards videos={videos} locale={locale}/></section>}</div>
+ const d=designText[locale],posts=getAllPostsByType("oyun").filter(p=>(hub.slugs as readonly string[]).includes(p.slug));
+ const videos=hub.category?await fetchYouTubeVideos(hub.category):[];
+ const warcraft=hub.id==="world-of-warcraft";
+ return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal" style={{"--hub-accent":hub.accent} as CSSProperties}>
+  <Link href={localizedPath(locale,"games")} className="dd-text-link dd-warcraft-back">← {d.back}</Link>
+  <section className="dd-warcraft-hero" aria-labelledby="game-hub-title">
+   {warcraft?<div className="dd-warcraft-hero-scene" aria-hidden="true"><div className="dd-warcraft-faction alliance"/><div className="dd-warcraft-faction horde"/></div>:<div className={"dd-portal-art"+(hub.id==="magic-the-gathering"?" is-logo":"")} aria-hidden="true"><Image priority src={hub.image} alt="" fill sizes={CONTENT_IMAGE_SIZES} className="object-cover"/></div>}
+   <div className="dd-warcraft-hero-center">
+    {warcraft&&<div className="dd-warcraft-logo" aria-hidden="true"/>}
+    <h1 id="game-hub-title" className={warcraft?"sr-only":"dd-portal-title"}>{hub.name}</h1>
+    <p className="dd-warcraft-brand">DUNGEON DIARIES</p><p className="dd-warcraft-subtitle">{hub.text[locale]}</p>
+    {warcraft&&<a className="dd-warcraft-everpath" href="https://everpath.zindangunlukleri.com/" target="_blank" rel="noopener noreferrer">{({tr:"Everpath’i aç",en:"Open Everpath",de:"Everpath öffnen"}[locale])}<ArrowUpRight size={15}/></a>}
+   </div>
+  </section>
+  <GuideCatalog posts={posts.map(({slug,metadata})=>({slug,metadata}))} locale={locale} hubId={hub.id} query={query}/>
+  {hub.category&&<section className="dd-section dd-portal-videos"><div className="dd-section-head"><div><h2>{d.videos}</h2><p>{d.videoNote}</p></div></div><VideoCards videos={videos} locale={locale}/></section>}
+ </div>
 }
