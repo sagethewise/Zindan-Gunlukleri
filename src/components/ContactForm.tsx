@@ -67,13 +67,13 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
           onSubmit={handleSubmit}
           aria-busy={status==="sending"}
           method="POST"
-          className="w-full max-w-md bg-white rounded-lg p-6 space-y-5"
+          className="w-full max-w-md dd-theme-surface rounded-lg p-6 space-y-5"
         >
           <input type="hidden" name="_subject" value="Dungeon Diaries — Contact"/>
           <div aria-hidden="true" className="hidden"><input type="text" name="_honey" tabIndex={-1} autoComplete="off"/></div>
           <div>
             <label htmlFor="name" className="block text-sm font-medium mb-1">
-              {m.name} <span className="text-red-500">*</span>
+              {m.name} <span className="text-red-400">*</span>
             </label>
             <input
               required
@@ -84,13 +84,13 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
               id="name"
               value={formData.name}
               onChange={handleChange}
-              className="w-full px-3 py-1.5 text-sm border border-gray-300 rounded-md bg-white text-gray-800"
+              className="w-full px-3 py-1.5 text-sm border rounded-md dd-theme-field"
             />
           </div>
 
           <div>
             <label htmlFor="email" className="block text-sm font-medium mb-1">
-              {m.email} <span className="text-red-500">*</span>
+              {m.email} <span className="text-red-400">*</span>
             </label>
             <input
               required
@@ -101,7 +101,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
               id="email"
               value={formData.email}
               onChange={handleChange}
-              className="w-full px-3 py-1.5 text-sm border border-gray-300 rounded-md bg-white text-gray-800"
+              className="w-full px-3 py-1.5 text-sm border rounded-md dd-theme-field"
             />
           </div>
 
@@ -117,7 +117,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
                       value={house}
                       checked={formData.house === house}
                       onChange={handleRadioChange}
-                      className="accent-red-600"
+                      className="accent-amber-400"
                     />
                     <span>{house}</span>
                   </label>
@@ -131,7 +131,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
               htmlFor="message"
               className="block text-sm font-medium mb-1"
             >
-              {m.message} <span className="text-red-500">*</span>
+              {m.message} <span className="text-red-400">*</span>
             </label>
             <textarea
               required
@@ -141,7 +141,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
               rows={4}
               value={formData.message}
               onChange={handleChange}
-              className="w-full px-3 py-1.5 text-sm border border-gray-300 rounded-md bg-white text-gray-800"
+              className="w-full px-3 py-1.5 text-sm border rounded-md dd-theme-field"
             ></textarea>
           </div>
 
@@ -149,12 +149,12 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
             <button
               type="submit"
               disabled={status==="sending"}
-              className="bg-red-600 hover:bg-red-700 text-white px-5 py-1.5 text-sm rounded-md font-medium transition disabled:opacity-60 disabled:cursor-not-allowed"
+              className="dd-theme-active px-5 py-1.5 text-sm rounded-md font-medium transition disabled:opacity-60 disabled:cursor-not-allowed"
             >
               {status==="sending"?copy.sending:m.send+" ✉️"}
             </button>
           </div>
-          {status!=="idle"&&status!=="sending"&&<p role={status==="success"?"status":"alert"} className={"rounded-md border p-3 text-sm "+(status==="success"?"border-green-200 bg-green-50 text-green-900":"border-amber-300 bg-amber-50 text-amber-950")}>{copy[status]}</p>}
+          {status!=="idle"&&status!=="sending"&&<p role={status==="success"?"status":"alert"} className={"rounded-md border p-3 text-sm "+(status==="success"?"dd-theme-success":"dd-theme-warning")}>{copy[status]}</p>}
           <p className="text-center text-sm"><a className="underline" href={"mailto:"+recipient}>{copy.email}: <span className="break-all">{recipient}</span></a></p>
         </form>
       </div>

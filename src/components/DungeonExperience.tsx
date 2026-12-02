@@ -28,7 +28,7 @@ function VideoCards({videos,locale,imageSizes=GUIDE_CARD_SIZES}:{videos:(VideoIt
 }
 function HomeVideoFallback({locale}:{locale:Locale}){
  const loading={tr:"Videolar yükleniyor…",en:"Loading videos…",de:"Videos werden geladen…"}[locale];
- return <div role="status" aria-busy="true"><span className="sr-only">{loading}</span><div className="dd-video-grid" aria-hidden="true">{Array.from({length:4},(_,i)=><div key={i} className="dd-guide-card"><div className="dd-guide-image" style={{background:"#e1dbcf"}}/><div className="dd-guide-info" style={{minHeight:104}}><span className="block h-3 w-1/2 rounded bg-stone-200"/><span className="block h-4 w-5/6 rounded bg-stone-200"/></div></div>)}</div></div>;
+ return <div role="status" aria-busy="true"><span className="sr-only">{loading}</span><div className="dd-video-grid" aria-hidden="true">{Array.from({length:4},(_,i)=><div key={i} className="dd-guide-card"><div className="dd-guide-image" style={{background:"var(--dd-raised)"}}/><div className="dd-guide-info" style={{minHeight:104}}><span className="block h-3 w-1/2 rounded dd-theme-skeleton"/><span className="block h-4 w-5/6 rounded dd-theme-skeleton"/></div></div>)}</div></div>;
 }
 async function HomeLatestVideos({locale}:{locale:Locale}){
  return <VideoCards videos={await getVideos()} locale={locale} imageSizes={HOME_VIDEO_SIZES}/>;

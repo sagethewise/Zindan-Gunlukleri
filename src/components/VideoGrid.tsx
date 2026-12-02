@@ -27,7 +27,7 @@ export default function VideoGrid({ videos, locale="tr" }: { videos: VideoItem[]
           </div>
           <div className="dd-guide-info">
             <div className="flex gap-2 mb-1">
-              <span className="bg-gray-200 text-gray-900 text-[10px] px-2 py-0.5 rounded-full">
+              <span className="dd-theme-raised text-[10px] px-2 py-0.5 rounded-full">
                 {video.category}
               </span>
               <span className="bg-red-600 text-white text-[10px] px-2 py-0.5 rounded-full">
@@ -37,7 +37,7 @@ export default function VideoGrid({ videos, locale="tr" }: { videos: VideoItem[]
 <h3 className="line-clamp-2">
   {video.title}
 </h3>
-            <p className="text-[11px] text-gray-500 flex items-center gap-1">
+            <p className="text-[11px] dd-theme-muted flex items-center gap-1">
               <FaCalendarAlt className="text-[10px]" />
               {new Date(video.date).toLocaleDateString(locale, {
                 year: "numeric",

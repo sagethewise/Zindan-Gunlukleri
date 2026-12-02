@@ -35,8 +35,8 @@ export default function VideoGalleryClient({ videos, locale="tr" }: { videos: Vi
                 onClick={() => setActiveCategory(cat === activeCategory ? "Hepsi" : cat)}
                 className={`px-4 py-1 text-sm font-medium rounded-full transition ${
                   cat === activeCategory
-                    ? "bg-[#304c3a] text-white"
-                    : "bg-white text-gray-800 hover:bg-stone-100"
+                    ? "dd-theme-active"
+                    : "dd-theme-choice"
                 }`}
               >
                 {cat === "Hepsi" ? m.all : cat}
@@ -51,14 +51,14 @@ export default function VideoGalleryClient({ videos, locale="tr" }: { videos: Vi
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               aria-label={m.search} placeholder={m.search}
-              className="w-full max-w-md px-4 py-2 border border-gray-300 rounded-md text-sm"
+              className="w-full max-w-md px-4 py-2 border dd-theme-field rounded-md text-sm"
             />
           </div>
         </div>
       </div>
 
       {/* 🎬 Video grid */}
-      {filtered.length ? <VideoGrid videos={filtered} locale={locale} /> : <p className="text-sm text-gray-600">{m.empty}</p>}
+      {filtered.length ? <VideoGrid videos={filtered} locale={locale} /> : <p className="text-sm dd-theme-muted">{m.empty}</p>}
     </>
   );
 }
