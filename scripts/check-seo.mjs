@@ -68,6 +68,23 @@ async function checkPage(e) {
     for (const [lang,url] of Object.entries(e.langs)) {
       check(alternates.some(l=>l.hreflang===lang&&l.href&&key(l.href)===key(url)),"HTML hreflang mismatch: "+lang);
     }
+    const schemas = [];
+    for (const match of raw.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+      try { const data=JSON.parse(match[1]); schemas.push(...(data["@graph"]??[data])); }
+      catch { errors.push(e.url+": invalid JSON-LD"); }
+    }
+    check(schemas.some(s=>s["@type"]==="Organization"),"missing Organization schema");
+    check(schemas.some(s=>s["@type"]==="WebSite"),"missing WebSite schema");
+    const path=new URL(e.url).pathname;
+    if (/^\/(?:oyun|en\/games|de\/spiele)\/[^/]+$/.test(path)) {
+      const article=schemas.find(s=>["NewsArticle","BlogPosting","Article"].includes(s["@type"]));
+      check(article && article.headline && article.image?.length && article.author?.name && article.url && key(article.url)===e.url,"missing or incomplete Article schema");
+      check(schemas.some(s=>s["@type"]==="BreadcrumbList"&&s.itemListElement?.length>=2),"missing article BreadcrumbList");
+      if(article&&!article.datePublished) warnings.push(e.url+": article datePublished absent");
+    }
+    for(const property of ["og:title","og:description","og:image","og:url"]) {
+      check([...html.matchAll(/<meta\b[^>]*>/gi)].map(m=>attrs(m[0])).some(m=>m.property===property&&m.content),"missing "+property);
+    }
     tested++;
   } catch (err) {errors.push(e.url+": "+err.message);}
 }

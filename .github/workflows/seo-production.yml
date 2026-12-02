@@ -1,0 +1,57 @@
+name: SEO production audit
+on:
+  pull_request:
+    branches: [master]
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      full_scan:
+        description: Scan every sitemap URL instead of the smoke sample
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  syntax:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate scripts
+        run: |
+          node --check scripts/check-seo.mjs
+          node --check scripts/indexnow.mjs
+  audit:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master') ||
+      (github.event_name == 'deployment_status' && github.event.deployment_status.state == 'success' &&
+      (github.event.deployment.production_environment == true || github.event.deployment.environment == 'Production'))
+    concurrency:
+      group: dungeon-diaries-seo-production
+      cancel-in-progress: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify reviewed production ancestry
+        run: git merge-base --is-ancestor HEAD origin/master
+      - name: Validate script syntax
+        run: |
+          node --check scripts/check-seo.mjs
+          node --check scripts/indexnow.mjs
+      - name: Verify public production SEO
+        env:
+          FULL_SCAN: ${{ inputs.full_scan }}
+        run: |
+          if [ "$FULL_SCAN" = "true" ]; then
+            node scripts/check-seo.mjs
+          else
+            node scripts/check-seo.mjs --sample
+          fi
