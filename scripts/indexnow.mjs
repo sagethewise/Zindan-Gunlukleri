@@ -44,7 +44,7 @@ const urls=[];
 for(const [url,exists] of candidates) {
   const response=await get(url);
   if(exists && response.ok && live.has(url)) urls.push(url);
-  else if(!exists && !live.has(url) && [404,410].includes(response.status)) urls.push(url);
+  else if(!exists && !live.has(url) && ([404,410].includes(response.status) || (response.ok && /<meta\\b[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(await response.text())))) urls.push(url);
   else throw new Error("Production does not match expected publication state: "+url+" ("+response.status+")");
   await response.body?.cancel();
 }
