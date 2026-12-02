@@ -1,4 +1,5 @@
 "use client";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export default function Questionnaire() {
   const options = [
@@ -16,7 +17,7 @@ export default function Questionnaire() {
       </p>
 
       <form
-        action="https://formsubmit.co/asliggiray@outlook.com"
+        action={"https://formsubmit.co/"+CONTACT_EMAIL}
         method="POST"
         className="space-y-3"
       >

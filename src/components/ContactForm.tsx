@@ -1,4 +1,5 @@
 "use client";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 import { useRef, useState, type FormEvent } from "react";
 import { messages, type Locale } from "@/lib/i18n";
@@ -8,7 +9,7 @@ const contactStatus={
   en:{sending:"Sending…",success:"Your message has been accepted for delivery. Thank you!",error:"We could not confirm delivery. Your details are preserved; try again or send us an email.",activation:"The message service is not yet active. Please contact us directly by email.",invalid:"Please enter your name and message.",email:"Send an email directly"},
   de:{sending:"Wird gesendet…",success:"Deine Nachricht wurde zur Zustellung angenommen. Vielen Dank!",error:"Die Zustellung konnte nicht bestätigt werden. Deine Angaben bleiben erhalten; versuche es erneut oder sende uns eine E-Mail.",activation:"Der Nachrichtendienst ist noch nicht aktiviert. Bitte kontaktiere uns direkt per E-Mail.",invalid:"Bitte gib deinen Namen und deine Nachricht ein.",email:"Direkt eine E-Mail senden"}
 } as const;
-const recipient="asliggiray@outlook.com";
+const recipient=CONTACT_EMAIL;
 
 export default function ContactForm({locale="tr"}:{locale?:Locale}) {
   const m=messages[locale],copy=contactStatus[locale];
@@ -154,7 +155,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
             </button>
           </div>
           {status!=="idle"&&status!=="sending"&&<p role={status==="success"?"status":"alert"} className={"rounded-md border p-3 text-sm "+(status==="success"?"border-green-200 bg-green-50 text-green-900":"border-amber-300 bg-amber-50 text-amber-950")}>{copy[status]}</p>}
-          <p className="text-center text-sm"><a className="underline" href={"mailto:"+recipient}>{copy.email}</a></p>
+          <p className="text-center text-sm"><a className="underline" href={"mailto:"+recipient}>{copy.email}: <span className="break-all">{recipient}</span></a></p>
         </form>
       </div>
     </section>
