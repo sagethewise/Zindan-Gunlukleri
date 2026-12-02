@@ -4,6 +4,9 @@ import type {PostSummary} from "./types";
 
 // Editorial connections take precedence over recency within the same game.
 export const guideConnections: Record<string, readonly string[]> = {
+  "wow-forever-class-population-december-2026": ["wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox"],
+  "wow-forever-rogue-mage-warlock-analysis": ["wow-forever-class-population-december-2026","wow-forever-hunter-level-60-paradox"],
+  "wow-forever-hunter-level-60-paradox": ["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis"],
   "azeroth-warcraft-universe-lore-guide": ["wow-forever-al-aketh-rising-2026", "wow-midnight-echoes-worldcore-december-2026", "wow-forever-legacy-system-guide"],
   "warcraft-2028-2029-roadmap-gossip": ["wow-new-executive-producer-ion-hazzikostas-2026", "wow-forever-legacy-system-guide", "wow-forever-al-aketh-rising-2026"],
   "wow-forever-camping-guide": ["wow-forever-crafted-raid-gear-professions-2026", "wow-forever-legacy-system-guide", "wow-forever-pouch-violet-dust-december-2026"],

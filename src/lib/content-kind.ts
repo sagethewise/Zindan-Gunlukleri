@@ -1,7 +1,7 @@
 import type {Locale} from "./i18n";
 import type {PostSummary} from "./types";
 
-export const contentViews = ["guides", "news", "lore"] as const;
+export const contentViews = ["guides", "news", "lore", "class-insights"] as const;
 export type ContentView = typeof contentViews[number];
 export type CatalogQuery = Record<string, string | string[] | undefined>;
 
@@ -12,6 +12,7 @@ export function isGossip(post: PostSummary) {
 export function contentKind(post: PostSummary): ContentView {
   if (isGossip(post)) return "news";
   if (post.metadata.tags?.includes("Lore")) return "lore";
+  if (post.metadata.tags?.includes("Class Insights")) return "class-insights";
   return post.metadata.tags?.includes("News") ? "news" : "guides";
 }
 
@@ -20,14 +21,14 @@ export const isLore = (post: PostSummary) => contentKind(post) === "lore";
 export const isGuide = (post: PostSummary) => contentKind(post) === "guides";
 
 export const contentText = {
-  tr: {guides:"Rehberler",news:"Haberler",lore:"Lore",readLore:"Lore’u oku",loreEmpty:"Bu oyun için lore içerikleri hazırlanıyor.",all:"Tüm içerikler",search:"Başlık veya konuda ara…",empty:"Bu filtrelere uygun içerik bulunamadı.",onlyGossip:"Yalnızca Gossip",gossip:"Gossip · Söylenti",notice:"Bu yazı doğrulanmamış iddiaları ve bunlara ilişkin değerlendirmeleri içerir. Resmî açıklamalar ve belirsiz kalan noktalar metinde belirtilmiştir.",readGossip:"İddiaları incele",newsLabel:"Haber",guideLabel:"Rehber",viewLabel:"İçerik türü",reset:"Filtreleri temizle",count:"içerik"},
-  en: {guides:"Guides",news:"News",lore:"Lore",readLore:"Read lore",loreEmpty:"Lore articles for this game are in the works.",all:"All content",search:"Search titles or topics…",empty:"No content matches these filters.",onlyGossip:"Gossip only",gossip:"Gossip · Rumor",notice:"This article discusses unconfirmed claims and our assessment of them. Official statements and unresolved details are identified in the text.",readGossip:"Explore the claims",newsLabel:"News",guideLabel:"Guide",viewLabel:"Content type",reset:"Clear filters",count:"articles"},
-  de: {guides:"Guides",news:"News",lore:"Lore",readLore:"Lore lesen",loreEmpty:"Lore-Beiträge für dieses Spiel sind in Vorbereitung.",all:"Alle Inhalte",search:"Titel oder Themen suchen…",empty:"Keine Inhalte entsprechen diesen Filtern.",onlyGossip:"Nur Gossip",gossip:"Gossip · Gerücht",notice:"Dieser Beitrag behandelt unbestätigte Behauptungen und unsere Einschätzung dazu. Offizielle Aussagen und offene Fragen sind im Text gekennzeichnet.",readGossip:"Behauptungen prüfen",newsLabel:"News",guideLabel:"Guide",viewLabel:"Inhaltstyp",reset:"Filter zurücksetzen",count:"Beiträge"},
+  tr: {"class-insights":"Class Analizleri",guides:"Rehberler",news:"Haberler",lore:"Lore",readLore:"Lore’u oku",loreEmpty:"Bu oyun için lore içerikleri hazırlanıyor.",all:"Tüm içerikler",search:"Başlık veya konuda ara…",empty:"Bu filtrelere uygun içerik bulunamadı.",onlyGossip:"Yalnızca Gossip",gossip:"Gossip · Söylenti",notice:"Bu yazı doğrulanmamış iddiaları ve bunlara ilişkin değerlendirmeleri içerir. Resmî açıklamalar ve belirsiz kalan noktalar metinde belirtilmiştir.",readGossip:"İddiaları incele",newsLabel:"Haber",guideLabel:"Rehber",viewLabel:"İçerik türü",reset:"Filtreleri temizle",count:"içerik"},
+  en: {"class-insights":"Class Insights",guides:"Guides",news:"News",lore:"Lore",readLore:"Read lore",loreEmpty:"Lore articles for this game are in the works.",all:"All content",search:"Search titles or topics…",empty:"No content matches these filters.",onlyGossip:"Gossip only",gossip:"Gossip · Rumor",notice:"This article discusses unconfirmed claims and our assessment of them. Official statements and unresolved details are identified in the text.",readGossip:"Explore the claims",newsLabel:"News",guideLabel:"Guide",viewLabel:"Content type",reset:"Clear filters",count:"articles"},
+  de: {"class-insights":"Klassenanalysen",guides:"Guides",news:"News",lore:"Lore",readLore:"Lore lesen",loreEmpty:"Lore-Beiträge für dieses Spiel sind in Vorbereitung.",all:"Alle Inhalte",search:"Titel oder Themen suchen…",empty:"Keine Inhalte entsprechen diesen Filtern.",onlyGossip:"Nur Gossip",gossip:"Gossip · Gerücht",notice:"Dieser Beitrag behandelt unbestätigte Behauptungen und unsere Einschätzung dazu. Offizielle Aussagen und offene Fragen sind im Text gekennzeichnet.",readGossip:"Behauptungen prüfen",newsLabel:"News",guideLabel:"Guide",viewLabel:"Inhaltstyp",reset:"Filter zurücksetzen",count:"Beiträge"},
 } as const;
 
 export function contentLabel(post: PostSummary, locale: Locale) {
   const text = contentText[locale];
-  return isGossip(post) ? text.gossip : isLore(post) ? text.lore : isNews(post) ? text.newsLabel : text.guideLabel;
+  return isGossip(post) ? text.gossip : isLore(post) ? text.lore : isNews(post) ? text.newsLabel : contentKind(post) === "class-insights" ? text["class-insights"] : text.guideLabel;
 }
 
 export function catalogQueryString(query: CatalogQuery = {}) {

@@ -24,8 +24,10 @@ test('every published article belongs to exactly one shelf without losing older 
   const guides = kind.contentInView(posts, 'guides');
   const news = kind.contentInView(posts, 'news');
   const lore = kind.contentInView(posts, 'lore');
-  assert.equal(guides.length + news.length + lore.length, posts.length);
-  assert.equal(new Set([...guides, ...news, ...lore].map(p => p.slug)).size, posts.length);
+  const insights = kind.contentInView(posts, 'class-insights');
+  assert.equal(insights.length, 3);
+  assert.equal(guides.length + news.length + lore.length + insights.length, posts.length);
+  assert.equal(new Set([...guides, ...news, ...lore, ...insights].map(p => p.slug)).size, posts.length);
   assert.ok(lore.some(p => p.slug === 'wow-forever-al-aketh-rising-2026'));
   assert.ok(!news.some(p => p.slug === 'wow-forever-al-aketh-rising-2026'));
   assert.ok(!guides.some(p => p.slug === 'wow-forever-al-aketh-rising-2026'));
@@ -100,4 +102,21 @@ test('Lore labels and reader destinations agree; Gossip theories remain in News'
   assert.ok(!kind.isLore(theory));
   assert.deepEqual(kind.contentInView([theory, alAketh], 'lore', true), [alAketh]);
   assert.deepEqual(kind.contentInView([theory, alAketh], 'news', true), [theory]);
+});
+
+
+test('Class Insights is a distinct localized shelf with complete articles', () => {
+  const translate = load('guide-translations').guideTranslation;
+  const content = load('translated-content').getTranslatedContent;
+  const slugs = ["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox"];
+  assert.equal(kind.catalogView(posts, new URLSearchParams('view=class-insights')), 'class-insights');
+  for (const slug of slugs) {
+    const post = posts.find(p => p.slug === slug);
+    assert.ok(post && kind.contentKind(post) === 'class-insights' && !kind.isNews(post) && !kind.isGuide(post));
+    for (const locale of ['tr','en','de']) {
+      const body = locale === 'tr' ? post.content : content(locale, slug);
+      assert.ok(body && body.includes('https://www.aotc.gg/forever/population/live'));
+      assert.ok(translate(post,locale).summary && kind.contentLabel(post,locale) === kind.contentText[locale]['class-insights']);
+    }
+  }
 });
