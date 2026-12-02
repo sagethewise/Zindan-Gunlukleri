@@ -1,12 +1,14 @@
 "use client";
 import {useMemo,useSyncExternalStore} from "react";
 import {usePathname} from "next/navigation";
-import {Search} from "lucide-react";
-import {messages,type Locale} from "@/lib/i18n";
+import {Search,BookOpen,Newspaper,ScrollText,Swords,BarChart3,Scale,PawPrint,ArrowUpRight} from "lucide-react";
+import Link from "next/link";
+import Image from "next/image";
+import {localizedPath,messages,type Locale} from "@/lib/i18n";
 import {designText,hubs} from "@/lib/game-hubs";
 import type {PostSummary} from "@/lib/types";
 import {guideTranslation} from "@/lib/guide-translations";
-import {catalogQueryString,catalogView,contentInView,contentText,contentViews,isGossip,type CatalogQuery,type ContentView} from "@/lib/content-kind";
+import {catalogQueryString,catalogView,contentInView,contentLabel,contentText,contentViews,isGossip,type CatalogQuery,type ContentView} from "@/lib/content-kind";
 import GuideCards from "./GuideCards";
 
 function subscribe(listener:()=>void) {
@@ -15,12 +17,16 @@ function subscribe(listener:()=>void) {
  return()=>{window.removeEventListener("popstate",listener);window.removeEventListener("dd-catalog-change",listener)};
 }
 const currentSearch=()=>window.location.search.slice(1);
+const tabIcons={guides:BookOpen,news:Newspaper,lore:ScrollText,"class-insights":Swords};
+const analysisSlugs=["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox"];
+const analysisIcons=[BarChart3,Scale,PawPrint];
+function WarcraftRows({posts,locale}:{posts:PostSummary[];locale:Locale}){return <div className="dd-warcraft-rows">{posts.map(p=>{const t=guideTranslation(p,locale),index=analysisSlugs.indexOf(p.slug),Icon=index<0?ArrowUpRight:analysisIcons[index];return <Link key={p.slug} href={localizedPath(locale,"games",p.slug)} className="dd-warcraft-row group"><div className="dd-warcraft-row-art">{p.metadata.coverImage?<Image src={p.metadata.coverImage} alt="" fill sizes="(max-width:700px) calc(100vw - 64px), (max-width:1300px) 38vw, 450px" className="object-cover"/>:<div className="dd-image-fallback">DD</div>}</div><div className="dd-warcraft-row-copy"><span className="dd-warcraft-row-kind"><Icon size={17} aria-hidden="true"/>{contentLabel(p,locale)}</span><h3>{t.title}</h3><p>{t.summary.replace(/\\*\\*/g,"")}</p><time dateTime={p.metadata.date}>{new Date(p.metadata.date).toLocaleDateString(locale,{day:"numeric",month:"short",year:"numeric"})}</time></div><Icon className="dd-warcraft-watermark" size={100} aria-hidden="true"/></Link>})}</div>}
 
 export default function GuideCatalog({posts,locale,hubId,query={}}:{posts:PostSummary[];locale:Locale;hubId?:string;query?:CatalogQuery}){
  const pathname=usePathname(),initialSearch=catalogQueryString(query);
  const searchString=useSyncExternalStore(subscribe,currentSearch,()=>initialSearch);
  const params=useMemo(()=>new URLSearchParams(searchString),[searchString]);
- const d=designText[locale],m=messages[locale],copy=contentText[locale];
+ const d=designText[locale],m=messages[locale],copy=contentText[locale],warcraft=hubId==="world-of-warcraft";
  const requestedGame=params.get("game")??"";
  const filter=hubId??(hubs.some(h=>h.id===requestedGame)?requestedGame:""),search=params.get("q")??"",sort=params.get("sort")==="oldest"?"oldest":"newest";
  const pool=useMemo(()=>posts.filter(p=>!filter||hubs.some(h=>h.id===filter&&(h.slugs as readonly string[]).includes(p.slug))),[posts,filter]);
@@ -35,10 +41,10 @@ export default function GuideCatalog({posts,locale,hubId,query={}}:{posts:PostSu
   window.dispatchEvent(new Event("dd-catalog-change"));
  }
  function viewHref(next:ContentView){const url=new URLSearchParams(searchString);url.set("view",next);if(next!=="news")url.delete("gossip");return pathname+"?"+url.toString()+"#articles"}
- return <section id="articles" className="dd-section dd-content-catalog" aria-label={copy.all}>
+ return <section id="articles" className={"dd-section dd-content-catalog"+(warcraft?" dd-warcraft-catalog":"")} aria-label={copy.all}>
   <div className="dd-section-head"><h2>{copy.all}</h2><span className="dd-kicker" aria-live="polite" aria-atomic="true">{filtered.length} / {pool.length} {copy.count}</span></div>
-  <nav className="dd-content-switch" aria-label={copy.viewLabel}>{contentViews.filter(next=>next!=="class-insights"||counts[next]>0||view===next).map(next=><a key={next} href={viewHref(next)} aria-current={view===next?"page":undefined} onClick={event=>{if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();update({view:next,gossip:next!=="news"?null:params.get("gossip")})}}>{copy[next]} <span>{counts[next]}</span></a>)}</nav>
+  <nav className="dd-content-switch" aria-label={copy.viewLabel}>{contentViews.filter(next=>next!=="class-insights"||counts[next]>0||view===next).map(next=>{const Icon=tabIcons[next];return <a key={next} href={viewHref(next)} aria-current={view===next?"page":undefined} onClick={event=>{if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();update({view:next,gossip:next!=="news"?null:params.get("gossip")})}}>{warcraft&&<Icon size={22} aria-hidden="true"/>}{copy[next]} <span>{counts[next]}</span></a>})}</nav>
   <div className="dd-filter"><label className="dd-search"><Search size={18}/><input aria-label={copy.search} placeholder={copy.search} value={search} onChange={e=>update({q:e.target.value||null},true)}/></label>{!hubId&&<select aria-label={d.filter} value={filter} onChange={e=>update({game:e.target.value||null,view,gossip:gossipOnly?"1":null})}><option value="">{m.all}</option>{hubs.filter(h=>h.slugs.length).map(h=><option key={h.id} value={h.id}>{h.name}</option>)}</select>}<select aria-label={d.latest} value={sort} onChange={e=>update({sort:e.target.value==="newest"?null:e.target.value})}><option value="newest">{d.latest}</option><option value="oldest">{d.oldest}</option></select>{view==="news"&&hasGossip&&<label className="dd-gossip-filter"><input type="checkbox" checked={gossipOnly} onChange={e=>update({view:"news",gossip:e.target.checked?"1":null})}/>{copy.onlyGossip}</label>}</div>
-  {filtered.length?<GuideCards posts={filtered} locale={locale}/>:<div className="dd-empty"><p>{view==="lore"&&!counts.lore?copy.loreEmpty:copy.empty}</p>{(search||gossipOnly||filter&&!hubId)&&<button type="button" className="dd-text-link" onClick={()=>update({q:null,gossip:null,game:null,sort:null,view:null})}>{copy.reset}</button>}</div>}
+  {filtered.length?(warcraft?<WarcraftRows posts={filtered} locale={locale}/>:<GuideCards posts={filtered} locale={locale}/>):<div className="dd-empty"><p>{view==="lore"&&!counts.lore?copy.loreEmpty:copy.empty}</p>{(search||gossipOnly||filter&&!hubId)&&<button type="button" className="dd-text-link" onClick={()=>update({q:null,gossip:null,game:null,sort:null,view:null})}>{copy.reset}</button>}</div>}
  </section>
 }
