@@ -5,7 +5,7 @@ import { isLocale, messages,localizedPath,locales,type Section } from "@/lib/i18
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/react";
-import { pageMetadata, serializeJsonLd, siteSchema, SITE_NAME } from "@/lib/seo";
+import { pageMetadata, serializeJsonLd, siteSchema, SITE_NAME, HOME_TITLE, BRAND_ICON } from "@/lib/seo";
 import { LANGUAGE_CHOICE_COOKIE, LANGUAGE_DISMISSED_COOKIE, suggestedLanguage } from "@/lib/language-preference";
 
 export async function generateMetadata() {
@@ -14,7 +14,7 @@ export async function generateMetadata() {
   const path=(await headers()).get("x-dd-path")??"/";
   const sections:Section[]=["home","games","videos","about","contact"];
   const section=sections.find(s=>localizedPath(locale,s)===path);
-  return pageMetadata({title:SITE_NAME,description:messages[locale].description,locale,path,languages:section?Object.fromEntries(locales.map(l=>[l,localizedPath(l,section)])):undefined});
+  return {...pageMetadata({title:section==="home"?HOME_TITLE:SITE_NAME,description:messages[locale].description,locale,path,languages:section?Object.fromEntries(locales.map(l=>[l,localizedPath(l,section)])):undefined}),icons:{icon:[{url:BRAND_ICON,type:"image/png",sizes:"144x144"}],apple:[{url:BRAND_ICON,sizes:"144x144",type:"image/png"}]}};
 }
 
 export default async function RootLayout({ children }: { children: ReactNode }) {

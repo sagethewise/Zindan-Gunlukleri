@@ -1,5 +1,5 @@
 import type {CatalogQuery} from "@/lib/content-kind";
-import {articleMetadata,pageMetadata} from "@/lib/seo";
+import {articleMetadata,pageMetadata,HOME_TITLE} from "@/lib/seo";
 import {notFound} from "next/navigation";
 import type {Metadata} from "next";
 import {localizedPath,messages,locales,type Locale,type Section} from "@/lib/i18n";
@@ -33,7 +33,7 @@ export async function generateMetadata({params}:{params:Params}):Promise<Metadat
  const languages=Object.fromEntries(locales.map(l=>[l,localizedPath(l,section,suffix.map((s,i)=>section==="forge"&&i===0&&suffix.length===2?(l==="de"?"saison":"season"):s).join("/"))]));
  if(section==="games"&&suffix.length===2){const hub=findHub(suffix[1]);if(!hub)notFound();return pageMetadata({title:hub.name,description:hub.text[locale],locale,path,languages,image:hub.image})}
  if(section==="games"&&suffix.length===1){const post=getAllPostsByType("oyun").find(p=>p.slug===suffix[0]);if(!post)notFound();const translated=getTranslatedContent(locale,post.slug);const t=guideTranslation(post,locale);const metadata=articleMetadata({post,title:t.title,description:t.summary,locale,path:translated?path:localizedPath("tr","games",post.slug),authorPath:localizedPath(locale,"about"),languages:Object.fromEntries(locales.filter(l=>l==="tr"||getTranslatedContent(l,post.slug)).map(l=>[l,localizedPath(l,"games",post.slug)]))});return translated?metadata:{...metadata,robots:{index:false,follow:true},alternates:{canonical:localizedPath("tr","games",post.slug)}}}
- return pageMetadata({title:section==="home"?"Dungeon Diaries":m[section],description:m.description,locale,path,languages});
+ return pageMetadata({title:section==="home"?HOME_TITLE:m[section],description:m.description,locale,path,languages});
 }
 export default async function Page({params,searchParams}:{params:Params;searchParams:Promise<CatalogQuery>}){
  const {lang,parts}=await params;const {locale,section,suffix}=resolve(lang,parts);

@@ -5,6 +5,8 @@ import type { Post } from "./types";
 
 export const SITE_URL = "https://zindangunlukleri.com";
 export const SITE_NAME = "Dungeon Diaries";
+export const HOME_TITLE = "Dungeon Diaries – Zindan Günlükleri";
+export const BRAND_ICON = "/brand-icon.png";
 export const SOCIAL_IMAGE = `${SITE_URL}/social-image`;
 const ogLocales: Record<Locale, string> = { tr: "tr_TR", en: "en_GB", de: "de_DE" };
 
@@ -79,7 +81,7 @@ const articleSeoTitles: Record<string, Record<Locale, string>> = {
 
 export function searchTitle(title: string): string {
   const clean = title.replace(/\s+/g, " ").trim();
-  if (clean === SITE_NAME) return clean;
+  if (clean === SITE_NAME || clean === HOME_TITLE) return clean;
   const branded = `${clean} | ${SITE_NAME}`;
   if (branded.length <= 60) return branded;
   if (clean.length <= 60) return clean;
@@ -125,11 +127,11 @@ export function articleMetadata(args: PageSeo & { post: Post; authorPath: string
 }
 
 export function organizationSchema() {
-  return { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL, sameAs: ["https://www.youtube.com/@gg_asli", "https://www.instagram.com/zindan_gunlukleri/"] };
+  return { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, alternateName: "Zindan Günlükleri", logo: absoluteUrl(BRAND_ICON), url: SITE_URL, sameAs: ["https://www.youtube.com/@gg_asli", "https://www.instagram.com/zindan_gunlukleri/"] };
 }
 
 export function siteSchema() {
-  return { "@context": "https://schema.org", "@graph": [organizationSchema(), { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL, inLanguage: ["tr", "en", "de"], publisher: { "@id": `${SITE_URL}/#organization` } }] };
+  return { "@context": "https://schema.org", "@graph": [organizationSchema(), { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, alternateName: "Zindan Günlükleri", url: SITE_URL, inLanguage: ["tr", "en", "de"], publisher: { "@id": `${SITE_URL}/#organization` } }] };
 }
 
 export function articleSchema({ post, title, description, locale, path, breadcrumbs }: PageSeo & { post: Post; breadcrumbs: { name: string; path: string }[] }) {
