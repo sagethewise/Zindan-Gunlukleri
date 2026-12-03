@@ -2,6 +2,7 @@
 import {useState} from "react";
 import type {Locale} from "@/lib/i18n";
 import styles from "./ClassAnalytics.module.css";
+import EverlootAnalytics from "./EverlootAnalytics";
 
 const data=[
  {name:"Hunter",de:"Jäger",color:"#AAD372",pop:15.3,rate:4.4,count:55287},
@@ -22,12 +23,15 @@ const copy={
 } as const;
 const metrics:Metric[]=["rate","pop","count"];
 export default function ClassAnalytics({locale}:{locale:Locale}){
+ const [source,setSource]=useState<"aotc"|"everloot">("aotc");
  const [metric,setMetric]=useState<Metric>("rate");
  const t=copy[locale],fmt=new Intl.NumberFormat(locale,{maximumFractionDigits:1,minimumFractionDigits:1}),int=new Intl.NumberFormat(locale),name=(c:typeof data[number])=>locale==="de"?c.de:c.name;
  const sorted=[...data].sort((a,b)=>b[metric]-a[metric]),max=metric==="rate"?8:metric==="pop"?16:70000;
  const val=(v:number)=>metric==="count"?int.format(v):locale==="tr"?"%"+fmt.format(v):fmt.format(v)+"%";
  return <section className={styles.panel} aria-label={t.title}>
-  <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker}>DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>{t.snapshot}</span></div></div>
+  <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker}>DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>{source==="aotc"?t.snapshot:"Everloot · "+({tr:"Haftalık örneklem",en:"Weekly sample",de:"Wöchentliche Stichprobe"}[locale])}</span></div></div>
+  <div className={styles.tabs} role="group" aria-label={{tr:"Veri kaynağı",en:"Data source",de:"Datenquelle"}[locale]}><button type="button" aria-pressed={source==="aotc"} onClick={()=>setSource("aotc")}>AOTC · {{tr:"Tarihsel",en:"Historical",de:"Historisch"}[locale]}</button><button type="button" aria-pressed={source==="everloot"} onClick={()=>setSource("everloot")}>Everloot · {{tr:"Haftalık",en:"Weekly",de:"Wöchentlich"}[locale]}</button></div>
+  {source==="everloot"?<EverlootAnalytics locale={locale}/>:<>
   <div className={styles.stats}>
    <div><span>{t.classes}</span><strong>09</strong></div>
    <div><span>{t.popular}</span><strong style={{color:"#AAD372"}}>{locale==="de"?"Jäger":"Hunter"}</strong><small>{locale==="tr"?"%15,3":"15.3%"}</small></div>
@@ -40,6 +44,7 @@ export default function ClassAnalytics({locale}:{locale:Locale}){
    <div className={styles.rows} aria-live="polite">{sorted.map((c,i)=><div key={c.name} className={styles.row}><span className={styles.rank}>{String(i+1).padStart(2,"0")}</span><span className={styles.name} style={{color:c.name==="Shaman"?"#68B5FF":c.color}}>{name(c)}</span><div className={styles.track}><div className={styles.bar} style={{width:(100*c[metric]/max)+"%",background:c.color}}/></div><strong className={styles.value}>{val(c[metric])}</strong></div>)}</div>
    <a className={styles.source} href="https://www.aotc.gg/forever/population/live" target="_blank" rel="noreferrer">{t.source} ↗</a>
   </div>
+  </>}
   <h3 className={styles.articleHeading}>{t.articles}</h3>
  </section>
 }
