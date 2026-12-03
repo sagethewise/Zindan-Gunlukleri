@@ -7,6 +7,7 @@ import Image from "next/image";
 import {localizedPath,messages,type Locale} from "@/lib/i18n";
 import {designText,hubs} from "@/lib/game-hubs";
 import type {PostSummary} from "@/lib/types";
+import {tagSearchText} from "@/lib/tag-translations";
 import {guideTranslation} from "@/lib/guide-translations";
 import {catalogQueryString,contentInView,contentLabel,contentText,contentViews,isGossip,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
 import GuideCards from "./GuideCards";
@@ -36,7 +37,7 @@ export default function GuideCatalog({posts,locale,hubId,query={}}:{posts:PostSu
  const analyticsLabel={tr:"Forever Analytics",en:"Forever Analytics",de:"Forever-Statistik"}[locale];
  const counts={guides:contentInView(pool,"guides").length,news:contentInView(pool,"news").length,lore:contentInView(pool,"lore").length,"class-insights":contentInView(pool,"class-insights").length};
  const hasGossip=pool.some(isGossip);
- const filtered=useMemo(()=>contentInView(pool,view,gossipOnly).filter(p=>{const t=guideTranslation(p,locale);return (t.title+" "+t.summary+" "+(p.metadata.tags??[]).join(" ")).toLocaleLowerCase(locale).includes(search.toLocaleLowerCase(locale));}).sort((a,b)=>sort==="newest"?Date.parse(b.metadata.date)-Date.parse(a.metadata.date):Date.parse(a.metadata.date)-Date.parse(b.metadata.date)),[pool,locale,view,gossipOnly,search,sort]);
+ const filtered=useMemo(()=>contentInView(pool,view,gossipOnly).filter(p=>{const t=guideTranslation(p,locale);return (t.title+" "+t.summary+" "+tagSearchText(p.metadata.tags??[],locale)).toLocaleLowerCase(locale).includes(search.toLocaleLowerCase(locale));}).sort((a,b)=>sort==="newest"?Date.parse(b.metadata.date)-Date.parse(a.metadata.date):Date.parse(a.metadata.date)-Date.parse(b.metadata.date)),[pool,locale,view,gossipOnly,search,sort]);
  function update(values:Record<string,string|null>,replace=false){
   const url=new URL(window.location.href);
   for(const [key,value] of Object.entries(values)){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key)}

@@ -37,7 +37,7 @@ async function HomeLatestVideos({locale}:{locale:Locale}){
 const homeCopy={
  tr:{news:"Diyarlardan Haberler",newsIntro:"Oyun dünyalarından en yeni gelişmeler, duyurular ve sezon haberleri.",guides:"Oyuncu Rehberleri",guideIntro:"Build’ler, başlangıç rehberleri ve maceralarını kolaylaştıracak ipuçları.",videos:"YouTube'da İzle",videoIntro:"Kanalımıza yüklenen son videolar. Birlikte keşfetmeye devam ediyoruz.",newsLabel:"HABERLER",guideLabel:"REHBERLER",videoLabel:"VİDEOLAR"},
  en:{news:"News from the Realms",newsIntro:"The latest updates, announcements and seasons across gaming worlds.",guides:"Player Guides",guideIntro:"Builds, beginner guides and tips for your next adventure.",videos:"Watch on YouTube",videoIntro:"The newest uploads from our channel. Keep exploring with us.",newsLabel:"NEWS",guideLabel:"GUIDES",videoLabel:"VIDEOS"},
- de:{news:"Nachrichten aus den Reichen",newsIntro:"Aktuelle Meldungen, Ankündigungen und Saisons aus der Spielewelt.",guides:"Spielerguides",guideIntro:"Builds, Einsteigerguides und Tipps für dein nächstes Abenteuer.",videos:"Auf YouTube ansehen",videoIntro:"Die neuesten Uploads unseres Kanals. Entdecke die Welten mit uns.",newsLabel:"NEWS",guideLabel:"GUIDES",videoLabel:"VIDEOS"}
+ de:{news:"Nachrichten aus den Reichen",newsIntro:"Aktuelle Meldungen, Ankündigungen und Saisons aus der Spielewelt.",guides:"Spielleitfäden",guideIntro:"Charakteraufbauten, Einsteigerleitfäden und Tipps für dein nächstes Abenteuer.",videos:"Auf YouTube ansehen",videoIntro:"Die neuesten Uploads unseres Kanals. Entdecke die Welten mit uns.",newsLabel:"NACHRICHTEN",guideLabel:"LEITFÄDEN",videoLabel:"VIDEOS"}
 } as const;
 function ForeverAnalyticsFeature({locale}:{locale:Locale}){
  const t={
@@ -52,7 +52,7 @@ export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
  const posts=getAllPostsByType("oyun"),news=posts.filter(p=>isNews(p)).slice(0,4),guides=posts.filter(isGuide).slice(0,4);
  return <div className="dd-shell dd-home"><HomeMotion/>
-  <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
+  <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption" lang="en">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
   <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#latest-videos"><span>03</span>{copy.videos}<ArrowRight size={15}/></a></nav>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=news#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <ForeverAnalyticsFeature locale={locale}/>
@@ -72,7 +72,7 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
    <div className="dd-warcraft-hero-center">
     {warcraft&&<div className="dd-warcraft-logo" aria-hidden="true"/>}
     <h1 id="game-hub-title" className={warcraft?"sr-only":"dd-portal-title"}>{hub.name}</h1>
-    <p className="dd-warcraft-brand">DUNGEON DIARIES</p><p className="dd-warcraft-subtitle">{hub.text[locale]}</p>
+    <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p><p className="dd-warcraft-subtitle">{hub.text[locale]}</p>
     {warcraft&&<a className="dd-warcraft-everpath" href="https://everpath.zindangunlukleri.com/" target="_blank" rel="noopener noreferrer">{({tr:"Everpath’i aç",en:"Open Everpath",de:"Everpath öffnen"}[locale])}<ArrowUpRight size={15}/></a>}
    </div>
   </section>
