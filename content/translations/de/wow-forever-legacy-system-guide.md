@@ -1,64 +1,64 @@
-Legacy bietet kontoweiten Fortschritt durch Charaktere, Berufe und Erkundung. Entscheidend ist die Unterscheidung zwischen insgesamt verdienten Punkten und den Punkten, die ein Charakter ausgeben darf.
+Vermächtnissystem bietet kontoweiten Fortschritt durch Charaktere, Berufe und Erkundung. Entscheidend ist die Unterscheidung zwischen insgesamt verdienten Punkten und den Punkten, die ein Charakter ausgeben darf.
 
-**Zuletzt geprüft: 2. Dezember 2026.** Die Systemregeln stammen aus Blizzards Erklärungen. Gekennzeichnete Perk- und Belohnungsdetails verwenden ForeverDB.nets Daten aus Clientbuild **1.60.1.71139**.
+**Zuletzt geprüft: 2. Dezember 2026.** Die Systemregeln stammen aus Blizzards Erklärungen. Gekennzeichnete Vermächtnisbonus- und Belohnungsdetails verwenden ForeverDB.nets Daten aus Clientbuild **1.60.1.71139**.
 
-## Wie wird Legacy freigeschaltet?
+## Wie wird Vermächtnissystem freigeschaltet?
 
-Der Zugang öffnet sich mit dem ersten Legacy Point. Der übliche Weg ist **Stufe 25**; alternativ gelten **Fertigkeit 150 in einem primären Nicht-Sammelberuf** oder die Erkundung der gesamten Weltkarte. Standardtaste für das Fenster ist **Y**.
+Der Zugang öffnet sich mit dem ersten Vermächtnispunkt. Der übliche Weg ist **Stufe 25**; alternativ gelten **Fertigkeit 150 in einem primären Nicht-Sammelberuf** oder die Erkundung der gesamten Weltkarte. Standardtaste für das Fenster ist **Y**.
 
-Lest die Berufsbedingung in der [offiziellen Erklärung](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system) genau: Die gleiche Fertigkeit in Herbalism, Mining oder Skinning sollte nicht automatisch gleichgesetzt werden.
+Lest die Berufsbedingung in der [offiziellen Erklärung](https://worldofwarcraft.blizzard.com/de-de/news/24307383) genau: Die gleiche Fertigkeit in Kräuterkunde, Bergbau oder Kürschnerei sollte nicht automatisch gleichgesetzt werden.
 
 ## Woher kommen die Punkte?
 
 | Kategorie | Gesamt zum Start | Ziel |
 | --- | ---: | --- |
-| Classes | 27 | Stufen 25, 45 und 60 je Klasse |
-| Tradeskills | 18 | Herstellungsberufe auf 150, 225 und 300 |
+| Klassen | 27 | Stufen 25, 45 und 60 je Klasse |
+| Berufsfertigkeiten | 18 | Herstellungsberufe auf 150, 225 und 300 |
 | PvP | 12 | Ränge, Ruf und Saisonreise |
-| Adventure | 2 | Welterkundung und Lord-Valthalak-Reihe |
+| Abenteuer | 2 | Welterkundung und Lord-Valthalak-Reihe |
 | Dungeons | 3 | Dungeonziele in drei Stufengruppen |
-| Raids | 3 | Onyxia, Hyjal Summit und Barrow Deeps |
+| Schlachtzüge | 3 | Onyxia, Hyjalgipfel und Tiefengrabhügel |
 | **Gesamt** | **65** | Kontoweiter Herausforderungspool |
 
-[Jede Herausforderung gibt einen Punkt](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system), kontoweit für Nicht-Hardcore-Charaktere. Wir empfehlen die Fortschrittskontrolle im Herausforderungsfenster. Plant keine unbegrenzten Punkte durch wiederholtes Erreichen desselben Klassenmeilensteins.
+[Jede Herausforderung gibt einen Punkt](https://worldofwarcraft.blizzard.com/de-de/news/24307383), kontoweit für Nicht-Hardcore-Charaktere. Wir empfehlen die Fortschrittskontrolle im Herausforderungsfenster. Plant keine unbegrenzten Punkte durch wiederholtes Erreichen desselben Klassenmeilensteins.
 
 ## Was bedeutet das 16-Punkte-Limit?
 
 Zum Start kann jeder Charakter **16 Punkte** in seinen Bäumen ausgeben. Das Konto kann mehr verdienen; weiterer Fortschritt trägt auch zu Sammlungsbelohnungen bei. Die Charaktere verteilen ihre gemeinsamen Punkte unabhängig voneinander.
 
-[Blizzards Deep Dive](https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap) erklärt diese Unterscheidung. Bei zwei Charakteren könntet ihr einen auf Handwerk und den anderen auf Reisen und Erkundung ausrichten. Fragt getrennt: „Wie viele Punkte hat mein Konto verdient?“ und „Wie viele darf dieser Charakter ausgeben?“.
+[Blizzards Deep Dive](https://worldofwarcraft.blizzard.com/de-de/news/24303313) erklärt diese Unterscheidung. Bei zwei Charakteren könntet ihr einen auf Handwerk und den anderen auf Reisen und Erkundung ausrichten. Fragt getrennt: „Wie viele Punkte hat mein Konto verdient?“ und „Wie viele darf dieser Charakter ausgeben?“.
 
 ## Welche Optionen bieten die drei Bäume?
 
-| Baum | Perk | Hauptzweck |
+| Baum | Vermächtnisbonus | Hauptzweck |
 | --- | --- | --- |
-| Professions | Working Overtime | Chance auf Fertigkeitspunkte |
-| Professions | Bountiful Harvest | Scarce-Materialien finden |
-| Professions | Bartering | Händlerrabatte |
-| Professions | Performance Bonus | Merchant’s Favor |
-| Professions | Master Chef | Zusätzliche Kochergebnisse |
-| Professions | Luremaster | Zusätzliche Fische |
-| Professions | Dedicated Study | Fertigkeit oder Essence |
-| Adventure | Well Rested | Erholungsbonus ansammeln |
-| Adventure | Thrill of Adventure | Regeneration nach Todesstößen |
-| Adventure | High Alert | Verstohlenheit entdecken |
-| Adventure | Field Guide | Lager-Abklingzeit |
-| Adventure | Field Medicine | Bandagen-Nachwirkung |
-| Adventure | Talented | Frühere Talentpunkte |
-| Adventure | Frequent Flier | Flugvorteile |
-| Resourcefulness | Gourmand | Dauer von Nahrungsbuffs |
-| Resourcefulness | The Quick and the Dead | Erholung nach dem Tod |
-| Resourcefulness | Reinforce | Haltbarkeitsverlust |
-| Resourcefulness | For Great Honor | Ehre |
-| Resourcefulness | Permanence | Buffdauer |
-| Resourcefulness | Diplomat | Ruf |
-| Resourcefulness | Reagent Economy | Reagenzienbedarf |
+| Berufe | Überstunden machen | Chance auf Fertigkeitspunkte |
+| Berufe | Reiche Ernte | seltene Materialien finden |
+| Berufe | Feilschen | Händlerrabatte |
+| Berufe | Leistungszulage | Händlerwohlwollen |
+| Berufe | Meisterkoch | Zusätzliche Kochergebnisse |
+| Berufe | Ködermeister | Zusätzliche Fische |
+| Berufe | Konzentriertes Lernen | Fertigkeit oder Elementaressenz |
+| Abenteuer | Gut ausgeruht | Erholungsbonus ansammeln |
+| Abenteuer | Nervenkitzel des Abenteuers | Regeneration nach Todesstößen |
+| Abenteuer | Aufmerksamkeit | Verstohlenheit entdecken |
+| Abenteuer | Feldkompendium | Lager-Abklingzeit |
+| Abenteuer | Feldmedizin | Bandagen-Nachwirkung |
+| Abenteuer | Talentiert | Frühere Talentpunkte |
+| Abenteuer | Vielflieger | Flugvorteile |
+| Einfallsreichtum | Feinschmecker | Dauer von Nahrungsstärkungseffekten |
+| Einfallsreichtum | Schneller als der Tod | Erholung nach dem Tod |
+| Einfallsreichtum | Verstärken | Haltbarkeitsverlust |
+| Einfallsreichtum | Große Ehre | Ehre |
+| Einfallsreichtum | Permanenz | Dauer der Stärkungseffekte |
+| Einfallsreichtum | Diplomat | Ruf |
+| Einfallsreichtum | Reagenzienwirtschaft | Reagenzienbedarf |
 
-Diese Zuordnungen wurden mit [ForeverDB.nets Legacy-Werkzeug](https://foreverdb.net/legacy) abgeglichen. Die Tabelle zeigt den allgemeinen Zweck; Ränge, Voraussetzungen und Einschränkungen stehen im Tooltip.
+Diese Zuordnungen wurden mit [ForeverDB.nets Vermächtniswerkzeug](https://foreverdb.net/legacy) abgeglichen. Die Tabelle zeigt den allgemeinen Zweck; Ränge, Voraussetzungen und Einschränkungen stehen im Beschreibung.
 
 ## Bedingungen vor der Auswahl lesen
 
-**Luremaster** bietet mit aktivem Köder eine Chance auf zusätzliche Fische. **Field Medicine** wirkt nicht in Dungeons, Raids oder Schlachtfeldern. **Talented** lässt Talentpunkte früher beginnen, ohne die Grenze von **51 Talentpunkten** anzuheben.
+**Ködermeister** bietet mit aktivem Köder eine Chance auf zusätzliche Fische. **Feldmedizin** wirkt nicht in Dungeons, Schlachtzüge oder Schlachtfeldern. **Talentiert** lässt Talentpunkte früher beginnen, ohne die Grenze von **51 Talentpunkten** anzuheben.
 
 Diese Bedingungen stehen in den [Clientdaten](https://foreverdb.net/legacy). Unsere Empfehlung sind drei Fragen:
 
@@ -66,18 +66,18 @@ Diese Bedingungen stehen in den [Clientdaten](https://foreverdb.net/legacy). Uns
 - Wie viele Ränge braucht der gewünschte Effekt?
 - Sind weitere Punkte nötig, um den Knoten zu erreichen?
 
-So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzten Mechaniken verbinden. Berufsbeiträge zum Lager erklärt unser [Camping-Guide](https://zindangunlukleri.com/de/spiele/wow-forever-camping-guide).
+So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzten Mechaniken verbinden. Berufsbeiträge zum Lager erklärt unser [Lagerleitfaden](https://zindangunlukleri.com/de/spiele/wow-forever-camping-guide).
 
-## Begleiter und Reittiere: Spectral-Bear-Belohnungen
+## Begleiter und Reittiere: Spektralbären-Belohnungen
 
-| Insgesamt verdiente Legacy Points | Belohnung |
+| Insgesamt verdiente Vermächtnispunkte | Belohnung |
 | --- | --- |
-| 15 | Holstered Replica Ironforge Air Rifle |
-| 25 | Spectral Bear Cub — pet |
-| 40 | Spectral Bear Tabard |
-| 55 | Reins of the Spectral Bear — mount |
+| 15 | Nachbildung: Luftgewehr von Eisenschmiede |
+| 25 | Spektralbärenjunges – Haustier |
+| 40 | Spektralbären-Wappenrock |
+| 55 | Zügel des Spektralbären – Reittier |
 
-[ForeverDB.nets clientbasierter Belohnungspfad](https://foreverdb.net/legacy) verweist für die Abholung an **Innkeeper Wiley in Ratchet**. Schwellenwerte und NPC-Verweis stammen aus dieser Quelle; [Blizzards Einführung](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system) bestätigt die Verbindung der Belohnungen zu Legacy.
+[ForeverDB.nets clientbasierter Belohnungspfad](https://foreverdb.net/legacy) verweist für die Abholung an **Gastwirt Wiley in Ratschet (Innkeeper Wiley)**. Schwellenwerte und NPC-Verweis stammen aus dieser Quelle; [Blizzards Einführung](https://worldofwarcraft.blizzard.com/de-de/news/24307383) bestätigt die Verbindung der Belohnungen zu Vermächtnissystem.
 
 Der [Reittiereintrag](https://foreverdb.net/item/277718-reins-of-the-spectral-bear) nennt außerdem **Stufe 60**, Bindung beim Aufheben und **100% erhöhtes Tempo**. Diese Nutzungsbedingungen gehören zum Belohnungsschwellenwert dazu.
 
@@ -89,7 +89,7 @@ Für unseren eigenen Charakter empfehlen wir diese Reihenfolge:
 
 1. Abgeschlossene Herausforderungen prüfen.
 2. Einige erreichbare nächste Ziele wählen.
-3. Im Alltag nützliche Perks bestimmen.
+3. Im Alltag nützliche Vermächtnisboni bestimmen.
 4. Punkteverteilung und Voraussetzungen zusammen betrachten.
 5. Sammlungsbelohnungen getrennt verfolgen.
 
@@ -97,11 +97,11 @@ Der zum Freischalten eines Begleiters nötige Gesamtfortschritt bedeutet nicht, 
 
 ## Die Hardcore-Regel zur Weitergabe
 
-Nach Blizzards beschriebenen Hardcore-Regeln werden Herausforderungen anderer Regelwerke nicht nach Hardcore übertragen. In Hardcore verdiente Herausforderungen können dagegen zu den übrigen Regelwerken beitragen. Das ist die Struktur der [offiziellen Erklärung](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system); dieser Guide kündigt keinen neuen Starttermin an.
+Nach Blizzards beschriebenen Hardcore-Regeln werden Herausforderungen anderer Regelwerke nicht nach Hardcore übertragen. In Hardcore verdiente Herausforderungen können dagegen zu den übrigen Regelwerken beitragen. Das ist die Struktur der [offiziellen Erklärung](https://worldofwarcraft.blizzard.com/de-de/news/24307383); dieser Leitfaden kündigt keinen neuen Starttermin an.
 
 ## Quellen
 
-- [Blizzard: Legacy-System](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
-- [Blizzard: Deep Dive und Titelbild](https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap)
-- [ForeverDB.net: Legacy-Perks und Belohnungspfad](https://foreverdb.net/legacy)
-- [ForeverDB.net: Reins of the Spectral Bear](https://foreverdb.net/item/277718-reins-of-the-spectral-bear)
+- [Blizzard: Vermächtnissystem](https://worldofwarcraft.blizzard.com/de-de/news/24307383)
+- [Blizzard: Deep Dive und Titelbild](https://worldofwarcraft.blizzard.com/de-de/news/24303313)
+- [ForeverDB.net: Vermächtnisboni und Belohnungspfad](https://foreverdb.net/legacy)
+- [ForeverDB.net: Zügel des Spektralbären](https://foreverdb.net/item/277718-reins-of-the-spectral-bear)

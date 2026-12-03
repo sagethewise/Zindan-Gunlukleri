@@ -34,7 +34,7 @@ export default function EverlootAnalytics({locale,snapshots=history,initialView=
    <div className={styles.tabs} role="group" aria-label={t.share}>{(["share","count"] as const).map(m=><button key={m} type="button" aria-pressed={metric===m} onClick={()=>setMetric(m)}>{t[m]}</button>)}</div>
    <div className={styles.rows} aria-live="polite">{cells.map((c,i)=><div className={styles.row} key={c.label}><span className={styles.rank}>{i+1}</span><span className={styles.name} style={{color:c.label==="Shaman"?"#68B5FF":colors[c.label]??"#c8d6e5"}}>{label(c.label)}</span><div className={styles.track}><div className={styles.bar} style={{width:100*c[metric]/max+"%",background:colors[c.label]??"#6299c7"}}/></div><strong className={styles.value}>{metric==="share"?pct.format(c.share):fmt.format(c.count)}</strong></div>)}</div>
    <p className={styles.description}>{t.note}</p>
-   <a className={styles.source} href="https://everloot.app" target="_blank" rel="noreferrer">Data from Everloot contributors (everloot.app), CC BY-SA 4.0 · normalized and visualized by Dungeon Diaries ↗</a><a className={styles.source} href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0 ↗</a>
+   <a className={styles.source} href="https://everloot.app" target="_blank" rel="noreferrer">{({tr:"Everloot katkıcılarının verileri · Dungeon Diaries tarafından düzenlendi ve görselleştirildi",en:"Data from Everloot contributors · normalized and visualized by Dungeon Diaries",de:"Daten der Everloot-Mitwirkenden · aufbereitet und visualisiert von Dungeon Diaries"}[locale])} · CC BY-SA 4.0 ↗</a><a className={styles.source} href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0 ↗</a>
   </div>
  </>;
 }
