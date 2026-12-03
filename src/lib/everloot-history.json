@@ -1,0 +1,112 @@
+[
+  {
+    "capturedAt": "2026-12-03T09:47:43.000Z",
+    "scope": "all",
+    "window": "week",
+    "data": {
+      "source": "everloot",
+      "dataAsOf": "2026-12-03T09:31:28.505Z",
+      "from": "2026-11-27T00:00:00.000Z",
+      "to": "2026-12-03T09:31:28.505Z",
+      "characters": 21035,
+      "installs": 17,
+      "classes": [
+        {
+          "label": "Paladin",
+          "count": 3100,
+          "share": 0.147
+        },
+        {
+          "label": "Hunter",
+          "count": 2830,
+          "share": 0.135
+        },
+        {
+          "label": "Druid",
+          "count": 2450,
+          "share": 0.116
+        },
+        {
+          "label": "Warrior",
+          "count": 2435,
+          "share": 0.116
+        },
+        {
+          "label": "Mage",
+          "count": 2405,
+          "share": 0.114
+        },
+        {
+          "label": "Priest",
+          "count": 2220,
+          "share": 0.106
+        },
+        {
+          "label": "Shaman",
+          "count": 2035,
+          "share": 0.097
+        },
+        {
+          "label": "Warlock",
+          "count": 1795,
+          "share": 0.085
+        },
+        {
+          "label": "Rogue",
+          "count": 1765,
+          "share": 0.084
+        }
+      ],
+      "factions": [
+        {
+          "label": "Alliance",
+          "count": 10385,
+          "share": 0.494
+        },
+        {
+          "label": "Horde",
+          "count": 10650,
+          "share": 0.506
+        }
+      ],
+      "levels": [
+        {
+          "label": "Level 1–9",
+          "count": 1270,
+          "share": 0.06
+        },
+        {
+          "label": "Level 10–19",
+          "count": 2835,
+          "share": 0.135
+        },
+        {
+          "label": "Level 20–29",
+          "count": 3135,
+          "share": 0.149
+        },
+        {
+          "label": "Level 30–39",
+          "count": 3940,
+          "share": 0.187
+        },
+        {
+          "label": "Level 40–49",
+          "count": 4170,
+          "share": 0.198
+        },
+        {
+          "label": "Level 50–59",
+          "count": 2560,
+          "share": 0.122
+        },
+        {
+          "label": "Level At 60",
+          "count": 3120,
+          "share": 0.148
+        }
+      ],
+      "licence": "CC BY-SA 4.0"
+    }
+  }
+]
