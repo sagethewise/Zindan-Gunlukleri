@@ -12,6 +12,7 @@ import {GUIDE_CARD_SIZES,HOME_CARD_SIZES,HOME_VIDEO_SIZES,CONTENT_IMAGE_SIZES} f
 import BrandMark from "./BrandMark";
 import {isGuide,isNews,type CatalogQuery} from "@/lib/content-kind";
 import HomeMotion from "./HomeMotion";
+import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 const youtube="https://www.youtube.com/@gg_asli";
 async function getVideos(){const apiVideos=await fetchLatestChannelVideos();const latest=apiVideos.length>=4?apiVideos:await fetchPublicChannelVideos();if(latest.length>=4)return Array.from(new Map(latest.map(v=>[v.id,v])).values()).slice(0,4);const fallback=(await Promise.all([fetchYouTubeVideos("DnD"),fetchYouTubeVideos("BG3"),fetchYouTubeVideos("Diablo")])).flat();return Array.from(new Map([...apiVideos,...latest,...fallback].map(v=>[v.id,v])).values()).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).slice(0,4);}
 function WowCollage(){
@@ -45,7 +46,7 @@ function ForeverAnalyticsFeature({locale}:{locale:Locale}){
  de:{label:"WORLD OF WARCRAFT FOREVER / DATENCENTER",title:"WoW Forever Klassenstatistik",description:"Klassenbeliebtheit, Fraktionsverteilung, Stufe-60-Statistiken und historische Trends mit einem täglichen Census-Archiv und getrennten Datenquellen.",cta:"Forever-Statistik entdecken",insights:"Forever-Klassenanalysen lesen"}
  }[locale];
  const hub=localizedPath(locale,"games","hub/world-of-warcraft");
- return <section className="dd-section dd-home-forever" aria-labelledby="forever-feature-title"><div className="dd-home-forever-art" aria-hidden="true"><Image src="/images/wow-forever-cover.webp" alt="" fill sizes="(max-width:640px) 100vw, 320px" className="object-contain"/></div><div className="dd-home-forever-copy"><span className="dd-kicker"><BarChart3 size={16} aria-hidden="true"/>{t.label}</span><h2 id="forever-feature-title">{t.title}</h2><p>{t.description}</p><div className="dd-home-forever-links"><Link className="dd-button primary" href={hub+"?view=class-analytics#articles"}>{t.cta}<ArrowRight size={16}/></Link><Link className="dd-text-link" href={hub+"?view=class-insights#articles"}>{t.insights}<ArrowRight size={15}/></Link></div></div></section>;
+ return <section className="dd-section dd-home-forever" aria-labelledby="forever-feature-title"><div className="dd-home-forever-art" aria-hidden="true"><Image src="/images/wow-forever-cover.webp" alt="" fill sizes="(max-width:640px) 100vw, 320px" className="object-contain"/></div><div className="dd-home-forever-copy"><span className="dd-kicker"><BarChart3 size={16} aria-hidden="true"/>{t.label}</span><h2 id="forever-feature-title">{t.title}</h2><p>{t.description}</p><div className="dd-home-forever-links"><Link className="dd-button primary" href={foreverAnalyticsPath(locale)}>{t.cta}<ArrowRight size={16}/></Link><Link className="dd-text-link" href={hub+"?view=class-insights#articles"}>{t.insights}<ArrowRight size={15}/></Link></div></div></section>;
 }
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];

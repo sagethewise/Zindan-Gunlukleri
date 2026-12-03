@@ -6,7 +6,7 @@ import EverlootAnalytics from "./EverlootAnalytics";
 import EverlootHistory,{history} from "./EverlootHistory";
 import EverlootTrends from "./EverlootTrends";
 import type {Snapshot} from "@/lib/everloot-trends";
-import {BarChart3,TrendingUp,History} from "lucide-react";
+import {BarChart3,TrendingUp,History,Users,Flag,Globe,Swords,Shield,ArrowUpRight} from "lucide-react";
 
 const data=[
  {name:"Hunter",de:"Jäger",color:"#AAD372",pop:15.3,rate:4.4,count:55287},
@@ -26,25 +26,29 @@ const copy={
  de:{title:"WoW Forever · Klassenstatistik",intro:"Neun Klassen im Vergleich: Beliebtheit, Stufe-60-Anteil und Charakterzahlen.",snapshot:"2. Dezember 2026 · Census-Datenstand",classes:"KLASSEN",popular:"BELIEBTESTE KLASSE",leader:"HÖCHSTER STUFE-60-ANTEIL",total:"CHARAKTERE STUFE 60",metrics:{rate:"Stufe-60-Anteil",pop:"Beliebtheit",count:"Stufe-60-Anzahl"},desc:{rate:"Anteil der erfassten Charaktere einer Klasse auf Stufe 60.",pop:"Anteil der Klasse an allen erfassten Charakteren.",count:"Anzahl erfasster Charaktere auf Stufe 60."},source:"Quelle: AOTC-Census · Keine offiziellen Blizzard-Spielerzahlen oder Levelgeschwindigkeiten.",articles:"Klassenanalysen"}
 } as const;
 const metrics:Metric[]=["rate","pop","count"];
-export default function ClassAnalytics({locale}:{locale:Locale}){
- const [snapshots,setSnapshots]=useState<Snapshot[]>(history);
- const [archiveStatus,setArchiveStatus]=useState<"loading"|"connected"|"fallback">("loading");
+export default function ClassAnalytics({locale,initialSnapshots=history,initialArchiveConnected=false}:{locale:Locale;initialSnapshots?:Snapshot[];initialArchiveConnected?:boolean}){
+ const [snapshots,setSnapshots]=useState<Snapshot[]>(initialSnapshots);
+ const [archiveStatus,setArchiveStatus]=useState<"loading"|"connected"|"fallback">(initialArchiveConnected?"connected":"loading");
  useEffect(()=>{const controller=new AbortController();fetch("/api/class-analytics/history",{signal:controller.signal}).then(async r=>{if(!r.ok)throw Error();const body=await r.json();if(body.gameVersion!=="forever"||!Array.isArray(body.snapshots)||!body.snapshots.length)throw Error();return body.snapshots as Snapshot[]}).then(rows=>{if(!controller.signal.aborted){setSnapshots(rows);setArchiveStatus("connected")}}).catch(()=>{if(!controller.signal.aborted)setArchiveStatus("fallback")});return()=>controller.abort()},[]);
  const [source,setSource]=useState<"aotc"|"everloot">("everloot");
  const [section,setSection]=useState<"overview"|"trends"|"archive">("overview");
- const sectionText={tr:{overview:"Genel Bakış",trends:"Class Trendleri",archive:"Census Arşivi"},en:{overview:"Overview",trends:"Class Trends",archive:"Census Archive"},de:{overview:"Übersicht",trends:"Klassentrends",archive:"Census-Archiv"}}[locale];
- const sectionIcons={overview:BarChart3,trends:TrendingUp,archive:History};
+ 
  const [metric,setMetric]=useState<Metric>("rate");
+ const [everView,setEverView]=useState<"class"|"faction"|"levels">("class");
+ const [module,setModule]=useState("population");
+ const modules=[{id:"population",icon:Users,title:"Class Population",desc:{tr:"Sınıf popülerliği",en:"Class popularity",de:"Klassenbeliebtheit"}},{id:"level",icon:TrendingUp,title:"Level 60 Progression",desc:{tr:"Seviye dağılımı ve tarihsel class oranları",en:"Level bands and historical class rates",de:"Stufenverteilung und historische Klassenanteile"}},{id:"trends",icon:BarChart3,title:"Class Trends",desc:{tr:"7 / 30 / 90 günlük değişimler",en:"7 / 30 / 90-day changes",de:"7 / 30 / 90-Tage-Trends"}},{id:"spec",icon:Swords,title:"Specialization Meta",desc:{tr:"Spec dağılımları",en:"Specialization distribution",de:"Spezialisierungen"},pending:true},{id:"faction",icon:Flag,title:"Faction Analysis",desc:{tr:"Horde / Alliance",en:"Horde / Alliance",de:"Horde / Allianz"}},{id:"region",icon:Globe,title:"Regional Statistics",desc:{tr:"EU / US / KR / TW",en:"EU / US / KR / TW",de:"EU / US / KR / TW"},pending:true},{id:"raid",icon:Shield,title:"Raid Performance",desc:{tr:"Tank / DPS / Healer",en:"Tank / DPS / Healer",de:"Tank / DPS / Heiler"},pending:true},{id:"archive",icon:History,title:"Historical Census",desc:{tr:"Tarihsel veri arşivi",en:"Historical archive",de:"Historisches Archiv"}}];
+ function choose(id:string){setModule(id);if(id==="trends"||id==="archive"){setSection(id);return;}setSection("overview");setSource("everloot");setEverView(id==="faction"?"faction":id==="level"?"levels":"class");setMetric(id==="level"?"rate":"pop");}
+ const pendingText={tr:"Veri kaynağı bekleniyor",en:"Awaiting verified data",de:"Verifizierte Daten ausstehend"}[locale];
  const t=copy[locale],fmt=new Intl.NumberFormat(locale,{maximumFractionDigits:1,minimumFractionDigits:1}),int=new Intl.NumberFormat(locale),name=(c:typeof data[number])=>locale==="de"?c.de:c.name;
  const sorted=[...data].sort((a,b)=>b[metric]-a[metric]),max=metric==="rate"?8:metric==="pop"?16:70000;
  const val=(v:number)=>metric==="count"?int.format(v):locale==="tr"?"%"+fmt.format(v):fmt.format(v)+"%";
  return <section className={styles.panel} aria-label={t.title}>
   <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker}>DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>{section==="overview"&&source==="aotc"?t.snapshot:"Everloot · "+({tr:"Haftalık örneklem",en:"Weekly sample",de:"Wöchentliche Stichprobe"}[locale])}</span></div></div>
-  <div className={styles.sectionTabs} role="group" aria-label={t.title}>{(["overview","trends","archive"] as const).map(s=>{const Icon=sectionIcons[s];return <button key={s} type="button" aria-pressed={section===s} onClick={()=>setSection(s)}><Icon size={17} aria-hidden="true"/>{sectionText[s]}</button>})}</div>
+  <div className={styles.moduleGrid} aria-label={t.title}>{modules.map(m=>{const Icon=m.icon;return m.pending?<div key={m.id} className={styles.modulePending}><Icon size={22} aria-hidden="true"/><strong>{m.title}</strong><span>{m.desc[locale]}</span><small>{pendingText}</small></div>:<button key={m.id} type="button" aria-pressed={module===m.id} onClick={()=>choose(m.id)}><Icon size={22} aria-hidden="true"/><strong>{m.title}</strong><span>{m.desc[locale]}</span><ArrowUpRight className={styles.moduleArrow} size={15} aria-hidden="true"/></button>})}</div>
   {section!=="overview"&&archiveStatus!=="connected"&&<p className={styles.archiveNotice} role="status">{archiveStatus==="loading"?({tr:"Arşiv yükleniyor…",en:"Loading archive…",de:"Archiv wird geladen…"}[locale]):({tr:"Veritabanına erişilemedi · Paketlenmiş arşiv gösteriliyor.",en:"Database unavailable · Showing bundled archive.",de:"Datenbank nicht verfügbar · Lokales Archiv wird angezeigt."}[locale])}</p>}
   {section==="trends"?<EverlootTrends locale={locale} history={snapshots}/>:section==="archive"?<EverlootHistory locale={locale} snapshots={snapshots}/>:<>
   <div className={styles.tabs} role="group" aria-label={{tr:"Veri kaynağı",en:"Data source",de:"Datenquelle"}[locale]}><button type="button" aria-pressed={source==="aotc"} onClick={()=>setSource("aotc")}>AOTC · {{tr:"Tarihsel",en:"Historical",de:"Historisch"}[locale]}</button><button type="button" aria-pressed={source==="everloot"} onClick={()=>setSource("everloot")}>Everloot · {{tr:"Haftalık",en:"Weekly",de:"Wöchentlich"}[locale]}</button></div>
-  {source==="everloot"?<EverlootAnalytics locale={locale} snapshots={snapshots}/>:<>
+  {source==="everloot"?<EverlootAnalytics key={everView} locale={locale} snapshots={snapshots} initialView={everView}/>:<>
   <div className={styles.stats}>
    <div><span>{t.classes}</span><strong>09</strong></div>
    <div><span>{t.popular}</span><strong style={{color:"#AAD372"}}>{locale==="de"?"Jäger":"Hunter"}</strong><small>{locale==="tr"?"%15,3":"15.3%"}</small></div>

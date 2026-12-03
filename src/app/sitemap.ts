@@ -4,6 +4,7 @@ import {localizedPath,locales,type Section} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
 import {getTranslatedContent} from "@/lib/translated-content";
 import {articleDates} from "@/lib/seo";
+import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 const origin="https://zindangunlukleri.com";
 function alternateUrls(available: readonly (typeof locales)[number][], section: Section, suffix = "") {
  const languages = Object.fromEntries(available.map(l => [l, origin + localizedPath(l, section, suffix)]));
@@ -12,6 +13,7 @@ function alternateUrls(available: readonly (typeof locales)[number][], section: 
 const sections:Section[]=["home","games","videos","about","contact"];
 export default function sitemap():MetadataRoute.Sitemap{
  const pages:MetadataRoute.Sitemap=sections.flatMap(section=>locales.map(locale=>({url:origin+localizedPath(locale,section),alternates:{languages:alternateUrls(locales,section)}})));
+ for(const l of locales)pages.push({url:origin+foreverAnalyticsPath(l),alternates:{languages:{...Object.fromEntries(locales.map(lang=>[lang,origin+foreverAnalyticsPath(lang)])),"x-default":origin+foreverAnalyticsPath("tr")}}});
  for(const h of hubs)for(const l of locales)pages.push({url:origin+localizedPath(l,"games","hub/"+h.id),alternates:{languages:alternateUrls(locales,"games","hub/"+h.id)}});
  for(const p of getAllPostsByType("oyun")){
   const available=locales.filter(l=>l==="tr"||getTranslatedContent(l,p.slug));
