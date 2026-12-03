@@ -1,7 +1,7 @@
 import Image from "next/image";
 import {Suspense,type CSSProperties} from "react";
 import Link from "next/link";
-import {ArrowRight,ArrowUpRight,Play} from "lucide-react";
+import {ArrowRight,ArrowUpRight,Play,BarChart3} from "lucide-react";
 import {hubs,designText,type Hub} from "@/lib/game-hubs";
 import {localizedPath,messages,type Locale} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
@@ -38,6 +38,15 @@ const homeCopy={
  en:{news:"News from the Realms",newsIntro:"The latest updates, announcements and seasons across gaming worlds.",guides:"Player Guides",guideIntro:"Builds, beginner guides and tips for your next adventure.",videos:"Watch on YouTube",videoIntro:"The newest uploads from our channel. Keep exploring with us.",newsLabel:"NEWS",guideLabel:"GUIDES",videoLabel:"VIDEOS"},
  de:{news:"Nachrichten aus den Reichen",newsIntro:"Aktuelle Meldungen, Ankündigungen und Saisons aus der Spielewelt.",guides:"Spielerguides",guideIntro:"Builds, Einsteigerguides und Tipps für dein nächstes Abenteuer.",videos:"Auf YouTube ansehen",videoIntro:"Die neuesten Uploads unseres Kanals. Entdecke die Welten mit uns.",newsLabel:"NEWS",guideLabel:"GUIDES",videoLabel:"VIDEOS"}
 } as const;
+function ForeverAnalyticsFeature({locale}:{locale:Locale}){
+ const t={
+ tr:{label:"WORLD OF WARCRAFT FOREVER / VERİ MERKEZİ",title:"WoW Forever Class Analytics",description:"Class popülerliği, faction dağılımı, level 60 istatistikleri ve tarihsel trendler. Kaynakları ayrı tutan, günlük census arşivi.",cta:"Forever Analytics'i keşfet",insights:"Forever class analizlerini oku"},
+ en:{label:"WORLD OF WARCRAFT FOREVER / DATA CENTER",title:"WoW Forever Class Analytics",description:"Explore class popularity, faction distribution, level 60 statistics and historical trends with a daily census archive that keeps sources separate.",cta:"Explore Forever Analytics",insights:"Read Forever class insights"},
+ de:{label:"WORLD OF WARCRAFT FOREVER / DATENCENTER",title:"WoW Forever Klassenstatistik",description:"Klassenbeliebtheit, Fraktionsverteilung, Stufe-60-Statistiken und historische Trends mit einem täglichen Census-Archiv und getrennten Datenquellen.",cta:"Forever-Statistik entdecken",insights:"Forever-Klassenanalysen lesen"}
+ }[locale];
+ const hub=localizedPath(locale,"games","hub/world-of-warcraft");
+ return <section className="dd-section dd-home-forever" aria-labelledby="forever-feature-title"><div className="dd-home-forever-art" aria-hidden="true"><Image src="/images/wow-forever-cover.webp" alt="" fill sizes="(max-width:640px) 100vw, 320px" className="object-contain"/></div><div className="dd-home-forever-copy"><span className="dd-kicker"><BarChart3 size={16} aria-hidden="true"/>{t.label}</span><h2 id="forever-feature-title">{t.title}</h2><p>{t.description}</p><div className="dd-home-forever-links"><Link className="dd-button primary" href={hub+"?view=class-analytics#articles"}>{t.cta}<ArrowRight size={16}/></Link><Link className="dd-text-link" href={hub+"?view=class-insights#articles"}>{t.insights}<ArrowRight size={15}/></Link></div></div></section>;
+}
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
  const posts=getAllPostsByType("oyun"),news=posts.filter(p=>isNews(p)).slice(0,4),guides=posts.filter(isGuide).slice(0,4);
@@ -45,6 +54,7 @@ export async function DungeonHome({locale}:{locale:Locale}){
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
   <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#latest-videos"><span>03</span>{copy.videos}<ArrowRight size={15}/></a></nav>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=news#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
+  <ForeverAnalyticsFeature locale={locale}/>
   <section id="player-guides" className="dd-section dd-home-guides"><div className="dd-section-head"><div><p className="dd-kicker">02 / {copy.guideLabel}</p><h2>{copy.guides}</h2><p>{copy.guideIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=guides#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={guides} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <section id="latest-videos" className="dd-section dd-home-videos"><div className="dd-section-head"><div><p className="dd-kicker">03 / {copy.videoLabel}</p><h2>{copy.videos}</h2><p>{copy.videoIntro}</p></div><a className="dd-text-link" href={youtube} target="_blank" rel="noreferrer">{m.watch}<ArrowUpRight size={16}/></a></div><Suspense fallback={<HomeVideoFallback locale={locale}/>}><HomeLatestVideos locale={locale}/></Suspense></section>
  </div>
