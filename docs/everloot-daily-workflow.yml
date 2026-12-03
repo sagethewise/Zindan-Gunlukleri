@@ -1,0 +1,31 @@
+# TEMPLATE ONLY — install in .github/workflows after production release approval.
+# Scheduled workflows require the default branch. This job writes only the preview branch.
+name: Daily Everloot census
+on:
+  schedule:
+    - cron: '17 06 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: everloot-preview-archive
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # checkout v4.2.2
+        with:
+          ref: content/wow-forever-class-insights-part-2
+      - run: npm ci --ignore-scripts
+      - run: node --test tests/everloot-trends.test.cjs
+      - run: node scripts/collect-everloot.cjs
+      - name: Commit archive only
+        run: |
+          git diff --quiet -- src/lib/everloot-history.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- src/lib/everloot-history.json
+          git commit -m "Update Everloot daily census"
+          git push origin HEAD:refs/heads/content/wow-forever-class-insights-part-2

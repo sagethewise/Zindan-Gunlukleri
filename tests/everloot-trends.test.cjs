@@ -1,0 +1,8 @@
+const test=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),Module=require("node:module"),ts=require("typescript");
+const file=path.resolve(__dirname,"../src/lib/everloot-trends.ts"),mod=new Module(file,module);
+mod._compile(ts.transpileModule(fs.readFileSync(file,"utf8"),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText,file);
+const {dailyTrend,trendDelta,contiguousSegments}=mod.exports;
+const snapshot=(day,share,scope="all",window="week",hour="10")=>({scope,window,capturedAt:day+"T"+hour+":00:00Z",data:{source:"everloot",dataAsOf:day+"T"+hour+":00:00Z",characters:100,classes:share===null?[]:[{label:"Paladin",share,count:Math.round(share*100)}]}});
+test("first real point is not a trend",()=>{const points=dailyTrend([snapshot("2026-12-03",.147)],"Paladin",7,"share");assert.equal(points.length,1);assert.equal(trendDelta(points),null);});
+test("latest observation per day, fixed window and source scope",()=>{const rows=[snapshot("2026-11-01",.3),snapshot("2026-12-01",.1),snapshot("2026-12-01",.2,"all","week","12"),snapshot("2026-12-03",.9,"eu"),snapshot("2026-12-03",.4)];const points=dailyTrend(rows,"Paladin",7,"share");assert.deepEqual(points.map(p=>p.value),[.2,.4]);assert.equal(trendDelta(points),.2);assert.equal(contiguousSegments(points).length,2);});
+test("suppressed cells remain null and break chart lines",()=>{const rows=[snapshot("2026-12-01",.1),snapshot("2026-12-02",null),snapshot("2026-12-03",.4)];const p=dailyTrend(rows,"Paladin",30,"share");assert.equal(p[1].value,null);assert.equal(contiguousSegments(p).length,2);assert.equal(trendDelta(p.slice(1)),null);});
