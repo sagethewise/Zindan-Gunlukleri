@@ -6,6 +6,12 @@ const nextConfig: NextConfig = {
   images: {
     domains: ["img.youtube.com"],
     remotePatterns: [
+      {"protocol":"https","hostname":"www.buffed.de","pathname":"/screenshots/1280x1024/2024/02/WoW-Classic-Hardcore-buffed.jpg"},
+      {"protocol":"https","hostname":"static1-us.millenium.gg","pathname":"/articles/2/20/22/%40/18624-1027203-assa-orig-1-amp_main_media_schema-1.jpg"},
+      {"protocol":"https","hostname":"static1.millenium.org","pathname":"/articles/9/36/11/79/%40/1307091-thrall-article_cover_bd-1.jpg"},
+      {"protocol":"https","hostname":"media.moddb.com","pathname":"/images/downloads/1/164/163087/Word_of_Warcraft_62.jpg"},
+      {"protocol":"https","hostname":"static1-us.millenium.gg","pathname":"/articles/6/21/96/%40/21885-1037040-holy-orig-1-article_cover_bd-1.jpg"},
+      {"protocol":"https","hostname":"cdn.alza.cz","pathname":"/Foto/or/articles/36963/img/world-of-warcraft-classic-ragnaros.jpg"},
       {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/content_entry_media/6i/6IOXC42AUBHX1789319298469.png"},
       {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/content_entry_media/g9/G9O3NIE6LBWG1789320167615.png"},
       {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/content_entry_media/bj/BJA1IFS2DYL51793835840867.png"},

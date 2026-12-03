@@ -5,7 +5,7 @@ featured: false
 summary: "Shaman ve Rogue'un census avantajını, dokuz class'ın solo leveling özellikleriyle karşılaştırıyoruz."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-leveling-class-analysis"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "https://static1.millenium.org/articles/9/36/11/79/%40/1307091-thrall-article_cover_bd-1.jpg"
 category: "World of Warcraft"
 ---
 
@@ -52,3 +52,5 @@ Shaman census lideri, Paladin ise mutlak level 60 sayısının lideridir. Hangi 
 - [Casual oyuncular için en iyi WoW Forever class'ları](/oyun/wow-forever-casual-class-analysis)
 - [WoW Forever'ın en iyi hybrid class'ı hangisi?](/oyun/wow-forever-hybrid-class-comparison)
 - [WoW Forever endgame: Raid öncesi tank, healer ve DPS görünümü](/oyun/wow-forever-endgame-class-outlook)
+
+- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://www.millenium.org/guide/361179.html)

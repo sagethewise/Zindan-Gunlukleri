@@ -1,0 +1,45 @@
+"use client";
+import {useState} from "react";
+import type {Locale} from "@/lib/i18n";
+import styles from "./ClassAnalytics.module.css";
+
+const data=[
+ {name:"Hunter",de:"Jäger",color:"#AAD372",pop:15.3,rate:4.4,count:55287},
+ {name:"Paladin",de:"Paladin",color:"#F48CBA",pop:13.3,rate:6.2,count:68262},
+ {name:"Druid",de:"Druide",color:"#FF7C0A",pop:12,rate:6.2,count:61574},
+ {name:"Warrior",de:"Krieger",color:"#C69B6D",pop:11.3,rate:6.3,count:59001},
+ {name:"Mage",de:"Magier",color:"#3FC7EB",pop:11,rate:4.7,count:42870},
+ {name:"Shaman",de:"Schamane",color:"#0070DD",pop:9.6,rate:7.2,count:57051},
+ {name:"Warlock",de:"Hexenmeister",color:"#8788EE",pop:9.6,rate:4.8,count:38001},
+ {name:"Priest",de:"Priester",color:"#F0F0F0",pop:9.5,rate:6.1,count:48399},
+ {name:"Rogue",de:"Schurke",color:"#FFF468",pop:8.4,rate:6.5,count:44823}
+] as const;
+type Metric="rate"|"pop"|"count";
+const copy={
+ tr:{title:"Class Analytics",intro:"Azeroth'un dokuz class'ını keşfet. Popülerlik, level 60 oranı ve karakter sayısı.",snapshot:"2 Aralık 2026 · Census veri kesiti",classes:"CLASS",popular:"EN POPÜLER",leader:"LEVEL 60 ORANI LİDERİ",total:"LEVEL 60 KARAKTER",metrics:{rate:"Level 60 oranı",pop:"Popülerlik",count:"Level 60 sayısı"},desc:{rate:"Her class'ın kendi karakterleri içinde level 60 olanların oranı.",pop:"Census'taki tüm karakterler içinde class'ın payı.",count:"Level 60'a ulaşmış takip edilen karakterlerin sayısı."},source:"Kaynak: AOTC census · Resmî Blizzard oyuncu sayısı veya leveling hızı değildir.",articles:"Class analizleri"},
+ en:{title:"Class Analytics",intro:"Explore all nine classes through popularity, level 60 share and character counts.",snapshot:"December 2, 2026 · Census snapshot",classes:"CLASSES",popular:"MOST POPULAR",leader:"LEVEL 60 RATE LEADER",total:"LEVEL 60 CHARACTERS",metrics:{rate:"Level 60 rate",pop:"Popularity",count:"Level 60 count"},desc:{rate:"Share of each class's tracked characters at level 60.",pop:"Class share of all tracked characters.",count:"Number of tracked characters at level 60."},source:"Source: AOTC census · Not official Blizzard player counts or leveling speed.",articles:"Class insights"},
+ de:{title:"Klassenanalyse",intro:"Neun Klassen im Vergleich: Beliebtheit, Stufe-60-Anteil und Charakterzahlen.",snapshot:"2. Dezember 2026 · Census-Datenstand",classes:"KLASSEN",popular:"BELIEBTESTE KLASSE",leader:"HÖCHSTER STUFE-60-ANTEIL",total:"CHARAKTERE STUFE 60",metrics:{rate:"Stufe-60-Anteil",pop:"Beliebtheit",count:"Stufe-60-Anzahl"},desc:{rate:"Anteil der erfassten Charaktere einer Klasse auf Stufe 60.",pop:"Anteil der Klasse an allen erfassten Charakteren.",count:"Anzahl erfasster Charaktere auf Stufe 60."},source:"Quelle: AOTC-Census · Keine offiziellen Blizzard-Spielerzahlen oder Levelgeschwindigkeiten.",articles:"Klassenanalysen"}
+} as const;
+const metrics:Metric[]=["rate","pop","count"];
+export default function ClassAnalytics({locale}:{locale:Locale}){
+ const [metric,setMetric]=useState<Metric>("rate");
+ const t=copy[locale],fmt=new Intl.NumberFormat(locale,{maximumFractionDigits:1,minimumFractionDigits:1}),int=new Intl.NumberFormat(locale),name=(c:typeof data[number])=>locale==="de"?c.de:c.name;
+ const sorted=[...data].sort((a,b)=>b[metric]-a[metric]),max=metric==="rate"?8:metric==="pop"?16:70000;
+ const val=(v:number)=>metric==="count"?int.format(v):locale==="tr"?"%"+fmt.format(v):fmt.format(v)+"%";
+ return <section className={styles.panel} aria-label={t.title}>
+  <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker}>DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>{t.snapshot}</span></div></div>
+  <div className={styles.stats}>
+   <div><span>{t.classes}</span><strong>09</strong></div>
+   <div><span>{t.popular}</span><strong style={{color:"#AAD372"}}>{locale==="de"?"Jäger":"Hunter"}</strong><small>{locale==="tr"?"%15,3":"15.3%"}</small></div>
+   <div><span>{t.leader}</span><strong style={{color:"#68B5FF"}}>{locale==="de"?"Schamane":"Shaman"}</strong><small>{locale==="tr"?"%7,2":"7.2%"}</small></div>
+   <div><span>{t.total}</span><strong>{int.format(475268)}</strong></div>
+  </div>
+  <div className={styles.chart}>
+   <div className={styles.tabs} role="group" aria-label={t.title}>{metrics.map(m=><button key={m} type="button" aria-pressed={metric===m} onClick={()=>setMetric(m)}>{t.metrics[m]}</button>)}</div>
+   <p className={styles.description}>{t.desc[metric]}</p>
+   <div className={styles.rows} aria-live="polite">{sorted.map((c,i)=><div key={c.name} className={styles.row}><span className={styles.rank}>{String(i+1).padStart(2,"0")}</span><span className={styles.name} style={{color:c.name==="Shaman"?"#68B5FF":c.color}}>{name(c)}</span><div className={styles.track}><div className={styles.bar} style={{width:(100*c[metric]/max)+"%",background:c.color}}/></div><strong className={styles.value}>{val(c[metric])}</strong></div>)}</div>
+   <a className={styles.source} href="https://www.aotc.gg/forever/population/live" target="_blank" rel="noreferrer">{t.source} ↗</a>
+  </div>
+  <h3 className={styles.articleHeading}>{t.articles}</h3>
+ </section>
+}

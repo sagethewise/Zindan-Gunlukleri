@@ -5,7 +5,7 @@ featured: false
 summary: "Pet toplama, meslekler, solo keşif ve kısa oyun seansları için class seçimini değerlendiriyoruz."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-casual-class-analysis"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "https://media.moddb.com/images/downloads/1/164/163087/Word_of_Warcraft_62.jpg"
 category: "World of Warcraft"
 ---
 
@@ -47,3 +47,5 @@ Pet koleksiyonu için Hunter, keşif esnekliği için Druid, savunma ve destek o
 - [WoW Forever 1–60: Hangi class ile leveling daha rahat?](/oyun/wow-forever-leveling-class-analysis)
 - [WoW Forever'ın en iyi hybrid class'ı hangisi?](/oyun/wow-forever-hybrid-class-comparison)
 - [WoW Forever endgame: Raid öncesi tank, healer ve DPS görünümü](/oyun/wow-forever-endgame-class-outlook)
+
+- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://www.moddb.com/downloads/patch-1-12-to-1-12-1-uk)

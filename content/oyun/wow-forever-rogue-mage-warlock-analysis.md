@@ -5,7 +5,7 @@ featured: false
 summary: "Düşük temsil, leveling deneyimi ve topluluk tartışmaları: üç class’ın güçlü yönleri ve sorunları."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-rogue-mage-warlock-analysis"
-coverImage: "/images/wow1.jpeg"
+coverImage: "https://static1-us.millenium.gg/articles/2/20/22/%40/18624-1027203-assa-orig-1-amp_main_media_schema-1.jpg"
 category: "World of Warcraft"
 ---
 
@@ -52,3 +52,5 @@ Class değiştirme oranları, kişi başına oynanan saatler ve oyuncu memnuniye
 - [Reddit — The most boring class (26 Nov)](https://www.reddit.com/r/wowforever/comments/1y6b1fb/the_most_boring_class/)
 - [Reddit — Why no mages? (19 Nov)](https://www.reddit.com/r/wowforever/comments/1y080ch/why_no_mages/)
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
+
+- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://us.millenium.gg/guide/2022.html)

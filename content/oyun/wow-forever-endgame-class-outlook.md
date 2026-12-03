@@ -5,7 +5,7 @@ featured: false
 summary: "9 Aralık raid açılışı öncesinde rol bazlı class adayları ve performans değerlendirme kriterleri."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-endgame-class-outlook"
-coverImage: "/images/wow1.jpeg"
+coverImage: "https://cdn.alza.cz/Foto/or/articles/36963/img/world-of-warcraft-classic-ragnaros.jpg"
 category: "World of Warcraft"
 ---
 
@@ -46,3 +46,5 @@ DPS için aynı encounter, benzer ekipman ve öldürme süresi karşılaştırı
 - [WoW Forever 1–60: Hangi class ile leveling daha rahat?](/oyun/wow-forever-leveling-class-analysis)
 - [Casual oyuncular için en iyi WoW Forever class'ları](/oyun/wow-forever-casual-class-analysis)
 - [WoW Forever'ın en iyi hybrid class'ı hangisi?](/oyun/wow-forever-hybrid-class-comparison)
+
+- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://www.alza.cz/world-of-warcraft-classic-info)
