@@ -25,7 +25,7 @@ test('every published article belongs to exactly one shelf without losing older 
   const news = kind.contentInView(posts, 'news');
   const lore = kind.contentInView(posts, 'lore');
   const insights = kind.contentInView(posts, 'class-insights');
-  assert.equal(insights.length, 3);
+  assert.equal(insights.length, 7);
   assert.equal(guides.length + news.length + lore.length + insights.length, posts.length);
   assert.equal(new Set([...guides, ...news, ...lore, ...insights].map(p => p.slug)).size, posts.length);
   assert.ok(lore.some(p => p.slug === 'wow-forever-al-aketh-rising-2026'));
@@ -108,7 +108,7 @@ test('Lore labels and reader destinations agree; Gossip theories remain in News'
 test('Class Insights is a distinct localized shelf with complete articles', () => {
   const translate = load('guide-translations').guideTranslation;
   const content = load('translated-content').getTranslatedContent;
-  const slugs = ["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox"];
+  const slugs = ["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox","wow-forever-leveling-class-analysis","wow-forever-casual-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"];
   assert.equal(kind.catalogView(posts, new URLSearchParams('view=class-insights')), 'class-insights');
   for (const slug of slugs) {
     const post = posts.find(p => p.slug === slug);

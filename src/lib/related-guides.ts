@@ -4,6 +4,10 @@ import type {PostSummary} from "./types";
 
 // Editorial connections take precedence over recency within the same game.
 export const guideConnections: Record<string, readonly string[]> = {
+"wow-forever-leveling-class-analysis": ["wow-forever-class-population-december-2026","wow-forever-casual-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"],
+"wow-forever-casual-class-analysis": ["wow-forever-class-population-december-2026","wow-forever-leveling-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"],
+"wow-forever-hybrid-class-comparison": ["wow-forever-class-population-december-2026","wow-forever-leveling-class-analysis","wow-forever-casual-class-analysis","wow-forever-endgame-class-outlook"],
+"wow-forever-endgame-class-outlook": ["wow-forever-class-population-december-2026","wow-forever-leveling-class-analysis","wow-forever-casual-class-analysis","wow-forever-hybrid-class-comparison"],
   "wow-forever-class-population-december-2026": ["wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox"],
   "wow-forever-rogue-mage-warlock-analysis": ["wow-forever-class-population-december-2026","wow-forever-hunter-level-60-paradox"],
   "wow-forever-hunter-level-60-paradox": ["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis"],

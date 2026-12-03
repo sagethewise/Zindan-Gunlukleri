@@ -1,7 +1,7 @@
 "use client";
 import {useMemo,useSyncExternalStore} from "react";
 import {usePathname} from "next/navigation";
-import {Search,BookOpen,Newspaper,ScrollText,Swords,BarChart3,Scale,PawPrint,ArrowUpRight} from "lucide-react";
+import {Search,BookOpen,Newspaper,ScrollText,Swords,BarChart3,Scale,PawPrint,Compass,ArrowUpRight} from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import {localizedPath,messages,type Locale} from "@/lib/i18n";
@@ -18,8 +18,8 @@ function subscribe(listener:()=>void) {
 }
 const currentSearch=()=>window.location.search.slice(1);
 const tabIcons={guides:BookOpen,news:Newspaper,lore:ScrollText,"class-insights":Swords};
-const analysisSlugs=["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox"];
-const analysisIcons=[BarChart3,Scale,PawPrint];
+const analysisSlugs=["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox","wow-forever-leveling-class-analysis","wow-forever-casual-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"];
+const analysisIcons=[BarChart3,Scale,PawPrint,BarChart3,Compass,Scale,Swords];
 function PortalRows({posts,locale}:{posts:PostSummary[];locale:Locale}){return <div className="dd-warcraft-rows">{posts.map(p=>{const t=guideTranslation(p,locale),index=analysisSlugs.indexOf(p.slug),Icon=index<0?ArrowUpRight:analysisIcons[index];return <Link key={p.slug} href={localizedPath(locale,"games",p.slug)} className="dd-warcraft-row group"><div className="dd-warcraft-row-art">{p.metadata.coverImage?<Image src={p.metadata.coverImage} alt="" fill sizes="(max-width:400px) calc(100vw - 48px), (max-width:700px) 34vw, (max-width:1180px) 32vw, 360px" className="object-cover"/>:<div className="dd-image-fallback">DD</div>}</div><div className="dd-warcraft-row-copy"><span className="dd-warcraft-row-kind"><Icon size={17} aria-hidden="true"/>{contentLabel(p,locale)}</span><h3>{t.title}</h3><p>{t.summary.replace(/\*\*/g,"")}</p><time dateTime={p.metadata.date}>{new Date(p.metadata.date).toLocaleDateString(locale,{day:"numeric",month:"short",year:"numeric"})}</time></div><Icon className="dd-warcraft-watermark" size={100} aria-hidden="true"/></Link>})}</div>}
 
 export default function GuideCatalog({posts,locale,hubId,query={}}:{posts:PostSummary[];locale:Locale;hubId?:string;query?:CatalogQuery}){
