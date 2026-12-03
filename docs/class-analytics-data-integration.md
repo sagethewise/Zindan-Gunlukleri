@@ -16,3 +16,7 @@ Everloot census data is licensed CC BY-SA 4.0, credited to Everloot contributors
 - A daily scheduled collector will be configured only after choosing a verified preview database and confirming the schema. No database migration or cron in this phase.
 - Retain last valid snapshot and visibly distinguish historical, stale and unavailable data.
 - Existing articles remain historical; editorial drafts require review.
+
+## Preview verification — 2026-12-03
+
+Upstream HTTP 200 confirmed, with CC BY-SA 4.0 and Everloot credit headers. REST envelope is `answer` rather than MCP `structuredContent`; answer.page has scope, window, characters, installs, rule and cells (slice, faction, label, count, share). The second probe exposes these aggregate cells to review their semantics and check for a class-by-level cross-tab. Missing values stay null. No source data is promoted to the dashboard yet. Existing Supabase project is active, but an isolated preview database has not been identified; do not change the shared project until the preview boundary is verified.

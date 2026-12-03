@@ -24,9 +24,14 @@ export async function GET(){
   if(!response.ok)return NextResponse.json({...info,status:"upstream_error"},{status:502});
   const body:unknown=await response.json();
   const root=object(body);
-  const payload=object(root?.structuredContent)??object(object(root?.result)?.structuredContent);
+  const payload=object(root?.answer)??object(root?.structuredContent)??object(object(root?.result)?.structuredContent);
   const metadata=payload?{connected:typeof payload.connected==="boolean"?payload.connected:null,dataAsOf:typeof payload.dataAsOf==="string"?payload.dataAsOf:null,pagePresent:!!object(payload.page)}:null;
-  return NextResponse.json({...info,status:payload?"schema_review_required":"unexpected_schema",metadata,shape:shape(body)},{headers:{"Cache-Control":"private, no-store"}});
+  const page=object(payload?.page);
+  const safeLabel=(v:unknown)=>typeof v==="string"&&v.length<=120?v:null;
+  const safeNumber=(v:unknown)=>typeof v==="number"&&Number.isFinite(v)&&v>=0?v:null;
+  const cells=Array.isArray(page?.cells)?page.cells.slice(0,500).map(object).filter((cell):cell is Record<string,unknown>=>cell!==null).map(cell=>({slice:safeLabel(cell.slice),faction:safeLabel(cell.faction),label:safeLabel(cell.label),count:safeNumber(cell.count),share:safeNumber(cell.share)})):[];
+  const aggregates=page?{scope:object(page.scope),window:object(page.window),characters:safeNumber(page.characters),installs:safeNumber(page.installs),rule:object(page.rule),cells}:null;
+  return NextResponse.json({...info,status:payload?"schema_review_required":"unexpected_schema",metadata,aggregates,shape:shape(body)},{headers:{"Cache-Control":"private, no-store"}});
  }catch{
   return NextResponse.json({source:"Everloot contributors",endpoint,checkedAt,status:"unavailable"},{status:503});
  }
