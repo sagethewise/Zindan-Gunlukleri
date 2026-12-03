@@ -3,6 +3,7 @@ import {useEffect,useState} from "react";
 import type {Locale} from "@/lib/i18n";
 import type {CensusCell,EverlootCensus} from "@/lib/everloot-census";
 import styles from "./ClassAnalytics.module.css";
+import type {Snapshot} from "@/lib/everloot-trends";
 import {history,archiveCopy} from "./EverlootHistory";
 const labels={
  tr:{loading:"Everloot verileri yükleniyor…",error:"Everloot şu anda erişilemiyor. Tarihsel AOTC verileri kullanılabilir.",sample:"GÖZLEMLENEN KARAKTER",installs:"ADDON KURULUMU",leader:"EN ÇOK GÖZLEMLENEN CLASS",level:"LEVEL 60 (TÜM CLASS'LAR)",class:"Class dağılımı",faction:"Faction dağılımı",levels:"Level dağılımı",count:"Karakter sayısı",share:"Oran",note:"Haftalık gönüllü addon örneklemi; sayılar yuvarlanır. Class bazında level 60 kırılımı sunulmuyor. Eksik veya gizlenen hücreler gösterilmez. Bu veriler AOTC ile birleştirilmez.",updated:"Veri tarihi",stale:"Veri 48 saatten eski"},
@@ -11,9 +12,9 @@ const labels={
 } as const;
 const colors:Record<string,string>={Hunter:"#AAD372",Paladin:"#F48CBA",Druid:"#FF7C0A",Warrior:"#C69B6D",Mage:"#3FC7EB",Shaman:"#0070DD",Warlock:"#8788EE",Priest:"#F0F0F0",Rogue:"#FFF468",Alliance:"#6299c7",Horde:"#D65A55"};
 const german:Record<string,string>={Hunter:"Jäger",Paladin:"Paladin",Druid:"Druide",Warrior:"Krieger",Mage:"Magier",Shaman:"Schamane",Warlock:"Hexenmeister",Priest:"Priester",Rogue:"Schurke",Alliance:"Allianz",Horde:"Horde"};
-export default function EverlootAnalytics({locale}:{locale:Locale}){
+export default function EverlootAnalytics({locale,snapshots=history}:{locale:Locale;snapshots?:Snapshot[]}){
  const [data,setData]=useState<EverlootCensus|null>(null),[failed,setFailed]=useState(false),[view,setView]=useState<"class"|"faction"|"levels">("class"),[metric,setMetric]=useState<"count"|"share">("share");
- useEffect(()=>{const controller=new AbortController();fetch("/api/class-analytics/everloot",{signal:controller.signal}).then(async r=>{if(!r.ok)throw Error();return r.json()}).then(d=>setData(d)).catch(()=>{if(!controller.signal.aborted){setFailed(true);const latest=[...history].sort((a,b)=>Date.parse(b.data.dataAsOf)-Date.parse(a.data.dataAsOf))[0];if(latest)setData(latest.data)}});return()=>controller.abort()},[]);
+ useEffect(()=>{const controller=new AbortController();fetch("/api/class-analytics/everloot",{signal:controller.signal}).then(async r=>{if(!r.ok)throw Error();return r.json()}).then(d=>setData(d)).catch(()=>{if(!controller.signal.aborted){setFailed(true);const latest=[...snapshots].sort((a,b)=>Date.parse(b.data.dataAsOf)-Date.parse(a.data.dataAsOf))[0];if(latest)setData(latest.data)}});return()=>controller.abort()},[snapshots]);
  const t=labels[locale],fmt=new Intl.NumberFormat(locale),pct=new Intl.NumberFormat(locale,{style:"percent",maximumFractionDigits:1}),day=new Intl.DateTimeFormat(locale,{dateStyle:"medium",timeZone:"UTC"}),label=(s:string)=>locale==="de"?(german[s]??s.replace("Level At 60","Stufe 60").replace("Level ","Stufe ")):s;
  if(!data)return <div className={styles.chart} role="status">{failed?t.error:t.loading}</div>;
  const top=[...data.classes].sort((a,b)=>b.count-a.count)[0],cap=data.levels.find(c=>c.label==="Level At 60");

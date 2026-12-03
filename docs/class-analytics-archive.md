@@ -9,3 +9,6 @@ Vercel lists the same environment variable definitions for development, preview 
 ## Historical trend preview
 
 The UI uses real daily archive records only, with 7/30/90-day windows ending at the latest archive date, class and metric selectors, observed coverage, and missing-day gaps. No fabricated interpolation. Tests cover duplicate days, missing observations and scope isolation. `docs/everloot-daily-workflow.yml` is an intentionally inactive GitHub Actions template: scheduled workflows execute only from the default branch. Activation requires release approval and verification of GitHub Actions permissions, Vercel preview build behavior and the target branch. Proposed schedule: 06:17 UTC (09:17 Istanbul). No scheduler is active yet.
+
+## Production preparation
+Supabase public.class_analytics_snapshots now stores public aggregates only, with game_version/source/scope/window/date as primary key, RLS read-only for anon/authenticated, and private collector. Supabase cron dd-forever-everloot-daily runs 06:17 UTC. Initial direct collector execution succeeded after a transient timeout. The archive endpoint reads Forever-only rows; charts use the database with bundled fallback. GitHub workflow template is not active. No service credentials are required by the public read endpoint.

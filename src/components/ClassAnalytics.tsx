@@ -1,10 +1,11 @@
 "use client";
-import {useState} from "react";
+import {useEffect,useState} from "react";
 import type {Locale} from "@/lib/i18n";
 import styles from "./ClassAnalytics.module.css";
 import EverlootAnalytics from "./EverlootAnalytics";
 import EverlootHistory,{history} from "./EverlootHistory";
 import EverlootTrends from "./EverlootTrends";
+import type {Snapshot} from "@/lib/everloot-trends";
 import {BarChart3,TrendingUp,History} from "lucide-react";
 
 const data=[
@@ -20,12 +21,15 @@ const data=[
 ] as const;
 type Metric="rate"|"pop"|"count";
 const copy={
- tr:{title:"Class Analytics",intro:"Azeroth'un dokuz class'ını keşfet. Popülerlik, level 60 oranı ve karakter sayısı.",snapshot:"2 Aralık 2026 · Census veri kesiti",classes:"CLASS",popular:"EN POPÜLER",leader:"LEVEL 60 ORANI LİDERİ",total:"LEVEL 60 KARAKTER",metrics:{rate:"Level 60 oranı",pop:"Popülerlik",count:"Level 60 sayısı"},desc:{rate:"Her class'ın kendi karakterleri içinde level 60 olanların oranı.",pop:"Census'taki tüm karakterler içinde class'ın payı.",count:"Level 60'a ulaşmış takip edilen karakterlerin sayısı."},source:"Kaynak: AOTC census · Resmî Blizzard oyuncu sayısı veya leveling hızı değildir.",articles:"Class analizleri"},
- en:{title:"Class Analytics",intro:"Explore all nine classes through popularity, level 60 share and character counts.",snapshot:"December 2, 2026 · Census snapshot",classes:"CLASSES",popular:"MOST POPULAR",leader:"LEVEL 60 RATE LEADER",total:"LEVEL 60 CHARACTERS",metrics:{rate:"Level 60 rate",pop:"Popularity",count:"Level 60 count"},desc:{rate:"Share of each class's tracked characters at level 60.",pop:"Class share of all tracked characters.",count:"Number of tracked characters at level 60."},source:"Source: AOTC census · Not official Blizzard player counts or leveling speed.",articles:"Class insights"},
- de:{title:"Klassenanalyse",intro:"Neun Klassen im Vergleich: Beliebtheit, Stufe-60-Anteil und Charakterzahlen.",snapshot:"2. Dezember 2026 · Census-Datenstand",classes:"KLASSEN",popular:"BELIEBTESTE KLASSE",leader:"HÖCHSTER STUFE-60-ANTEIL",total:"CHARAKTERE STUFE 60",metrics:{rate:"Stufe-60-Anteil",pop:"Beliebtheit",count:"Stufe-60-Anzahl"},desc:{rate:"Anteil der erfassten Charaktere einer Klasse auf Stufe 60.",pop:"Anteil der Klasse an allen erfassten Charakteren.",count:"Anzahl erfasster Charaktere auf Stufe 60."},source:"Quelle: AOTC-Census · Keine offiziellen Blizzard-Spielerzahlen oder Levelgeschwindigkeiten.",articles:"Klassenanalysen"}
+ tr:{title:"WoW Forever · Class Analytics",intro:"Azeroth'un dokuz class'ını keşfet. Popülerlik, level 60 oranı ve karakter sayısı.",snapshot:"2 Aralık 2026 · Census veri kesiti",classes:"CLASS",popular:"EN POPÜLER",leader:"LEVEL 60 ORANI LİDERİ",total:"LEVEL 60 KARAKTER",metrics:{rate:"Level 60 oranı",pop:"Popülerlik",count:"Level 60 sayısı"},desc:{rate:"Her class'ın kendi karakterleri içinde level 60 olanların oranı.",pop:"Census'taki tüm karakterler içinde class'ın payı.",count:"Level 60'a ulaşmış takip edilen karakterlerin sayısı."},source:"Kaynak: AOTC census · Resmî Blizzard oyuncu sayısı veya leveling hızı değildir.",articles:"Class analizleri"},
+ en:{title:"WoW Forever · Class Analytics",intro:"Explore all nine classes through popularity, level 60 share and character counts.",snapshot:"December 2, 2026 · Census snapshot",classes:"CLASSES",popular:"MOST POPULAR",leader:"LEVEL 60 RATE LEADER",total:"LEVEL 60 CHARACTERS",metrics:{rate:"Level 60 rate",pop:"Popularity",count:"Level 60 count"},desc:{rate:"Share of each class's tracked characters at level 60.",pop:"Class share of all tracked characters.",count:"Number of tracked characters at level 60."},source:"Source: AOTC census · Not official Blizzard player counts or leveling speed.",articles:"Class insights"},
+ de:{title:"WoW Forever · Klassenstatistik",intro:"Neun Klassen im Vergleich: Beliebtheit, Stufe-60-Anteil und Charakterzahlen.",snapshot:"2. Dezember 2026 · Census-Datenstand",classes:"KLASSEN",popular:"BELIEBTESTE KLASSE",leader:"HÖCHSTER STUFE-60-ANTEIL",total:"CHARAKTERE STUFE 60",metrics:{rate:"Stufe-60-Anteil",pop:"Beliebtheit",count:"Stufe-60-Anzahl"},desc:{rate:"Anteil der erfassten Charaktere einer Klasse auf Stufe 60.",pop:"Anteil der Klasse an allen erfassten Charakteren.",count:"Anzahl erfasster Charaktere auf Stufe 60."},source:"Quelle: AOTC-Census · Keine offiziellen Blizzard-Spielerzahlen oder Levelgeschwindigkeiten.",articles:"Klassenanalysen"}
 } as const;
 const metrics:Metric[]=["rate","pop","count"];
 export default function ClassAnalytics({locale}:{locale:Locale}){
+ const [snapshots,setSnapshots]=useState<Snapshot[]>(history);
+ const [archiveStatus,setArchiveStatus]=useState<"loading"|"connected"|"fallback">("loading");
+ useEffect(()=>{const controller=new AbortController();fetch("/api/class-analytics/history",{signal:controller.signal}).then(async r=>{if(!r.ok)throw Error();const body=await r.json();if(body.gameVersion!=="forever"||!Array.isArray(body.snapshots)||!body.snapshots.length)throw Error();return body.snapshots as Snapshot[]}).then(rows=>{if(!controller.signal.aborted){setSnapshots(rows);setArchiveStatus("connected")}}).catch(()=>{if(!controller.signal.aborted)setArchiveStatus("fallback")});return()=>controller.abort()},[]);
  const [source,setSource]=useState<"aotc"|"everloot">("everloot");
  const [section,setSection]=useState<"overview"|"trends"|"archive">("overview");
  const sectionText={tr:{overview:"Genel Bakış",trends:"Class Trendleri",archive:"Census Arşivi"},en:{overview:"Overview",trends:"Class Trends",archive:"Census Archive"},de:{overview:"Übersicht",trends:"Klassentrends",archive:"Census-Archiv"}}[locale];
@@ -37,9 +41,10 @@ export default function ClassAnalytics({locale}:{locale:Locale}){
  return <section className={styles.panel} aria-label={t.title}>
   <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker}>DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>{section==="overview"&&source==="aotc"?t.snapshot:"Everloot · "+({tr:"Haftalık örneklem",en:"Weekly sample",de:"Wöchentliche Stichprobe"}[locale])}</span></div></div>
   <div className={styles.sectionTabs} role="group" aria-label={t.title}>{(["overview","trends","archive"] as const).map(s=>{const Icon=sectionIcons[s];return <button key={s} type="button" aria-pressed={section===s} onClick={()=>setSection(s)}><Icon size={17} aria-hidden="true"/>{sectionText[s]}</button>})}</div>
-  {section==="trends"?<EverlootTrends locale={locale} history={history}/>:section==="archive"?<EverlootHistory locale={locale}/>:<>
+  {section!=="overview"&&archiveStatus!=="connected"&&<p className={styles.archiveNotice} role="status">{archiveStatus==="loading"?({tr:"Arşiv yükleniyor…",en:"Loading archive…",de:"Archiv wird geladen…"}[locale]):({tr:"Veritabanına erişilemedi · Paketlenmiş arşiv gösteriliyor.",en:"Database unavailable · Showing bundled archive.",de:"Datenbank nicht verfügbar · Lokales Archiv wird angezeigt."}[locale])}</p>}
+  {section==="trends"?<EverlootTrends locale={locale} history={snapshots}/>:section==="archive"?<EverlootHistory locale={locale} snapshots={snapshots}/>:<>
   <div className={styles.tabs} role="group" aria-label={{tr:"Veri kaynağı",en:"Data source",de:"Datenquelle"}[locale]}><button type="button" aria-pressed={source==="aotc"} onClick={()=>setSource("aotc")}>AOTC · {{tr:"Tarihsel",en:"Historical",de:"Historisch"}[locale]}</button><button type="button" aria-pressed={source==="everloot"} onClick={()=>setSource("everloot")}>Everloot · {{tr:"Haftalık",en:"Weekly",de:"Wöchentlich"}[locale]}</button></div>
-  {source==="everloot"?<EverlootAnalytics locale={locale}/>:<>
+  {source==="everloot"?<EverlootAnalytics locale={locale} snapshots={snapshots}/>:<>
   <div className={styles.stats}>
    <div><span>{t.classes}</span><strong>09</strong></div>
    <div><span>{t.popular}</span><strong style={{color:"#AAD372"}}>{locale==="de"?"Jäger":"Hunter"}</strong><small>{locale==="tr"?"%15,3":"15.3%"}</small></div>

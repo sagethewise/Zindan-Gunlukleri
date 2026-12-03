@@ -3,7 +3,7 @@ import {normalizeEverloot} from "@/lib/everloot-census";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
 export async function GET(){
- if(process.env.VERCEL_ENV!=="preview")return new NextResponse(null,{status:404});
+
  try{
   const response=await fetch("https://everloot.app/api/tools/population",{headers:{Accept:"application/json"},next:{revalidate:86400},signal:AbortSignal.timeout(10000)});
   if(!response.ok||response.headers.get("x-everloot-licence")!=="CC BY-SA 4.0")throw Error("source unavailable");
