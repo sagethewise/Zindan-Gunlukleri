@@ -591,3 +591,6 @@ body{background:radial-gradient(ellipse at 50% 0,#202a352e 0%,transparent 45rem)
 .dd-games-index .dd-hub-card:focus-visible{outline:2px solid color-mix(in srgb,var(--card-accent) 65%,#fff);outline-offset:3px}
 @media(max-width:767px){.dd-games-index .dd-hub-grid{gap:12px}}
 @media(prefers-reduced-motion:reduce){.dd-games-index .dd-hub-card,.dd-games-index .dd-hub-card .dd-hub-info svg{transition:none}.dd-games-index .dd-hub-card:hover,.dd-games-index .dd-hub-card:hover .dd-hub-info svg,.dd-games-index .dd-hub-card:hover img{transform:none!important}}
+
+@media(min-width:701px){.dd-warcraft-catalog .dd-content-switch.dd-analytics-nav{grid-template-columns:repeat(5,minmax(0,1fr))}.dd-warcraft-catalog .dd-content-switch.dd-analytics-nav a{font-size:clamp(12px,1.15vw,15px);padding-inline:6px;gap:6px}.dd-warcraft-catalog .dd-content-switch.dd-analytics-nav a svg{width:18px;height:18px;flex-shrink:0}}
+@media(max-width:700px){.dd-warcraft-catalog .dd-content-switch.dd-analytics-nav a:last-child{grid-column:1/-1}}

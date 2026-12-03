@@ -3,7 +3,6 @@ import type {Locale} from "@/lib/i18n";
 import type {EverlootCensus} from "@/lib/everloot-census";
 import archive from "@/lib/everloot-history.json";
 import styles from "./ClassAnalytics.module.css";
-import EverlootTrends from "./EverlootTrends";
 export const history=archive as {capturedAt:string;scope:string;window:string;data:EverlootCensus}[];
 const copy={
  tr:{title:"Census arşivi",first:"İlk doğrulanmış veri kaydı",date:"Veri tarihi",sample:"Karakter",leader:"En çok gözlemlenen class",cap:"Level 60",note:"Trend için farklı günlerden en az iki kayıt gerekir. Haftalık hareketli örneklemler karşılaştırılır; sayılar gerçek oyuncu sayısı değildir.",fallback:"API erişilemiyor · Son arşivlenmiş veri gösteriliyor."},
@@ -14,6 +13,6 @@ export const archiveCopy=copy;
 export default function EverlootHistory({locale}:{locale:Locale}){
  const t=copy[locale],fmt=new Intl.NumberFormat(locale),pct=new Intl.NumberFormat(locale,{style:"percent",maximumFractionDigits:1}),date=new Intl.DateTimeFormat(locale,{dateStyle:"medium",timeZone:"UTC"});
  const rows=[...history].sort((a,b)=>Date.parse(b.data.dataAsOf)-Date.parse(a.data.dataAsOf));
- return <><EverlootTrends locale={locale} history={history}/><section className={styles.chart} aria-label={t.title}><h3 className={styles.archiveTitle}>{t.title}</h3><p className={styles.description}>{rows.length===1?t.first:rows.length+" snapshots"} · Everloot / week / all</p>
- <div className={styles.archiveScroll}><table className={styles.archiveTable}><thead><tr><th>{t.date}</th><th>{t.sample}</th><th>{t.leader}</th><th>{t.cap}</th></tr></thead><tbody>{rows.map(row=>{const d=row.data,top=[...d.classes].sort((a,b)=>b.count-a.count)[0],cap=d.levels.find(c=>c.label==="Level At 60");return <tr key={d.dataAsOf}><td>{date.format(new Date(d.dataAsOf))}</td><td>{fmt.format(d.characters)}</td><td>{top?top.label+" · "+pct.format(top.share):"—"}</td><td>{cap?fmt.format(cap.count):"—"}</td></tr>})}</tbody></table></div><p className={styles.description}>{t.note}</p><a className={styles.source} href="https://everloot.app">Everloot contributors · CC BY-SA 4.0</a></section></>
+ return <section className={styles.chart} aria-label={t.title}><h3 className={styles.archiveTitle}>{t.title}</h3><p className={styles.description}>{rows.length===1?t.first:rows.length+" snapshots"} · Everloot / week / all</p>
+ <div className={styles.archiveScroll}><table className={styles.archiveTable}><thead><tr><th>{t.date}</th><th>{t.sample}</th><th>{t.leader}</th><th>{t.cap}</th></tr></thead><tbody>{rows.map(row=>{const d=row.data,top=[...d.classes].sort((a,b)=>b.count-a.count)[0],cap=d.levels.find(c=>c.label==="Level At 60");return <tr key={d.dataAsOf}><td>{date.format(new Date(d.dataAsOf))}</td><td>{fmt.format(d.characters)}</td><td>{top?top.label+" · "+pct.format(top.share):"—"}</td><td>{cap?fmt.format(cap.count):"—"}</td></tr>})}</tbody></table></div><p className={styles.description}>{t.note}</p><a className={styles.source} href="https://everloot.app">Everloot contributors · CC BY-SA 4.0</a></section>
 }

@@ -3,6 +3,9 @@ import {useState} from "react";
 import type {Locale} from "@/lib/i18n";
 import styles from "./ClassAnalytics.module.css";
 import EverlootAnalytics from "./EverlootAnalytics";
+import EverlootHistory,{history} from "./EverlootHistory";
+import EverlootTrends from "./EverlootTrends";
+import {BarChart3,TrendingUp,History} from "lucide-react";
 
 const data=[
  {name:"Hunter",de:"Jäger",color:"#AAD372",pop:15.3,rate:4.4,count:55287},
@@ -23,13 +26,18 @@ const copy={
 } as const;
 const metrics:Metric[]=["rate","pop","count"];
 export default function ClassAnalytics({locale}:{locale:Locale}){
- const [source,setSource]=useState<"aotc"|"everloot">("aotc");
+ const [source,setSource]=useState<"aotc"|"everloot">("everloot");
+ const [section,setSection]=useState<"overview"|"trends"|"archive">("overview");
+ const sectionText={tr:{overview:"Genel Bakış",trends:"Class Trendleri",archive:"Census Arşivi"},en:{overview:"Overview",trends:"Class Trends",archive:"Census Archive"},de:{overview:"Übersicht",trends:"Klassentrends",archive:"Census-Archiv"}}[locale];
+ const sectionIcons={overview:BarChart3,trends:TrendingUp,archive:History};
  const [metric,setMetric]=useState<Metric>("rate");
  const t=copy[locale],fmt=new Intl.NumberFormat(locale,{maximumFractionDigits:1,minimumFractionDigits:1}),int=new Intl.NumberFormat(locale),name=(c:typeof data[number])=>locale==="de"?c.de:c.name;
  const sorted=[...data].sort((a,b)=>b[metric]-a[metric]),max=metric==="rate"?8:metric==="pop"?16:70000;
  const val=(v:number)=>metric==="count"?int.format(v):locale==="tr"?"%"+fmt.format(v):fmt.format(v)+"%";
  return <section className={styles.panel} aria-label={t.title}>
-  <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker}>DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>{source==="aotc"?t.snapshot:"Everloot · "+({tr:"Haftalık örneklem",en:"Weekly sample",de:"Wöchentliche Stichprobe"}[locale])}</span></div></div>
+  <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker}>DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>{section==="overview"&&source==="aotc"?t.snapshot:"Everloot · "+({tr:"Haftalık örneklem",en:"Weekly sample",de:"Wöchentliche Stichprobe"}[locale])}</span></div></div>
+  <div className={styles.sectionTabs} role="group" aria-label={t.title}>{(["overview","trends","archive"] as const).map(s=>{const Icon=sectionIcons[s];return <button key={s} type="button" aria-pressed={section===s} onClick={()=>setSection(s)}><Icon size={17} aria-hidden="true"/>{sectionText[s]}</button>})}</div>
+  {section==="trends"?<EverlootTrends locale={locale} history={history}/>:section==="archive"?<EverlootHistory locale={locale}/>:<>
   <div className={styles.tabs} role="group" aria-label={{tr:"Veri kaynağı",en:"Data source",de:"Datenquelle"}[locale]}><button type="button" aria-pressed={source==="aotc"} onClick={()=>setSource("aotc")}>AOTC · {{tr:"Tarihsel",en:"Historical",de:"Historisch"}[locale]}</button><button type="button" aria-pressed={source==="everloot"} onClick={()=>setSource("everloot")}>Everloot · {{tr:"Haftalık",en:"Weekly",de:"Wöchentlich"}[locale]}</button></div>
   {source==="everloot"?<EverlootAnalytics locale={locale}/>:<>
   <div className={styles.stats}>
@@ -45,6 +53,6 @@ export default function ClassAnalytics({locale}:{locale:Locale}){
    <a className={styles.source} href="https://www.aotc.gg/forever/population/live" target="_blank" rel="noreferrer">{t.source} ↗</a>
   </div>
   </>}
-  <h3 className={styles.articleHeading}>{t.articles}</h3>
+  </>}
  </section>
 }

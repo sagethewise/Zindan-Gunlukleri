@@ -50,3 +50,9 @@ export function catalogView(posts: PostSummary[], params: URLSearchParams): Cont
 export function contentInView(posts: PostSummary[], view: ContentView, gossipOnly = false) {
   return posts.filter(post => contentKind(post) === view && (view !== "news" || !gossipOnly || isGossip(post)));
 }
+
+/** Analytics is a hub-only tool, never an article category. */
+export function hubCatalogView(posts: PostSummary[], params: URLSearchParams, hubId?: string): ContentView | "class-analytics" {
+ if (hubId === "world-of-warcraft" && params.get("view") === "class-analytics") return "class-analytics";
+ return catalogView(posts, params);
+}

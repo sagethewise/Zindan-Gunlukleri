@@ -3,7 +3,7 @@ import {useEffect,useState} from "react";
 import type {Locale} from "@/lib/i18n";
 import type {CensusCell,EverlootCensus} from "@/lib/everloot-census";
 import styles from "./ClassAnalytics.module.css";
-import EverlootHistory,{history,archiveCopy} from "./EverlootHistory";
+import {history,archiveCopy} from "./EverlootHistory";
 const labels={
  tr:{loading:"Everloot verileri yükleniyor…",error:"Everloot şu anda erişilemiyor. Tarihsel AOTC verileri kullanılabilir.",sample:"GÖZLEMLENEN KARAKTER",installs:"ADDON KURULUMU",leader:"EN ÇOK GÖZLEMLENEN CLASS",level:"LEVEL 60 (TÜM CLASS'LAR)",class:"Class dağılımı",faction:"Faction dağılımı",levels:"Level dağılımı",count:"Karakter sayısı",share:"Oran",note:"Haftalık gönüllü addon örneklemi; sayılar yuvarlanır. Class bazında level 60 kırılımı sunulmuyor. Eksik veya gizlenen hücreler gösterilmez. Bu veriler AOTC ile birleştirilmez.",updated:"Veri tarihi",stale:"Veri 48 saatten eski"},
  en:{loading:"Loading Everloot census…",error:"Everloot is unavailable. Historical AOTC data remains available.",sample:"OBSERVED CHARACTERS",installs:"ADDON INSTALLS",leader:"MOST OBSERVED CLASS",level:"LEVEL 60 (ALL CLASSES)",class:"Class distribution",faction:"Faction distribution",levels:"Level distribution",count:"Character count",share:"Share",note:"Weekly voluntary addon sample; counts are rounded. No class-by-level-60 breakdown is provided. Missing or suppressed cells are omitted. Not combined with AOTC.",updated:"Data as of",stale:"Data older than 48 hours"},
@@ -35,6 +35,5 @@ export default function EverlootAnalytics({locale}:{locale:Locale}){
    <p className={styles.description}>{t.note}</p>
    <a className={styles.source} href="https://everloot.app" target="_blank" rel="noreferrer">Data from Everloot contributors (everloot.app), CC BY-SA 4.0 · normalized and visualized by Dungeon Diaries ↗</a><a className={styles.source} href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0 ↗</a>
   </div>
-  <EverlootHistory locale={locale}/>
  </>;
 }

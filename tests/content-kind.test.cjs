@@ -120,3 +120,13 @@ test('Class Insights is a distinct localized shelf with complete articles', () =
     }
   }
 });
+
+test('Class Analytics is a WoW-only tool tab, separate from the seven articles', () => {
+ const params = new URLSearchParams('view=class-analytics');
+ assert.equal(kind.hubCatalogView(posts, params, 'world-of-warcraft'), 'class-analytics');
+ assert.equal(kind.hubCatalogView(posts, params, 'diablo-iv'), 'guides');
+ assert.equal(kind.hubCatalogView(posts, params), 'guides');
+ assert.equal(kind.hubCatalogView(posts, new URLSearchParams('view=class-insights'), 'world-of-warcraft'), 'class-insights');
+ assert.equal(kind.contentViews.includes('class-analytics'), false);
+ assert.equal(kind.contentInView(posts, 'class-insights').length, 7);
+});
