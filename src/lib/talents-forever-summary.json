@@ -1,0 +1,214 @@
+{
+  "source": "Talents Forever",
+  "license": "CC-BY-4.0",
+  "generated": "2026-11-27",
+  "classes": [
+    {
+      "name": "Druid",
+      "trees": [
+        {
+          "name": "Balance",
+          "talents": 16,
+          "ranks": 43,
+          "changes": 16
+        },
+        {
+          "name": "Feral Combat",
+          "talents": 20,
+          "ranks": 50,
+          "changes": 20
+        },
+        {
+          "name": "Restoration",
+          "talents": 16,
+          "ranks": 51,
+          "changes": 14
+        }
+      ]
+    },
+    {
+      "name": "Hunter",
+      "trees": [
+        {
+          "name": "Beast Mastery",
+          "talents": 16,
+          "ranks": 44,
+          "changes": 13
+        },
+        {
+          "name": "Marksmanship",
+          "talents": 16,
+          "ranks": 52,
+          "changes": 14
+        },
+        {
+          "name": "Survival",
+          "talents": 18,
+          "ranks": 52,
+          "changes": 14
+        }
+      ]
+    },
+    {
+      "name": "Mage",
+      "trees": [
+        {
+          "name": "Arcane",
+          "talents": 18,
+          "ranks": 45,
+          "changes": 16
+        },
+        {
+          "name": "Fire",
+          "talents": 17,
+          "ranks": 46,
+          "changes": 12
+        },
+        {
+          "name": "Frost",
+          "talents": 18,
+          "ranks": 48,
+          "changes": 14
+        }
+      ]
+    },
+    {
+      "name": "Paladin",
+      "trees": [
+        {
+          "name": "Holy",
+          "talents": 17,
+          "ranks": 46,
+          "changes": 17
+        },
+        {
+          "name": "Protection",
+          "talents": 17,
+          "ranks": 49,
+          "changes": 16
+        },
+        {
+          "name": "Retribution",
+          "talents": 17,
+          "ranks": 44,
+          "changes": 16
+        }
+      ]
+    },
+    {
+      "name": "Priest",
+      "trees": [
+        {
+          "name": "Discipline",
+          "talents": 18,
+          "ranks": 51,
+          "changes": 18
+        },
+        {
+          "name": "Holy",
+          "talents": 17,
+          "ranks": 48,
+          "changes": 12
+        },
+        {
+          "name": "Shadow",
+          "talents": 17,
+          "ranks": 49,
+          "changes": 17
+        }
+      ]
+    },
+    {
+      "name": "Rogue",
+      "trees": [
+        {
+          "name": "Assassination",
+          "talents": 17,
+          "ranks": 46,
+          "changes": 15
+        },
+        {
+          "name": "Combat",
+          "talents": 19,
+          "ranks": 48,
+          "changes": 16
+        },
+        {
+          "name": "Subtlety",
+          "talents": 18,
+          "ranks": 43,
+          "changes": 17
+        }
+      ]
+    },
+    {
+      "name": "Shaman",
+      "trees": [
+        {
+          "name": "Elemental",
+          "talents": 16,
+          "ranks": 46,
+          "changes": 14
+        },
+        {
+          "name": "Enhancement",
+          "talents": 18,
+          "ranks": 51,
+          "changes": 17
+        },
+        {
+          "name": "Restoration",
+          "talents": 16,
+          "ranks": 51,
+          "changes": 13
+        }
+      ]
+    },
+    {
+      "name": "Warlock",
+      "trees": [
+        {
+          "name": "Affliction",
+          "talents": 17,
+          "ranks": 46,
+          "changes": 17
+        },
+        {
+          "name": "Demonology",
+          "talents": 19,
+          "ranks": 50,
+          "changes": 17
+        },
+        {
+          "name": "Destruction",
+          "talents": 16,
+          "ranks": 50,
+          "changes": 16
+        }
+      ]
+    },
+    {
+      "name": "Warrior",
+      "trees": [
+        {
+          "name": "Arms",
+          "talents": 17,
+          "ranks": 42,
+          "changes": 13
+        },
+        {
+          "name": "Fury",
+          "talents": 18,
+          "ranks": 53,
+          "changes": 17
+        },
+        {
+          "name": "Protection",
+          "talents": 18,
+          "ranks": 50,
+          "changes": 18
+        }
+      ]
+    }
+  ]
+}
