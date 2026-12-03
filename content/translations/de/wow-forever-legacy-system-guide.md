@@ -1,8 +1,8 @@
-Vermächtnissystem bietet kontoweiten Fortschritt durch Charaktere, Berufe und Erkundung. Entscheidend ist die Unterscheidung zwischen insgesamt verdienten Punkten und den Punkten, die ein Charakter ausgeben darf.
+Das Vermächtnissystem bietet kontoweiten Fortschritt durch Charaktere, Berufe und Erkundung. Entscheidend ist die Unterscheidung zwischen insgesamt verdienten Punkten und den Punkten, die ein Charakter ausgeben darf.
 
 **Zuletzt geprüft: 2. Dezember 2026.** Die Systemregeln stammen aus Blizzards Erklärungen. Gekennzeichnete Vermächtnisbonus- und Belohnungsdetails verwenden ForeverDB.nets Daten aus Clientbuild **1.60.1.71139**.
 
-## Wie wird Vermächtnissystem freigeschaltet?
+## Wie wird das Vermächtnissystem freigeschaltet?
 
 Der Zugang öffnet sich mit dem ersten Vermächtnispunkt. Der übliche Weg ist **Stufe 25**; alternativ gelten **Fertigkeit 150 in einem primären Nicht-Sammelberuf** oder die Erkundung der gesamten Weltkarte. Standardtaste für das Fenster ist **Y**.
 
@@ -54,11 +54,11 @@ Zum Start kann jeder Charakter **16 Punkte** in seinen Bäumen ausgeben. Das Kon
 | Einfallsreichtum | Diplomat | Ruf |
 | Einfallsreichtum | Reagenzienwirtschaft | Reagenzienbedarf |
 
-Diese Zuordnungen wurden mit [ForeverDB.nets Vermächtniswerkzeug](https://foreverdb.net/legacy) abgeglichen. Die Tabelle zeigt den allgemeinen Zweck; Ränge, Voraussetzungen und Einschränkungen stehen im Beschreibung.
+Diese Zuordnungen wurden mit [ForeverDB.nets Vermächtniswerkzeug](https://foreverdb.net/legacy) abgeglichen. Die Tabelle zeigt den allgemeinen Zweck; Ränge, Voraussetzungen und Einschränkungen stehen in der Beschreibung.
 
 ## Bedingungen vor der Auswahl lesen
 
-**Ködermeister** bietet mit aktivem Köder eine Chance auf zusätzliche Fische. **Feldmedizin** wirkt nicht in Dungeons, Schlachtzüge oder Schlachtfeldern. **Talentiert** lässt Talentpunkte früher beginnen, ohne die Grenze von **51 Talentpunkten** anzuheben.
+**Ködermeister** bietet mit aktivem Köder eine Chance auf zusätzliche Fische. **Feldmedizin** wirkt nicht in Dungeons, Schlachtzügen oder Schlachtfeldern. **Talentiert** lässt Talentpunkte früher beginnen, ohne die Grenze von **51 Talentpunkten** anzuheben.
 
 Diese Bedingungen stehen in den [Clientdaten](https://foreverdb.net/legacy). Unsere Empfehlung sind drei Fragen:
 
@@ -77,7 +77,7 @@ So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzte
 | 40 | Spektralbären-Wappenrock |
 | 55 | Zügel des Spektralbären – Reittier |
 
-[ForeverDB.nets clientbasierter Belohnungspfad](https://foreverdb.net/legacy) verweist für die Abholung an **Gastwirt Wiley in Ratschet (Innkeeper Wiley)**. Schwellenwerte und NPC-Verweis stammen aus dieser Quelle; [Blizzards Einführung](https://worldofwarcraft.blizzard.com/de-de/news/24307383) bestätigt die Verbindung der Belohnungen zu Vermächtnissystem.
+[ForeverDB.nets clientbasierter Belohnungspfad](https://foreverdb.net/legacy) verweist für die Abholung an **Gastwirt Wiley in Ratschet (Innkeeper Wiley)**. Schwellenwerte und NPC-Verweis stammen aus dieser Quelle; [Blizzards Einführung](https://worldofwarcraft.blizzard.com/de-de/news/24307383) bestätigt die Verbindung der Belohnungen zum Vermächtnissystem.
 
 Der [Reittiereintrag](https://foreverdb.net/item/277718-reins-of-the-spectral-bear) nennt außerdem **Stufe 60**, Bindung beim Aufheben und **100% erhöhtes Tempo**. Diese Nutzungsbedingungen gehören zum Belohnungsschwellenwert dazu.
 

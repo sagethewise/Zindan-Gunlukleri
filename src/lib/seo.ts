@@ -64,17 +64,17 @@ const articleSeoTitles: Record<string, Record<Locale, string>> = {
   "wod-wake-in-hate-comic-2026": {"tr":"Wake in Hate #1: Yeni Vampire çizgi romanı","en":"Wake in Hate #1: New Vampire comic","de":"Wake in Hate #1: Neuer Vampire-Comic"},
   "wod-white-wolf-publishing-transition-2027": {"tr":"White Wolf: 2027 yayıncılık geçişi","en":"White Wolf: In-house publishing in 2027","de":"White Wolf: Eigenes Publishing ab 2027"},
   "wow-december-twitch-drop-seafoam-grrgle-2026": {"tr":"WoW Aralık Twitch Drop: Cuddly Seafoam Grrgle","en":"WoW December Twitch Drop: Cuddly Seafoam Grrgle","de":"WoW Dezember-Twitch-Drop: Cuddly Seafoam Grrgle"},
-  "wow-forever-al-aketh-rising-2026": {"tr":"WoW Forever: Al’Aketh Rising ve Aonda","en":"WoW Forever: Al’Aketh Rising and Aonda","de":"WoW Forever: Al’Aketh Rising und Aonda"},
+  "wow-forever-al-aketh-rising-2026": {"tr":"WoW Forever: Al’Aketh Rising ve Aonda","en":"WoW Forever: Al’Aketh Rising and Aonda","de":"WoW Forever: Al’Aketh erhebt sich und Aonda"},
   "wow-forever-camping-guide": {"tr":"WoW Forever Camping rehberi: Kamp ve meslekler","en":"WoW Forever Camping guide: Camps and professions","de":"WoW Forever: Lagersystem und Berufe"},
-  "wow-forever-crafted-raid-gear-professions-2026": {"tr":"WoW Forever: Mesleklerle raid ekipmanı üretimi","en":"WoW Forever: Crafted raid gear and professions","de":"WoW Forever: Raid-Ausrüstung und Berufe"},
+  "wow-forever-crafted-raid-gear-professions-2026": {"tr":"WoW Forever: Mesleklerle raid ekipmanı üretimi","en":"WoW Forever: Crafted raid gear and professions","de":"WoW Forever: Schlachtzugsausrüstung und Berufe"},
   "wow-forever-december-calendar-2026": {"tr":"WoW Forever Aralık 2026 etkinlik takvimi","en":"WoW Forever December 2026 event calendar","de":"WoW Forever: Eventkalender Dezember 2026"},
   "wow-forever-hotfixes-december-1-2026": {"tr":"WoW Forever 1 Aralık: Sağlık ve meslekler","en":"WoW Forever December 1: Health and professions","de":"WoW Forever 1. Dezember: Gesundheit und Berufe"},
   "wow-forever-hotfixes-november-25-2026": {"tr":"WoW Forever 25 Kasım: Sınıf ve keşif düzeltmeleri","en":"WoW Forever November 25: Class and exploration fixes","de":"WoW Forever 25. November: Klassen und Erkundung"},
   "wow-forever-legacy-system-guide": {"tr":"WoW Forever Legacy rehberi: Puanlar ve ödüller","en":"WoW Forever Legacy guide: Points and rewards","de":"WoW Forever: Vermächtnispunkte und Belohnungen"},
-  "wow-forever-pouch-violet-dust-december-2026": {"tr":"Pouch of Violet Dust: Kullanım süresi sona eriyor","en":"Pouch of Violet Dust: Usage period ending","de":"Pouch of Violet Dust: Nutzungszeit endet bald"},
-  "wow-forever-ptr-battle-net-2026": {"tr":"WoW Forever PTR, Battle.net’te göründü","en":"WoW Forever PTR appears in Battle.net","de":"WoW Forever PTR erscheint im Battle.net-Launcher"},
-  "wow-midnight-echoes-worldcore-december-2026": {"tr":"WoW Midnight: Echoes of the Worldcore","en":"WoW Midnight: Echoes of the Worldcore","de":"WoW Midnight: Echoes of the Worldcore"},
-  "wow-new-executive-producer-ion-hazzikostas-2026": {"tr":"WoW: Ion Hazzikostas yeni executive producer","en":"WoW: Ion Hazzikostas becomes executive producer","de":"WoW: Ion Hazzikostas wird Executive Producer"},
+  "wow-forever-pouch-violet-dust-december-2026": {"tr":"Pouch of Violet Dust: Kullanım süresi sona eriyor","en":"Pouch of Violet Dust: Usage period ending","de":"Beutel mit violettem Staub: Nutzungszeit endet bald"},
+  "wow-forever-ptr-battle-net-2026": {"tr":"WoW Forever PTR, Battle.net’te göründü","en":"WoW Forever PTR appears in Battle.net","de":"WoW Forever ÖTR erscheint im Battle.net-Launcher"},
+  "wow-midnight-echoes-worldcore-december-2026": {"tr":"WoW Midnight: Echoes of the Worldcore","en":"WoW Midnight: Echoes of the Worldcore","de":"WoW Midnight: Echos des Weltenkerns"},
+  "wow-new-executive-producer-ion-hazzikostas-2026": {"tr":"WoW: Ion Hazzikostas yeni executive producer","en":"WoW: Ion Hazzikostas becomes executive producer","de":"WoW: Ion Hazzikostas wird ausführender Produzent"},
 };
 
 export function searchTitle(title: string): string {

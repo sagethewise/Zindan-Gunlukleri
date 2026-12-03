@@ -4,9 +4,9 @@ Eine Pause am Wegesrand kann zum Ort für Handwerk, Vorbereitung und Begegnungen
 
 ## Die Grundregeln eines Lagers
 
-Das über Kochkunst errichtete **Einfaches Lagerfeuer** unterstützt drei zusätzliche Lagerobjekte. Jeder Spieler kann eines beitragen. Um die Vorteile zu erhalten, müsst ihr **mindestens eine Minute in der Nähe sitzen oder Gegenstände herstellen**.
+Das durch Kochkunst errichtete **einfache Lagerfeuer** unterstützt drei zusätzliche Lagerobjekte. Jeder Spieler kann eines beitragen. Um die Vorteile zu erhalten, müsst ihr **mindestens eine Minute in der Nähe sitzen oder Gegenstände herstellen**.
 
-Erste Berufsobjekte sind üblicherweise ab **Fertigkeit 20** über Startgebietsquests oder Ausbilder erhältlich. Der [offizielle Guide](https://worldofwarcraft.blizzard.com/de-de/news/24301516) verweist bei Lagerobjekten ab Fertigkeit 140 auf Beute aus Dungeons und Schlachtzügen. Die Beiträge teilen sich eine **Abklingzeit von einer Stunde**.
+Erste Berufsobjekte sind üblicherweise ab **Fertigkeit 20** über Startgebietsquests oder Ausbilder erhältlich. Der [offizielle Leitfaden](https://worldofwarcraft.blizzard.com/de-de/news/24301516) verweist bei Lagerobjekten ab Fertigkeit 140 auf Beute aus Dungeons und Schlachtzügen. Die Beiträge teilen sich eine **Abklingzeit von einer Stunde**.
 
 Unsere Empfehlung: Prüft nach dem Platzieren, ob das Symbol des Stärkungseffekts erscheint. Bei einem fremden Lager lohnt sich außerdem ein Blick darauf, welches Objekt euren Bedarf abdeckt; das hilft bei der Planung der nächsten Pause.
 
@@ -20,8 +20,8 @@ Unsere Empfehlung: Prüft nach dem Platzieren, ob das Symbol des Stärkungseffek
 | Verzauberkunst | Verzauberte Laute | 20 | Rüstung, Attribute und Widerstände |
 | Ingenieurskunst | Reagenzienroboter | 20 | Reagenzienhändler |
 | Kräuterkunde | Räucherkerze | 20 | Intelligenz |
-| Lederverarbeitung | Lagerzelt | 20 | Unterstützung für Erholungsbonus |
-| Bergbau | Magnetstein (Lodestone) | 20 | Nahkampfangriffskraft |
+| Lederverarbeitung | Lagerzelt | 20 | Unterstützung für Ruhebonus |
+| Bergbau | Magnetstein (Lodestone; deutsche Bezeichnung nicht verifiziert) | 20 | Nahkampfangriffskraft |
 | Kürschnerei | Lagerstuhl | 20 | Kritische Trefferchance |
 | Schneiderei | Fraktionsbanner | 20 | Willenskraft für die eigene Fraktion |
 | Erste Hilfe | Erste-Hilfe-Kasten | 20 | Ausdauer |
@@ -52,11 +52,11 @@ Blizzards Beispieltabelle enthält keine Bergbau-Zeile. Dennoch gibt es [Forever
 
 Eine fehlende Zeile in einer beispielhaften Einführung belegt somit keine Entfernung des Berufsobjekts.
 
-## Lagerzelt und die Grenze für Erholungsbonus
+## Lagerzelt und die Grenze für Ruhebonus
 
-Die [aktuelle Beschreibung des Lagerzelt](https://foreverdb.net/item/279978-camp-tent) nennt ein Auffüllen des Erholungsbonus **auf 5% einer Stufe**. Liegt der vorhandene Erholungsbonus bereits darüber, hat das Zelt keine Wirkung.
+Die [aktuelle Beschreibung des Lagerzelts](https://foreverdb.net/item/279978-camp-tent) nennt ein Auffüllen des Ruhebonus **auf 5% einer Stufe**. Liegt der vorhandene Ruhebonus bereits darüber, hat das Zelt keine Wirkung.
 
-Das bedeutet keinen direkten Gewinn von 5% einer Stufe bei jeder Platzierung. Angesammelter Erholungsbonus und direkt erhaltene Erfahrung sind unterschiedliche Dinge. Unsere Empfehlung ist, bei der Nutzungsentscheidung den Erholungsanteil der Erfahrungsleiste anzusehen.
+Das bedeutet keinen direkten Gewinn von 5% einer Stufe bei jeder Platzierung. Angesammelter Ruhebonus und direkt erhaltene Erfahrung sind unterschiedliche Dinge. Unsere Empfehlung ist, bei der Nutzungsentscheidung den Erholungsanteil der Erfahrungsleiste anzusehen.
 
 ## Welche Erweiterungen gibt es?
 
@@ -76,7 +76,7 @@ Leitet aus einer allgemeinen Systembeschreibung keinen garantierten Drop bei ein
 
 Unsere Spielidee: Macht das Lager zu einer kurzen Szene der Reise. Ein Spieler errichtet das Feuer, andere wählen passende Beiträge, Materialien werden geteilt und Aufgaben für die nächste Etappe besprochen. So wird der Beruf auch im Hintergrund des Charakters sichtbar.
 
-Prüft vor dem Aufbau die Umgebung. Der [offizielle Guide](https://worldofwarcraft.blizzard.com/de-de/news/24301516) erinnert daran, dass eine Pause besonders im PvP-Regelwerk keine Sicherheit garantiert.
+Prüft vor dem Aufbau die Umgebung. Der [offizielle Leitfaden](https://worldofwarcraft.blizzard.com/de-de/news/24301516) erinnert daran, dass eine Pause besonders im PvP-Regelwerk keine Sicherheit garantiert.
 
 Zum vorübergehenden Lagerfeuer-Spielzeug führt unser [Artikel über Beutel mit violettem Staub](https://zindangunlukleri.com/de/spiele/wow-forever-pouch-violet-dust-december-2026). Lagerbezogene Kontofortschritte erklärt der [Leitfaden zum Vermächtnissystem](https://zindangunlukleri.com/de/spiele/wow-forever-legacy-system-guide).
 

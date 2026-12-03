@@ -399,8 +399,34 @@ const labels:Record<string,[string,string]>={
  "Making Magic": [
   "Making Magic",
   "Making Magic"
- ]
+ ],
+ "FRP": ["Masaüstü rol yapma","Pen-&-Paper-Rollenspiel"],
+ "Games": ["Oyunlar","Spiele"],
+ "Oyun": ["Oyun","Spiel"],
+ "oyun": ["Oyun","Spiel"],
+ "Oyun, hacknslash": ["Hack and slash","Hack and Slash"],
+ "hacknslash": ["Hack and slash","Hack and Slash"],
+ "game console": ["Oyun konsolu","Spielkonsole"],
+ "oyun konsolu": ["Oyun konsolu","Spielkonsole"],
+ "oyun haber": ["Oyun haberleri","Spielenachrichten"],
+ "donanım": ["Donanım","Hardware"],
+ "ARPG": ["Aksiyon RPG","Action-Rollenspiel"],
+ "Leveling Build": ["Seviye kasma build'i","Charakteraufbau zum Stufenaufstieg"],
+ "Endgame Build": ["Oyun sonu build'i","Endspiel-Charakteraufbau"],
+ "Rehber": ["Rehber","Leitfaden"],
+ "Books": ["Kitaplar","Bücher"],
+ "RTS": ["Gerçek zamanlı strateji","Echtzeitstrategie"],
+ "Whirlwind": ["Whirlwind","Wirbelwind"],
+ "Lightning Storm": ["Lightning Storm","Gewitter"],
+ "Trample": ["Trample","Zertrampeln"],
+ "Minion": ["Minion","Diener"],
+ "Dance of Knives": ["Dance of Knives","Tanz der Messer"],
+ "Stinger": ["Stinger","Stachel"],
+ "Blazing Scream": ["Blazing Scream","Flammenschrei"],
+ "Static Field Blizzard": ["Static Field Blizzard","Statisches Feld / Blizzard"],
+ "Warlord": ["Warlord","Kriegsherr"]
 };
+const englishAliases:Record<string,string>={"FRP":"Tabletop RPG","Oyun":"Game","oyun":"Game","Oyun, hacknslash":"Hack and slash","hacknslash":"Hack and slash","game console":"Game console","oyun konsolu":"Game console","oyun haber":"Gaming news","donanım":"Hardware","Rehber":"Guide","steam":"Steam"};
 /** Translate display labels only; canonical tag IDs remain unchanged. */
-export function tagLabel(tag:string,locale:Locale):string{if(locale==="en")return tag;const label=labels[tag];if(label)return label[locale==="tr"?0:1];const season=/^Season (\d+)$/.exec(tag);if(season)return (locale==="de"?"Saison ":"Sezon ")+season[1];return tag;}
+export function tagLabel(tag:string,locale:Locale):string{if(locale==="en")return englishAliases[tag]??tag.replace(/^Sezon (\d+)$/,"Season $1");const label=labels[tag];if(label)return label[locale==="tr"?0:1];const season=/^(?:Season|Sezon) (\d+)$/.exec(tag);if(season)return (locale==="de"?"Saison ":"Sezon ")+season[1];return tag;}
 export function tagSearchText(tags:readonly string[],locale:Locale){return tags.map(tag=>tag+" "+tagLabel(tag,locale)).join(" ");}

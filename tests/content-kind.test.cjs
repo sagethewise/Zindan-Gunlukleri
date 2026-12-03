@@ -78,7 +78,7 @@ test('Gossip article has full localized text, sources and ordinary clean canonic
     assert.ok(body && body.includes('2025') && body.includes('2028') && body.includes('2029'));
     assert.match(body, /https:\/\/news\.blizzard\.com/);
     assert.match(body, /https:\/\/www\.pcgamer\.com/);
-    assert.ok(t.title && t.summary && kind.contentLabel(gossip, locale).startsWith('Gossip'));
+    assert.ok(t.title && t.summary && kind.contentLabel(gossip, locale) === kind.contentText[locale].gossip);
     assert.ok(kind.contentText[locale].notice.length > 80);
     const article = seo.articleSchema({post:gossip,title:t.title,description:t.summary,locale,path:'/example',breadcrumbs:[]})['@graph'][0];
     assert.equal(article['@type'], 'NewsArticle');
@@ -94,7 +94,7 @@ test('Lore labels and reader destinations agree; Gossip theories remain in News'
   assert.equal(kind.contentKind(alAketh), 'lore');
   assert.ok(kind.isLore(alAketh) && !kind.isNews(alAketh) && !kind.isGuide(alAketh));
   for (const locale of ['tr', 'en', 'de']) {
-    assert.equal(kind.contentLabel(alAketh, locale), 'Lore');
+    assert.equal(kind.contentLabel(alAketh, locale), kind.contentText[locale].lore);
     assert.ok(kind.contentText[locale].readLore && kind.contentText[locale].loreEmpty);
   }
   const theory = {...gossip, metadata: {...gossip.metadata, tags: ['News', 'Lore', 'Gossip']}};
@@ -129,4 +129,12 @@ test('Class Analytics is a WoW-only tool tab, separate from the seven articles',
  assert.equal(kind.hubCatalogView(posts, new URLSearchParams('view=class-insights'), 'world-of-warcraft'), 'class-insights');
  assert.equal(kind.contentViews.includes('class-analytics'), false);
  assert.equal(kind.contentInView(posts, 'class-insights').length, 7);
+});
+
+test('localized tag labels and locale navigation retain canonical identifiers',()=>{
+ const {tagLabel,tagSearchText}=load('tag-translations');const {switchLocaleLocation}=load('i18n');const translate=load('guide-translations').guideTranslation;
+ assert.equal(tagLabel('Camping','de'),'Lagersystem');assert.equal(tagLabel('Legacy','de'),'Vermächtnis');assert.equal(tagLabel('Sezon 11','en'),'Season 11');assert.match(tagSearchText(['Guide','Legacy'],'de'),/Leitfaden.*Vermächtnis/);
+ assert.equal(switchLocaleLocation('/oyun/hub/world-of-warcraft','de','?view=class-analytics','#articles'),'/de/spiele/hub/world-of-warcraft?view=class-analytics#articles');
+ assert.equal(switchLocaleLocation('/de/spiele/wow-forever-analytics','en'),'/en/games/wow-forever-analytics');
+ for(const post of posts)for(const locale of ['en','de']){assert.ok(translate(post,locale).title);assert.ok(translate(post,locale).summary,post.slug+' '+locale);}
 });
