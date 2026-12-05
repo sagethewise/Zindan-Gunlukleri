@@ -9,6 +9,14 @@ const nextConfig: NextConfig = {
   images: {
     domains: ["img.youtube.com"],
     remotePatterns: [
+      {"protocol":"https","hostname":"static1-us.millenium.gg","pathname":"/articles/2/28/62/%40/30882-1043895-rhokdelar-orig-1-article_cover_bd-1.jpg","search":""},
+      {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/blog_thumbnail/g1/G15MK5CTEFNZ1691526628513.jpg","search":""},
+      {"protocol":"https","hostname":"static1-us.millenium.gg","pathname":"/articles/0/49/50/%40/55929-engineer-article_cover_bd-1.jpg","search":""},
+      {"protocol":"https","hostname":"wow.zamimg.com","pathname":"/uploads/blog/images/53493-is-mythic-loot-devaluing-heroic-raiding-in-midnight.png","search":""},
+      {"protocol":"https","hostname":"bnetcmsus-a.akamaihd.net","pathname":"/cms/content_entry_media/XLVYNOF8NHXU1789246420197.png","search":""},
+      {"protocol":"https","hostname":"media.dotesports.com","pathname":"/wp-content/uploads/2024/05/diablo-4-blood-maiden-summoning.jpg","search":""},
+      {"protocol":"https","hostname":"cdn.sanity.io","pathname":"/images/p9yc0a85/production/b22bc815b2986d2937b584063e79724f1d2da3a4-1574x816.png","search":""},
+      {"protocol":"https","hostname":"gamewave.fr","pathname":"/static/images/medias/upload/Amandine%20Hiver%202025/thumbs/filtre-butins-avance-890x502.webp","search":""},
       {"protocol":"https","hostname":"www.buffed.de","pathname":"/screenshots/1280x1024/2024/02/WoW-Classic-Hardcore-buffed.jpg"},
       {"protocol":"https","hostname":"static1-us.millenium.gg","pathname":"/articles/2/20/22/%40/18624-1027203-assa-orig-1-amp_main_media_schema-1.jpg"},
       {"protocol":"https","hostname":"static1.millenium.org","pathname":"/articles/9/36/11/79/%40/1307091-thrall-article_cover_bd-1.jpg"},

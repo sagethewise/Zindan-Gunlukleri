@@ -6,7 +6,7 @@ featured: true
 summary: "Geliştirici podcast’inin sonunda gösterilen yeni raid hakkında bilinenler ve henüz açıklanmayanlar."
 tags: ["World of Warcraft","News","Forever"]
 slug: "wow-forever-pirate-raid-teaser-december-2026"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/g1/G15MK5CTEFNZ1691526628513.jpg"
 category: "World of Warcraft"
 ---
 
@@ -30,3 +30,4 @@ Korsan teması tek başına Bloodsail Buccaneers, Plunder Isle veya belirli bir 
 
 - [Archon — Podcast episode 9](https://www.archon.gg/wow-forever/articles/news/wow-forever-podcast-raiding)
 - [Warcraft Tavern — Pirate raid teaser](https://www.warcrafttavern.com/news/future-pirate-themed-10-player-raid-teased-for-wow-forever/)
+- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://news.blizzard.com/de-de/world-of-warcraft/24056987/der-selber-finden-modus-von-wow-hardcore-ist-jetzt-verfugbar)

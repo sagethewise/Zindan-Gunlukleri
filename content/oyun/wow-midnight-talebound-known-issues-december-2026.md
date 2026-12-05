@@ -6,7 +6,7 @@ featured: true
 summary: "12.1.7 güncellemesinin ardından resmî bilinen sorunlar ile devam eden oyuncu raporlarını ayırıyoruz."
 tags: ["World of Warcraft","News","Midnight"]
 slug: "wow-midnight-talebound-known-issues-december-2026"
-coverImage: "/images/wow-midnight-logo.webp"
+coverImage: "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/XLVYNOF8NHXU1789246420197.png"
 category: "World of Warcraft"
 ---
 
@@ -35,3 +35,4 @@ Forever istemcisiyle Midnight/Talebound problemlerini birbirine karıştırmayı
 - [Blizzard — 12.1.7 known issues](https://us.forums.blizzard.com/en/wow/t/midnight-1217-known-issues-and-information-updated-december-2/2435304/1)
 - [Player report — random disconnects](https://us.forums.blizzard.com/en/wow/t/random-disconnectsdesync/2437923)
 - [Blizzard Watch — December 3 UI bug report](https://blizzardwatch.com/2026/12/03/wow-patch-12-1-7-talebound-ui-bug/)
+- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://news.blizzard.com/en-us/article/24302576/tales-take-a-dark-turn-in-midnights-talebound)

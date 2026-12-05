@@ -6,7 +6,7 @@ featured: true
 summary: "Türkiye’de 10 Aralık 02.00 açılışı, ilk EU reseti, Barrow Deeps kapısı ve Taldramir."
 tags: ["World of Warcraft","News","Forever"]
 slug: "wow-forever-raid-podcast-9-reset-december-2026"
-coverImage: "/images/wow-world-map.webp"
+coverImage: "/images/wow-forever-cover.webp"
 category: "World of Warcraft"
 ---
 
@@ -39,3 +39,4 @@ EU grupları ilk haftayı yedi tam gün sanmamalı. Öncelikli boss hedeflerini,
 - [Blizzard — Raid launch and reset schedule](https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9)
 - [Archon — Raid podcast](https://www.archon.gg/wow-forever/articles/news/wow-forever-podcast-raiding)
 - [Legends of Azeroth — Episode 9](https://legendsofazeroth.com/podcast/wow-forever-podcast-episode-9-get-ready-for-raiding)
+- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

@@ -6,7 +6,7 @@ featured: true
 summary: "Helltide, Mythic Unique, Crit Damage ve Horadric eşyaları hakkında topluluk gözlemleri."
 tags: ["Diablo IV","News","Season 16"]
 slug: "diablo-iv-season-16-undocumented-changes-december-2026"
-coverImage: "/images/diablo4.jpg"
+coverImage: "https://media.dotesports.com/wp-content/uploads/2024/05/diablo-4-blood-maiden-summoning.jpg"
 category: "Diablo"
 ---
 
@@ -36,3 +36,4 @@ Build rehberlerimizi resmî patch notları ile canlı testler üzerinden güncel
 - [Community tracking — December 3](https://diablo4.evergamer.com/season-16-changes-not-in-the-patch-notes)
 - [Player discussion — undocumented changes](https://www.reddit.com/r/diablo4/comments/1ybh5ob/biggest_undocumented_changes_in_season_16/)
 - [Blizzard — Patch 3.3.0](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://dotesports.com/diablo/news/diablo-4-season-4-blood-maiden-anidia)

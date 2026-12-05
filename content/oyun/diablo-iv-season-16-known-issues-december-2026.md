@@ -6,7 +6,7 @@ featured: true
 summary: "Loot Filter import, Horadric eşya ve envanter donmaları hakkında 4 Aralık raporları."
 tags: ["Diablo IV","News","Season 16"]
 slug: "diablo-iv-season-16-known-issues-december-2026"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "https://gamewave.fr/static/images/medias/upload/Amandine%20Hiver%202025/thumbs/filtre-butins-avance-890x502.webp"
 category: "Diablo"
 ---
 
@@ -36,3 +36,4 @@ Bu listeyi doğrulanmış hotfix’lerle güncellemek gerekir. Forum başlığı
 - [Blizzard forums — PC bug reports](https://us.forums.blizzard.com/en/d4/c/bug-report/7)
 - [Blizzard forums — latest reports](https://us.forums.blizzard.com/en/d4/latest?page=1)
 - [Blizzard — official patch notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://gamewave.fr/diablo-iv/diablo-4-lord-of-hatred-va-amener-un-endgame-totalement-inedit-les-details-des-nouveautes/)

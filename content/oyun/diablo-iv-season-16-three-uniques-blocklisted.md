@@ -6,7 +6,7 @@ featured: true
 summary: "Ring of Misfortune, Ring of the Jinx ve Amulet of Dark Omens için Blizzard uyarısı."
 tags: ["Diablo IV","News","Season 16"]
 slug: "diablo-iv-season-16-three-uniques-blocklisted"
-coverImage: "/images/diablo4ex.jpg"
+coverImage: "https://cdn.sanity.io/images/p9yc0a85/production/b22bc815b2986d2937b584063e79724f1d2da3a4-1574x816.png"
 category: "Diablo"
 ---
 
@@ -32,3 +32,4 @@ Leveling rotanızı bu takılara bağımlı kurmayın; sınıf rehberlerimizdeki
 
 - [Blizzard — official blocklist PSA](https://us.forums.blizzard.com/en/d4/t/psa-ring-of-misfortune-ring-of-the-jinx-and-amulet-of-dark-omens-blocklisted/273228)
 - [GamesRadar — December 2 coverage](https://www.gamesradar.com/games/diablo/blizzard-kicks-off-diablo-4-season-16-by-disabling-a-popular-leveling-exploit/)
+- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://diablo4.life/guides/purveyor-of-curiosities-new)
