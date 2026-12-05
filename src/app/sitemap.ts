@@ -1,4 +1,4 @@
-import {hubs} from "@/lib/game-hubs";
+import {allHubs} from "@/lib/game-hubs";
 import type {MetadataRoute} from "next";
 import {localizedPath,locales,type Section} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
@@ -14,7 +14,7 @@ const sections:Section[]=["home","games","videos","about","contact"];
 export default function sitemap():MetadataRoute.Sitemap{
  const pages:MetadataRoute.Sitemap=sections.flatMap(section=>locales.map(locale=>({url:origin+localizedPath(locale,section),alternates:{languages:alternateUrls(locales,section)}})));
  for(const l of locales)pages.push({url:origin+foreverAnalyticsPath(l),alternates:{languages:{...Object.fromEntries(locales.map(lang=>[lang,origin+foreverAnalyticsPath(lang)])),"x-default":origin+foreverAnalyticsPath("tr")}}});
- for(const h of hubs)for(const l of locales)pages.push({url:origin+localizedPath(l,"games","hub/"+h.id),alternates:{languages:alternateUrls(locales,"games","hub/"+h.id)}});
+ for(const h of allHubs)for(const l of locales)pages.push({url:origin+localizedPath(l,"games","hub/"+h.id),alternates:{languages:alternateUrls(locales,"games","hub/"+h.id)}});
  for(const p of getAllPostsByType("oyun")){
   const available=locales.filter(l=>l==="tr"||getTranslatedContent(l,p.slug));
   const dates=articleDates(p.metadata),lastModified=dates.modified??dates.published;
