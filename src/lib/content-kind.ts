@@ -54,5 +54,6 @@ export function contentInView(posts: PostSummary[], view: ContentView, gossipOnl
 /** Analytics is a hub-only tool, never an article category. */
 export function hubCatalogView(posts: PostSummary[], params: URLSearchParams, hubId?: string): ContentView | "class-analytics" {
  if ((hubId === "world-of-warcraft" || hubId === "world-of-warcraft-forever") && params.get("view") === "class-analytics") return "class-analytics";
+ if(hubId==="world-of-warcraft"&&!params.get("view")&&posts.some(isNews))return "news";
  return catalogView(posts, params);
 }
