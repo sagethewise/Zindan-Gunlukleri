@@ -1,9 +1,15 @@
 import {classicDungeonDetails} from "./classic-dungeon-details";
+import {rfkQuests,rfkSources,rfkGuideLoot,rfkRareBosses} from "./rfk-guide";
 // Selected factual records from indexed ForeverDB pages and its dungeon overview, checked 2026-12-05.
 // Counts and samples belong to the retrieved snapshots, not live synchronization.
 // Strategy notes are explicitly Classic reference or editorial preparation advice.
 export type LocalText=readonly [string,string,string];
-export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number|null;sourceKind?:"guide"|"classic";prep?:LocalText[];classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string;slot?:string;itemType?:string;requiredLevel?:number}[];quests:{name:string;level:number|null;faction:string;npc:string;where:string;goal:LocalText;minLevel?:number|null;turnIn?:string;rewards?:string[]}[];extra:string[];strategySources?:[string,string][]};
+export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number|null;sourceKind?:"guide"|"classic";prep?:LocalText[];classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string;slot?:string;itemType?:string;requiredLevel?:number}[];quests:{name:string;level:number|null;faction:string;npc:string;where:string;goal:LocalText;minLevel?:number|null;turnIn?:string;rewards?:string[];id?:number;phase?:"before"|"inside"|"entrance"|"outdoor";className?:string;prerequisite?:string;source?:string;rewardNote?:LocalText}[];extra:string[];strategySources?:[string,string][]};
+function mergeRfkLoot(observed:DungeonDetail["loot"]):DungeonDetail["loot"]{
+ const known=new Set(observed.map(l=>l.name));
+ const listed=Object.entries(rfkGuideLoot).flatMap(([boss,names])=>names.filter(name=>!known.has(name)).map(name=>({name,boss,sample:"",type:"guide"})));
+ return [...observed,...listed];
+}
 export const dungeonDetails:DungeonDetail[]=[
   {
     "id": "razorfen-kraul",
@@ -16,7 +22,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "coords": "42.3, 89.9",
     "flight": "Camp Taurajo (Horde)",
     "clear": "50 min · n=7",
-    "totalQuests": 6,
+    "totalQuests": null,
     "classic": true,
     "note": [
       "Quilboar tünellerinde küçük pull'lar ve ek düşman kontrolü önemli. Roogug yakınındaki kazana düşme sorununa dikkat et; güncel hotfix durumunu kontrol et.",
@@ -83,77 +89,17 @@ export const dungeonDetails:DungeonDetail[]=[
           "Gegen Blitzsprünge verteilen. Schadens-CDs bei Purity zurückhalten; Renew wenn möglich bannen."
         ],
         "abilities": "Chain Bolt · Purity · Renew"
-      }
+      }, ...rfkRareBosses
     ],
-    "loot": [
-      {
-        "name": "Batwing Mantle",
-        "boss": "",
-        "sample": "",
-        "type": "seen"
-      },
-      {
-        "name": "Stygian Bone Amulet",
-        "boss": "",
-        "sample": "",
-        "type": "seen"
-      },
-      {
-        "name": "Roogug's Severed Head",
-        "boss": "",
-        "sample": "",
-        "type": "seen"
-      },
-      {
-        "name": "Quilrager Throwing Axe",
-        "boss": "Agathelos the Raging",
-        "sample": "7/15",
-        "type": "seen"
-      },
-      {
-        "name": "Razorflank's Heart",
-        "boss": "Charlga Razorflank",
-        "sample": "6/15",
-        "type": "seen"
-      },
-      {
-        "name": "Small Scroll",
-        "boss": "Charlga Razorflank",
-        "sample": "6/15",
-        "type": "seen"
-      },
-      {
-        "name": "Kraul Guano",
-        "boss": "Roogug",
-        "sample": "3/13",
-        "type": "seen"
-      }
-    ],
-    "quests": [
-      {
-        "name": "Blueleaf Tubers",
-        "level": 26,
-        "faction": "Both",
-        "npc": "Mebok Mizzyrix",
-        "where": "Ratchet · 62.4, 37.6",
-        "goal": [
-          "Gopher ile 6 Blueleaf Tubers topla; crate ve command stick ile teslim et.",
-          "Use the gopher to gather six Blueleaf Tubers; return with crate and command stick.",
-          "Mit dem Gopher sechs Blueleaf Tubers sammeln; Kiste und Command Stick abgeben."
-        ]
-      }
-    ],
-    "extra": [
-      "Small Scroll → quest 6522 · client clue (unconfirmed)"
-    ],
-    "strategySources": [
+    "loot": mergeRfkLoot([{"name":"Batwing Mantle","boss":"Blind Hunter (Rare)","sample":"","type":"seen"},{"name":"Stygian Bone Amulet","boss":"Blind Hunter (Rare)","sample":"","type":"seen"},{"name":"Roogug's Severed Head","boss":"Roogug","sample":"","type":"seen"},{"name":"Quilrager Throwing Axe","boss":"Agathelos the Raging","sample":"7/15","type":"seen"},{"name":"Razorflank's Heart","boss":"Charlga Razorflank","sample":"6/15","type":"seen"},{"name":"Small Scroll","boss":"Charlga Razorflank","sample":"6/15","type":"seen"},{"name":"Kraul Guano","boss":"","sample":"3/13","type":"seen"}]),
+    "quests": rfkQuests,
+    "extra": [],
+    "strategySources": [...rfkSources, ["Icy Veins · Forever boss guide","https://www.icy-veins.com/wow-forever/razorfen-kraul-guide"],["Wowhead · Classic strategies","https://www.wowhead.com/classic/guide/razorfen-kraul-dungeon-strategy-wow-classic"]],
+    "prep": [
       [
-        "Icy Veins · Forever boss guide",
-        "https://www.icy-veins.com/wow-forever/razorfen-kraul-guide"
-      ],
-      [
-        "Wowhead · Classic strategies",
-        "https://www.wowhead.com/classic/guide/razorfen-kraul-dungeon-strategy-wow-classic"
+        "Warrior görevi varsa Roogug'u atlama; son boss sonrası Alliance görevi ve Willix escort için çadırı ziyaret et.",
+        "Do not skip Roogug if a Warrior needs the quest; visit the lower camp after Charlga for Alliance and Willix quests.",
+        "Roogug bei Kriegerquest nicht überspringen; nach Charlga das untere Lager für Allianz-Quest und Willix besuchen."
       ]
     ]
   },
