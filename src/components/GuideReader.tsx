@@ -21,7 +21,8 @@ export default async function GuideReader({post,locale}:{post:Post;locale:Locale
  const d=designText[locale],m=messages[locale],hub=hubForGuide(post.slug),t=guideTranslation(post,locale);
  const translated=getTranslatedContent(locale,post.slug);
  const content=locale==="tr"?post.content:translated;
- const html=content?await markdownToHtml(content,{article:true}):"";
+ const rawHtml=content?await markdownToHtml(content,{article:true}):"";
+ const html=post.slug==="wow-forever-class-tuning-december-4-7-2026"?rawHtml.replace(/<strong>(NERF|BUFF)<\/strong>/g,(_match,kind:string)=>'<span class="dd-tuning-badge dd-tuning-'+kind.toLowerCase()+'">'+(kind==="NERF"?"↓ ":"↑ ")+kind+'</span>'):rawHtml;
  const mins=Math.max(1,Math.ceil((content??"").trim().split(/\s+/).length/220));
  const all=getAllPostsByType("oyun").filter(p=>p.slug!==post.slug&&(locale==="tr"||Boolean(getTranslatedContent(locale,p.slug))));
  const dates=articleDates(post.metadata);

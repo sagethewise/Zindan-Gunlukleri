@@ -16,14 +16,18 @@ category: "World of Warcraft"
 
 ## Sınıf bazında öne çıkanlar
 
-| Sınıf | Duyurulan değişiklik |
-| --- | --- |
-| Hunter | Hunter’s Mark maksimum rank Ranged Attack Power 143 → 90; Trueshot Aura 100 → 90 |
-| Druid | Natural Reaction dodge maksimum rank %5 → %10; Thick Hide ve Lacerate düzenlemeleri |
-| Paladin | Improved Righteous Fury maksimum rank hasar azaltımı %9 → %12; threat ve Holy yetenekleri düzenleniyor |
-| Rogue | Bir dizi hasar yeteneği ve poison güçlendirmesi |
-| Priest | Shadow uzmanlaşmasına hasar iyileştirmeleri |
-| Shaman | Maelstrom Weapon ve Elemental/Enhancement düzenlemeleri |
+| Sınıf | Etki | Duyurulan değişiklik |
+| --- | --- | --- |
+| Hunter | **NERF** | Arcane Shot: yaklaşık %30 daha az hasar; Hunter’s Mark 143 → 90 RAP; Trueshot Aura 100 → 90 RAP; Lone Wolf %20 → %15; Hawk hasarı yaklaşık %25 azalıyor. |
+| Druid | **BUFF** | Natural Reaction dodge %5 → %10; Thick Hide armor artışı; Lacerate hasarı stack başına %10 → %20. |
+| Druid | **NERF** | Maul threat çarpanı 1,75 → 1,2; Lacerate threat çarpanı 3,33 → 1,5. |
+| Paladin | **BUFF** | Righteous Fury threat bonusu %33 → %80; Improved Righteous Fury hasar azaltımı %9 → %12; Holy Shock temel healing +%20. |
+| Paladin | **NERF** | Seal of Fury, Judgement of Fury ve Holy Shield hasarı yaklaşık %18 azalıyor. |
+| Rogue | **BUFF** | Aggression maksimum rank Eviscerate/Sinister Strike bonusu %15 → %30; Hemorrhage silah hasarı %100 → %145; dagger ile %145 → %210. |
+| Priest | **BUFF** | Shadow Weaving stack başına %2 → %3; Improved Mind Flay sonraki tick bonusu %10/%20 → %18/%25. |
+| Shaman | **BUFF** | Call of Thunder, Lightning Bolt/Chain Lightning mana maliyetini yarıya indiriyor; Lightning Mastery cooldown 3 → 2 dk; Maelstrom Weapon spell hit ve Lightning Bolt bonusu. |
+
+Hunter değişiklikleri 4 Aralık hotfix notlarında yer alıyor. Diğerleri 7 Aralık için planlanan pakettir; uygulama için resmî hotfix doğrulamasını bekleyin. Druid ve Paladin hem buff hem nerf içeriyor; bu tablo seçilmiş yetenek değişiklikleridir, sınıfların net performans sıralaması değildir.
 
 ## Raid kompozisyonu için ne anlama geliyor?
 
@@ -39,3 +43,4 @@ Talent ve ekipman karşılaştırmalarınızı güncel tooltip ve aynı hedef ü
 - [MaxDPS — client hotfix comparison](https://maxdps.com/forever/patch-notes/2026-12-04)
 - [Blizzard Blue Post analysis](https://wow-forever.gg/news/2026-12-04-class-tuning-incoming-december-4-7/)
 - [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://us.millenium.gg/guide/2862.html)
+- [Blizzard — December 4 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)

@@ -599,3 +599,6 @@ body{background:radial-gradient(ellipse at 50% 0,#202a352e 0%,transparent 45rem)
 
 /* Brand wordmark must never use locale-sensitive case transforms. */
 .dd-brand,.dd-brand-accent,.dd-warcraft-brand,.dd-art-caption{ text-transform:none; }
+
+/* Editorial tuning badges: color + text + direction, readable in both themes. */
+.dd-tuning-card-tags{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0}.dd-tuning-badge,.markdown-body .dd-tuning-badge{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:4px 9px;border-radius:5px;font-size:11px;line-height:1.35;font-weight:800;letter-spacing:.055em;white-space:nowrap;vertical-align:middle}.dd-tuning-nerf,.markdown-body .dd-tuning-nerf{background:#8a2635;color:#fff2f3;border:1px solid #e47a86}.dd-tuning-buff,.markdown-body .dd-tuning-buff{background:#176344;color:#eafff0;border:1px solid #65cb95}
