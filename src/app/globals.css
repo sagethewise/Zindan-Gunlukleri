@@ -724,3 +724,24 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
 @media(max-width:760px){.dd-edition-grid{gap:10px}.dd-edition-card-body{padding:12px}.dd-edition-card h3{font-size:17px}.dd-classic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dd-edition-page.dd-game-portal .dd-edition-hero{min-height:180px}.dd-edition-hero-art{min-height:150px}.dd-edition-hero-art img{padding:12px}}
 @media(max-width:520px){.dd-edition-grid{grid-template-columns:1fr}.dd-edition-card{display:grid;grid-template-columns:36% minmax(0,1fr)}.dd-edition-art{height:100%;min-height:132px}.dd-edition-art img{padding:10px}.dd-edition-card-body{border-top:0;border-left:1px solid var(--edition-line)}.dd-edition-page.dd-game-portal .dd-edition-hero{grid-template-columns:1fr}.dd-edition-hero-art{grid-column:1;grid-row:1;height:124px;min-height:124px}.dd-edition-page .dd-edition-hero .dd-warcraft-hero-center{grid-column:1;grid-row:2;align-items:center;text-align:center;padding:4px 15px 18px}.dd-classic-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.dd-edition-card{transition:none}.dd-edition-card:hover{transform:none}}
+
+
+/* Compact breadcrumb trail and Warcraft edition picker. */
+.dd-breadcrumbs{margin:6px 0 16px;font-size:12px;line-height:1.5;color:var(--dd-muted,#a9b4c0)}
+.dd-breadcrumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:5px 0;list-style:none;margin:0;padding:0}
+.dd-breadcrumbs li{display:flex;align-items:center;gap:7px;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.dd-breadcrumbs li+li{margin-left:7px}
+.dd-breadcrumbs a{display:inline-flex;gap:5px;align-items:center;color:var(--dd-muted,#a9b4c0);text-decoration:none;min-height:26px}
+.dd-breadcrumbs a:hover{color:var(--hub-accent,var(--dd-gold,#e2bd82));text-decoration:underline;text-underline-offset:3px}
+.dd-breadcrumbs a:focus-visible{outline:2px solid var(--dd-gold,#e2bd82);outline-offset:3px;border-radius:2px}
+.dd-breadcrumb-separator{flex:none;color:var(--dd-muted,#a9b4c0);opacity:.65}
+.dd-breadcrumbs [aria-current="page"]{font-weight:600;color:var(--hub-accent,var(--dd-ink,#f0eee8))}
+.dd-wow-picker .dd-wow-picker-head{padding:10px 0 2px;margin:0}
+.dd-wow-picker .dd-wow-picker-head h1{font-size:clamp(25px,3.2vw,38px);margin:0 0 5px}
+.dd-wow-picker .dd-wow-picker-head p{font-size:14px;margin:0}
+.dd-wow-picker .dd-edition-section{margin:18px 0 32px}
+.dd-wow-picker .dd-edition-section .dd-section-head{margin-bottom:10px}
+.dd-wow-picker .dd-edition-section .dd-section-head h2{font-size:14px}
+.dd-wow-picker .dd-edition-art{height:clamp(135px,19vw,215px)}
+.dd-catalog-crumbs{margin:3px 0 12px;padding:0 2px}
+@media(max-width:520px){.dd-breadcrumbs{font-size:11px;margin-bottom:10px}.dd-breadcrumbs li{gap:4px}.dd-breadcrumbs li+li{margin-left:4px}.dd-breadcrumbs a{min-height:32px}.dd-wow-picker .dd-edition-art{height:100%;min-height:132px}}
