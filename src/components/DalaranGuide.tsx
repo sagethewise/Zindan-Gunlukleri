@@ -14,7 +14,7 @@ export default function DalaranGuide({locale,tab}:{locale:Locale;tab:number}){
  const visibleQuests=questPool.filter(q=>matchesSearch(questQuery,q.id,q.name,q.npc,q.zone,q.coords,q.goal[lang],q.turnIn)&&matchesStatus(questStatus,questDone.includes(q.id)));
  const visibleBosses=bosses.filter(b=>matchesSearch(bossQuery,b.name,b.zone,b.abilities,b.strategy[lang])&&(bossStatus==="all"||(b.id!==7&&matchesStatus(bossStatus,done.includes(b.id)))));
  const slots=Array.from(new Set(loot.map(r=>r.slot).filter(Boolean))).sort();
- const filteredLoot=loot.filter(r=>(bossFilter==="all"||String(r.boss)===bossFilter)&&(evidence==="all"||(evidence==="seen"&&r.boss!==-2)||(evidence==="clue"&&r.boss===-2))&&(slot==="all"||r.slot===slot)&&matchesSearch(itemSearch,r.name,r.slot,r.type,r.boss>=0?bosses[r.boss]?.name:""));
+ const filteredLoot=loot.filter(r=>(bossFilter==="all"||String(r.boss)===bossFilter)&&(evidence==="all"||(evidence==="seen"&&r.boss!==-2)||(evidence==="clue"&&r.boss===-2))&&(slot==="all"||r.slot===slot)&&matchesSearch(itemSearch,r.name,r.slot,r.type,bosses.find(b=>b.id===r.boss)?.name??""));
  const clearBoss=()=>{setBossQuery("");setBossStatus("all")};
  const clearLoot=()=>{setItemSearch("");setBossFilter("all");setEvidence("all");setSlot("all")};
  const clearQuest=()=>{setQuestQuery("");setFaction("All");setQuestStatus("all")};
