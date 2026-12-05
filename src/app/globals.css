@@ -552,10 +552,10 @@ body{background:radial-gradient(ellipse at 50% 0,#202a352e 0%,transparent 45rem)
 .dd-game-portal .dd-content-switch a[aria-current="page"]:after{width:6px;height:6px;left:calc(50% - 3px);bottom:-4px;box-shadow:0 1px 4px var(--portal-accent)}
 .dd-game-portal .dd-content-switch a:focus-visible{outline:2px solid var(--portal-light);outline-offset:2px}
 .dd-content-catalog .dd-filter{align-items:stretch}
-.dd-content-catalog .dd-filter select{appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b8c5d3' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px 16px;padding-right:35px;line-height:1.3;cursor:pointer}
+.dd-content-catalog .dd-filter select{line-height:1.3;cursor:pointer}
 .dd-game-portal .dd-filter{gap:8px;align-items:stretch}
 .dd-game-portal .dd-filter select,.dd-game-portal .dd-search{box-sizing:border-box;height:38px;min-height:38px;line-height:1.3;font-size:13px}
-.dd-game-portal .dd-filter select{min-width:112px;padding:0 35px 0 11px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b8c5d3' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-position:right 10px center;background-repeat:no-repeat;background-size:16px 16px}
+.dd-game-portal .dd-filter select{min-width:112px;padding-block:0;padding-inline:11px}
 .dd-game-portal .dd-search{padding:0 11px;gap:9px}
 .dd-game-portal .dd-search input{height:100%;line-height:1.3;padding:0}
 .dd-game-portal .dd-search svg{width:17px;height:17px;flex-shrink:0}
@@ -650,3 +650,39 @@ body{background:radial-gradient(ellipse at 50% 0,#202a352e 0%,transparent 45rem)
 .dd-footer-legal p{margin:0}
 @media(max-width:900px){.dd-footer-compact .dd-footer-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 26px}.dd-footer-compact .dd-footer-brand-column{grid-column:1}.dd-footer-compact .dd-footer-contact{grid-column:2}.dd-footer-compact .dd-footer-links a{padding:5px 0}}
 @media(max-width:520px){.dd-footer.dd-footer-compact{padding:22px 18px 16px}.dd-footer-compact .dd-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 14px}.dd-footer-compact .dd-footer-brand-column,.dd-footer-compact .dd-footer-contact{grid-column:1/-1}.dd-footer-compact .dd-footer-links a{font-size:12px;padding:6px 0}.dd-footer-compact .dd-footer-creator{max-width:100%}.dd-footer-compact .dd-footer-contact{border-top:1px solid var(--dd-border);padding-top:12px}.dd-footer-legal{text-align:left}.dd-footer-social a{width:40px;height:40px}}
+
+/* Shared native select geometry. All locales are LTR. Keep native menus,
+   keyboard and mobile picker behavior; normalize only the closed control.
+   Important declarations are deliberate: scoped component CSS uses the
+   background and padding shorthands, which must not reset the shared arrow. */
+:root{
+  --dd-select-arrow-size:16px;
+  --dd-select-arrow-inset:12px;
+  --dd-select-arrow-gap:12px;
+  --dd-select-arrow-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+select:not([multiple]):not([size]),select:not([multiple])[size="1"]{
+  -webkit-appearance:none !important;
+  -moz-appearance:none !important;
+  appearance:none !important;
+  box-sizing:border-box;
+  background-image:var(--dd-select-arrow-image) !important;
+  background-repeat:no-repeat !important;
+  background-position:right var(--dd-select-arrow-inset) center !important;
+  background-size:var(--dd-select-arrow-size) var(--dd-select-arrow-size) !important;
+  padding-inline-start:12px !important;
+  padding-inline-end:calc(var(--dd-select-arrow-inset) + var(--dd-select-arrow-size) + var(--dd-select-arrow-gap)) !important;
+  cursor:pointer;
+  text-overflow:ellipsis;
+}
+select:disabled{cursor:not-allowed}
+select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2px}
+@media(forced-colors:active){
+  select:not([multiple]):not([size]),select:not([multiple])[size="1"]{
+    -webkit-appearance:auto !important;
+    -moz-appearance:auto !important;
+    appearance:auto !important;
+    background-image:none !important;
+    padding-inline-end:12px !important;
+  }
+}
