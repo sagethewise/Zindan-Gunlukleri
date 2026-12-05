@@ -6,6 +6,25 @@ type Q=DungeonDetail["quests"][number];
 const q=(name:string,faction:string,minLevel:number,npc:string,where:string,phase:"before"|"inside"|"outdoor",goal:LocalText,rewards:string[]=[],prerequisite?:string,className?:string,id?:number):Q=>({name,faction,level:null,minLevel,npc,where,phase,goal,rewards,prerequisite,className,id});
 const B="Both",A="Alliance",H="Horde",P="before",I="inside",O="outdoor";
 export const questImprovements:Record<string,Q[]>={
+ "dire-maul":[
+ q("Lethtendris's Web",A,54,"Latronicus Moonspear","Feathermoon Stronghold · 30, 46",P,["East kanadında Lethtendris hedefini tamamla.","Complete the Lethtendris objective in East.","Lethtendris-Ziel im Ostflügel abschließen."]),
+ q("Lethtendris's Web",H,54,"Talo Thornhoof","Camp Mojache · 76, 43",P,["East kanadında Lethtendris hedefini tamamla.","Complete the Lethtendris objective in East.","Lethtendris-Ziel im Ostflügel abschließen."]),
+ q("Pusillin and the Elder Azj'Tordin",B,54,"Azj'Tordin","Lariss Pavilion · 76, 37",P,["East'te Pusillin'i takip edip yen; görev kitabını ve Crescent Key'i al.","Follow and defeat Pusillin in East; collect the quest book and Crescent Key.","Pusillin im Ostflügel verfolgen und besiegen; Questbuch und Crescent Key holen."],["Crescent Key"]),
+ q("Shards of the Felvine",B,56,"Rabine Saturna","Moonglade · 51, 45",P,["East kanadındaki Felvine parçalarını topla; önce üç kanadı keşfet.","Gather Felvine shards in East after exploring all three wings.","Felvine-Splitter im Ostflügel nach Erkundung aller drei Flügel sammeln."],[],"A Reliquary of Purity"),
+ q("Arcane Refreshment",B,60,"Lorekeeper Lydros","Dire Maul · Library",I,["Mage su görevi; Hydrospawn hedefini tamamla.","Mage water quest; complete the Hydrospawn objective.","Magier-Wasserquest; Hydrospawn-Ziel abschließen."],[] ,undefined,"Mage"),
+ q("The Madness Within",B,56,"Shen'dralar Ancient","Dire Maul West · upper floor",I,["West'te Immol'thar ve Prince Tortheldrin hedeflerini tamamla.","Complete Immol'thar and Prince Tortheldrin objectives in West.","Immol'thar und Prince Tortheldrin im Westflügel abschließen."]),
+ q("Nostro's Compendium",B,60,"Nostro's Compendium of Dragon Slaying","Dire Maul · rare drop / Dusty Tome",I,["Kitapla Quel'Serrar zincirini başlat.","Use the book to start the Quel'Serrar chain.","Mit dem Buch die Quel'Serrar-Kette beginnen."],["Quel'Serrar (chain reward)"]),
+ q("Elven Legends",A,54,"Scholar Runethorn","Feathermoon Stronghold · 31, 43",P,["Kütüphanedeki Kariel Winthalus hedefini tamamla; libram görevleri açılır.","Complete the Kariel Winthalus objective in the library to unlock libram quests.","Kariel-Winthalus-Ziel in der Bibliothek für Libram-Quests abschließen."]),
+ q("Elven Legends",H,54,"Sage Korolusk","Camp Mojache · 74, 43",P,["Kütüphanedeki Kariel Winthalus hedefini tamamla; libram görevleri açılır.","Complete the Kariel Winthalus objective in the library to unlock libram quests.","Kariel-Winthalus-Ziel in der Bibliothek für Libram-Quests abschließen."]),
+ q("Free Knot!",B,56,"Knot Thimblejack","Dire Maul North",I,["Gordok Shackle Key ile Knot'u serbest bırak. Tribute koşusunda önceden anahtar gerektirebilir.","Free Knot using the Gordok Shackle Key; a tribute run may require a key brought in.","Knot mit Gordok Shackle Key befreien; beim Tributlauf eventuell vorher Schlüssel besorgen."]),
+ q("The Gordok Ogre Suit",B,56,"Knot Thimblejack","Dire Maul North",I,["4 Bolt of Runecloth, 8 Rugged Leather, 2 Rune Thread ve Ogre Tannin getir.","Bring four Bolt of Runecloth, eight Rugged Leather, two Rune Thread and Ogre Tannin.","Vier Bolt of Runecloth, acht Rugged Leather, zwei Rune Thread und Ogre Tannin bringen."],["Gordok Ogre Suit"]),
+ q("A Broken Trap",B,56,"Broken Trap","Dire Maul North",I,["Frost Oil ve Thorium Widget ile Slip'kik tuzağını onar.","Repair Slip'kik's trap with Frost Oil and Thorium Widget.","Slip'kiks Falle mit Frost Oil und Thorium Widget reparieren."]),
+ q("The Gordok Taste Test",B,56,"Stomper Kreeg","Dire Maul North",I,["Tribute koşusundan sonra NPC ile konuş.","Speak to the NPC after a tribute run.","Nach einem Tributlauf mit dem NPC sprechen."],[],"Tribute Run"),
+ q("Unfinished Gordok Business",B,56,"Captain Kromcrush","Dire Maul North",I,["İlk Tribute sonrası West'te Prince Tortheldrin'den Gauntlet of Gordok Might al, ikinci Tribute'a dön.","After a first tribute, get the Gauntlet of Gordok Might from Prince Tortheldrin in West; return for a second tribute.","Nach erstem Tribut Gauntlet of Gordok Might von Prince Tortheldrin im Westflügel holen; zweiten Tribut absolvieren."],[],"Tribute Run → Dire Maul West → Tribute Run")
+ ],
+ "blackmaw-hold":[q("Feeding Time!",B,45,"Flesh-Eating Lasher","Blackmaw Hold · near end",I,["Fel-Tainted Flesh ×1 ver; tekrar edilebilir.","Feed one Fel-Tainted Flesh to the lasher; repeatable.","Ein Fel-Tainted Flesh verfüttern; wiederholbar."],["Regurgitated Seed Pod"],undefined,undefined,92067)],
+ "shapers-terrace":[q("The Dark Crystal",H,55,"Master Apothecary Faranell","Undercity · 48.6, 69.6",P,["Achromatic Crystal yakınında Drained Crystal Fragment al.","Collect a Drained Crystal Fragment near the Achromatic Crystal.","Drained Crystal Fragment nahe dem Achromatic Crystal sammeln."],["Crystal-Infused Cleaver","Beastslayer's Trident","Faintly Glowing Orb"],undefined,undefined,95926)],
+ "alcaz-prison":[q("Thrall Needs to Know",H,48,"Commander Folkar","Alcaz Prison",I,["Varian Wrynn haberini Thrall'a Orgrimmar'da ilet.","Bring news of Varian Wrynn to Thrall in Orgrimmar.","Nachricht über Varian Wrynn zu Thrall nach Orgrimmar bringen."],["Fatebound Buckler","Courier's Clasp","Dustwallow Dirk"],"Alcaz Horde quest chain",undefined,95483)],
  "shadowfang-keep":[
  q("The Orb of Soran'ruk",B,20,"Doan Karhan","The Barrens · 49.2, 57.2",P,["Silverlaine sonrasındaki Shadowfang Darksoul'dan Large Soran'ruk Fragment al.","Loot a Large Soran'ruk Fragment from Darksouls beyond Silverlaine.","Large Soran'ruk Fragment von Darksouls hinter Silverlaine holen."],["Orb of Soran'ruk","Staff of Soran'ruk"],undefined,"Warlock"),
  q("The Horn of Xelthos",B,1,"Dead Drop","Silverpine Forest · 47.1, 71.1",P,["Rogue solo görevi: Gemela ve Gefell'den yarım anahtarları pickpocket ile al; Twin Key ile ahırdaki sandığı aç. Rethilgore kapısı için Breaching Charge zincirini kontrol et.","Solo Rogue quest: pickpocket the two key halves from Gemela and Gefell; open the stable chest with Twin Key. Check the Breaching Charge chain for Rethilgore's door.","Schurken-Soloquest: Schlüsselhälften von Gemela und Gefell stehlen; Stalltruhe mit Twin Key öffnen. Breaching Charge für Rethilgores Tür prüfen."],["Pyrewood Signet Ring"],undefined,"Rogue"),
@@ -201,14 +220,108 @@ const classRewards:Record<string,string[]>={
  Druid:["Forest's Embrace","Grizzled Pelt","Moonshadow Stave"],Hunter:["Devilsaur Eye","Devilsaur Tooth","Hunting Spear"],Mage:["Glacial Spike","Fire Ruby","Arcane Crystal Pendant"],Paladin:["Chivalrous Signet","Lightforged Blade","Sanctified Orb"],Priest:["Blessed Prayer Beads","Circle of Hope","Woestave"],Rogue:["Duskbat Drape","Ebon Mask","Whisperwalk Boots"],Shaman:["Azurite Fists","Enamored Water Spirit","Wildstaff"],Warlock:["Abyss Shard","Robes of Servitude","Soul Harvester"],Warrior:["Diamond Flask","Fury Visor","Razorsteel Shoulders"]
 };
 export const templeClassChains=Object.entries(classRewards).map(([className,rewards])=>({className,rewards,minLevel:50,source:"https://www.icy-veins.com/wow-forever/sunken-temple-class-quest-guide/"}));
+// Independent ID/minimum-level cross-checks. Keep original quest objectives and reward details.
+type Meta=Partial<Q>;
+const metadata:Record<string,Record<string,Meta>>={
+ "ragefire-chasm":{
+ "Testing an Enemy's Strength":{id:5723,phase:P},
+ "Hidden Enemies":{id:5728,phase:P,prerequisite:"Hidden Enemies · Lieutenant's Insignia"},
+ "Searching for the Lost Satchel":{id:5722,phase:P},
+ "Returning the Lost Satchel":{id:5724,phase:I,prerequisite:"Searching for the Lost Satchel",rewards:["Featherbead Bracers","Savannah Bracers","Garrison Cuffs"]},
+ "Slaying the Beast":{id:5761,phase:P},
+ "The Power to Destroy...":{id:5725,phase:P,rewards:["Ghastly Trousers","Dredgemire Leggings","Gargoyle Leggings"]}
+ },
+ "hall-of-thanes":{
+ "An Ancient Grudge":{id:96395,minLevel:10,phase:I},
+ "Important Heirlooms":{id:96403,minLevel:10,phase:P,where:"Ironforge · 32.6, 44.6"},
+ "The Restless Dead":{id:96394,minLevel:10,phase:P,where:"Ironforge · 34.0, 48.8",goal:["15 Enraged Apparition ve 10 Tormented Soul yen.","Defeat 15 Enraged Apparitions and 10 Tormented Souls.","15 Enraged Apparitions und 10 Tormented Souls besiegen."]},
+ "Old Ironforge Incursion":{id:96393,minLevel:9,phase:P,prerequisite:"Underground Map"},
+ "The Treaty of Understanding":{minLevel:9,phase:I,faction:A}
+ },
+ "ruins-of-lordaeron":{
+ "Abominable Creatures":{id:95250,faction:A,phase:I,npc:"Captain Truman",rewards:["Grave Shroud","Slain Baron's Signet","Monstrous Cleaver"]},
+ "Unending Torment · 1":{id:97288,phase:I},
+ "Unending Torment · 2":{id:97289,phase:P},
+ "A Frightened Request":{id:92401,phase:P},
+ "Bloodied Insignia":{id:95195,phase:I,rewards:["Duty Bound Leggings","Remembrance Armor"]},
+ "Crest of Lordaeron · Alliance":{id:95189,phase:I,rewards:["Small Sack of Gems"]},
+ "Crest of Lordaeron · Horde":{id:95204,phase:I,rewards:["Small Sack of Gems"]},
+ "Light's Justice":{id:92421,phase:P},
+ "Remember That I Love You":{id:92415,phase:I,npc:"Blood-Stained Letter",where:"Lordaeron Graveyard",rewards:["Tarnished Locket"]},
+ "The New Plague":{id:95216,phase:P,prerequisite:"A Recipe For Death"},
+ "The Wrath of Rath'mael":{id:92422,phase:P,prerequisite:"Rear Guard Patrol → quest chain"}
+ },
+ "stockade":{
+ "What Comes Around...":{id:386,phase:P,where:"Redridge Mountains · 26.4, 46.6",rewards:["Lucine Longsword","Hardened Root Staff","Ursine Hammer"]},
+ "Crime and Punishment":{id:377,phase:P,rewards:["Ambassador's Boots","Darkshire Mail Leggings","Town Clerk's Mittens"]},
+ "Quell the Uprising":{id:387,phase:P},
+ "The Color of Blood":{id:388,phase:P,where:"Stormwind · Old Town (73.4, 46.6)"},
+ "The Fury Runs Deep":{id:378,phase:P,prerequisite:"The Dark Iron War",rewards:["Belt of Vindication","Headbasher","Magistrate's Pantaloons"]},
+ "The Stockade Riots":{id:391,phase:P,prerequisite:"The Unsent Letter → quest chain",rewards:["Seal of Wrynn (chain reward)"]}
+ },
+ "drowned-city":{
+ "Magics of the Drowned City":{phase:P,prerequisite:"The Second Rebellion / Bad Medicine → Troll Witchery"},
+ "Take Two With Water":{phase:P,prerequisite:"The Second Rebellion / Bad Medicine → Troll Witchery"},
+ "Ancient Gurubashi Secrets":{phase:P},"Ancient Gurubashi Idol":{phase:P},"The Drowned City":{phase:P,prerequisite:"The Vile Reef"},
+ "The Only Good Brinescale...":{phase:P,prerequisite:"The Vile Reef → Enemies in the Water"},
+ "Shady Saltseers":{phase:P},"The Saltseer Captain":{phase:P}
+ },
+ "kroldok-stronghold":{
+ "Vengeance of the Highborne":{phase:P,npc:"Ranath Nightstride"},
+ "Twilight Mementos":{phase:P,prerequisite:"Curious Trinkets → Scraps of Knowledge → Saving Sunnyglade"},
+ "Lingering Essence":{phase:P,prerequisite:"Twilight Mementos"},
+ "Curios of Curiosity":{phase:P,prerequisite:"Twilight Mementos chain"},
+ "Tome of Twilight|Alliance":{phase:P,prerequisite:"Curious Trinkets → Scraps of Knowledge → Saving Sunnyglade"},
+ "Eye of Mugg|Alliance":{phase:P,prerequisite:"Curious Trinkets → Scraps of Knowledge → Saving Sunnyglade"},
+ "A Token of Vengeance":{phase:P,prerequisite:"The Wayward Warrior chain"},
+ "Tome of Twilight|Horde":{phase:P,prerequisite:"The Wayward Warrior chain"},
+ "Eye of Mugg|Horde":{phase:P,prerequisite:"The Wayward Warrior chain"},
+ "Krol'dok Moulding":{phase:I},"Key Ingredients":{phase:P,prerequisite:"Krol'dok Moulding"}
+ },
+ "alcaz-prison":{
+ "The Dragon's Journal":{phase:P},"A Bit of Wet Work":{phase:P,prerequisite:"Our Man in Theramore"},"The Secret Prison":{phase:P,prerequisite:"Our Man in Theramore"},
+ "A Little Payback":{phase:P,npc:"Sergeant Ulka",where:"Alcaz Island",prerequisite:"The Missing Kor'kron"},
+ "Blood Red Bandanas":{phase:P,npc:"Sergeant Ulka",where:"Alcaz Island",prerequisite:"The Missing Kor'kron",rewards:["Bloodsplattered Bandana"]},
+ "No Orc Left Behind":{phase:P,npc:"Sergeant Ulka",where:"Alcaz Island",prerequisite:"The Missing Kor'kron"},
+ "The Man in the Iron Chains":{phase:I},"More Valuable Than Gold":{phase:I,prerequisite:"The Man in the Iron Chains"},
+ "Somber News":{phase:P,prerequisite:"A Bit of Wet Work chain"},"Shaw Needs To Know":{phase:P,rewards:["Fatebound Buckler","Courier's Clasp","Dustwallow Dirk"]}
+ },
+ "blackmaw-hold":{
+ "Get to the Roots of It|Alliance":{id:92344,phase:P,prerequisite:"Beneath Nordrassil"},
+ "Get to the Roots of It|Horde":{id:92343,phase:P,prerequisite:"Beneath Nordrassil"},
+ "Blackmaw Magic|Alliance":{id:97173,phase:P},"Blackmaw Magic|Horde":{id:97198,phase:P},
+ "Claws that Rend, Tusks that Gore":{id:92069,phase:P},"Blackmaw Pouches":{id:96246,phase:P},
+ "A Lost Memento":{id:92070,phase:I},"The Twin Bears":{id:92066,phase:P},"Blackmaw Reclamation":{id:92065,phase:P,prerequisite:"The Legashi Threat → Report to Rageroar; Timbermaw Neutral"}
+ },
+ "shapers-terrace":{
+ "Panic at the Digsite":{phase:P,where:"Ironforge · 72.8, 16.8",rewards:["Diemetradon Scale Spaulders"]},
+ "Mapping the Way Forward":{phase:P,where:"Ironforge · 72.8, 16.8",prerequisite:"Panic at the Digsite",rewards:["Beastslayer's Trident"]},
+ "Digestible Research":{phase:I,rewards:["Expeditionary Legplates"]},
+ "Crystalline Elements":{phase:P,rewards:["Crystalline Pauldrons"]},
+ "Essence of Seeping Slimes":{phase:P,rewards:["Reinforced Muck Protectors"]}
+ }
+};
+const specificSources:Record<string,string>={
+ "drowned-city":"https://www.wowhead.com/forever/guide/the-drowned-city-dungeon-overview-location-rewards",
+ "kroldok-stronghold":"https://www.wowhead.com/forever/guide/kroldok-stronghold-dungeon-overview-location-rewards",
+ "alcaz-prison":"https://www.wowhead.com/forever/guide/alcaz-prison-dungeon-overview-location-rewards",
+ "blackmaw-hold":"https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards",
+ "shapers-terrace":"https://www.wowhead.com/forever/guide/the-shapers-terrace-dungeon-overview-location-rewards"
+};
 export function auditedQuests(id:string,existing:Q[]):Q[]{
- const key=id.startsWith("maraudon-")?"maraudon":id;
- const updates=questImprovements[key];
- if(!updates)return existing;
+ const key=id.startsWith("maraudon-")?"maraudon":id.startsWith("sm-")?"scarlet-monastery":id;
+ const updates=questImprovements[key]??[];
+ const patches=metadata[key];
+ if(!updates.length&&!patches)return existing;
  // Match by name and side. Replace stale Unknown/Both when a faction-specific version is established.
  const normalize=(name:string)=>name.toLowerCase().replace(/^the /,"").replace(/lickter/g,"thicket").replace(/^butcher$/,"doctor theolen krastinov, the butcher");
  const names=new Set(updates.map(v=>normalize(v.name)));
  const untouched=existing.filter(v=>!names.has(normalize(v.name)));
- const source=key==="sunken-temple"?"https://www.wowhead.com/forever/guide/the-temple-of-atalhakkar-dungeon-overview-location-rewards":questAudit[key]?.guide??(key==="stratholme"?"https://mobalytics.gg/wow-forever/dungeons/stratholme-undead-dungeon-guide":undefined);
- return [...updates.map(v=>({...v,source:v.id?"https://www.wowhead.com/forever/quest="+v.id:source})),...untouched];
+ const source=specificSources[key]??(key==="sunken-temple"?"https://www.wowhead.com/forever/guide/the-temple-of-atalhakkar-dungeon-overview-location-rewards":questAudit[key]?.guide??(key==="stratholme"?"https://mobalytics.gg/wow-forever/dungeons/stratholme-undead-dungeon-guide":undefined));
+ return [...updates,...untouched].map(v=>{
+  const patch=patches?.[v.name+"|"+v.faction]??patches?.[v.name];
+  if(!updates.includes(v)&&!patch)return v;
+  const merged={...v,...patch};
+  return {...merged,source:merged.id?"https://www.wowhead.com/forever/quest="+merged.id:merged.source??source};
+ });
 }
