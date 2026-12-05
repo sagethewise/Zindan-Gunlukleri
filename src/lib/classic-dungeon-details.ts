@@ -1,5 +1,6 @@
 // Original editorial Classic reference summaries. Not a verified Forever loot table.
 import type {DungeonDetail} from "./dungeon-details";
+import {rfdQuests} from "./rfd-quests";
 export const classicDungeonDetails:DungeonDetail[]=[
   {
     "id": "deadmines",
@@ -513,7 +514,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
     "flight": "",
     "clear": null,
     "entry": null,
-    "totalQuests": null,
+    "totalQuests": 9,
     "classic": true,
     "sourceKind": "classic",
     "source": "https://www.warcrafttavern.com/wow-classic/guides/razorfen-downs/",
@@ -628,44 +629,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "type": "classic"
       }
     ],
-    "quests": [
-      {
-        "name": "Bring the Light",
-        "faction": "Alliance",
-        "npc": "Archbishop Benedictus",
-        "where": "Stormwind",
-        "level": null,
-        "goal": [
-          "Amnennar'ı öldür.",
-          "Kill Amnennar.",
-          "Amnennar besiegen."
-        ]
-      },
-      {
-        "name": "Bring the End",
-        "faction": "Horde",
-        "npc": "Andrew Brownell",
-        "where": "Undercity",
-        "level": null,
-        "goal": [
-          "Amnennar'ı öldür.",
-          "Kill Amnennar.",
-          "Amnennar besiegen."
-        ]
-      },
-      {
-        "name": "Scourge of the Downs",
-        "faction": "Both",
-        "npc": "Belnistrasz",
-        "where": "Razorfen Downs",
-        "level": null,
-        "goal": [
-          "Belnistrasz ritüelini koru.",
-          "Protect Belnistrasz during the ritual.",
-          "Belnistrasz beim Ritual schützen."
-        ]
-      }
-    ],
+    "quests": rfdQuests.filter(q=>q.phase!=="outdoor"),
     "extra": [],
     "strategySources": [
       [
