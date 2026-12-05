@@ -1,6 +1,6 @@
 "use client";
 import {useState,useMemo} from "react";
-import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,CheckCircle2,LayoutGrid,List,MapPin,Search,Skull,Users,Castle} from "lucide-react";
+import {ArrowLeft,ArrowRight,ArrowUpRight,CheckCircle2,LayoutGrid,List,MapPin,Search,Skull,Users,Castle} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
 import {dungeons,dungeonSources,type DungeonEntry} from "@/lib/forever-dungeons";
 const copy={
