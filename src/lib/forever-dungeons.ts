@@ -93,6 +93,32 @@ export const dungeons:DungeonEntry[]=[
     ]
   },
   {
+    "id": "deadmines",
+    "name": "The Deadmines",
+    "min": 17,
+    "max": 26,
+    "zone": "Westfall",
+    "faction": "Alliance",
+    "kind": "classic",
+    "group": 5,
+    "access": [
+      "Moonbrook madenlerinden gir. Rhahk'Zor sonrası kapıları aç; goblin atölyesini kontrollü temizle ve top ile gemi kapısını patlat. VanCleef sonrasında Cookie'yi unutma.",
+      "Enter through Moonbrook. Open gates after Rhahk'Zor, clear the workshop and use the cannon at the ship gate. Check Cookie after VanCleef.",
+      "Durch Moonbrook hinein. Tore nach Rhahk'Zor öffnen, Werkstatt räumen und Schiffstor mit Kanone öffnen. Cookie nach VanCleef prüfen."
+    ],
+    "bosses": [
+      "Rhahk'Zor",
+      "Miner Johnson (Rare)",
+      "Sneed's Shredder",
+      "Sneed",
+      "Gilnid",
+      "Mr. Smite",
+      "Captain Greenskin",
+      "Edwin VanCleef",
+      "Cookie"
+    ]
+  },
+  {
     "id": "wailing-caverns",
     "name": "Wailing Caverns",
     "min": 17,
@@ -116,21 +142,6 @@ export const dungeons:DungeonEntry[]=[
       "Verdan the Everliving",
       "Mutanus the Devourer",
       "Deviate Faerie Dragon (Rare)"
-    ]
-  },
-  {
-    "id": "deadmines",
-    "name": "The Deadmines",
-    "min": 18,
-    "max": 23,
-    "zone": "Westfall",
-    "faction": "Alliance",
-    "kind": "classic",
-    "group": 5,
-    "access": [
-      "Moonbrook · /way 42.4 70.4",
-      "Moonbrook · /way 42.4 70.4",
-      "Moonbrook · /way 42.4 70.4"
     ]
   },
   {
@@ -258,7 +269,20 @@ export const dungeons:DungeonEntry[]=[
     "zone": "Dun Morogh",
     "faction": "",
     "kind": "classic",
-    "group": 5
+    "group": 5,
+    "bosses": [
+      "Grubbis",
+      "Viscous Fallout",
+      "Electrocutioner 6000",
+      "Crowd Pummeler 9-60",
+      "Dark Iron Ambassador (Rare)",
+      "Mekgineer Thermaplugg"
+    ],
+    "access": [
+      "Girişte Clean Zone ve punch card makinelerini kontrol et. Horde için Classic teleport zinciri, Alliance için Dun Morogh girişi. Thermaplugg sırasında bombaları durduracak oyuncuyu belirle.",
+      "Check Clean Zone and punch-card machines. Classic Horde teleport chain or Dun Morogh entrance for Alliance. Assign bomb control at Thermaplugg.",
+      "Clean Zone und Lochkartenmaschinen prüfen. Classic-Horde-Teleportkette oder Dun-Morogh-Eingang. Bombenkontrolle für Thermaplugg einteilen."
+    ]
   },
   {
     "id": "razorfen-kraul",
@@ -338,6 +362,29 @@ export const dungeons:DungeonEntry[]=[
     ]
   },
   {
+    "id": "razorfen-downs",
+    "name": "Razorfen Downs",
+    "min": 37,
+    "max": 46,
+    "zone": "The Barrens",
+    "faction": "",
+    "kind": "classic",
+    "group": 5,
+    "bosses": [
+      "Tuten'kash",
+      "Mordresh Fire Eye",
+      "Glutton",
+      "Ragglesnout (Rare)",
+      "Amnennar the Coldbringer",
+      "Plaguemaw the Rotting (Quest)"
+    ],
+    "access": [
+      "Güney Barrens girişinden ilerle. Belnistrasz escort'u isteğe bağlı; spiral yolda undead paketlerini ayrı çek.",
+      "Enter from southern Barrens. Belnistrasz escort is optional; separate undead packs on the spiral.",
+      "Südlicher Barrens-Eingang. Belnistrasz-Eskorte optional; Untoten-Gruppen auf der Spirale trennen."
+    ]
+  },
+  {
     "id": "kroldok-stronghold",
     "name": "Krol’dok Stronghold",
     "min": 40,
@@ -366,24 +413,29 @@ export const dungeons:DungeonEntry[]=[
     ]
   },
   {
-    "id": "razorfen-downs",
-    "name": "Razorfen Downs",
-    "min": 40,
-    "max": 50,
-    "zone": "The Barrens",
-    "faction": "",
-    "kind": "classic",
-    "group": 5
-  },
-  {
     "id": "uldaman",
     "name": "Uldaman",
-    "min": 42,
-    "max": 52,
+    "min": 41,
+    "max": 51,
     "zone": "Badlands",
     "faction": "",
     "kind": "classic",
-    "group": 5
+    "group": 5,
+    "bosses": [
+      "Revelosh",
+      "Baelog, Eric and Olaf",
+      "Ironaya",
+      "Ancient Stone Keeper",
+      "Galgann Firehammer",
+      "Grimlok",
+      "Obsidian Sentinel",
+      "Archaedas"
+    ],
+    "access": [
+      "Staff of Prehistoria ile Ironaya odasını açmak için iki parçayı birleştir. Archaedas odasında heykel etkinleşmeden önce mana doldur. Arkeoloji ve kolye görevlerini önceden topla.",
+      "Combine both Staff of Prehistoria parts to open Ironaya. Rest before activating Archaedas; gather archaeology and necklace quests first.",
+      "Beide Staff-of-Prehistoria-Teile für Ironaya kombinieren. Vor Archaedas regenerieren; Archäologie- und Halskettenquests sammeln."
+    ]
   },
   {
     "id": "zulfarrak",
@@ -393,7 +445,27 @@ export const dungeons:DungeonEntry[]=[
     "zone": "Tanaris",
     "faction": "",
     "kind": "classic",
-    "group": 5
+    "group": 5,
+    "bosses": [
+      "Antu'sul",
+      "Theka the Martyr",
+      "Witch Doctor Zum'rah",
+      "Sandfury Executioner",
+      "Nekrum Gutchewer",
+      "Shadowpriest Sezz'ziz",
+      "Sergeant Bly and crew",
+      "Hydromancer Velratha",
+      "Gahz'rilla",
+      "Chief Ukorz Sandscalp",
+      "Ruuzlu",
+      "Zerillis (Rare)",
+      "Dustwraith (Rare)"
+    ],
+    "access": [
+      "Pyramid etkinliğinde esirleri serbest bırakmadan önce hazır ol. Gahz'rilla için Mallet of Zul'Farrak gerekir: Hinterlands'da Sacred Mallet edin ve Jintha'Alor sunağında dönüştür.",
+      "Prepare before freeing pyramid prisoners. For Gahz'rilla, obtain Sacred Mallet in the Hinterlands and transform it at Jintha'Alor.",
+      "Vor Befreiung der Gefangenen vorbereiten. Für Gahz'rilla Sacred Mallet im Hinterland holen und in Jintha'Alor umwandeln."
+    ]
   },
   {
     "id": "maraudon-foulspore",
@@ -462,9 +534,26 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Swamp of Sorrows · /way 69.6 53.2",
-      "Swamp of Sorrows · /way 69.6 53.2",
-      "Swamp of Sorrows · /way 69.6 53.2"
+      "Alt kat heykelleri ve altı troll miniboss ayrı rotalardır. Jammal'an bariyeri için miniboss'ları temizle. Eranikus öncesi dragonkin'i temizle. Hakkar için yumurta görev zinciri gerekir.",
+      "Statue puzzle and six troll minibosses are separate routes. Clear minibosses for Jammal'an's barrier and dragonkin before Eranikus. Hakkar requires the egg quest chain.",
+      "Statuenrätsel und sechs Troll-Minibosse sind getrennte Routen. Minibosse für Jammal'ans Barriere, Drachenwesen vor Eranikus räumen. Hakkar erfordert Ei-Questkette."
+    ],
+    "bosses": [
+      "Gasher",
+      "Mijan",
+      "Zolo",
+      "Hukku",
+      "Zul'Lor",
+      "Loro",
+      "Atal'alarion",
+      "Jammal'an the Prophet",
+      "Ogom the Wretched",
+      "Dreamscythe",
+      "Weaver",
+      "Morphaz",
+      "Hazzas",
+      "Avatar of Hakkar",
+      "Shade of Eranikus"
     ]
   },
   {
@@ -477,9 +566,67 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Searing Gorge · /way 35.2 84.2. Shadowforge Key bazı kestirmeler içindir.",
-      "Searing Gorge · /way 35.2 84.2. Shadowforge Key opens shortcuts.",
-      "Searing Gorge · /way 35.2 84.2. Shadowforge Key öffnet Abkürzungen."
+      "BRD çok uzun bir instance; Prison, Arena ve Emperor hedeflerini önceden seç. Shadowforge Key için ölü halde Franclorn Forgewright ile konuşup Ironfel zincirini tamamla. Grim Guzzler barı ve Lyceum ateşleri rota engelleridir.",
+      "Choose Prison, Arena or Emperor objectives before a long run. Start Shadowforge Key as a ghost with Franclorn Forgewright, then obtain Ironfel. Grim Guzzler and Lyceum gates require their events.",
+      "Prison-, Arena- oder Emperor-Ziel vorher wählen. Shadowforge Key als Geist bei Franclorn starten und Ironfel holen. Grim Guzzler und Lyceum benötigen Ereignisse."
+    ],
+    "bosses": [
+      "High Interrogator Gerstahn",
+      "Lord Roccor",
+      "Houndmaster Grebmar",
+      "Ring of Law",
+      "Pyromancer Loregrain",
+      "The Vault (Dark Keeper)",
+      "Warder Stilgiss and Verek",
+      "Fineous Darkvire",
+      "Bael'Gar",
+      "Lord Incendius",
+      "General Angerforge",
+      "Golem Lord Argelmach",
+      "Ribbly Screwspigot",
+      "Hurley Blackbreath",
+      "Phalanx",
+      "Plugger Spazzring",
+      "Ambassador Flamelash",
+      "Panzor the Invincible (Rare)",
+      "The Seven",
+      "Magmus",
+      "Emperor Dagran Thaurissan"
+    ]
+  },
+  {
+    "id": "dire-maul",
+    "name": "Dire Maul",
+    "min": 54,
+    "max": 60,
+    "zone": "Feralas",
+    "faction": "",
+    "kind": "classic",
+    "group": 5,
+    "access": [
+      "East'te Pusillin'i takip edip Crescent Key al; North/West kapıları için kullan. North'ta Tribute rotası seçildiyse muhafızları öldürme; West'te beş pylon'u temizle.",
+      "Follow Pusillin in East for Crescent Key. Use it for North/West. For North Tribute skip guards; clear five pylons in West.",
+      "Pusillin im Osten für Crescent Key folgen. Schlüssel für Nord/West. Bei Tribute Wachen umgehen; fünf Pylonen im Westen räumen."
+    ],
+    "bosses": [
+      "Pusillin",
+      "Lethtendris and Pimgib",
+      "Hydrospawn",
+      "Zevrim Thornhoof",
+      "Alzzin the Wildshaper",
+      "Tendris Warpwood",
+      "Illyanna Ravenoak",
+      "Magister Kalendris",
+      "Tsu'zee (Rare)",
+      "Immol'thar",
+      "Prince Tortheldrin",
+      "Lord Hel'nurath (Quest)",
+      "Guard Mol'dar",
+      "Stomper Kreeg",
+      "Guard Fengus",
+      "Guard Slip'kik",
+      "Captain Kromcrush",
+      "King Gordok and Cho'Rush"
     ]
   },
   {
@@ -525,24 +672,27 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Searing Gorge · /way 35.2 84.2",
-      "Searing Gorge · /way 35.2 84.2",
-      "Searing Gorge · /way 35.2 84.2"
-    ]
-  },
-  {
-    "id": "dire-maul",
-    "name": "Dire Maul",
-    "min": 58,
-    "max": 60,
-    "zone": "Feralas",
-    "faction": "",
-    "kind": "classic",
-    "group": 5,
-    "access": [
-      "Feralas · /way 58.9 41.5. North/West için Crescent Key.",
-      "Feralas · /way 58.9 41.5. Crescent Key for North/West.",
-      "Feralas · /way 58.9 41.5. Crescent Key für Nord/West."
+      "Orc ve ogre paketlerini kontrollü çek. Seal of Ascension için Vaelan'dan görev al; Omokk, Voone ve Wyrmthalak gem'leri ile Unadorned Seal toplanır.",
+      "Control orc and ogre pulls. Start Seal of Ascension with Vaelan; collect gems from Omokk, Voone, Wyrmthalak and an Unadorned Seal.",
+      "Ork- und Ogergruppen kontrollieren. Seal of Ascension bei Vaelan starten; Edelsteine von Omokk, Voone und Wyrmthalak sowie Unadorned Seal sammeln."
+    ],
+    "bosses": [
+      "Highlord Omokk",
+      "Shadow Hunter Vosh'gajin",
+      "War Master Voone",
+      "Mor Grayhoof (Quest)",
+      "Mother Smolderweb",
+      "Crystal Fang (Rare)",
+      "Urok Doomhowl (Summoned)",
+      "Quartermaster Zigris",
+      "Halycon",
+      "Gizrul the Slavener",
+      "Overlord Wyrmthalak",
+      "Bannok Grimaxe",
+      "Spirestone Butcher",
+      "Spirestone Battle Lord",
+      "Spirestone Lord Magus",
+      "Ghok Bashguud"
     ]
   },
   {
@@ -555,9 +705,25 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Caer Darrow · /way 69.8 76.0",
-      "Caer Darrow · /way 69.8 76.0",
-      "Caer Darrow · /way 69.8 76.0"
+      "Classic Skeleton Key zinciri veya uygun kapı açma yeteneği gerekir. Altı yan odayı temizlemeden Darkmaster Gandling ortaya çıkmaz. Kirtonos için Blood of Innocents hazırlığı yap.",
+      "Classic Skeleton Key chain or suitable lock opening is needed. Clear six side rooms to spawn Gandling. Bring Blood of Innocents for Kirtonos.",
+      "Classic Skeleton Key oder passende Schlossöffnung. Sechs Nebenräume für Gandling räumen. Blood of Innocents für Kirtonos vorbereiten."
+    ],
+    "bosses": [
+      "Kirtonos the Herald",
+      "Jandice Barov",
+      "Rattlegore",
+      "Marduk Blackpool",
+      "Vectus",
+      "Ras Frostwhisper",
+      "Kormok (Quest)",
+      "Instructor Malicia",
+      "Doctor Theolen Krastinov",
+      "Lorekeeper Polkelt",
+      "The Ravenian",
+      "Lord Alexei Barov",
+      "Lady Illucia Barov",
+      "Darkmaster Gandling"
     ]
   },
   {
@@ -602,9 +768,29 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Living /way 30.9 15.2 · Undead /way 48.3 21.8. Undead kapısı için Key to the City.",
-      "Living /way 30.9 15.2 · Undead /way 48.3 21.8. Key to the City for the Undead gate.",
-      "Living /way 30.9 15.2 · Undead /way 48.3 21.8. Key to the City für das Untotentor."
+      "Living ana giriş, Undead service gate (48.3, 21.8); Classic Key to the City Barthilas'tan alınır. Baron için üç zigguratın acolyte'larını temizle, abomination ve Ramstein dalgalarını tamamla.",
+      "Living main entrance; Undead service gate (48.3, 21.8). Classic Key to the City from Barthilas. For Baron clear all three ziggurat acolytes, abominations and Ramstein waves.",
+      "Living-Haupteingang; Undead-Diensttor (48.3, 21.8). Classic Key to the City von Barthilas. Für Baron drei Ziggurats, Abominations und Ramstein-Wellen räumen."
+    ],
+    "bosses": [
+      "Skul (Rare)",
+      "Stratholme Courier",
+      "Fras Siabi",
+      "Hearthsinger Forresten (Rare)",
+      "The Unforgiven",
+      "Timmy the Cruel",
+      "Cannon Master Willey",
+      "Archivist Galford",
+      "Balnazzar",
+      "Postmaster Malown (Summoned)",
+      "Nerub'enkan",
+      "Baroness Anastari",
+      "Maleki the Pallid",
+      "Magistrate Barthilas",
+      "Black Guard Swordsmith (Summoned)",
+      "Stonespine (Rare)",
+      "Ramstein the Gorger",
+      "Baron Rivendare"
     ]
   },
   {
@@ -617,9 +803,19 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 10,
     "access": [
-      "Searing Gorge · /way 35.2 84.2. Grupta en az bir Seal of Ascension gerekli.",
-      "Searing Gorge · /way 35.2 84.2. At least one group member needs Seal of Ascension.",
-      "Searing Gorge · /way 35.2 84.2. Mindestens ein Gruppenmitglied benötigt Seal of Ascension."
+      "Classic'te 10 oyuncu ve Seal of Ascension ile açılan üst kapı. Forever'da güncel giriş şartlarını doğrula. Rookery yumurtalarını yanlışlıkla kırma, Rend dalgalarından önce mana doldur.",
+      "Classic uses ten players and a Seal of Ascension door. Verify current Forever access. Avoid accidental Rookery eggs; rest before Rend waves.",
+      "Classic nutzt zehn Spieler und Seal of Ascension. Aktuellen Forever-Zugang prüfen. Rookery-Eier nicht versehentlich auslösen; vor Rend regenerieren."
+    ],
+    "bosses": [
+      "Pyroguard Emberseer",
+      "Solakar Flamewreath",
+      "Jed Runewatcher (Rare)",
+      "Goraluk Anvilcrack",
+      "Warchief Rend Blackhand",
+      "The Beast",
+      "Lord Valthalak (Quest)",
+      "General Drakkisath"
     ]
   }
 ];

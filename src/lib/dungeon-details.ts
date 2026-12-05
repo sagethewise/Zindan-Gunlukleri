@@ -1,8 +1,9 @@
+import {classicDungeonDetails} from "./classic-dungeon-details";
 // Selected factual records from indexed ForeverDB pages and its dungeon overview, checked 2026-12-05.
 // Counts and samples belong to the retrieved snapshots, not live synchronization.
 // Strategy notes are explicitly Classic reference or editorial preparation advice.
 export type LocalText=readonly [string,string,string];
-export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number|null;sourceKind?:"guide";prep?:LocalText[];classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string;slot?:string;itemType?:string;requiredLevel?:number}[];quests:{name:string;level:number|null;faction:string;npc:string;where:string;goal:LocalText;minLevel?:number|null;turnIn?:string;rewards?:string[]}[];extra:string[];strategySources?:[string,string][]};
+export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number|null;sourceKind?:"guide"|"classic";prep?:LocalText[];classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string;slot?:string;itemType?:string;requiredLevel?:number}[];quests:{name:string;level:number|null;faction:string;npc:string;where:string;goal:LocalText;minLevel?:number|null;turnIn?:string;rewards?:string[]}[];extra:string[];strategySources?:[string,string][]};
 export const dungeonDetails:DungeonDetail[]=[
   {
     "id": "razorfen-kraul",
@@ -5793,5 +5794,5 @@ export const dungeonDetails:DungeonDetail[]=[
     "prep": []
   }
 ];
-export function getDungeonDetail(id:string){return dungeonDetails.find(d=>d.id===(id.startsWith("sm-")?"scarlet-monastery":id))}
-export function dungeonWing(id:string){return ({"sm-graveyard":"Graveyard","sm-library":"Library","sm-armory":"Armory","sm-cathedral":"Cathedral"} as Record<string,string>)[id]??""}
+export function getDungeonDetail(id:string){return [...dungeonDetails,...classicDungeonDetails].find(d=>d.id===(id.startsWith("sm-")?"scarlet-monastery":id.startsWith("maraudon-")?"maraudon":id))}
+export function dungeonWing(id:string){return ({"sm-graveyard":"Graveyard","sm-library":"Library","sm-armory":"Armory","sm-cathedral":"Cathedral","maraudon-foulspore":"Orange","maraudon-wicked":"Purple","maraudon-earth":"Earth Song Falls"} as Record<string,string>)[id]??""}
