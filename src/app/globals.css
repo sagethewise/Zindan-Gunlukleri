@@ -740,8 +740,12 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
 .dd-wow-picker .dd-wow-picker-head h1{font-size:clamp(25px,3.2vw,38px);margin:0 0 5px}
 .dd-wow-picker .dd-wow-picker-head p{font-size:14px;margin:0}
 .dd-wow-picker .dd-edition-section{margin:18px 0 32px}
-.dd-wow-picker .dd-edition-section .dd-section-head{margin-bottom:10px}
-.dd-wow-picker .dd-edition-section .dd-section-head h2{font-size:14px}
+.dd-wow-picker .dd-edition-section .dd-section-head{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.5vw,30px);margin:0 0 22px;padding:24px 12px 20px;text-align:center;background:radial-gradient(ellipse at 50% 52%,#41668b28,transparent 72%)}
+.dd-wow-picker .dd-edition-section .dd-section-head::before,.dd-wow-picker .dd-edition-section .dd-section-head::after{content:"";flex:1;max-width:190px;height:1px;background:linear-gradient(90deg,transparent,#9b824c 75%,#d3b578);box-shadow:0 0 12px #c5a66b33}
+.dd-wow-picker .dd-edition-section .dd-section-head::after{transform:rotate(180deg)}
+.dd-wow-picker .dd-edition-section .dd-section-head h2{position:relative;flex:0 1 auto;min-width:0;font:600 clamp(25px,3.8vw,44px)/1.22 Georgia,"Times New Roman",serif;letter-spacing:.005em;text-transform:none;color:#f1d9a4;margin:0;padding:0 4px 11px;text-wrap:balance;text-shadow:0 2px 4px #000,0 0 24px #bd994b38}
+.dd-wow-picker .dd-edition-section .dd-section-head h2::after{content:"";position:absolute;left:50%;bottom:0;width:6px;height:6px;border:1px solid #d3b578;background:#263e56;transform:translateX(-50%) rotate(45deg);box-shadow:0 0 10px #d3b57866}
+@media(max-width:520px){.dd-wow-picker .dd-edition-section .dd-section-head{gap:9px;margin-bottom:15px;padding:15px 0 12px}.dd-wow-picker .dd-edition-section .dd-section-head h2{font-size:clamp(23px,6vw,30px)}.dd-wow-picker .dd-edition-section .dd-section-head::before,.dd-wow-picker .dd-edition-section .dd-section-head::after{min-width:10px;max-width:32px}}
 .dd-wow-picker .dd-edition-art{height:clamp(135px,19vw,215px)}
 .dd-catalog-crumbs{margin:3px 0 12px;padding:0 2px}
 @media(max-width:520px){.dd-breadcrumbs{font-size:11px;margin-bottom:10px}.dd-breadcrumbs li{gap:4px}.dd-breadcrumbs li+li{margin-left:4px}.dd-breadcrumbs a{min-height:32px}.dd-wow-picker .dd-edition-art{height:100%;min-height:132px}}
