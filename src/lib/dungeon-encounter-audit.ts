@@ -8,6 +8,18 @@ const iv=(slug:string):[string,string]=>["Icy Veins · Forever","https://www.icy
 const rfds:[string,string]=["Mobalytics · Razorfen Downs","https://mobalytics.gg/wow-forever/profile/ruse_cruize/dungeons/razorfen-downs-dungeon-guide-bosses-loot-and-quests"];
 const rare:LocalText=["Nadir karşılaşma. Varsa çevredeki düşmanları temizle ve grubu hazırladıktan sonra çek.","Optional rare encounter. Clear surrounding enemies and prepare the group before pulling.","Seltener optionaler Gegner. Umgebung räumen und Gruppe vor dem Pull vorbereiten."];
 const patch:Record<string,Patch>={
+ "blackrock-depths":{sources:[mb("blackrock-depths-guide")],loot:{
+ "High Interrogator Gerstahn":["Kentic Amice","Enthralled Sphere","Blackveil Cape","Greaves of Withering Despair"],
+ "Lord Roccor":["Earthslag Shoulders","Stoneshell Guard","Mantle of Lost Hope","Idol of Ferocity","Rockshard Pellets","Formula: Smoking Heart of the Mountain"],
+ "Houndmaster Grebmar":["Fleetfoot Greaves","Spritecaster Cape","Houndmaster's Bow","Houndmaster's Rifle"],
+ "Ring of Law":["Savage Gladiator Chain","Bloodclot Band","Flarethorn","Leggings of Frenzied Magic","Grizzle's Skinner","Stonewall Girdle","Dregmetal Spaulders","Entrenching Boots","Savage Gladiator Shoulders","Plans: Dark Iron Pulverizer","Rubicund Armguards","Splinthide Shoulders"]
+ },tips:{
+ "High Interrogator Gerstahn":{abilities:"Psychic Scream · Mana Burn · Shadow Shield",tip:["Fear ile ek grupları çekmemek için çevreyi temizle. Mana Burn'ü kes, Shadow Word: Pain'i uygun dispel ile kaldır.","Clear nearby packs to avoid fear pulls. Interrupt Mana Burn and dispel Shadow Word: Pain when possible.","Umgebung gegen Fear-Pulls räumen. Mana Burn unterbrechen und Shadow Word: Pain wenn möglich bannen."]},
+ "Emperor Dagran Thaurissan":{tip:["Kurtarma görevini yapan oyuncular varsa Moira'yı canlı bırak. Tank boss'u kontrol etsin ve hedef seçimini pull öncesi kararlaştırın.","Keep Moira alive if players need the rescue quest. Tank the Emperor and agree on target selection before pulling.","Moira bei Rettungsquest am Leben lassen. Kaiser tanken und Zielwahl vor dem Pull absprechen."]}
+ }},
+ "upper-blackrock":{sources:[["Blizzard · November 17 hotfix","https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-17-2026"]],notice:["17 Kasım hotfix'iyle UBRS düşmanlarının canı ve hasarı amaçlanan seviyeye yükseltildi; tam grup ve kontrollü pull planla. Loot tablosu Classic referansıdır.","The November 17 hotfix restored intended enemy health and damage in UBRS; plan for a full group and controlled pulls. Loot remains a Classic reference.","Der Hotfix vom 17. November stellte beabsichtigte Gegnergesundheit und Schaden wieder her; volle Gruppe und kontrollierte Pulls planen. Beute bleibt Classic-Referenz."]},
+ "dire-maul":{sources:[["Icy Veins · Forever Retribution gear","https://www.icy-veins.com/wow-forever/retribution-paladin-melee-dps-pve-gear-best-in-slot"]],loot:{"":["Ogre Forged Hauberk"]},notice:["Ogre Forged Hauberk North Tribute sandığından gelir, doğrudan bir boss drop'u değildir.","Ogre Forged Hauberk comes from the North Tribute Chest, not a direct boss drop.","Ogre Forged Hauberk stammt aus der North-Tributtruhe, nicht direkt vom Boss."]},
+ "stratholme":{sources:[mb("stratholme-live-dungeon-guide"),mb("stratholme-undead-dungeon-guide")],tips:{"Baron Rivendare":{tip:["Çağırılan iskeletleri boss'u iyileştirmeden önce temizle. Tank threat'i korusun ve grup gereksiz hasardan kaçınsın.","Kill summoned skeletons before they heal the Baron. Maintain tank threat and avoid unnecessary damage.","Beschworene Skelette töten, bevor sie den Baron heilen. Tank hält Bedrohung; unnötigen Schaden vermeiden."]}}},
  "blackfathom-deeps":{sources:[mb("blackfathom-deeps-guide")],loot:{
  "Ghamoo-ra":["Tortoise Armor","Ghamoo-ra's Bind","Spiked Shell Band"],
  "Lady Sarevess":["Naga Battle Gloves","Naga Heartpiercer","Darkwater Talwar","Pattern: Brawler's Leather Hood"],
@@ -101,11 +113,13 @@ const patch:Record<string,Patch>={
 };
 export function auditedEncounters(d:DungeonDetail):DungeonDetail{
  const p=patch[d.id];if(!p)return d;
- const bosses=[...d.bosses,...(p.bosses??[]).filter(b=>!d.bosses.some(v=>v.name===b.name))].map(b=>({...b,...p.tips?.[b.name],...(p.tips?.[b.name]?{strategySource:p.sources[0][1]}:{})}));
+ const bosses=[...d.bosses,...(p.bosses??[]).filter(b=>!d.bosses.some(v=>v.name===b.name))].map(b=>({...b,...p.tips?.[b.name],...(p.tips?.[b.name]?{strategySource:d.id==="stratholme"?p.sources[1][1]:p.sources[0][1]}:{})}));
  // Keep observations. Only promote exact item/boss pairs with a source;
  // mismatched legacy entries remain explicitly Classic reference.
- const loot=d.loot.map(l=>({...l}));const source=p.sources[0][1];
+ const loot=d.loot.map(l=>({...l}));
  for(const [boss,names] of Object.entries(p.loot??{})){
+  const wing=bosses.find(b=>b.name===boss)?.wing;
+  const source=d.id==="scarlet-monastery"?p.sources[wing==="Library"?1:wing==="Armory"?2:wing==="Cathedral"?3:0][1]:p.sources[0][1];
   for(const name of names){
    const same=loot.find(l=>l.name===name&&l.boss===boss);
    if(same){if(same.type==="classic")same.type="guide";same.source=source;continue}
