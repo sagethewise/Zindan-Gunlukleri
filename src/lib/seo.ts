@@ -127,7 +127,7 @@ export function articleMetadata(args: PageSeo & { post: Post; authorPath: string
 }
 
 export function organizationSchema() {
-  return { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, alternateName: "Zindan Günlükleri", logo: absoluteUrl(BRAND_ICON), url: SITE_URL, sameAs: ["https://www.youtube.com/@gg_asli", "https://www.instagram.com/gg_asli/"] };
+  return { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, alternateName: "Zindan Günlükleri", logo: absoluteUrl(BRAND_ICON), url: SITE_URL, sameAs: ["https://www.youtube.com/@gg_asli", "https://www.instagram.com/asligungorgiray/"] };
 }
 
 export function siteSchema() {
