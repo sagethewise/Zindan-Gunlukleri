@@ -2,7 +2,7 @@
 // Counts and samples belong to the retrieved snapshots, not live synchronization.
 // Strategy notes are explicitly Classic reference or editorial preparation advice.
 export type LocalText=readonly [string,string,string];
-export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number;classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string;slot?:string;itemType?:string;requiredLevel?:number}[];quests:{name:string;level:number;faction:string;npc:string;where:string;goal:LocalText;minLevel?:number;turnIn?:string}[];extra:string[];strategySources?:[string,string][]};
+export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number|null;sourceKind?:"guide";prep?:LocalText[];classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string;slot?:string;itemType?:string;requiredLevel?:number}[];quests:{name:string;level:number|null;faction:string;npc:string;where:string;goal:LocalText;minLevel?:number|null;turnIn?:string;rewards?:string[]}[];extra:string[];strategySources?:[string,string][]};
 export const dungeonDetails:DungeonDetail[]=[
   {
     "id": "razorfen-kraul",
@@ -525,7 +525,7 @@ export const dungeonDetails:DungeonDetail[]=[
       },
       {
         "name": "Raptor's Gaze",
-        "boss": "",
+        "boss": "Shadetooth",
         "sample": "",
         "type": "seen"
       },
@@ -534,6 +534,18 @@ export const dungeonDetails:DungeonDetail[]=[
         "boss": "",
         "sample": "8×",
         "type": "seen"
+      },
+      {
+        "name": "Saltscale Girdle",
+        "boss": "Saltspine",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Garb of Florid Feathers",
+        "boss": "Shadetooth",
+        "sample": "",
+        "type": "guide"
       }
     ],
     "quests": [
@@ -553,12 +565,107 @@ export const dungeonDetails:DungeonDetail[]=[
         "name": "Changing Tastes",
         "level": 31,
         "faction": "Horde",
-        "npc": "—",
-        "where": "—",
+        "npc": "Borstan",
+        "where": "Orgrimmar · 57.2, 53.3",
         "goal": [
           "Thicket Raptor Meat topla; adet ve NPC doğrulanmalı.",
           "Collect Thicket Raptor Meat; verify count and NPC.",
           "Thicket Raptor Meat sammeln; Anzahl und NPC prüfen."
+        ],
+        "rewards": [
+          "Satchel of Potions",
+          "Serrated Raptor Claw"
+        ]
+      },
+      {
+        "name": "Songblade Search",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": null,
+        "npc": "Dorin Songblade",
+        "where": "Redridge · 25.6, 46.6",
+        "goal": [
+          "Görevi al; hedefi oyun içinde kontrol et.",
+          "Accept and check objective.",
+          "Annehmen und Ziel prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Horrors in the Highland",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": null,
+        "npc": "Rethiel the Greenwarden",
+        "where": "Wetlands · 56.2, 40.6",
+        "goal": [
+          "Highland Horror görev karşılaşması.",
+          "Highland Horror quest encounter.",
+          "Highland Horror-Questkampf."
+        ],
+        "rewards": [
+          "Ironwood Destroyer",
+          "Curl of Life",
+          "Hornbeam Heft"
+        ]
+      },
+      {
+        "name": "Lost in the Lickter Things",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": null,
+        "npc": "Caitlin Grassman",
+        "where": "Menethil · 11.8, 58.6",
+        "goal": [
+          "Görev hedefini kontrol et.",
+          "Check quest objective.",
+          "Questziel prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Lost Relic Carry",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": null,
+        "npc": "Titan Relic",
+        "where": "Relic Guardian drop",
+        "goal": [
+          "Titan Relic ile görevi başlat.",
+          "Start with Titan Relic.",
+          "Mit Titan Relic starten."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Elder Knowledge",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": null,
+        "npc": "Titan Relic",
+        "where": "Relic Guardian drop",
+        "goal": [
+          "Titan Relic ile görevi başlat.",
+          "Start with Titan Relic.",
+          "Mit Titan Relic starten."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Dragonmaw Rumors",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": null,
+        "npc": "Zaruk",
+        "where": "Arathi Highlands · 74.5, 35.6",
+        "goal": [
+          "Görev hedefini kontrol et.",
+          "Check quest objective.",
+          "Questziel prüfen."
+        ],
+        "rewards": [
+          "Knife-Polishing Rag",
+          "Dirt-Heavy Bracers"
         ]
       }
     ],
@@ -577,6 +684,10 @@ export const dungeonDetails:DungeonDetail[]=[
       [
         "Warcraft Tavern · Forever quests",
         "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands-quests/"
+      ],
+      [
+        "Mobalytics · encounters / quests",
+        "https://mobalytics.gg/wow-forever/dungeons/excavation-site-wetlands-guide"
       ]
     ]
   },
@@ -1545,7 +1656,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "coords": "77, 51",
     "flight": "Ironforge (Alliance)",
     "clear": "34 min · n=9",
-    "totalQuests": 4,
+    "totalQuests": null,
     "classic": false,
     "note": [
       "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron paketlerini önceden temizle.",
@@ -1566,21 +1677,21 @@ export const dungeonDetails:DungeonDetail[]=[
       {
         "name": "Infurnus (Magmatus)",
         "wing": "",
-        "abilities": "Fire Nova · Combustion · Dark Iron Summoner",
+        "abilities": "Combust · summoners · dynamite",
         "tip": [
-          "Summoner'ı önce indir. Tank elementi gruptan uzağa çeksin; DPS Nova menzilinden kaçınsın, healer Combustion hedefini takip etsin.",
-          "Kill the summoner first. Tank the elemental away from the party; avoid Nova and heal the Combustion target.",
-          "Beschwörer zuerst töten. Elementar von Gruppe wegziehen; Nova meiden und Combustion-Ziel heilen."
+          "Combust sırasında yakın alandan uzaklaş; summoner cast'lerini kes, mühendis bombalarından kaçın. Bloodhound hastalığını temizle.",
+          "Move away for Combust; interrupt summoners, avoid dynamite and cleanse bloodhound disease.",
+          "Combust meiden; Beschwörer unterbrechen, Dynamit meiden, Hundekrankheit entfernen."
         ]
       },
       {
         "name": "Plunder",
         "wing": "",
-        "abilities": "Knockback",
+        "abilities": "Knockback · Charge",
         "tip": [
-          "Önce devriye yolunu temizle. Tank duvara veya boş alana sırtını versin; gerekirse bir önceki odaya çek.",
-          "Clear the patrol path. Tank with a wall or cleared space behind; pull back into the previous room if needed.",
-          "Patrouillenweg räumen. Tank mit Wand oder freiem Raum im Rücken; bei Bedarf in den vorherigen Raum ziehen."
+          "Tünelde tankla, knockback alanından kaçın; rastgele charge sonrası threat'i geri al.",
+          "Tank in tunnel, avoid knockback area and recover threat after Charge.",
+          "Im Tunnel tanken, Rückstoß meiden und nach Charge Bedrohung zurückholen."
         ]
       },
       {
@@ -1891,6 +2002,12 @@ export const dungeonDetails:DungeonDetail[]=[
         "boss": "Tunnel Rat Digger (trash)",
         "sample": "4×",
         "type": "seen"
+      },
+      {
+        "name": "Durgen's Crescent Axe",
+        "boss": "Durgen Dirgehammer",
+        "sample": "",
+        "type": "guide"
       }
     ],
     "quests": [
@@ -1905,7 +2022,11 @@ export const dungeonDetails:DungeonDetail[]=[
           "Defeat Faldrim Anvilmar and return to the Ghostly Attendant.",
           "Faldrim Anvilmar besiegen und zum Ghostly Attendant zurückkehren."
         ],
-        "turnIn": "Ghostly Attendant"
+        "turnIn": "Ghostly Attendant",
+        "rewards": [
+          "Catacomb Cloak",
+          "Deepgrave Trousers"
+        ]
       },
       {
         "name": "Important Heirlooms",
@@ -1918,7 +2039,11 @@ export const dungeonDetails:DungeonDetail[]=[
           "Collect 8 Dwarven Heirlooms.",
           "8 Dwarven Heirlooms sammeln."
         ],
-        "turnIn": "Thom Filch"
+        "turnIn": "Thom Filch",
+        "rewards": [
+          "Dwarven Tome",
+          "Tomb Robber's Gloves"
+        ]
       },
       {
         "name": "The Restless Dead",
@@ -1931,7 +2056,11 @@ export const dungeonDetails:DungeonDetail[]=[
           "Defeat 15 Enraged Apparitions, 10 Tormented Souls and Anvilmar.",
           "15 Enraged Apparitions, 10 Tormented Souls und Anvilmar besiegen."
         ],
-        "turnIn": "Afadra Dunwall"
+        "turnIn": "Afadra Dunwall",
+        "rewards": [
+          "Dusty Belt",
+          "Cryptwalker Bracers"
+        ]
       },
       {
         "name": "Old Ironforge Incursion",
@@ -1944,7 +2073,26 @@ export const dungeonDetails:DungeonDetail[]=[
           "Deliver Durgen's head to King Magni.",
           "Durgens Kopf bei König Magni abgeben."
         ],
-        "turnIn": "King Magni Bronzebeard · Ironforge 39.3, 55.9"
+        "turnIn": "King Magni Bronzebeard · Ironforge 39.3, 55.9",
+        "rewards": [
+          "Ironforge Greathammer",
+          "Calibrated Blunderbuss",
+          "Deepblaze"
+        ]
+      },
+      {
+        "name": "The Treaty of Understanding",
+        "faction": "Unknown",
+        "level": null,
+        "minLevel": null,
+        "npc": "Stone tablet",
+        "where": "Final room vault",
+        "goal": [
+          "Tablet ile görevi başlat ve King Magni'ye götür.",
+          "Start at tablet and deliver to King Magni.",
+          "Quest an Tafel starten und zu König Magni bringen."
+        ],
+        "rewards": []
       }
     ],
     "extra": [],
@@ -1956,6 +2104,10 @@ export const dungeonDetails:DungeonDetail[]=[
       [
         "Method · Forever guide",
         "https://www.method.gg/wow-forever/dungeons/hall-of-thanes"
+      ],
+      [
+        "Mobalytics · boss/quest details",
+        "https://mobalytics.gg/wow-forever/dungeons/the-hall-of-thanes-dungeon-guide"
       ]
     ]
   },
@@ -1967,15 +2119,15 @@ export const dungeonDetails:DungeonDetail[]=[
     "max": 22,
     "entry": null,
     "zone": "Tirisfal Glades",
-    "coords": "63.3, 67.5",
+    "coords": "",
     "flight": "Undercity (Horde)",
     "clear": "44 min · n=24",
     "totalQuests": 13,
     "classic": false,
     "note": [
-      "Blizzard 15–20; istemci 15–22. Undercity üzerindeki avluya gir, sol taraftaki portalı bul. Alliance düşman bölgesinde dikkatli ilerlesin. 2 Kasım notlarına göre dungeon görevleri minimum 15; 6 Kasım Unending Torment düzeltmesi de bunu destekliyor. Captain nadir karşılaşmadır, Viktor isteğe bağlı dalga etkinliğidir.",
-      "Blizzard 15–20; client 15–22. Find the portal on the left of the ruined courtyard above Undercity. Alliance should plan for hostile territory. Nov 2 notes set dungeon quests to minimum 15; Nov 6 fixes Unending Torment. Captain is a rare encounter; Viktor is an optional wave event.",
-      "Blizzard 15–20; Client 15–22. Portal links im Hof oberhalb Undercity. Allianz sollte feindliches Gebiet einplanen. Laut 2. Nov. Quests ab Stufe 15, Unending Torment am 6. Nov. korrigiert. Captain selten, Viktor optionales Wellenereignis."
+      "Blizzard 15–20; istemci 15–22. Undercity üst avlusunun doğu/kuzeydoğu tarafındaki portalı ara. Önceki koordinat kaydıyla Mobalytics (71.6, 11.4) uyuşmuyor; oyun içi haritayı kontrol et. Captain nadir, Viktor ve The Abandoned çağrılan etkinliklerdir.",
+      "Blizzard 15–20; client 15–22. Look for the portal on the east/northeast side of the courtyard above Undercity. Previous coordinates differ from Mobalytics (71.6, 11.4); check in-game map. Captain is rare; Viktor and The Abandoned are triggered events.",
+      "Blizzard 15–20; Client 15–22. Portal im Ost-/Nordosthof über Undercity suchen. Frühere Koordinaten weichen von Mobalytics (71.6, 11.4) ab; Spielkarte prüfen. Captain selten; Viktor und The Abandoned werden ausgelöst."
     ],
     "bosses": [
       {
@@ -1991,11 +2143,11 @@ export const dungeonDetails:DungeonDetail[]=[
       {
         "name": "The Baron (The Butcher)",
         "wing": "",
-        "abilities": "Skeleton guards · heavy melee",
+        "abilities": "AoE Cleave · knockback",
         "tip": [
-          "Muhafızları ayır veya önce öldür. Tankın canını yüksek tut; uygun stun ile baskıyı azalt. Horde için Abominable Head'i kontrol et.",
-          "Control or kill the guards. Keep tank health high and use available stuns. Horde check for Abominable Head.",
-          "Wachen kontrollieren oder töten. Tank hochheilen, Betäubungen nutzen. Horde auf Abominable Head achten."
+          "Tank sırtını duvara verip knockback sonrası threat'i korusun. Ranged/healer Cleave alanının dışında kalsın.",
+          "Tank against a wall to prevent knockback threat loss. Ranged/healer stay outside cleave.",
+          "Tank mit Rücken zur Wand; Fernkämpfer und Heiler außerhalb des Cleave."
         ]
       },
       {
@@ -2011,21 +2163,21 @@ export const dungeonDetails:DungeonDetail[]=[
       {
         "name": "Viktor the Vile",
         "wing": "",
-        "abilities": "Optional wave event",
+        "abilities": "Fireplace · waves",
         "tip": [
-          "Lordamere Overlook yakınındaki etkileşimle başlayan dalgalardan önce can ve mana doldur. Ekleri kontrol et; son dalgada Viktor'a odaklan.",
-          "Rest before triggering the event near Lordamere Overlook. Control waves; focus Viktor when he appears.",
-          "Vor dem Ereignis nahe Lordamere Overlook regenerieren. Wellen kontrollieren, Viktor beim Erscheinen fokussieren."
+          "Şömine etkileşiminden önce mana doldur; hızlı dalgalarda tank AoE threat kursun.",
+          "Rest before interacting with fireplace; tank rapid waves with AoE threat.",
+          "Vor Kamininteraktion regenerieren; schnelle Wellen mit Flächentanking."
         ]
       },
       {
         "name": "The Abandoned",
         "wing": "",
-        "abilities": "Wave encounter",
+        "abilities": "Statue · 3 waves · Frost Armor · Drain Life · Frost Nova",
         "tip": [
-          "Market Street çevresini temizle. Dalga başlamadan mana doldur; yeni ekleri tankta topla ve kontrollü AoE kullan.",
-          "Clear the Market Street area. Rest before waves; gather new adds on the tank and use controlled AoE.",
-          "Market Street räumen. Vor Wellen regenerieren, Adds am Tank sammeln und kontrollierte AoE nutzen."
+          "Güneybatı heykeli önünde 3 dalga başlar. Drain Life kes; Frost Nova ve yavaşlamaya hazır ol.",
+          "Trigger three waves at southwest statue. Interrupt Drain Life; account for root and slow.",
+          "Drei Wellen an Südweststatue auslösen. Drain Life unterbrechen; Wurzeln und Verlangsamung beachten."
         ]
       },
       {
@@ -2041,11 +2193,11 @@ export const dungeonDetails:DungeonDetail[]=[
       {
         "name": "Rath'mael",
         "wing": "",
-        "abilities": "Flamestrike · Fire Shield · ghouls",
+        "abilities": "Flamestrike · pulsing AoE",
         "tip": [
-          "Flamestrike alanından çık, ek ghoulları önceliklendir. Tank Fire Shield hasarını takip etsin, healer grup hasarına hazırlansın.",
-          "Leave Flamestrike, prioritize ghoul adds. Account for Fire Shield and heal party damage.",
-          "Flamestrike meiden, Ghul-Adds priorisieren. Fire Shield beachten und Gruppenschaden heilen."
+          "Flamestrike cast'ini kes; melee sürekli alan hasarı için healer ile koordineli olsun.",
+          "Interrupt Flamestrike; plan healing for pulsing melee AoE.",
+          "Flamestrike unterbrechen; Nahkampf-AoE einplanen."
         ]
       }
     ],
@@ -2436,7 +2588,7 @@ export const dungeonDetails:DungeonDetail[]=[
       },
       {
         "name": "Corpse Chopper",
-        "boss": "",
+        "boss": "Bjork",
         "sample": "",
         "type": "seen"
       },
@@ -2445,6 +2597,60 @@ export const dungeonDetails:DungeonDetail[]=[
         "boss": "",
         "sample": "",
         "type": "seen"
+      },
+      {
+        "name": "Abomination Bones",
+        "boss": "The Baron (The Butcher)",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Leftover Abomination Skin",
+        "boss": "The Baron (The Butcher)",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Meathook Slicer",
+        "boss": "The Baron (The Butcher)",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Grip of Fear",
+        "boss": "The Abandoned",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Wispcloth Leggings",
+        "boss": "The Abandoned",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Scepter of the Abandoned",
+        "boss": "The Abandoned",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Vileblood Scimitar",
+        "boss": "Viktor the Vile",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Vilewalkers",
+        "boss": "Viktor the Vile",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Frostbane Treads",
+        "boss": "Rath'mael",
+        "sample": "",
+        "type": "guide"
       }
     ],
     "quests": [
@@ -2516,7 +2722,12 @@ export const dungeonDetails:DungeonDetail[]=[
           "Hissing Serum im Apparat über Othmar verwenden."
         ],
         "minLevel": 15,
-        "turnIn": "Master Apothecary Faranell"
+        "turnIn": "Master Apothecary Faranell",
+        "rewards": [
+          "Monstrous Cleaver",
+          "Grave Shroud",
+          "Slain Baron's Signet"
+        ]
       },
       {
         "name": "A Frightened Request",
@@ -2525,11 +2736,15 @@ export const dungeonDetails:DungeonDetail[]=[
         "npc": "Tabitha Heartweaver",
         "where": "Silverpine Forest · 44.5, 42.9",
         "goal": [
-          "Edward Heartweaver'ın kayboluşunu araştır.",
-          "Investigate Edward Heartweaver's disappearance.",
-          "Edward Heartweavers Verschwinden untersuchen."
+          "Rath'mael sonrası girişin solundaki ghoul grubunu temizle; yerdeki Edward'ı bul.",
+          "After Rath'mael, clear ghouls left of arena entrance and locate Edward.",
+          "Nach Rath'mael Ghule links vom Eingang räumen und Edward finden."
         ],
-        "minLevel": 15
+        "minLevel": 15,
+        "rewards": [
+          "Edward's Knife",
+          "Tabitha's Cuffs"
+        ]
       },
       {
         "name": "Bloodied Insignia",
@@ -2585,7 +2800,11 @@ export const dungeonDetails:DungeonDetail[]=[
           "25 Intact Limbs sammeln."
         ],
         "minLevel": 15,
-        "turnIn": "Morbin Lightbane"
+        "turnIn": "Morbin Lightbane",
+        "rewards": [
+          "The Stitcher",
+          "Spare Part Bindings"
+        ]
       },
       {
         "name": "Remember That I Love You",
@@ -2604,16 +2823,20 @@ export const dungeonDetails:DungeonDetail[]=[
       {
         "name": "The New Plague",
         "level": 22,
-        "faction": "Unknown",
+        "faction": "Horde",
         "npc": "Theodore Griffs",
         "where": "Undercity · 46.6, 71.7",
         "goal": [
-          "Witherfang'dan Highly Toxic Strain al.",
-          "Obtain Highly Toxic Strain from Witherfang.",
-          "Highly Toxic Strain von Witherfang beschaffen."
+          "A Recipe for Death zincirini tamamla, ardından Witherfang'dan Highly Toxic Strain al.",
+          "Complete A Recipe for Death chain, then loot Highly Toxic Strain from Witherfang.",
+          "A Recipe for Death abschließen, dann Highly Toxic Strain von Witherfang holen."
         ],
         "minLevel": 15,
-        "turnIn": "Theodore Griffs"
+        "turnIn": "Theodore Griffs",
+        "rewards": [
+          "Plaguefang",
+          "Blight Gloves"
+        ]
       },
       {
         "name": "The Wrath of Rath'mael",
@@ -2627,10 +2850,16 @@ export const dungeonDetails:DungeonDetail[]=[
           "Rath'mael besiegen."
         ],
         "minLevel": 15,
-        "turnIn": "Deathguard Kristof"
+        "turnIn": "Deathguard Kristof",
+        "rewards": [
+          "Forsaken Greataxe",
+          "Gnarled Necromancer's Staff"
+        ]
       }
     ],
-    "extra": [],
+    "extra": [
+      "Crest of Lordaeron — multiple possible spawns; consult quest walkthrough."
+    ],
     "strategySources": [
       [
         "Icy Veins · Forever strategies",
@@ -2643,6 +2872,14 @@ export const dungeonDetails:DungeonDetail[]=[
       [
         "Warcraft Forever Wiki · encounter names",
         "https://wowfwiki.com/wiki/Ruins_of_Lordaeron"
+      ],
+      [
+        "Mobalytics · boss mechanics",
+        "https://mobalytics.gg/wow-forever/dungeons/ruins-of-lordaeron-dungeon-guide"
+      ],
+      [
+        "Mobalytics · quest walkthrough",
+        "https://mobalytics.gg/wow-forever/dungeons/ruins-of-lordaeron-dungeon-quests"
       ]
     ]
   },
@@ -3298,6 +3535,2262 @@ export const dungeonDetails:DungeonDetail[]=[
       "Crime and Punishment — Ambassador's Boots / Darkshire Mail Leggings",
       "The Fury Runs Deep — Belt of Vindication / Headbasher"
     ]
+  },
+  {
+    "id": "drowned-city",
+    "name": "The Drowned City",
+    "min": 35,
+    "max": 40,
+    "entry": null,
+    "zone": "Stranglethorn Vale",
+    "coords": "21, 28",
+    "flight": "",
+    "clear": null,
+    "totalQuests": null,
+    "classic": false,
+    "source": "https://mobalytics.gg/wow-forever/dungeons/drowned-city-complete-dungeon-guide-uncas",
+    "sourceKind": "guide",
+    "note": [
+      "Vile Reef açıklarındaki girişten ulaşılır. Su altı yan odasını ve nadir Gill'i kontrol et; final iki tam can barı içerir.",
+      "Enter off Vile Reef. Check the submerged side chamber and rare Gill; the finale has two full health bars.",
+      "Eingang vor Vile Reef. Unterwasserkammer und seltenen Gill prüfen; Finale mit zwei vollen Lebensleisten."
+    ],
+    "bosses": [
+      {
+        "name": "Zul'Alai",
+        "wing": "",
+        "abilities": "Monstrous Slam · Rotted Strike · Undying Oath",
+        "tip": [
+          "Tank bossu dışa çevirsin; melee Slam'den uzaklaşsın, Rotted Strike temizlensin. Son %30 için savunma ve burst sakla.",
+          "Face away, step out of Slam and remove Rotted Strike. Save defensives and burst for the last 30%.",
+          "Wegdrehen, Slam meiden, Rotted Strike entfernen. CDs für die letzten 30 % sparen."
+        ]
+      },
+      {
+        "name": "Var'Taka",
+        "wing": "",
+        "abilities": "Harpoon · Cleave · Brinescale Priestesses",
+        "tip": [
+          "İki rahibeyi CC veya interrupt ile etkisizleştirip önce öldür. Tank frontal saldırıyı gruptan uzak tutsun.",
+          "Disable both priestesses and kill them first. Tank frontal attacks away from allies.",
+          "Beide Priesterinnen kontrollieren und zuerst töten. Frontalangriffe wegdrehen."
+        ]
+      },
+      {
+        "name": "Primeval Elemental",
+        "wing": "",
+        "abilities": "Underwater side chamber",
+        "tip": [
+          "Merkez havuz veya Var'Taka yakınındaki merdivenden ulaş. Nefes ve mana kontrolü yap; yetenek ayrıntısı açık değil.",
+          "Reach via the central pool or stairs near Var'Taka. Check breath and mana; detailed abilities remain unclear.",
+          "Über Becken oder Treppe bei Var'Taka erreichen. Atem und Mana prüfen; Fähigkeiten noch unklar."
+        ]
+      },
+      {
+        "name": "Gill (Rare)",
+        "wing": "",
+        "abilities": "Throw Dynamite",
+        "tip": [
+          "Nadir hedef; çevredeki paketleri ayır, healer tank vuruşlarına hazır olsun.",
+          "Rare encounter; isolate nearby packs and heal tank spikes.",
+          "Seltener Gegner; Gruppen trennen und Tankschaden heilen."
+        ]
+      },
+      {
+        "name": "Captain Dreadrise",
+        "wing": "",
+        "abilities": "Embrine · Abyssal Bubble · Waterbolt Volley",
+        "tip": [
+          "Balon içine hapsolan oyuncuyu hemen kurtar; Volley'i kes.",
+          "Break bubbles promptly and interrupt Volley.",
+          "Blasen sofort zerstören; Volley unterbrechen."
+        ]
+      },
+      {
+        "name": "Deathless Marrow",
+        "wing": "",
+        "abilities": "Bloodbolt · adds",
+        "tip": [
+          "Tank ekleri toplasın; Guardian'ları önceliklendir. Her ölen ek bossun aldığı hasarı %20 artırır.",
+          "Gather adds; prioritize Guardians. Each dead add increases damage taken by the boss by 20%.",
+          "Adds sammeln; Guardians priorisieren. Jeder tote Add erhöht den erlittenen Bossschaden um 20 %."
+        ]
+      },
+      {
+        "name": "Min'loth the Serpent",
+        "wing": "",
+        "abilities": "Drench · Deluge · Poison Bolt Volley · Fear",
+        "tip": [
+          "Dönüşümde boss yeniden tam cana çıkar. İkinci faz için zehir temizleme, mana ve grup iyileştirmesi sakla.",
+          "Boss returns to full health on transformation. Save cleansing, mana and group healing for phase two.",
+          "Boss heilt sich bei Verwandlung vollständig. Giftreinigung, Mana und Gruppenheilung für Phase zwei sparen."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Bloodslash Axe",
+        "boss": "Zul'Alai",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Oathbound Bracers",
+        "boss": "Zul'Alai",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Berserker Shackles",
+        "boss": "Zul'Alai",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Brinebelly Leggings",
+        "boss": "Var'Taka",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Priestess Cloak",
+        "boss": "Var'Taka",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Harpoon of Command",
+        "boss": "Var'Taka",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Waterlogged Burial Shroud",
+        "boss": "Primeval Elemental",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Heart of the Primeval",
+        "boss": "Primeval Elemental",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Robe of the Drowned",
+        "boss": "Primeval Elemental",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Tidebound Dagger",
+        "boss": "Gill (Rare)",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Gill's Gills",
+        "boss": "Gill (Rare)",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Briny Sash",
+        "boss": "Captain Dreadrise",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Dreadfrost Saber",
+        "boss": "Captain Dreadrise",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Frosty Blunderbuss",
+        "boss": "Captain Dreadrise",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Bloodspine Staff",
+        "boss": "Deathless Marrow",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Knucklebone Ring",
+        "boss": "Deathless Marrow",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Viscera Spaulders",
+        "boss": "Deathless Marrow",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Serpentbane Crown",
+        "boss": "Min'loth the Serpent",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Maw of Min'loth",
+        "boss": "Min'loth the Serpent",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Ritual-Binder's Gloves",
+        "boss": "Min'loth the Serpent",
+        "sample": "",
+        "type": "guide"
+      }
+    ],
+    "quests": [
+      {
+        "name": "Take Two With Water",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 30,
+        "npc": "Loremaster Dibbs",
+        "where": "Southshore · 50.6, 57.0",
+        "goal": [
+          "Troll Witchery zinciri sonrası dört I'lalai tabletini topla: ilk boss, korsan alanı, Var'Taka ve final çevresi.",
+          "After Troll Witchery, collect four tablets near the first boss, pirates, Var'Taka and finale.",
+          "Nach Troll Witchery vier Tafeln bei erstem Boss, Piraten, Var'Taka und Finale sammeln."
+        ],
+        "rewards": [
+          "Ancient Voodoo Pouch",
+          "Intrepid Explorer's Chainmail"
+        ]
+      },
+      {
+        "name": "Magics of the Drowned City",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 30,
+        "npc": "Loremaster Dibbs",
+        "where": "Southshore · 50.6, 57.0",
+        "goal": [
+          "I'lalai Fetish topla; kaynaklarda adet farklı, görev günlüğünü kontrol et.",
+          "Collect I'lalai Fetish; sources disagree on quantity, check your log.",
+          "I'lalai Fetish sammeln; Anzahl im Questlog prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Ancient Gurubashi Secrets",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 34,
+        "npc": "Archmage Timear",
+        "where": "Dalaran · 15.6, 73.6",
+        "goal": [
+          "Deathless Marrow karşılaşmasında Ancient Gurubashi Idol al.",
+          "Recover Ancient Gurubashi Idol during Deathless Marrow.",
+          "Ancient Gurubashi Idol bei Deathless Marrow beschaffen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Ancient Gurubashi Idol",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 30,
+        "npc": "Mazu'kon",
+        "where": "Skywatcher Plateau · 32.2, 27.8",
+        "goal": [
+          "Idol görevi; hedefi günlüğünden doğrula.",
+          "Idol quest; verify objective in your log.",
+          "Idol-Quest; Ziel im Questlog prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "The Drowned City",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 30,
+        "npc": "Kin'weelay",
+        "where": "Grom'gol · 32.2, 27.8",
+        "goal": [
+          "The Vile Reef zincirini tamamla.",
+          "Complete The Vile Reef prerequisite.",
+          "The Vile Reef abschließen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "The Only Good Brinescale...",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 30,
+        "npc": "Aggro'gosh",
+        "where": "Grom'gol · 32.2, 28.8",
+        "goal": [
+          "The Vile Reef zincirinden açılır; hedefi kontrol et.",
+          "Unlocked by The Vile Reef chain; check objective.",
+          "Über The Vile Reef freischalten; Ziel prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Shady Saltseers",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 34,
+        "npc": "Krazek",
+        "where": "Booty Bay · 27.0, 77.2",
+        "goal": [
+          "10 Voodoo-Infused Artifact topla.",
+          "Collect 10 Voodoo-Infused Artifacts.",
+          "10 Voodoo-Infused Artifacts sammeln."
+        ],
+        "rewards": [
+          "Rusted Troll War Belt",
+          "Saltseer's Helm"
+        ]
+      },
+      {
+        "name": "The Saltseer Captain",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 34,
+        "npc": "Krazek",
+        "where": "Booty Bay · 27.0, 77.2",
+        "goal": [
+          "3 Saltseer Coroner ve Captain Dreadrise'ı yen.",
+          "Defeat three Saltseer Coroners and Captain Dreadrise.",
+          "Drei Saltseer Coroners und Captain Dreadrise besiegen."
+        ],
+        "rewards": [
+          "Mutinous Cuffs",
+          "South Seas Shroud"
+        ]
+      }
+    ],
+    "extra": [],
+    "strategySources": [
+      [
+        "Mobalytics · boss loot / mechanics",
+        "https://mobalytics.gg/wow-forever/dungeons/the-drowned-city-guide"
+      ],
+      [
+        "Mobalytics · quest walkthroughs",
+        "https://mobalytics.gg/wow-forever/dungeons/the-drowned-city-dungeon-quests"
+      ]
+    ],
+    "prep": []
+  },
+  {
+    "id": "kroldok-stronghold",
+    "name": "Krol'dok Stronghold",
+    "min": 40,
+    "max": 45,
+    "entry": null,
+    "zone": "Riverglades",
+    "coords": "37, 37",
+    "flight": "",
+    "clear": null,
+    "totalQuests": null,
+    "classic": false,
+    "source": "https://mobalytics.gg/wow-forever/dungeons/krol-dok-stronghold-complete-dungeon-guide-uncas",
+    "sourceKind": "guide",
+    "note": [
+      "Altı bosslu uzun bir rota. Ashka sonrasında Tunk'u bul; sonraki girişleri kolaylaştıran Compound Key zincirini kaçırma.",
+      "Six bosses and a long route. Find Tunk after Ashka for the shortcut key chain.",
+      "Sechs Bosse auf langer Route. Tunk nach Ashka für die Schlüsselquest finden."
+    ],
+    "bosses": [
+      {
+        "name": "Slavecrusher Grox",
+        "wing": "",
+        "abilities": "Melee",
+        "tip": [
+          "Çevreyi temizle, tek hedefe odaklan; tank savunmasını gerektiğinde kullan.",
+          "Clear the area and focus the boss; use defensives as needed.",
+          "Umgebung räumen und Boss fokussieren; CDs nach Bedarf."
+        ]
+      },
+      {
+        "name": "Twilight Commander Zarmok",
+        "wing": "",
+        "abilities": "Farthest-target charge",
+        "tip": [
+          "Grup yakın dursun; tank charge sonrası hedefi tekrar alsın.",
+          "Stack to limit charge travel and recover threat.",
+          "Zusammenstehen; nach Charge Bedrohung wiederherstellen."
+        ]
+      },
+      {
+        "name": "War Handler Ashka",
+        "wing": "",
+        "abilities": "Two wolves",
+        "tip": [
+          "Kurtları CC veya odak hasarıyla ayır; tank üç hedefi toplasın.",
+          "Control or focus wolves; tank all three.",
+          "Wölfe kontrollieren oder fokussieren; alle drei tanken."
+        ]
+      },
+      {
+        "name": "Nar'gurk",
+        "wing": "",
+        "abilities": "Caster adds",
+        "tip": [
+          "Caster eklerini kes ve CC ile ayır; healer üzerindeki baskıyı azalt.",
+          "Interrupt and control caster adds to reduce healer pressure.",
+          "Zauberer-Adds unterbrechen und kontrollieren."
+        ]
+      },
+      {
+        "name": "Bossman Toof",
+        "wing": "",
+        "abilities": "Two adds",
+        "tip": [
+          "Ekleri tankta tut veya CC uygula; tek hedefi hızlı indir.",
+          "Tank or control both adds; focus targets.",
+          "Beide Adds tanken oder kontrollieren; Ziele fokussieren."
+        ]
+      },
+      {
+        "name": "Overlord Mugg",
+        "wing": "",
+        "abilities": "Slow adds · triple leap",
+        "tip": [
+          "Yavaşlatan iki eki önce kontrol et. Üç oyuncuya sıçrama sırasında hasarın üst üste binmemesi için dağıl.",
+          "Control slowing adds; spread for the three leaps.",
+          "Verlangsamende Adds kontrollieren; für drei Sprünge verteilen."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Chain of Binding",
+        "boss": "Slavecrusher Grox",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Resistance Breaker Spaulder",
+        "boss": "Slavecrusher Grox",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Toofbreaker",
+        "boss": "Slavecrusher Grox",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Blueprint: Expert Campfire",
+        "boss": "Slavecrusher Grox",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Shadecaster's Leggings",
+        "boss": "Twilight Commander Zarmok",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Shadowlight Athame",
+        "boss": "Twilight Commander Zarmok",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Zarmok's Plated Signet",
+        "boss": "Twilight Commander Zarmok",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Bloodied Gutslicer",
+        "boss": "War Handler Ashka",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "War Handler's Gaze",
+        "boss": "War Handler Ashka",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Worgbinder's Treads",
+        "boss": "War Handler Ashka",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Chain of the Corruptor",
+        "boss": "Nar'gurk",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Krol'dok Warplate Chest",
+        "boss": "Nar'gurk",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Krol'dok Warplate Helmet",
+        "boss": "Nar'gurk",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Band of Bossman",
+        "boss": "Bossman Toof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Big-Belly Belt",
+        "boss": "Bossman Toof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Toofbreaker",
+        "boss": "Bossman Toof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Emblem of Slamming",
+        "boss": "Overlord Mugg",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Mugg's Jabber",
+        "boss": "Overlord Mugg",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Mugg's Crosser",
+        "boss": "Overlord Mugg",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Strongly Scented Hood",
+        "boss": "Overlord Mugg",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Krol'dok Ogre Key",
+        "boss": "Overlord Mugg",
+        "sample": "",
+        "type": "guide"
+      }
+    ],
+    "quests": [
+      {
+        "name": "Vengeance of the Highborne",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 37,
+        "npc": "Ranath Nightshade",
+        "where": "Dalaran · 17.8, 66.0",
+        "goal": [
+          "Zalfan Moonshadow'u yen.",
+          "Defeat Zalfan Moonshadow.",
+          "Zalfan Moonshadow besiegen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Twilight Mementos",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 38,
+        "npc": "Sergeant Riftan",
+        "where": "Riverglades · 30.5, 48.9",
+        "goal": [
+          "Saving Sunnyglade sonrası 8 Cultist Bangle topla.",
+          "After Saving Sunnyglade, collect eight Cultist Bangles.",
+          "Nach Saving Sunnyglade acht Cultist Bangles sammeln."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Lingering Essence",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 38,
+        "npc": "Sergeant Riftan",
+        "where": "Riverglades · 30.5, 48.9",
+        "goal": [
+          "Satchel of Cursed Mementos'u Ashe Amberhall'a götür.",
+          "Deliver satchel to Ashe Amberhall.",
+          "Tasche zu Ashe Amberhall bringen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Curios of Curiosity",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 42,
+        "npc": "Ashe Amberhall",
+        "where": "Farholde Keep · 66.6, 81.0",
+        "goal": [
+          "Mementos'u Melanie Sable'a götür.",
+          "Deliver mementos to Melanie Sable.",
+          "Mementos zu Melanie Sable bringen."
+        ],
+        "rewards": [
+          "Curio-Adorned Necklace"
+        ]
+      },
+      {
+        "name": "Tome of Twilight",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 39,
+        "npc": "Ashe Amberhall",
+        "where": "Farholde Keep · 66.6, 81.0",
+        "goal": [
+          "Nar'gurk'tan Tome'u al; Saving Sunnyglade zinciri gerekir.",
+          "Loot Tome from Nar'gurk after Saving Sunnyglade chain.",
+          "Tome von Nar'gurk nach Saving Sunnyglade holen."
+        ],
+        "rewards": [
+          "Twilight Initiate's Belt",
+          "Torn Cultist Cloak"
+        ]
+      },
+      {
+        "name": "Eye of Mugg",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 40,
+        "npc": "Demar Brant",
+        "where": "Farholde Keep · 66.6, 81.0",
+        "goal": [
+          "Scraps of Knowledge zinciri sonrası Mugg'un gözünü al.",
+          "After Scraps of Knowledge chain, collect Mugg's eye.",
+          "Nach Scraps of Knowledge Muggs Auge holen."
+        ],
+        "rewards": [
+          "Rock on Stick",
+          "Bigger Rock on Bigger Stick",
+          "Stick No Rock"
+        ]
+      },
+      {
+        "name": "A Token of Vengeance",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 38,
+        "npc": "Da'Grosh",
+        "where": "Riverglades · 33.4, 38.0",
+        "goal": [
+          "Encroaching Twilight zinciri; görev hedefini kontrol et.",
+          "Encroaching Twilight chain; check objective.",
+          "Encroaching Twilight; Ziel prüfen."
+        ],
+        "rewards": [
+          "Semblance of Twilight"
+        ]
+      },
+      {
+        "name": "Tome of Twilight",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 39,
+        "npc": "Tran'Gul",
+        "where": "Rog'mar · 59.5, 44.0",
+        "goal": [
+          "Nar'gurk'tan Tome'u al; Encroaching Twilight gerekir.",
+          "Loot Tome from Nar'gurk after Encroaching Twilight.",
+          "Tome von Nar'gurk nach Encroaching Twilight holen."
+        ],
+        "rewards": [
+          "Indoctrinated Choker",
+          "Convert's Bindings"
+        ]
+      },
+      {
+        "name": "Eye of Mugg",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 40,
+        "npc": "Krom'Rosh",
+        "where": "Rog'mar · 59.4, 49.6",
+        "goal": [
+          "Mugg'u yen ve gözünü al.",
+          "Defeat Mugg and loot the eye.",
+          "Mugg besiegen und Auge holen."
+        ],
+        "rewards": [
+          "Rock on Stick",
+          "Bigger Rock on Bigger Stick",
+          "Stick No Rock"
+        ]
+      },
+      {
+        "name": "Krol'dok Moulding",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 38,
+        "npc": "Tunk",
+        "where": "After Ashka · blacksmith",
+        "goal": [
+          "Moulding'i yağmala; faction teslim noktasını kontrol et.",
+          "Loot the moulding; verify faction turn-in.",
+          "Moulding plündern; Fraktionsabgabe prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Key Ingredients",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 38,
+        "npc": "Alphonse Dumas / Kreza Darkthorn",
+        "where": "Farholde 64.4, 82.0 / Rog'mar 59.8, 46.0",
+        "goal": [
+          "4 Thick Leather ve 12 Iron Bar getir.",
+          "Bring four Thick Leather and twelve Iron Bars.",
+          "Vier Thick Leather und zwölf Iron Bars bringen."
+        ],
+        "rewards": [
+          "Krol'dok Compound Key"
+        ]
+      }
+    ],
+    "extra": [],
+    "strategySources": [
+      [
+        "Mobalytics · loot / quests",
+        "https://mobalytics.gg/wow-forever/dungeons/kroldok-stronghold-guide"
+      ],
+      [
+        "Mobalytics · quest walkthroughs",
+        "https://mobalytics.gg/wow-forever/dungeons/kroldok-stronghold-dungeon-quests"
+      ]
+    ],
+    "prep": [
+      [
+        "Tunk'u bul ve Moulding'i al.",
+        "Find Tunk and loot Moulding.",
+        "Tunk finden und Moulding holen."
+      ],
+      [
+        "Anahtar görevi için 4 Thick Leather + 12 Iron Bar hazırla.",
+        "Prepare 4 Thick Leather + 12 Iron Bars for the key.",
+        "4 Thick Leather + 12 Iron Bars für den Schlüssel vorbereiten."
+      ]
+    ]
+  },
+  {
+    "id": "alcaz-prison",
+    "name": "Alcaz Prison",
+    "min": 48,
+    "max": 53,
+    "entry": null,
+    "zone": "Dustwallow Marsh",
+    "coords": "75, 14",
+    "flight": "",
+    "clear": null,
+    "totalQuests": null,
+    "classic": false,
+    "source": "https://mobalytics.gg/wow-forever/dungeons/alcaz-prison-complete-dungeon-guide-uncas",
+    "sourceKind": "guide",
+    "note": [
+      "Alcaz Island girişinden ilerle. ÖNEMLİ: Mason Connery zinciri hedefleniyorsa The Questioner'ı final sonrasına bırak.",
+      "Enter on Alcaz Island. IMPORTANT: leave The Questioner alive until after the finale if doing Mason Connery's chain.",
+      "Eingang auf Alcaz Island. WICHTIG: The Questioner für Mason Connerys Quest bis nach dem Finale am Leben lassen."
+    ],
+    "bosses": [
+      {
+        "name": "Tidemistress Ca'zass",
+        "wing": "",
+        "abilities": "Frostbolt Volley · Polymorph · adds",
+        "tip": [
+          "İki eki kontrol et veya indir; Frostbolt Volley ve Polymorph'u kes.",
+          "Control or kill two adds; interrupt volleys and Polymorph.",
+          "Zwei Adds kontrollieren oder töten; Volley und Polymorph unterbrechen."
+        ]
+      },
+      {
+        "name": "Overseer Wrex",
+        "wing": "",
+        "abilities": "Patrol · room aggro",
+        "tip": [
+          "Boss başka odaya geçtiğinde üç yan odanın düşmanlarını ayrı ayrı temizle. Sonra boss'u çek.",
+          "Clear the three rooms separately while the patrol is away, then pull Wrex.",
+          "Drei Räume einzeln während Patrouille räumen, dann Wrex ziehen."
+        ]
+      },
+      {
+        "name": "The Questioner",
+        "wing": "",
+        "abilities": "Drain Life · two casters",
+        "tip": [
+          "Mason Connery görevi alınmadan öldürme. Drain Life'ı kes, caster eklerini kontrol et; Ornate Shackle Key'i al.",
+          "Do not kill before Mason Connery's quest. Interrupt Drain Life, control casters and loot Ornate Shackle Key.",
+          "Vor Mason Connerys Quest nicht töten. Drain Life unterbrechen, Zauberer kontrollieren, Schlüssel holen."
+        ]
+      },
+      {
+        "name": "Katerina the Cleaner",
+        "wing": "",
+        "abilities": "Teleport · Backstab",
+        "tip": [
+          "Ekleri kontrol et. Ranged hedefe teleport sonrası healer hasarı karşılasın.",
+          "Control adds; heal the ranged target after teleport.",
+          "Adds kontrollieren; Fernkämpfer nach Teleport heilen."
+        ]
+      },
+      {
+        "name": "Blazeroar",
+        "wing": "",
+        "abilities": "Fireball · Flamestrike · dragon phase",
+        "tip": [
+          "Ateş alanlarını terk et; ejderha fazında tank nefesi dışa çevirsin, grup arkada dursun ve Fear için alanı temizlesin.",
+          "Leave fire; in dragon phase face breath away, stay behind and clear space for Fear.",
+          "Feuer meiden; in Drachenphase Atem wegdrehen, hinten stehen und Platz für Fear schaffen."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Grips of Control",
+        "boss": "Overseer Wrex",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Wrex's Pinky Ring",
+        "boss": "Overseer Wrex",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Alcaz Willcrusher",
+        "boss": "Overseer Wrex",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Girdle of Extracted Answers",
+        "boss": "The Questioner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Fingerbreaker Stamp",
+        "boss": "The Questioner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Defias Enforcer's Shoulderpads",
+        "boss": "The Questioner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Tidesong Wand",
+        "boss": "Tidemistress Ca'zass",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Seascale Bracers",
+        "boss": "Tidemistress Ca'zass",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Cloak of the Tidemistress",
+        "boss": "Tidemistress Ca'zass",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Cutthroat Chestguard",
+        "boss": "Katerina the Cleaner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Sentimental Locket",
+        "boss": "Katerina the Cleaner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Katerina's Shanker",
+        "boss": "Katerina the Cleaner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Beastbond Robe",
+        "boss": "Blazeroar",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Defias Enforcer's Legguards",
+        "boss": "Blazeroar",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Zarla's Snack Pouch",
+        "boss": "Blazeroar",
+        "sample": "",
+        "type": "guide"
+      }
+    ],
+    "quests": [
+      {
+        "name": "The Dragon's Journal",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 46,
+        "npc": "Archmage Lan'dalock",
+        "where": "Dalaran · 15.4, 73.8",
+        "goal": [
+          "Final boss'tan Zarla's Journal'ı al.",
+          "Loot Zarla's Journal from the finale.",
+          "Zarla's Journal vom Endboss holen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "A Bit of Wet Work",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Sully McCleary",
+        "where": "Theramore Graveyard · 63.4, 42.4",
+        "goal": [
+          "Our Man in Theramore zinciri; 15 Soldier, 8 Enchantress ve Ca'zass'ın başı.",
+          "Our Man in Theramore chain; 15 Soldiers, eight Enchantresses and Ca'zass's head.",
+          "Our Man in Theramore; 15 Soldiers, 8 Enchantresses und Ca'zass' Kopf."
+        ],
+        "rewards": [
+          "Theramore Defender's Gauntlets",
+          "Marshdweller's Pants",
+          "Naga Scale Spaulders"
+        ]
+      },
+      {
+        "name": "The Secret Prison",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Sully McCleary",
+        "where": "Theramore Graveyard · 63.4, 42.4",
+        "goal": [
+          "Our Man in Theramore zinciri; Questioner'ı öldürmeden mahkûmu bul.",
+          "Our Man in Theramore chain; find prisoner before killing Questioner.",
+          "Our Man in Theramore; Gefangenen vor Questioner finden."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "A Little Payback",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Eitrigg (chain start)",
+        "where": "Orgrimmar · 35.4, 37.9",
+        "goal": [
+          "The Missing Kor'Kron ön zincirini tamamla.",
+          "Complete The Missing Kor'Kron chain.",
+          "The Missing Kor'Kron abschließen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Blood Red Bandanas",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Eitrigg (chain start)",
+        "where": "Orgrimmar · 35.4, 37.9",
+        "goal": [
+          "The Missing Kor'Kron ön zinciri; görev hedefini kontrol et.",
+          "The Missing Kor'Kron prerequisite; check objective.",
+          "The Missing Kor'Kron; Ziel prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "No Orc Left Behind",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Eitrigg (chain start)",
+        "where": "Orgrimmar · 35.4, 37.9",
+        "goal": [
+          "The Missing Kor'Kron ön zinciri; görev hedefini kontrol et.",
+          "The Missing Kor'Kron prerequisite; check objective.",
+          "The Missing Kor'Kron; Ziel prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "The Man in the Iron Chains",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Mason Connery",
+        "where": "Near final boss",
+        "goal": [
+          "Finalden sonra görevi al; Questioner'dan Ornate Shackle Key getir.",
+          "Accept after final boss; obtain Ornate Shackle Key from Questioner.",
+          "Nach Endboss annehmen; Ornate Shackle Key vom Questioner holen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "More Valuable Than Gold",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Mason Connery",
+        "where": "Alcaz Prison",
+        "goal": [
+          "Anahtar görevi sonrası gizli döşemede Document Box bul.",
+          "After key quest, recover Document Box under hidden floorboard.",
+          "Nach Schlüsselquest Document Box unter Bodenbrett finden."
+        ],
+        "rewards": [
+          "Document Box"
+        ]
+      },
+      {
+        "name": "Somber News",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Sully McCleary",
+        "where": "Theramore Graveyard",
+        "goal": [
+          "Mahkûm araştırmasından sonra haberleri ilet.",
+          "Report after prisoner investigation.",
+          "Nach Untersuchung Bericht erstatten."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Shaw Needs To Know",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 48,
+        "npc": "Mathias Shaw",
+        "where": "Stormwind · 75.8, 59.8",
+        "goal": [
+          "Araştırma sonucunu Stormwind'e ilet.",
+          "Report findings in Stormwind.",
+          "Ergebnisse in Stormwind melden."
+        ],
+        "rewards": []
+      }
+    ],
+    "extra": [],
+    "strategySources": [
+      [
+        "Mobalytics · quests and loot",
+        "https://mobalytics.gg/wow-forever/dungeons/alcaz-prison-dungeon-guide"
+      ],
+      [
+        "ForeverDB · client cross-check",
+        "https://foreverdb.net/guide/alcaz-prison"
+      ]
+    ],
+    "prep": [
+      [
+        "The Questioner'ı en sona bırakmayı grupla konuş.",
+        "Agree to leave The Questioner until last.",
+        "Questioner bis zuletzt am Leben lassen."
+      ]
+    ]
+  },
+  {
+    "id": "blackmaw-hold",
+    "name": "Blackmaw Hold",
+    "min": 55,
+    "max": 60,
+    "entry": null,
+    "zone": "Azshara",
+    "coords": "38.5, 33.3",
+    "flight": "",
+    "clear": null,
+    "totalQuests": null,
+    "classic": false,
+    "source": "https://mobalytics.gg/wow-forever/dungeons/blackmaw-hold-complete-dungeon-guide-uncas",
+    "sourceKind": "guide",
+    "note": [
+      "Timbermaw Neutral gerektiren görevleri önceden aç. Yollar ayrılıyor; ritualist ve NPC savunma karşılaşmalarında acele etme.",
+      "Unlock quests requiring Timbermaw Neutral first. Branching paths include ritualists and an NPC defense encounter.",
+      "Quests mit Timbermaw Neutral zuerst freischalten. Verzweigte Wege mit Ritualisten und NPC-Verteidigung."
+    ],
+    "bosses": [
+      {
+        "name": "Impaan the Imprisoner",
+        "wing": "",
+        "abilities": "Casts · imp summons",
+        "tip": [
+          "Cast'leri kes; imp'leri öldürmeden boss'u bitiremezsin.",
+          "Interrupt casts; kill imps before finishing the boss.",
+          "Zauber unterbrechen; Imps vor Bossende töten."
+        ]
+      },
+      {
+        "name": "Bonesnout the Unbroken",
+        "wing": "",
+        "abilities": "Legashi Ritualists · AoE stun",
+        "tip": [
+          "Her canlı ritualist hasarı %25 azaltır; önce hepsini temizle. Stun cast'inden uzaklaş.",
+          "Kill ritualists first; each reduces damage taken by 25%. Move out of stun.",
+          "Ritualisten zuerst töten; jeder reduziert Schaden um 25 %. Stun meiden."
+        ]
+      },
+      {
+        "name": "Withermaw",
+        "wing": "",
+        "abilities": "Maggots · Fear",
+        "tip": [
+          "Mağarayı temizle; maggot'ları tankta topla. Fear korumasını hazırla.",
+          "Clear cave, gather maggots and prepare fear protection.",
+          "Höhle räumen, Maden sammeln, Fear-Schutz vorbereiten."
+        ]
+      },
+      {
+        "name": "Unbound Spirit",
+        "wing": "",
+        "abilities": "Three pillars · NPC defense",
+        "tip": [
+          "NPC ile konuş. Açılan sütunları sırayla kır ve NPC'ye saldıran ekleri temizle.",
+          "Talk to NPC, destroy vulnerable pillars and protect the NPC from adds.",
+          "NPC ansprechen, angreifbare Säulen zerstören und NPC schützen."
+        ]
+      },
+      {
+        "name": "Elder Shaman Bloodmane",
+        "wing": "",
+        "abilities": "Spectral wolves",
+        "tip": [
+          "İki kurt tankta kalsın; grup hasarına göre cleave veya odak DPS kullan.",
+          "Hold both wolves; choose cleave or focused damage.",
+          "Beide Wölfe tanken; Cleave oder Fokus wählen."
+        ]
+      },
+      {
+        "name": "Blackmaw Behemoth",
+        "wing": "",
+        "abilities": "Clawbert · enrage · whirlwind",
+        "tip": [
+          "İyileştiren Clawbert'ı önce indir; ardından Enrage ve Whirlwind için savunma kullan.",
+          "Kill healer Clawbert first; prepare for enrage and whirlwind.",
+          "Heiler Clawbert zuerst töten; Enrage und Wirbelwind einplanen."
+        ]
+      },
+      {
+        "name": "Varrox Bleakhoof",
+        "wing": "",
+        "abilities": "Fear · Shadowbolt Volley · Crimson Wrest",
+        "tip": [
+          "Fear/Volley kes; kontrol edilen oyuncudan ve kırmızı kürelerden uzaklaş. Yeni Wrest eski küreleri de patlatır.",
+          "Interrupt Fear/Volley; avoid controlled player and red orbs. New Wrest detonates old orbs too.",
+          "Fear/Volley unterbrechen; kontrollierten Spieler und rote Kugeln meiden. Neuer Wrest detoniert alte Kugeln."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Cloak of the Fleshborer",
+        "boss": "Withermaw",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Bloodfur Bulwark",
+        "boss": "Withermaw",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Withering Grips",
+        "boss": "Withermaw",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Flameslash Crescent",
+        "boss": "Impaan the Imprisoner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Robes of Dark Summons",
+        "boss": "Impaan the Imprisoner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Impish Chain Hood",
+        "boss": "Impaan the Imprisoner",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Bloody Claws of Attack",
+        "boss": "Elder Shaman Bloodmane",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Shamanic Wristguards",
+        "boss": "Elder Shaman Bloodmane",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Veilpiercer Girdle",
+        "boss": "Elder Shaman Bloodmane",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Tuskblade Halberd",
+        "boss": "Bonesnout the Unbroken",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Lucky Shovelnose Tuft",
+        "boss": "Bonesnout the Unbroken",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Spike Crested Bracers",
+        "boss": "Bonesnout the Unbroken",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Behemoth Bones",
+        "boss": "Blackmaw Behemoth",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Trousers of the Ebon Giant",
+        "boss": "Blackmaw Behemoth",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Blackmaw Chain Belt",
+        "boss": "Blackmaw Behemoth",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Flamebreak Talisman",
+        "boss": "Unbound Spirit",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Cowl of Dark Ambition",
+        "boss": "Unbound Spirit",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Burnished Pridescales",
+        "boss": "Unbound Spirit",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Scalding Flamehoof",
+        "boss": "Varrox Bleakhoof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Bleak Eye Shoulderplates",
+        "boss": "Varrox Bleakhoof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Horns of Varrox",
+        "boss": "Varrox Bleakhoof",
+        "sample": "",
+        "type": "guide"
+      }
+    ],
+    "quests": [
+      {
+        "name": "Get to the Roots of It",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 45,
+        "npc": "Mathrengyl Bearwalker",
+        "where": "Darnassus · 35.4, 8.4",
+        "goal": [
+          "Beneath Nordrassil sonrası 10 Root Cap topla.",
+          "After Beneath Nordrassil, collect ten Root Caps.",
+          "Nach Beneath Nordrassil zehn Root Caps sammeln."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Get to the Roots of It",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 45,
+        "npc": "Nara Wildmane",
+        "where": "Thunder Bluff · 75.6, 31",
+        "goal": [
+          "Beneath Nordrassil sonrası 10 Root Cap topla.",
+          "After Beneath Nordrassil, collect ten Root Caps.",
+          "Nach Beneath Nordrassil zehn Root Caps sammeln."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Blackmaw Magic",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 52,
+        "npc": "Archmage Timear",
+        "where": "Dalaran · 15.4, 74",
+        "goal": [
+          "Bloodmane'den Ritual Totem al.",
+          "Loot Ritual Totem from Bloodmane.",
+          "Ritual Totem von Bloodmane holen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Blackmaw Magic",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 52,
+        "npc": "Muln Earthfury",
+        "where": "Mulgore · 33.4, 22.5",
+        "goal": [
+          "Bloodmane'den Ritual Totem al.",
+          "Loot Ritual Totem from Bloodmane.",
+          "Ritual Totem von Bloodmane holen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Claws that Rend, Tusks that Gore",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 45,
+        "npc": "Ogtinc",
+        "where": "Azshara · 42.4, 42.7",
+        "goal": [
+          "Withermaw ve Bonesnout görev eşyalarını al.",
+          "Collect Withermaw and Bonesnout quest drops.",
+          "Questdrops von Withermaw und Bonesnout sammeln."
+        ],
+        "rewards": [
+          "Great Bear Claw",
+          "Staff of Wild Beasts",
+          "Wild Malleus"
+        ]
+      },
+      {
+        "name": "Blackmaw Pouches",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 55,
+        "npc": "Ekkal",
+        "where": "Azshara · 42, 38.9",
+        "goal": [
+          "5 Blackmaw Pouch getir; tekrar edilebilir reputation görevi.",
+          "Bring five pouches; repeatable reputation quest.",
+          "Fünf Beutel bringen; wiederholbare Rufquest."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "A Lost Memento",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 47,
+        "npc": "Feathered Charm Necklace",
+        "where": "Satyrs / imps",
+        "goal": [
+          "Neutral Timbermaw ile Unele'ye teslim et.",
+          "Turn in to Unele at Timbermaw Neutral.",
+          "Bei Neutral zu Unele bringen."
+        ],
+        "rewards": [
+          "Nama's Cherished Necklace"
+        ]
+      },
+      {
+        "name": "The Twin Bears",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 47,
+        "npc": "Lorekeeper Nok",
+        "where": "Azshara · 41.4, 20",
+        "goal": [
+          "Neutral Timbermaw; iki totemi bul.",
+          "Timbermaw Neutral; find both totems.",
+          "Timbermaw Neutral; beide Totems finden."
+        ],
+        "rewards": [
+          "Guidance of Ursoc",
+          "Wisdom of Ursol"
+        ]
+      },
+      {
+        "name": "Blackmaw Reclamation",
+        "faction": "Both",
+        "level": null,
+        "minLevel": 47,
+        "npc": "Gatekeeper Rageroar",
+        "where": "Azshara · 42.4, 20.2",
+        "goal": [
+          "Report to Rageroar zinciri ve Neutral; Varrox'un başını al.",
+          "Report to Rageroar chain and Neutral; loot Varrox's head.",
+          "Report to Rageroar und Neutral; Varrox' Kopf holen."
+        ],
+        "rewards": [
+          "Ouroboros Ring",
+          "Eagle's Head Signet",
+          "Malefactor's End",
+          "Engraved Band"
+        ]
+      }
+    ],
+    "extra": [],
+    "strategySources": [
+      [
+        "Mobalytics · loot / quests",
+        "https://mobalytics.gg/wow-forever/dungeons/blackmaw-hold-guide"
+      ],
+      [
+        "Mobalytics · quest walkthroughs",
+        "https://mobalytics.gg/wow-forever/dungeons/blackmaw-hold-dungeon-quests"
+      ]
+    ],
+    "prep": [
+      [
+        "Timbermaw Neutral ve görev zincirlerini kontrol et.",
+        "Check Timbermaw Neutral and quest chains.",
+        "Timbermaw Neutral und Questketten prüfen."
+      ]
+    ]
+  },
+  {
+    "id": "shapers-terrace",
+    "name": "Shaper's Terrace",
+    "min": 58,
+    "max": 60,
+    "entry": null,
+    "zone": "Un'Goro Crater",
+    "coords": "56, 12",
+    "flight": "",
+    "clear": null,
+    "totalQuests": null,
+    "classic": false,
+    "source": "https://mobalytics.gg/wow-forever/dungeons/the-shaper-s-terrace-complete-dungeon-guide-uncas",
+    "sourceKind": "guide",
+    "note": [
+      "Dört elemental raptor için renk başına 15 Power Crystal (toplam 60) hazırla; ardından Nanaya konsolu açılır.",
+      "Prepare 15 Power Crystals per color (60 total) for the four raptors, then unlock Nanaya.",
+      "15 Power Crystals je Farbe (60 insgesamt) für vier Raptoren sammeln; dann Nanaya freischalten."
+    ],
+    "bosses": [
+      {
+        "name": "Titanosaur",
+        "wing": "",
+        "abilities": "AoE Fear",
+        "tip": [
+          "Batı devriye hattını temizle; Fear koruması hazırla.",
+          "Clear west patrol path; prepare fear protection.",
+          "Westlichen Patrouillenweg räumen; Fear-Schutz."
+        ]
+      },
+      {
+        "name": "Venomridge",
+        "wing": "",
+        "abilities": "Poison Bolt Volley",
+        "tip": [
+          "Sarı kristal alanında zehir temizleme ve grup iyileştirmesi kullan.",
+          "At yellow crystals, cleanse poison and heal party.",
+          "Bei gelben Kristallen Gift reinigen und Gruppe heilen."
+        ]
+      },
+      {
+        "name": "Thunderhoof",
+        "wing": "",
+        "abilities": "Chain Lightning",
+        "tip": [
+          "Zincir yıldırımı kes; oyuncular aralıklı dursun.",
+          "Interrupt chain lightning and spread.",
+          "Kettenblitz unterbrechen und verteilen."
+        ]
+      },
+      {
+        "name": "Direhorn Matriarch",
+        "wing": "",
+        "abilities": "Charge · knockback · armor reduction",
+        "tip": [
+          "Tank duvar/temiz alan kullanıp armor azalmasına karşı savunma saklasın.",
+          "Tank against knockback and save defensives for armor loss.",
+          "Tank gegen Rückstoß positionieren; CDs für Rüstungsverlust."
+        ]
+      },
+      {
+        "name": "Izha'Rel and Tor'Rel",
+        "wing": "",
+        "abilities": "Dual encounter",
+        "tip": [
+          "Tank iki hedefi kontrol etsin, grup tek hedefe odaklansın.",
+          "Tank both; focus one target.",
+          "Beide tanken; ein Ziel fokussieren."
+        ]
+      },
+      {
+        "name": "Cinder",
+        "wing": "",
+        "abilities": "15 Red Power Crystal · fire frontal",
+        "tip": [
+          "Güney sol konsolu aç; ateş konisini dışa çevir.",
+          "Activate southwest console; face fire cone away.",
+          "Südwestkonsole aktivieren; Feuerkegel wegdrehen."
+        ]
+      },
+      {
+        "name": "Bolt",
+        "wing": "",
+        "abilities": "15 Yellow Power Crystal · Chain Lightning",
+        "tip": [
+          "Güney sağ konsolu aç; dağıl ve yıldırımı kes.",
+          "Activate southeast console; spread and interrupt.",
+          "Südostkonsole aktivieren; verteilen und unterbrechen."
+        ]
+      },
+      {
+        "name": "Snowtalon",
+        "wing": "",
+        "abilities": "15 Blue Power Crystal · frost AoE",
+        "tip": [
+          "Kuzeydoğu şelalesi yakınında çağır; tank etrafından uzak dur, grup iyileştirmesi hazırla.",
+          "Summon near northeast waterfall; spread from tank and prepare group heals.",
+          "Am nordöstlichen Wasserfall beschwören; Abstand zum Tank und Gruppenheilung."
+        ]
+      },
+      {
+        "name": "Vitrix",
+        "wing": "",
+        "abilities": "15 Green Power Crystal · close-range AoE",
+        "tip": [
+          "Konsolu aç; 10 yard içindeki hasar nedeniyle ranged odaklı dövüş.",
+          "Activate console; favor ranged DPS outside the ten-yard AoE.",
+          "Konsole aktivieren; Fernkampf außerhalb der 10-Yard-AoE."
+        ]
+      },
+      {
+        "name": "Nanaya",
+        "wing": "",
+        "abilities": "Four raptor powers",
+        "tip": [
+          "Dört raptor çağırıldıktan sonra merkez konsolu aç. Sütunlardan yeni güçler kazanmadan önce burst kullan.",
+          "Activate center after all four raptors; burst before more pillar powers accumulate.",
+          "Mitte nach vier Raptoren aktivieren; Burst vor weiteren Säulenkräften."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Titanosaur Scale Pendant",
+        "boss": "Titanosaur",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Deeproar Cord",
+        "boss": "Titanosaur",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Gargantuan Wristguards",
+        "boss": "Titanosaur",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Venomvessel Ring",
+        "boss": "Venomridge",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Octoclaw Chain Boots",
+        "boss": "Venomridge",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Spiderchitin Wrap",
+        "boss": "Venomridge",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Hammer of Thundering Hooves",
+        "boss": "Thunderhoof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Deep Jungle Rifle",
+        "boss": "Thunderhoof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Dinofrill Casque",
+        "boss": "Thunderhoof",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Regal Direhorn Drape",
+        "boss": "Direhorn Matriarch",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Scaleguard Scimitar",
+        "boss": "Direhorn Matriarch",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Tooth of the Matriarch",
+        "boss": "Direhorn Matriarch",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Raptorscale Bulwark",
+        "boss": "Izha'Rel and Tor'Rel",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Frostfang Mail Vest",
+        "boss": "Izha'Rel and Tor'Rel",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Talon of Tor'Rel",
+        "boss": "Izha'Rel and Tor'Rel",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Cinderedge Crescent",
+        "boss": "Cinder",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Heartflame Gauntlets",
+        "boss": "Cinder",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Sparklance Wand",
+        "boss": "Bolt",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Bolt's Charged Eyeball",
+        "boss": "Bolt",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Albinofur Grips",
+        "boss": "Snowtalon",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Crownroar Chestplate",
+        "boss": "Snowtalon",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Albinofur Grips",
+        "boss": "Vitrix",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Crownroar Chestplate",
+        "boss": "Vitrix",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Sparklance Wand",
+        "boss": "Vitrix",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Bolt's Charged Eyeball",
+        "boss": "Vitrix",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Cinderedge Crescent",
+        "boss": "Vitrix",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Heartflame Gauntlets",
+        "boss": "Vitrix",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Nanaya's Control Spire",
+        "boss": "Nanaya",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Leggings of Curation",
+        "boss": "Nanaya",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Legplates of Reinforced Crystal",
+        "boss": "Nanaya",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Blueprint: Arcane Forge",
+        "boss": "Nanaya",
+        "sample": "",
+        "type": "guide"
+      }
+    ],
+    "quests": [
+      {
+        "name": "Panic at the Digsite",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 55,
+        "npc": "Curator Thorius",
+        "where": "Ironforge · 71.5, 15.7",
+        "goal": [
+          "Kazı alanı görevini al; hedefi günlüğünde kontrol et.",
+          "Pick up the digsite quest; check objective.",
+          "Ausgrabungsquest annehmen; Ziel prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Mapping the Way Forward",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 55,
+        "npc": "Curator Thorius",
+        "where": "Ironforge · 71.5, 15.7",
+        "goal": [
+          "Aynı NPC'den harita görevini kontrol et.",
+          "Check the mapping quest at the same NPC.",
+          "Kartierungsquest beim selben NPC prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Digestible Research",
+        "faction": "Alliance",
+        "level": null,
+        "minLevel": 55,
+        "npc": "Partially Digested Journal",
+        "where": "Ruined camp near pond",
+        "goal": [
+          "Girişteki gölet yakınında günlüğü bul.",
+          "Find the journal near the entrance pond.",
+          "Tagebuch am Teich nahe Eingang finden."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Crystalline Elements",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 55,
+        "npc": "Mayena Earthseeker",
+        "where": "Mulgore · 34.8, 22.2",
+        "goal": [
+          "Kristal görevini al; hedefi günlükten kontrol et.",
+          "Accept crystal quest; check objective.",
+          "Kristallquest annehmen; Ziel prüfen."
+        ],
+        "rewards": []
+      },
+      {
+        "name": "Essence of Seeping Slimes",
+        "faction": "Horde",
+        "level": null,
+        "minLevel": 55,
+        "npc": "Chemist Fuely",
+        "where": "Undercity · 47.5, 73.3",
+        "goal": [
+          "Slime görevini al; hedefi günlükten kontrol et.",
+          "Accept slime quest; check objective.",
+          "Schleimquest annehmen; Ziel prüfen."
+        ],
+        "rewards": []
+      }
+    ],
+    "extra": [],
+    "strategySources": [
+      [
+        "Mobalytics · alternative guide",
+        "https://mobalytics.gg/wow-forever/dungeons/the-shapers-terrace-guide"
+      ]
+    ],
+    "prep": [
+      [
+        "15 Red Power Crystal hazırla.",
+        "Prepare 15 Red Power Crystals.",
+        "15 Red Power Crystals vorbereiten."
+      ],
+      [
+        "15 Yellow Power Crystal hazırla.",
+        "Prepare 15 Yellow Power Crystals.",
+        "15 Yellow Power Crystals vorbereiten."
+      ],
+      [
+        "15 Blue Power Crystal hazırla.",
+        "Prepare 15 Blue Power Crystals.",
+        "15 Blue Power Crystals vorbereiten."
+      ],
+      [
+        "15 Green Power Crystal hazırla.",
+        "Prepare 15 Green Power Crystals.",
+        "15 Green Power Crystals vorbereiten."
+      ]
+    ]
+  },
+  {
+    "id": "wailing-caverns",
+    "name": "Wailing Caverns",
+    "min": 17,
+    "max": 24,
+    "entry": null,
+    "zone": "The Barrens",
+    "coords": "45.5, 35.5",
+    "flight": "",
+    "clear": null,
+    "totalQuests": null,
+    "classic": true,
+    "source": "https://mobalytics.gg/wow-forever/dungeons/wailing-caverns-dungeon-guide",
+    "sourceKind": "guide",
+    "note": [
+      "Dört Lord of the Fang öldükten sonra girişte Disciple of Naralex ile konuşarak final escort'unu başlat. Sleep ve Healing Touch öncelikli interrupt.",
+      "Kill the four Fang leaders before starting the Disciple of Naralex escort at the entrance. Interrupt Sleep then Healing Touch.",
+      "Vier Fang-Anführer töten, dann Eskorte am Eingang starten. Sleep vor Healing Touch unterbrechen."
+    ],
+    "bosses": [
+      {
+        "name": "Lady Anacondra",
+        "wing": "",
+        "abilities": "Sleep · Healing Touch",
+        "tip": [
+          "Dört olası konumu kontrol et; ekleri ayır ve Sleep'i kes.",
+          "Check four possible spawns; isolate adds and interrupt Sleep.",
+          "Vier Spawnorte prüfen; Adds trennen und Sleep unterbrechen."
+        ]
+      },
+      {
+        "name": "Lord Cobrahn",
+        "wing": "",
+        "abilities": "Sleep · snake form",
+        "tip": [
+          "Sleep ve heal kes; yılan fazında tank hasarı artar.",
+          "Interrupt sleep/heal; expect harder hits in snake form.",
+          "Sleep/Heilung unterbrechen; Schlangenform trifft härter."
+        ]
+      },
+      {
+        "name": "Kresh",
+        "wing": "",
+        "abilities": "Daze",
+        "tip": [
+          "Nehir devriyesini bul; tank sabit tutsun.",
+          "Find river patrol; tank steadily.",
+          "Flusspatrouille finden; stabil tanken."
+        ]
+      },
+      {
+        "name": "Lord Pythas",
+        "wing": "",
+        "abilities": "Sleep · Healing Touch · Thunder Clap",
+        "tip": [
+          "Sleep'i öncelikle kes; mana doluyken çek.",
+          "Interrupt Sleep first; pull with full mana.",
+          "Sleep zuerst unterbrechen; mit vollem Mana ziehen."
+        ]
+      },
+      {
+        "name": "Lord Serpentis",
+        "wing": "",
+        "abilities": "Sleep · Healing Touch",
+        "tip": [
+          "Cast'leri kes; çevreyi temizle.",
+          "Interrupt casts; clear nearby enemies.",
+          "Zauber unterbrechen; Umgebung räumen."
+        ]
+      },
+      {
+        "name": "Skum",
+        "wing": "",
+        "abilities": "Chain Lightning",
+        "tip": [
+          "Tank sabit tutsun; ranged aralıklı dursun.",
+          "Tank steadily and spread ranged.",
+          "Stabil tanken, Fernkämpfer verteilen."
+        ]
+      },
+      {
+        "name": "Verdan the Everliving",
+        "wing": "",
+        "abilities": "Heavy melee · root",
+        "tip": [
+          "Tank savunmalarını sakla, healer önceden heal başlatsın, ranged uzak dursun.",
+          "Save tank CDs, precast heals and keep ranged away.",
+          "Tank-CDs sparen, Heilung vorwirken, Fernkämpfer Abstand."
+        ]
+      },
+      {
+        "name": "Mutanus the Devourer",
+        "wing": "",
+        "abilities": "Escort waves · Sleep · Fear · Thunder Clap",
+        "tip": [
+          "Escort öncesi yolu temizle; dalgalar arasında mana doldur. Sleep'i kes ve melee AoE'den uzaklaş.",
+          "Clear escort path, drink between waves, interrupt Sleep and avoid melee AoE.",
+          "Eskortweg räumen, zwischen Wellen trinken, Sleep unterbrechen und Nahkampf-AoE meiden."
+        ]
+      },
+      {
+        "name": "Deviate Faerie Dragon (Rare)",
+        "wing": "",
+        "abilities": "Rare spawn",
+        "tip": [
+          "Nadir hedefi görürsen çevreyi temizleyip çek; özel mekanik ayrıntısı doğrulanmadı.",
+          "If present, isolate and pull; specific mechanics unverified.",
+          "Wenn vorhanden, isolieren und ziehen; Mechanik unbestätigt."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Serpent's Shoulders",
+        "boss": "Lady Anacondra",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Belt of the Fang",
+        "boss": "Lady Anacondra",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Snake Eye Kaleidoscope",
+        "boss": "Lady Anacondra",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Robe of the Moccasin",
+        "boss": "Lord Cobrahn",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Cobrahn's Grasp",
+        "boss": "Lord Cobrahn",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Leggings of the Fang",
+        "boss": "Lord Cobrahn",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Slither Cord",
+        "boss": "Lord Pythas",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Stinging Viper",
+        "boss": "Lord Pythas",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Armor of the Fang",
+        "boss": "Lord Pythas",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Glowing Lizardscale Cloak",
+        "boss": "Skum",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Skum's Bucket",
+        "boss": "Skum",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Tail Spike",
+        "boss": "Skum",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Venomstrike",
+        "boss": "Lord Serpentis",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Savage Trodders",
+        "boss": "Lord Serpentis",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Serpent Gloves",
+        "boss": "Lord Serpentis",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Footpads of the Fang",
+        "boss": "Lord Serpentis",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Sporid Cape",
+        "boss": "Verdan the Everliving",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Seedcloud Buckler",
+        "boss": "Verdan the Everliving",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Worn Turtle Shell Shield",
+        "boss": "Kresh",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Kresh's Back",
+        "boss": "Kresh",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Cloak of Hermitic Bliss",
+        "boss": "Kresh",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Mutant Scale Breastplate",
+        "boss": "Mutanus the Devourer",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Slime-encrusted Pads",
+        "boss": "Mutanus the Devourer",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Deep Fathom Ring",
+        "boss": "Mutanus the Devourer",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Firebelcher",
+        "boss": "Deviate Faerie Dragon (Rare)",
+        "sample": "",
+        "type": "guide"
+      },
+      {
+        "name": "Feyscale Cloak",
+        "boss": "Deviate Faerie Dragon (Rare)",
+        "sample": "",
+        "type": "guide"
+      }
+    ],
+    "quests": [
+      {
+        "name": "Deviate Eradication",
+        "faction": "Unknown",
+        "level": null,
+        "minLevel": null,
+        "npc": "Ebru",
+        "where": "Cave above entrance",
+        "goal": [
+          "Deviate düşman görevini al.",
+          "Accept Deviate enemy quest.",
+          "Deviate-Gegnerquest annehmen."
+        ],
+        "rewards": [
+          "Dagmire Gauntlets",
+          "Sizzle Stick",
+          "Pattern: Deviate Scale Belt"
+        ]
+      },
+      {
+        "name": "Glowing Shard",
+        "faction": "Unknown",
+        "level": null,
+        "minLevel": null,
+        "npc": "Mutanus",
+        "where": "Final boss",
+        "goal": [
+          "Glowing Shard'ı kullan.",
+          "Use Glowing Shard.",
+          "Glowing Shard benutzen."
+        ],
+        "rewards": [
+          "Talbar Mantle",
+          "Quagmire Galoshes"
+        ]
+      },
+      {
+        "name": "Leaders of the Fang",
+        "faction": "Unknown",
+        "level": null,
+        "minLevel": null,
+        "npc": "Nara Wildmane",
+        "where": "Thunder Bluff · Elder Rise",
+        "goal": [
+          "Dört Fang liderini öldür.",
+          "Defeat four Fang leaders.",
+          "Vier Fang-Anführer besiegen."
+        ],
+        "rewards": [
+          "Crescent Staff",
+          "Wingblade",
+          "Hammerbone"
+        ]
+      },
+      {
+        "name": "Deviate Hides",
+        "faction": "Unknown",
+        "level": null,
+        "minLevel": null,
+        "npc": "Nalpak",
+        "where": "Cave above entrance",
+        "goal": [
+          "Deviate Hide görevi.",
+          "Deviate Hide quest.",
+          "Deviate-Hide-Quest."
+        ],
+        "rewards": [
+          "Deviate Hide Pack",
+          "Slick Deviate Leggings"
+        ]
+      },
+      {
+        "name": "Serpentbloom",
+        "faction": "Unknown",
+        "level": null,
+        "minLevel": null,
+        "npc": "Apothecary Zamah",
+        "where": "Thunder Bluff · below Spirit Rise",
+        "goal": [
+          "Serpentbloom topla.",
+          "Collect Serpentbloom.",
+          "Serpentbloom sammeln."
+        ],
+        "rewards": [
+          "Apothecary Gloves",
+          "Heat Resistant Mitts",
+          "Safety Boots"
+        ]
+      },
+      {
+        "name": "Trouble at the Docks",
+        "faction": "Unknown",
+        "level": null,
+        "minLevel": null,
+        "npc": "Crane Operator Bigglefuzz",
+        "where": "Ratchet · docks",
+        "goal": [
+          "Görevi al; hedefi günlüğünde kontrol et.",
+          "Accept quest; check objective.",
+          "Quest annehmen; Ziel prüfen."
+        ],
+        "rewards": []
+      }
+    ],
+    "extra": [],
+    "strategySources": [],
+    "prep": []
   }
 ];
 export function getDungeonDetail(id:string){return dungeonDetails.find(d=>d.id===(id.startsWith("sm-")?"scarlet-monastery":id))}

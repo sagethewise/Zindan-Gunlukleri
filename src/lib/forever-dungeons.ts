@@ -95,16 +95,27 @@ export const dungeons:DungeonEntry[]=[
   {
     "id": "wailing-caverns",
     "name": "Wailing Caverns",
-    "min": 15,
-    "max": 25,
+    "min": 17,
+    "max": 24,
     "zone": "The Barrens",
     "faction": "",
     "kind": "classic",
     "group": 5,
     "access": [
-      "The Barrens · /way 45.5 35.5",
-      "The Barrens · /way 45.5 35.5",
-      "The Barrens · /way 45.5 35.5"
+      "Dört Lord of the Fang öldükten sonra girişte Disciple of Naralex ile konuşarak final escort'unu başlat. Sleep ve Healing Touch öncelikli interrupt.",
+      "Kill the four Fang leaders before starting the Disciple of Naralex escort at the entrance. Interrupt Sleep then Healing Touch.",
+      "Vier Fang-Anführer töten, dann Eskorte am Eingang starten. Sleep vor Healing Touch unterbrechen."
+    ],
+    "bosses": [
+      "Lady Anacondra",
+      "Lord Cobrahn",
+      "Kresh",
+      "Lord Pythas",
+      "Lord Serpentis",
+      "Skum",
+      "Verdan the Everliving",
+      "Mutanus the Devourer",
+      "Deviate Faerie Dragon (Rare)"
     ]
   },
   {
@@ -312,9 +323,18 @@ export const dungeons:DungeonEntry[]=[
       "Aufgetauchte Trollruinen mit Naga."
     ],
     "access": [
-      "Grom’gol'un batısındaki açık denizde su altı girişi bulunur.",
-      "Underwater entrance off the coast west of Grom’gol.",
-      "Unterwassereingang vor der Küste westlich von Grom’gol."
+      "Vile Reef açıklarındaki girişten ulaşılır. Su altı yan odasını ve nadir Gill'i kontrol et; final iki tam can barı içerir.",
+      "Enter off Vile Reef. Check the submerged side chamber and rare Gill; the finale has two full health bars.",
+      "Eingang vor Vile Reef. Unterwasserkammer und seltenen Gill prüfen; Finale mit zwei vollen Lebensleisten."
+    ],
+    "bosses": [
+      "Zul'Alai",
+      "Var'Taka",
+      "Primeval Elemental",
+      "Gill (Rare)",
+      "Captain Dreadrise",
+      "Deathless Marrow",
+      "Min'loth the Serpent"
     ]
   },
   {
@@ -332,9 +352,17 @@ export const dungeons:DungeonEntry[]=[
       "Ogerfestung mit Werkstätten und bewachten Durchgängen."
     ],
     "access": [
-      "Riverglades bölgesindeki kaleyi ara; kesin koordinat henüz bu rehbere eklenmedi.",
-      "Find the stronghold in Riverglades; exact coordinates not yet recorded here.",
-      "Festung in Riverglades suchen; genaue Koordinaten fehlen hier noch."
+      "Altı bosslu uzun bir rota. Ashka sonrasında Tunk'u bul; sonraki girişleri kolaylaştıran Compound Key zincirini kaçırma.",
+      "Six bosses and a long route. Find Tunk after Ashka for the shortcut key chain.",
+      "Sechs Bosse auf langer Route. Tunk nach Ashka für die Schlüsselquest finden."
+    ],
+    "bosses": [
+      "Slavecrusher Grox",
+      "Twilight Commander Zarmok",
+      "War Handler Ashka",
+      "Nar'gurk",
+      "Bossman Toof",
+      "Overlord Mugg"
     ]
   },
   {
@@ -392,7 +420,7 @@ export const dungeons:DungeonEntry[]=[
     "name": "Alcaz Prison",
     "min": 48,
     "max": 53,
-    "zone": "Dustwallow Marsh / Alcaz Island",
+    "zone": "Dustwallow Marsh",
     "faction": "",
     "kind": "new",
     "group": 5,
@@ -402,9 +430,16 @@ export const dungeons:DungeonEntry[]=[
       "Ein Gefängnis im Konflikt zwischen Defias und Naga."
     ],
     "access": [
-      "Alcaz Island'daki hapishaneye ulaş.",
-      "Reach the prison on Alcaz Island.",
-      "Das Gefängnis auf Alcaz Island erreichen."
+      "Alcaz Island girişinden ilerle. ÖNEMLİ: Mason Connery zinciri hedefleniyorsa The Questioner'ı final sonrasına bırak.",
+      "Enter on Alcaz Island. IMPORTANT: leave The Questioner alive until after the finale if doing Mason Connery's chain.",
+      "Eingang auf Alcaz Island. WICHTIG: The Questioner für Mason Connerys Quest bis nach dem Finale am Leben lassen."
+    ],
+    "bosses": [
+      "Tidemistress Ca'zass",
+      "Overseer Wrex",
+      "The Questioner",
+      "Katerina the Cleaner",
+      "Blazeroar"
     ]
   },
   {
@@ -462,13 +497,22 @@ export const dungeons:DungeonEntry[]=[
       "Eine Furbolg-Stadt mit Tunneln und mehreren Wegen."
     ],
     "access": [
-      "Kuzey Azshara'da Furbolg Gates arkasındaki giriş.",
-      "Entrance behind the Furbolg Gates in northern Azshara.",
-      "Eingang hinter den Furbolg Gates im Norden Azsharas."
+      "Timbermaw Neutral gerektiren görevleri önceden aç. Yollar ayrılıyor; ritualist ve NPC savunma karşılaşmalarında acele etme.",
+      "Unlock quests requiring Timbermaw Neutral first. Branching paths include ritualists and an NPC defense encounter.",
+      "Quests mit Timbermaw Neutral zuerst freischalten. Verzweigte Wege mit Ritualisten und NPC-Verteidigung."
     ],
     "questRewards": [
       "Ouroboros Ring",
       "Malefactor’s End"
+    ],
+    "bosses": [
+      "Impaan the Imprisoner",
+      "Bonesnout the Unbroken",
+      "Withermaw",
+      "Unbound Spirit",
+      "Elder Shaman Bloodmane",
+      "Blackmaw Behemoth",
+      "Varrox Bleakhoof"
     ]
   },
   {
@@ -521,7 +565,7 @@ export const dungeons:DungeonEntry[]=[
     "name": "Shaper’s Terrace",
     "min": 58,
     "max": 60,
-    "zone": "Un’Goro Crater",
+    "zone": "Un'Goro Crater",
     "faction": "",
     "kind": "new",
     "group": 5,
@@ -531,9 +575,21 @@ export const dungeons:DungeonEntry[]=[
       "Eine Titanenanlage mit Kristallinteraktionen."
     ],
     "access": [
-      "Marshal’s Refuge yakınındaki kuzey tepeleri. Un’Goro'da topladığın power crystal'ları konsollarda kullanabilirsin.",
-      "Northern hills near Marshal’s Refuge. Bring power crystals from Un’Goro for the consoles.",
-      "Nördliche Hügel nahe Marshal’s Refuge. Power Crystals aus Un’Goro für Konsolen mitbringen."
+      "Dört elemental raptor için renk başına 15 Power Crystal (toplam 60) hazırla; ardından Nanaya konsolu açılır.",
+      "Prepare 15 Power Crystals per color (60 total) for the four raptors, then unlock Nanaya.",
+      "15 Power Crystals je Farbe (60 insgesamt) für vier Raptoren sammeln; dann Nanaya freischalten."
+    ],
+    "bosses": [
+      "Titanosaur",
+      "Venomridge",
+      "Thunderhoof",
+      "Direhorn Matriarch",
+      "Izha'Rel and Tor'Rel",
+      "Cinder",
+      "Bolt",
+      "Snowtalon",
+      "Vitrix",
+      "Nanaya"
     ]
   },
   {
