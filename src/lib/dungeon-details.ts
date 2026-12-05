@@ -2,7 +2,7 @@
 // Counts and samples belong to the retrieved snapshots, not live synchronization.
 // Strategy notes are explicitly Classic reference or editorial preparation advice.
 export type LocalText=readonly [string,string,string];
-export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number;classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string}[];quests:{name:string;level:number;faction:string;npc:string;where:string;goal:LocalText}[];extra:string[];strategySources?:[string,string][]};
+export type DungeonDetail={id:string;name:string;source:string;alternate?:string;min:number;max:number;entry:number|null;zone:string;coords:string;flight:string;clear:string|null;totalQuests:number;classic:boolean;note:LocalText;bosses:{name:string;wing:string;tip:LocalText|null;abilities?:string}[];loot:{name:string;boss:string;sample:string;type:string;slot?:string;itemType?:string;requiredLevel?:number}[];quests:{name:string;level:number;faction:string;npc:string;where:string;goal:LocalText;minLevel?:number;turnIn?:string}[];extra:string[];strategySources?:[string,string][]};
 export const dungeonDetails:DungeonDetail[]=[
   {
     "id": "razorfen-kraul",
@@ -984,6 +984,2319 @@ export const dungeonDetails:DungeonDetail[]=[
         "Wowhead · Classic strategies",
         "https://www.wowhead.com/classic/guide/blackfathom-deeps-dungeon-strategy-wow-classic"
       ]
+    ]
+  },
+  {
+    "id": "ragefire-chasm",
+    "name": "Ragefire Chasm",
+    "source": "https://foreverdb.net/dungeon/389-ragefire-chasm",
+    "min": 13,
+    "max": 18,
+    "entry": 10,
+    "zone": "Orgrimmar",
+    "coords": "53.0, 48.9",
+    "flight": "Orgrimmar (Horde)",
+    "clear": "32 min · n=8",
+    "totalQuests": 6,
+    "classic": true,
+    "note": [
+      "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg ve Searing Blade caster paketlerini ayrı çek, mana molası ver.",
+      "Enter in the Cleft of Shadow. Horde have easy city access; Alliance must cross hostile territory. Separate trogg and cultist caster packs and stop for mana.",
+      "Eingang in der Cleft of Shadow. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
+    ],
+    "bosses": [
+      {
+        "name": "Oggleflint",
+        "wing": "",
+        "abilities": "Cleave · Ragefire Shaman · Ragefire Trogg",
+        "tip": [
+          "Tank üç hedefi birlikte kontrol edip Cleave'i gruptan uzağa çevirsin. DPS önce Shaman, sonra Trogg; healer ekler ölünceye kadar tankı yüksek canda tutsun.",
+          "Tank all three facing away. DPS kill the shaman then trogg; healer keeps tank healthy until adds die.",
+          "Alle drei Gegner tanken, Cleave wegdrehen. Erst Schamane, dann Trogg; Tank bis dahin hochheilen."
+        ]
+      },
+      {
+        "name": "Taragaman the Hungerer",
+        "wing": "",
+        "abilities": "Fire Nova · knockback",
+        "tip": [
+          "Ranged ve healer Nova menzilinden çıksın. Tank geri savrulmayı temiz alana yöneltsin; melee hasarına hazırlıklı olun.",
+          "Ranged and healer stay outside Nova range. Tank with cleared space behind; prepare for melee and fire damage.",
+          "Fernkämpfer und Heiler außerhalb der Nova. Tank mit freiem Raum im Rücken; Nahkampf- und Feuerschaden einplanen."
+        ]
+      },
+      {
+        "name": "Jergosh the Invoker",
+        "wing": "",
+        "abilities": "Immolate · Curse of Weakness · 2 cultists",
+        "tip": [
+          "Tank iki cultist'i toplasın. DPS ekleri önce öldürsün veya CC uygulasın; healer Immolate hasarını izlesin, varsa curse dispel kullanılsın.",
+          "Pick up both cultists, control or kill them first. Heal Immolate damage; remove the curse if available.",
+          "Beide Kultisten aufnehmen, kontrollieren oder zuerst töten. Immolate heilen; Fluch wenn möglich entfernen."
+        ]
+      },
+      {
+        "name": "Bazzalan",
+        "wing": "",
+        "abilities": "Sinister Strike",
+        "tip": [
+          "Önce odayı temizle. Tank ani melee hasarına karşı savunma saklasın; DPS tek hedefe odaklansın, healer tankın canını korusun.",
+          "Clear the room first. Save tank defensives for melee spikes; focus the boss and keep the tank healthy.",
+          "Raum zuerst räumen. Tank-CDs für Schadensspitzen; Boss fokussieren und Tank hochheilen."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Bone Knuckles",
+        "boss": "Oggleflint",
+        "sample": "10/24",
+        "type": "seen",
+        "slot": "Main Hand",
+        "itemType": "Fist Weapon",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Trogg Scepter",
+        "boss": "Oggleflint",
+        "sample": "7/24",
+        "type": "seen",
+        "slot": "Main Hand",
+        "itemType": "Mace",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Barbaric Crossbow",
+        "boss": "Oggleflint",
+        "sample": "7/24",
+        "type": "seen",
+        "slot": "Ranged",
+        "itemType": "Crossbow",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Pattern: Totemic Leather Armor",
+        "boss": "Oggleflint",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Malachite",
+        "boss": "Oggleflint",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Tigerseye",
+        "boss": "Oggleflint",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Shadowgem",
+        "boss": "Oggleflint",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Prospector's Cuffs",
+        "boss": "Oggleflint",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Bloodspattered Loincloth",
+        "boss": "Oggleflint",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Hunter's Muzzle Loader",
+        "boss": "Oggleflint",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Tribal Pants",
+        "boss": "Oggleflint",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Barbaric Cloth Boots",
+        "boss": "Oggleflint",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Cursed Felblade",
+        "boss": "Taragaman the Hungerer",
+        "sample": "12/24",
+        "type": "seen"
+      },
+      {
+        "name": "Crystalline Cuffs",
+        "boss": "Taragaman the Hungerer",
+        "sample": "9/24",
+        "type": "seen"
+      },
+      {
+        "name": "Subterranean Cape",
+        "boss": "Taragaman the Hungerer",
+        "sample": "3/24",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Crusader's Chain Shirt",
+        "boss": "Taragaman the Hungerer",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Malachite",
+        "boss": "Taragaman the Hungerer",
+        "sample": "3/24",
+        "type": "seen"
+      },
+      {
+        "name": "Tigerseye",
+        "boss": "Taragaman the Hungerer",
+        "sample": "3/24",
+        "type": "seen"
+      },
+      {
+        "name": "Dwarven Hatchet",
+        "boss": "Taragaman the Hungerer",
+        "sample": "3/24",
+        "type": "seen"
+      },
+      {
+        "name": "Shadow Wand",
+        "boss": "Taragaman the Hungerer",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Bloodspattered Gloves",
+        "boss": "Taragaman the Hungerer",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Bloodspattered Shield",
+        "boss": "Taragaman the Hungerer",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Bloodspattered Wristbands",
+        "boss": "Taragaman the Hungerer",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Curved Dagger",
+        "boss": "Taragaman the Hungerer",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Robe of Evocation",
+        "boss": "Jergosh the Invoker",
+        "sample": "9/24",
+        "type": "seen"
+      },
+      {
+        "name": "Chanting Blade",
+        "boss": "Jergosh the Invoker",
+        "sample": "9/24",
+        "type": "seen"
+      },
+      {
+        "name": "Cavedweller Bracers",
+        "boss": "Jergosh the Invoker",
+        "sample": "6/24",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Filigreed Flame Gown",
+        "boss": "Jergosh the Invoker",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Crusader's Chain Shirt",
+        "boss": "Jergosh the Invoker",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Trapper's Leather Armor",
+        "boss": "Jergosh the Invoker",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Shadowgem",
+        "boss": "Jergosh the Invoker",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Dwarven Hatchet",
+        "boss": "Jergosh the Invoker",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Runed Copper Breastplate",
+        "boss": "Jergosh the Invoker",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Ceremonial Leather Loincloth",
+        "boss": "Jergosh the Invoker",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Brackwater Shield",
+        "boss": "Jergosh the Invoker",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Native Pants",
+        "boss": "Jergosh the Invoker",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Satyrskin Cloak",
+        "boss": "Bazzalan",
+        "sample": "11/24",
+        "type": "seen",
+        "slot": "Back",
+        "itemType": "Cloth",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Searing Dagger",
+        "boss": "Bazzalan",
+        "sample": "8/24",
+        "type": "seen",
+        "slot": "Main Hand",
+        "itemType": "Dagger",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Chasm Walkers",
+        "boss": "Bazzalan",
+        "sample": "5/24",
+        "type": "seen",
+        "slot": "Feet",
+        "itemType": "Leather",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Chanting Blade",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Acolyte's Chain Shirt",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Veteran's Gloves",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Filigreed Shadow Gown",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Battle Chain Tunic",
+        "boss": "Bazzalan",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Waylaid Crate: Apprentice Parts",
+        "boss": "Bazzalan",
+        "sample": "2/24",
+        "type": "seen"
+      },
+      {
+        "name": "Shadowgem",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Brackwater Boots",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Compact Shotgun",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Mystic's Cape",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Bloodspattered Gloves",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Linen Cloth",
+        "boss": "Bazzalan",
+        "sample": "6/24",
+        "type": "seen"
+      },
+      {
+        "name": "Ice Cold Milk",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Haunch of Meat",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Incantations from the Nether",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Calico Shoes",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Calico Gloves",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Worn Mail Bracers",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Laced Mail Gloves",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Canvas Vest",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Patched Leather Pants",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Canvas Belt",
+        "boss": "Bazzalan",
+        "sample": "1/24",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Filigreed Shining Gown",
+        "boss": "Bazzalan",
+        "sample": "4×",
+        "type": "seen"
+      },
+      {
+        "name": "Birchwood Maul",
+        "boss": "Bazzalan",
+        "sample": "1×",
+        "type": "seen"
+      }
+    ],
+    "quests": [
+      {
+        "name": "Testing an Enemy's Strength",
+        "level": 15,
+        "faction": "Horde",
+        "npc": "Rahauro",
+        "where": "Thunder Bluff · 70.7, 31.5",
+        "goal": [
+          "8 Ragefire Trogg ve 8 Ragefire Shaman öldür.",
+          "Defeat 8 Ragefire Troggs and 8 Ragefire Shamans.",
+          "8 Ragefire Troggs und 8 Ragefire Shamans besiegen."
+        ],
+        "minLevel": 9,
+        "turnIn": "Rahauro"
+      },
+      {
+        "name": "Hidden Enemies",
+        "level": 16,
+        "faction": "Horde",
+        "npc": "Thrall",
+        "where": "Orgrimmar · 32.0, 37.8",
+        "goal": [
+          "Bazzalan ve Jergosh'u öldür; önceki Hidden Enemies adımını tamamla.",
+          "Kill Bazzalan and Jergosh; complete the prerequisite Hidden Enemies step.",
+          "Bazzalan und Jergosh besiegen; vorherigen Hidden-Enemies-Schritt abschließen."
+        ],
+        "minLevel": 9,
+        "turnIn": "Thrall"
+      },
+      {
+        "name": "Searching for the Lost Satchel",
+        "level": 16,
+        "faction": "Horde",
+        "npc": "Rahauro",
+        "where": "Thunder Bluff · 70.7, 31.5",
+        "goal": [
+          "Maur Grimtotem'in cesedini bul ve çantayı ara.",
+          "Find Maur Grimtotem's body and search for the satchel.",
+          "Maur Grimtotems Leichnam finden und die Tasche suchen."
+        ],
+        "minLevel": 9,
+        "turnIn": "Maur Grimtotem · Ragefire Chasm"
+      },
+      {
+        "name": "Returning the Lost Satchel",
+        "level": 16,
+        "faction": "Horde",
+        "npc": "Maur Grimtotem",
+        "where": "Ragefire Chasm",
+        "goal": [
+          "Grimtotem Satchel'ı Rahauro'ya götür.",
+          "Bring the Grimtotem Satchel to Rahauro.",
+          "Grimtotem Satchel zu Rahauro bringen."
+        ],
+        "minLevel": 9,
+        "turnIn": "Rahauro · Thunder Bluff"
+      },
+      {
+        "name": "Slaying the Beast",
+        "level": 16,
+        "faction": "Horde",
+        "npc": "Neeru Fireblade",
+        "where": "Orgrimmar · 49.6, 50.5",
+        "goal": [
+          "Taragaman'ın kalbini getir.",
+          "Return Taragaman's heart.",
+          "Taragamans Herz abgeben."
+        ],
+        "minLevel": 9,
+        "turnIn": "Neeru Fireblade"
+      },
+      {
+        "name": "The Power to Destroy...",
+        "level": 16,
+        "faction": "Horde",
+        "npc": "Varimathras",
+        "where": "Undercity · 56.3, 92.5",
+        "goal": [
+          "Spells of Shadow ve Incantations from the Nether kitaplarını getir.",
+          "Recover both spellbooks: Spells of Shadow and Incantations from the Nether.",
+          "Beide Zauberbücher Spells of Shadow und Incantations from the Nether beschaffen."
+        ],
+        "minLevel": 9,
+        "turnIn": "Varimathras"
+      }
+    ],
+    "extra": [
+      "The Power to Destroy... — Ghastly Trousers / Dredgemire Leggings / Gargoyle Leggings"
+    ]
+  },
+  {
+    "id": "hall-of-thanes",
+    "name": "The Hall of Thanes",
+    "source": "https://foreverdb.net/dungeon/3065-the-hall-of-thanes",
+    "min": 13,
+    "max": 20,
+    "entry": null,
+    "zone": "Ironforge",
+    "coords": "77, 51",
+    "flight": "Ironforge (Alliance)",
+    "clear": "34 min · n=9",
+    "totalQuests": 4,
+    "classic": false,
+    "note": [
+      "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron paketlerini önceden temizle.",
+      "Blizzard recommends 13–18; client 13–20. Descend into Old Ironforge from the left of the throne room. Coordinates are rounded. Second boss: Infurnus in client, Magmatus in player guides. Clear Dark Iron packs before the final fear encounter.",
+      "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Old Ironforge hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dark-Iron-Gruppen vor dem Endkampf räumen."
+    ],
+    "bosses": [
+      {
+        "name": "Faldrim Anvilmar",
+        "wing": "",
+        "abilities": "Mind Blast · Anvilmar's Curse",
+        "tip": [
+          "Devriye rotasında güvenli alan aç. Mind Blast'ı kes; tankın saldırı hızını azaltan curse etkisini mümkünse kaldır.",
+          "Clear a safe area along the patrol. Interrupt Mind Blast; remove the tank's attack-speed curse if available.",
+          "Sicheren Bereich entlang der Patrouille räumen. Mind Blast unterbrechen, Angriffstempo-Fluch möglichst entfernen."
+        ]
+      },
+      {
+        "name": "Infurnus (Magmatus)",
+        "wing": "",
+        "abilities": "Fire Nova · Combustion · Dark Iron Summoner",
+        "tip": [
+          "Summoner'ı önce indir. Tank elementi gruptan uzağa çeksin; DPS Nova menzilinden kaçınsın, healer Combustion hedefini takip etsin.",
+          "Kill the summoner first. Tank the elemental away from the party; avoid Nova and heal the Combustion target.",
+          "Beschwörer zuerst töten. Elementar von Gruppe wegziehen; Nova meiden und Combustion-Ziel heilen."
+        ]
+      },
+      {
+        "name": "Plunder",
+        "wing": "",
+        "abilities": "Knockback",
+        "tip": [
+          "Önce devriye yolunu temizle. Tank duvara veya boş alana sırtını versin; gerekirse bir önceki odaya çek.",
+          "Clear the patrol path. Tank with a wall or cleared space behind; pull back into the previous room if needed.",
+          "Patrouillenweg räumen. Tank mit Wand oder freiem Raum im Rücken; bei Bedarf in den vorherigen Raum ziehen."
+        ]
+      },
+      {
+        "name": "Durgen Dirgehammer",
+        "wing": "",
+        "abilities": "AoE Fear · Rend · Lesser Stone Golems",
+        "tip": [
+          "Odanın kenarlarını temizle, iki golemi önce indir. Fear sonrası yeni pull riskini önle; tank Rend hasarına hazırlansın.",
+          "Clear the edges and kill the two golems first. Prevent fear-related extra pulls and heal Rend.",
+          "Randbereich räumen und beide Golems zuerst töten. Fear-Pulls vermeiden und Rend heilen."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Aetherwisp Bracers",
+        "boss": "Faldrim Anvilmar",
+        "sample": "5/11",
+        "type": "seen",
+        "slot": "Wrist",
+        "itemType": "Cloth",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Ephemeral Choker",
+        "boss": "Faldrim Anvilmar",
+        "sample": "3/11",
+        "type": "seen",
+        "slot": "Neck",
+        "itemType": "Accessory",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Spiritwraith Drape",
+        "boss": "Faldrim Anvilmar",
+        "sample": "3/11",
+        "type": "seen",
+        "slot": "Back",
+        "itemType": "Cloth",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Tigerseye",
+        "boss": "Faldrim Anvilmar",
+        "sample": "2/11",
+        "type": "seen"
+      },
+      {
+        "name": "Curved Dagger",
+        "boss": "Faldrim Anvilmar",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Shadow Wand",
+        "boss": "Faldrim Anvilmar",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Willow Bracers",
+        "boss": "Faldrim Anvilmar",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Bard's Trousers",
+        "boss": "Faldrim Anvilmar",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Bard's Gloves",
+        "boss": "Faldrim Anvilmar",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Cadet Vest",
+        "boss": "Faldrim Anvilmar",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Fang of Magmatus",
+        "boss": "Infurnus (Magmatus)",
+        "sample": "5/11",
+        "type": "seen",
+        "slot": "Main Hand",
+        "itemType": "Dagger",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Kindlegem Girdle",
+        "boss": "Infurnus (Magmatus)",
+        "sample": "4/11",
+        "type": "seen",
+        "slot": "Waist",
+        "itemType": "Mail",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Flamefist Grips",
+        "boss": "Infurnus (Magmatus)",
+        "sample": "2/11",
+        "type": "seen",
+        "slot": "Hands",
+        "itemType": "Leather",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Staunch Hammer",
+        "boss": "Infurnus (Magmatus)",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Willow Bracers",
+        "boss": "Infurnus (Magmatus)",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Golemguard Chest",
+        "boss": "Plunder",
+        "sample": "8/11",
+        "type": "seen",
+        "slot": "Chest",
+        "itemType": "Mail",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Golemheart Stave",
+        "boss": "Plunder",
+        "sample": "1/11",
+        "type": "seen",
+        "slot": "Two-Hand",
+        "itemType": "Staff",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Treads of the Protector Golem",
+        "boss": "Plunder",
+        "sample": "2/11",
+        "type": "seen",
+        "slot": "Feet",
+        "itemType": "Mail",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Tigerseye",
+        "boss": "Plunder",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Curved Dagger",
+        "boss": "Plunder",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Pioneer Tunic",
+        "boss": "Plunder",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Soldier's Wristguards",
+        "boss": "Plunder",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Cadet Shield",
+        "boss": "Plunder",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Direhammer Leggings",
+        "boss": "Durgen Dirgehammer",
+        "sample": "5/11",
+        "type": "seen",
+        "slot": "Legs",
+        "itemType": "Leather",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Robes of the Disgraced Thane",
+        "boss": "Durgen Dirgehammer",
+        "sample": "5/11",
+        "type": "seen",
+        "slot": "Chest",
+        "itemType": "Cloth",
+        "requiredLevel": 13
+      },
+      {
+        "name": "Curved Dagger",
+        "boss": "Durgen Dirgehammer",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Willow Gloves",
+        "boss": "Durgen Dirgehammer",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Soldier's Gauntlets",
+        "boss": "Durgen Dirgehammer",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Simple Robe",
+        "boss": "Durgen Dirgehammer",
+        "sample": "1/11",
+        "type": "seen"
+      },
+      {
+        "name": "Hunting Tunic",
+        "boss": "",
+        "sample": "3×",
+        "type": "seen"
+      },
+      {
+        "name": "Veteran Gloves",
+        "boss": "",
+        "sample": "2×",
+        "type": "seen"
+      },
+      {
+        "name": "Simple Branch",
+        "boss": "",
+        "sample": "2×",
+        "type": "seen"
+      },
+      {
+        "name": "Spellbinder Gloves",
+        "boss": "",
+        "sample": "1×",
+        "type": "seen"
+      },
+      {
+        "name": "Veteran Boots",
+        "boss": "",
+        "sample": "2×",
+        "type": "seen"
+      },
+      {
+        "name": "Recipe: Minor Magic Resistance Potion",
+        "boss": "",
+        "sample": "2×",
+        "type": "seen"
+      },
+      {
+        "name": "Durgen Dirgehammer's Head",
+        "boss": "",
+        "sample": "66×",
+        "type": "seen"
+      },
+      {
+        "name": "Dwarven Heirloom",
+        "boss": "",
+        "sample": "230×",
+        "type": "seen"
+      },
+      {
+        "name": "Short Stout",
+        "boss": "",
+        "sample": "10×",
+        "type": "seen"
+      },
+      {
+        "name": "Searing Gourd",
+        "boss": "",
+        "sample": "77×",
+        "type": "seen"
+      },
+      {
+        "name": "Dwarven Skull",
+        "boss": "",
+        "sample": "4×",
+        "type": "seen"
+      },
+      {
+        "name": "Ghastly Cloth",
+        "boss": "",
+        "sample": "4×",
+        "type": "seen"
+      },
+      {
+        "name": "Fading Echo",
+        "boss": "",
+        "sample": "11×",
+        "type": "seen"
+      },
+      {
+        "name": "Infantry Tunic",
+        "boss": "Dark Enforcer (trash)",
+        "sample": "2×",
+        "type": "seen"
+      },
+      {
+        "name": "Formula: Enchant Bracer - Minor Strength",
+        "boss": "Tunnel Rat Digger (trash)",
+        "sample": "4×",
+        "type": "seen"
+      }
+    ],
+    "quests": [
+      {
+        "name": "An Ancient Grudge",
+        "level": 15,
+        "faction": "Both",
+        "npc": "Ghostly Attendant",
+        "where": "Hall of Thanes",
+        "goal": [
+          "Faldrim Anvilmar'ı yen ve Ghostly Attendant'a dön.",
+          "Defeat Faldrim Anvilmar and return to the Ghostly Attendant.",
+          "Faldrim Anvilmar besiegen und zum Ghostly Attendant zurückkehren."
+        ],
+        "turnIn": "Ghostly Attendant"
+      },
+      {
+        "name": "Important Heirlooms",
+        "level": 15,
+        "faction": "Both",
+        "npc": "Thom Filch",
+        "where": "Ironforge · 32.5, 44.7",
+        "goal": [
+          "8 Dwarven Heirloom topla.",
+          "Collect 8 Dwarven Heirlooms.",
+          "8 Dwarven Heirlooms sammeln."
+        ],
+        "turnIn": "Thom Filch"
+      },
+      {
+        "name": "The Restless Dead",
+        "level": 15,
+        "faction": "Alliance",
+        "npc": "Afadra Dunwall",
+        "where": "Ironforge · 33.3, 47.9",
+        "goal": [
+          "15 Enraged Apparition, 10 Tormented Soul ve Anvilmar'ı yen.",
+          "Defeat 15 Enraged Apparitions, 10 Tormented Souls and Anvilmar.",
+          "15 Enraged Apparitions, 10 Tormented Souls und Anvilmar besiegen."
+        ],
+        "turnIn": "Afadra Dunwall"
+      },
+      {
+        "name": "Old Ironforge Incursion",
+        "level": 16,
+        "faction": "Alliance",
+        "npc": "Earthseer Farsen",
+        "where": "Dun Morogh · 64.8, 58.4",
+        "goal": [
+          "Durgen'in başını King Magni'ye teslim et.",
+          "Deliver Durgen's head to King Magni.",
+          "Durgens Kopf bei König Magni abgeben."
+        ],
+        "turnIn": "King Magni Bronzebeard · Ironforge 39.3, 55.9"
+      }
+    ],
+    "extra": [],
+    "strategySources": [
+      [
+        "Icy Veins · Forever strategies",
+        "https://www.icy-veins.com/wow-forever/hall-of-thanes-guide/"
+      ],
+      [
+        "Method · Forever guide",
+        "https://www.method.gg/wow-forever/dungeons/hall-of-thanes"
+      ]
+    ]
+  },
+  {
+    "id": "ruins-of-lordaeron",
+    "name": "Ruins of Lordaeron",
+    "source": "https://foreverdb.net/dungeon/2999-ruins-of-lordaeron",
+    "min": 15,
+    "max": 22,
+    "entry": null,
+    "zone": "Tirisfal Glades",
+    "coords": "63.3, 67.5",
+    "flight": "Undercity (Horde)",
+    "clear": "44 min · n=24",
+    "totalQuests": 13,
+    "classic": false,
+    "note": [
+      "Blizzard 15–20; istemci 15–22. Undercity üzerindeki avluya gir, sol taraftaki portalı bul. Alliance düşman bölgesinde dikkatli ilerlesin. 2 Kasım notlarına göre dungeon görevleri minimum 15; 6 Kasım Unending Torment düzeltmesi de bunu destekliyor. Captain nadir karşılaşmadır, Viktor isteğe bağlı dalga etkinliğidir.",
+      "Blizzard 15–20; client 15–22. Find the portal on the left of the ruined courtyard above Undercity. Alliance should plan for hostile territory. Nov 2 notes set dungeon quests to minimum 15; Nov 6 fixes Unending Torment. Captain is a rare encounter; Viktor is an optional wave event.",
+      "Blizzard 15–20; Client 15–22. Portal links im Hof oberhalb Undercity. Allianz sollte feindliches Gebiet einplanen. Laut 2. Nov. Quests ab Stufe 15, Unending Torment am 6. Nov. korrigiert. Captain selten, Viktor optionales Wellenereignis."
+    ],
+    "bosses": [
+      {
+        "name": "Witherfang",
+        "wing": "",
+        "abilities": "Leech Poison · spider adds",
+        "tip": [
+          "Devriye ile gelen örümcekleri önce temizle. Tank üzerindeki can emen zehri kaldır; mümkünse zehir temizleme görevi belirle.",
+          "Kill accompanying spiders first. Remove the life-draining poison from the tank where possible.",
+          "Begleitspinnen zuerst töten. Lebensentziehendes Gift am Tank möglichst entfernen."
+        ]
+      },
+      {
+        "name": "The Baron (The Butcher)",
+        "wing": "",
+        "abilities": "Skeleton guards · heavy melee",
+        "tip": [
+          "Muhafızları ayır veya önce öldür. Tankın canını yüksek tut; uygun stun ile baskıyı azalt. Horde için Abominable Head'i kontrol et.",
+          "Control or kill the guards. Keep tank health high and use available stuns. Horde check for Abominable Head.",
+          "Wachen kontrollieren oder töten. Tank hochheilen, Betäubungen nutzen. Horde auf Abominable Head achten."
+        ]
+      },
+      {
+        "name": "Lordaeron Captain",
+        "wing": "",
+        "abilities": "Rare encounter · community reports",
+        "tip": [
+          "Nadir karşılaşma; her koşuda bulunması garanti değil. Çevreyi temizle, tank hedefi sabit tutsun; özel yetenek dizisi doğrulanmadı.",
+          "Rare encounter, not guaranteed each run. Clear nearby enemies and tank steadily; specific abilities are unverified.",
+          "Seltener Gegner, nicht garantiert. Umgebung räumen und stabil tanken; Fähigkeiten nicht bestätigt."
+        ]
+      },
+      {
+        "name": "Viktor the Vile",
+        "wing": "",
+        "abilities": "Optional wave event",
+        "tip": [
+          "Lordamere Overlook yakınındaki etkileşimle başlayan dalgalardan önce can ve mana doldur. Ekleri kontrol et; son dalgada Viktor'a odaklan.",
+          "Rest before triggering the event near Lordamere Overlook. Control waves; focus Viktor when he appears.",
+          "Vor dem Ereignis nahe Lordamere Overlook regenerieren. Wellen kontrollieren, Viktor beim Erscheinen fokussieren."
+        ]
+      },
+      {
+        "name": "The Abandoned",
+        "wing": "",
+        "abilities": "Wave encounter",
+        "tip": [
+          "Market Street çevresini temizle. Dalga başlamadan mana doldur; yeni ekleri tankta topla ve kontrollü AoE kullan.",
+          "Clear the Market Street area. Rest before waves; gather new adds on the tank and use controlled AoE.",
+          "Market Street räumen. Vor Wellen regenerieren, Adds am Tank sammeln und kontrollierte AoE nutzen."
+        ]
+      },
+      {
+        "name": "Bjork",
+        "wing": "",
+        "abilities": "Mighty Blow · Anti-Magic Shield",
+        "tip": [
+          "Tank geri savrulmaya karşı duvara yakın dursun. Büyü DPS'i 3 saniyelik bağışıklıkta cooldown harcamasın; healer tank vuruşlarına hazırlansın.",
+          "Tank against knockback; casters save cooldowns during the three-second immunity. Heal tank spikes.",
+          "Tank gegen Rückstoß positionieren; Zauber-CDs während drei Sekunden Immunität sparen. Tankspitzen heilen."
+        ]
+      },
+      {
+        "name": "Rath'mael",
+        "wing": "",
+        "abilities": "Flamestrike · Fire Shield · ghouls",
+        "tip": [
+          "Flamestrike alanından çık, ek ghoulları önceliklendir. Tank Fire Shield hasarını takip etsin, healer grup hasarına hazırlansın.",
+          "Leave Flamestrike, prioritize ghoul adds. Account for Fire Shield and heal party damage.",
+          "Flamestrike meiden, Ghul-Adds priorisieren. Fire Shield beachten und Gruppenschaden heilen."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Witherbite Bracers",
+        "boss": "Witherfang",
+        "sample": "12/27",
+        "type": "seen"
+      },
+      {
+        "name": "Segmented Spider Leg",
+        "boss": "Witherfang",
+        "sample": "8/27",
+        "type": "seen"
+      },
+      {
+        "name": "Atrophic Girdle",
+        "boss": "Witherfang",
+        "sample": "6/27",
+        "type": "seen"
+      },
+      {
+        "name": "Rotmender's Garb",
+        "boss": "Witherfang",
+        "sample": "2/27",
+        "type": "seen"
+      },
+      {
+        "name": "Rotmender's Gloves",
+        "boss": "Witherfang",
+        "sample": "2/27",
+        "type": "seen"
+      },
+      {
+        "name": "Rotmender's Sash",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Shadowgem",
+        "boss": "Witherfang",
+        "sample": "4/27",
+        "type": "seen"
+      },
+      {
+        "name": "Birchwood Maul",
+        "boss": "Witherfang",
+        "sample": "3/27",
+        "type": "seen"
+      },
+      {
+        "name": "Heavy Shortbow",
+        "boss": "Witherfang",
+        "sample": "2/27",
+        "type": "seen"
+      },
+      {
+        "name": "Willow Belt",
+        "boss": "Witherfang",
+        "sample": "2/27",
+        "type": "seen"
+      },
+      {
+        "name": "Malachite",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Tigerseye",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Dwarven Hatchet",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Curved Dagger",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Spellbinder Pants",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Hunting Pants",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Veteran Leggings",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Seer's Cuffs",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Merc Sword",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Staunch Hammer",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Willow Gloves",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Willow Cape",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Willow Bracers",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Bard's Bracers",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Bard's Boots",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Simple Britches",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Simple Blouse",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Bandit Cloak",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Raider's Gauntlets",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Twin-bladed Axe",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Spellbinder Orb",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Simple Branch",
+        "boss": "Witherfang",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Bonerust Leggings",
+        "boss": "Bjork",
+        "sample": "11/27",
+        "type": "seen"
+      },
+      {
+        "name": "Tuskwrap Belt",
+        "boss": "Bjork",
+        "sample": "9/27",
+        "type": "seen"
+      },
+      {
+        "name": "Coldspire Staff",
+        "boss": "Rath'mael",
+        "sample": "10/28",
+        "type": "seen"
+      },
+      {
+        "name": "Hunting Gloves",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Seer's Boots",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Hunting Buckler",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Hillman's Belt",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Phoenix Pants",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Formula: Enchant Bracer - Minor Strength",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Formula: Enchant Weapon - Minor Beastslayer",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Formula: Enchant Bracer - Lesser Spirit",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Soldier's Leggings",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Bard's Gloves",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Bard's Buckler",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Raider's Cloak",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Scroll of Intellect",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Spellbinder Boots",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Spellbinder Bracers",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Red-speckled Mushroom",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Green Leather Bag",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Head of the Baron",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Bloodied Insignia",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Crest of Lordaeron",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Intact Limbs",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Highly Toxic Strain",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Abominable Head",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Calico Shoes",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Warped Leather Bracers",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Worn Mail Boots",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Simple Buckler",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Death Bindings",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Sergeant's Warhammer",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Corpse Chopper",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Rotmender's Treads",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      }
+    ],
+    "quests": [
+      {
+        "name": "Abominable Creatures",
+        "level": 21,
+        "faction": "Unknown",
+        "npc": "—",
+        "where": "Ruins of Lordaeron",
+        "goal": [
+          "Head of the Baron'ı Captain Truman'a götür.",
+          "Deliver Head of the Baron to Captain Truman.",
+          "Head of the Baron zu Captain Truman bringen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Captain Truman"
+      },
+      {
+        "name": "Unending Torment · 1",
+        "level": 21,
+        "faction": "Horde",
+        "npc": "Abominable Head",
+        "where": "The Baron drop",
+        "goal": [
+          "Başını Faranell'e götür.",
+          "Deliver the Abominable Head to Faranell.",
+          "Abominable Head zu Faranell bringen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Master Apothecary Faranell"
+      },
+      {
+        "name": "Unending Torment · 2",
+        "level": 21,
+        "faction": "Horde",
+        "npc": "Master Apothecary Faranell",
+        "where": "Undercity · 48.7, 69.4",
+        "goal": [
+          "Başı Othmar'ın bedenine götür.",
+          "Bring the head to Othmar's body.",
+          "Kopf zu Othmars Körper bringen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Othmar"
+      },
+      {
+        "name": "Unending Torment · 3",
+        "level": 21,
+        "faction": "Horde",
+        "npc": "Master Apothecary Faranell",
+        "where": "Undercity · 48.7, 69.4",
+        "goal": [
+          "Toxic Skullcap, Blisterweed ve Essence of Agony topla.",
+          "Gather Toxic Skullcap, Blisterweed and Essence of Agony.",
+          "Toxic Skullcap, Blisterweed und Essence of Agony sammeln."
+        ],
+        "minLevel": 15,
+        "turnIn": "Master Apothecary Faranell"
+      },
+      {
+        "name": "Unending Torment · 4",
+        "level": 21,
+        "faction": "Horde",
+        "npc": "Master Apothecary Faranell",
+        "where": "Undercity · 48.7, 69.4",
+        "goal": [
+          "Hissing Serum'u Othmar'ın üzerindeki düzeneğe uygula.",
+          "Use the Hissing Serum in the apparatus above Othmar.",
+          "Hissing Serum im Apparat über Othmar verwenden."
+        ],
+        "minLevel": 15,
+        "turnIn": "Master Apothecary Faranell"
+      },
+      {
+        "name": "A Frightened Request",
+        "level": 22,
+        "faction": "Horde",
+        "npc": "Tabitha Heartweaver",
+        "where": "Silverpine Forest · 44.5, 42.9",
+        "goal": [
+          "Edward Heartweaver'ın kayboluşunu araştır.",
+          "Investigate Edward Heartweaver's disappearance.",
+          "Edward Heartweavers Verschwinden untersuchen."
+        ],
+        "minLevel": 15
+      },
+      {
+        "name": "Bloodied Insignia",
+        "level": 22,
+        "faction": "Alliance",
+        "npc": "Bloodied Insignia",
+        "where": "Item-start",
+        "goal": [
+          "10 Bloodied Insignia'yı General Marcus Jonathan'a götür.",
+          "Deliver 10 Bloodied Insignias to General Marcus Jonathan.",
+          "10 Bloodied Insignias zu General Marcus Jonathan bringen."
+        ],
+        "minLevel": 15,
+        "turnIn": "General Marcus Jonathan · Stormwind"
+      },
+      {
+        "name": "Crest of Lordaeron · Alliance",
+        "level": 22,
+        "faction": "Alliance",
+        "npc": "Crest of Lordaeron",
+        "where": "Item-start",
+        "goal": [
+          "Crest'i Lady Dena Kennedy'ye götür.",
+          "Deliver the crest to Lady Dena Kennedy.",
+          "Wappen zu Lady Dena Kennedy bringen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Lady Dena Kennedy · Stormwind"
+      },
+      {
+        "name": "Crest of Lordaeron · Horde",
+        "level": 22,
+        "faction": "Horde",
+        "npc": "Crest of Lordaeron",
+        "where": "Item-start",
+        "goal": [
+          "Crest'i Oran Snakewrithe'a götür.",
+          "Deliver the crest to Oran Snakewrithe.",
+          "Wappen zu Oran Snakewrithe bringen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Oran Snakewrithe · Undercity"
+      },
+      {
+        "name": "Light's Justice",
+        "level": 22,
+        "faction": "Horde",
+        "npc": "Morbin Lightbane",
+        "where": "Undercity · 57.9, 89.6",
+        "goal": [
+          "25 Intact Limbs topla.",
+          "Collect 25 Intact Limbs.",
+          "25 Intact Limbs sammeln."
+        ],
+        "minLevel": 15,
+        "turnIn": "Morbin Lightbane"
+      },
+      {
+        "name": "Remember That I Love You",
+        "level": 22,
+        "faction": "Alliance",
+        "npc": "—",
+        "where": "Item-start location unverified",
+        "goal": [
+          "Blood-Stained Letter'ı Nightingale'e götür.",
+          "Deliver Blood-Stained Letter to Nightingale.",
+          "Blood-Stained Letter zu Nightingale bringen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Orphan Matron Nightingale · Stormwind"
+      },
+      {
+        "name": "The New Plague",
+        "level": 22,
+        "faction": "Unknown",
+        "npc": "Theodore Griffs",
+        "where": "Undercity · 46.6, 71.7",
+        "goal": [
+          "Witherfang'dan Highly Toxic Strain al.",
+          "Obtain Highly Toxic Strain from Witherfang.",
+          "Highly Toxic Strain von Witherfang beschaffen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Theodore Griffs"
+      },
+      {
+        "name": "The Wrath of Rath'mael",
+        "level": 22,
+        "faction": "Horde",
+        "npc": "Deathguard Kristof",
+        "where": "Tirisfal Glades · 65.3, 60.2",
+        "goal": [
+          "Rath'mael'i yen.",
+          "Defeat Rath'mael.",
+          "Rath'mael besiegen."
+        ],
+        "minLevel": 15,
+        "turnIn": "Deathguard Kristof"
+      }
+    ],
+    "extra": [],
+    "strategySources": [
+      [
+        "Icy Veins · Forever strategies",
+        "https://www.icy-veins.com/wow-forever/ruins-of-lordaeron-guide/"
+      ],
+      [
+        "Mobalytics · Forever route",
+        "https://mobalytics.gg/wow-forever/dungeons/ruins-of-lordaeron-dungeon-guide"
+      ],
+      [
+        "Warcraft Forever Wiki · encounter names",
+        "https://wowfwiki.com/wiki/Ruins_of_Lordaeron"
+      ]
+    ]
+  },
+  {
+    "id": "stockade",
+    "name": "Stormwind Stockade",
+    "source": "https://foreverdb.net/dungeon/34-stormwind-stockade",
+    "min": 24,
+    "max": 32,
+    "entry": 15,
+    "zone": "Stormwind City",
+    "coords": "50.4, 66.2",
+    "flight": "Stormwind (Alliance)",
+    "clear": "31 min · n=9",
+    "totalQuests": 6,
+    "classic": true,
+    "note": [
+      "Mage Quarter yakınındaki kanal girişine git; alternatif harita koordinatı Elwynn Forest 19.8, 35.5. Alliance görevlerini önceden topla. Hücreleri tek tek çek, kaçan Defias ve Fear nedeniyle zincir pull yapma. Kaynağın eski beta level cap uyarısı güncel erişim bilgisi olarak kullanılmadı.",
+      "Enter near the Mage Quarter canal; alternate map coordinates Elwynn Forest 19.8, 35.5. Collect Alliance quests first. Pull cells individually and prevent runner/fear chain pulls. Old beta-cap warning is not treated as current access status.",
+      "Eingang am Kanal nahe Mage Quarter; alternative Kartenkoordinaten Elwynn Forest 19.8, 35.5. Allianz-Quests vorher sammeln. Zellen einzeln ziehen und Kettenpulls durch Flucht/Fear vermeiden. Alte Beta-Levelgrenze nicht als aktuell übernommen."
+    ],
+    "bosses": [
+      {
+        "name": "Targorr the Dread",
+        "wing": "",
+        "abilities": "Dual Wield · Enrage",
+        "tip": [
+          "Önce hücre çevresini temizle. %30 altında Enrage için tank savunması ve healer mana rezervi hazır olsun.",
+          "Clear the cell first. Prepare tank defensives and healing for Enrage below 30%.",
+          "Zelle räumen. Tank-CDs und Heilung für Enrage unter 30% bereithalten."
+        ]
+      },
+      {
+        "name": "Kam Deepfury",
+        "wing": "",
+        "abilities": "Heavy melee · nearby inmates",
+        "tip": [
+          "Tank Kam'ı temiz koridora çekip sabit tutsun; ek mahkûmların katılmasını önle. Yakın dövüş hasarına karşı tankı destekle.",
+          "Pull Kam into a cleared corridor, prevent extra inmates joining, and heal through melee damage.",
+          "Kam in geräumten Korridor ziehen, weitere Insassen vermeiden und Nahkampfschaden heilen."
+        ]
+      },
+      {
+        "name": "Hamhock",
+        "wing": "",
+        "abilities": "Chain Lightning · Bloodlust",
+        "tip": [
+          "Chain Lightning'i kes, birbirinden aralıklı dur. Bloodlust sırasında tankın hasarı artar; boss'a odaklan.",
+          "Interrupt Chain Lightning and spread. Focus Hamhock; tank takes heavier damage during Bloodlust.",
+          "Chain Lightning unterbrechen und verteilen. Hamhock fokussieren; mehr Tankschaden bei Bloodlust."
+        ]
+      },
+      {
+        "name": "Dextren Ward",
+        "wing": "",
+        "abilities": "Intimidating Shout · Strike",
+        "tip": [
+          "Boss'u boş alana çek, Fear ile ek pull olmasın. Fear Ward veya Tremor Totem varsa kullan; ranged hasarı sürdürsün.",
+          "Fight in cleared space to avoid fear pulls. Use Fear Ward or Tremor Totem where available; ranged keep attacking.",
+          "Im geräumten Bereich kämpfen. Fear Ward oder Tremor Totem nutzen; Fernkämpfer weiter angreifen."
+        ]
+      },
+      {
+        "name": "Bazil Thredd",
+        "wing": "",
+        "abilities": "Melee · close-range control",
+        "tip": [
+          "Oda ve bitişik hücreleri temizle. Tank boss'u gruptan ayrı tutup kontrol etkisi sonrası threat'i yeniden kursun; DPS kontrollü hasar versin.",
+          "Clear nearby cells. Tank away from the group and recover threat after control effects; keep damage focused.",
+          "Nachbarzellen räumen. Boss getrennt tanken, nach Kontrolleffekten Bedrohung sichern; Schaden bündeln."
+        ]
+      }
+    ],
+    "loot": [
+      {
+        "name": "Blackrock Harness",
+        "boss": "Targorr the Dread",
+        "sample": "10/20",
+        "type": "seen",
+        "slot": "Chest",
+        "itemType": "Leather",
+        "requiredLevel": 21
+      },
+      {
+        "name": "Executioner Mantle",
+        "boss": "Targorr the Dread",
+        "sample": "5/20",
+        "type": "seen",
+        "slot": "Shoulder",
+        "itemType": "Leather",
+        "requiredLevel": 21
+      },
+      {
+        "name": "Dark Horde Band",
+        "boss": "Targorr the Dread",
+        "sample": "5/20",
+        "type": "seen",
+        "slot": "Finger",
+        "itemType": "Accessory",
+        "requiredLevel": 21
+      },
+      {
+        "name": "Defias Renegade Ring",
+        "boss": "Targorr the Dread",
+        "sample": "4/20",
+        "type": "seen",
+        "slot": "Finger",
+        "itemType": "Accessory",
+        "requiredLevel": 21
+      },
+      {
+        "name": "Plans: Guard's Chain Leggings",
+        "boss": "Targorr the Dread",
+        "sample": "2/20",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Crusader's Chain Leggings",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Defender's Leather Pants",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Sealed Journeyman's Writ",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Azora's Will",
+        "boss": "Targorr the Dread",
+        "sample": "2/20",
+        "type": "seen"
+      },
+      {
+        "name": "Battering Hammer",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Mighty Iron Hammer",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Shimmering Trousers",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Shimmering Sash",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Fortified Boots",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Fortified Bracers",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Demon Band",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Red Wool Bandana",
+        "boss": "Targorr the Dread",
+        "sample": "5/20",
+        "type": "seen"
+      },
+      {
+        "name": "Head of Targorr",
+        "boss": "Targorr the Dread",
+        "sample": "5/20",
+        "type": "seen"
+      },
+      {
+        "name": "Wool Cloth",
+        "boss": "Targorr the Dread",
+        "sample": "4/20",
+        "type": "seen"
+      },
+      {
+        "name": "Linen Cloth",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Silk Cloth",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Warped Blade",
+        "boss": "Targorr the Dread",
+        "sample": "2/20",
+        "type": "seen"
+      },
+      {
+        "name": "Brocade Shoes",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Cedar Walking Stick",
+        "boss": "Targorr the Dread",
+        "sample": "1/20",
+        "type": "seen"
+      },
+      {
+        "name": "Bridgebreaker Bindings",
+        "boss": "Kam Deepfury",
+        "sample": "9/17",
+        "type": "seen",
+        "slot": "Wrist",
+        "itemType": "Cloth",
+        "requiredLevel": 24
+      },
+      {
+        "name": "Kam's Walking Stick",
+        "boss": "Kam Deepfury",
+        "sample": "5/17",
+        "type": "seen",
+        "slot": "Two-Hand",
+        "itemType": "Staff",
+        "requiredLevel": 24
+      },
+      {
+        "name": "Demolition Girdle",
+        "boss": "Kam Deepfury",
+        "sample": "3/17",
+        "type": "seen",
+        "slot": "Waist",
+        "itemType": "Leather",
+        "requiredLevel": 24
+      },
+      {
+        "name": "Pattern: Filigreed Flame Circlet",
+        "boss": "Kam Deepfury",
+        "sample": "2/17",
+        "type": "seen"
+      },
+      {
+        "name": "Sharpened Cutlery",
+        "boss": "Kam Deepfury",
+        "sample": "1/17",
+        "type": "seen"
+      },
+      {
+        "name": "Silver-thread Cloak",
+        "boss": "Kam Deepfury",
+        "sample": "2/17",
+        "type": "seen"
+      },
+      {
+        "name": "Waylaid Crate: Journeyman Parts",
+        "boss": "Kam Deepfury",
+        "sample": "2/17",
+        "type": "seen"
+      },
+      {
+        "name": "Moss Agate",
+        "boss": "Kam Deepfury",
+        "sample": "1/17",
+        "type": "seen"
+      },
+      {
+        "name": "Repurposed Rack",
+        "boss": "Hamhock",
+        "sample": "15/28",
+        "type": "seen"
+      },
+      {
+        "name": "Hamhock's Cleaver",
+        "boss": "Hamhock",
+        "sample": "8/28",
+        "type": "seen"
+      },
+      {
+        "name": "Ogre Grips",
+        "boss": "Hamhock",
+        "sample": "5/28",
+        "type": "seen"
+      },
+      {
+        "name": "Defias Renegade Ring",
+        "boss": "Hamhock",
+        "sample": "1/28",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Totemic Leather Helm",
+        "boss": "Hamhock",
+        "sample": "1/28",
+        "type": "seen"
+      },
+      {
+        "name": "Battleforge Shoulderguards",
+        "boss": "Hamhock",
+        "sample": "2/28",
+        "type": "seen"
+      },
+      {
+        "name": "Chrome Ring",
+        "boss": "Hamhock",
+        "sample": "2/28",
+        "type": "seen"
+      },
+      {
+        "name": "Battlesmasher",
+        "boss": "Hamhock",
+        "sample": "2/28",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Gray Woolen Robe",
+        "boss": "Hamhock",
+        "sample": "1/28",
+        "type": "seen"
+      },
+      {
+        "name": "Lambent Scale Bracers",
+        "boss": "Hamhock",
+        "sample": "1/28",
+        "type": "seen"
+      },
+      {
+        "name": "Plans: Veteran's Chain Helm",
+        "boss": "Hamhock",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Forest Leather Boots",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Bright Pants",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Bright Bracers",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Hand of Dextren Ward",
+        "boss": "Dextren Ward",
+        "sample": "8/27",
+        "type": "seen"
+      },
+      {
+        "name": "Red Wool Bandana",
+        "boss": "Dextren Ward",
+        "sample": "8/27",
+        "type": "seen"
+      },
+      {
+        "name": "Wool Cloth",
+        "boss": "Dextren Ward",
+        "sample": "7/27",
+        "type": "seen"
+      },
+      {
+        "name": "Linen Cloth",
+        "boss": "Dextren Ward",
+        "sample": "3/27",
+        "type": "seen"
+      },
+      {
+        "name": "Silk Cloth",
+        "boss": "Dextren Ward",
+        "sample": "3/27",
+        "type": "seen"
+      },
+      {
+        "name": "Healing Potion",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Melon Juice",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Linked Chain Cloak",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Brocade Gloves",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Gouging Pick",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Box Shield",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Hunting Knife",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Decapitating Sword",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Defender Boots",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Defender Leggings",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Scouting Tunic",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Bandit Jerkin",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Superior Cloak",
+        "boss": "Dextren Ward",
+        "sample": "1/27",
+        "type": "seen"
+      },
+      {
+        "name": "Wooden Maul",
+        "boss": "Bazil Thredd",
+        "sample": "1/16",
+        "type": "seen"
+      },
+      {
+        "name": "Warped Blade",
+        "boss": "Bazil Thredd",
+        "sample": "1/16",
+        "type": "seen"
+      },
+      {
+        "name": "Bludgeoning Cudgel",
+        "boss": "Bazil Thredd",
+        "sample": "1/16",
+        "type": "seen"
+      },
+      {
+        "name": "Shiny War Axe",
+        "boss": "Bazil Thredd",
+        "sample": "1/16",
+        "type": "seen"
+      },
+      {
+        "name": "Box Shield",
+        "boss": "Bazil Thredd",
+        "sample": "1/16",
+        "type": "seen"
+      },
+      {
+        "name": "Hunting Knife",
+        "boss": "Bazil Thredd",
+        "sample": "1/16",
+        "type": "seen"
+      },
+      {
+        "name": "Black Velvet Robes",
+        "boss": "Defias Prisoner (trash)",
+        "sample": "2×",
+        "type": "seen"
+      },
+      {
+        "name": "Forest Leather Bracers",
+        "boss": "Defias Prisoner (trash)",
+        "sample": "5×",
+        "type": "seen"
+      },
+      {
+        "name": "Lambent Scale Cloak",
+        "boss": "Defias Prisoner (trash)",
+        "sample": "5×",
+        "type": "seen"
+      },
+      {
+        "name": "Precision Bow",
+        "boss": "Defias Prisoner (trash)",
+        "sample": "8×",
+        "type": "seen"
+      },
+      {
+        "name": "Pattern: Spider Silk Slippers",
+        "boss": "Defias Prisoner (trash)",
+        "sample": "2×",
+        "type": "seen"
+      },
+      {
+        "name": "Red Wool Cloak",
+        "boss": "",
+        "sample": "",
+        "type": "seen"
+      },
+      {
+        "name": "Emblazoned Cloak",
+        "boss": "",
+        "sample": "4×",
+        "type": "seen"
+      },
+      {
+        "name": "Shimmering Boots",
+        "boss": "",
+        "sample": "2×",
+        "type": "seen"
+      }
+    ],
+    "quests": [
+      {
+        "name": "What Comes Around...",
+        "level": 25,
+        "faction": "Alliance",
+        "npc": "Guard Berton",
+        "where": "Lakeshire · 21.3, 46.7",
+        "goal": [
+          "Targorr'un başını getir.",
+          "Bring Targorr's head.",
+          "Targorrs Kopf bringen."
+        ],
+        "minLevel": 22,
+        "turnIn": "Guard Berton"
+      },
+      {
+        "name": "Crime and Punishment",
+        "level": 26,
+        "faction": "Alliance",
+        "npc": "Councilman Millstipe",
+        "where": "Darkshire · 72.0, 47.7",
+        "goal": [
+          "Hand of Dextren Ward'ı getir.",
+          "Recover Hand of Dextren Ward.",
+          "Hand of Dextren Ward beschaffen."
+        ],
+        "minLevel": 22,
+        "turnIn": "Councilman Millstipe"
+      },
+      {
+        "name": "Quell the Uprising",
+        "level": 26,
+        "faction": "Alliance",
+        "npc": "Warden Thelwater",
+        "where": "Stormwind City · 51.6, 69.4",
+        "goal": [
+          "10 Defias Prisoner, 8 Convict, 8 Insurgent öldür.",
+          "Defeat 10 Prisoners, 8 Convicts and 8 Insurgents.",
+          "10 Prisoners, 8 Convicts und 8 Insurgents besiegen."
+        ],
+        "minLevel": 22,
+        "turnIn": "Warden Thelwater"
+      },
+      {
+        "name": "The Color of Blood",
+        "level": 26,
+        "faction": "Alliance",
+        "npc": "Nikova Raskol",
+        "where": "Stormwind City · 73.5, 60.4",
+        "goal": [
+          "10 Red Wool Bandana topla.",
+          "Collect 10 Red Wool Bandanas.",
+          "10 Red Wool Bandanas sammeln."
+        ],
+        "minLevel": 22,
+        "turnIn": "Nikova Raskol"
+      },
+      {
+        "name": "The Fury Runs Deep",
+        "level": 27,
+        "faction": "Alliance",
+        "npc": "Motley Garmason",
+        "where": "Wetlands · 49.7, 18.3",
+        "goal": [
+          "Önce The Dark Iron War; Kam Deepfury'nin başını getir.",
+          "Complete The Dark Iron War first; bring Kam Deepfury's head.",
+          "Zuerst The Dark Iron War abschließen; Kam Deepfurys Kopf bringen."
+        ],
+        "minLevel": 22,
+        "turnIn": "Motley Garmason"
+      },
+      {
+        "name": "The Stockade Riots",
+        "level": 29,
+        "faction": "Alliance",
+        "npc": "Warden Thelwater",
+        "where": "Stormwind City · 51.6, 69.4",
+        "goal": [
+          "Bazil Thredd ön görevinden sonra başını teslim et.",
+          "After the Bazil Thredd prerequisite, return his head.",
+          "Nach der Vorquest Bazil Thredd seinen Kopf abgeben."
+        ],
+        "minLevel": 16,
+        "turnIn": "Warden Thelwater"
+      }
+    ],
+    "extra": [
+      "What Comes Around... — Lucine Longsword / Hardened Root Staff",
+      "Crime and Punishment — Ambassador's Boots / Darkshire Mail Leggings",
+      "The Fury Runs Deep — Belt of Vindication / Headbasher"
     ]
   }
 ];

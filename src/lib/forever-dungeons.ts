@@ -8,8 +8,8 @@ export const dungeons:DungeonEntry[]=[
     "id": "hall-of-thanes",
     "name": "Hall of Thanes",
     "min": 13,
-    "max": 18,
-    "zone": "Dun Morogh / Ironforge",
+    "max": 20,
+    "zone": "Ironforge",
     "faction": "Alliance",
     "kind": "new",
     "group": 5,
@@ -19,13 +19,13 @@ export const dungeons:DungeonEntry[]=[
       "Königliche Grabkammern unter Ironforge."
     ],
     "access": [
-      "Ironforge içinden ulaşılır; Horde grubu düşman başkentinden geçer.",
-      "Enter through Ironforge; Horde groups cross a hostile capital.",
-      "Zugang durch Ironforge; Horde-Gruppen durchqueren eine feindliche Hauptstadt."
+      "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron paketlerini önceden temizle.",
+      "Blizzard recommends 13–18; client 13–20. Descend into Old Ironforge from the left of the throne room. Coordinates are rounded. Second boss: Infurnus in client, Magmatus in player guides. Clear Dark Iron packs before the final fear encounter.",
+      "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Old Ironforge hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dark-Iron-Gruppen vor dem Endkampf räumen."
     ],
     "bosses": [
       "Faldrim Anvilmar",
-      "Magmatus",
+      "Infurnus (Magmatus)",
       "Plunder",
       "Durgen Dirgehammer"
     ],
@@ -46,17 +46,23 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Cleft of Shadow · /way 52.0 49.0",
-      "Cleft of Shadow · /way 52.0 49.0",
-      "Cleft of Shadow · /way 52.0 49.0"
+      "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg ve Searing Blade caster paketlerini ayrı çek, mana molası ver.",
+      "Enter in the Cleft of Shadow. Horde have easy city access; Alliance must cross hostile territory. Separate trogg and cultist caster packs and stop for mana.",
+      "Eingang in der Cleft of Shadow. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
+    ],
+    "bosses": [
+      "Oggleflint",
+      "Taragaman the Hungerer",
+      "Jergosh the Invoker",
+      "Bazzalan"
     ]
   },
   {
     "id": "ruins-of-lordaeron",
     "name": "Ruins of Lordaeron",
     "min": 15,
-    "max": 20,
-    "zone": "Tirisfal Glades / Undercity",
+    "max": 22,
+    "zone": "Tirisfal Glades",
     "faction": "Horde",
     "kind": "new",
     "group": 5,
@@ -66,17 +72,18 @@ export const dungeons:DungeonEntry[]=[
       "Geißel und Nekromanten in den Ruinen Lordaerons."
     ],
     "access": [
-      "Undercity üzerindeki kalıntılardan ulaşılır; Alliance için düşman bölgesidir.",
-      "Access the ruins above Undercity; hostile territory for Alliance.",
-      "Zugang über die Ruinen oberhalb Undercitys; für die Allianz feindliches Gebiet."
+      "Blizzard 15–20; istemci 15–22. Undercity üzerindeki avluya gir, sol taraftaki portalı bul. Alliance düşman bölgesinde dikkatli ilerlesin. 2 Kasım notlarına göre dungeon görevleri minimum 15; 6 Kasım Unending Torment düzeltmesi de bunu destekliyor. Captain nadir karşılaşmadır, Viktor isteğe bağlı dalga etkinliğidir.",
+      "Blizzard 15–20; client 15–22. Find the portal on the left of the ruined courtyard above Undercity. Alliance should plan for hostile territory. Nov 2 notes set dungeon quests to minimum 15; Nov 6 fixes Unending Torment. Captain is a rare encounter; Viktor is an optional wave event.",
+      "Blizzard 15–20; Client 15–22. Portal links im Hof oberhalb Undercity. Allianz sollte feindliches Gebiet einplanen. Laut 2. Nov. Quests ab Stufe 15, Unending Torment am 6. Nov. korrigiert. Captain selten, Viktor optionales Wellenereignis."
     ],
     "bosses": [
       "Witherfang",
-      "The Baron",
+      "The Baron (The Butcher)",
+      "Lordaeron Captain",
       "Viktor the Vile",
       "The Abandoned",
       "Bjork",
-      "Rath’mael"
+      "Rath'mael"
     ],
     "questRewards": [
       "The Stitcher",
@@ -136,16 +143,6 @@ export const dungeons:DungeonEntry[]=[
     ]
   },
   {
-    "id": "stockade",
-    "name": "The Stockade",
-    "min": 22,
-    "max": 30,
-    "zone": "Stormwind",
-    "faction": "Alliance",
-    "kind": "classic",
-    "group": 5
-  },
-  {
     "id": "blackfathom-deeps",
     "name": "Blackfathom Deeps",
     "min": 24,
@@ -162,6 +159,28 @@ export const dungeons:DungeonEntry[]=[
       "Old Serra'kis",
       "Twilight Lord Kelris",
       "Aku'mai"
+    ]
+  },
+  {
+    "id": "stockade",
+    "name": "The Stockade",
+    "min": 24,
+    "max": 32,
+    "zone": "Stormwind City",
+    "faction": "Alliance",
+    "kind": "classic",
+    "group": 5,
+    "access": [
+      "Mage Quarter yakınındaki kanal girişine git; alternatif harita koordinatı Elwynn Forest 19.8, 35.5. Alliance görevlerini önceden topla. Hücreleri tek tek çek, kaçan Defias ve Fear nedeniyle zincir pull yapma. Kaynağın eski beta level cap uyarısı güncel erişim bilgisi olarak kullanılmadı.",
+      "Enter near the Mage Quarter canal; alternate map coordinates Elwynn Forest 19.8, 35.5. Collect Alliance quests first. Pull cells individually and prevent runner/fear chain pulls. Old beta-cap warning is not treated as current access status.",
+      "Eingang am Kanal nahe Mage Quarter; alternative Kartenkoordinaten Elwynn Forest 19.8, 35.5. Allianz-Quests vorher sammeln. Zellen einzeln ziehen und Kettenpulls durch Flucht/Fear vermeiden. Alte Beta-Levelgrenze nicht als aktuell übernommen."
+    ],
+    "bosses": [
+      "Targorr the Dread",
+      "Kam Deepfury",
+      "Hamhock",
+      "Dextren Ward",
+      "Bazil Thredd"
     ]
   },
   {
