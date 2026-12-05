@@ -1,4 +1,5 @@
 import {classicDungeonDetails} from "./classic-dungeon-details";
+import {auditedQuests} from "./dungeon-quest-improvements";
 import {rfkQuests,rfkSources,rfkGuideLoot,rfkRareBosses} from "./rfk-guide";
 // Selected factual records from indexed ForeverDB pages and its dungeon overview, checked 2026-12-05.
 // Counts and samples belong to the retrieved snapshots, not live synchronization.
@@ -5740,5 +5741,10 @@ export const dungeonDetails:DungeonDetail[]=[
     "prep": []
   }
 ];
-export function getDungeonDetail(id:string){return [...dungeonDetails,...classicDungeonDetails].find(d=>d.id===(id.startsWith("sm-")?"scarlet-monastery":id.startsWith("maraudon-")?"maraudon":id))}
+export function getDungeonDetail(id:string){
+ const d=[...dungeonDetails,...classicDungeonDetails].find(d=>d.id===(id.startsWith("sm-")?"scarlet-monastery":id.startsWith("maraudon-")?"maraudon":id));
+ if(!d)return undefined;
+ const quests=auditedQuests(id,d.quests);
+ return quests===d.quests?d:{...d,quests,totalQuests:null};
+}
 export function dungeonWing(id:string){return ({"sm-graveyard":"Graveyard","sm-library":"Library","sm-armory":"Armory","sm-cathedral":"Cathedral","maraudon-foulspore":"Orange","maraudon-wicked":"Purple","maraudon-earth":"Earth Song Falls"} as Record<string,string>)[id]??""}
