@@ -1,5 +1,4 @@
-import type {DungeonDetail,LocalText} from "./dungeon-details";
-type Q=DungeonDetail["quests"][number];
+import type {LocalText} from "./dungeon-details";
 type Access={route:LocalText;coords?:string;flight?:string;source?:string;warning?:LocalText};
 const a=(tr:string,en:string,de:string,coords?:string,flight?:string,source?:string):Access=>({route:[tr,en,de],coords,flight,source});
 const general="https://undying.app/guides/dungeons",forever="https://raiddex.com/en/wow-forever/guides/dungeon-guide";
@@ -34,6 +33,12 @@ export const dungeonAccess:Record<string,Access>={
 };
 export function getDungeonAccess(id:string){return dungeonAccess[id.startsWith("sm-")?"scarlet-monastery":id.startsWith("maraudon-")?"maraudon":id.endsWith("-blackrock")?"blackrock-spire":id]}
 export const questAudit:Record<string,{guide?:string;database?:string;category?:number;scope?:LocalText}> = {
+ "ragefire-chasm":{guide:"https://www.icy-veins.com/wow-forever/ragefire-chasm-quests/",database:"https://db.icy-veins.com/wow-forever/quests/zones/ragefire-chasm/",category:6},
+ "hall-of-thanes":{guide:"https://www.icy-veins.com/wow-forever/hall-of-thanes-quests/",database:"https://db.icy-veins.com/wow-forever/quests/zones/the-hall-of-thanes/",category:4},
+ "ruins-of-lordaeron":{guide:"https://www.icy-veins.com/wow-forever/ruins-of-lordaeron-quests/",database:"https://db.icy-veins.com/wow-forever/quests/zones/ruins-of-lordaeron/",category:13},
+ "stockade":{guide:"https://www.icy-veins.com/wow-forever/the-stockade-quests",database:"https://db.icy-veins.com/wow-forever/quests/zones/the-stockade/",category:6},
+ "shadowfang-keep":{guide:"https://www.icy-veins.com/wow-forever/shadowfang-keep-quests/"},
+ "scarlet-monastery":{guide:"https://www.icy-veins.com/wow-forever/scarlet-monastery-library-quests"},
  "wailing-caverns":{guide:"https://www.icy-veins.com/wow-forever/wailing-caverns-quests"},
  "deadmines":{guide:"https://www.icy-veins.com/wow-forever/deadmines-quests/",database:"https://db.icy-veins.com/wow-forever/quests/zones/the-deadmines/",category:6},
  "blackfathom-deeps":{guide:"https://www.icy-veins.com/wow-forever/blackfathom-deeps-quests",database:"https://db.icy-veins.com/wow-forever/quests/zones/blackfathom-deeps/",category:13},
@@ -44,9 +49,9 @@ export const questAudit:Record<string,{guide?:string;database?:string;category?:
  "maraudon":{guide:"https://www.icy-veins.com/wow-forever/maraudon-quests",database:"https://db.icy-veins.com/wow-forever/quests/zones/maraudon/",category:13},
  "sunken-temple":{guide:"https://www.icy-veins.com/wow-forever/sunken-temple-quests",database:"https://db.icy-veins.com/wow-forever/quests/zones/sunken-temple/",category:9,scope:["9 sınıfın ayrı quest zinciri var; sınıf rehberi bağlantısını kullan.","All nine classes have separate quest chains; see the class quest guide.","Alle neun Klassen haben eigene Questketten; siehe Klassenguide."]},
  "blackrock-depths":{guide:"https://www.icy-veins.com/wow-forever/blackrock-depths-quests",database:"https://db.icy-veins.com/wow-forever/quests/zones/blackrock-depths/",category:45},
- "lower-blackrock":{database:"https://db.icy-veins.com/wow-forever/quests/zones/blackrock-spire/",category:38},
- "upper-blackrock":{database:"https://db.icy-veins.com/wow-forever/quests/zones/blackrock-spire/",category:38},
- "dire-maul":{database:"https://db.icy-veins.com/wow-forever/quests/zones/dire-maul/",category:47},
- "scholomance":{database:"https://db.icy-veins.com/wow-forever/quests/zones/scholomance/",category:13},
- "stratholme":{database:"https://db.icy-veins.com/wow-forever/quests/zones/stratholme/",category:17}
+ "lower-blackrock":{guide:"https://www.wowhead.com/forever/guide/lower-blackrock-spire-dungeon-overview-location-rewards",database:"https://db.icy-veins.com/wow-forever/quests/zones/blackrock-spire/",category:38},
+ "upper-blackrock":{guide:"https://www.wowhead.com/forever/guide/upper-blackrock-spire-dungeon-overview-location-rewards",database:"https://db.icy-veins.com/wow-forever/quests/zones/blackrock-spire/",category:38},
+ "dire-maul":{guide:"https://www.wowhead.com/forever/guide/dire-maul-warpwood-quarter-east-dungeon-overview-location-rewards",database:"https://db.icy-veins.com/wow-forever/quests/zones/dire-maul/",category:47},
+ "scholomance":{guide:"https://www.wowhead.com/forever/guide/scholomance-dungeon-overview-location-rewards",database:"https://db.icy-veins.com/wow-forever/quests/zones/scholomance/",category:13},
+ "stratholme":{guide:"https://mobalytics.gg/wow-forever/dungeons/stratholme-undead-dungeon-guide",database:"https://db.icy-veins.com/wow-forever/quests/zones/stratholme/",category:17}
 };
