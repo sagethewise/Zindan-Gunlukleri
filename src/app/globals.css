@@ -749,3 +749,37 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
 .dd-wow-picker .dd-edition-art{height:clamp(135px,19vw,215px)}
 .dd-catalog-crumbs{margin:3px 0 12px;padding:0 2px}
 @media(max-width:520px){.dd-breadcrumbs{font-size:11px;margin-bottom:10px}.dd-breadcrumbs li{gap:4px}.dd-breadcrumbs li+li{margin-left:4px}.dd-breadcrumbs a{min-height:32px}.dd-wow-picker .dd-edition-art{height:100%;min-height:132px}}
+
+
+/* Dungeon detail quick filters: scoped, responsive, independent of completion tracking. */
+.dd-dalaran .dd-quick-filters{display:grid;gap:12px;padding:14px;border:1px solid #40566a;border-radius:10px;background:#101d2a;min-width:0}
+.dd-dalaran .dd-quick-search{display:flex;align-items:center;gap:10px;min-height:44px;border:1px solid #60778c;border-radius:7px;background:#0c1723;padding:0 12px;color:#b9cbdc}
+.dd-dalaran .dd-quick-search:focus-within{border-color:#e0c38a;box-shadow:0 0 0 2px #e0c38a22}
+.dd-dalaran .dd-quick-search input{flex:1;min-width:0;width:100%;background:transparent;border:0;color:#eef3f8;outline:0;font-size:14px;min-height:42px}
+.dd-dalaran .dd-quick-search input::-webkit-search-cancel-button{display:none}
+.dd-dalaran .dd-quick-search button{width:30px;height:30px;display:grid;place-items:center;flex-shrink:0;border:0;background:transparent;color:#b9cbdc;cursor:pointer}
+.dd-dalaran .dd-quick-controls{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;min-width:0}
+.dd-dalaran .dd-quick-chipgroup{display:grid;gap:6px;min-width:0}
+.dd-dalaran .dd-quick-label,.dd-dalaran .dd-quick-selects label{font-size:12px;font-weight:600;color:#b9cbdc}
+.dd-dalaran .dd-quick-chips{display:flex;gap:5px;flex-wrap:wrap}
+.dd-dalaran .dd-quick-chips button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border:1px solid #425a70;border-radius:7px;color:#dce6f1;background:#182a3a;font-size:12px;font-weight:600;cursor:pointer}
+.dd-dalaran .dd-quick-chips button:hover{border-color:#8aa1b5;background:#20384b}
+.dd-dalaran .dd-quick-chips button[aria-pressed=true]{background:#304439;border-color:#8fc5a5;color:#dbf4e4}
+.dd-dalaran .dd-quick-chips button small{font-size:10px;color:inherit;opacity:.85;font-variant-numeric:tabular-nums}
+.dd-dalaran .dd-quick-selects{display:flex;gap:10px;flex-wrap:wrap;flex:1 1 100%;min-width:0}
+.dd-dalaran .dd-quick-selects label{display:grid;gap:6px;flex:1 1 155px;min-width:0;max-width:100%}
+.dd-dalaran .dd-quick-selects select{min-height:40px;width:100%;max-width:100%;min-width:0;background-color:#142332;color:#e8eff6;border:1px solid #526b80;border-radius:7px;padding:8px 34px 8px 12px;font-size:13px}
+.dd-dalaran .dd-quick-footer,.dd-dalaran .dd-quick-progress{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#bdcddd;font-size:12px}
+.dd-dalaran .dd-quick-footer{border-top:1px solid #314658;padding-top:10px}
+.dd-dalaran .dd-quick-footer strong{color:#f0d59d;font-size:15px;font-variant-numeric:tabular-nums}
+.dd-dalaran .dd-quick-clear{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:6px 9px;background:transparent;border:1px solid transparent;border-radius:6px;color:#c6d8e7;font-size:12px;cursor:pointer}
+.dd-dalaran .dd-quick-clear:hover:not(:disabled){border-color:#627c91;background:#243849}
+.dd-dalaran .dd-quick-clear:disabled{opacity:.4;cursor:default}
+.dd-dalaran .dd-quick-empty{display:grid;justify-items:center;text-align:center;gap:9px;padding:22px 14px;border:1px dashed #526b80;border-radius:9px;background:#101d2a;color:#c1d0dd}
+.dd-dalaran .dd-quick-empty button{padding:8px 12px;border:1px solid #60778c;border-radius:6px;background:#1d3446;color:#e1eaf4;font-size:12px}
+.dd-dalaran .dd-quick-filters button:focus-visible,.dd-dalaran .dd-quick-filters select:focus-visible,.dd-dalaran .dd-quick-clear:focus-visible,.dd-dalaran .dd-quick-empty button:focus-visible{outline:2px solid #d9bf87;outline-offset:2px}
+.dd-dalaran .dd-dalaran-boss.is-completed,.dd-dalaran .dd-dalaran-quests article.is-completed{border-color:#659e7a;background:#172b29}
+.dd-dalaran .dd-dalaran-boss.is-completed .dd-dalaran-index{background:#315d45;color:#dbf3e4}
+.dd-dalaran .dd-dalaran-boss summary>div{min-width:0}
+.dd-dalaran .dd-dalaran-boss summary strong{overflow-wrap:anywhere}
+@media(max-width:560px){.dd-dalaran .dd-quick-filters{padding:11px;gap:10px}.dd-dalaran .dd-quick-controls{display:grid;gap:10px}.dd-dalaran .dd-quick-chips button{min-height:40px;padding:7px 10px}.dd-dalaran .dd-quick-selects{gap:8px}.dd-dalaran .dd-quick-selects label{flex-basis:135px}.dd-dalaran .dd-quick-clear{min-height:40px}.dd-dalaran .dd-quick-search{min-height:44px}}
