@@ -20,7 +20,7 @@ const usefulCopy={
 const roleIcons=[BriefcaseBusiness,Code2,MoonStar] as const;
 export default function Footer(){
   const locale=localeFromPath(usePathname()); const m=messages[locale]; const creator=creatorCopy[locale]; const useful=usefulCopy[locale];
-  const wow=localizedPath(locale,"games","hub/world-of-warcraft");
+  const wow=localizedPath(locale,"games","hub/world-of-warcraft-forever");
   const trademark={tr:"World of Warcraft, Blizzard Entertainment, Inc. şirketinin ticari markası veya tescilli ticari markasıdır. Dungeon Diaries bağımsız bir hayran sitesidir; Blizzard ile bağlantılı değildir ve Blizzard tarafından onaylanmamıştır.",en:"World of Warcraft is a trademark or registered trademark of Blizzard Entertainment, Inc. Dungeon Diaries is an independent fan site and is not affiliated with or endorsed by Blizzard.",de:"World of Warcraft ist eine Marke oder eingetragene Marke von Blizzard Entertainment, Inc. Dungeon Diaries ist eine unabhängige Fanseite und steht weder mit Blizzard in Verbindung noch wird sie von Blizzard unterstützt."}[locale];
   return <footer className="dd-footer dd-footer-compact">
     <div className="max-w-6xl mx-auto dd-footer-grid">
