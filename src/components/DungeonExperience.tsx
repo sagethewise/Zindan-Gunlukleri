@@ -12,6 +12,7 @@ import {GUIDE_CARD_SIZES,HOME_CARD_SIZES,HOME_VIDEO_SIZES,CONTENT_IMAGE_SIZES} f
 import BrandMark from "./BrandMark";
 import {isGuide,isNews,type CatalogQuery} from "@/lib/content-kind";
 import HomeMotion from "./HomeMotion";
+import DungeonTimer from "./DungeonTimer";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 const youtube="https://www.youtube.com/@gg_asli";
 async function getVideos(){const apiVideos=await fetchLatestChannelVideos();const latest=apiVideos.length>=4?apiVideos:await fetchPublicChannelVideos();if(latest.length>=4)return Array.from(new Map(latest.map(v=>[v.id,v])).values()).slice(0,4);const fallback=(await Promise.all([fetchYouTubeVideos("DnD"),fetchYouTubeVideos("BG3"),fetchYouTubeVideos("Diablo")])).flat();return Array.from(new Map([...apiVideos,...latest,...fallback].map(v=>[v.id,v])).values()).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).slice(0,4);}
@@ -49,7 +50,7 @@ function ForeverAnalyticsFeature({locale}:{locale:Locale}){
  return <section className="dd-section dd-home-forever" aria-labelledby="forever-feature-title"><div className="dd-home-forever-art" aria-hidden="true"><Image src="/images/wow-forever-cover.webp" alt="" fill sizes="(max-width:640px) 100vw, 320px" className="object-contain"/></div><div className="dd-home-forever-copy"><span className="dd-kicker"><BarChart3 size={16} aria-hidden="true"/>{t.label}</span><h2 id="forever-feature-title">{t.title}</h2><p>{t.description}</p><div className="dd-home-forever-links"><Link className="dd-button primary" href={foreverAnalyticsPath(locale)}>{t.cta}<ArrowRight size={16}/></Link><Link className="dd-text-link" href={hub+"?view=class-insights#articles"}>{t.insights}<ArrowRight size={15}/></Link></div></div></section>;
 }
 // Keep newer publication days first; apply editorial priority within each day.
-// A same-day release batch stays together instead of being cut off at four cards.
+// Homepage remains compact: a maximum of eight news cards.
 function homeNews(posts:ReturnType<typeof getAllPostsByType>){
  const priority=(post:ReturnType<typeof getAllPostsByType>[number])=>{
   const tags=post.metadata.tags??[];
@@ -60,8 +61,7 @@ function homeNews(posts:ReturnType<typeof getAllPostsByType>){
  };
  const day=(post:ReturnType<typeof getAllPostsByType>[number])=>post.metadata.date.slice(0,10);
  const sorted=posts.filter(isNews).sort((a,b)=>day(b).localeCompare(day(a))||priority(a)-priority(b)||(Date.parse(b.metadata.date)||0)-(Date.parse(a.metadata.date)||0)||a.slug.localeCompare(b.slug));
- const cutoff=sorted[3];
- return cutoff&&day(cutoff)?sorted.filter((p,i)=>i<4||day(p)===day(cutoff)):sorted.slice(0,4);
+ return sorted.slice(0,8);
 }
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
@@ -69,6 +69,7 @@ export async function DungeonHome({locale}:{locale:Locale}){
  return <div className="dd-shell dd-home"><HomeMotion/>
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption" lang="en">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
   <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#latest-videos"><span>03</span>{copy.videos}<ArrowRight size={15}/></a></nav>
+  <DungeonTimer locale={locale}/>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=news#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <ForeverAnalyticsFeature locale={locale}/>
   <section id="player-guides" className="dd-section dd-home-guides"><div className="dd-section-head"><div><p className="dd-kicker">02 / {copy.guideLabel}</p><h2>{copy.guides}</h2><p>{copy.guideIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=guides#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={guides} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
