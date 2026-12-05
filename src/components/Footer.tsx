@@ -51,7 +51,7 @@ export default function Footer(){
         <a className="dd-footer-email" href={"mailto:"+CONTACT_EMAIL}>{CONTACT_EMAIL}</a>
         <p className="dd-footer-follow">{m.follow}</p>
         <div className="dd-footer-social">
-          <Link aria-label="Instagram" href="https://www.instagram.com/zindan_gunlukleri/" target="_blank" rel="noopener noreferrer"><FaInstagram/></Link>
+          <Link aria-label="Instagram" href="https://www.instagram.com/gg_asli/" target="_blank" rel="noopener noreferrer"><FaInstagram/></Link>
           <Link aria-label="YouTube" href="https://www.youtube.com/@gg_asli" target="_blank" rel="noopener noreferrer"><FaYoutube/></Link>
         </div>
       </div>
