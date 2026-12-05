@@ -118,12 +118,22 @@ export const dungeons:DungeonEntry[]=[
   {
     "id": "shadowfang-keep",
     "name": "Shadowfang Keep",
-    "min": 22,
+    "min": 20,
     "max": 30,
     "zone": "Silverpine Forest",
     "faction": "",
     "kind": "classic",
-    "group": 5
+    "group": 5,
+    "bosses": [
+      "Rethilgore",
+      "Razorclaw the Butcher",
+      "Baron Silverlaine",
+      "Commander Springvale",
+      "Odo the Blindwatcher",
+      "Fenrus the Devourer",
+      "Wolf Master Nandos",
+      "Archmage Arugal"
+    ]
   },
   {
     "id": "stockade",
@@ -143,13 +153,22 @@ export const dungeons:DungeonEntry[]=[
     "zone": "Ashenvale",
     "faction": "",
     "kind": "classic",
-    "group": 5
+    "group": 5,
+    "bosses": [
+      "Ghamoo-ra",
+      "Lady Sarevess",
+      "Geilhast",
+      "Lorgus Jett",
+      "Old Serra'kis",
+      "Twilight Lord Kelris",
+      "Aku'mai"
+    ]
   },
   {
     "id": "excavation-wetlands",
     "name": "Excavation Site: Wetlands",
-    "min": 24,
-    "max": 29,
+    "min": 26,
+    "max": 33,
     "zone": "Wetlands / Whelgar’s Excavation",
     "faction": "",
     "kind": "new",
@@ -160,9 +179,15 @@ export const dungeons:DungeonEntry[]=[
       "Eine Ausgrabung mit Titanenkonstrukten und natürlichen Gefahren."
     ],
     "access": [
-      "Thelgen Rock ile Dun Algaz yakınındaki kazı bölgesi. Duyuru 24–29, bazı beta/istemci kayıtları 26–31 gösteriyor; oyun içindeki aralığı kontrol et.",
-      "Near Thelgen Rock and Dun Algaz. Announcement: 24–29; some beta/client records show 26–31. Check the in-game range.",
-      "Nahe Thelgen Rock und Dun Algaz. Ankündigung: 24–29; manche Beta-/Clientdaten: 26–31. Spielanzeige prüfen."
+      "Blizzard: 24–29; grup bulucu: 26–33. Dun Algaz çıkışından batıya dön, meeting stone yakınındaki yokuşu takip et. Koordinat kaynakta tahmini olarak işaretlenmiş.",
+      "Blizzard: 24–29; group finder: 26–33. From Dun Algaz turn west and follow the uphill path near the meeting stone. The source marks the entrance coordinates as speculative.",
+      "Blizzard: 24–29; Gruppensuche: 26–33. Ab Dun Algaz nach Westen und nahe dem Versammlungsstein bergauf gehen. Die Quelle kennzeichnet die Koordinaten als vorläufig."
+    ],
+    "bosses": [
+      "Saltspine",
+      "Shadetooth",
+      "Highland Horror",
+      "Relic Guardian"
     ]
   },
   {
@@ -206,21 +231,29 @@ export const dungeons:DungeonEntry[]=[
     "group": 5
   },
   {
+    "id": "razorfen-kraul",
+    "name": "Razorfen Kraul",
+    "min": 29,
+    "max": 38,
+    "zone": "The Barrens",
+    "faction": "",
+    "kind": "classic",
+    "group": 5,
+    "bosses": [
+      "Roogug",
+      "Aggem Thorncurse",
+      "Death Speaker Jargba",
+      "Overlord Ramtusk",
+      "Agathelos the Raging",
+      "Charlga Razorflank"
+    ]
+  },
+  {
     "id": "sm-library",
     "name": "Scarlet Monastery: Library",
     "min": 29,
     "max": 39,
     "zone": "Tirisfal Glades",
-    "faction": "",
-    "kind": "classic",
-    "group": 5
-  },
-  {
-    "id": "razorfen-kraul",
-    "name": "Razorfen Kraul",
-    "min": 30,
-    "max": 40,
-    "zone": "The Barrens",
     "faction": "",
     "kind": "classic",
     "group": 5
