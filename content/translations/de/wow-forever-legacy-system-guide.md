@@ -58,7 +58,7 @@ Die Werte wurden mit Mobalytics vom 26. November und Blizzards Erläuterung abge
 
 ### Welche Boni anstreben?
 
-Thrill of Adventure und Well Rested für den Stufenaufstieg, Working Overtime und Bartering fürs Handwerk, Diplomat für Ruf und Luremaster fürs Angeln. Das sind Zielvorschläge, keine geprüften 16-Punkte-Builds. Voraussetzungen im [Zockify-Rechner](https://www.zockify.com/forever/legacy-system/) prüfen.
+Thrill of Adventure und Well Rested für den Stufenaufstieg, Working Overtime und Bartering fürs Handwerk, Diplomat für Ruf und Luremaster fürs Angeln. Das sind Zielvorschläge, keine geprüften 16-Punkte-Builds. Voraussetzungen in unserem [Legacy-Rechner](#legacy-calculator) prüfen.
 
 ## Bedingungen vor der Auswahl lesen
 

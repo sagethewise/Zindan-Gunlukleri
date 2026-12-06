@@ -69,7 +69,7 @@ Aşağıdaki etkiler Mobalytics'in 26 Kasım rehberindeki değerler ve Blizzard'
 
 ### Hangi perk önce?
 
-Leveling sırasında Thrill of Adventure ve Well Rested; üretim için Working Overtime ve Bartering; reputation hedefinde Diplomat; balıkçılıkta Luremaster değerlendirilebilir. Bunlar birer hedef perk önerisidir, geçerli bir 16 puan build'i veya zorunlu açılış sırası değildir. Özellikle [Zockify hesaplayıcısı](https://www.zockify.com/forever/legacy-system/) ile ön koşulları test edin.
+Leveling sırasında Thrill of Adventure ve Well Rested; üretim için Working Overtime ve Bartering; reputation hedefinde Diplomat; balıkçılıkta Luremaster değerlendirilebilir. Bunlar birer hedef perk önerisidir, geçerli bir 16 puan build'i veya zorunlu açılış sırası değildir. Ön koşulları [Legacy Calculator](#legacy-calculator) ile test edin.
 
 ## Perk seçerken koşulları da okuyun
 

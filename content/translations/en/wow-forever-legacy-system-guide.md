@@ -58,7 +58,7 @@ Values below are cross-checked against the November 26 Mobalytics guide and Bliz
 
 ### Which perks should I target?
 
-Consider Thrill of Adventure and Well Rested for leveling; Working Overtime and Bartering for crafting; Diplomat for reputation; Luremaster for fishing. These are target suggestions, not validated 16-point builds or mandatory purchase orders. Use the [Zockify calculator](https://www.zockify.com/forever/legacy-system/) to check prerequisite paths.
+Consider Thrill of Adventure and Well Rested for leveling; Working Overtime and Bartering for crafting; Diplomat for reputation; Luremaster for fishing. These are target suggestions, not validated 16-point builds or mandatory purchase orders. Use our [Legacy Calculator](#legacy-calculator) to check prerequisites.
 
 ## Read the conditions before choosing a perk
 
