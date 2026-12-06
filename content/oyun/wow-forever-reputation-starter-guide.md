@@ -1,8 +1,8 @@
 ---
-title: "WoW Forever Reputation: Ruf hedefleri ve başlangıç rehberi"
+title: "WoW Forever Reputation: İtibar hedefleri ve başlangıç rehberi"
 date: "2026-12-06T07:00:00Z"
 featured: false
-summary: "Ruf seviyeleri, Diplomat ve hedef faction seçimi; Legacy ile bağlantılı reputation hedefleri."
+summary: "İtibar seviyeleri, Diplomat ve hedef faction seçimi; Legacy ile bağlantılı reputation hedefleri."
 tags: ["World of Warcraft","Forever","Guide","Reputation"]
 slug: "wow-forever-reputation-starter-guide"
 coverImage: "/images/wow-forever-cover.webp"

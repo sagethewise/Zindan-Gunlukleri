@@ -41,31 +41,35 @@ Başlangıçta bir karakter ağaçlarda toplam **16 puan** harcayabiliyor. Hesap
 
 ## Üç ağaçta hangi seçenekler bulunuyor?
 
-| Ağaç | Perk | Temel amaç |
-| --- | --- | --- |
-| Professions | Working Overtime | Skill kazanma olasılığı |
-| Professions | Bountiful Harvest | Scarce malzeme bulma |
-| Professions | Bartering | Vendor indirimi |
-| Professions | Performance Bonus | Merchant’s Favor |
-| Professions | Master Chef | Ek Cooking ürünü |
-| Professions | Luremaster | Ek balık |
-| Professions | Dedicated Study | Skill veya Essence |
-| Adventure | Well Rested | Rested birikimi |
-| Adventure | Thrill of Adventure | Öldürme sonrası yenilenme |
-| Adventure | High Alert | Stealth tespiti |
-| Adventure | Field Guide | Kamp cooldown’u |
-| Adventure | Field Medicine | Bandaj bekleme etkisi |
-| Adventure | Talented | Erken talent puanları |
-| Adventure | Frequent Flier | Uçuş avantajları |
-| Resourcefulness | Gourmand | Yemek buff süresi |
-| Resourcefulness | The Quick and the Dead | Ölüm sonrası toparlanma |
-| Resourcefulness | Reinforce | Dayanıklılık kaybı |
-| Resourcefulness | For Great Honor | Honor |
-| Resourcefulness | Permanence | Buff süresi |
-| Resourcefulness | Diplomat | Reputation |
-| Resourcefulness | Reagent Economy | Reagent gereksinimleri |
+Aşağıdaki etkiler Mobalytics'in 26 Kasım rehberindeki değerler ve Blizzard'ın açıklamasıyla karşılaştırılmıştır. Rakamlar ağaçtaki ön koşulları içermez; dağıtım yapmadan önce istemcideki tooltip'i kontrol edin.
 
-Bu eşleştirmeler [ForeverDB.net’in Legacy aracından](https://foreverdb.net/legacy) kontrol edildi. Tablo perk’lerin temel amaçlarını gösteriyor; rank, ön koşul ve kullanım istisnaları için tooltip’i okuyun.
+| Ağaç | Perk | Maks. rank | Etki |
+|---|---|---:|---|
+| Professions | Dedicated Study | 1 | Daily: +1 en düşük uygun skill; hepsi 300 ise 2–4 rastgele Elemental Essence. |
+| Professions | Bartering | 2 | Vendor fiyatı −%5/rank (−%10). |
+| Professions | Master Chef | 5 | Ek Cooking ürünü ihtimali +%10/rank. |
+| Professions | Working Overtime | 5 | Skill-up olasılığı +%4/rank. |
+| Professions | Bountiful Harvest | 5 | Scarce gathering malzemeleri +%20/rank. |
+| Professions | Performance Bonus | 3 | Crate tesliminde iki kat Merchant’s Favor ihtimali %5/rank. |
+| Professions | Luremaster | 2 | Aktif lure ile ek balık ihtimali %25/rank. |
+| Adventure | Thrill of Adventure | 5 | Uygun öldürme sonrası 10 sn içinde %1/rank can ve mana; instance/BG dışında. |
+| Adventure | Talented | 5 | Talent puanlarını daha erken açar; toplam 51 sınırı değişmez. |
+| Adventure | Frequent Flier | 1 | Uçuş ücreti −%50, flight path hızı +%20. |
+| Adventure | Well Rested | 5 | Rested XP birikim hızı ve sınırı +%4/rank. |
+| Adventure | Field Medicine | 2 | Recently Bandaged −5 sn/rank; dungeon, raid, BG dışında. |
+| Adventure | Field Guide | 3 | Kamp özelliği cooldown'u yaklaşık −%8/17/25. |
+| Adventure | High Alert | 2 | Stealth tespitinde efektif seviye +1/rank; BG dışında. |
+| Resourcefulness | Reagent Economy | 1 | Satıcıdan alınan class reagent'ları ve Tier 1 kamp malzemeleri gerekmez. |
+| Resourcefulness | Gourmand | 3 | Yemek buff süresi +%33/67/100. |
+| Resourcefulness | Diplomat | 5 | Reputation kazancı +%2/rank (+%10). |
+| Resourcefulness | The Quick and the Dead | 2 | Ruh hızı +%5/rank; dirilme sonrası destek yetenekleri 1/2 dk veya combat'a kadar ücretsiz. |
+| Resourcefulness | Permanence | 2 | Uzun süreli grup/raid stat buff'ları ve kamp dinlenme buff'ları +%50/rank süre. |
+| Resourcefulness | Reinforce | 5 | Ölümde durability kaybı −%8/rank. |
+| Resourcefulness | For Great Honor | 5 | Honor kazancı +%2/rank. |
+
+### Hangi perk önce?
+
+Leveling sırasında Thrill of Adventure ve Well Rested; üretim için Working Overtime ve Bartering; reputation hedefinde Diplomat; balıkçılıkta Luremaster değerlendirilebilir. Bunlar birer hedef perk önerisidir, geçerli bir 16 puan build'i veya zorunlu açılış sırası değildir. Özellikle [Zockify hesaplayıcısı](https://www.zockify.com/forever/legacy-system/) ile ön koşulları test edin.
 
 ## Perk seçerken koşulları da okuyun
 
@@ -83,7 +87,7 @@ Böylece “balıkçılıkla ilgileniyorum” gibi genel bir tercihi gerçekten 
 
 | Kazanılan toplam Legacy Point | Ödül |
 | --- | --- |
-| 15 / 10* | Holstered Replica Ironforge Air Rifle |
+| 15 / 10 (kaynak farkı) | Holstered Replica Ironforge Air Rifle |
 | 25 | Spectral Bear Cub — pet |
 | 40 | Spectral Bear Tabard |
 | 55 | Reins of the Spectral Bear — mount |
@@ -122,43 +126,11 @@ PvP tarafında Rank 3/7/10/13/14, dört battleground'da Exalted ve Field of Hono
 
 Her dungeon tek başına bir Legacy Point vermez; ilgili grubun son boss hedeflerini tamamlamak gerekir. [Dungeon rehberlerinde](/oyun/hub/world-of-warcraft-forever?view=dungeon-guides#articles) giriş, quest ve loot bilgilerine ulaşabilirsiniz.
 
-- **Novice Spelunker:** Ragefire Chasm / Hall of Thanes (either), Ruins of Lordaeron, Wailing Caverns, The Deadmines, Shadowfang Keep, Excavation Site: Wetlands.
+- **Novice Spelunker:** Ragefire Chasm / Hall of Thanes (ikisinden biri), Ruins of Lordaeron, Wailing Caverns, The Deadmines, Shadowfang Keep, Excavation Site: Wetlands.
 - **Experienced Spelunker:** City of Dalaran, Blackfathom Deeps, Gnomeregan, The Drowned City, Scarlet Monastery (Graveyard, Library, Armory, Cathedral), Razorfen Kraul, Krol’dok Stronghold.
 - **Master Spelunker:** Razorfen Downs, Uldaman, Zul’Farrak, Maraudon, Alcaz Prison, Temple of Atal’Hakkar, Blackrock Depths, Blackmaw Hold, Lower & Upper Blackrock Spire, Scholomance, Stratholme (Live & Dead), Dire Maul (East, West, North), Shaper’s Terrace.
 
 Raid hedefleri: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (Hyjal Summit 13 boss), Conqueror of the Deeps (Barrow Deeps 8 boss). Bunları [raid rehberleri](/oyun/hub/world-of-warcraft-forever?view=raid-guides#articles) üzerinden planlayın; açılış takvimini ayrıca kontrol edin.
-
-## Perk rank tablosu
-
-Aşağıdaki etkiler Mobalytics'in 26 Kasım rehberindeki değerler ve Blizzard'ın açıklamasıyla karşılaştırılmıştır. Rakamlar ağaçtaki ön koşulları içermez; dağıtım yapmadan önce istemcideki tooltip'i kontrol edin.
-
-| Ağaç | Perk | Maks. rank | Etki |
-|---|---|---:|---|
-| Professions | Dedicated Study | 1 | Daily: +1 en düşük uygun skill; hepsi 300 ise 2–4 rastgele Elemental Essence. |
-| Professions | Bartering | 2 | Vendor fiyatı −%5/rank (−%10). |
-| Professions | Master Chef | 5 | Ek Cooking ürünü ihtimali +%10/rank. |
-| Professions | Working Overtime | 5 | Skill-up olasılığı +%4/rank. |
-| Professions | Bountiful Harvest | 5 | Scarce gathering malzemeleri +%20/rank. |
-| Professions | Performance Bonus | 3 | Crate tesliminde iki kat Merchant’s Favor ihtimali %5/rank. |
-| Professions | Luremaster | 2 | Aktif lure ile ek balık ihtimali %25/rank. |
-| Adventure | Thrill of Adventure | 5 | Uygun öldürme sonrası 10 sn içinde %1/rank can ve mana; instance/BG dışında. |
-| Adventure | Talented | 5 | Talent puanlarını daha erken açar; toplam 51 sınırı değişmez. |
-| Adventure | Frequent Flier | 1 | Uçuş ücreti −%50, flight path hızı +%20. |
-| Adventure | Well Rested | 5 | Rested XP birikim hızı ve sınırı +%4/rank. |
-| Adventure | Field Medicine | 2 | Recently Bandaged −5 sn/rank; dungeon, raid, BG dışında. |
-| Adventure | Field Guide | 3 | Kamp özelliği cooldown'u yaklaşık −%8/17/25. |
-| Adventure | High Alert | 2 | Stealth tespitinde efektif seviye +1/rank; BG dışında. |
-| Resourcefulness | Reagent Economy | 1 | Satıcıdan alınan class reagent'ları ve Tier 1 kamp malzemeleri gerekmez. |
-| Resourcefulness | Gourmand | 3 | Yemek buff süresi +%33/67/100. |
-| Resourcefulness | Diplomat | 5 | Reputation kazancı +%2/rank (+%10). |
-| Resourcefulness | The Quick and the Dead | 2 | Ruh hızı +%5/rank; dirilme sonrası destek yetenekleri 1/2 dk veya combat'a kadar ücretsiz. |
-| Resourcefulness | Permanence | 2 | Uzun süreli grup/raid stat buff'ları ve kamp dinlenme buff'ları +%50/rank süre. |
-| Resourcefulness | Reinforce | 5 | Ölümde durability kaybı −%8/rank. |
-| Resourcefulness | For Great Honor | 5 | Honor kazancı +%2/rank. |
-
-### Hangi perk önce?
-
-Leveling sırasında Thrill of Adventure ve Well Rested; üretim için Working Overtime ve Bartering; reputation hedefinde Diplomat; balıkçılıkta Luremaster değerlendirilebilir. Bunlar birer hedef perk önerisidir, geçerli bir 16 puan build'i veya zorunlu açılış sırası değildir. Özellikle [Zockify hesaplayıcısı](https://www.zockify.com/forever/legacy-system/) ile ön koşulları test edin.
 
 ## Legacy reset ve gelecekteki perk'ler
 

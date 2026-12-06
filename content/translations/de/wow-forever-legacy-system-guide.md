@@ -30,31 +30,35 @@ Zum Start kann jeder Charakter **16 Punkte** in seinen Bäumen ausgeben. Das Kon
 
 ## Welche Optionen bieten die drei Bäume?
 
-| Baum | Vermächtnisbonus | Hauptzweck |
-| --- | --- | --- |
-| Berufe | Überstunden machen | Chance auf Fertigkeitspunkte |
-| Berufe | Reiche Ernte | seltene Materialien finden |
-| Berufe | Feilschen | Händlerrabatte |
-| Berufe | Leistungszulage | Händlerwohlwollen |
-| Berufe | Meisterkoch | Zusätzliche Kochergebnisse |
-| Berufe | Ködermeister | Zusätzliche Fische |
-| Berufe | Konzentriertes Lernen | Fertigkeit oder Elementaressenz |
-| Abenteuer | Gut ausgeruht | Erholungsbonus ansammeln |
-| Abenteuer | Nervenkitzel des Abenteuers | Regeneration nach Todesstößen |
-| Abenteuer | Aufmerksamkeit | Verstohlenheit entdecken |
-| Abenteuer | Feldkompendium | Lager-Abklingzeit |
-| Abenteuer | Feldmedizin | Bandagen-Nachwirkung |
-| Abenteuer | Talentiert | Frühere Talentpunkte |
-| Abenteuer | Vielflieger | Flugvorteile |
-| Einfallsreichtum | Feinschmecker | Dauer von Nahrungsstärkungseffekten |
-| Einfallsreichtum | Schneller als der Tod | Erholung nach dem Tod |
-| Einfallsreichtum | Verstärken | Haltbarkeitsverlust |
-| Einfallsreichtum | Große Ehre | Ehre |
-| Einfallsreichtum | Permanenz | Dauer der Stärkungseffekte |
-| Einfallsreichtum | Diplomat | Ruf |
-| Einfallsreichtum | Reagenzienwirtschaft | Reagenzienbedarf |
+Die Werte wurden mit Mobalytics vom 26. November und Blizzards Erläuterung abgeglichen. Voraussetzungen im Baum sind nicht enthalten; vor dem Ausgeben die Tooltips im Spiel prüfen.
 
-Diese Zuordnungen wurden mit [ForeverDB.nets Vermächtniswerkzeug](https://foreverdb.net/legacy) abgeglichen. Die Tabelle zeigt den allgemeinen Zweck; Ränge, Voraussetzungen und Einschränkungen stehen in der Beschreibung.
+| Baum | Bonus | Max. Ränge | Effekt |
+|---|---|---:|---|
+| Professions | Dedicated Study | 1 | Täglich +1 niedrigste passende Fertigkeit; bei allen auf 300: 2–4 zufällige Elemental Essences. |
+| Professions | Bartering | 2 | Händlerpreise −5 %/Rang (−10 %). |
+| Professions | Master Chef | 5 | Zusätzliches Kochergebnis: +10 %/Rang. |
+| Professions | Working Overtime | 5 | Fertigkeitssteigerung +4 %/Rang. |
+| Professions | Bountiful Harvest | 5 | Seltene Sammelmaterialien +20 %/Rang. |
+| Professions | Performance Bonus | 3 | 5 %/Rang Chance auf doppeltes Merchant’s Favor bei Kistenabgabe. |
+| Professions | Luremaster | 2 | 25 %/Rang Chance auf zusätzlichen Fisch mit Köder. |
+| Adventure | Thrill of Adventure | 5 | 1 %/Rang Gesundheit und Mana in 10 Sek. nach passenden Kills; außerhalb Instanzen/BGs. |
+| Adventure | Talented | 5 | Frühere Talentpunkte; insgesamt maximal 51. |
+| Adventure | Frequent Flier | 1 | Flugkosten −50 %, Flugtempo +20 %. |
+| Adventure | Well Rested | 5 | Ruhe-EP-Rate und Limit +4 %/Rang. |
+| Adventure | Field Medicine | 2 | Recently Bandaged −5 Sek./Rang; außerhalb Dungeons, Raids, BGs. |
+| Adventure | Field Guide | 3 | Lagerobjekt-Abklingzeit etwa −8/17/25 %. |
+| Adventure | High Alert | 2 | Effektive Verstohlenheitserkennung +1 Stufe/Rang; außerhalb BGs. |
+| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien oder Tier-1-Lagermaterialien. |
+| Resourcefulness | Gourmand | 3 | Essensbuffdauer +33/67/100 %. |
+| Resourcefulness | Diplomat | 5 | Rufgewinn +2 %/Rang (+10 %). |
+| Resourcefulness | The Quick and the Dead | 2 | Geisttempo +5 %/Rang; hilfreiche Fähigkeiten nach Wiederbelebung 1/2 Min. oder bis Kampf kostenlos. |
+| Resourcefulness | Permanence | 2 | Lange Gruppen-/Raid-Attributbuffs und Lagerruheeffekte +50 % Dauer/Rang. |
+| Resourcefulness | Reinforce | 5 | Haltbarkeitsverlust beim Tod −8 %/Rang. |
+| Resourcefulness | For Great Honor | 5 | Ehregewinn +2 %/Rang. |
+
+### Welche Boni anstreben?
+
+Thrill of Adventure und Well Rested für den Stufenaufstieg, Working Overtime und Bartering fürs Handwerk, Diplomat für Ruf und Luremaster fürs Angeln. Das sind Zielvorschläge, keine geprüften 16-Punkte-Builds. Voraussetzungen im [Zockify-Rechner](https://www.zockify.com/forever/legacy-system/) prüfen.
 
 ## Bedingungen vor der Auswahl lesen
 
@@ -72,7 +76,7 @@ So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzte
 
 | Insgesamt verdiente Vermächtnispunkte | Belohnung |
 | --- | --- |
-| 15 / 10* | Nachbildung: Luftgewehr von Eisenschmiede |
+| 15 / 10 (Quellenabweichung) | Nachbildung: Luftgewehr von Eisenschmiede |
 | 25 | Spektralbärenjunges – Haustier |
 | 40 | Spektralbären-Wappenrock |
 | 55 | Zügel des Spektralbären – Reittier |
@@ -111,43 +115,11 @@ PvP: Ränge 3/7/10/13/14, Ehrfürchtig bei vier Schlachtfeldfraktionen und Field
 
 Ein einzelner Dungeon gibt nicht jeweils einen Punkt; die Endbossziele der gesamten Gruppe müssen erfüllt sein. Unsere [Dungeon-Guides](/de/spiele/hub/world-of-warcraft-forever?view=dungeon-guides#articles) zeigen Anreise, Quests und Beute.
 
-- **Novice Spelunker:** Ragefire Chasm / Hall of Thanes (either), Ruins of Lordaeron, Wailing Caverns, The Deadmines, Shadowfang Keep, Excavation Site: Wetlands.
+- **Novice Spelunker:** Ragefire Chasm / Hall of Thanes (einer von beiden), Ruins of Lordaeron, Wailing Caverns, The Deadmines, Shadowfang Keep, Excavation Site: Wetlands.
 - **Experienced Spelunker:** City of Dalaran, Blackfathom Deeps, Gnomeregan, The Drowned City, Scarlet Monastery (Graveyard, Library, Armory, Cathedral), Razorfen Kraul, Krol’dok Stronghold.
 - **Master Spelunker:** Razorfen Downs, Uldaman, Zul’Farrak, Maraudon, Alcaz Prison, Temple of Atal’Hakkar, Blackrock Depths, Blackmaw Hold, Lower & Upper Blackrock Spire, Scholomance, Stratholme (Live & Dead), Dire Maul (East, West, North), Shaper’s Terrace.
 
 Raid-Ziele: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (alle 13 Hyjal-Summit-Bosse), Conqueror of the Deeps (alle 8 Barrow-Deeps-Bosse). Starttermine in den [Raid-Guides](/de/spiele/hub/world-of-warcraft-forever?view=raid-guides#articles) prüfen.
-
-## Übersicht der Bonus-Ränge
-
-Die Werte wurden mit Mobalytics vom 26. November und Blizzards Erläuterung abgeglichen. Voraussetzungen im Baum sind nicht enthalten; vor dem Ausgeben die Tooltips im Spiel prüfen.
-
-| Baum | Bonus | Max. Ränge | Effekt |
-|---|---|---:|---|
-| Professions | Dedicated Study | 1 | Täglich +1 niedrigste passende Fertigkeit; bei allen auf 300: 2–4 zufällige Elemental Essences. |
-| Professions | Bartering | 2 | Händlerpreise −5 %/Rang (−10 %). |
-| Professions | Master Chef | 5 | Zusätzliches Kochergebnis: +10 %/Rang. |
-| Professions | Working Overtime | 5 | Fertigkeitssteigerung +4 %/Rang. |
-| Professions | Bountiful Harvest | 5 | Seltene Sammelmaterialien +20 %/Rang. |
-| Professions | Performance Bonus | 3 | 5 %/Rang Chance auf doppeltes Merchant’s Favor bei Kistenabgabe. |
-| Professions | Luremaster | 2 | 25 %/Rang Chance auf zusätzlichen Fisch mit Köder. |
-| Adventure | Thrill of Adventure | 5 | 1 %/Rang Gesundheit und Mana in 10 Sek. nach passenden Kills; außerhalb Instanzen/BGs. |
-| Adventure | Talented | 5 | Frühere Talentpunkte; insgesamt maximal 51. |
-| Adventure | Frequent Flier | 1 | Flugkosten −50 %, Flugtempo +20 %. |
-| Adventure | Well Rested | 5 | Ruhe-EP-Rate und Limit +4 %/Rang. |
-| Adventure | Field Medicine | 2 | Recently Bandaged −5 Sek./Rang; außerhalb Dungeons, Raids, BGs. |
-| Adventure | Field Guide | 3 | Lagerobjekt-Abklingzeit etwa −8/17/25 %. |
-| Adventure | High Alert | 2 | Effektive Verstohlenheitserkennung +1 Stufe/Rang; außerhalb BGs. |
-| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien oder Tier-1-Lagermaterialien. |
-| Resourcefulness | Gourmand | 3 | Essensbuffdauer +33/67/100 %. |
-| Resourcefulness | Diplomat | 5 | Rufgewinn +2 %/Rang (+10 %). |
-| Resourcefulness | The Quick and the Dead | 2 | Geisttempo +5 %/Rang; hilfreiche Fähigkeiten nach Wiederbelebung 1/2 Min. oder bis Kampf kostenlos. |
-| Resourcefulness | Permanence | 2 | Lange Gruppen-/Raid-Attributbuffs und Lagerruheeffekte +50 % Dauer/Rang. |
-| Resourcefulness | Reinforce | 5 | Haltbarkeitsverlust beim Tod −8 %/Rang. |
-| Resourcefulness | For Great Honor | 5 | Ehregewinn +2 %/Rang. |
-
-### Welche Boni anstreben?
-
-Thrill of Adventure und Well Rested für den Stufenaufstieg, Working Overtime und Bartering fürs Handwerk, Diplomat für Ruf und Luremaster fürs Angeln. Das sind Zielvorschläge, keine geprüften 16-Punkte-Builds. Voraussetzungen im [Zockify-Rechner](https://www.zockify.com/forever/legacy-system/) prüfen.
 
 ## Zurücksetzen und zukünftige Boni
 

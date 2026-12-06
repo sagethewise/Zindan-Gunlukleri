@@ -30,31 +30,35 @@ At launch, each character can spend **16 points** in its trees. Your account can
 
 ## What is available in the three trees?
 
-| Tree | Perk | Main purpose |
-| --- | --- | --- |
-| Professions | Working Overtime | Skill-up chance |
-| Professions | Bountiful Harvest | Discovering Scarce materials |
-| Professions | Bartering | Vendor discounts |
-| Professions | Performance Bonus | Merchant’s Favor |
-| Professions | Master Chef | Extra Cooking results |
-| Professions | Luremaster | Extra fish |
-| Professions | Dedicated Study | Skill or Essence |
-| Adventure | Well Rested | Rested accumulation |
-| Adventure | Thrill of Adventure | Recovery after kills |
-| Adventure | High Alert | Stealth detection |
-| Adventure | Field Guide | Camp cooldown |
-| Adventure | Field Medicine | Bandage recovery debuff |
-| Adventure | Talented | Earlier talent points |
-| Adventure | Frequent Flier | Flight benefits |
-| Resourcefulness | Gourmand | Food buff duration |
-| Resourcefulness | The Quick and the Dead | Recovery after death |
-| Resourcefulness | Reinforce | Durability loss |
-| Resourcefulness | For Great Honor | Honor |
-| Resourcefulness | Permanence | Buff duration |
-| Resourcefulness | Diplomat | Reputation |
-| Resourcefulness | Reagent Economy | Reagent requirements |
+Values below are cross-checked against the November 26 Mobalytics guide and Blizzard's explanation. They do not describe prerequisite paths; verify in-game tooltips before spending.
 
-These pairings were checked against [ForeverDB.net’s Legacy tool](https://foreverdb.net/legacy). The table gives each perk’s general purpose; read the tooltip for ranks, prerequisites and activity restrictions.
+| Tree | Perk | Max ranks | Effect |
+|---|---|---:|---|
+| Professions | Dedicated Study | 1 | Daily: +1 lowest eligible skill; at all 300, 2–4 random Elemental Essences. |
+| Professions | Bartering | 2 | Vendor prices −5%/rank (−10%). |
+| Professions | Master Chef | 5 | Extra cooking result chance +10%/rank. |
+| Professions | Working Overtime | 5 | Skill-up chance +4%/rank. |
+| Professions | Bountiful Harvest | 5 | Scarce gathering materials +20%/rank. |
+| Professions | Performance Bonus | 3 | 5%/rank chance of double Merchant’s Favor from crate turn-ins. |
+| Professions | Luremaster | 2 | 25%/rank extra fish chance with a lure active. |
+| Adventure | Thrill of Adventure | 5 | 1%/rank health and mana over 10 sec after eligible kills; outside instances/BGs. |
+| Adventure | Talented | 5 | Earlier talent points; total remains capped at 51. |
+| Adventure | Frequent Flier | 1 | Flight cost −50%; flight speed +20%. |
+| Adventure | Well Rested | 5 | Rested XP rate and cap +4%/rank. |
+| Adventure | Field Medicine | 2 | Recently Bandaged −5 sec/rank; outside dungeons, raids, BGs. |
+| Adventure | Field Guide | 3 | Camp feature cooldown about −8/17/25%. |
+| Adventure | High Alert | 2 | Effective stealth detection level +1/rank; outside BGs. |
+| Resourcefulness | Reagent Economy | 1 | No vendor class reagents or Tier 1 camp crafting materials. |
+| Resourcefulness | Gourmand | 3 | Food buff duration +33/67/100%. |
+| Resourcefulness | Diplomat | 5 | Reputation gain +2%/rank (+10%). |
+| Resourcefulness | The Quick and the Dead | 2 | Ghost speed +5%/rank; free helpful abilities for 1/2 min after resurrection or until combat. |
+| Resourcefulness | Permanence | 2 | Long group/raid stat buffs and camp rest buffs last +50%/rank. |
+| Resourcefulness | Reinforce | 5 | Death durability loss −8%/rank. |
+| Resourcefulness | For Great Honor | 5 | Honor gain +2%/rank. |
+
+### Which perks should I target?
+
+Consider Thrill of Adventure and Well Rested for leveling; Working Overtime and Bartering for crafting; Diplomat for reputation; Luremaster for fishing. These are target suggestions, not validated 16-point builds or mandatory purchase orders. Use the [Zockify calculator](https://www.zockify.com/forever/legacy-system/) to check prerequisite paths.
 
 ## Read the conditions before choosing a perk
 
@@ -72,7 +76,7 @@ This helps connect a broad preference such as fishing to the mechanics you actua
 
 | Total Legacy Points earned | Reward |
 | --- | --- |
-| 15 / 10* | Holstered Replica Ironforge Air Rifle |
+| 15 / 10 (source discrepancy) | Holstered Replica Ironforge Air Rifle |
 | 25 | Spectral Bear Cub — pet |
 | 40 | Spectral Bear Tabard |
 | 55 | Reins of the Spectral Bear — mount |
@@ -116,38 +120,6 @@ A single dungeon does not award one point; finish the final-boss requirements of
 - **Master Spelunker:** Razorfen Downs, Uldaman, Zul’Farrak, Maraudon, Alcaz Prison, Temple of Atal’Hakkar, Blackrock Depths, Blackmaw Hold, Lower & Upper Blackrock Spire, Scholomance, Stratholme (Live & Dead), Dire Maul (East, West, North), Shaper’s Terrace.
 
 Raid challenges: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (all 13 Hyjal Summit bosses), Conqueror of the Deeps (all 8 Barrow Deeps bosses). Check the release schedule in our [raid guides](/en/games/hub/world-of-warcraft-forever?view=raid-guides#articles).
-
-## Perk rank reference
-
-Values below are cross-checked against the November 26 Mobalytics guide and Blizzard's explanation. They do not describe prerequisite paths; verify in-game tooltips before spending.
-
-| Tree | Perk | Max ranks | Effect |
-|---|---|---:|---|
-| Professions | Dedicated Study | 1 | Daily: +1 lowest eligible skill; at all 300, 2–4 random Elemental Essences. |
-| Professions | Bartering | 2 | Vendor prices −5%/rank (−10%). |
-| Professions | Master Chef | 5 | Extra cooking result chance +10%/rank. |
-| Professions | Working Overtime | 5 | Skill-up chance +4%/rank. |
-| Professions | Bountiful Harvest | 5 | Scarce gathering materials +20%/rank. |
-| Professions | Performance Bonus | 3 | 5%/rank chance of double Merchant’s Favor from crate turn-ins. |
-| Professions | Luremaster | 2 | 25%/rank extra fish chance with a lure active. |
-| Adventure | Thrill of Adventure | 5 | 1%/rank health and mana over 10 sec after eligible kills; outside instances/BGs. |
-| Adventure | Talented | 5 | Earlier talent points; total remains capped at 51. |
-| Adventure | Frequent Flier | 1 | Flight cost −50%; flight speed +20%. |
-| Adventure | Well Rested | 5 | Rested XP rate and cap +4%/rank. |
-| Adventure | Field Medicine | 2 | Recently Bandaged −5 sec/rank; outside dungeons, raids, BGs. |
-| Adventure | Field Guide | 3 | Camp feature cooldown about −8/17/25%. |
-| Adventure | High Alert | 2 | Effective stealth detection level +1/rank; outside BGs. |
-| Resourcefulness | Reagent Economy | 1 | No vendor class reagents or Tier 1 camp crafting materials. |
-| Resourcefulness | Gourmand | 3 | Food buff duration +33/67/100%. |
-| Resourcefulness | Diplomat | 5 | Reputation gain +2%/rank (+10%). |
-| Resourcefulness | The Quick and the Dead | 2 | Ghost speed +5%/rank; free helpful abilities for 1/2 min after resurrection or until combat. |
-| Resourcefulness | Permanence | 2 | Long group/raid stat buffs and camp rest buffs last +50%/rank. |
-| Resourcefulness | Reinforce | 5 | Death durability loss −8%/rank. |
-| Resourcefulness | For Great Honor | 5 | Honor gain +2%/rank. |
-
-### Which perks should I target?
-
-Consider Thrill of Adventure and Well Rested for leveling; Working Overtime and Bartering for crafting; Diplomat for reputation; Luremaster for fishing. These are target suggestions, not validated 16-point builds or mandatory purchase orders. Use the [Zockify calculator](https://www.zockify.com/forever/legacy-system/) to check prerequisite paths.
 
 ## Resets and future perks
 
