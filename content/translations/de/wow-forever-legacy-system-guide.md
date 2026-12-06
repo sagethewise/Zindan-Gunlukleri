@@ -1,6 +1,6 @@
 Das Vermächtnissystem bietet kontoweiten Fortschritt durch Charaktere, Berufe und Erkundung. Entscheidend ist die Unterscheidung zwischen insgesamt verdienten Punkten und den Punkten, die ein Charakter ausgeben darf.
 
-**Zuletzt geprüft: 2. Dezember 2026.** Die Systemregeln stammen aus Blizzards Erklärungen. Gekennzeichnete Vermächtnisbonus- und Belohnungsdetails verwenden ForeverDB.nets Daten aus Clientbuild **1.60.1.71139**.
+**Quellenprüfung: 6. Dezember 2026.** Die Systemregeln stammen aus Blizzards Erklärungen. Gekennzeichnete Vermächtnisbonus- und Belohnungsdetails verwenden ForeverDB.nets Daten aus Clientbuild **1.60.1.71139**.
 
 ## Wie wird das Vermächtnissystem freigeschaltet?
 
@@ -48,7 +48,7 @@ Die Werte wurden mit Mobalytics vom 26. November und Blizzards Erläuterung abge
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 Sek./Rang; außerhalb Dungeons, Raids, BGs. |
 | Adventure | Field Guide | 3 | Lagerobjekt-Abklingzeit etwa −8/17/25 %. |
 | Adventure | High Alert | 2 | Effektive Verstohlenheitserkennung +1 Stufe/Rang; außerhalb BGs. |
-| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien oder Tier-1-Lagermaterialien. |
+| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien; Lagermaterialeffekt je nach Quelle unterschiedlich. |
 | Resourcefulness | Gourmand | 3 | Essensbuffdauer +33/67/100 %. |
 | Resourcefulness | Diplomat | 5 | Rufgewinn +2 %/Rang (+10 %). |
 | Resourcefulness | The Quick and the Dead | 2 | Geisttempo +5 %/Rang; hilfreiche Fähigkeiten nach Wiederbelebung 1/2 Min. oder bis Kampf kostenlos. |
@@ -64,7 +64,7 @@ Thrill of Adventure und Well Rested für den Stufenaufstieg, Working Overtime un
 
 **Ködermeister** bietet mit aktivem Köder eine Chance auf zusätzliche Fische. **Feldmedizin** wirkt nicht in Dungeons, Schlachtzügen oder Schlachtfeldern. **Talentiert** lässt Talentpunkte früher beginnen, ohne die Grenze von **51 Talentpunkten** anzuheben.
 
-Diese Bedingungen stehen in den [Clientdaten](https://foreverdb.net/legacy). Unsere Empfehlung sind drei Fragen:
+Wählt einen Bonus in unserem Legacy-Rechner aus, um diese Bedingungen zu sehen. Unsere Empfehlung sind drei Fragen:
 
 - Bei welcher Aktivität wirkt der Vorteil?
 - Wie viele Ränge braucht der gewünschte Effekt?
@@ -81,9 +81,18 @@ So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzte
 | 40 | Spektralbären-Wappenrock |
 | 55 | Zügel des Spektralbären – Reittier |
 
-[ForeverDB.nets clientbasierter Belohnungspfad](https://foreverdb.net/legacy) verweist für die Abholung an **Gastwirt Wiley in Ratschet (Innkeeper Wiley)**. Schwellenwerte und NPC-Verweis stammen aus dieser Quelle; [Blizzards Einführung](https://worldofwarcraft.blizzard.com/de-de/news/24307383) bestätigt die Verbindung der Belohnungen zum Vermächtnissystem.
+### Belohnungen abholen und verwenden
 
-Der [Reittiereintrag](https://foreverdb.net/item/277718-reins-of-the-spectral-bear) nennt außerdem **Stufe 60**, Bindung beim Aufheben und **100% erhöhtes Tempo**. Diese Nutzungsbedingungen gehören zum Belohnungsschwellenwert dazu.
+- **NPC:** Innkeeper Wiley in Ratchet, Brachland, für beide Fraktionen.
+- **Anreise:** Horde über das Brachland, Allianz per Schiff von Booty Bay nach Ratchet.
+- **Spectral Bear Cub:** Begleiter bei 25 Gesamtpunkten, kein Reittier.
+- **Spectral Bear Tabard:** Kosmetische Belohnung bei 40 Gesamtpunkten.
+- **Reins of the Spectral Bear:** 55 Gesamtpunkte; laut Clientdaten Stufe 60, Bindung beim Aufheben und 100 % erhöhtes Bewegungstempo. Reitvoraussetzungen im Spieltooltip prüfen.
+- Mehrere Quellen stützen 15 Punkte für das Gewehr-Spielzeug; die 10 Punkte bei Zockify bleiben im Spiel zu prüfen.
+
+## Eigenen Legacy-Fortschritt verfolgen
+
+Im [Legacy-Challenge-Tracker](#legacy-challenges) lassen sich Ziele für Klassen, Berufe, PvP, Abenteuer, Dungeons und Raids abhaken. Jedes zählt einen Punkt. Der Fortschritt über alle 65 Ziele und kosmetischen Belohnungen ist getrennt vom 16-Punkte-Limit pro Charakter. Die Auswahl bleibt in diesem Browser; keine Verbindung zum Spielkonto. Noch nicht freigeschaltete Raid- und Saisonziele nicht als erledigt markieren.
 
 ## Unser Ansatz für Entdecker und Handwerker
 
@@ -141,3 +150,5 @@ Siehe auch: [Ruf-Einstiegsguide](/de/spiele/wow-forever-reputation-starter-guide
 - [Icy Veins: Legacy System](https://www.icy-veins.com/wow-forever/legacy-system)
 - [Mobalytics: Legacy System](https://mobalytics.gg/wow-forever/guides/legacy-system-guide)
 - [Zockify: Legacy System](https://www.zockify.com/forever/legacy-system/)
+- [Warcraft Tavern: Legacy reward thresholds](https://www.warcrafttavern.com/forever/guides/legacy)
+- [The Forever Era: Challenge reference](https://theforeverera.com/en/legacy/)

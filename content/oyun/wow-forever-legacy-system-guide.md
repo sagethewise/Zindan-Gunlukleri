@@ -11,7 +11,7 @@ category: "World of Warcraft"
 
 Legacy; karakter geliştirme, meslekler ve keşif üzerinden hesap genelinde ilerleme sunuyor. Sistemi anlamanın anahtarı, kazanılan toplam puanla karakter üzerinde harcanabilen puanı ayırmak.
 
-**Son kontrol: 2 Aralık 2026.** Sistem kuralları Blizzard’ın açıklamalarına; belirtilen perk ve ödül ayrıntıları ForeverDB.net’in **1.60.1.71139** istemci kayıtlarına dayanıyor.
+**Kaynak kontrolü: 6 Aralık 2026.** Sistem kuralları Blizzard’ın açıklamalarına; belirtilen perk ve ödül ayrıntıları ForeverDB.net’in **1.60.1.71139** istemci kayıtlarına dayanıyor.
 
 ## Legacy nasıl açılıyor?
 
@@ -59,7 +59,7 @@ Aşağıdaki etkiler Mobalytics'in 26 Kasım rehberindeki değerler ve Blizzard'
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 sn/rank; dungeon, raid, BG dışında. |
 | Adventure | Field Guide | 3 | Kamp özelliği cooldown'u yaklaşık −%8/17/25. |
 | Adventure | High Alert | 2 | Stealth tespitinde efektif seviye +1/rank; BG dışında. |
-| Resourcefulness | Reagent Economy | 1 | Satıcıdan alınan class reagent'ları ve Tier 1 kamp malzemeleri gerekmez. |
+| Resourcefulness | Reagent Economy | 1 | Satıcı class reagent'ları gerekmez; kamp malzemesi etkisi kaynaklarda farklıdır. |
 | Resourcefulness | Gourmand | 3 | Yemek buff süresi +%33/67/100. |
 | Resourcefulness | Diplomat | 5 | Reputation kazancı +%2/rank (+%10). |
 | Resourcefulness | The Quick and the Dead | 2 | Ruh hızı +%5/rank; dirilme sonrası destek yetenekleri 1/2 dk veya combat'a kadar ücretsiz. |
@@ -75,7 +75,7 @@ Leveling sırasında Thrill of Adventure ve Well Rested; üretim için Working O
 
 **Luremaster**, lure aktifken ek balık olasılığı sunuyor. **Field Medicine** dungeon, raid ve battleground içinde uygulanmıyor. **Talented**, talent puanlarını daha erken başlatıyor; toplam **51 talent puanı** sınırını artırmıyor.
 
-Bu koşullar [istemci verisinde](https://foreverdb.net/legacy) yer alıyor. Bir perk’i seçerken şu sorulara cevap aramanızı öneriyoruz:
+Bu koşulları kendi Legacy Calculator aracımızda perk adına tıklayarak inceleyebilirsiniz. Bir perk’i seçerken şu sorulara cevap aramanızı öneriyoruz:
 
 - Avantaj hangi etkinlikte çalışıyor?
 - İstediğiniz etki için kaç rank gerekiyor?
@@ -92,9 +92,18 @@ Böylece “balıkçılıkla ilgileniyorum” gibi genel bir tercihi gerçekten 
 | 40 | Spectral Bear Tabard |
 | 55 | Reins of the Spectral Bear — mount |
 
-[ForeverDB.net’in istemciye dayalı ödül çizelgesi](https://foreverdb.net/legacy), teslim için **Ratchet’te Innkeeper Wiley** yönlendirmesini veriyor. Eşik ve NPC bilgisi bu kaynağa ait; [Blizzard’ın genel tanıtımı](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system) ödüllerin Legacy’ye bağlı olduğunu doğruluyor.
+### Ödül teslimi ve kullanım
 
-[Mount kaydı](https://foreverdb.net/item/277718-reins-of-the-spectral-bear) ayrıca **level 60**, alındığında bağlanma ve **%100 hız artışı** bilgisi içeriyor. Bunlar kullanım koşulları; ödül eşiğiyle birlikte okunmalı.
+- **NPC:** Innkeeper Wiley, Ratchet (The Barrens). Alliance ve Horde için aynı NPC.
+- **Ulaşım:** Horde, Barrens üzerinden Ratchet'e; Alliance, Booty Bay'den Ratchet'e giden gemiyle ulaşabilir.
+- **Spectral Bear Cub:** 25 toplam puanda açılan companion pet; binek değildir.
+- **Spectral Bear Tabard:** 40 toplam puanlık kozmetik ödül.
+- **Reins of the Spectral Bear:** 55 toplam puan; istemci kaydında level 60, bind on pickup ve %100 hareket hızı. Gerekli riding koşulunu oyun içindeki tooltip'ten kontrol et.
+- İlk tüfek ödülü için 15 puan birden fazla kaynakta destekleniyor; Zockify'daki 10 puan farkı nedeniyle canlı istemcide kontrol edilmeli.
+
+## Kendi Legacy ilerlemeni takip et
+
+[Legacy Challenge Tracker](#legacy-challenges) aracımızda sınıf, meslek, PvP, Adventure, Dungeon ve Raid hedeflerini işaretleyebilirsin. Her hedef bir puan sayılır. 16 puanlık karakter bütçesinden bağımsız olarak toplam 65 hedefin ilerlemesini ve kozmetik ödüllere kalan puanı gösterir. İşaretlemeler bu tarayıcıda saklanır; oyun hesabına bağlanmaz. Henüz açılmayan raid ve sezon hedeflerini tamamlandı sayma.
 
 ## Keşif ve meslek oyuncusuna önerdiğimiz yaklaşım
 
@@ -156,3 +165,5 @@ Ağaçlardaki gizli slotlar gelecek içerik içindir. Veri madenciliğinde bulun
 - [Icy Veins: Legacy System](https://www.icy-veins.com/wow-forever/legacy-system)
 - [Mobalytics: Legacy System](https://mobalytics.gg/wow-forever/guides/legacy-system-guide)
 - [Zockify: Legacy System](https://www.zockify.com/forever/legacy-system/)
+- [Warcraft Tavern: Legacy reward thresholds](https://www.warcrafttavern.com/forever/guides/legacy)
+- [The Forever Era: Challenge reference](https://theforeverera.com/en/legacy/)

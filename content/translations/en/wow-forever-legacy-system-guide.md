@@ -1,6 +1,6 @@
 Legacy offers account-wide progress through characters, professions and exploration. The key distinction is between the total points your account earns and the points a character can spend.
 
-**Last checked: December 2, 2026.** System rules come from Blizzard’s explanations. The identified perk and reward details use ForeverDB.net’s client build **1.60.1.71139** records.
+**Source review: December 6, 2026.** System rules come from Blizzard’s explanations. The identified perk and reward details use ForeverDB.net’s client build **1.60.1.71139** records.
 
 ## How do you unlock Legacy?
 
@@ -48,7 +48,7 @@ Values below are cross-checked against the November 26 Mobalytics guide and Bliz
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 sec/rank; outside dungeons, raids, BGs. |
 | Adventure | Field Guide | 3 | Camp feature cooldown about −8/17/25%. |
 | Adventure | High Alert | 2 | Effective stealth detection level +1/rank; outside BGs. |
-| Resourcefulness | Reagent Economy | 1 | No vendor class reagents or Tier 1 camp crafting materials. |
+| Resourcefulness | Reagent Economy | 1 | No vendor class reagents; camp material effects differ by source. |
 | Resourcefulness | Gourmand | 3 | Food buff duration +33/67/100%. |
 | Resourcefulness | Diplomat | 5 | Reputation gain +2%/rank (+10%). |
 | Resourcefulness | The Quick and the Dead | 2 | Ghost speed +5%/rank; free helpful abilities for 1/2 min after resurrection or until combat. |
@@ -64,7 +64,7 @@ Consider Thrill of Adventure and Well Rested for leveling; Working Overtime and 
 
 **Luremaster** offers an extra-fish chance while a lure is active. **Field Medicine** does not apply inside dungeons, raids or battlegrounds. **Talented** starts talent points earlier without raising the **51-point talent cap**.
 
-These conditions appear in the [client records](https://foreverdb.net/legacy). Our suggestion is to ask:
+Select a perk in our Legacy Calculator to inspect these conditions. Our suggestion is to ask:
 
 - In which activity does the benefit work?
 - How many ranks provide the effect you want?
@@ -81,9 +81,18 @@ This helps connect a broad preference such as fishing to the mechanics you actua
 | 40 | Spectral Bear Tabard |
 | 55 | Reins of the Spectral Bear — mount |
 
-[ForeverDB.net’s client-based reward track](https://foreverdb.net/legacy) directs players to **Innkeeper Wiley in Ratchet** to claim rewards. The thresholds and NPC direction come from that source; [Blizzard’s introduction](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system) confirms the rewards’ connection to Legacy.
+### Claiming and using rewards
 
-The [mount record](https://foreverdb.net/item/277718-reins-of-the-spectral-bear) also lists **level 60**, bind-on-pickup and **100% increased speed**. These usage conditions should be read alongside the reward threshold.
+- **NPC:** Innkeeper Wiley in Ratchet, The Barrens, for both factions.
+- **Travel:** Horde can travel through the Barrens; Alliance can take the boat from Booty Bay to Ratchet.
+- **Spectral Bear Cub:** Companion pet at 25 total points, not a mount.
+- **Spectral Bear Tabard:** Cosmetic reward at 40 total points.
+- **Reins of the Spectral Bear:** 55 total points; client records list level 60, bind on pickup and 100% movement speed increase. Check the in-game tooltip for riding requirements.
+- Several sources support 15 points for the rifle toy; Zockify's 10-point listing remains a discrepancy to check in game.
+
+## Track your own Legacy progress
+
+Open our [Legacy Challenge Tracker](#legacy-challenges) and mark class, profession, PvP, adventure, dungeon and raid objectives. Each counts as one point. The tracker calculates progress across all 65 goals and cosmetic rewards separately from the character's 16-point spending cap. Selections are stored in this browser, not synchronized with your game account. Do not mark unreleased raid or seasonal objectives as completed.
 
 ## Our approach for explorers and crafters
 
@@ -141,3 +150,5 @@ Related: [Reputation starter guide](/en/games/wow-forever-reputation-starter-gui
 - [Icy Veins: Legacy System](https://www.icy-veins.com/wow-forever/legacy-system)
 - [Mobalytics: Legacy System](https://mobalytics.gg/wow-forever/guides/legacy-system-guide)
 - [Zockify: Legacy System](https://www.zockify.com/forever/legacy-system/)
+- [Warcraft Tavern: Legacy reward thresholds](https://www.warcrafttavern.com/forever/guides/legacy)
+- [The Forever Era: Challenge reference](https://theforeverera.com/en/legacy/)
