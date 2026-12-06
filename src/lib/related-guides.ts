@@ -4,6 +4,18 @@ import type {PostSummary} from "./types";
 
 // Editorial connections take precedence over recency within the same game.
 export const guideConnections: Record<string, readonly string[]> = {
+"wow-forever-alchemy-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-blacksmithing-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-enchanting-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-engineering-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-leatherworking-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-tailoring-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-herbalism-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-mining-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-skinning-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-cooking-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-first-aid-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
+"wow-forever-fishing-guide": ["wow-forever-professions-starter-guide","wow-forever-legacy-system-guide","wow-forever-camping-guide"],
 "wow-forever-leveling-class-analysis": ["wow-forever-class-population-december-2026","wow-forever-casual-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"],
 "wow-forever-casual-class-analysis": ["wow-forever-class-population-december-2026","wow-forever-leveling-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"],
 "wow-forever-hybrid-class-comparison": ["wow-forever-class-population-december-2026","wow-forever-leveling-class-analysis","wow-forever-casual-class-analysis","wow-forever-endgame-class-outlook"],

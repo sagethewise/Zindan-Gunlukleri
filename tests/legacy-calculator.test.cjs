@@ -1,0 +1,13 @@
+const test=require("node:test");
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const Module=require("node:module");
+const ts=require("typescript");
+const filename=path.resolve(__dirname,"../src/lib/legacy-calculator.ts");
+const runtime=new Module(filename,module);
+runtime._compile(ts.transpileModule(fs.readFileSync(filename,"utf8"),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText,filename);
+const {PERKS,changeRank,validAllocation,spent,encodePlan,decodePlan}=runtime.exports;
+test("21 perks and 69 ranks",()=>{assert.equal(PERKS.length,21);assert.equal(PERKS.reduce((n,p)=>n+p.max,0),69)});
+test("tier and maxed prerequisite gates",()=>{assert.equal(changeRank({},"talented",1),null);assert.equal(changeRank({rested:4,thrill:1},"talented",1),null);assert.deepEqual(changeRank({rested:5},"talented",1),{rested:5,talented:1});assert.equal(changeRank({rested:5,talented:1},"rested",-1),null);assert.equal(changeRank({working:5,bartering:2},"study",1),null);assert.equal(changeRank({working:5,harvest:3,bartering:2},"study",1).study,1)});
+test("budget, maximum rank and URL integrity",()=>{const a={rested:5,thrill:5,talented:5,working:1};assert.equal(spent(a),16);assert.equal(changeRank(a,"working",1),null);assert.equal(changeRank({working:5},"working",1),null);assert.equal(validAllocation({working:1},0),false);assert.equal(decodePlan(encodePlan(a,16)).budget,16);assert.equal(decodePlan("v1-99-000000000000000000000"),null);assert.equal(decodePlan("v1-16-999999999999999999999"),null);assert.equal(validAllocation({talented:1}),false)});

@@ -1,5 +1,6 @@
 import type {Locale} from "./i18n";
 const labels:Record<string,[string,string]>={
+ "Reputation":["İtibar","Ruf"],
  "Guide": [
   "Rehber",
   "Leitfaden"
