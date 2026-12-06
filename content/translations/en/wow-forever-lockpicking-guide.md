@@ -27,16 +27,18 @@ Mennet Carkad in Undercity or Kaplak in Razor Hill can direct you to Shenthul in
 
 ## 1–300 leveling route
 
-| Target skill | Location | Lock / minimum skill |
-| --- | --- | --- |
-| 1–70/90 | Alliance: Alther's Mill; Horde: Merchant Coast ship | Practice Lockbox / Buccaneer's Strongbox |
-| 70–110 | Lake Everstill or Zoram Strand | Waterlogged Footlocker · 70 |
-| 110–150 | Durnholde Keep, Windshear Mine, Wetlands murloc camps | Battered Footlocker · 70/110 |
-| 150–175 | Upper Angor Fortress or Desolace coast | Battered / Waterlogged Footlocker · 150 |
-| 175–200 | Lower Angor Fortress; Pool of Tears alternative | Dented / Mossy Footlocker · 175 |
-| 200–225 | Lower Slag Pit beneath The Cauldron, Searing Gorge | Dented Footlocker · 200 |
-| 225–250 | Upper Slag Pit; Lost Rigger Cove or Bay of Storms | Dented / Mossy Footlocker · 225 |
-| 250–300 | High-level humanoids; Tyr's Hand (elite area) | Heavy Junkbox · 250; Scarlet Footlocker |
+Faction columns suggest convenient travel routes, not faction-exclusive locks (except introductory quest boxes). Routes converge from 175 skill. Tyr's Hand is an elite area. These are reference locations from the existing guide, not newly field-tested routes.
+
+| Target skill | Alliance route | Horde route | Lock / minimum skill |
+| --- | --- | --- | --- |
+| 1–70/90 | Alther's Mill · Redridge Mountains | Tide Razor · Merchant Coast, The Barrens | Practice Lockbox / Buccaneer's Strongbox |
+| 70–110 | Lake Everstill · Redridge Mountains | Zoram Strand · Ashenvale | Waterlogged Footlocker · 70 |
+| 110–150 | Wetlands · Murloc camps; Durnholde Keep | Windshear Mine · Stonetalon Mountains; Durnholde Keep | Battered Footlocker · 70/110 |
+| 150–175 | Angor Fortress · Badlands (upper) | Desolace coast; Angor Fortress · Badlands (upper) | Battered / Waterlogged Footlocker · 150 |
+| 175–200 | Angor Fortress · Badlands (lower); Pool of Tears | Angor Fortress · Badlands (lower); Pool of Tears | Dented / Mossy Footlocker · 175 |
+| 200–225 | The Slag Pit · Searing Gorge (lower) | The Slag Pit · Searing Gorge (lower) | Dented Footlocker · 200 |
+| 225–250 | The Slag Pit (upper); Lost Rigger Cove or Bay of Storms | The Slag Pit (upper); Lost Rigger Cove or Bay of Storms | Dented / Mossy Footlocker · 225 |
+| 250–300 | High-level humanoids; Tyr's Hand | High-level humanoids; Tyr's Hand | Heavy Junkbox · 250; Scarlet Footlocker |
 
 If practice boxes become gray early, check your cap first. If several attempts give no points, try an engineered Practice Lock or a Battered Junkbox from Pick Pocket. Plan underwater breathing for coastal routes; Draught of Water Breathing can help in Desolace. Keep alternatives for crowded areas.
 
