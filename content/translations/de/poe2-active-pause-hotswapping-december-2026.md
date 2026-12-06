@@ -12,5 +12,5 @@ Beide Funktionen sind für 1.0 angekündigt, nicht bereits im veröffentlichten 
 
 ## Quellen
 
-- [GGG – Steam announcements, December 3](https://steamcommunity.com/app/2694490/announcements/)
+- [GGG – Steam announcements, December 3](https://store.steampowered.com/news/app/2694490/view/698783137904198435)
 - [GGG – Active Pause video](https://www.youtube.com/watch?v=8bxlHscVJLk)
