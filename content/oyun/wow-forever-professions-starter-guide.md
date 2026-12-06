@@ -38,9 +38,32 @@ Waylaid Crates ve Merchant’s Favor yeni tariflere erişimi destekler. Kamp tar
 
 [Everpath Professions & Crafting](https://everpath.zindangunlukleri.com/) ile tarifleri ve alışveriş listesini planla. [Legacy](/oyun/wow-forever-legacy-system-guide) ve [Camping](/oyun/wow-forever-camping-guide) rehberlerimizle bonusları birlikte değerlendir.
 
+## Meslek rehberleri
+
+Her mesleğe özel 1–300 aşama planını aç. Bunlar ilk sürüm hazırlık rotalarıdır; kesin craft adetleri ve tam alışveriş listeleri henüz hesaplanmadı.
+
+| Meslek | Uyumlu meslek |
+| --- | --- |
+| [Alchemy](/oyun/wow-forever-alchemy-guide) | Herbalism |
+| [Blacksmithing](/oyun/wow-forever-blacksmithing-guide) | Mining |
+| [Enchanting](/oyun/wow-forever-enchanting-guide) | Tailoring |
+| [Engineering](/oyun/wow-forever-engineering-guide) | Mining |
+| [Leatherworking](/oyun/wow-forever-leatherworking-guide) | Skinning |
+| [Tailoring](/oyun/wow-forever-tailoring-guide) | Enchanting |
+| [Herbalism](/oyun/wow-forever-herbalism-guide) | Alchemy |
+| [Mining](/oyun/wow-forever-mining-guide) | Blacksmithing / Engineering |
+| [Skinning](/oyun/wow-forever-skinning-guide) | Leatherworking |
+| [Cooking](/oyun/wow-forever-cooking-guide) | Fishing |
+| [First Aid](/oyun/wow-forever-first-aid-guide) | Tailoring / Herbalism |
+| [Fishing](/oyun/wow-forever-fishing-guide) | Cooking |
+
 ## Kaynaklar
+
+- [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
+- [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
+
 
 - [Zockify: Forever Professions](https://www.zockify.com/forever/professions/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
-Kaynak kontrolü: 6 Aralık 2026. Tarif bazlı 1–300 rotaları ayrı rehberler olarak genişletilecektir.
+Bilgi kontrolü: 6 Aralık 2026. Bu rehber oyun içi kişisel test veya canlı AH hesabı değildir.

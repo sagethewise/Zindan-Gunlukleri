@@ -27,9 +27,32 @@ Waylaid Crates und Merchant’s Favor unterstützen den Zugang zu Rezepten. Beru
 
 Rezepte und Einkaufslisten in [Everpath Professions & Crafting](https://everpath.zindangunlukleri.com/) planen. Dazu unsere [Legacy-](/de/spiele/wow-forever-legacy-system-guide) und [Camping-Guides](/de/spiele/wow-forever-camping-guide).
 
+## Einzelne Berufs-Guides
+
+Für jeden Beruf gibt es einen stufenweisen Plan von 1–300. Exakte Herstellungsmengen und vollständige Einkaufslisten sind noch nicht berechnet.
+
+| Beruf | Kombination |
+| --- | --- |
+| [Alchemie](/de/spiele/wow-forever-alchemy-guide) | Herbalism |
+| [Schmiedekunst](/de/spiele/wow-forever-blacksmithing-guide) | Mining |
+| [Verzauberkunst](/de/spiele/wow-forever-enchanting-guide) | Tailoring |
+| [Ingenieurskunst](/de/spiele/wow-forever-engineering-guide) | Mining |
+| [Lederverarbeitung](/de/spiele/wow-forever-leatherworking-guide) | Skinning |
+| [Schneiderei](/de/spiele/wow-forever-tailoring-guide) | Enchanting |
+| [Kräuterkunde](/de/spiele/wow-forever-herbalism-guide) | Alchemy |
+| [Bergbau](/de/spiele/wow-forever-mining-guide) | Blacksmithing / Engineering |
+| [Kürschnerei](/de/spiele/wow-forever-skinning-guide) | Leatherworking |
+| [Kochkunst](/de/spiele/wow-forever-cooking-guide) | Fishing |
+| [Erste Hilfe](/de/spiele/wow-forever-first-aid-guide) | Tailoring / Herbalism |
+| [Angeln](/de/spiele/wow-forever-fishing-guide) | Cooking |
+
 ## Quellen
+
+- [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
+- [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
+
 
 - [Zockify: Forever Professions](https://www.zockify.com/forever/professions/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
-Quellenprüfung: 6. Dezember 2026. Detaillierte 1–300-Rezeptrouten folgen als eigene Guides.
+Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
