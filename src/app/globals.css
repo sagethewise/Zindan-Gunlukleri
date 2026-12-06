@@ -792,3 +792,13 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
 .dd-dungeon-catalog .dd-dungeon-back svg{flex-shrink:0}
 .dd-dungeon-catalog .dd-dungeon-back:hover span{text-decoration:underline}
 .dd-dungeon-catalog .dd-dungeon-back:focus-visible,.dd-edition-shared-links a:focus-visible{outline:2px solid #e5c98d;outline-offset:3px;border-radius:4px}
+
+/* Quick guide topics: one secondary filter row inside the Forever Guides tab. */
+.dd-forever-quick-topics{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 10px;align-items:center}
+.dd-forever-quick-topics button{display:inline-flex;align-items:center;gap:7px;min-height:38px;border:1px solid #456357;background:#172b26;color:#c8e1d4;border-radius:7px;padding:7px 13px;font-size:13px;font-weight:600;cursor:pointer}
+.dd-forever-quick-topics button span{border-radius:5px;background:#0f201b;padding:2px 5px;font-size:11px;color:#a5cbbb;font-variant-numeric:tabular-nums}
+.dd-forever-quick-topics button[aria-pressed=true]{border-color:#79c9a1;background:#2b483d;color:#e2f6e9}
+.dd-forever-quick-topics button:hover{border-color:#8ed5ad}
+.dd-forever-quick-topics button:focus-visible,.dd-topic-reset:focus-visible{outline:2px solid #e0c38a;outline-offset:3px}
+.dd-topic-reset{justify-self:start;margin:0 0 8px;min-height:36px}
+@media(max-width:560px){.dd-forever-quick-topics{gap:5px}.dd-forever-quick-topics button{min-height:42px;padding:7px 10px;font-size:12px}}

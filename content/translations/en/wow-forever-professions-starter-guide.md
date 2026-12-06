@@ -1,0 +1,35 @@
+Each character can learn two primary and all three secondary professions.
+
+## Profession groups
+
+| Type | Professions |
+|---|---|
+| Crafting | Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking, Tailoring |
+| Gathering | Herbalism, Mining, Skinning |
+| Secondary | Cooking, First Aid, Fishing |
+
+Example pairings: Herbalism + Alchemy, Mining + Blacksmithing or Engineering, Skinning + Leatherworking. These are suggestions for gathering your own materials, not mandatory combinations.
+
+## Skill planning
+
+| Rank | Skill cap |
+|---|---:|
+| Apprentice | 75 |
+| Journeyman | 150 |
+| Expert | 225 |
+| Artisan | 300 |
+
+Check trainer level and skill requirements. First-time 150/225/300 milestones in crafting professions award Legacy Points. Gathering and secondary professions do not award these points but can benefit from perks.
+
+## Forever changes
+
+Waylaid Crates and Merchant’s Favor support access to recipes. Professions also make campsite objects. Check sources, skill and material requirements before crafting. Unlearning a profession can remove progress and learned recipes.
+
+Plan recipes and shopping lists in [Everpath Professions & Crafting](https://everpath.zindangunlukleri.com/). Combine this with our [Legacy](/en/games/wow-forever-legacy-system-guide) and [Camping](/en/games/wow-forever-camping-guide) guides.
+
+## Sources
+
+- [Zockify: Forever Professions](https://www.zockify.com/forever/professions/)
+- [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
+
+Source review: December 6, 2026. Recipe-by-recipe 1–300 routes are separate future guides.
