@@ -19,11 +19,13 @@ import LegacyCalculator from "./LegacyCalculator";
 import LegacyChallengeTracker from "./LegacyChallengeTracker";
 import {getBuildComparison} from "@/lib/build-comparisons";
 import {relatedGuides,guideTool} from "@/lib/related-guides";
+import {dungeonOverviewTable} from "@/lib/dungeon-overview";
 import {READER_COVER_SIZES} from "@/lib/image-sizes";
 export default async function GuideReader({post,locale}:{post:Post;locale:Locale}){
  const d=designText[locale],m=messages[locale],hub=hubForGuide(post.slug),t=guideTranslation(post,locale);
  const translated=getTranslatedContent(locale,post.slug);
- const content=locale==="tr"?post.content:translated;
+ const articleContent=locale==="tr"?post.content:translated;
+ const content=post.slug==="wow-forever-dungeon-overview-guide"&&articleContent?articleContent.replace("<!-- DD_DUNGEON_CATALOG -->",dungeonOverviewTable(locale)):articleContent;
  const rawHtml=content?await markdownToHtml(content,{article:true}):"";
  const html=post.slug==="wow-forever-class-tuning-december-4-7-2026"?rawHtml.replace(/<strong>(NERF|BUFF)<\/strong>/g,(_match,kind:string)=>'<span class="dd-tuning-badge dd-tuning-'+kind.toLowerCase()+'">'+(kind==="NERF"?"↓ ":"↑ ")+kind+'</span>'):rawHtml;
  const mins=Math.max(1,Math.ceil((content??"").trim().split(/\s+/).length/220));

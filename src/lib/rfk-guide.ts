@@ -35,6 +35,6 @@ export const rfkGuideLoot:Record<string,string[]>={
  "Charlga Razorflank":["Pronged Reaver","Heart of Agamaggan","Agamaggan's Clutch"]
 };
 export const rfkRareBosses:DungeonDetail["bosses"]=[
- {name:"Blind Hunter (Rare)",wing:"",tip:["Nadir boss; her koşuda çıkmaz. Yakındaki paketleri temizle.","Optional rare; not present on every run. Clear nearby packs.","Optionaler seltener Boss; nicht in jedem Durchlauf. Nahe Gruppen beseitigen."]},
+ {name:"Blind Hunter (Rare)",wing:"",tip:["Nadir boss; her koşuda çıkmaz. Yakındaki mob gruplarını temizle.","Optional rare; not present on every run. Clear nearby packs.","Optionaler seltener Boss; nicht in jedem Durchlauf. Nahe Gruppen beseitigen."]},
  {name:"Earthcaller Halmgar (Rare)",wing:"",tip:["Nadir boss; Blueleaf Tubers için de kullanılan platformlar yakınında ara. Spawn garanti değildir.","Look near the platforms used for tuber gathering. Rare spawn, not guaranteed.","Nahe den Plattformen zum Wurzelsammeln suchen. Seltener Spawn, nicht garantiert."]}
 ];

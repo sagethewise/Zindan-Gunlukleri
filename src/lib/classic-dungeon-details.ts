@@ -57,7 +57,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Second phase · melee",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -519,7 +519,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
     "sourceKind": "classic",
     "source": "https://www.warcrafttavern.com/wow-classic/guides/razorfen-downs/",
     "note": [
-      "Güney Barrens girişinden ilerle. Belnistrasz escort'u isteğe bağlı; spiral yolda undead paketlerini ayrı çek.",
+      "Güney Barrens girişinden ilerle. Belnistrasz'a eşlik etme görevi isteğe bağlı; spiral yolda undead mob gruplarını ayrı çek.",
       "Enter from southern Barrens. Belnistrasz escort is optional; separate undead packs on the spiral.",
       "Südlicher Barrens-Eingang. Belnistrasz-Eskorte optional; Untoten-Gruppen auf der Spirale trennen."
     ],
@@ -549,7 +549,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Frenzy · melee",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -898,7 +898,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Transform · immunity",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -918,7 +918,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Prisoner event",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -988,7 +988,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Chief's guard",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1218,7 +1218,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Earth Song Falls",
         "abilities": "Flash Bomb · ranged",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1228,7 +1228,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Earth Song Falls",
         "abilities": "Bleed stacks",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1406,7 +1406,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Upper ring",
         "abilities": "Troll miniboss · barrier",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1416,7 +1416,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Upper ring",
         "abilities": "Troll miniboss · barrier",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1426,7 +1426,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Upper ring",
         "abilities": "Troll miniboss · barrier",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1436,7 +1436,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Upper ring",
         "abilities": "Troll miniboss · barrier",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1446,7 +1446,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Upper ring",
         "abilities": "Troll miniboss · barrier",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1456,7 +1456,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Upper ring",
         "abilities": "Troll miniboss · barrier",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -1684,7 +1684,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Mana Burn · Fear",
         "tip": [
-          "Fear ile ek paket çekmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
+          "Fear yüzünden başka mob gruplarını savaşa dahil etmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
           "Fight in cleared space to avoid fear pulls; use available fear protection.",
           "In geräumtem Bereich kämpfen; verfügbaren Fear-Schutz nutzen."
         ]
@@ -1754,7 +1754,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Patrol · Ironfel",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2048,7 +2048,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
     "sourceKind": "classic",
     "source": "https://www.warcrafttavern.com/wow-classic/guides/lower-blackrock-spire/",
     "note": [
-      "Orc ve ogre paketlerini kontrollü çek. Seal of Ascension için Vaelan'dan görev al; Omokk, Voone ve Wyrmthalak gem'leri ile Unadorned Seal toplanır.",
+      "Orc ve ogre mob gruplarını kontrollü çek. Seal of Ascension için Vaelan'dan görev al; Omokk, Voone ve Wyrmthalak gem'leri ile Unadorned Seal toplanır.",
       "Control orc and ogre pulls. Start Seal of Ascension with Vaelan; collect gems from Omokk, Voone, Wyrmthalak and an Unadorned Seal.",
       "Ork- und Ogergruppen kontrollieren. Seal of Ascension bei Vaelan starten; Edelsteine von Omokk, Voone und Wyrmthalak sowie Unadorned Seal sammeln."
     ],
@@ -2148,7 +2148,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Worg follow-up",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2384,7 +2384,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Fear · fire",
         "tip": [
-          "Fear ile ek paket çekmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
+          "Fear yüzünden başka mob gruplarını savaşa dahil etmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
           "Fight in cleared space to avoid fear pulls; use available fear protection.",
           "In geräumtem Bereich kämpfen; verfügbaren Fear-Schutz nutzen."
         ]
@@ -2584,7 +2584,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "East",
         "abilities": "Sacrifice",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2604,7 +2604,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "West",
         "abilities": "Roots · patrol",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2674,7 +2674,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "North",
         "abilities": "Tribute skip · melee",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2684,7 +2684,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "North",
         "abilities": "Tribute skip",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2694,7 +2694,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "North",
         "abilities": "Tribute skip",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2704,7 +2704,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "North",
         "abilities": "Trap · Tribute skip",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2912,7 +2912,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Heavy melee",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -2942,7 +2942,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Frostbolt · fear",
         "tip": [
-          "Fear ile ek paket çekmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
+          "Fear yüzünden başka mob gruplarını savaşa dahil etmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
           "Fight in cleared space to avoid fear pulls; use available fear protection.",
           "In geräumtem Bereich kämpfen; verfügbaren Fear-Schutz nutzen."
         ]
@@ -2972,7 +2972,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Bleed · frenzy",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -3012,7 +3012,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Fear · silence",
         "tip": [
-          "Fear ile ek paket çekmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
+          "Fear yüzünden başka mob gruplarını savaşa dahil etmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
           "Fight in cleared space to avoid fear pulls; use available fear protection.",
           "In geräumtem Bereich kämpfen; verfügbaren Fear-Schutz nutzen."
         ]
@@ -3180,7 +3180,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Living",
         "abilities": "Summoned · tobacco crate",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]
@@ -3240,7 +3240,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Living",
         "abilities": "Transformation · Fear",
         "tip": [
-          "Fear ile ek paket çekmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
+          "Fear yüzünden başka mob gruplarını savaşa dahil etmemek için temiz alanda dövüş; uygun Fear koruması kullan.",
           "Fight in cleared space to avoid fear pulls; use available fear protection.",
           "In geräumtem Bereich kämpfen; verfügbaren Fear-Schutz nutzen."
         ]
@@ -3300,7 +3300,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
         "wing": "Undead",
         "abilities": "Blacksmith plans",
         "tip": [
-          "Önce yakın paketleri temizle. Tank ani hasara savunma saklasın; healer canı yüksek tutsun.",
+          "Boss'a geçmeden yakındaki mob gruplarını temizle. Tank ani hasar için savunma yeteneklerini saklasın; healer tankın canını yüksek tutsun.",
           "Clear nearby packs first. Save tank defensives for damage spikes and keep tank health high.",
           "Nahe Gruppen zuerst räumen. Tank-CDs für Schadensspitzen sparen und Tank hochheilen."
         ]

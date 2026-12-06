@@ -56,7 +56,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "name": "Death Speaker Jargba",
         "wing": "",
         "tip": [
-          "İki caster add'i kontrol et veya önce öldür. Dominate Mind büyüsünü kesmeye öncelik ver; kontrol edilen takım arkadaşına zarar verme.",
+          "Büyü kullanan iki add'i crowd control ile etkisiz bırak veya önce öldür. Dominate Mind büyüsüne interrupt at; kontrol edilen takım arkadaşına zarar verme.",
           "Control or kill the two casters first. Prioritize interrupting Dominate Mind and avoid damaging controlled allies.",
           "Beide Zauberer kontrollieren oder zuerst töten. Dominate Mind unterbrechen; kontrollierte Verbündete nicht angreifen."
         ],
@@ -694,7 +694,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "name": "Commander Springvale",
         "wing": "",
         "tip": [
-          "Wailing Guardsman'ı önce sustur veya öldür; sessizlikten kaçın. Haunted Servitor'u kontrol et, boss'un iyileştirmesini kesmeye çalış; kalkan sırasında cooldown beklet.",
+          "Wailing Guardsman'ı önce sustur veya öldür; sessizlikten kaçın. Haunted Servitor'u kontrol et, boss'un healing büyüsünü interrupt et; kalkan etkinken hasar cooldown'larını kullanma.",
           "Control or kill the Wailing Guardsman first to limit silence. Manage the Haunted Servitor, interrupt heals and save cooldowns during the shield.",
           "Wailing Guardsman zuerst kontrollieren oder töten. Haunted Servitor kontrollieren, Heilzauber unterbrechen und CDs während des Schilds sparen."
         ],
@@ -899,7 +899,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "name": "Old Serra'kis",
         "wing": "",
         "tip": [
-          "İsteğe bağlı su altı karşılaşması. Nefes göstergesini kontrol et; tank boss'u sabit tutsun, kendi iyileştirmesi nedeniyle hasarı kesintisiz sürdür.",
+          "İsteğe bağlı su altı karşılaşması. Nefes göstergesini kontrol et; tank boss'u sabit tutsun, boss kendini iyileştirdiği için DPS'i sürdür.",
           "Optional underwater fight. Monitor breath, keep the boss stable and sustain damage through its self-healing.",
           "Optionaler Unterwasserkampf. Atemleiste beachten, Boss stabil halten und trotz Selbstheilung Schaden aufrechterhalten."
         ],
@@ -1060,7 +1060,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "totalQuests": 6,
     "classic": true,
     "note": [
-      "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg ve Searing Blade caster paketlerini ayrı çek, mana molası ver.",
+      "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg gruplarını ve büyü kullanan Searing Blade mob'larını ayrı ayrı çek; healer için mana molası ver.",
       "Enter in the Cleft of Shadow. Horde have easy city access; Alliance must cross hostile territory. Separate trogg and cultist caster packs and stop for mana.",
       "Eingang in der Cleft of Shadow. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
     ],
@@ -1608,7 +1608,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "totalQuests": null,
     "classic": false,
     "note": [
-      "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron paketlerini önceden temizle.",
+      "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron mob gruplarını önceden temizle.",
       "Blizzard recommends 13–18; client 13–20. Descend into Old Ironforge from the left of the throne room. Coordinates are rounded. Second boss: Infurnus in client, Magmatus in player guides. Clear Dark Iron packs before the final fear encounter.",
       "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Old Ironforge hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dark-Iron-Gruppen vor dem Endkampf räumen."
     ],
@@ -3540,7 +3540,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "wing": "",
         "abilities": "Throw Dynamite",
         "tip": [
-          "Nadir hedef; çevredeki paketleri ayır, healer tank vuruşlarına hazır olsun.",
+          "Nadir hedef; çevredeki mob gruplarını ayrı ayrı çek, healer tank vuruşlarına hazır olsun.",
           "Rare encounter; isolate nearby packs and heal tank spikes.",
           "Seltener Gegner; Gruppen trennen und Tankschaden heilen."
         ]

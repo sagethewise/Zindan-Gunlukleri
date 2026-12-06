@@ -19,7 +19,7 @@ export const dungeons:DungeonEntry[]=[
       "Königliche Grabkammern unter Ironforge."
     ],
     "access": [
-      "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron paketlerini önceden temizle.",
+      "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron mob gruplarını önceden temizle.",
       "Blizzard recommends 13–18; client 13–20. Descend into Old Ironforge from the left of the throne room. Coordinates are rounded. Second boss: Infurnus in client, Magmatus in player guides. Clear Dark Iron packs before the final fear encounter.",
       "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Old Ironforge hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dark-Iron-Gruppen vor dem Endkampf räumen."
     ],
@@ -46,7 +46,7 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg ve Searing Blade caster paketlerini ayrı çek, mana molası ver.",
+      "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg gruplarını ve büyü kullanan Searing Blade mob'larını ayrı ayrı çek; healer için mana molası ver.",
       "Enter in the Cleft of Shadow. Horde have easy city access; Alliance must cross hostile territory. Separate trogg and cultist caster packs and stop for mana.",
       "Eingang in der Cleft of Shadow. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
     ],
@@ -379,7 +379,7 @@ export const dungeons:DungeonEntry[]=[
       "Plaguemaw the Rotting (Quest)"
     ],
     "access": [
-      "Güney Barrens girişinden ilerle. Belnistrasz escort'u isteğe bağlı; spiral yolda undead paketlerini ayrı çek.",
+      "Güney Barrens girişinden ilerle. Belnistrasz'a eşlik etme görevi isteğe bağlı; spiral yolda undead mob gruplarını ayrı çek.",
       "Enter from southern Barrens. Belnistrasz escort is optional; separate undead packs on the spiral.",
       "Südlicher Barrens-Eingang. Belnistrasz-Eskorte optional; Untoten-Gruppen auf der Spirale trennen."
     ]
@@ -672,7 +672,7 @@ export const dungeons:DungeonEntry[]=[
     "kind": "classic",
     "group": 5,
     "access": [
-      "Orc ve ogre paketlerini kontrollü çek. Seal of Ascension için Vaelan'dan görev al; Omokk, Voone ve Wyrmthalak gem'leri ile Unadorned Seal toplanır.",
+      "Orc ve ogre mob gruplarını kontrollü çek. Seal of Ascension için Vaelan'dan görev al; Omokk, Voone ve Wyrmthalak gem'leri ile Unadorned Seal toplanır.",
       "Control orc and ogre pulls. Start Seal of Ascension with Vaelan; collect gems from Omokk, Voone, Wyrmthalak and an Unadorned Seal.",
       "Ork- und Ogergruppen kontrollieren. Seal of Ascension bei Vaelan starten; Edelsteine von Omokk, Voone und Wyrmthalak sowie Unadorned Seal sammeln."
     ],

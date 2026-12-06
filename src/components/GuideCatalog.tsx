@@ -25,14 +25,14 @@ const currentSearch=()=>window.location.search.slice(1);
 const tabIcons={guides:BookOpen,news:Newspaper,lore:ScrollText,"class-insights":Swords};
 const analysisSlugs=["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox","wow-forever-leveling-class-analysis","wow-forever-casual-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"];
 const analysisIcons=[BarChart3,Scale,PawPrint,BarChart3,Compass,Scale,Swords];
-const guideTopics=["all","legacy","reputation","professions","class","camping"] as const;
+const guideTopics=["all","legacy","reputation","professions","class","camping","dungeons"] as const;
 type GuideTopic=typeof guideTopics[number];
 const topicLabels={
- tr:{title:"Hızlı Rehberler",label:"Rehber kategorisi",all:"Tümü",legacy:"Legacy",reputation:"Reputation",professions:"Profession",class:"Class",camping:"Camping"},
- en:{title:"Quick Guides",label:"Guide category",all:"All",legacy:"Legacy",reputation:"Reputation",professions:"Professions",class:"Class",camping:"Camping"},
- de:{title:"Schnell-Guides",label:"Guide-Kategorie",all:"Alle",legacy:"Legacy",reputation:"Ruf",professions:"Berufe",class:"Klassen",camping:"Camping"}
+ tr:{title:"Hızlı Rehberler",label:"Rehber kategorisi",all:"Tümü",legacy:"Legacy",reputation:"Reputation",professions:"Profession",class:"Class",camping:"Camping",dungeons:"Dungeon"},
+ en:{title:"Quick Guides",label:"Guide category",all:"All",legacy:"Legacy",reputation:"Reputation",professions:"Professions",class:"Class",camping:"Camping",dungeons:"Dungeon"},
+ de:{title:"Schnell-Guides",label:"Guide-Kategorie",all:"Alle",legacy:"Legacy",reputation:"Ruf",professions:"Berufe",class:"Klassen",camping:"Camping",dungeons:"Dungeons"}
 } as const;
-const topicTags:Record<Exclude<GuideTopic,"all">,string[]>={legacy:["legacy","legacy system"],reputation:["reputation"],professions:["professions","profession","crafting"],class:["class","classes","class insights","class analysis","build","builds","leveling","druid","hunter","mage","paladin","priest","rogue","shaman","warlock","warrior"],camping:["camping","camp"]};
+const topicTags:Record<Exclude<GuideTopic,"all">,string[]>={legacy:["legacy","legacy system"],reputation:["reputation"],professions:["professions","profession","crafting"],class:["class","classes","class insights","class analysis","build","builds","leveling","druid","hunter","mage","paladin","priest","rogue","shaman","warlock","warrior"],camping:["camping","camp"],dungeons:["dungeon","dungeons"]};
 function inGuideTopic(p:PostSummary,topic:GuideTopic){return topic==="all"||(p.metadata.tags??[]).some(tag=>topicTags[topic].includes(tag.toLowerCase()))}
 function PortalRows({posts,locale}:{posts:PostSummary[];locale:Locale}){return <div className="dd-warcraft-rows">{posts.map(p=>{const t=guideTranslation(p,locale),index=analysisSlugs.indexOf(p.slug),Icon=index<0?ArrowUpRight:analysisIcons[index];return <Link key={p.slug} href={localizedPath(locale,"games",p.slug)} className="dd-warcraft-row group"><div className="dd-warcraft-row-art">{p.metadata.coverImage?<Image src={p.metadata.coverImage} alt="" fill sizes="(max-width:400px) calc(100vw - 48px), (max-width:700px) 34vw, (max-width:1180px) 32vw, 360px" className="object-cover"/>:<div className="dd-image-fallback">DD</div>}</div><div className="dd-warcraft-row-copy"><span className="dd-warcraft-row-kind"><Icon size={17} aria-hidden="true"/>{contentLabel(p,locale)}</span><h3>{t.title}</h3><p>{t.summary.replace(/\*\*/g,"")}</p><time dateTime={p.metadata.date}>{new Date(p.metadata.date).toLocaleDateString(locale,{day:"numeric",month:"short",year:"numeric"})}</time></div><Icon className="dd-warcraft-watermark" size={100} aria-hidden="true"/></Link>})}</div>}
 

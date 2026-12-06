@@ -1,7 +1,7 @@
 import type {Locale} from "./i18n";
 import type {LocalText} from "./dungeon-details";
 export const DUNGEON_GENERAL_SOURCE="https://raiddex.com/en/wow-forever/guides/dungeon-guide";
-export const DUNGEON_HOTFIX_SOURCE="https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-23-2026";
+export const DUNGEON_HOTFIX_SOURCE="https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-13-2026";
 export const DUNGEON_XP_SOURCE="https://www.wofwforever.com/en/updates/";
 export const DUNGEON_GROUP_SOURCE="https://www.warcrafttavern.com/forever/guides/dungeons";
 export const DUNGEON_WEEKLY_SOURCE="https://www.wofwforever.com/en/guides/wow-forever-weekly-dungeon-quest/";
