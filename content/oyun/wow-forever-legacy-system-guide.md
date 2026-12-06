@@ -11,13 +11,13 @@ category: "World of Warcraft"
 
 Legacy; karakter geliştirme, meslekler ve keşif üzerinden hesap genelinde ilerleme sunuyor. Sistemi anlamanın anahtarı, kazanılan toplam puanla karakter üzerinde harcanabilen puanı ayırmak.
 
-**Kaynak kontrolü: 6 Aralık 2026.** Sistem kuralları Blizzard’ın açıklamalarına; belirtilen perk ve ödül ayrıntıları ForeverDB.net’in **1.60.1.71139** istemci kayıtlarına dayanıyor.
+**Bilgi kontrolü: 6 Aralık 2026.** Rehber, resmî sistem açıklamalarına ve istemci verilerine dayanır. Oyunda henüz doğrulanmamış ayrıntılar ayrıca belirtilmiştir.
 
 ## Legacy nasıl açılıyor?
 
 İlk Legacy Point’inizi kazandığınızda erişim açılıyor. Yaygın yol **level 25**; toplayıcılık dışındaki bir ana meslekte **150 skill** veya dünya haritasının tamamını keşfetmek de alternatif. Arayüzün varsayılan tuşu **Y**.
 
-[Resmî açıklamadaki](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system) meslek koşulunu dikkatli okuyun: Herbalism, Mining veya Skinning seviyesini aynı eşiğe çıkarmayı otomatik olarak eşdeğer kabul etmeyin.
+Meslek koşulu önemlidir: Herbalism, Mining veya Skinning seviyesini aynı eşiğe çıkarmayı otomatik olarak eşdeğer kabul etmeyin.
 
 ## Puanlar nereden geliyor?
 
@@ -31,17 +31,17 @@ Legacy; karakter geliştirme, meslekler ve keşif üzerinden hesap genelinde ile
 | Raids | 3 | Onyxia, Hyjal Summit, Barrow Deeps |
 | **Toplam** | **65** | Hesap genelindeki challenge havuzu |
 
-[Her challenge bir puan veriyor](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system); puanlar non-Hardcore karakterler arasında hesap genelinde kullanılabiliyor. İlerlemenizi oyun içindeki challenge listesine göre takip etmenizi öneriyoruz; aynı sınıfın aynı eşiğini tekrar ederek sınırsız puan kazanmayı planlamayın.
+Her challenge bir puan veriyor; puanlar non-Hardcore karakterler arasında hesap genelinde kullanılabiliyor. İlerlemenizi oyun içindeki challenge listesine göre takip etmenizi öneriyoruz; aynı sınıfın aynı eşiğini tekrar ederek sınırsız puan kazanmayı planlamayın.
 
 ## 16 puan sınırı ne anlama geliyor?
 
 Başlangıçta bir karakter ağaçlarda toplam **16 puan** harcayabiliyor. Hesap daha fazlasını kazanabiliyor; ek ilerleme koleksiyon ödüllerine de katkı sağlıyor. Karakterler ortak puanları kendi tercihlerine göre dağıtabiliyor.
 
-[Blizzard’ın Deep Dive açıklaması](https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap) bu ayrımı tanımlıyor. İki karakteriniz varsa birini meslek üretimine, diğerini yolculuk ve keşfe göre planlayabilirsiniz. Karar verirken “hesabım kaç puan kazandı?” ile “bu karakterde kaç puan harcayabilirim?” sorularını ayrı sorun.
+İki karakteriniz varsa birini meslek üretimine, diğerini yolculuk ve keşfe göre planlayabilirsiniz. Karar verirken “hesabım kaç puan kazandı?” ile “bu karakterde kaç puan harcayabilirim?” sorularını ayrı sorun.
 
 ## Üç ağaçta hangi seçenekler bulunuyor?
 
-Aşağıdaki etkiler Mobalytics'in 26 Kasım rehberindeki değerler ve Blizzard'ın açıklamasıyla karşılaştırılmıştır. Rakamlar ağaçtaki ön koşulları içermez; dağıtım yapmadan önce istemcideki tooltip'i kontrol edin.
+Üç ağaçtaki perk etkileri ve maksimum rank değerleri aşağıda yer alıyor. Ön koşulları hesaplayıcıdan, güncel etkileri oyun içindeki tooltip'ten kontrol edebilirsin.
 
 | Ağaç | Perk | Maks. rank | Etki |
 |---|---|---:|---|
@@ -99,7 +99,7 @@ Böylece “balıkçılıkla ilgileniyorum” gibi genel bir tercihi gerçekten 
 - **Spectral Bear Cub:** 25 toplam puanda açılan companion pet; binek değildir.
 - **Spectral Bear Tabard:** 40 toplam puanlık kozmetik ödül.
 - **Reins of the Spectral Bear:** 55 toplam puan; istemci kaydında level 60, bind on pickup ve %100 hareket hızı. Gerekli riding koşulunu oyun içindeki tooltip'ten kontrol et.
-- İlk tüfek ödülü için 15 puan birden fazla kaynakta destekleniyor; Zockify'daki 10 puan farkı nedeniyle canlı istemcide kontrol edilmeli.
+- İlk tüfek oyuncağı için 15 puanlık eşik esas alınmıştır. 10 puanlık alternatif kayıt da bulunduğundan kesin eşiği oyun içinden kontrol et.
 
 ## Kendi Legacy ilerlemeni takip et
 
@@ -121,7 +121,7 @@ Bir pet’i açmak için gereken toplam ilerleme, o pet’i çağıracağınız 
 
 ## Hardcore paylaşım kuralı
 
-Blizzard’ın Hardcore için tanımladığı kurallarda, diğer ruleset’lerdeki challenge ilerlemesi Hardcore’a taşınmıyor; Hardcore’da kazanılan challenge’lar diğer ruleset’lere katkı sağlayabiliyor. Bu, [resmî açıklamanın Hardcore için tanımladığı yapı](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system); burada yeni bir açılış tarihi duyurmuyoruz.
+Blizzard’ın Hardcore için tanımladığı kurallarda, diğer ruleset’lerdeki challenge ilerlemesi Hardcore’a taşınmıyor; Hardcore’da kazanılan challenge’lar diğer ruleset’lere katkı sağlayabiliyor. Hardcore ilerlemesi bu kurala göre ayrı takip edilmelidir.
 
 ## Legacy Challenge planı: İlk 16 puan
 
@@ -143,15 +143,17 @@ Raid hedefleri: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (Hyjal Su
 
 ## Legacy reset ve gelecekteki perk'ler
 
-Büyük şehirdeki class trainer üzerinden Legacy perks sıfırlanabilir. Zockify ilk reseti 10 gold olarak veriyor; sonraki maliyet artışları ve haftalık düşüş mekanizması istemci incelemesine dayanıyor, canlı sunucuda tüm kademeler doğrulanmış değil. Talented kaldırılırken fazla class talent harcanmışsa önce normal talent reset gerekebilir. İşlemden önce NPC'nin gösterdiği bedeli kontrol edin.
+Legacy puanlarını büyük şehirlerdeki class trainer aracılığıyla sıfırlayabilirsin. İlk sıfırlama için belirtilen ücret **10 gold**. Sonraki ücret kademeleri ve haftalık ücret düşüşü henüz canlı oyunda tam olarak doğrulanmadı; işlemi onaylamadan önce NPC'nin gösterdiği ücreti kontrol et.
 
-Ağaçlardaki gizli slotlar gelecek içerik içindir. Veri madenciliğinde bulunan kullanılmayan perk'ler mevcut, seçilebilir bonuslar olarak değerlendirilmemeli.
+**Talented:** Bu perk'i kaldırırken, erken açılan talent puanlarını harcadıysan önce normal talent reset gerekebilir.
 
-## Kaynaklar arasındaki farklılıklar (6 Aralık 2026)
+Ağaçlarda görülen boş veya gizli slotlar mevcut seçimler değildir. Yeni perk'ler oyuna eklenene kadar bunları dağıtım planına dahil etme.
 
-- Mobalytics açılış özetinde 25 meslek skill'i yazıyor; Blizzard ve Zockify ilk puan için **150 üretim skill** koşulunu veriyor. Resmî eşiği esas aldık.
-- İlk tüfek oyuncağı için Icy Veins ve önceki ForeverDB istemci kaydımız 15, Zockify 10 puan gösteriyor. **İlk eşik canlı istemcide yeniden doğrulanmalı.** Pet, tabard ve mount eşikleri 25/40/55 olarak uyuşuyor.
-- Icy Veins'teki keşif ara hedeflerini ayrı Legacy Point saymayın. Blizzard'ın başlangıç havuzunda Adventure toplamı iki puandır.
+## Dikkat edilmesi gerekenler
+
+- Legacy'yi meslekle açmak için uygun bir üretim mesleğinde **150 skill** gerekir. Gathering ve secondary meslekler bu hedefe dahil değildir.
+- İlk kozmetik ödülün puan eşiği henüz kesinleşmedi. Diğer ödüller 25, 40 ve 55 puanda açılır.
+- Adventure kategorisi başlangıçta toplam iki puan verir; tek tek bölgeleri keşfetmek ayrı Legacy Point kazandırmaz.
 
 İlgili: [Reputation başlangıç rehberi](/oyun/wow-forever-reputation-starter-guide), [Profession başlangıç rehberi](/oyun/wow-forever-professions-starter-guide).
 

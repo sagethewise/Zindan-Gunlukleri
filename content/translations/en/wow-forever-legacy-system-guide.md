@@ -1,12 +1,12 @@
 Legacy offers account-wide progress through characters, professions and exploration. The key distinction is between the total points your account earns and the points a character can spend.
 
-**Source review: December 6, 2026.** System rules come from Blizzard’s explanations. The identified perk and reward details use ForeverDB.net’s client build **1.60.1.71139** records.
+**Information reviewed: December 6, 2026.** This guide uses official system explanations and client data. Details not yet confirmed in the live game are identified separately.
 
 ## How do you unlock Legacy?
 
 Access opens when you earn your first Legacy Point. The usual route is **level 25**; **150 skill in a non-gathering primary profession** or exploring the whole world map are alternatives. The default interface key is **Y**.
 
-Read the profession condition in the [official explanation](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system) carefully: reaching the same skill in Herbalism, Mining or Skinning should not automatically be treated as equivalent.
+The profession requirement matters: reaching the same skill in Herbalism, Mining or Skinning should not automatically be treated as equivalent.
 
 ## Where do points come from?
 
@@ -20,17 +20,17 @@ Read the profession condition in the [official explanation](https://news.blizzar
 | Raids | 3 | Onyxia, Hyjal Summit and Barrow Deeps |
 | **Total** | **65** | Account-wide challenge pool |
 
-[Each challenge gives one point](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system), shared account-wide by non-Hardcore characters. We suggest tracking progress through the in-game challenge list rather than planning to earn unlimited points by repeating the same class milestone.
+Each challenge gives one point, shared account-wide by non-Hardcore characters. We suggest tracking progress through the in-game challenge list rather than planning to earn unlimited points by repeating the same class milestone.
 
 ## What does the 16-point cap mean?
 
 At launch, each character can spend **16 points** in its trees. Your account can earn more; further progress also contributes to collection rewards. Characters distribute the shared points independently.
 
-[Blizzard’s Deep Dive](https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap) explains this distinction. With two characters, you could plan one around crafting and another around travel and exploration. Ask “how many points has my account earned?” separately from “how many can this character spend?”.
+With two characters, you could plan one around crafting and another around travel and exploration. Ask “how many points has my account earned?” separately from “how many can this character spend?”.
 
 ## What is available in the three trees?
 
-Values below are cross-checked against the November 26 Mobalytics guide and Blizzard's explanation. They do not describe prerequisite paths; verify in-game tooltips before spending.
+The table lists perk effects and maximum ranks across the three trees. Use the calculator to check prerequisites and the in-game tooltips to confirm current effects before spending points.
 
 | Tree | Perk | Max ranks | Effect |
 |---|---|---:|---|
@@ -88,7 +88,7 @@ This helps connect a broad preference such as fishing to the mechanics you actua
 - **Spectral Bear Cub:** Companion pet at 25 total points, not a mount.
 - **Spectral Bear Tabard:** Cosmetic reward at 40 total points.
 - **Reins of the Spectral Bear:** 55 total points; client records list level 60, bind on pickup and 100% movement speed increase. Check the in-game tooltip for riding requirements.
-- Several sources support 15 points for the rifle toy; Zockify's 10-point listing remains a discrepancy to check in game.
+- The first rifle toy uses a provisional 15-point threshold here. A 10-point threshold also appears in available records; check the actual requirement in game.
 
 ## Track your own Legacy progress
 
@@ -110,7 +110,7 @@ The total progress required to unlock a pet should not be read as a requirement 
 
 ## The Hardcore sharing rule
 
-In Blizzard’s defined Hardcore rules, challenges completed in other rulesets do not carry into Hardcore, while Hardcore challenges can contribute to the other rulesets. This is the structure described in the [official explanation](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system); this guide does not announce a new opening date.
+In Blizzard’s defined Hardcore rules, challenges completed in other rulesets do not carry into Hardcore, while Hardcore challenges can contribute to the other rulesets. Track Hardcore progress separately according to these rules.
 
 ## Plan your first 16 points
 
@@ -132,11 +132,17 @@ Raid challenges: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (all 13 
 
 ## Resets and future perks
 
-A major-city class trainer can reset Legacy perks. Zockify reports 10 gold for the first reset; later tiers and weekly decay are client-derived, not fully live-verified. Removing Talented may require a class-talent reset first. Always check the trainer's displayed price. Hidden future slots and unused datamined perks are not confirmed playable bonuses.
+You can reset Legacy perks at a class trainer in a major city. The listed first-reset cost is **10 gold**. Subsequent cost tiers and weekly price reductions have not been fully confirmed in the live game; check the trainer's displayed fee before confirming.
 
-## Source differences (December 6, 2026)
+**Talented:** If you spent talent points granted early by this perk, removing it may require a normal talent reset first.
 
-Mobalytics lists 25 crafting skill in its unlock overview, but Blizzard and Zockify specify **150**; we follow Blizzard. Icy Veins and our earlier ForeverDB client reference show 15 points for the first rifle toy, whereas Zockify lists 10. Recheck that threshold in the live client. The remaining 25/40/55 thresholds agree. Adventure awards two points at launch; individual zone exploration objectives are not separate points.
+Empty or hidden slots in the trees are not currently selectable perks. Do not include them in your allocation until they become available in game.
+
+## Important details
+
+- Unlocking Legacy through a profession requires **150 skill** in an eligible crafting profession. Gathering and secondary professions do not count toward this objective.
+- The first cosmetic reward threshold is not yet fully confirmed. The remaining reward thresholds are 25, 40 and 55 points.
+- Adventure awards two points at launch; exploring individual zones does not award separate Legacy Points.
 
 Related: [Reputation starter guide](/en/games/wow-forever-reputation-starter-guide), [Professions starter guide](/en/games/wow-forever-professions-starter-guide).
 

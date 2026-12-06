@@ -1,12 +1,12 @@
 Das Vermächtnissystem bietet kontoweiten Fortschritt durch Charaktere, Berufe und Erkundung. Entscheidend ist die Unterscheidung zwischen insgesamt verdienten Punkten und den Punkten, die ein Charakter ausgeben darf.
 
-**Quellenprüfung: 6. Dezember 2026.** Die Systemregeln stammen aus Blizzards Erklärungen. Gekennzeichnete Vermächtnisbonus- und Belohnungsdetails verwenden ForeverDB.nets Daten aus Clientbuild **1.60.1.71139**.
+**Informationsstand: 6. Dezember 2026.** Dieser Guide basiert auf offiziellen Systemerklärungen und Clientdaten. Noch nicht im Live-Spiel bestätigte Details sind gesondert gekennzeichnet.
 
 ## Wie wird das Vermächtnissystem freigeschaltet?
 
 Der Zugang öffnet sich mit dem ersten Vermächtnispunkt. Der übliche Weg ist **Stufe 25**; alternativ gelten **Fertigkeit 150 in einem primären Nicht-Sammelberuf** oder die Erkundung der gesamten Weltkarte. Standardtaste für das Fenster ist **Y**.
 
-Lest die Berufsbedingung in der [offiziellen Erklärung](https://worldofwarcraft.blizzard.com/de-de/news/24307383) genau: Die gleiche Fertigkeit in Kräuterkunde, Bergbau oder Kürschnerei sollte nicht automatisch gleichgesetzt werden.
+Die Berufsbedingung ist wichtig: Die gleiche Fertigkeit in Kräuterkunde, Bergbau oder Kürschnerei sollte nicht automatisch gleichgesetzt werden.
 
 ## Woher kommen die Punkte?
 
@@ -20,17 +20,17 @@ Lest die Berufsbedingung in der [offiziellen Erklärung](https://worldofwarcraft
 | Schlachtzüge | 3 | Onyxia, Hyjalgipfel und Tiefengrabhügel |
 | **Gesamt** | **65** | Kontoweiter Herausforderungspool |
 
-[Jede Herausforderung gibt einen Punkt](https://worldofwarcraft.blizzard.com/de-de/news/24307383), kontoweit für Nicht-Hardcore-Charaktere. Wir empfehlen die Fortschrittskontrolle im Herausforderungsfenster. Plant keine unbegrenzten Punkte durch wiederholtes Erreichen desselben Klassenmeilensteins.
+Jede Herausforderung gibt einen Punkt, kontoweit für Nicht-Hardcore-Charaktere. Wir empfehlen die Fortschrittskontrolle im Herausforderungsfenster. Plant keine unbegrenzten Punkte durch wiederholtes Erreichen desselben Klassenmeilensteins.
 
 ## Was bedeutet das 16-Punkte-Limit?
 
 Zum Start kann jeder Charakter **16 Punkte** in seinen Bäumen ausgeben. Das Konto kann mehr verdienen; weiterer Fortschritt trägt auch zu Sammlungsbelohnungen bei. Die Charaktere verteilen ihre gemeinsamen Punkte unabhängig voneinander.
 
-[Blizzards Deep Dive](https://worldofwarcraft.blizzard.com/de-de/news/24303313) erklärt diese Unterscheidung. Bei zwei Charakteren könntet ihr einen auf Handwerk und den anderen auf Reisen und Erkundung ausrichten. Fragt getrennt: „Wie viele Punkte hat mein Konto verdient?“ und „Wie viele darf dieser Charakter ausgeben?“.
+Bei zwei Charakteren könntet ihr einen auf Handwerk und den anderen auf Reisen und Erkundung ausrichten. Fragt getrennt: „Wie viele Punkte hat mein Konto verdient?“ und „Wie viele darf dieser Charakter ausgeben?“.
 
 ## Welche Optionen bieten die drei Bäume?
 
-Die Werte wurden mit Mobalytics vom 26. November und Blizzards Erläuterung abgeglichen. Voraussetzungen im Baum sind nicht enthalten; vor dem Ausgeben die Tooltips im Spiel prüfen.
+Die Tabelle zeigt Effekte und Maximalränge der drei Bäume. Voraussetzungen im Rechner und aktuelle Effekte in den Spieltooltips prüfen.
 
 | Baum | Bonus | Max. Ränge | Effekt |
 |---|---|---:|---|
@@ -88,7 +88,7 @@ So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzte
 - **Spectral Bear Cub:** Begleiter bei 25 Gesamtpunkten, kein Reittier.
 - **Spectral Bear Tabard:** Kosmetische Belohnung bei 40 Gesamtpunkten.
 - **Reins of the Spectral Bear:** 55 Gesamtpunkte; laut Clientdaten Stufe 60, Bindung beim Aufheben und 100 % erhöhtes Bewegungstempo. Reitvoraussetzungen im Spieltooltip prüfen.
-- Mehrere Quellen stützen 15 Punkte für das Gewehr-Spielzeug; die 10 Punkte bei Zockify bleiben im Spiel zu prüfen.
+- Für das erste Gewehr-Spielzeug gilt hier vorläufig die Schwelle von 15 Punkten. Es gibt auch Angaben zu 10 Punkten; die tatsächliche Anforderung im Spiel prüfen.
 
 ## Eigenen Legacy-Fortschritt verfolgen
 
@@ -110,7 +110,7 @@ Der zum Freischalten eines Begleiters nötige Gesamtfortschritt bedeutet nicht, 
 
 ## Die Hardcore-Regel zur Weitergabe
 
-Nach Blizzards beschriebenen Hardcore-Regeln werden Herausforderungen anderer Regelwerke nicht nach Hardcore übertragen. In Hardcore verdiente Herausforderungen können dagegen zu den übrigen Regelwerken beitragen. Das ist die Struktur der [offiziellen Erklärung](https://worldofwarcraft.blizzard.com/de-de/news/24307383); dieser Leitfaden kündigt keinen neuen Starttermin an.
+Nach Blizzards beschriebenen Hardcore-Regeln werden Herausforderungen anderer Regelwerke nicht nach Hardcore übertragen. In Hardcore verdiente Herausforderungen können dagegen zu den übrigen Regelwerken beitragen. Hardcore-Fortschritt nach diesen Regeln separat verfolgen.
 
 ## Die ersten 16 Punkte planen
 
@@ -132,11 +132,17 @@ Raid-Ziele: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (alle 13 Hyja
 
 ## Zurücksetzen und zukünftige Boni
 
-Beim Klassentrainer einer Hauptstadt lassen sich Legacy-Boni zurücksetzen. Zockify nennt 10 Gold für den ersten Reset; spätere Stufen und wöchentlicher Preisabbau stammen aus Clientdaten und sind nicht vollständig live bestätigt. Beim Entfernen von Talented kann zuerst ein Klassentalent-Reset nötig sein. Den angezeigten Preis prüfen. Versteckte Slots und unbenutzte Boni aus Datamining sind keine bestätigten spielbaren Boni.
+Legacy-Boni lassen sich beim Klassentrainer einer Hauptstadt zurücksetzen. Die angegebene Gebühr für den ersten Reset beträgt **10 Gold**. Spätere Kostenstufen und wöchentliche Preisreduzierungen sind im Live-Spiel noch nicht vollständig bestätigt; vor dem Bestätigen die angezeigte Gebühr prüfen.
 
-## Quellenunterschiede (6. Dezember 2026)
+**Talented:** Wurden vorzeitig freigeschaltete Talentpunkte ausgegeben, kann vor dem Entfernen dieses Bonus ein normaler Talent-Reset nötig sein.
 
-Mobalytics nennt zur Freischaltung 25 Berufsfertigkeit, Blizzard und Zockify **150**; wir folgen Blizzard. Für das erste Gewehr-Spielzeug nennen Icy Veins und unsere frühere ForeverDB-Referenz 15 Punkte, Zockify 10. Diesen Schwellenwert im Live-Client prüfen. Die übrigen Schwellen 25/40/55 stimmen überein. Abenteuer liefert zwei Punkte zum Start; einzelne Gebietserkundungen nicht als zusätzliche Punkte zählen.
+Leere oder versteckte Plätze in den Bäumen sind derzeit nicht auswählbar. Diese erst nach ihrer Freischaltung im Spiel einplanen.
+
+## Wichtige Hinweise
+
+- Für die Freischaltung über einen Beruf sind **150 Fertigkeitspunkte** in einem geeigneten Herstellungsberuf nötig. Sammel- und Nebenberufe zählen hierfür nicht.
+- Die erste kosmetische Belohnung hat noch keine vollständig bestätigte Punkteschwelle. Die übrigen Schwellen liegen bei 25, 40 und 55 Punkten.
+- Abenteuer liefert zum Start zwei Punkte; einzelne Gebietserkundungen geben keine separaten Legacy-Punkte.
 
 Siehe auch: [Ruf-Einstiegsguide](/de/spiele/wow-forever-reputation-starter-guide), [Berufe-Einstiegsguide](/de/spiele/wow-forever-professions-starter-guide).
 
