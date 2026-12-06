@@ -5,6 +5,7 @@ import { isLocale, messages,localizedPath,locales,type Section } from "@/lib/i18
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { pageMetadata, serializeJsonLd, siteSchema, SITE_NAME, HOME_TITLE, BRAND_ICON } from "@/lib/seo";
 import { LANGUAGE_CHOICE_COOKIE, LANGUAGE_DISMISSED_COOKIE, suggestedLanguage } from "@/lib/language-preference";
 
@@ -28,6 +29,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(siteSchema())}} />
         <Header suggestedLocale={suggestedLocale} />
         <Analytics />
+        {process.env.VERCEL_ENV === "production" && <SpeedInsights />}
         <main>{children}</main>
         <Footer />
       </body>
