@@ -1,4 +1,4 @@
-D&D Beyond kündigte am 3. Dezember an, dass Hero Forge zu Wizards of the Coast kommt. Das Änderungsprotokoll vom 4. Dezember bezeichnet den Vorgang als Übernahme.
+D&D Beyond kündigte am 3. Dezember eine Vereinbarung zur Übernahme von Hero Forge an. Der Abschluss wird im ersten Quartal 2027 erwartet; die Transaktion ist noch nicht abgeschlossen.
 
 ## Was ist Hero Forge?
 
@@ -13,4 +13,4 @@ Für Tabletop-Spieler ist entscheidend, wie bestehende kreative Möglichkeiten e
 ## Quellen
 
 - [D&D Beyond – official announcement](https://www.dndbeyond.com/posts/2289-hero-forge-is-joining-the-wizards-of-the-coast)
-- [D&D Beyond – December 4 changelog](https://www.dndbeyond.com/changelog)
+- [Wizards – acquisition announcement](https://www.dungeonsanddragons.com/news/hero-forge-wizards-of-the-coast/)
