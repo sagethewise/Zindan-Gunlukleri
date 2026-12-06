@@ -89,9 +89,9 @@ function WowEditionCards({locale}:{locale:Locale}){
  const t=editionCopy[locale];
  return <section className="dd-section dd-edition-section" aria-labelledby="dd-edition-heading"><div className="dd-section-head"><h2 id="dd-edition-heading">{t.choose}</h2></div><div className="dd-edition-grid">{wowEditions.map(e=><Link key={e.id} href={localizedPath(locale,"games","hub/"+e.id)} className={"dd-edition-card dd-edition-"+e.edition} style={{"--edition-accent":e.accent} as CSSProperties}><div className="dd-edition-art"><Image src={e.image} alt="" fill sizes="(max-width:640px) 85vw, 33vw" className="object-contain"/></div><div className="dd-edition-card-body"><span className="dd-kicker">{e.subtitle}</span><h3>{e.name}</h3><p>{e.text[locale]}</p><span className="dd-edition-cta">{t.explore}<ArrowRight size={16}/></span></div></Link>)}</div></section>;
 }
-function EditionQuickLinks({locale,edition}:{locale:Locale;edition:"retail"|"forever"|"classic"}){
- const t=editionCopy[locale],parent=localizedPath(locale,"games","hub/world-of-warcraft"),forever=localizedPath(locale,"games","hub/world-of-warcraft-forever");
- return <nav className="dd-edition-links" aria-label={t.explore}>{edition==="forever"&&<>{[{label:t.dungeons,view:"dungeon-guides"},{label:t.raids,view:"raid-guides"},{label:t.insights,view:"class-insights"}].map(item=><Link key={item.view} href={forever+"?view="+item.view+"#articles"}>{item.label}<ArrowRight size={15}/></Link>)}<Link href={foreverAnalyticsPath(locale)}>{t.analytics}<ArrowRight size={15}/></Link><a href="https://everpath.zindangunlukleri.com/" target="_blank" rel="noopener noreferrer">Everpath<ArrowUpRight size={15}/></a></>}{edition==="retail"&&<a href="#articles">{t.news}<ArrowRight size={15}/></a>}<Link href={parent+"?view=lore#articles"}>{t.lore}<ArrowRight size={15}/></Link><Link href={parent+"?view=news#articles"}>{t.common}<ArrowRight size={15}/></Link></nav>;
+function EditionSharedLinks({locale}:{locale:Locale}){
+ const t=editionCopy[locale],parent=localizedPath(locale,"games","hub/world-of-warcraft");
+ return <nav className="dd-edition-shared-links" aria-label={t.explore}><Link href={parent+"?view=lore#articles"}>{t.lore}<ArrowRight size={14} aria-hidden="true"/></Link><Link href={parent+"?view=news#articles"}>{t.common}<ArrowRight size={14} aria-hidden="true"/></Link></nav>;
 }
 function ClassicReferences({locale}:{locale:Locale}){
  const t=editionCopy[locale],forever=localizedPath(locale,"games","hub/world-of-warcraft-forever");
@@ -116,9 +116,9 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
    </div>
   </section>
   {warcraft&&<Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>← {t.choose}</Link>}
-  {edition&&<EditionQuickLinks locale={locale} edition={edition.edition}/>}
   {edition?.edition==="retail"&&<p className="dd-edition-note">{t.retailNote}</p>}
   {edition?.edition==="classic"&&!posts.length?<ClassicReferences locale={locale}/>:<GuideCatalog posts={posts.map(({slug,metadata})=>({slug,metadata}))} locale={locale} hubId={hub.id} query={query}/>}
+  {edition&&<EditionSharedLinks locale={locale}/>}
   {hub.category&&<section className="dd-section dd-portal-videos"><div className="dd-section-head"><div><h2>{d.videos}</h2><p>{d.videoNote}</p></div></div><VideoCards videos={videos} locale={locale}/></section>}
  </div>
 }
