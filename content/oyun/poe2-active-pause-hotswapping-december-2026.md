@@ -24,5 +24,5 @@ Her iki özellik de 1.0 için duyuruldu; henüz canlı sürümde test edilmiş k
 
 ## Kaynaklar
 
-- [GGG – Steam announcements, December 3](https://steamcommunity.com/app/2694490/announcements/)
+- [GGG – Steam announcements, December 3](https://store.steampowered.com/news/app/2694490/view/698783137904198435)
 - [GGG – Active Pause video](https://www.youtube.com/watch?v=8bxlHscVJLk)
