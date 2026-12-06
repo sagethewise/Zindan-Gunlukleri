@@ -38,16 +38,18 @@ Undercity'deki Mennet Carkad veya Razor Hill'deki Kaplak üzerinden Orgrimmar'da
 
 ## 1–300 leveling rotası
 
-| Skill hedefi | Bölge ve konum | Sandık / minimum skill |
-| --- | --- | --- |
-| 1–70/90 | Alliance: Alther's Mill; Horde: Merchant Coast gemisi | Practice Lockbox / Buccaneer's Strongbox |
-| 70–110 | Lake Everstill veya Zoram Strand | Waterlogged Footlocker · 70 |
-| 110–150 | Durnholde Keep, Windshear Mine, Wetlands murloc kampları | Battered Footlocker · 70/110 |
-| 150–175 | Angor Fortress üst kat veya Desolace kıyısı | Battered / Waterlogged Footlocker · 150 |
-| 175–200 | Angor Fortress alt kat; Pool of Tears alternatif | Dented / Mossy Footlocker · 175 |
-| 200–225 | Searing Gorge, The Cauldron altındaki Slag Pit | Dented Footlocker · 200 |
-| 225–250 | Slag Pit üst kat; Lost Rigger Cove veya Bay of Storms | Dented / Mossy Footlocker · 225 |
-| 250–300 | Yüksek seviyeli humanoid'ler; Tyr's Hand (elite bölge) | Heavy Junkbox · 250; Scarlet Footlocker |
+Faction sütunları ulaşım kolaylığına göre önerilen rotaları gösterir; sandıklar faction'a özel değildir (başlangıç görev sandıkları hariç). 175 skill sonrasında ortak rotalar kullanılır. Tyr's Hand elite bölgedir. Rotalar önceki rehberdeki referans konumlarına dayanır, canlı oyun testi değildir.
+
+| Skill hedefi | Alliance rotası | Horde rotası | Sandık / minimum skill |
+| --- | --- | --- | --- |
+| 1–70/90 | Alther's Mill · Redridge Mountains | Tide Razor · Merchant Coast, The Barrens | Practice Lockbox / Buccaneer's Strongbox |
+| 70–110 | Lake Everstill · Redridge Mountains | Zoram Strand · Ashenvale | Waterlogged Footlocker · 70 |
+| 110–150 | Wetlands · murloc kampları; Durnholde Keep | Windshear Mine · Stonetalon Mountains; Durnholde Keep | Battered Footlocker · 70/110 |
+| 150–175 | Angor Fortress · Badlands (üst kat) | Desolace kıyısı; Angor Fortress · Badlands (üst kat) | Battered / Waterlogged Footlocker · 150 |
+| 175–200 | Angor Fortress · Badlands (alt kat); Pool of Tears | Angor Fortress · Badlands (alt kat); Pool of Tears | Dented / Mossy Footlocker · 175 |
+| 200–225 | The Slag Pit · Searing Gorge (alt kat) | The Slag Pit · Searing Gorge (alt kat) | Dented Footlocker · 200 |
+| 225–250 | The Slag Pit (üst kat); Lost Rigger Cove veya Bay of Storms | The Slag Pit (üst kat); Lost Rigger Cove veya Bay of Storms | Dented / Mossy Footlocker · 225 |
+| 250–300 | Yüksek seviyeli humanoid'ler; Tyr's Hand | Yüksek seviyeli humanoid'ler; Tyr's Hand | Heavy Junkbox · 250; Scarlet Footlocker |
 
 Başlangıç sandıkları erken gri olursa önce mevcut skill sınırına bak. Birkaç denemede puan gelmezse Engineering Practice Lock veya Pick Pocket ile Battered Junkbox dene. Su altı rotalarında nefes süreni planla; Desolace için Draught of Water Breathing kullanabilirsin. Slag Pit 225 üst kat kilitleri ve Tyr's Hand için alternatifleri açık tut.
 
