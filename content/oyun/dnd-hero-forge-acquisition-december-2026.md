@@ -1,5 +1,5 @@
 ---
-title: "Wizards of the Coast, Hero Forge'u satın aldı"
+title: "Wizards of the Coast, Hero Forge'u satın almak için anlaşmaya vardı"
 date: "2026-12-06"
 eventDate: "2026-12-03"
 featured: true
@@ -10,7 +10,7 @@ coverImage: "/images/dnd-cover.jpg"
 category: "DnD"
 ---
 
-D&D Beyond 3 Aralık'ta Hero Forge'un Wizards of the Coast bünyesine katıldığını duyurdu. 4 Aralık tarihli değişiklik günlüğü işlemi satın alma olarak tanımlıyor.
+D&D Beyond 3 Aralık'ta Hero Forge'un satın alınmasına yönelik anlaşmayı duyurdu. İşlemin 2027'nin ilk çeyreğinde kapanması bekleniyor; henüz tamamlanmış bir satın alma değil.
 
 ## Hero Forge nedir?
 
@@ -25,4 +25,4 @@ Masaüstü RPG oyuncuları açısından önemli olan, mevcut yaratıcı seçenek
 ## Kaynaklar
 
 - [D&D Beyond – official announcement](https://www.dndbeyond.com/posts/2289-hero-forge-is-joining-the-wizards-of-the-coast)
-- [D&D Beyond – December 4 changelog](https://www.dndbeyond.com/changelog)
+- [Wizards – acquisition announcement](https://www.dungeonsanddragons.com/news/hero-forge-wizards-of-the-coast/)
