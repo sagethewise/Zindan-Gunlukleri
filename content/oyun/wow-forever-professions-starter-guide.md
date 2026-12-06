@@ -57,6 +57,10 @@ Her mesleğe özel 1–300 aşama planını aç. Bunlar ilk sürüm hazırlık r
 | [First Aid](/oyun/wow-forever-first-aid-guide) | Tailoring / Herbalism |
 | [Fishing](/oyun/wow-forever-fishing-guide) | Cooking |
 
+## Rogue sınıf becerisi
+
+[Lockpicking 1–300](/oyun/wow-forever-lockpicking-guide)
+
 ## Kaynaklar
 
 - [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)

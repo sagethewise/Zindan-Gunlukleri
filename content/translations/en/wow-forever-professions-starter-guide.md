@@ -46,6 +46,10 @@ Open the staged 1–300 plan for each profession. These are first-pass preparati
 | [First Aid](/en/games/wow-forever-first-aid-guide) | Tailoring / Herbalism |
 | [Fishing](/en/games/wow-forever-fishing-guide) | Cooking |
 
+## Rogue class skill
+
+[Lockpicking 1–300](/en/games/wow-forever-lockpicking-guide)
+
 ## Sources
 
 - [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)

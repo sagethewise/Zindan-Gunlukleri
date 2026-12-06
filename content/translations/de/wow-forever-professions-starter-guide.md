@@ -46,6 +46,10 @@ Für jeden Beruf gibt es einen stufenweisen Plan von 1–300. Exakte Herstellung
 | [Erste Hilfe](/de/spiele/wow-forever-first-aid-guide) | Tailoring / Herbalism |
 | [Angeln](/de/spiele/wow-forever-fishing-guide) | Cooking |
 
+## Schurkenfertigkeit
+
+[Lockpicking 1–300](/de/spiele/wow-forever-lockpicking-guide)
+
 ## Quellen
 
 - [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)

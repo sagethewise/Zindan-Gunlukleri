@@ -1,6 +1,7 @@
 import type { Locale } from "./i18n";
 import type { PostSummary } from "./types";
 const translations: Record<string, {en:[string,string];de:[string,string]}> = {
+"wow-forever-lockpicking-guide":{"en":["WoW Forever Lockpicking: Rogue 1–300 guide","Rogue lockpicking, faction starting areas and a route to 300 skill."],"de":["WoW Forever Schlossknacken: Schurken-Guide 1–300","Schurkenfertigkeit, Startgebiete beider Fraktionen und Route bis 300."]},
 "wow-forever-alchemy-guide":{"en":["WoW Forever Alchemy: 1–300 skill plan, trainers and recipes","Alchemy skill bands, materials and recipe targets, trainer requirements and Forever benefits."],"de":["WoW Forever Alchemie: 1–300 Fertigkeitsplan, Lehrer und Rezepte","Alchemie: Fertigkeitsstufen, Material- und Rezeptziele, Lehrer und Forever-Boni."]},
 "wow-forever-blacksmithing-guide":{"en":["WoW Forever Blacksmithing: 1–300 skill plan, trainers and recipes","Blacksmithing skill bands, materials and recipe targets, trainer requirements and Forever benefits."],"de":["WoW Forever Schmiedekunst: 1–300 Fertigkeitsplan, Lehrer und Rezepte","Schmiedekunst: Fertigkeitsstufen, Material- und Rezeptziele, Lehrer und Forever-Boni."]},
 "wow-forever-enchanting-guide":{"en":["WoW Forever Enchanting: 1–300 skill plan, trainers and recipes","Enchanting skill bands, materials and recipe targets, trainer requirements and Forever benefits."],"de":["WoW Forever Verzauberkunst: 1–300 Fertigkeitsplan, Lehrer und Rezepte","Verzauberkunst: Fertigkeitsstufen, Material- und Rezeptziele, Lehrer und Forever-Boni."]},
