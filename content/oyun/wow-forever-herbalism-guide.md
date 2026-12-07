@@ -5,7 +5,7 @@ featured: false
 summary: "Herbalism için skill aşamaları, toplama bölgeleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Herbalism"]
 slug: "wow-forever-herbalism-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-herbalism-cover.webp"
 category: "World of Warcraft"
 ---
 

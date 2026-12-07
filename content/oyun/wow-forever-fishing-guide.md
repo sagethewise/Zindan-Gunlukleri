@@ -5,7 +5,7 @@ featured: false
 summary: "Fishing için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Fishing"]
 slug: "wow-forever-fishing-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-fishing-cover.webp"
 category: "World of Warcraft"
 ---
 

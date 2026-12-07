@@ -5,7 +5,7 @@ featured: false
 summary: "First Aid için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","First Aid"]
 slug: "wow-forever-first-aid-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-first-aid-cover.webp"
 category: "World of Warcraft"
 ---
 

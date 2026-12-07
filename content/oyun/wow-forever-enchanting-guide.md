@@ -5,7 +5,7 @@ featured: false
 summary: "Enchanting için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Enchanting"]
 slug: "wow-forever-enchanting-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-enchanting-cover.webp"
 category: "World of Warcraft"
 ---
 
