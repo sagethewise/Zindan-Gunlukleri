@@ -5,7 +5,7 @@ featured: false
 summary: "Alchemy için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Alchemy"]
 slug: "wow-forever-alchemy-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-alchemy-cover.webp"
 category: "World of Warcraft"
 ---
 

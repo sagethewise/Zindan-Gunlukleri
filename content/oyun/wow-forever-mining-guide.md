@@ -5,7 +5,7 @@ featured: false
 summary: "Mining için skill aşamaları, toplama bölgeleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Mining"]
 slug: "wow-forever-mining-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-mining-cover.webp"
 category: "World of Warcraft"
 ---
 

@@ -5,7 +5,7 @@ featured: false
 summary: "Tailoring için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Tailoring"]
 slug: "wow-forever-tailoring-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-tailoring-cover.webp"
 category: "World of Warcraft"
 ---
 

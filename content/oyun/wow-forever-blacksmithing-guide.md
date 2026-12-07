@@ -5,7 +5,7 @@ featured: false
 summary: "Blacksmithing için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Blacksmithing"]
 slug: "wow-forever-blacksmithing-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-blacksmithing-cover.webp"
 category: "World of Warcraft"
 ---
 

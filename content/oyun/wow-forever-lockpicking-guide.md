@@ -5,7 +5,7 @@ featured: false
 summary: "Rogue kilit açma becerisi, faction başlangıç bölgeleri ve 300 skill rotası."
 tags: ["World of Warcraft","Forever","Guide","Class","Rogue","Professions","Lockpicking"]
 slug: "wow-forever-lockpicking-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-lockpicking-cover.webp"
 category: "World of Warcraft"
 ---
 
