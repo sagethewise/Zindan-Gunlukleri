@@ -5,7 +5,7 @@ featured: false
 summary: "Cooking için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Cooking"]
 slug: "wow-forever-cooking-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-cooking-cover.webp"
 category: "World of Warcraft"
 ---
 

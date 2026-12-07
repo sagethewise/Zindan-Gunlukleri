@@ -5,7 +5,7 @@ featured: false
 summary: "Engineering için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Engineering"]
 slug: "wow-forever-engineering-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-engineering-cover.webp"
 category: "World of Warcraft"
 ---
 

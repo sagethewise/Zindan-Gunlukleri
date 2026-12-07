@@ -5,7 +5,7 @@ featured: false
 summary: "Leatherworking için skill aşamaları, malzeme ve tarif hedefleri, trainer koşulları ve Forever bonusları."
 tags: ["World of Warcraft","Forever","Guide","Professions","Leatherworking"]
 slug: "wow-forever-leatherworking-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-leatherworking-cover.webp"
 category: "World of Warcraft"
 ---
 
