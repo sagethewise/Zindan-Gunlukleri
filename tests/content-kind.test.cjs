@@ -161,3 +161,30 @@ test('December 8 Blizzard news appears in the correct WoW hubs and all three lan
     }
   }
 });
+
+test('Retail lore library uses the lore shelf, correct hub, localized bodies and Blizzard-only references', () => {
+  const {findHub,hubForGuide} = load('game-hubs');
+  const {guideTranslation} = load('guide-translations');
+  const {getTranslatedContent} = load('translated-content');
+  for (const [slug,topic] of [
+    ['wow-retail-lore-worldsoul-saga','Expansion Stories'],
+    ['wow-retail-lore-karesh-ethereals','Short Stories'],
+    ['wow-retail-lore-quelthalas-sunwell','Races and Factions']
+  ]) {
+    const post=posts.find(p=>p.slug===slug);
+    assert.ok(post && kind.isLore(post) && !kind.isNews(post));
+    assert.ok(post.metadata.tags.includes(topic));
+    assert.equal(hubForGuide(slug).id,'world-of-warcraft-retail');
+    assert.ok(findHub('world-of-warcraft').slugs.includes(slug));
+    assert.ok(!findHub('world-of-warcraft-forever').slugs.includes(slug));
+    assert.ok(!findHub('world-of-warcraft-classic').slugs.includes(slug));
+    for (const locale of ['tr','en','de']) {
+      const body=locale==='tr'?post.content:getTranslatedContent(locale,slug);
+      assert.ok(body && body.split(/\s+/).length>500,slug+' '+locale);
+      assert.ok(guideTranslation(post,locale).title && guideTranslation(post,locale).summary);
+      const links=Array.from(body.matchAll(/https?:\/\/[^\s)]+/g),m=>m[0]);
+      assert.ok(links.length>=3);
+      assert.ok(links.every(url=>new URL(url).hostname==='news.blizzard.com'),slug+' '+locale);
+    }
+  }
+});
