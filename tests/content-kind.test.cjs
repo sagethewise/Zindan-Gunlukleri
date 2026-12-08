@@ -138,3 +138,26 @@ test('localized tag labels and locale navigation retain canonical identifiers',(
  assert.equal(switchLocaleLocation('/de/spiele/wow-forever-analytics','en'),'/en/games/wow-forever-analytics');
  for(const post of posts)for(const locale of ['en','de']){assert.ok(translate(post,locale).title);assert.ok(translate(post,locale).summary,post.slug+' '+locale);}
 });
+
+test('December 8 Blizzard news appears in the correct WoW hubs and all three languages', () => {
+  const {findHub,hubForGuide} = load('game-hubs');
+  const {guideTranslation} = load('guide-translations');
+  const {getTranslatedContent} = load('translated-content');
+  const expected = [["blizzcon-2028-dates-blizzard-showcase-2027","world-of-warcraft"],["wow-forever-road-to-eternity-blackthorne-december-2026","world-of-warcraft-forever"],["wow-midnight-hotfixes-december-7-2026","world-of-warcraft-retail"]];
+  for (const [slug, hubId] of expected) {
+    const post = posts.find(p => p.slug === slug);
+    assert.ok(post, slug);
+    assert.ok(kind.isNews(post), slug);
+    assert.ok(findHub('world-of-warcraft').slugs.includes(slug));
+    assert.equal(hubForGuide(slug).id, hubId);
+    assert.ok(findHub(hubId).slugs.includes(slug));
+    for (const edition of ['world-of-warcraft-retail','world-of-warcraft-forever','world-of-warcraft-classic']) {
+      assert.equal(findHub(edition).slugs.includes(slug), edition === hubId, slug + ' ' + edition);
+    }
+    for (const locale of ['tr','en','de']) {
+      assert.ok(guideTranslation(post,locale).title);
+      assert.ok(guideTranslation(post,locale).summary);
+      assert.ok(locale === 'tr' ? post.content : getTranslatedContent(locale,slug));
+    }
+  }
+});
