@@ -1,5 +1,9 @@
 import type {Locale} from "./i18n";
 const labels:Record<string,[string,string]>={
+ "Retail":["Retail","Retail"],
+ "Expansion Stories":["Genişleme hikâyeleri","Erweiterungsgeschichten"],
+ "Short Stories":["Kısa hikâyeler","Kurzgeschichten"],
+ "Races and Factions":["Irklar ve fraksiyonlar","Völker und Fraktionen"],
  "Reputation":["İtibar","Ruf"],
  "Guide": [
   "Rehber",
