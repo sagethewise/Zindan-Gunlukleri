@@ -880,3 +880,67 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
   .dd-home .dd-hero{padding-inline:48px}
   .dd-games-index .dd-page-head{padding-inline:32px}
 }
+
+
+/* Full-bleed hero bands, centered editorial content.
+   Keep the card grid, filters, section headings and site chrome on one inner rail. */
+:root{
+  --dd-content-max:1728px;
+  --dd-content-gutter:clamp(40px,4vw,80px);
+  --dd-content-width:min(var(--dd-content-max),calc(100% - var(--dd-content-gutter) - var(--dd-content-gutter)));
+}
+@media(min-width:768px){
+  .dd-shell.dd-home,
+  .dd-shell.dd-games-index,
+  .dd-shell.dd-game-portal{
+    max-width:none;
+    padding-inline:0;
+  }
+  .dd-shell.dd-home > :is(.dd-home-jump,.dd-section,.dd-dungeon-timer),
+  .dd-shell.dd-games-index > :is(.dd-breadcrumbs,.dd-hub-grid,.dd-content-catalog),
+  .dd-shell.dd-game-portal > :is(.dd-breadcrumbs,.dd-content-catalog,.dd-edition-section,.dd-edition-shared-links,.dd-edition-note,.dd-classic-reference,.dd-portal-videos,.dd-wow-picker-head){
+    width:var(--dd-content-width);
+    max-width:100%;
+    margin-inline:auto;
+    box-sizing:border-box;
+    min-width:0;
+  }
+  .dd-shell.dd-game-portal > .dd-text-link{
+    margin-inline-start:max(var(--dd-content-gutter),calc((100% - var(--dd-content-max))/2));
+  }
+  .dd-home > .dd-hero,
+  .dd-games-index > .dd-page-head,
+  .dd-game-portal > .dd-warcraft-hero{
+    width:100%;
+    max-width:none;
+    border-radius:0;
+    margin-inline:0;
+    box-sizing:border-box;
+  }
+  .dd-home > .dd-hero,
+  .dd-games-index > .dd-page-head{
+    padding-inline:max(var(--dd-content-gutter),calc((100% - var(--dd-content-max))/2));
+  }
+  .dd-game-portal > .dd-warcraft-hero{
+    border-bottom:1px solid var(--portal-line);
+  }
+  .dd-game-portal > .dd-warcraft-catalog{
+    margin-top:20px;
+    border-top:1px solid var(--portal-line);
+    border-radius:10px;
+  }
+  .dd-game-portal > .dd-classic-reference{margin-top:24px}
+  .dd-header-inner,.dd-language-suggestion-inner{
+    width:var(--dd-content-width);
+    max-width:none;
+    padding-inline:0;
+    box-sizing:border-box;
+  }
+  .dd-footer.dd-footer-compact{padding-inline:0}
+  .dd-footer-compact .dd-footer-grid,
+  .dd-footer-compact .dd-footer-legal{
+    width:var(--dd-content-width);
+    max-width:none;
+    box-sizing:border-box;
+  }
+}
