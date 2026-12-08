@@ -1,6 +1,6 @@
-Blizzard kündigte zwei Anpassungswellen auf Basis von Stufe-60-Daten an. Jäger-Änderungen sind in den Client-Daten vom 4. Dezember sichtbar; die fünf übrigen Klassen folgen laut Planung am 7. Dezember.
+Blizzard kündigte zwei Anpassungswellen auf Basis von Stufe-60-Daten an. Jäger-Änderungen sind in den Client-Daten vom 4. Dezember sichtbar; die offiziellen Notizen vom 7. Dezember bestätigen die Umsetzung für die fünf übrigen Klassen.
 
-**Ereignisdatum: 2026-12-04 · Letzte Quellenprüfung: 2026-12-05.**
+**Ereignisdatum: 2026-12-04 · Letzte Quellenprüfung: 2026-12-08.**
 
 ## Klassen im Überblick
 
@@ -15,15 +15,19 @@ Blizzard kündigte zwei Anpassungswellen auf Basis von Stufe-60-Daten an. Jäger
 | Priester | **BUFF** | Shadow Weaving pro Stapel 2% → 3%; Improved Mind Flay Bonus nachfolgender Ticks 10%/20% → 18%/25%. |
 | Schamane | **BUFF** | Call of Thunder halbiert Manakosten für Lightning Bolt/Chain Lightning; Lightning Mastery Abklingzeit 3 → 2 Min.; Maelstrom Weapon erhöht Zaubertrefferchance und Lightning-Bolt-Schaden. |
 
-Jäger-Änderungen stehen in den Hotfixes vom 4. Dezember. Die übrigen Änderungen werden für den 7. Dezember erwartet; die offizielle Bestätigung abwarten. Druide und Paladin erhalten Buffs und Nerfs. Die Tabelle zeigt ausgewählte Fähigkeiten, keine Rangliste der Klassenleistung.
+Jäger-Änderungen stehen in den Hotfixes vom 4. Dezember. Die übrigen Änderungen wurden am 7. Dezember offiziell als umgesetzt bestätigt. Druide und Paladin erhalten Buffs und Nerfs. Die Tabelle zeigt ausgewählte Fähigkeiten, keine Rangliste der Klassenleistung.
 
 ## Bedeutung für Raids
 
-Jäger-Beiträge neu bewerten. Bei Bären und Schutzpaladinen sowohl Schadensreduktion als auch Bedrohung testen. Schurken könnten profitieren, doch Raid-Logs fehlen noch. Die für den 7. Dezember geplanten Änderungen sind nicht bereits live.
+Jäger-Beiträge neu bewerten. Bei Bären und Schutzpaladinen sowohl Schadensreduktion als auch Bedrohung testen. Schurken könnten profitieren, doch Raid-Logs fehlen noch. Die Änderungen sind live, doch für eine Raid-Rangliste fehlen noch Daten.
 
 ## Dungeon Diaries empfiehlt
 
 Aktuelle Tooltips prüfen und vergleichbare Tests wiederholen. Frühere Forever-Analysen sind eine Ausgangsbasis, keine Rangliste nach dem Tuning.
+
+## 7. Dezember: weitere Korrekturen
+
+Versehntlich zugängliche frühe Jäger- und Priestertalente wurden entfernt und investierte Punkte erstattet. Beim Aufheben gebundene Beute, einschließlich der Dire-Maul-Tributtruhe, setzt nun Anwesenheit beim Bosskill voraus. Mishtas Cenarion-Herb-Bag-Rezept und zwei Questprobleme wurden ebenfalls korrigiert.
 
 ## Quellen
 
@@ -31,3 +35,5 @@ Aktuelle Tooltips prüfen und vergleichbare Tests wiederholen. Frühere Forever-
 - [MaxDPS — client hotfix comparison](https://maxdps.com/forever/patch-notes/2026-12-04)
 - [Blizzard Blue Post analysis](https://wow-forever.gg/news/2026-12-04-class-tuning-incoming-december-4-7/)
 - [Blizzard — December 4 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
+
+- [Blizzard — December 7 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026)
