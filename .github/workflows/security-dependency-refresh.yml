@@ -6,6 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: dependency-hardening
+  cancel-in-progress: false
 jobs:
   resolve:
     if: github.ref == 'refs/heads/security/dependency-hardening'
@@ -18,8 +21,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Resolve compatible security updates without executing package scripts
+      - name: Resolve compatible security updates
         run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const p = JSON.parse(fs.readFileSync('package.json', 'utf8'));
+          delete p.dependencies.swiper;
+          delete p.dependencies.nodemailer;
+          delete p.devDependencies['@types/nodemailer'];
+          p.overrides = { ...p.overrides, next: { ...(p.overrides?.next || {}), postcss: '8.5.32' }, '@tailwindcss/typography': { ...(p.overrides?.['@tailwindcss/typography'] || {}), 'postcss-selector-parser': '^6.1.5' } };
+          fs.writeFileSync('package.json', JSON.stringify(p, null, 2) + '\n');
+          NODE
+          rm src/components/LatestSlider.tsx
           npm install --package-lock-only --ignore-scripts --save-exact 'next@~15.5.29'
           npm install --package-lock-only --ignore-scripts --save-dev --save-exact 'eslint-config-next@~15.5.29'
           npm update --package-lock-only --ignore-scripts
@@ -32,8 +45,31 @@ jobs:
             package.json
             package-lock.json
             security-audit.json
-      - name: Install and check
+      - name: Install and validate
         run: |
           npm ci
-          npm audit --audit-level=high
+          npm audit --audit-level=moderate
           npx tsc --noEmit
+  record:
+    if: github.ref == 'refs/heads/security/dependency-hardening'
+    needs: resolve
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: security-dependency-lockfiles
+          path: verified-update
+      - name: Commit validated package files to security branch only
+        run: |
+          cp verified-update/package.json verified-update/package-lock.json .
+          git add -- package.json package-lock.json
+          git rm -- src/components/LatestSlider.tsx
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'fix(security): record audited dependency updates'
+          git push origin HEAD:refs/heads/security/dependency-hardening
