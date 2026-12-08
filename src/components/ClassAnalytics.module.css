@@ -11,3 +11,14 @@
 
 /* Six available modules; results stay in a single stable, keyboard-focusable region. */
 .moduleGrid{scroll-margin-top:120px}.moduleGrid button{padding-right:36px;min-height:100px}.moduleGrid:focus-visible,.resultPanel:focus-visible{outline:2px solid #d8b66f;outline-offset:5px}.resultPanel{scroll-margin-top:120px;min-width:0;margin-top:20px}.resultHeader{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #40596b;padding:12px 0;margin-bottom:12px}.resultHeader h3{font-size:clamp(19px,2.6vw,26px);margin:4px 0 0;color:#f3ebd9;line-height:1.25}.resultHeader p{margin:0}.backModules{display:inline-flex;gap:6px;align-items:center;flex-shrink:0;background:#172432;border:1px solid #40596b;border-radius:6px;color:#d7e4ef;padding:8px 10px;font-size:12px;cursor:pointer}.backModules:hover,.backModules:focus-visible{border-color:#d8b66f}.backModules:focus-visible{outline:2px solid #d8b66f;outline-offset:2px}@media(min-width:920px){.moduleGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.moduleGrid button{padding-right:24px;min-height:94px}.resultHeader{align-items:flex-start;flex-direction:column}.resultPanel,.moduleGrid{scroll-margin-top:100px}}
+
+/* Obsidian Glass: analytical panels remain high-contrast, with no chart blur. */
+.stats>div,.trendStats>div,.chart,.sectionTabs,.tabs,.moduleGrid button{
+  background-image:linear-gradient(145deg,#a0c3ef13,transparent 72%);
+  border-color:#8baac945;
+  box-shadow:inset 0 1px 0 #ffffff0d,0 6px 16px #0002;
+}
+.tabs button[aria-pressed=true],.sectionTabs button[aria-pressed=true]{
+  background:linear-gradient(145deg,#3e5267,#26394b);
+}
+.trendControls select{background-color:#111b28;border-color:#8baac945}

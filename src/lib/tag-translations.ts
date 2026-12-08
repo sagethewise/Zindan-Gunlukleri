@@ -433,5 +433,5 @@ const labels:Record<string,[string,string]>={
 };
 const englishAliases:Record<string,string>={"FRP":"Tabletop RPG","Oyun":"Game","oyun":"Game","Oyun, hacknslash":"Hack and slash","hacknslash":"Hack and slash","game console":"Game console","oyun konsolu":"Game console","oyun haber":"Gaming news","donanım":"Hardware","Rehber":"Guide","steam":"Steam"};
 /** Translate display labels only; canonical tag IDs remain unchanged. */
-export function tagLabel(tag:string,locale:Locale):string{if(locale==="en")return englishAliases[tag]??tag.replace(/^Sezon (\d+)$/,"Season $1");const label=labels[tag];if(label)return label[locale==="tr"?0:1];const season=/^(?:Season|Sezon) (\d+)$/.exec(tag);if(season)return (locale==="de"?"Saison ":"Sezon ")+season[1];return tag;}
+export function tagLabel(tag:string,locale:Locale):string{if(locale==="en")return (englishAliases[tag]??tag.replace(/^Sezon (\d+)$/,"Season $1")).replace(/\u0130|I\u0307/g,"I");const label=labels[tag];if(label)return label[locale==="tr"?0:1];const season=/^(?:Season|Sezon) (\d+)$/.exec(tag);if(season)return (locale==="de"?"Saison ":"Sezon ")+season[1];return tag;}
 export function tagSearchText(tags:readonly string[],locale:Locale){return tags.map(tag=>tag+" "+tagLabel(tag,locale)).join(" ");}
