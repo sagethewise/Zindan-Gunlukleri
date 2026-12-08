@@ -103,7 +103,7 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  const videos=hub.category?await fetchYouTubeVideos(hub.category):[];
  const warcraft=hub.id==="world-of-warcraft",edition=wowEditionForHub(hub.id),t=editionCopy[locale];
  const legacyView=typeof query.view==="string"&&["guides","news","lore","class-insights","class-analytics","raid-guides","dungeon-guides"].includes(query.view);
- if(warcraft&&!legacyView)return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-wow-picker" style={{"--hub-accent":hub.accent} as CSSProperties}><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/><header className="dd-page-head dd-wow-picker-head"><h1>{hub.name}</h1><p>{hub.text[locale]}</p></header><WowEditionCards locale={locale}/></div>;
+ if(warcraft&&!legacyView)return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-wow-picker" style={{"--hub-accent":hub.accent} as CSSProperties}><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/><header className="dd-page-head dd-wow-picker-head"><h1>{hub.name}</h1><p>{hub.text[locale]}</p></header><WowEditionCards locale={locale}/><EditionSharedLinks locale={locale}/></div>;
  return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal"+(edition?" dd-edition-page dd-edition-"+edition.edition:"")} style={{"--hub-accent":hub.accent,"--edition-accent":hub.accent} as CSSProperties}>
   <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
   <section className={"dd-warcraft-hero"+(edition?" dd-edition-hero":"")} aria-labelledby="game-hub-title">
