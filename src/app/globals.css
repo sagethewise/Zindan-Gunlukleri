@@ -839,3 +839,44 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
 .dd-dungeon-overview-link{display:flex;align-items:center;gap:12px;padding:12px 14px;margin:14px 0 0;border:1px solid #405b50;background:#182b23;border-radius:8px;color:#b7d9c4;text-decoration:none}.dd-dungeon-overview-link>span{flex:1;min-width:0;display:grid;gap:4px}.dd-dungeon-overview-link strong{font-size:14px;color:#dcece1}.dd-dungeon-overview-link small{font-size:12px;line-height:1.5;color:#adc4b6}.dd-dungeon-overview-link svg{flex-shrink:0}.dd-dungeon-overview-link:hover{border-color:#79c9a1}.dd-dungeon-overview-link:focus-visible{outline:2px solid #e5c98d;outline-offset:3px}
 
 .dd-recipe-search{display:flex;align-items:center;gap:8px;border:1px solid #456357;border-radius:7px;background:#14241d;padding:8px 10px;color:#bcd2c5}.dd-recipe-search input{flex:1;min-width:0;background:transparent;border:0;color:#e1eee5;font-size:13px;outline:none}.dd-recipe-filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.dd-recipe-filters label{display:grid;flex:1;min-width:130px;gap:4px;font-size:11px;color:#b8d0c1}.dd-recipe-filters select{padding:8px 32px 8px 10px;border:1px solid #456357;border-radius:6px;background:#172b24;color:#e1eee5;min-height:38px;font-size:12px}.dd-recipe-result{border:1px solid #405b50;border-radius:7px;background:#1b3027;margin:5px 0}.dd-recipe-result>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px;cursor:pointer;list-style:none}.dd-recipe-result>summary span{display:grid;gap:3px;min-width:0}.dd-recipe-result strong{font-size:13px;color:#dfece3}.dd-recipe-result small{font-size:11px;color:#a7c4b4}.dd-recipe-detail{border-top:1px solid #405b50;padding:10px}.dd-recipe-detail ul{list-style:none;padding:0;margin:6px 0 12px}.dd-recipe-detail li{display:flex;justify-content:space-between;font-size:12px;gap:10px;padding:4px 0}.dd-recipe-vendor{border:1px solid #405b50;border-radius:6px;margin:6px 0;padding:9px}.dd-recipe-vendor>strong{display:flex;align-items:center;gap:5px}.dd-recipe-pagination{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:12px 0;font-size:12px}.dd-recipe-pagination button{padding:7px 12px;border:1px solid #456357;border-radius:6px;background:#243e33;color:#e1eee5}.dd-recipe-finder a{color:#a3d8b7}.dd-recipe-finder input:focus-visible,.dd-recipe-finder select:focus-visible{outline:2px solid #e2c487;outline-offset:2px}
+
+
+/* Wide editorial layout: shared desktop alignment, compact gutters.
+   Reader pages retain their existing measure; mobile rules remain unchanged. */
+:root{
+  --dd-layout-max:1840px;
+  --dd-layout-gutter:24px;
+  --dd-layout-gap:12px;
+}
+@media(min-width:768px){
+  .dd-shell:not(.dd-editorial-reader),
+  .dd-header-inner,
+  .dd-language-suggestion-inner{
+    max-width:var(--dd-layout-max);
+    padding-inline:var(--dd-layout-gutter);
+  }
+  .dd-shell:not(.dd-editorial-reader){width:100%;box-sizing:border-box}
+  .dd-footer.dd-footer-compact{padding-inline:var(--dd-layout-gutter)}
+  .dd-footer-compact .dd-footer-grid,
+  .dd-footer-compact .dd-footer-legal{max-width:calc(var(--dd-layout-max) - 2 * var(--dd-layout-gutter))}
+  .dd-home .dd-guide-grid,.dd-home .dd-video-grid,
+  .dd-games-index .dd-hub-grid,
+  .dd-shell:not(.dd-editorial-reader) .dd-guide-grid,
+  .dd-shell:not(.dd-editorial-reader) .dd-video-grid,
+  .dd-edition-grid,.dd-classic-grid{gap:var(--dd-layout-gap)}
+  .dd-home-jump{gap:var(--dd-layout-gap)}
+  .dd-home .dd-section{margin-top:40px}
+  .dd-home .dd-section-head{margin-bottom:16px}
+  .dd-home .dd-guide-info{padding:14px}
+  .dd-home-videos{padding:20px}
+  .dd-game-portal .dd-warcraft-row{
+    grid-template-columns:minmax(0,min(28%,360px)) minmax(0,1fr);
+  }
+  .dd-game-portal .dd-warcraft-row-copy{padding-inline:16px 24px}
+  .dd-wow-picker .dd-edition-section{margin-bottom:24px}
+}
+@media(min-width:1024px){
+  .dd-footer-compact .dd-footer-grid{gap:24px}
+  .dd-home .dd-hero{padding-inline:48px}
+  .dd-games-index .dd-page-head{padding-inline:32px}
+}
