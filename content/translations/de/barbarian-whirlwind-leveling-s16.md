@@ -103,7 +103,7 @@ Legendäre Gegenstände bieten zusätzliche Werte. Verzichte jedoch nicht allein
 | **Ring 1** | Aspect of Furious Impulse | Erzeugt Fury bei Waffenwechseln. |
 | **Ring 2** | Bold Chieftain's Aspect | Verringert Shout-Abklingzeiten abhängig von Gegnern in der Nähe. |
 | **Zweihandstreitkolben** | Aspect of Channeling | Unterstützt Schaden und Mobilität während Whirlwind. |
-| **Einhandwaffe 1** | Aspect of Limitless Rage | Wandelt zusätzliche Fury-Erzeugung bei vollem Vorrat in Schaden um. |
+| **Einhandwaffe 1** | Aspect of Limitless Rage | Nur durch Basisfertigkeiten erzeugte Fury gewährt den Schadensbonus (0,5–0,75 %[x]). |
 | **Einhandwaffe 2** | Vehement Brawler's Aspect | Zusatzschaden beim Einsatz von Call of the Ancients. |
 | **Zweihand-Hiebwaffe** | Crushing Aspect | Allgemeiner Schadensmultiplikator. |
 
