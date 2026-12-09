@@ -53,7 +53,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 | Equipment slot | Aspect | Purpose | Farm / Codex |
 |---|---|---|---|
 | **Helm** | Aspect of Heavenly Strength | Defense with a two-handed weapon. | Legendary → Codex |
-| **Chest** | Aspect of Death's Defense | Character and minion durability. | Legendary → Codex |
+| **Chest** | Aspect of Death's Defense | 30–50% Maximum Life bonus. | Legendary → Codex |
 | **Gloves** | Aspect of Frenzied Onslaught | Summon attack speed. | Legendary → Codex |
 | **Pants** | Juggernaut's Aspect | Armor at the cost of Evade cooldown. | Legendary → Codex |
 | **Boots** | Aspect of the Unholy Confederate | Mobility support with minions. | Legendary → Codex |
@@ -67,9 +67,9 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 | Equipment slot | Aspect | Purpose | Farm / Codex |
 |---|---|---|---|
 | **Helm** | Aspect of Heavenly Strength | Defense with a two-handed weapon. | Legendary → Codex |
-| **Chest** | Aspect of Hardened Bones | Defense and corpse generation. | Legendary → Codex |
+| **Chest** | Aspect of Hardened Bones | 25–35% damage reduction. | Legendary → Codex |
 | **Gloves** | Aspect of Frenzied Onslaught | Summon attack speed. | Legendary → Codex |
-| **Pants** | Aspect of Death's Defense | Character and minion durability. | Legendary → Codex |
+| **Pants** | Aspect of Death's Defense | 30–50% Maximum Life bonus. | Legendary → Codex |
 | **Boots** | Aspect of Creeping Cadaver | Corpse-skill synergy on the move. | Legendary → Codex |
 | **Amulet** | Aspect of Reanimation | Damage for surviving minions. | Aldurwood · Scosglen |
 | **Ring 1** | Vehement Brawler's Aspect | Damage after Ultimate. | Legendary → Codex |
