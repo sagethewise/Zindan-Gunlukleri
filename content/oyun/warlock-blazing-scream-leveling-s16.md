@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Blazing Scream Warlock Leveling"
 date: "2026-12-02"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"rebalanced","summary":{"tr":"Blazing Scream temel hasarı %130 → %115; Abyssal Oppression %227 → %259. Rehber Orbital Scream kullanır; diğer varyantın artışı doğrudan bu build'e uygulanmaz.","en":"Blazing Scream base damage: 130% → 115%; Abyssal Oppression: 227% → 259%. This guide uses Orbital Scream; the other variant's buff does not directly apply.","de":"Blazing Scream: Grundschaden 130 % → 115 %; Abyssal Oppression 227 % → 259 %. Dieser Guide nutzt Orbital Scream; der Buff der anderen Variante gilt nicht direkt."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
 tags: ["Diablo IV", "Season 16", "Warlock", "Leveling", "Blazing Scream"]
