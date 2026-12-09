@@ -42,10 +42,10 @@ Beginne mit dem [Lightning-Storm-Claw-Leveling-Guide](/de/spiele/druid-lightning
 | **Helm** | Aspect of Debilitating Toxins | Schutz gegen vergiftete Gegner. |
 | **Brustschutz** | Insatiable Fury | Pflicht; Trample-Zyklus. |
 | **Handschuhe** | Aspect of the Changeling's Debt | Giftschadenssynergie. |
-| **Beinschutz** | Snowveiled Aspect / Temerity | Unstoppable oder Barriere. |
+| **Beinschutz** | Snowveiled Aspect / Temerity | Unstoppable oder Barriere (Temerity: 4 Sekunden). |
 | **Stiefel** | Aspect of Anger Management | Berserking bei hohen Ressourcen. |
 | **Amulett** | Crushing Aspect | Schadensmultiplikator. |
-| **Ring 1** | Envenomed Aspect | Gift-, Krit- und Vulnerable-Synergie. |
+| **Ring 1** | Envenomed Aspect | 45–60 % Bonusschaden gegen vergiftete Ziele; Vergiften macht Ziele verwundbar. |
 | **Ring 2** | Conceited Aspect / Malefic Crescent | Barriereschaden oder alternatives Unique. |
 | **Einhand-Axt** | Archdruid's Aspect | Natur- und Gestaltwandelunterstützung. |
 | **Nebenhand** | Ifeh's Dire Totem | Zentrales Schadensitem. |
