@@ -1,6 +1,6 @@
 import type {CatalogQuery} from "@/lib/content-kind";
 import {articleMetadata,pageMetadata,HOME_TITLE} from "@/lib/seo";
-import {notFound} from "next/navigation";
+import {notFound,redirect} from "next/navigation";
 import type {Metadata} from "next";
 import {localizedPath,messages,locales,type Locale,type Section} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
@@ -8,7 +8,7 @@ import {getTranslatedContent} from "@/lib/translated-content";
 import {guideTranslation} from "@/lib/guide-translations";
 import {findHub} from "@/lib/game-hubs";
 import {DungeonHome,GameIndex,GameHub} from "@/components/DungeonExperience";
-import {DungeonVideos,DungeonAbout,DungeonContact} from "@/components/DungeonPages";
+import {DungeonAbout,DungeonContact} from "@/components/DungeonPages";
 import GuideReader from "@/components/GuideReader";
 import BuildFirini from "@/components/builds/BuildFirini";
 import {getBuildsBySeason} from "@/lib/builds";
@@ -39,7 +39,7 @@ export default async function Page({params,searchParams}:{params:Params;searchPa
  const {lang,parts}=await params;const {locale,section,suffix}=resolve(lang,parts);
  if(section==="home")return <DungeonHome locale={locale}/>;
  if(section==="games"){if(!suffix.length)return <GameIndex locale={locale} query={await searchParams}/>;if(suffix.length===2){const hub=findHub(suffix[1]);if(!hub)notFound();return <GameHub locale={locale} hub={hub} query={await searchParams}/>;}const post=getAllPostsByType("oyun").find(p=>p.slug===suffix[0]);if(!post)notFound();return <GuideReader locale={locale} post={post}/>;}
- if(section==="videos")return <DungeonVideos locale={locale}/>;
+ if(section==="videos")redirect(localizedPath(locale,"home"));
  if(section==="about")return <DungeonAbout locale={locale}/>;
  if(section==="contact")return <DungeonContact locale={locale}/>;
  if(section==="forge"){if(suffix.length===1)return <div><p className="max-w-6xl mx-auto px-4 py-3 text-sm text-gray-600">{buildText[locale].data}</p><BuildDetailPage locale={locale} params={Promise.resolve({slug:suffix[0]})}/></div>;const season=suffix.length===2?Number(suffix[1]):CURRENT_D4_SEASON;return <BuildFirini builds={await getBuildsBySeason(season)} season={season} isCurrent={season===CURRENT_D4_SEASON} locale={locale}/>;}
