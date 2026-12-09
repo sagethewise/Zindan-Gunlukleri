@@ -19,6 +19,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
     name: "",
     email: "",
     subject: "",
+    house: "",
     message: "",
   });
 
@@ -32,7 +33,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
   async function handleSubmit(e:FormEvent<HTMLFormElement>){
     e.preventDefault();
     if(submitting.current)return;
-    const {name,email,subject,message}=Object.fromEntries(Object.entries(formData).map(([k,v])=>[k,v.trim()]));
+    const {name,email,subject,message,house}=Object.fromEntries(Object.entries(formData).map(([k,v])=>[k,v.trim()]));
     if(!email||!subject||!message){setStatus("invalid");return;}
     const honey=String(new FormData(e.currentTarget).get("_honey")??"");
     if(honey)return;
@@ -41,12 +42,12 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
     try{
       const response=await fetch("/api/contact",{
         method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
-        body:JSON.stringify({name,email,subject,message,_honey:honey}),
+        body:JSON.stringify({name,email,subject,message,house,_honey:honey}),
         signal:AbortSignal.timeout(30000)
       });
       const result=await response.json() as {success?:boolean|string;message?:string};
       if(response.ok&&(result.success===true||result.success==="true")){
-        setFormData({name:"",email:"",subject:"",message:""});
+        setFormData({name:"",email:"",subject:"",message:"",house:""});
         setStatus("success");
       }else if(response.status===503){
         setStatus("activation");
@@ -64,10 +65,10 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
           onSubmit={handleSubmit}
           aria-busy={status==="sending"}
           method="POST"
-          className="w-full max-w-md dd-theme-surface rounded-lg p-6 space-y-5"
+          className="dd-letter-form w-full space-y-5"
         >
           <div aria-hidden="true" className="hidden"><input type="text" name="_honey" tabIndex={-1} autoComplete="off"/></div>
-          <div>
+          <div className="dd-letter-fields"><div>
             <label htmlFor="name" className="block text-sm font-medium mb-1">
               {m.name} ({locale==="tr"?"isteğe bağlı":locale==="de"?"optional":"optional"})
             </label>
@@ -100,6 +101,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
             />
           </div>
 
+          </div>
           <div><label htmlFor="subject" className="block text-sm font-medium mb-1">{locale==="tr"?"Konu":locale==="de"?"Betreff":"Subject"} <span className="text-red-400">*</span></label><input required id="subject" name="subject" type="text" maxLength={150} value={formData.subject} onChange={handleChange} className="w-full px-3 py-1.5 text-sm border rounded-md dd-theme-field"/></div>
 
           <div>
@@ -121,8 +123,9 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
             ></textarea>
           </div>
 
-          <p className="text-xs">{locale==="tr"?"Bilgilerin yalnızca talebini yanıtlamak için işlenir.":locale==="de"?"Deine Angaben werden zur Bearbeitung deiner Anfrage verarbeitet.":"Your details are processed to respond to your request."} <a className="underline" href={(locale==="tr"?"":"/"+locale)+"/legal/privacy"}>{locale==="tr"?"Gizlilik":locale==="de"?"Datenschutz":"Privacy"}</a></p>
-          <div className="text-center">
+          <fieldset className="dd-house-picker"><legend>{locale==="tr"?"Hogwarts evin hangisi?":locale==="de"?"Was ist dein Hogwarts-Haus?":"Which Hogwarts house are you?"} <small>({locale==="tr"?"isteğe bağlı":"optional"})</small></legend><div className="dd-house-options">{[{name:"Gryffindor",symbol:"🦁",color:"#e7a19a"},{name:"Slytherin",symbol:"🐍",color:"#91c9af"},{name:"Ravenclaw",symbol:"🦅",color:"#9ab8e7"},{name:"Hufflepuff",symbol:"🦡",color:"#e7ca83"}].map(h=><button key={h.name} type="button" aria-pressed={formData.house===h.name} className="dd-house-choice" style={{"--house-accent":h.color} as React.CSSProperties} onClick={()=>setFormData(v=>({...v,house:v.house===h.name?"":h.name}))}><span aria-hidden="true">{h.symbol}</span><span>{h.name}</span></button>)}</div></fieldset>
+          <p className="text-xs dd-letter-privacy">{locale==="tr"?"Bilgilerin yalnızca talebini yanıtlamak için işlenir.":locale==="de"?"Deine Angaben werden zur Bearbeitung deiner Anfrage verarbeitet.":"Your details are processed to respond to your request."} <a className="underline" href={(locale==="tr"?"":"/"+locale)+"/legal/privacy"}>{locale==="tr"?"Gizlilik":locale==="de"?"Datenschutz":"Privacy"}</a></p>
+          <div className="dd-letter-submit">
             <button
               type="submit"
               disabled={status==="sending"}

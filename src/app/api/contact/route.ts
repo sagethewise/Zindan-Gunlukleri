@@ -17,7 +17,8 @@ export async function POST(req:NextRequest){
  try{const reader=req.body?.getReader();if(!reader)return reply(400,"Invalid request");let size=0;const chunks:Uint8Array[]=[];for(;;){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>24000){await reader.cancel();return reply(413,"Too large")}chunks.push(value)}const parsed=JSON.parse(Buffer.concat(chunks).toString("utf8"));if(!parsed||typeof parsed!=="object"||Array.isArray(parsed))return reply(400,"Invalid request");data=parsed}catch{return reply(400,"Invalid request")}
  if(data._honey)return reply(400,"Invalid request");
  const read=(k:string)=>typeof data[k]==="string"?(data[k] as string).trim():"";
- const name=read("name"),email=read("email"),subject=read("subject"),message=read("message");
+ const name=read("name"),email=read("email"),subject=read("subject"),message=read("message"),house=read("house");
+ if(house&&!["Gryffindor","Slytherin","Ravenclaw","Hufflepuff"].includes(house))return reply(400,"Invalid house");
  if(name.length>120||email.length>254||!/^([^\s<>@,;]+)@([^\s<>@,;]+\.[^\s<>@,;]+)$/.test(email)||!subject||subject.length>150||!message||message.length>5000||/[\r\n\x00-\x1f\x7f]/.test(name+email+subject))return reply(400,"Invalid fields");
  const user=process.env.SMTP_USER,password=process.env.SMTP_PASSWORD;
  if(!user||!password||user!==CONTACT_EMAIL)return reply(503,"Service unavailable");
@@ -25,5 +26,5 @@ export async function POST(req:NextRequest){
  const ip=req.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim()||"unknown";
  const key=createHash("sha256").update(ip).digest("hex");const limit=windows.get(key)||{count:0,until:now+600000};if(limit.count>=3||(!windows.has(key)&&windows.size>=1000))return reply(429,"Try again later");limit.count++;windows.set(key,limit);
  const transport=nodemailer.createTransport({host:"smtpout.secureserver.net",port:465,secure:true,auth:{user,pass:password},connectionTimeout:8000,greetingTimeout:8000,socketTimeout:12000,tls:{rejectUnauthorized:true,minVersion:"TLSv1.2"},disableFileAccess:true,disableUrlAccess:true});
- try{const info=await transport.sendMail({from:{name:"Dungeon Diaries",address:user},to:CONTACT_EMAIL,replyTo:{name:name||"Visitor",address:email},subject:"[Dungeon Diaries] "+subject,text:"Name: "+(name||"—")+"\nEmail: "+email+"\nSubject: "+subject+"\n\n"+message});if(!info.accepted?.length)return reply(502,"Delivery not accepted");return reply(200,"Accepted")}catch{return reply(502,"Delivery could not be confirmed")}finally{transport.close()}
+ try{const info=await transport.sendMail({from:{name:"Dungeon Diaries",address:user},to:CONTACT_EMAIL,replyTo:{name:name||"Visitor",address:email},subject:"[Dungeon Diaries] "+subject,text:"Name: "+(name||"—")+"\nEmail: "+email+"\nSubject: "+subject+(house?"\nHogwarts house: "+house:"")+"\n\n"+message});if(!info.accepted?.length)return reply(502,"Delivery not accepted");return reply(200,"Accepted")}catch{return reply(502,"Delivery could not be confirmed")}finally{transport.close()}
 }
