@@ -42,10 +42,10 @@ Start with our [Lightning Storm Claw leveling guide](/en/games/druid-lightning-s
 | **Helm** | Aspect of Debilitating Toxins | Defense against poisoned enemies. |
 | **Chest** | Insatiable Fury | Required; Trample loop. |
 | **Gloves** | Aspect of the Changeling's Debt | Poison damage synergy. |
-| **Pants** | Snowveiled Aspect / Temerity | Unstoppable or barrier support. |
+| **Pants** | Snowveiled Aspect / Temerity | Unstoppable or barrier support (Temerity: 4 seconds). |
 | **Boots** | Aspect of Anger Management | Berserking at high resources. |
 | **Amulet** | Crushing Aspect | Damage multiplier. |
-| **Ring 1** | Envenomed Aspect | Poison, critical and Vulnerable synergy. |
+| **Ring 1** | Envenomed Aspect | 45–60% bonus damage against poisoned targets; poisoning applies Vulnerable. |
 | **Ring 2** | Conceited Aspect / Malefic Crescent | Barrier damage or alternative Unique. |
 | **1H axe** | Archdruid's Aspect | Nature and shapeshifting support. |
 | **Offhand** | Ifeh's Dire Totem | Key damage item. |
