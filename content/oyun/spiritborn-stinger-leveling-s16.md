@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Stingerborn Spiritborn Leveling"
 date: "2026-12-02"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"nerf","summary":{"tr":"Stinger temel hasarı %140 → %125; iki hasar geliştirmesi de zayıflatıldı. Mevcut leveling rotasyonu korunuyor, S-tier performansı yeniden test edilmeli.","en":"Stinger base damage: 140% → 125%; both damage upgrades were reduced. The leveling rotation remains, but S-tier performance needs retesting.","de":"Stinger-Grundschaden: 140 % → 125 %; beide Schadens-Upgrades wurden abgeschwächt. Die Leveling-Rotation bleibt, die S-Tier-Leistung muss erneut geprüft werden."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "1–70 leveling: Stinger, Spirit Hall, ekipman, Unique hedefleri, Rune ve Mercenary karşılaştırmaları."
 tags: ["Diablo IV", "Season 16", "Spiritborn", "Leveling", "Stinger"]
