@@ -1,7 +1,7 @@
 import Image from "next/image";
 import {type CSSProperties} from "react";
 import Link from "next/link";
-import {ArrowRight,ArrowUpRight,BarChart3} from "lucide-react";
+import {ArrowRight,ArrowUpRight,BarChart3,Compass,Map,Route,Pickaxe} from "lucide-react";
 import {hubs,designText,wowEditions,wowEditionForHub,type Hub} from "@/lib/game-hubs";
 import {localizedPath,messages,type Locale} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
@@ -57,16 +57,18 @@ function homeNews(posts:ReturnType<typeof getAllPostsByType>){
  const sorted=posts.filter(isNews).sort((a,b)=>day(b).localeCompare(day(a))||priority(a)-priority(b)||(Date.parse(b.metadata.date)||0)-(Date.parse(a.metadata.date)||0)||a.slug.localeCompare(b.slug));
  return sorted.slice(0,8);
 }
+function EverpathFeature({locale}:{locale:Locale}){const t={tr:{label:"03 / KEŞİF",title:"Everpath yolculuğunu başlat",body:"Azeroth’u kendi hızında keşfet. Etkileşimli atlas, meslekler, görevler ve seyahat bilgileriyle World of Warcraft Forever maceranı planla.",atlas:"Living Atlas",prof:"Meslekler",travel:"Seyahat",cta:"Everpath’i keşfet"},en:{label:"03 / EXPLORE",title:"Start your Everpath journey",body:"Explore Azeroth at your own pace. Plan your World of Warcraft Forever adventure with an interactive atlas, professions, quests and travel information.",atlas:"Living Atlas",prof:"Professions",travel:"Travel",cta:"Explore Everpath"},de:{label:"03 / ENTDECKEN",title:"Beginne deine Everpath-Reise",body:"Entdecke Azeroth in deinem eigenen Tempo. Plane dein World-of-Warcraft-Forever-Abenteuer mit interaktivem Atlas, Berufen, Quests und Reiseinformationen.",atlas:"Living Atlas",prof:"Berufe",travel:"Reisen",cta:"Everpath entdecken"}}[locale];return <section id="everpath" className="dd-section dd-everpath-feature" aria-labelledby="everpath-feature-title"><div className="dd-everpath-art"><Image src="/images/wow-world-map.webp" alt="" fill sizes="(max-width:767px) 100vw, 40vw" className="object-cover"/><Compass size={70} strokeWidth={1.25} aria-hidden="true"/></div><div className="dd-everpath-copy"><p className="dd-kicker">{t.label} · EVERPATH</p><h2 id="everpath-feature-title">{t.title}</h2><p>{t.body}</p><div className="dd-everpath-tools"><span><Map size={16}/>{t.atlas}</span><span><Pickaxe size={16}/>{t.prof}</span><span><Route size={16}/>{t.travel}</span></div><a className="dd-button primary" href="https://everpath.zindangunlukleri.com/">{t.cta}<ArrowUpRight size={17}/></a></div></section>}
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
  const posts=getAllPostsByType("oyun"),news=homeNews(posts),guides=posts.filter(isGuide).slice(0,4);
  return <div className="dd-shell dd-home"><HomeMotion/>
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption" lang="en">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
-  <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a></nav>
+  <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#everpath"><span>03</span>{{tr:"Everpath’i keşfet",en:"Explore Everpath",de:"Everpath entdecken"}[locale]}<ArrowRight size={15}/></a></nav>
   <DungeonTimer locale={locale} initialNow={Date.now()}/>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=news#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <ForeverAnalyticsFeature locale={locale}/>
   <section id="player-guides" className="dd-section dd-home-guides"><div className="dd-section-head"><div><p className="dd-kicker">02 / {copy.guideLabel}</p><h2>{copy.guides}</h2><p>{copy.guideIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=guides#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={guides} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
+  <EverpathFeature locale={locale}/>
  </div>
 }
 export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){const d=designText[locale];return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><section className="dd-page-head"><p className="dd-kicker">{d.gameLabel} / {hubs.length}</p><h1>{d.hubTitle}</h1><p>{d.hubIntro}</p></section><HubCards locale={locale}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
