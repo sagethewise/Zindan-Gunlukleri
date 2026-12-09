@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Leap (Trample) Druid Endgame"
 date: "2026-12-01"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"buff","summary":{"tr":"Trample temel hasarı %75 → %150. Insatiable Fury zincirleme kullanım sağlar; 5 saniyelik döngü zaten rehberde mevcut. Temerity bariyer süresi 8 → 4 saniye; Envenomed Aspect artık zehirli hedeflere %45–60 bonus hasar ve Vulnerable sağlar.","en":"Trample base damage: 75% → 150%. Insatiable Fury enables chained casts; the guide already includes the 5-second window. Temerity barrier duration: 8 → 4 seconds; Envenomed Aspect now gives 45–60% bonus damage against poisoned targets and applies Vulnerable.","de":"Trample-Grundschaden: 75 % → 150 %. Insatiable Fury ermöglicht Ketteneinsätze; das 5-Sekunden-Fenster steht bereits im Guide. Temerity-Barriere: 8 → 4 Sekunden; Envenomed Aspect gewährt nun 45–60 % Bonusschaden gegen vergiftete Ziele und macht sie verwundbar."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "S-tier Druid: Tower 150 hedefi, Trample döngüsü, ekipman, breakpoint ve yetenek dağılımı."
 tags: ["Diablo IV","Season 16","Druid","Endgame","S Tier","Trample"]
@@ -53,10 +56,10 @@ Başlangıç için [Lightning Storm Claw Leveling rehberini](/oyun/druid-lightni
 | **Kask** | Aspect of Debilitating Toxins | Zehirli düşmanlara karşı savunma. |
 | **Zırh** | Insatiable Fury | Zorunlu; Trample döngüsü. |
 | **Eldiven** | Aspect of the Changeling's Debt | Zehir hasarı sinerjisi. |
-| **Pantolon** | Snowveiled Aspect / Temerity | Unstoppable veya bariyer desteği. |
+| **Pantolon** | Snowveiled Aspect / Temerity | Unstoppable veya bariyer desteği (Temerity: 4 saniye). |
 | **Çizme** | Aspect of Anger Management | Kaynak yüksekken Berserking. |
 | **Kolye** | Crushing Aspect | Hasar çarpanı. |
-| **Yüzük 1** | Envenomed Aspect | Zehir, kritik ve Vulnerable sinerjisi. |
+| **Yüzük 1** | Envenomed Aspect | Zehirli hedeflere %45–60 bonus hasar; zehir uygulamak Vulnerable sağlar. |
 | **Yüzük 2** | Conceited Aspect / Malefic Crescent | Bariyerle hasar veya alternatif Unique. |
 | **Tek el balta** | Archdruid's Aspect | Doğa ve şekil değiştirme desteği. |
 | **Yan el** | Ifeh's Dire Totem | Kritik hasar parçası. |

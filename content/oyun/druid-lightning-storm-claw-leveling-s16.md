@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Lightning Storm Claw Druid Leveling"
 date: "2026-12-01"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"rebalanced","summary":{"tr":"Lightning Claw Dancing Bolts şansı %20 → %50 (Dash varyantı değil). Nature Magic/Shapeshifting etiketleri artık temel beceriye bağlı. Envenomed Aspect zehirli hedeflere %45–60 bonus hasar sağlar ve zehir uygulamak Vulnerable yapar; Followed Path temel form hasarı %45–55 → %65–75.","en":"Lightning Claw Dancing Bolts chance 20% → 50% (not the Dash variant). Nature Magic/Shapeshifting tags are tied to the base skill. Envenomed Aspect gives 45–60% bonus damage against poisoned targets and poisoning applies Vulnerable; Followed Path base-form damage 45–55% → 65–75%.","de":"Lightning Claw: Dancing Bolts 20 % → 50 % (nicht Dash). Nature Magic/Shapeshifting-Tags gehören zur Basisfertigkeit. Envenomed Aspect gewährt 45–60 % Bonusschaden gegen vergiftete Ziele und Vergiften macht verwundbar; Followed Path: Basisform-Schaden 45–55 % → 65–75 %."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "S-tier Druid: Lightning Storm Claw, 1–70 leveling, Spirit Boons ve Leap Druid geçişi."
 tags: ["Diablo IV","Season 16","Druid","Leveling","S Tier","Lightning Storm"]
@@ -98,11 +101,11 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 |---|---|---|
 | **Kask** | Aspect of Debilitating Toxins | Zehirlenen düşmanlardan gelen hasarı azaltmaya yardımcı olur. |
 | **Zırh** | Vigorous Aspect | Werewolf formunda dayanıklılık. |
-| **Eldiven** | Envenomed Aspect | Zehir ve kritik hasar sinerjisi. |
+| **Eldiven** | Envenomed Aspect | Zehirli hedeflere %45–60 bonus hasar; zehir uygulamak Vulnerable sağlar. |
 | **Pantolon** | Aspect of Might | Claw ile hasar azaltma. |
 | **Çizme** | Great Storm Aspect / Overcharged Aspect | Ferocity ve saldırı temposu; alternatif yıldırım desteği. |
 | **Kolye** | Conceited Aspect | Bariyer aktifken hasar. |
-| **Yüzük 1** | Aspect of the Followed Path | Hareket ve yıldırım sinerjisi. |
+| **Yüzük 1** | Aspect of the Followed Path | Temel shapeshift formunda %65–75 bonus hasar. |
 | **Yüzük 2** | Aspect of the Expectant | Temel saldırıyla ana yeteneği güçlendirir. |
 | **Silah** | Crushing Aspect | Genel hasar çarpanı. |
 

@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Minion Necromancer Leveling"
 date: "2026-12-02"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"rebalanced","summary":{"tr":"Blood Orb oyuncu iyileştirmesi %15 → %10, minion'ları da %10 iyileştirir. Skeleton Warriors Healing %2 → %1; Shadow Mage Upgrade 2 bariyeri %3 → %2. Death's Defense Maximum Life %20–30 → %30–50; Hardened Bones hasar azaltma %15–25 → %25–35. Cold Mage Vulnerable ve Singularity düzeltmeleri koşullu.","en":"Blood Orb player healing 15% → 10%, and minions heal for 10%. Skeleton Warriors Healing 2% → 1%; Shadow Mage Upgrade 2 barrier 3% → 2%. Death's Defense Maximum Life 20–30% → 30–50%; Hardened Bones damage reduction 15–25% → 25–35%. Cold Mage Vulnerable and Singularity fixes are conditional.","de":"Blood Orb heilt Spieler 15 % → 10 % und Diener um 10 %. Skeleton Warriors Healing 2 % → 1 %; Shadow Mage Upgrade 2 Barriere 3 % → 2 %. Death's Defense Maximum Life 20–30 % → 30–50 %; Hardened Bones Schadensreduktion 15–25 % → 25–35 %. Cold-Mage-Vulnerable- und Singularity-Fixes gelten bedingt."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
 tags: ["Diablo IV", "Season 16", "Necromancer", "Leveling", "Minion"]
@@ -64,7 +67,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 | Eşya yuvası | Aspect | Ne işe yarar? | Farm / Codex |
 |---|---|---|---|
 | **Kask** | Aspect of Heavenly Strength | Çift el silah ile savunma. | Legendary → Codex |
-| **Zırh** | Aspect of Death's Defense | Karakter ve minion dayanıklılığı. | Legendary → Codex |
+| **Zırh** | Aspect of Death's Defense | Maximum Life bonusu %30–50. | Legendary → Codex |
 | **Eldiven** | Aspect of Frenzied Onslaught | Summon saldırı hızını destekler. | Legendary → Codex |
 | **Pantolon** | Juggernaut's Aspect | Armor sağlar, Evade bekleme süresi uzar. | Legendary → Codex |
 | **Çizme** | Aspect of the Unholy Confederate | Minion'lar ile mobilite desteği. | Legendary → Codex |
@@ -78,9 +81,9 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 | Eşya yuvası | Aspect | Ne işe yarar? | Farm / Codex |
 |---|---|---|---|
 | **Kask** | Aspect of Heavenly Strength | Çift el silah ile savunma. | Legendary → Codex |
-| **Zırh** | Aspect of Hardened Bones | Savunma ve Corpse üretimi. | Legendary → Codex |
+| **Zırh** | Aspect of Hardened Bones | %25–35 hasar azaltma. | Legendary → Codex |
 | **Eldiven** | Aspect of Frenzied Onslaught | Summon saldırı hızını destekler. | Legendary → Codex |
-| **Pantolon** | Aspect of Death's Defense | Karakter ve minion dayanıklılığı. | Legendary → Codex |
+| **Pantolon** | Aspect of Death's Defense | Maximum Life bonusu %30–50. | Legendary → Codex |
 | **Çizme** | Aspect of Creeping Cadaver | Hareket sırasında Corpse skill sinerjisi. | Legendary → Codex |
 | **Kolye** | Aspect of Reanimation | Hayatta kalan minion'ların hasarını artırır. | Aldurwood · Scosglen |
 | **Yüzük 1** | Vehement Brawler's Aspect | Ultimate sonrasında hasar. | Legendary → Codex |

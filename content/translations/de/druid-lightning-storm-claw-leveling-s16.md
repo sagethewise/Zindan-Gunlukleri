@@ -87,11 +87,11 @@ Nach Schritt 28 Lightning Claw durch Dash ersetzen; nach Schritt 30 Omnibolt zur
 |---|---|---|
 | **Helm** | Aspect of Debilitating Toxins | Hilft, Schaden vergifteter Gegner zu reduzieren. |
 | **Brustschutz** | Vigorous Aspect | Widerstand in Werwolfform. |
-| **Handschuhe** | Envenomed Aspect | Gift- und Krit-Schadenssynergie. |
+| **Handschuhe** | Envenomed Aspect | 45–60 % Bonusschaden gegen vergiftete Ziele; Vergiften macht Ziele verwundbar. |
 | **Beinschutz** | Aspect of Might | Schadensreduktion durch Claw. |
 | **Stiefel** | Great Storm Aspect / Overcharged Aspect | Ferocity und Zaubertempo; alternative Blitzunterstützung. |
 | **Amulett** | Conceited Aspect | Schaden bei aktiver Barriere. |
-| **Ring 1** | Aspect of the Followed Path | Bewegungs- und Blitzsynergie. |
+| **Ring 1** | Aspect of the Followed Path | 65–75 % Bonusschaden in der Basis-Gestaltwandlungsform. |
 | **Ring 2** | Aspect of the Expectant | Basisangriffe stärken die Hauptfertigkeit. |
 | **Waffe** | Crushing Aspect | Allgemeiner Schadensmultiplikator. |
 

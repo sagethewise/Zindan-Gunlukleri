@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Dance of Knives Rogue Leveling"
 date: "2026-12-02"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"updatedBadge","summary":{"tr":"Shadow Imbuement yeniden uygulandığında süre yenilemek yerine hasar için birikir; bu değişiklik alternatif Shadow varyantını etkiler. Corruption bonusu Imitated Imbuement ile oluşturulan Shadow Clone ve Shade'lere de uygulanır. Grenadier düzeltmesi yalnızca Grenade etiketi varsa geçerlidir.","en":"Shadow Imbuement reapplications stack damage rather than refresh; this affects the alternate Shadow setup. Corruption potency also affects clones and shades created by Imitated Imbuement. The Grenadier fix applies only with the Grenade tag.","de":"Shadow Imbuement stapelt Schaden statt die Dauer zu erneuern; dies betrifft die alternative Shadow-Variante. Corruption wirkt auch auf Klone und Shades von Imitated Imbuement. Die Grenadier-Korrektur gilt nur mit Grenade-Tag."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
 tags: ["Diablo IV", "Season 16", "Rogue", "Leveling", "Dance of Knives"]

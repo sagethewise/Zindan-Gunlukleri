@@ -4,7 +4,10 @@
 
 // ===== Blog Tipleri =====
 
+export type BuildPatchEntry = {patch:string;date:string;kind:"buff"|"nerf"|"rebalanced"|"updatedBadge";summary:Record<"tr"|"en"|"de",string>;source:string};
+
 export interface PostMetadata {
+  patchHistory?: BuildPatchEntry[];
   title: string;
   date: string;
   publishedAt?: string;
@@ -21,6 +24,7 @@ export type Post = {
   slug: string;
   content: string;
   metadata: {
+    patchHistory?: BuildPatchEntry[];
     summary: string;
     title: string;
     date: string;

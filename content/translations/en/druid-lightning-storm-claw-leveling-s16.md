@@ -87,11 +87,11 @@ After step 28 switch Lightning Claw to Dash; after step 30 refund Omnibolt and a
 |---|---|---|
 | **Helm** | Aspect of Debilitating Toxins | Helps reduce damage from poisoned enemies. |
 | **Chest** | Vigorous Aspect | Durability in Werewolf form. |
-| **Gloves** | Envenomed Aspect | Poison and critical damage synergy. |
+| **Gloves** | Envenomed Aspect | 45–60% bonus damage against poisoned targets; poisoning applies Vulnerable. |
 | **Pants** | Aspect of Might | Damage reduction from Claw. |
 | **Boots** | Great Storm Aspect / Overcharged Aspect | Ferocity and casting tempo; alternative lightning support. |
 | **Amulet** | Conceited Aspect | Damage while a barrier is active. |
-| **Ring 1** | Aspect of the Followed Path | Movement and lightning synergy. |
+| **Ring 1** | Aspect of the Followed Path | 65–75% bonus damage from the base shapeshift form. |
 | **Ring 2** | Aspect of the Expectant | Basic attacks empower the main skill. |
 | **Weapon** | Crushing Aspect | General damage multiplier. |
 
