@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Whirlwind Barbarian Endgame"
 date: "2026-12-01"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"rebalanced","summary":{"tr":"War Cry rank artışları azalan getiriyle %15 üst sınıra sahip; Mighty Roar %10 → %20. Rotasyon korunabilir, ancak Shout hasar beklentisi yeniden hesaplanmalı.","en":"War Cry rank gains diminish up to 15%; Mighty Roar 10% → 20%. Keep the rotation provisionally; reassess shout damage expectations.","de":"War Cry hat abnehmende Rang-Erträge bis 15 %; Mighty Roar 10 % → 20 %. Rotation vorerst beibehalten, Schadensannahmen neu bewerten."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "S-tier Endgame: Selig eşikleri, 12 ekipman yuvası, rotasyon, Arsenal, Talisman ve Fury yönetimi."
 tags: ["Diablo IV", "Season 16", "Barbarian", "Endgame", "S Tier", "Whirlwind"]
