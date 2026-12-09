@@ -1,4 +1,5 @@
 import "./globals.css";
+import "../components/legal.css";
 import "./shared-design-system.css";
 import { ReactNode } from "react";
 import { cookies, headers } from "next/headers";

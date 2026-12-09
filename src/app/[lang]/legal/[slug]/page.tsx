@@ -1,0 +1,3 @@
+import {notFound} from 'next/navigation';import {LegalPage} from '@/components/LegalPage';import {isLegalSlug,legalDocuments} from '@/lib/legal-documents';
+export async function generateMetadata({params}:{params:Promise<{lang:string;slug:string}>}){const {lang,slug}=await params;if((lang!=='en'&&lang!=='de')||!isLegalSlug(slug))notFound();return {title:legalDocuments[lang][slug][0],robots:{index:false,follow:true}}}
+export default async function Page({params}:{params:Promise<{lang:string;slug:string}>}){const {lang,slug}=await params;if((lang!=='en'&&lang!=='de')||!isLegalSlug(slug))notFound();return <LegalPage locale={lang} slug={slug}/>}

@@ -1,4 +1,5 @@
 "use client";
+import {legalDocuments,legalSlugs} from "@/lib/legal-documents";
 import { CONTACT_EMAIL } from "@/lib/contact";
 import BrandMark from "./BrandMark";
 import Link from "next/link";
@@ -56,6 +57,7 @@ export default function Footer(){
         </div>
       </div>
     </div>
+    <nav className="legal-footer-links" aria-label="Legal">{legalSlugs.map(s=><Link key={s} href={(locale==="tr"?"":"/"+locale)+"/legal/"+s}>{legalDocuments[locale][s][0]}</Link>)}</nav>
     <div className="max-w-6xl mx-auto dd-footer-legal">
       <p>© {new Date().getFullYear()} Dungeon Diaries. {m.rights}</p>
       <p>{trademark}</p>
