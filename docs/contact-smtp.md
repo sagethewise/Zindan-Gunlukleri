@@ -1,0 +1,2 @@
+# Contact SMTP preview
+Set SMTP_USER and SMTP_PASSWORD in Vercel Preview environment only. Use the rotated mailbox password. Host/port/TLS are pinned in server code. Redeploy; test a synthetic message and reply-to. Never log credentials or message bodies. Rate limiting is best effort per warm instance, not distributed. No SMTP fallback to FormSubmit. Before production verify delivery, provider terms and durable abuse controls.

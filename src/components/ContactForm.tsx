@@ -5,9 +5,9 @@ import { useRef, useState, type FormEvent } from "react";
 import { messages, type Locale } from "@/lib/i18n";
 
 const contactStatus={
-  tr:{sending:"Gönderiliyor…",success:"Mesajın gönderim için kabul edildi. Teşekkür ederiz!",error:"Mesajın gönderildiğini doğrulayamadık. Bilgilerin korunuyor; tekrar deneyebilir veya e-posta gönderebilirsin.",activation:"Mesaj servisi henüz etkin değil. Lütfen doğrudan e-posta ile ulaş.",invalid:"Lütfen isim ve mesaj alanlarını doldur.",email:"Doğrudan e-posta gönder"},
-  en:{sending:"Sending…",success:"Your message has been accepted for delivery. Thank you!",error:"We could not confirm delivery. Your details are preserved; try again or send us an email.",activation:"The message service is not yet active. Please contact us directly by email.",invalid:"Please enter your name and message.",email:"Send an email directly"},
-  de:{sending:"Wird gesendet…",success:"Deine Nachricht wurde zur Zustellung angenommen. Vielen Dank!",error:"Die Zustellung konnte nicht bestätigt werden. Deine Angaben bleiben erhalten; versuche es erneut oder sende uns eine E-Mail.",activation:"Der Nachrichtendienst ist noch nicht aktiviert. Bitte kontaktiere uns direkt per E-Mail.",invalid:"Bitte gib deinen Namen und deine Nachricht ein.",email:"Direkt eine E-Mail senden"}
+  tr:{sending:"Gönderiliyor…",success:"Mesajın gönderim için kabul edildi. Teşekkür ederiz!",error:"Mesajın gönderildiğini doğrulayamadık. Bilgilerin korunuyor; tekrar deneyebilir veya e-posta gönderebilirsin.",activation:"Mesaj servisi henüz etkin değil. Lütfen doğrudan e-posta ile ulaş.",invalid:"Lütfen e-posta, konu ve mesaj alanlarını doldur.",email:"Doğrudan e-posta gönder"},
+  en:{sending:"Sending…",success:"Your message has been accepted for delivery. Thank you!",error:"We could not confirm delivery. Your details are preserved; try again or send us an email.",activation:"The message service is not yet active. Please contact us directly by email.",invalid:"Please enter your email, subject and message.",email:"Send an email directly"},
+  de:{sending:"Wird gesendet…",success:"Deine Nachricht wurde zur Zustellung angenommen. Vielen Dank!",error:"Die Zustellung konnte nicht bestätigt werden. Deine Angaben bleiben erhalten; versuche es erneut oder sende uns eine E-Mail.",activation:"Der Nachrichtendienst ist noch nicht aktiviert. Bitte kontaktiere uns direkt per E-Mail.",invalid:"Bitte gib deine E-Mail-Adresse, den Betreff und die Nachricht ein.",email:"Direkt eine E-Mail senden"}
 } as const;
 const recipient=CONTACT_EMAIL;
 
@@ -18,7 +18,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    house: "",
+    subject: "",
     message: "",
   });
 
@@ -28,30 +28,27 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleRadioChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setFormData({ ...formData, house: e.target.value });
-  };
 
   async function handleSubmit(e:FormEvent<HTMLFormElement>){
     e.preventDefault();
     if(submitting.current)return;
-    const name=formData.name.trim(),email=formData.email.trim(),message=formData.message.trim();
-    if(!name||!message){setStatus("invalid");return;}
+    const {name,email,subject,message}=Object.fromEntries(Object.entries(formData).map(([k,v])=>[k,v.trim()]));
+    if(!email||!subject||!message){setStatus("invalid");return;}
     const honey=String(new FormData(e.currentTarget).get("_honey")??"");
     if(honey)return;
     submitting.current=true;
     setStatus("sending");
     try{
-      const response=await fetch("https://formsubmit.co/ajax/"+recipient,{
+      const response=await fetch("/api/contact",{
         method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
-        body:JSON.stringify({name,email,house:formData.house,message,_subject:"Dungeon Diaries — Contact",_honey:honey}),
-        signal:AbortSignal.timeout(20000)
+        body:JSON.stringify({name,email,subject,message,_honey:honey}),
+        signal:AbortSignal.timeout(30000)
       });
       const result=await response.json() as {success?:boolean|string;message?:string};
       if(response.ok&&(result.success===true||result.success==="true")){
-        setFormData({name:"",email:"",house:"",message:""});
+        setFormData({name:"",email:"",subject:"",message:""});
         setStatus("success");
-      }else if(typeof result.message==="string"&&/activat|confirm/i.test(result.message)){
+      }else if(response.status===503){
         setStatus("activation");
       }else setStatus("error");
     }catch{setStatus("error")}
@@ -63,20 +60,18 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
     <section>
       <div className="flex justify-center">
         <form
-          action={"https://formsubmit.co/"+recipient}
+          action="/api/contact"
           onSubmit={handleSubmit}
           aria-busy={status==="sending"}
           method="POST"
           className="w-full max-w-md dd-theme-surface rounded-lg p-6 space-y-5"
         >
-          <input type="hidden" name="_subject" value="Dungeon Diaries — Contact"/>
           <div aria-hidden="true" className="hidden"><input type="text" name="_honey" tabIndex={-1} autoComplete="off"/></div>
           <div>
             <label htmlFor="name" className="block text-sm font-medium mb-1">
-              {m.name} <span className="text-red-400">*</span>
+              {m.name} ({locale==="tr"?"isteğe bağlı":locale==="de"?"optional":"optional"})
             </label>
             <input
-              required
               type="text"
               name="name"
               maxLength={120}
@@ -105,26 +100,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
             />
           </div>
 
-          <div>
-            <label className="block text-sm font-medium mb-2">{m.house}</label>
-            <div className="grid grid-cols-2 gap-2 text-sm">
-              {["Gryffindor", "Slytherin", "Ravenclaw", "Hufflepuff"].map(
-                (house) => (
-                  <label key={house} className="flex items-center space-x-2">
-                    <input
-                      type="radio"
-                      name="house"
-                      value={house}
-                      checked={formData.house === house}
-                      onChange={handleRadioChange}
-                      className="accent-amber-400"
-                    />
-                    <span>{house}</span>
-                  </label>
-                )
-              )}
-            </div>
-          </div>
+          <div><label htmlFor="subject" className="block text-sm font-medium mb-1">{locale==="tr"?"Konu":locale==="de"?"Betreff":"Subject"} <span className="text-red-400">*</span></label><input required id="subject" name="subject" type="text" maxLength={150} value={formData.subject} onChange={handleChange} className="w-full px-3 py-1.5 text-sm border rounded-md dd-theme-field"/></div>
 
           <div>
             <label
@@ -145,6 +121,7 @@ export default function ContactForm({locale="tr"}:{locale?:Locale}) {
             ></textarea>
           </div>
 
+          <p className="text-xs">{locale==="tr"?"Bilgilerin yalnızca talebini yanıtlamak için işlenir.":locale==="de"?"Deine Angaben werden zur Bearbeitung deiner Anfrage verarbeitet.":"Your details are processed to respond to your request."} <a className="underline" href={(locale==="tr"?"":"/"+locale)+"/legal/privacy"}>{locale==="tr"?"Gizlilik":locale==="de"?"Datenschutz":"Privacy"}</a></p>
           <div className="text-center">
             <button
               type="submit"
