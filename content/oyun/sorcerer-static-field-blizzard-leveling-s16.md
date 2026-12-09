@@ -1,6 +1,9 @@
 ---
 title: "Diablo IV Sezon 16: Static Field Blizzard Sorcerer Leveling"
 date: "2026-12-02"
+updatedAt: "2026-12-09"
+patchHistory:
+  - {"patch":"3.3.0","date":"2026-12-01","kind":"rebalanced","summary":{"tr":"Erken Incinerate artık maksimum Intensity bonusunu kanal sonrasında 4 saniye korur; iyileştirme yalnızca Injured iken, kanal sırasında %15 hasar azaltma vardır. Teleport Movement Speed geliştirmesi Unstoppable verir. Inferno Pull temel beceriye taşındı; eski upgrade %20 hasar verir. Static Field için doğrudan hasar değişimi belirtilmedi.","en":"Early Incinerate retains maximum Intensity for 4 seconds after channeling; healing is restricted to Injured and channeling grants 15% damage reduction. Teleport Movement Speed upgrade grants Unstoppable. Inferno Pull is baseline; the former upgrade grants 20% damage. No direct Static Field damage change is listed.","de":"Incinerate behält maximale Intensity nach dem Kanalisieren 4 Sekunden; Heilung nur bei Injured, beim Kanalisieren 15 % Schadensreduktion. Teleport Movement Speed gewährt Unstoppable. Inferno Pull ist Basiseffekt; das alte Upgrade gibt 20 % Schaden. Keine direkte Static-Field-Schadensänderung angegeben."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
 summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
 tags: ["Diablo IV", "Season 16", "Sorcerer", "Leveling", "Static Field Blizzard"]
