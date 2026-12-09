@@ -7,7 +7,7 @@ import { Menu, X } from "lucide-react";
 import { localeFromPath, localizedPath, switchLocale, switchLocaleLocation, messages, locales, type Section } from "@/lib/i18n";
 import LanguageSuggestion from "./LanguageSuggestion";
 import { dismissLanguageSuggestion, rememberLanguageChoice } from "@/lib/language-preference";
-const sections: Section[] = ["home","games","videos","about","contact"];
+const sections: Section[] = ["home","games","about","contact"];
 export default function Header({ suggestedLocale = null }: { suggestedLocale?: "en" | "de" | null }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [suggestionDismissed, setSuggestionDismissed] = useState(false);

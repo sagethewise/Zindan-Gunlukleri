@@ -1,23 +1,20 @@
 import Image from "next/image";
-import {Suspense,type CSSProperties} from "react";
+import {type CSSProperties} from "react";
 import Link from "next/link";
-import {ArrowRight,ArrowUpRight,Play,BarChart3} from "lucide-react";
+import {ArrowRight,ArrowUpRight,BarChart3} from "lucide-react";
 import {hubs,designText,wowEditions,wowEditionForHub,type Hub} from "@/lib/game-hubs";
 import {localizedPath,messages,type Locale} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
-import {fetchYouTubeVideos,fetchLatestChannelVideos,fetchPublicChannelVideos,type VideoItem,type ChannelVideo} from "@/lib/youtube";
 import GuideCatalog from "./GuideCatalog";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
-import {GUIDE_CARD_SIZES,HOME_CARD_SIZES,HOME_VIDEO_SIZES,CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
+import {GUIDE_CARD_SIZES,HOME_CARD_SIZES,CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
 import BrandMark from "./BrandMark";
 import {isGuide,isNews,type CatalogQuery} from "@/lib/content-kind";
 import {dungeons} from "@/lib/forever-dungeons";
 import HomeMotion from "./HomeMotion";
 import DungeonTimer from "./DungeonTimer";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
-const youtube="https://www.youtube.com/@gg_asli";
-async function getVideos(){const apiVideos=await fetchLatestChannelVideos();const latest=apiVideos.length>=4?apiVideos:await fetchPublicChannelVideos();if(latest.length>=4)return Array.from(new Map(latest.map(v=>[v.id,v])).values()).slice(0,4);const fallback=(await Promise.all([fetchYouTubeVideos("DnD"),fetchYouTubeVideos("BG3"),fetchYouTubeVideos("Diablo")])).flat();return Array.from(new Map([...apiVideos,...latest,...fallback].map(v=>[v.id,v])).values()).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).slice(0,4);}
 /** Keep original cover artwork for articles; expose just the crest on edition cards. */
 function EditionLogo({edition,scope}:{edition:"retail"|"forever"|"classic";scope:string}){
  const id="dd-logo-"+scope+"-"+edition;
@@ -31,18 +28,6 @@ function WowCollage(){
 }
 function HubCards({locale}:{locale:Locale}){
  return <div className="dd-hub-grid">{hubs.map(h=><Link key={h.id} href={localizedPath(locale,"games","hub/"+h.id)} style={{"--hub-accent":h.accent} as CSSProperties} className={"dd-hub-card group"+(h.id==="world-of-warcraft"?" dd-wow-hub":"")}>{h.id==="world-of-warcraft"?<WowCollage/>:<Image src={h.image} alt={h.name} fill sizes="(max-width:767px) 50vw, (max-width:1840px) 33vw, 590px" className="object-cover group-hover:scale-105 transition-transform duration-500"/>}<div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:h.accent}}>{h.slugs.length?String(h.slugs.length).padStart(2,"0")+" / "+({tr:"İÇERİK",en:"ARTICLES",de:"BEITRÄGE"}[locale]):designText[locale].gameLabel}</span><h3>{h.name}</h3><p>{h.text[locale]}</p><ArrowUpRight size={18}/></div></Link>)}</div>
-}
-function VideoCards({videos,locale,imageSizes=GUIDE_CARD_SIZES}:{videos:(VideoItem|ChannelVideo)[];locale:Locale;imageSizes?:string}){
- const d=designText[locale],m=messages[locale];
- if(!videos.length)return <div className="dd-empty">{m.empty} <a className="dd-text-link" href={youtube} target="_blank" rel="noreferrer">{m.watch} <ArrowUpRight size={15}/></a></div>;
- return <div className="dd-video-grid">{videos.map(v=><a key={v.id} href={"https://www.youtube.com/watch?v="+v.id} target="_blank" rel="noreferrer" className="dd-guide-card group"><div className="dd-guide-image"><Image fill sizes={imageSizes} alt={v.title} src={"https://img.youtube.com/vi/"+v.id+"/hqdefault.jpg"} className="object-cover"/><span className="dd-video-play"><Play size={20} fill="currentColor"/></span></div><div className="dd-guide-info"><span className="dd-kicker">{d.videoLabel}{v.category!=="YouTube"?" · "+v.category:""}{v.date&&" · "+new Date(v.date).toLocaleDateString(locale,{month:"short",day:"numeric",year:"numeric"})}</span><h3>{v.title}</h3></div></a>)}</div>
-}
-function HomeVideoFallback({locale}:{locale:Locale}){
- const loading={tr:"Videolar yükleniyor…",en:"Loading videos…",de:"Videos werden geladen…"}[locale];
- return <div role="status" aria-busy="true"><span className="sr-only">{loading}</span><div className="dd-video-grid" aria-hidden="true">{Array.from({length:4},(_,i)=><div key={i} className="dd-guide-card"><div className="dd-guide-image" style={{background:"var(--dd-raised)"}}/><div className="dd-guide-info" style={{minHeight:104}}><span className="block h-3 w-1/2 rounded dd-theme-skeleton"/><span className="block h-4 w-5/6 rounded dd-theme-skeleton"/></div></div>)}</div></div>;
-}
-async function HomeLatestVideos({locale}:{locale:Locale}){
- return <VideoCards videos={await getVideos()} locale={locale} imageSizes={HOME_VIDEO_SIZES}/>;
 }
 const homeCopy={
  tr:{news:"Diyarlardan Haberler",newsIntro:"Oyun dünyalarından en yeni gelişmeler, duyurular ve sezon haberleri.",guides:"Oyuncu Rehberleri",guideIntro:"Build’ler, başlangıç rehberleri ve maceralarını kolaylaştıracak ipuçları.",videos:"YouTube'da İzle",videoIntro:"Kanalımıza yüklenen son videolar. Birlikte keşfetmeye devam ediyoruz.",newsLabel:"HABERLER",guideLabel:"REHBERLER",videoLabel:"VİDEOLAR"},
@@ -76,13 +61,12 @@ export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
  const posts=getAllPostsByType("oyun"),news=homeNews(posts),guides=posts.filter(isGuide).slice(0,4);
  return <div className="dd-shell dd-home"><HomeMotion/>
-  <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link><a className="dd-button secondary" href={youtube} target="_blank" rel="noreferrer"><Play size={16}/>{m.watch}</a></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption" lang="en">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
-  <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#latest-videos"><span>03</span>{copy.videos}<ArrowRight size={15}/></a></nav>
+  <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption" lang="en">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
+  <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a></nav>
   <DungeonTimer locale={locale} initialNow={Date.now()}/>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=news#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <ForeverAnalyticsFeature locale={locale}/>
   <section id="player-guides" className="dd-section dd-home-guides"><div className="dd-section-head"><div><p className="dd-kicker">02 / {copy.guideLabel}</p><h2>{copy.guides}</h2><p>{copy.guideIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=guides#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={guides} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
-  <section id="latest-videos" className="dd-section dd-home-videos"><div className="dd-section-head"><div><p className="dd-kicker">03 / {copy.videoLabel}</p><h2>{copy.videos}</h2><p>{copy.videoIntro}</p></div><a className="dd-text-link" href={youtube} target="_blank" rel="noreferrer">{m.watch}<ArrowUpRight size={16}/></a></div><Suspense fallback={<HomeVideoFallback locale={locale}/>}><HomeLatestVideos locale={locale}/></Suspense></section>
  </div>
 }
 export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){const d=designText[locale];return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><section className="dd-page-head"><p className="dd-kicker">{d.gameLabel} / {hubs.length}</p><h1>{d.hubTitle}</h1><p>{d.hubIntro}</p></section><HubCards locale={locale}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
@@ -107,7 +91,6 @@ function ClassicReferences({locale}:{locale:Locale}){
 
 export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query?:CatalogQuery}){
  const d=designText[locale],posts=getAllPostsByType("oyun").filter(p=>(hub.slugs as readonly string[]).includes(p.slug));
- const videos=hub.category?await fetchYouTubeVideos(hub.category):[];
  const warcraft=hub.id==="world-of-warcraft",edition=wowEditionForHub(hub.id),t=editionCopy[locale];
  const legacyView=typeof query.view==="string"&&["guides","news","lore","class-insights","class-analytics","raid-guides","dungeon-guides"].includes(query.view);
  if(warcraft&&!legacyView)return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-wow-picker" style={{"--hub-accent":hub.accent} as CSSProperties}><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/><header className="dd-page-head dd-wow-picker-head"><h1>{hub.name}</h1><p>{hub.text[locale]}</p></header><WowEditionCards locale={locale}/><EditionSharedLinks locale={locale}/></div>;
@@ -126,6 +109,5 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
   {edition?.edition==="retail"&&<p className="dd-edition-note">{t.retailNote}</p>}
   {edition?.edition==="classic"&&!posts.length?<ClassicReferences locale={locale}/>:<GuideCatalog posts={posts.map(({slug,metadata})=>({slug,metadata}))} locale={locale} hubId={hub.id} query={query}/>}
   {edition&&<EditionSharedLinks locale={locale}/>}
-  {hub.category&&<section className="dd-section dd-portal-videos"><div className="dd-section-head"><div><h2>{d.videos}</h2><p>{d.videoNote}</p></div></div><VideoCards videos={videos} locale={locale}/></section>}
  </div>
 }

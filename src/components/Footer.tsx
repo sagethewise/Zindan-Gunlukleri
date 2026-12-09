@@ -7,7 +7,7 @@ import {usePathname} from "next/navigation";
 import {FaInstagram,FaYoutube} from "react-icons/fa";
 import {BriefcaseBusiness,Code2,MoonStar} from "lucide-react";
 import {localeFromPath,localizedPath,messages,type Section} from "@/lib/i18n";
-const sections:Section[]=["about","games","videos","contact"];
+const sections:Section[]=["about","games","contact"];
 const creatorCopy={
  tr:{roles:["Gündüz Project Manager.","Aralarda Webmistress.","Gece WoW Forever Feral Druid."],description:"Çalışan bir kadın oyuncunun toplantılar ve dungeon koşuları arasında geliştirdiği bağımsız fan projesi."},
  en:{roles:["Project Manager by day.","Webmistress in between.","WoW Forever Feral Druid by night."],description:"An independent fan project built by a working woman between meetings, commits and dungeon runs."},
