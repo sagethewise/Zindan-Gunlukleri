@@ -8,7 +8,7 @@ import {getAllPostsByType} from "@/lib/posts";
 import GuideCatalog from "./GuideCatalog";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
-import {GUIDE_CARD_SIZES,HOME_CARD_SIZES,CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
+import {HOME_CARD_SIZES,CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
 import BrandMark from "./BrandMark";
 import {isGuide,isNews,type CatalogQuery} from "@/lib/content-kind";
 import {dungeons} from "@/lib/forever-dungeons";
@@ -90,7 +90,7 @@ function ClassicReferences({locale}:{locale:Locale}){
 }
 
 export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query?:CatalogQuery}){
- const d=designText[locale],posts=getAllPostsByType("oyun").filter(p=>(hub.slugs as readonly string[]).includes(p.slug));
+ const posts=getAllPostsByType("oyun").filter(p=>(hub.slugs as readonly string[]).includes(p.slug));
  const warcraft=hub.id==="world-of-warcraft",edition=wowEditionForHub(hub.id),t=editionCopy[locale];
  const legacyView=typeof query.view==="string"&&["guides","news","lore","class-insights","class-analytics","raid-guides","dungeon-guides"].includes(query.view);
  if(warcraft&&!legacyView)return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-wow-picker" style={{"--hub-accent":hub.accent} as CSSProperties}><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/><header className="dd-page-head dd-wow-picker-head"><h1>{hub.name}</h1><p>{hub.text[locale]}</p></header><WowEditionCards locale={locale}/><EditionSharedLinks locale={locale}/></div>;
