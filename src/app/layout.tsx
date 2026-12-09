@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./shared-design-system.css";
 import { ReactNode } from "react";
 import { cookies, headers } from "next/headers";
 import { isLocale, messages,localizedPath,locales,type Section } from "@/lib/i18n";
