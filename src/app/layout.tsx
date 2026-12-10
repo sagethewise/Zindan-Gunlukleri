@@ -6,6 +6,7 @@ import { cookies, headers } from "next/headers";
 import { isLocale, messages,localizedPath,locales,type Section } from "@/lib/i18n";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import CommunityContribution from "@/components/CommunityContribution";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { pageMetadata, serializeJsonLd, siteSchema, SITE_NAME, HOME_TITLE, BRAND_ICON } from "@/lib/seo";
@@ -34,6 +35,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         {process.env.VERCEL_ENV === "production" && <SpeedInsights />}
         <main>{children}</main>
         <Footer />
+        <CommunityContribution locale={isLocale(value) ? value : "tr"} />
       </body>
     </html>
   );
