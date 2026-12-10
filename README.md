@@ -34,3 +34,12 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## License and data governance
+
+Dungeon Diaries is an independent fan project (https://zindangunlukleri.com). Original software that we have authority to license is MIT-licensed; see [LICENSE](LICENSE). Third-party content, game assets and data are not covered by this blanket software grant. Explicitly licensed original datasets use CC BY 4.0; eligible Warcraft Wiki adaptations use CC BY-SA 4.0. Existing provider rights and notices remain in force.
+
+- [License scope and notices](NOTICE.md)
+- [Contribution policy](CONTRIBUTING.md)
+- [Data sources](docs/DATA_SOURCES.md)
+- [Data governance](docs/DATA_GOVERNANCE.md)
