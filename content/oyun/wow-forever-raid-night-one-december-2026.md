@@ -6,7 +6,7 @@ featured: true
 summary: "İlk raid gecesinde oyuncular neden ikiye bölündü? Boss hasarı, loot miktarı ve wipe maliyetini inceliyoruz."
 tags: ["World of Warcraft","News","Forever"]
 slug: "wow-forever-raid-night-one-december-2026"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/wow-forever-raid-night-one.webp"
 category: "World of Warcraft"
 ---
 
