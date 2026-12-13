@@ -6,7 +6,7 @@ featured: false
 summary: "Yeni turnuva serisi dijital Arena ile masaüstü Premier Play arasındaki bağı güçlendiriyor."
 tags: ["Magic","News"]
 slug: "mtg-arena-premier-play-2027"
-coverImage: "/images/mtg-logo.webp"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/mtg-arena-premier-play-2027.webp"
 category: "Magic"
 ---
 
