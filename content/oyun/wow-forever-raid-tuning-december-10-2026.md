@@ -6,7 +6,7 @@ featured: false
 summary: "10 Aralık ayarlamasıyla yakın dövüş hasarı %25 azaltıldı."
 tags: ["WoW Forever","News"]
 slug: "wow-forever-raid-tuning-december-10-2026"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/wow-forever-raid-tuning-december-10-2026.webp"
 category: "WoW"
 ---
 
