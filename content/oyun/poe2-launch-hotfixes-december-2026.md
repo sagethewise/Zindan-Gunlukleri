@@ -6,7 +6,7 @@ featured: false
 summary: "GGG, 11 Aralık çıkışından sonra kararlılık ve oyun hatalarına odaklandı."
 tags: ["Path of Exile","News"]
 slug: "poe2-launch-hotfixes-december-2026"
-coverImage: "/images/pathofexile.jpg"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/poe2-launch-hotfixes-december-2026.webp"
 category: "Path of Exile"
 ---
 
