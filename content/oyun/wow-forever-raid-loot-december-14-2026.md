@@ -6,7 +6,7 @@ featured: false
 summary: "Barrow Deeps ve Hyjal Summit ödüllerinin kullanışlılığı artırılacak; geç boss'larda item level artışları planlanıyor."
 tags: ["WoW Forever","News"]
 slug: "wow-forever-raid-loot-december-14-2026"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/wow-forever-raid-loot-december-14-2026.webp"
 category: "WoW"
 ---
 
