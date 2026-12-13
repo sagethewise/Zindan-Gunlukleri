@@ -6,7 +6,7 @@ featured: false
 summary: "7 Aralık duyurusuyla etkinlik ve sezon ödülü takvimi güncellendi."
 tags: ["Magic","News"]
 slug: "mtg-arena-december-events-2026"
-coverImage: "/images/mtg-logo.webp"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/mtg-arena-december-events-2026.webp"
 category: "Magic"
 ---
 
