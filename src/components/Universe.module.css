@@ -27,3 +27,6 @@
 .panel{position:static;transform:none;width:100%;grid-template-columns:1fr;box-shadow:none;padding:6px}
 .panel .desert{min-height:100px}
 }
+@media(min-width:1024px) and (max-width:1279px){
+.header.header :global(.dd-liquid-menu){display:grid}
+}
