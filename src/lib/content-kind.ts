@@ -17,6 +17,12 @@ export function contentKind(post: PostSummary): ContentView {
 }
 
 export const isNews = (post: PostSummary) => contentKind(post) === "news";
+/** Editorial priority shared by homepage and news catalog. Slugs also cover older tag variants. */
+export const foreverNewsPriority = (post: PostSummary) => isNews(post) && (
+  post.slug.toLowerCase().startsWith("wow-forever-") ||
+  (post.metadata.tags ?? []).some(tag => ["forever", "wow forever", "world of warcraft forever"].includes(tag.trim().toLowerCase()))
+) ? 0 : 1;
+
 export const isLore = (post: PostSummary) => contentKind(post) === "lore";
 export const isGuide = (post: PostSummary) => contentKind(post) === "guides";
 
