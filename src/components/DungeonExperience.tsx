@@ -10,7 +10,7 @@ import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
 import {HOME_CARD_SIZES,CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
 import BrandMark from "./BrandMark";
-import {isGuide,isNews,type CatalogQuery} from "@/lib/content-kind";
+import {isGuide,isNews,foreverNewsPriority,type CatalogQuery} from "@/lib/content-kind";
 import {dungeons} from "@/lib/forever-dungeons";
 import HomeMotion from "./HomeMotion";
 import DungeonTimer from "./DungeonTimer";
@@ -43,18 +43,18 @@ function ForeverAnalyticsFeature({locale}:{locale:Locale}){
  const hub=localizedPath(locale,"games","hub/world-of-warcraft-forever");
  return <section className="dd-section dd-home-forever" aria-labelledby="forever-feature-title"><div className="dd-home-forever-art" aria-hidden="true"><Image src="/images/wow-forever-cover.webp" alt="" fill sizes="(max-width:640px) 100vw, (max-width:1840px) 28vw, 500px" className="object-contain"/></div><div className="dd-home-forever-copy"><span className="dd-kicker"><BarChart3 size={16} aria-hidden="true"/>{t.label}</span><h2 id="forever-feature-title">{t.title}</h2><p>{t.description}</p><div className="dd-home-forever-links"><Link className="dd-button primary" href={foreverAnalyticsPath(locale)}>{t.cta}<ArrowRight size={16}/></Link><Link className="dd-text-link" href={hub+"?view=class-insights#articles"}>{t.insights}<ArrowRight size={15}/></Link></div></div></section>;
 }
-// Keep newer publication days first; apply editorial priority within each day.
+// Always place Forever news first, then retain chronological order and same-day editorial priority.
 // Homepage remains compact: a maximum of eight news cards.
 function homeNews(posts:ReturnType<typeof getAllPostsByType>){
  const priority=(post:ReturnType<typeof getAllPostsByType>[number])=>{
   const tags=post.metadata.tags??[];
-  if(tags.includes("Forever"))return 0;
+  if(foreverNewsPriority(post)===0)return 0;
   if(tags.includes("Diablo IV")||tags.includes("Diablo V")||post.metadata.category==="Diablo")return 1;
   if(tags.includes("Midnight"))return 2;
   return 3;
  };
  const day=(post:ReturnType<typeof getAllPostsByType>[number])=>post.metadata.date.slice(0,10);
- const sorted=posts.filter(isNews).sort((a,b)=>day(b).localeCompare(day(a))||priority(a)-priority(b)||(Date.parse(b.metadata.date)||0)-(Date.parse(a.metadata.date)||0)||a.slug.localeCompare(b.slug));
+ const sorted=posts.filter(isNews).sort((a,b)=>foreverNewsPriority(a)-foreverNewsPriority(b)||day(b).localeCompare(day(a))||priority(a)-priority(b)||(Date.parse(b.metadata.date)||0)-(Date.parse(a.metadata.date)||0)||a.slug.localeCompare(b.slug));
  return sorted.slice(0,8);
 }
 function EverpathFeature({locale}:{locale:Locale}){const t={tr:{label:"03 / KEŞİF",title:"Everpath yolculuğunu başlat",body:"Azeroth’u kendi hızında keşfet. Etkileşimli atlas, meslekler, görevler ve seyahat bilgileriyle World of Warcraft Forever maceranı planla.",atlas:"Living Atlas",prof:"Meslekler",travel:"Seyahat",cta:"Everpath’i keşfet"},en:{label:"03 / EXPLORE",title:"Start your Everpath journey",body:"Explore Azeroth at your own pace. Plan your World of Warcraft Forever adventure with an interactive atlas, professions, quests and travel information.",atlas:"Living Atlas",prof:"Professions",travel:"Travel",cta:"Explore Everpath"},de:{label:"03 / ENTDECKEN",title:"Beginne deine Everpath-Reise",body:"Entdecke Azeroth in deinem eigenen Tempo. Plane dein World-of-Warcraft-Forever-Abenteuer mit interaktivem Atlas, Berufen, Quests und Reiseinformationen.",atlas:"Living Atlas",prof:"Berufe",travel:"Reisen",cta:"Everpath entdecken"}}[locale];return <section id="everpath" className="dd-section dd-everpath-feature" aria-labelledby="everpath-feature-title"><div className="dd-everpath-art"><Image src="/images/wow-world-map.webp" alt="" fill sizes="(max-width:767px) 100vw, 40vw" className="object-cover"/><Compass size={70} strokeWidth={1.25} aria-hidden="true"/></div><div className="dd-everpath-copy"><p className="dd-kicker">{t.label} · EVERPATH</p><h2 id="everpath-feature-title">{t.title}</h2><p>{t.body}</p><div className="dd-everpath-tools"><span><Map size={16}/>{t.atlas}</span><span><Pickaxe size={16}/>{t.prof}</span><span><Route size={16}/>{t.travel}</span></div><a className="dd-button primary" href="https://everpath.zindangunlukleri.com/">{t.cta}<ArrowUpRight size={17}/></a></div></section>}
