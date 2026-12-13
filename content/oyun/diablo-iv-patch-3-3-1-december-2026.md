@@ -6,7 +6,7 @@ featured: false
 summary: "Seed of Horazon, Rathma’s Waking Touch, Horadric affix ve sezon görevleri için planlanan düzeltmeler."
 tags: ["Diablo IV","News","Season 16"]
 slug: "diablo-iv-patch-3-3-1-december-2026"
-coverImage: "/images/diablo4.jpg"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/diablo-iv-patch-3-3-1-december-2026.webp"
 category: "Diablo"
 ---
 

@@ -10,7 +10,7 @@ import {designText,hubs,findHub,wowEditions} from "@/lib/game-hubs";
 import type {PostSummary} from "@/lib/types";
 import {tagSearchText} from "@/lib/tag-translations";
 import {guideTranslation} from "@/lib/guide-translations";
-import {catalogQueryString,contentInView,contentLabel,contentText,contentViews,isGossip,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
+import {catalogQueryString,contentInView,contentLabel,contentText,contentViews,isGossip,foreverNewsPriority,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
 import GuideCards from "./GuideCards";
 import {CATALOG_CARD_SIZES} from "@/lib/image-sizes";
 import ClassAnalytics from "./ClassAnalytics";
@@ -69,7 +69,7 @@ export default function GuideCatalog({posts,locale,hubId,query={}}:{posts:PostSu
  const availableLoreTopics=loreTopics.filter(topic=>lorePool.some(p=>p.metadata.tags?.includes(topic)));
  const requestedLoreTopic=params.get("loreTopic");
  const loreTopic=showLoreTopics?availableLoreTopics.find(topic=>topic===requestedLoreTopic)??"all":"all";
- const filtered=useMemo(()=>(wow&&view==="guides"?guideKind==="insights"?contentInView(pool,"class-insights"):guideKind==="guides"?contentInView(pool,"guides"):pool.filter(p=>contentInView([p],"guides").length||contentInView([p],"class-insights").length):contentInView(pool,view,gossipOnly)).filter(p=>inGuideTopic(p,guideTopic)).filter(p=>loreTopic==="all"||p.metadata.tags?.includes(loreTopic)).filter(p=>{const t=guideTranslation(p,locale);return (t.title+" "+t.summary+" "+tagSearchText(p.metadata.tags??[],locale)).toLocaleLowerCase(locale).includes(search.toLocaleLowerCase(locale));}).sort((a,b)=>sort==="newest"?Date.parse(b.metadata.date)-Date.parse(a.metadata.date):Date.parse(a.metadata.date)-Date.parse(b.metadata.date)),[pool,locale,view,gossipOnly,search,sort,wow,guideKind,guideTopic,loreTopic]);
+ const filtered=useMemo(()=>(wow&&view==="guides"?guideKind==="insights"?contentInView(pool,"class-insights"):guideKind==="guides"?contentInView(pool,"guides"):pool.filter(p=>contentInView([p],"guides").length||contentInView([p],"class-insights").length):contentInView(pool,view,gossipOnly)).filter(p=>inGuideTopic(p,guideTopic)).filter(p=>loreTopic==="all"||p.metadata.tags?.includes(loreTopic)).filter(p=>{const t=guideTranslation(p,locale);return (t.title+" "+t.summary+" "+tagSearchText(p.metadata.tags??[],locale)).toLocaleLowerCase(locale).includes(search.toLocaleLowerCase(locale));}).sort((a,b)=>(view==="news"?foreverNewsPriority(a)-foreverNewsPriority(b):0)||(sort==="newest"?Date.parse(b.metadata.date)-Date.parse(a.metadata.date):Date.parse(a.metadata.date)-Date.parse(b.metadata.date))||a.slug.localeCompare(b.slug)),[pool,locale,view,gossipOnly,search,sort,wow,guideKind,guideTopic,loreTopic]);
  function update(values:Record<string,string|null>,replace=false){
   const url=new URL(window.location.href);
   for(const [key,value] of Object.entries(values)){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key)}

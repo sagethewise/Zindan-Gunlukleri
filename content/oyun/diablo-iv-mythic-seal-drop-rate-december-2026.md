@@ -6,7 +6,7 @@ featured: false
 summary: "Blizzard, Torment 12 Echo of Mephisto düşüşlerini kontrol etti; oyuncular ise nadirlikten şikâyetçi."
 tags: ["Diablo IV","News"]
 slug: "diablo-iv-mythic-seal-drop-rate-december-2026"
-coverImage: "/images/diablo4.jpg"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/diablo-iv-mythic-seal-drop-rate-december-2026.webp"
 category: "Diablo"
 ---
 
