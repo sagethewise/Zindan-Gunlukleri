@@ -6,7 +6,7 @@ featured: false
 summary: "Raid consumable maliyetleri, elixir kullanımı ve endgame materyal akışı yeniden düzenleniyor."
 tags: ["WoW Forever","News"]
 slug: "wow-forever-hotfixes-december-9-11-2026"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/wow-forever-hotfixes-december-9-11-2026.webp"
 category: "WoW"
 ---
 
