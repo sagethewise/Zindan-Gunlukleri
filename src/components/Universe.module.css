@@ -1,7 +1,8 @@
 .group{display:contents}
 .header :global(.dd-nav-link){display:flex;align-items:center;gap:8px;cursor:pointer}
 .header :global(.dd-nav-link){padding:8px 7px}
-.header :global(.dd-liquid-nav){gap:4px}
+.header :global(.dd-liquid-nav){gap:8px}
+@media(min-width:1440px){.header :global(.dd-liquid-nav){gap:12px}}
 .header :global(.dd-nav-link) svg{width:18px;height:18px;stroke-width:1.75}
 .header svg.small.small{width:14px;height:14px}
 .header [aria-expanded=true] .small{transform:rotate(180deg)}
