@@ -1,5 +1,6 @@
 import WorldTimeline from "./WorldTimeline";
-import {useRef} from "react";
+import {useRef,useState,useId} from "react";
+import {Info} from "lucide-react";
 import Link from "next/link";
 import {ArrowRight,BookOpen,Film,Gamepad2,ChevronLeft,ChevronRight,ChevronDown,Bird,Crown,Shield} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
@@ -8,6 +9,9 @@ import s from "./DuneDiscover.module.css";
 type Item={group:number;title:string;href:string;image:string};
 export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];jump:(i:number)=>void}){
  const rail=useRef<HTMLDivElement>(null);
+ const [active,setActive]=useState<number|null>(null);
+ const [pinned,setPinned]=useState<number|null>(null);
+ const atlasId=useId();
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const routes=[
  [t("Okumak istiyorum","Read the novels","Bücher lesen"),t("Altı romanın okuma sırası","Six books in reading order","Sechs Romane in Lesereihenfolge")],
@@ -26,6 +30,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  ["Sardaukar",t("İmparatorun seçkin askerlerinin ünü Salusa Secundus’un zorlu koşullarıyla bağlantılıdır. Varlıkları bile sarayın bir çatışmadaki rolünü ele verebilir.","The imperial elite owe their reputation to the harsh conditions of Salusa Secundus. Their presence can betray the court’s involvement.","Die Elitetruppe des Imperators verdankt ihren Ruf Salusa Secundus. Ihre Anwesenheit kann die Beteiligung des Hofes verraten."),6],
  [t("Mentatlar","Mentats","Mentaten"),t("Düşünen makinelerin yasaklandığı bir dünyada verileri değerlendirmek için eğitilen insanlardır. Thufir Hawat, Atreides ailesinin hizmetindeki Mentat’tır.","Trained human analysts in an age that forbids thinking machines. Thufir Hawat serves House Atreides in this role.","In einer Welt ohne denkende Maschinen werden Menschen zu Analysten ausgebildet. Thufir Hawat dient den Atreides als Mentat."),0]
  ] as const;
+ const planetDetails=[["Fremenlerin sietch yerleşimleri, su tasarrufu kültürünün merkezidir. Melanj, Uzay Loncası’nın yıldızlararası seyrüseferi için hayati önem taşır.","Fremen sietches reflect a culture shaped by water scarcity. Melange is vital to the Spacing Guild’s interstellar navigation.","Die Sietches der Fremen zeugen von einer Kultur des Wassermangels. Melange ist für die Navigation der Raumfahrergilde unverzichtbar."],["Delta Pavonis sistemindeki bu okyanus dünyası, Atreides Hanedanı’nın geleneksel yurdudur.","This ocean world in the Delta Pavonis system is the ancestral home of House Atreides.","Die Ozeanwelt im Delta-Pavonis-System ist die angestammte Heimat des Hauses Atreides."],["Ağır sanayi ve Harkonnen yönetimi gezegenin toplumsal düzenini şekillendirir.","Heavy industry and Harkonnen rule shape the planet’s society.","Schwerindustrie und die Herrschaft der Harkonnen prägen die Gesellschaft des Planeten."],["Büyük Hanedanların siyasetinde önemli bir merkezdir. Corrino sarayı burada bulunur.","A centre of Great House politics and the seat of the Corrino court.","Ein Zentrum der Politik der Großen Häuser und Sitz des Corrino-Hofes."],["İmparatorluk hapishanesi olarak bilinir. Zorlu yaşam koşulları Sardaukar geleneğinin temelidir.","Known as the imperial prison world, its harsh conditions underpin the Sardaukar tradition.","Als Gefängnisplanet des Imperiums bekannt. Seine harten Lebensbedingungen prägen die Tradition der Sardaukar."]].map(([tr,en,de])=>t(tr,en,de));
  const planets=[
  ["Arrakis",t("Baharatın kaynağı. Kum denizlerinde dev solucanlar dolaşır.","The source of spice. Sandworms cross its dune seas.","Heimat des Gewürzes und der Sandwürmer.")],
  ["Caladan",t("Paul’ün yağmurlarla ve denizlerle çevrili çocukluk evi.","Paul’s childhood home of rain and oceans.","Pauls Heimat voller Regen und Meere.")],
@@ -47,9 +52,10 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  <div className={s.grid}>{houses.map(([name,home,bio],i)=>{const Icon=[Bird,Shield,Crown][i];return <details key={name} className={s.house}><summary><Icon size={32}/><span><strong>{name}</strong>{home}</span><ChevronDown size={17}/></summary><p>{bio}</p></details>})}</div>
  <h2>{t("Evrenin güçleri","Powers of the Imperium","Mächte des Imperiums")}</h2>
  {factions.map(([name,bio,i])=><details className={s.power} key={name}><summary>{name}<ChevronDown size={16}/></summary><p>{bio}</p><Link href={rows[i].href}>{rows[i].title} →</Link></details>)}
- <div className={s.head}><h2>{t("Gezegenleri keşfet","Explore the planets","Planeten entdecken")}</h2>
+ <div className={s.head}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2>
  <button aria-label={t("Önceki gezegen","Previous planet","Vorheriger Planet")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki gezegen","Next planet","Nächster Planet")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
- <div className={s.rail} ref={rail} tabIndex={0}>{planets.map(([name,bio],i)=><article key={name}><div className={s.planetArt}><div className={s.planetImage} style={{backgroundImage:"url(/images/dune/atlas-"+i+".webp)"}}/></div><strong>{name}</strong><p>{bio}</p></article>)}</div>
+ <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
+ <div className={s.rail} ref={rail} tabIndex={0}>{planets.map(([name,bio],i)=>{const open=(active??pinned)===i;return <article key={name} className={open?s.planetOpen:undefined} onPointerEnter={e=>{if(e.pointerType==="mouse")setActive(i)}} onPointerLeave={()=>setActive(null)} onKeyDown={e=>{if(e.key==="Escape"){setActive(null);setPinned(null)}}}><button type="button" className={s.planetButton} aria-expanded={open} aria-controls={atlasId+"-"+i} onClick={()=>{setActive(null);setPinned(pinned===i?null:i)}}><span className={s.planetArt}><span className={s.planetImage} style={{backgroundImage:"url(/images/dune/atlas-"+i+".webp)"}}/></span><strong>{name}<Info size={14} aria-hidden/></strong><span className={s.planetBio}>{bio}</span></button><div id={atlasId+"-"+i} className={s.planetDetails} hidden={!open}><span>{planetDetails[i]}</span></div></article>})}</div>
  <WorldTimeline world="dune" locale={locale} rows={rows}/>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2>
  <div className={s.news}>{news.map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>

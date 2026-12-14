@@ -1,5 +1,6 @@
 import WorldTimeline from "./WorldTimeline";
-import {useRef} from "react";
+import {useRef,useState,useId} from "react";
+import {Info} from "lucide-react";
 import Link from "next/link";
 import {ArrowRight,BookOpen,Film,Gamepad2,Tv,Clapperboard,Compass,ChevronDown,ChevronLeft,ChevronRight} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
@@ -8,6 +9,9 @@ type Item={title:string;href:string;body:string;group:number;image:string};
 export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item[];jump:(i:number)=>void}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const rail=useRef<HTMLDivElement>(null);
+ const [active,setActive]=useState<number|null>(null);
+ const [pinned,setPinned]=useState<number|null>(null);
+ const atlasId=useId();
  const routes=[
  [t("Filmleri izle","Watch the films","Filme"),"IV → V → VI · I → II → III · VII → VIII → IX"],
  [t("Dizileri keşfet","Live action series","Realserien"),"Andor · The Mandalorian · Ahsoka"],
@@ -17,6 +21,7 @@ export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item
  [t("Lore’a dal","Explore the lore","Hintergründe"),t("Güç ve galaktik siyaset","The Force and galactic politics","Die Macht und galaktische Politik")]
  ];
  const factions=[[t("Jedi ve Sith","Jedi and Sith","Jedi und Sith"),4],[t("Cumhuriyet ve İmparatorluk","Republic and Empire","Republik und Imperium"),5],[t("Asiler","Rebels","Rebellen"),6]] as const;
+ const planetDetails=[["Outer Rim’deki çöl gezegeninde Jawa ve Tusken toplulukları yaşar. Mos Eisley önemli bir uzay limanıdır.","This Outer Rim desert world is home to Jawas and Tusken Raiders. Mos Eisley is a major spaceport.","Auf dieser Wüstenwelt im Äußeren Rand leben Jawas und Tusken-Räuber. Mos Eisley ist ein bedeutender Raumhafen."],["Core Worlds bölgesindeki şehir gezegeni, Cumhuriyet’in ve daha sonra İmparatorluğun yönetim merkezidir.","A city-covered world in the Core Worlds, it serves as the seat of government for the Republic and later the Empire.","Die vollständig urbanisierte Welt in den Kernwelten ist Regierungssitz der Republik und später des Imperiums."],["Endor sistemindeki orman uydusu, Ewokların yanı sıra zengin bir orman ekosistemine ev sahipliği yapar.","The forest moon in the Endor system is home to Ewoks and a rich woodland ecosystem.","Der Waldmond im Endor-System beherbergt die Ewoks und ein vielfältiges Waldökosystem."],["Uzak Hoth sisteminin altıncı gezegenidir. Tauntaunlar ve wampalar buzlu çevreye uyum sağlamıştır.","The sixth planet of the remote Hoth system. Tauntauns and wampas are adapted to its icy environment.","Der sechste Planet des abgelegenen Hoth-Systems. Tauntauns und Wampas sind an die eisige Umgebung angepasst."],["Theed şehri ve su altında yaşayan Gungan toplulukları, gezegenin iki farklı kültürünü temsil eder.","The city of Theed and the aquatic Gungan communities represent two distinct cultures on Naboo.","Die Stadt Theed und die unter Wasser lebenden Gungans stehen für zwei unterschiedliche Kulturen Naboos."]].map(([tr,en,de])=>t(tr,en,de));
  const places=[
  ["Tatooine",t("Luke’un iki güneşli çocukluk evi.","Luke’s childhood home under twin suns.","Lukes Heimat unter zwei Sonnen.")],
  ["Coruscant",t("Galaktik Senato ve Jedi Tapınağı’nın dünyası.","Home to the Galactic Senate and Jedi Temple.","Sitz von Senat und Jedi-Tempel.")],
@@ -37,7 +42,8 @@ export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item
  <h2>{t("Galaksinin güçleri","Galactic factions","Mächte der Galaxis")}</h2>
  <div className={s.grid}>{factions.map(([label,id])=><details className={s.house} key={label}><summary>{label}<ChevronDown size={16}/></summary><p>{rows[id].body}</p><p><Link href={rows[id].href}>{rows[id].title} →</Link></p></details>)}</div>
  <div className={s.head}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><button aria-label={t("Önceki","Previous","Zurück")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki","Next","Weiter")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
- <div className={s.rail} ref={rail} tabIndex={0}>{places.map(([name,bio],i)=><article key={name}><div className={s.planetArt}><div className={s.planetImage} style={{backgroundImage:"url(/images/sw/"+i+".webp)"}}/></div><strong>{name}</strong><p>{bio}</p></article>)}</div>
+ <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
+ <div className={s.rail} ref={rail} tabIndex={0}>{places.map(([name,bio],i)=>{const open=(active??pinned)===i;return <article key={name} className={open?s.planetOpen:undefined} onPointerEnter={e=>{if(e.pointerType==="mouse")setActive(i)}} onPointerLeave={()=>setActive(null)} onKeyDown={e=>{if(e.key==="Escape"){setActive(null);setPinned(null)}}}><button type="button" className={s.planetButton} aria-expanded={open} aria-controls={atlasId+"-"+i} onClick={()=>{setActive(null);setPinned(pinned===i?null:i)}}><span className={s.planetArt}><span className={s.planetImage} style={{backgroundImage:"url(/images/sw/"+i+".webp)"}}/></span><strong>{name}<Info size={14} aria-hidden/></strong><span className={s.planetBio}>{bio}</span></button><div id={atlasId+"-"+i} className={s.planetDetails} hidden={!open}><span>{planetDetails[i]}</span></div></article>})}</div>
  <WorldTimeline world="star-wars" locale={locale} rows={rows}/>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2><div className={s.news}>{rows.filter(r=>r.group===1).slice(0,3).map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div></div>
 }
