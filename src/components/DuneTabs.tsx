@@ -30,7 +30,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const main=dune?(index>=3?3:index):index;
  const titles=[t("Evreni Keşfet","Explore Dune","Dune entdecken"),t("Haberler ve İncelemeler","News & Reviews","News & Rezensionen"),t("Hikâye ve Lore","Story & Lore","Geschichte & Lore"),t("Kitaplar ve Medya","Books & Media","Bücher & Medien")];
  useEffect(()=>{
- const sync=()=>{const key=location.hash.slice(1);choose(key);set(dune&&Object.prototype.hasOwnProperty.call(topics,key)?2:Math.max(0,keysList.indexOf(key)));reset()};
+ const sync=()=>{const key=location.hash.slice(1);choose(key);set(dune&&['feed','reviews'].includes(key)?1:dune&&Object.prototype.hasOwnProperty.call(topics,key)?2:Math.max(0,keysList.indexOf(key)));reset();if(dune&&['houses','powers','atlas','news'].includes(key))document.getElementById('articles')?.scrollIntoView({block:'start'})};
   sync();window.addEventListener("hashchange",sync);
   return ()=>window.removeEventListener("hashchange",sync);
  },[keysList,dune]);
@@ -48,9 +48,15 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  },[index]);
  const move=(dir:number)=>nav.current?.scrollBy({left:dir*240,behavior:"smooth"});
  const discover=star||guide?labels[0]:t("Evreni Keşfet","Explore Dune","Dune entdecken");
- const pool=rows.filter(r=>!index||r.group===index||(dune&&index===1&&[4,6,15].includes(r.id)));
+ const review=(r:Row)=>/\/(fremen|imperium)$/.test(r.href);
+ const kind=(r:Row)=>dune&&review(r)?t("İnceleme","Analysis","Analyse"):labels[r.group];
+ const pool=rows.filter(r=>{if(!dune||!index)return !index||r.group===index;
+ if(index===1)return (sub!=="reviews"&&r.group===1)||(sub!=="news"&&review(r));
+ return r.group===index&&!review(r)});
+ const feed:Record<string,string>={feed:t("Tümü","All","Alle"),news:labels[1],reviews:t("İncelemeler","Reviews","Rezensionen")};
+ const orderLabel=index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):index===4?t("İzleme sırası","Viewing order","Reihenfolge zum Ansehen"):t("Önerilen oynama sırası","Suggested play order","Empfohlene Spielreihenfolge");
  const normalize=(s:string)=>s.toLocaleLowerCase(locale).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
- const matches=pool.filter(r=>normalize(r.title+" "+r.body+" "+labels[r.group]).includes(normalize(q.trim())));
+ const matches=pool.filter(r=>normalize(r.title+" "+r.body+" "+kind(r)).includes(normalize(q.trim())));
  const resultCount=matches.length;
  useEffect(()=>{if(!q.trim())return;const timer=window.setTimeout(()=>trackEditorial("site_search",{search_area:"universe_catalog",result_count:resultCount},1000),700);return()=>window.clearTimeout(timer)},[q,resultCount]);
  if(sort!=="default")matches.sort((a,b)=>(sort==="az"?1:-1)*a.title.localeCompare(b.title,locale));
@@ -60,19 +66,22 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  <div className="dd-tabrail">
  <button type="button" className="dd-tabrail-arrow" aria-label={t("Önceki sekmeler","Previous tabs","Vorherige Tabs")} disabled={!edges[0]} onClick={()=>move(-1)}><ChevronLeft size={18}/></button>
  <nav ref={nav} className="dd-content-switch dd-wow-scrollnav" aria-label={guide?.name??(star?"Star Wars":"Dune")}>
- {dune?[0,2,3,1].map(i=>{const Icon=icons[i];return <a key={i} href={"#"+keysList[i]} aria-current={main===i?"page":undefined}><Icon size={20} aria-hidden/>{titles[i]}</a>}):labels.map((label,i)=>{const Icon=icons[i];return <a key={label} href={"#"+keysList[i]} aria-current={i===index?"page":undefined}><Icon size={20} aria-hidden/>{i?label:discover}{i>0&&<span>{rows.filter(r=>r.group===i).length}</span>}</a>})}
+ {dune?[0,2,3,1].map(i=>{const Icon=icons[i];return <a key={i} href={"#"+(i===1?"feed":keysList[i])} aria-current={main===i?"page":undefined}><Icon size={20} aria-hidden/>{titles[i]}</a>}):labels.map((label,i)=>{const Icon=icons[i];return <a key={label} href={"#"+keysList[i]} aria-current={i===index?"page":undefined}><Icon size={20} aria-hidden/>{i?label:discover}{i>0&&<span>{rows.filter(r=>r.group===i).length}</span>}</a>})}
  </nav>
  <button type="button" className="dd-tabrail-arrow" aria-label={t("Sonraki sekmeler","Next tabs","Weitere Tabs")} disabled={!edges[1]} onClick={()=>move(1)}><ChevronRight size={18}/></button></div>
- {dune&&(main===2||main===3)&&<nav aria-label={titles[main]} style={{display:"flex",flexWrap:"wrap",gap:"6px 10px",margin:"12px 0 20px"}}>{(main===2?Object.keys(topics):keysList.slice(3)).map(k=><a key={k} href={"#"+k} aria-current={sub===k?"page":undefined} style={{padding:"8px 12px",borderRadius:8,fontSize:15,background:sub===k?"#ffffff18":"transparent",color:sub===k?"#f6c98a":"inherit"}}>{topics[k]??(k==="screen"?t("Sinema ve Diziler","Film & TV","Filme & Serien"):labels[keysList.indexOf(k)])}</a>)}</nav>}
+ {dune&&main>0&&<nav aria-label={titles[main]} style={{display:"flex",flexWrap:"wrap",gap:"6px 10px",margin:"12px 0 20px"}}>{(main===1?Object.keys(feed):main===2?Object.keys(topics):keysList.slice(3)).map(k=><a key={k} href={"#"+k} aria-current={sub===k?"page":undefined} style={{padding:"8px 12px",borderRadius:8,fontSize:15,background:sub===k?"#ffffff18":"transparent",color:sub===k?"#f6c98a":"inherit"}}>{feed[k]??topics[k]??(k==="screen"?t("Sinema ve Diziler","Film & TV","Filme & Serien"):labels[keysList.indexOf(k)])}</a>)}</nav>}
  {extra?(sub==="characters"||sub==="encyclopedia"?<div className={styles.grid}>{(sub==="characters"?[["Paul Atreides",7],["Lady Jessica",5],["Stilgar",4],["Shaddam IV",6],["Chani",8],["Leto II",10]] as const:[[t("Melanj","Melange","Melange"),3],["Shai-Hulud",3],["Lisan al-Gaib",5],["CHOAM",6],["Sietch",4],["Bene Gesserit",5]] as const).map(([name,id])=><Link href={rows[id].href} key={name} style={{padding:20,background:"#ffffff08",borderRadius:12}}><h3>{name}</h3><p>{rows[id].title} ↗</p></Link>)}</div>:<Discover key={sub} locale={locale} rows={rows} view={sub} jump={i=>{location.hash=keysList[i]}}/>):!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
  <div className="dd-filter">
  <label className="dd-search" style={{flex:"1 1 280px",minWidth:0}}><Search size={18}/><input aria-label={placeholder} placeholder={placeholder} value={q} onChange={e=>search(e.target.value)}/></label>
- <select aria-label={t("Sırala","Sort","Sortieren")} value={sort} onChange={e=>order(e.target.value)}><option value="default">{!star&&index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):t("Önerilen sıra","Recommended","Empfohlen")}</option><option value="az">A – Z</option><option value="za">Z – A</option></select></div>
+ <select aria-label={t("Sırala","Sort","Sortieren")} value={sort} onChange={e=>order(e.target.value)}><option value="default">{dune&&index>=3?orderLabel:!star&&index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):t("Önerilen sıra","Recommended","Empfohlen")}</option><option value="az">A – Z</option><option value="za">Z – A</option></select></div>
  {(q||sort!=="default")&&<button type="button" className="dd-text-link dd-topic-reset" onClick={reset}>{t("Filtreleri temizle","Reset filters","Filter löschen")}</button>}
- <div className="dd-warcraft-rows">{matches.map(r=><Link key={r.href} href={r.href} className="dd-warcraft-row group">
+ {dune?<div className={styles.editorialCards+" "+(index===1&&sort==="default"&&matches.length>1?styles.featureFeed:"")}>{matches.map((r,i)=><Link key={r.href} href={r.href} className={styles.storyCard}>
+ <div className={styles.storyArt}><Image src={r.image} alt="" fill sizes="(max-width:760px) 95vw, 42vw" className="object-cover"/></div>
+ <div className={styles.storyText}><small>{index>=3&&sort==="default"?String(pool.indexOf(r)+1).padStart(2,"0")+" · "+orderLabel:kind(r)} <ArrowUpRight size={15}/></small>
+ {isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}<h3>{r.title}</h3>{!isSpoiler(r.href)&&(index!==1||i===0||sort!=="default")&&<p>{r.body}</p>}</div></Link>)}</div>: <div className="dd-warcraft-rows">{matches.map(r=><Link key={r.href} href={r.href} className="dd-warcraft-row group">
  <div className="dd-warcraft-row-art"><Image src={r.image} alt="" fill sizes="(max-width:700px) 34vw, 360px" className="object-cover"/></div>
  <div className="dd-warcraft-row-copy"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-warcraft-row-kind"><ArrowUpRight size={17} aria-hidden/>{dune&&index===1&&r.group!==1?t("İnceleme","Analysis","Analyse"):labels[r.group]}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body.length>130?r.body.slice(0,128).replace(/\s+\S*$/,"")+"…":r.body}</p>}<time dateTime="2026-12-14">{date}</time></div>
- <ArrowUpRight className="dd-warcraft-watermark" size={100} aria-hidden/></Link>)}</div>
+ <ArrowUpRight className="dd-warcraft-watermark" size={100} aria-hidden/></Link>)}</div>}
  {!matches.length&&<div className="dd-empty">{t("Eşleşen içerik bulunamadı.","No matches.","Keine Treffer.")}</div>}
  </>}
  </section>
