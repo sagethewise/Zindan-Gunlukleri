@@ -9,7 +9,7 @@ import {ArrowUpRight} from "lucide-react";
 import {notFound} from "next/navigation";
 import {messages,localizedPath,universePaths,universeLabels,type Locale} from "@/lib/i18n";
 import {designText} from "@/lib/game-hubs";
-import {GUIDE_CARD_SIZES,READER_COVER_SIZES} from "@/lib/image-sizes";
+import {GUIDE_CARD_SIZES} from "@/lib/image-sizes";
 import GuideReaderNav from "./GuideReaderNav";
 import Breadcrumbs from "./Breadcrumbs";
 import {duneSections} from "./dune-content";
@@ -113,11 +113,10 @@ const extra=[
   "Prüfe die Konfliktbelohnung und zähle die gegnerischen Garnisonen. Wer sofort alle Truppen einsetzt, verpasst womöglich nächste Runde eine bessere Gelegenheit."
  ]
 ];
-import {profiles,articleSlugs,indexSlug,indexName,metadataFor,sources,storyTypes} from "./dune-registry";
-import DuneIndex from "./DuneIndex";
-export const slugs=[...articleSlugs,indexSlug,...profiles("tr").map(p=>p.slug)];
+import {profiles,articleSlugs,metadataFor,sources,storyTypes} from "./dune-registry";
+import {biography} from "./dune-bios";
+export const slugs=[...articleSlugs,...profiles("tr").map(p=>p.slug)];
 function reference(locale:Locale,slug:string){
- if(slug===indexSlug)return {title:indexName(locale),body:{tr:"Dune evreninin karakterleri, hikâyeleri, gezegenleri ve eserleri için aranabilir indeks.",en:"Search Dune characters, stories, planets and works.",de:"Durchsuche Figuren, Geschichten, Planeten und Werke aus Dune."}[locale],i:3};
  return profiles(locale).find(p=>p.slug===slug);
 }
 function Tags({locale,ids}:{locale:Locale;ids:number[]}){
@@ -157,23 +156,26 @@ export function storyInfo(locale:Locale,slug:string){
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale);
  const p=profiles(locale).find(x=>x.slug===slug);
- if(p||slug===indexSlug){
+ if(p){
  const hub=base(locale),t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
- const directory=t("Karakterler","Characters","Figuren");
- const members=profiles(locale);
- return <main className="dd-shell dd-editorial-reader">
- <header className="dd-reader-head"><Link className="dd-text-link" href={hub+(p?"#characters":"#overview")}>← Dune · {p?directory:t("Evreni Keşfet","Explore Dune","Dune entdecken")}</Link>
- <h1>{p?.title??indexName(locale)}</h1>{p&&<><Tags locale={locale} ids={[0]}/><div className="dd-reader-cover"><Image fill priority src={cover(p.i)} alt="" sizes={READER_COVER_SIZES} className="object-cover"/></div></>}</header>
- {p?<div className="dd-reader-body" style={{maxWidth:880,marginInline:"auto"}}><article className="markdown-body">
- <div className="dd-reader-tags"><span>{p.house}</span><span>{p.place}</span></div>
- <p>{p.body}</p><h2>{t("Okurken düşün","Reading prompt","Beim Lesen")}</h2><p>{p.question}</p>
- <h2>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</h2>
- <div style={{display:"flex",gap:20,flexWrap:"wrap"}}>{p.links.map(id=><Link className="dd-text-link" key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</div>
- {!p.books.includes(p.i)&&<><h2>{t("İlgili yazı","Related article","Passender Beitrag")}</h2><Link href={hub+"/"+all[p.i].slug}>{all[p.i].title} ↗</Link></>}
+ const members=profiles(locale),bio=biography(slug,locale);
+ const scene:Record<string,number>={"paul-atreides":4,jessica:5,"leto-atreides":0,"duncan-idaho":7,"gurney-halleck":0,"thufir-hawat":6,chani:4,stilgar:4,"liet-kynes":3,mapes:0,"vladimir-harkonnen":6,"feyd-rautha":13,"shaddam-iv":6,irulan:8,"leto-ii":9};
+ return <div className={"dd-shell dd-editorial-reader "+s.reader}>
+ <div className="dd-reader-head"><Link className="dd-text-link" href={hub+"#characters"}>← Dune · {t("Karakterler","Characters","Figuren")}</Link>
+ <h1>{p.title}</h1><Tags locale={locale} ids={[0]}/>
+ <div className="dd-reader-cover"><Image fill priority src={cover(scene[slug]??p.i)} alt="" sizes="(min-width:1760px) 1682px, 96vw" className="object-cover"/></div></div>
+ <div className={s.profile}><aside className={s.identity}>
+ <small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
+ <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p>
+ <small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>
+ {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</aside>
+ <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ <p>{p.body}</p><h2>{bio.heading}</h2><p>{bio.story}</p>
+ <details><summary>{t("Hikâyenin devamı · Spoiler içerir","Later events · Spoilers","Spätere Ereignisse · Spoiler")}</summary><p>{bio.spoiler}</p></details>
  <h2>{t("Seçili eserler","Selected works","Ausgewählte Werke")}</h2>
- {p.books.map(i=><p key={i}><Link href={hub+"/"+all[i].slug}>{all[i].title} ↗</Link></p>)}
- <Link className="dd-text-link" href={hub+"/"+indexSlug}>{indexName(locale)} ↗</Link></article></div>:<DuneIndex locale={locale} hub={hub} articles={all.map(({title,slug})=>({title,slug}))}/>}
- </main>
+ <div className={s.bookLinks}>{p.books.map(i=><Link key={i} href={hub+"/"+all[i].slug}>{all[i].title} ↗</Link>)}</div>
+ {!p.books.includes(p.i)&&<p><Link href={hub+"/"+all[p.i].slug}>{all[p.i].title} ↗</Link></p>}
+ </article></div></div></div>
  }
  const a=all.find(s=>s.slug===slug);
  if(!a)notFound();
@@ -189,7 +191,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <div className="dd-reader-tags"><span>Dune</span><span>{review?t("İnceleme","Review","Analyse"):meta.story?"Lore · "+storyTypes(locale)[meta.story]:a.label}</span>{isSpoiler(hub+"/"+slug)&&<SpoilerAlert locale={locale}/>}</div>
  <h1>{a.title}</h1>
  <Tags ids={meta.sources} locale={locale}/>
- <div className="dd-reader-cover"><Image priority fill src={cover(a.i)} sizes={READER_COVER_SIZES} alt="" className="object-cover"/></div>
+ <div className="dd-reader-cover"><Image priority fill src={cover(a.i)} sizes="(min-width:1760px) 1682px, 96vw" alt="" className="object-cover"/></div>
  </div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={"dune-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
@@ -201,6 +203,6 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.href&&<p><a href={a.href}>{a.link} ↗</a></p>}
  {a.group===3&&<p>{all.filter(b=>b.group===3&&Math.abs(b.pos-a.pos)===1).map(b=><Link key={b.slug} href={hub+"/"+b.slug} className="block">{b.pos<a.pos?"← ":"→ "}{b.title}</Link>)}</p>}
- </article><Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link> <Link href={hub+"/"+indexSlug} className="dd-text-link">{indexName(locale)} ↗</Link></div></div>
+ </article><Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link></div></div>
  <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><Cards locale={locale} items={related}/></section></div>
 }
