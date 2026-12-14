@@ -17,7 +17,7 @@ export function middleware(req: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
   // Build Forge is temporarily unpublished on the public release branch.
-  const forge = path.match(/^\/(?:build-firini|en\/build-forge|de\/build-schmiede)(?:\/|$)/i);
+  const forge = path.match(/^\/(?:build-firini|en\/build-forge|de\/build-schmiede|builds|d4)(?:\/|$)/i);
   if (forge) {
     const locale = localeFromPath(path);
     const url = req.nextUrl.clone();
