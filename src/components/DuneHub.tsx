@@ -1,3 +1,5 @@
+import {duneDepth} from "@/lib/dune-depth";
+import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
 import Image from "next/image";
 import Link from "next/link";
 import {ArrowUpRight} from "lucide-react";
@@ -125,7 +127,7 @@ type Story=ReturnType<typeof catalog>[number];
 function Cards({items,locale}:{items:Story[];locale:Locale}){
  return <div className="dd-guide-grid">{items.map(a=><Link key={a.slug} className="dd-guide-card group" href={base(locale)+"/"+a.slug}>
  <div className="dd-guide-image"><Image src={cover(a.i)} fill sizes={GUIDE_CARD_SIZES} alt="" className="object-cover group-hover:scale-105 transition-transform duration-500"/><span className="dd-overlay-tag">Dune · {a.label}</span></div>
- <div className="dd-guide-info"><span className="dd-kicker">{date(locale)}</span><h3>{a.title}</h3><p>{a.body.length>145?a.body.slice(0,142).replace(/\s+\S*$/,"")+"…":a.body}</p>
+ <div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{date(locale)}</span>{isSpoiler(base(locale)+"/"+a.slug)&&<SpoilerAlert locale={locale}/>}</div><h3>{a.title}</h3>{!isSpoiler(base(locale)+"/"+a.slug)&&<p>{a.body.length>145?a.body.slice(0,142).replace(/\s+\S*$/,"")+"…":a.body}</p>}
  <span className="dd-text-link">{designText[locale].read}<ArrowUpRight size={15}/></span></div></Link>)}</div>
 }
 export function DuneHub({locale}:{locale:Locale}){
@@ -154,13 +156,14 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale),a=all.find(s=>s.slug===slug);
  if(!a)notFound();
  const labels=universeLabels[locale],root=universePaths[locale],hub=base(locale),back=hub+"#"+groups[a.group];
+ const depth=duneDepth(slug,locale);
  const related=all.filter(b=>b!==a).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  return <div className="dd-shell dd-editorial-reader">
  <div className="dd-reader-head">
  <Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[1],path:root+"/hub/bilimkurgu"},{name:"Dune",path:hub,href:back},{name:a.title,path:hub+"/"+slug}]}/>
  <div className="dd-kicker mt-5"><time dateTime="2026-12-14">{date(locale)}</time> · Dungeon Diaries</div>
- <div className="dd-reader-tags"><span>Dune</span><span>{a.label}</span></div>
+ <div className="dd-reader-tags"><span>Dune</span><span>{a.label}</span>{isSpoiler(hub+"/"+slug)&&<SpoilerAlert locale={locale}/>}</div>
  <h1>{a.title}</h1>
  <div className="dd-reader-cover"><Image priority fill src={cover(a.i)} sizes={READER_COVER_SIZES} alt="" className="object-cover"/></div>
  </div>
@@ -171,6 +174,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <h2 id="focus">{[t("Leto’nun stratejisi","Leto’s strategy","Letos Strategie"),t("Hazırlık","Getting ready","Vorbereitung"),t("Bir ayrıntı","A closer look","Ein genauerer Blick"),t("Okurken aklında olsun","Reading notes","Lesenotizen"),t("İzlerken dikkat edin","What to watch for","Worauf es ankommt"),t("İlk adım","Getting started","Erste Schritte")][a.group]}</h2>
  <p>{a.more}</p>
  {a.details?.map((block,i)=><section key={block.title}><h2 id={"part-"+i}>{block.title}</h2><p>{block.body}</p></section>)}
+ {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.href&&<p><a href={a.href}>{a.link} ↗</a></p>}
  {a.group===3&&<p>{all.filter(b=>b.group===3&&Math.abs(b.pos-a.pos)===1).map(b=><Link key={b.slug} href={hub+"/"+b.slug} className="block">{b.pos<a.pos?"← ":"→ "}{b.title}</Link>)}</p>}
  </article><Link className="dd-text-link" href={back}>← Dune · {a.label}</Link></div></div>
