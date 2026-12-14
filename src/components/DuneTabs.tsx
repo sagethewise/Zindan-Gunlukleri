@@ -1,5 +1,5 @@
-import {hogwartsHub,hogwartsArticles} from "@/lib/hogwarts-content";
 "use client";
+import {hogwartsHub,hogwartsArticles} from "@/lib/hogwarts-content";
 import {localizedBooks} from "@/lib/anime/books";
 import {animeHub} from "@/lib/anime/hubs";
 import RealmOverview from "./RealmOverview";
