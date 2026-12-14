@@ -766,6 +766,56 @@ const entries:Record<string,Entry>={
         "title": "Studio Trigger — Delicious in Dungeon, first season"
       }
     ]
+  },
+  "harry-potter/hbo": {
+    "sections": [
+      [
+        [
+          "Yayın takvimi",
+          "Release schedule",
+          "Veröffentlichungsplan"
+        ],
+        [
+          "HBO'nun 8 Aralık 2026 tarihli fragman duyurusuna göre sekiz bölümlük ilk sezonun ilk iki bölümü 25 Aralık'ta yayımlanacak. Dizi henüz başlamadığı için bu yazı bir sezon incelemesi değil, açıklanan yayın planına ve uyarlamanın kapsamına ilişkin bir haber.",
+          "HBO's December 8, 2026 trailer announcement confirms that the first two episodes of the eight-episode season are scheduled for December 25. As the series has not yet premiered, this is a report on the announced schedule and adaptation, not a season review.",
+          "Laut HBOs Trailer-Ankündigung vom 8. Dezember 2026 sollen die ersten beiden Folgen der achtteiligen Staffel am 25. Dezember erscheinen. Da die Serie noch nicht gestartet ist, handelt es sich um eine Meldung zum Zeitplan, nicht um eine Staffelrezension."
+        ]
+      ],
+      [
+        [
+          "Yeni uyarlama ne anlatıyor?",
+          "What does the new adaptation cover?",
+          "Was erzählt die neue Adaption?"
+        ],
+        [
+          "İlk sezon Felsefe Taşı romanına dayanıyor. Bir sezon boyunca tek kitabı ele almak, okul yaşamına ve yan karakterlere filmlerdekinden daha fazla zaman ayrılmasına imkân verebilir. Ancak hangi sahnelerin nasıl işlendiğini bölümler yayımlanmadan kesinleştirmek mümkün değil.",
+          "The first season adapts Philosopher's Stone. A full season for one book may allow more time for school life and supporting characters than the film format. The treatment of individual scenes cannot be established before release.",
+          "Die erste Staffel adaptiert Stein der Weisen. Eine Staffel pro Buch könnte mehr Raum für Schulalltag und Nebenfiguren bieten. Die Umsetzung einzelner Szenen lässt sich vor der Veröffentlichung nicht abschließend beurteilen."
+        ]
+      ],
+      [
+        [
+          "İzlemeden önce",
+          "Before watching",
+          "Vor dem Anschauen"
+        ],
+        [
+          "Yeni diziye başlamak için eski filmleri izlemiş olmak şart değil. Romanı yeniden okumak isteyenler ise Harry'nin Dursley ailesindeki yaşamından Hogwarts'taki ilk yılına kadar uzanan değişime dikkat edebilir. Dizi ve sinema uyarlamalarını karşılaştırırken duyurulan bilgileri, fragmanda görülen ayrıntıları ve yayımlanmış bölümleri ayrı değerlendireceğiz.",
+          "The earlier films are not required viewing. Readers revisiting the novel can follow Harry's transition from life with the Dursleys to his first school year. Comparisons should distinguish announced information, trailer details and released episodes.",
+          "Die älteren Filme sind keine Voraussetzung. Wer den Roman erneut liest, kann Harrys Übergang vom Leben bei den Dursleys zum ersten Schuljahr verfolgen. Vergleiche sollten Ankündigungen, Trailerdetails und veröffentlichte Folgen unterscheiden."
+        ]
+      ]
+    ],
+    "sources": [
+      {
+        "title": "HBO — Christmas Day premiere",
+        "url": "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
+      },
+      {
+        "title": "HBO — Official trailer, 8 December 2026",
+        "url": "https://press.wbd.com/us/media-release/hbo-unveils-official-trailer-harry-potter-and-philosophers-stone"
+      }
+    ]
   }
 };
 export function universeDepth(world:string,slug:string,locale:Locale){const entry=entries[world+"/"+slug];if(!entry)return undefined;const i={tr:0,en:1,de:2}[locale];return {sections:entry.sections.map(([title,body])=>({title:title[i],body:body[i]})),sources:entry.sources};}
