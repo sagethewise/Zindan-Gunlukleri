@@ -1,6 +1,7 @@
+import {characters} from "./realm-characters";
 import {universePaths,type Locale} from "@/lib/i18n";
 export const starBase=(locale:Locale)=>universePaths[locale]+"/hub/bilimkurgu/star-wars";
-export const keys=["overview","news","lore","books","films","series","animation","games"];
+export const keys=["overview","news","lore","books","films","series","animation","games","characters"];
 export function starCatalog(locale:Locale){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const labels=[t("Evreni Keşfet","Explore","Entdecken"),t("Haberler","News","Nachrichten"),"Lore",t("Kitaplar","Books","Bücher"),t("Filmler","Films","Filme"),t("Diziler","Series","Serien"),t("Animasyonlar","Animation","Animationen"),t("Oyunlar","Games","Spiele")];
@@ -34,5 +35,10 @@ export function starCatalog(locale:Locale){
  story("jedi-games",7,11,"Jedi: Fallen Order → Survivor",t("Cal Kestis’in İmparatorluk dönemindeki öyküsü keşif ve aksiyonu birleştirir.","Cal Kestis’s Imperial-era journey combines exploration and action.","Cal Kestis verbindet in der Zeit des Imperiums Erkundung und Action."),t("Önce Fallen Order’ı bitirin. Yeni yetenekler açıldıkça eski bölgelere dönün. Survivor aynı ekibin yıllar sonraki hikâyesini sürdürür.","Finish Fallen Order first. Return to old areas with new abilities. Survivor follows the same crew years later.","Spiele zuerst Fallen Order. Kehre mit neuen Fähigkeiten zurück. Survivor folgt dem Team Jahre später.")),
  story("outlaws",7,0,"Star Wars Outlaws",t("V ile VI arasında Kay Vess ve Nix’in yeraltı dünyasına katılın.","Join Kay Vess and Nix in the underworld between V and VI.","Begleite Kay Vess und Nix zwischen V und VI in die Unterwelt."),t("Kontrat seçmeden önce hangi sendikanın bölgesinden geçeceğinize bakın. İtibarınız bir sonraki görevin giriş yolunu değiştirebilir.","Check whose territory you will cross before choosing contracts. Reputation can change your route into the next job.","Prüfe vor einem Auftrag, wessen Gebiet du durchquerst. Dein Ruf kann den Zugang verändern.")),
  story("lego",7,6,"LEGO Star Wars: The Skywalker Saga",t("Dokuz filmi mizahla yeniden anlatan yerel eşli oyun seçeneği.","A playful retelling of nine films with local co-op.","Eine humorvolle Reise durch neun Filme mit lokalem Koop."),t("İki kişi aynı ekranda IV ile başlayın. Serbest oyunda farklı sınıflarla eski bölümlere dönerek bulmacaları tamamlayın.","Start IV together on one screen. Revisit missions in free play with other classes to finish puzzles.","Startet zu zweit mit IV. Löst im freien Spiel mit anderen Klassen die verbliebenen Rätsel."))];
+ labels.push(t("Karakterler","Characters","Figuren"));
+ for(const p of characters("star-wars",locale)){
+ const source=rows.find(r=>r.slug===p.read[0])??rows[0];
+ rows.push({...story(p.slug,8,0,p.title,p.body,p.more),image:source.image});
+ }
  return {labels,rows:rows.map((r,id)=>({...r,id}))};
 }

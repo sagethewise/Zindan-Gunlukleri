@@ -1,3 +1,4 @@
+import RealmPerson from "./RealmPerson";
 import RealmScreen from "./DuneScreen";
 import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
@@ -36,6 +37,7 @@ export function starInfo(locale:Locale,slug:string){
 export function StarReader({locale,slug}:{locale:Locale;slug:string}){
  const a=getStory(locale,slug),root=universePaths[locale],labels=universeLabels[locale],hub=starBase(locale),back=hub+"#"+keys[a.group];
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
+ if(slug.startsWith("character-"))return <RealmPerson locale={locale} world={"star-wars"} slug={slug} hub={hub} rows={starCatalog(locale).rows}/>;
  const depth=starDepth(slug,locale);
  const related=starCatalog(locale).rows.filter(b=>b.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>

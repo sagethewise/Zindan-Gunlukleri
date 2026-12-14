@@ -1,3 +1,4 @@
+import RealmPerson from "./RealmPerson";
 import RealmScreen from "./DuneScreen";
 import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
@@ -53,6 +54,7 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  const serial=slug.startsWith("arc-")?"arcs":keys[a.group]==="films"&&slug!=="films"?"films":null;
  const sequence=rows.filter(r=>serial?keys[r.group]===serial&&r.slug!=="films":slug==="films"?["films","series"].includes(keys[r.group])&&r.slug!==slug:["anime","season-two"].includes(slug)?r.slug.startsWith("arc-"):false);
  const current=sequence.findIndex(r=>r.slug===slug);
+ if(slug.startsWith("character-"))return <RealmPerson locale={locale} world={world} slug={slug} hub={hub} rows={rows}/>;
  const depth=world==="lord-of-the-rings"?middleEarthDepth(slug,locale):universeDepth(world,slug,locale);
  const related=rows.filter(r=>r.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];

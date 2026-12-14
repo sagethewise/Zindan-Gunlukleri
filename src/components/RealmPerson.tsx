@@ -1,0 +1,28 @@
+import Link from "next/link";
+import Image from "next/image";
+import type {Locale} from "@/lib/i18n";
+import {characters} from "@/lib/realm-characters";
+import {RealmLabels} from "./RealmLabels";
+import s from "./DuneDiscover.module.css";
+
+type Article={slug:string;title:string;href:string;image:string;body:string;more:string};
+export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;locale:Locale;rows:Article[];slug:string;hub:string}){
+ const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
+ const person=characters(world,locale).find(p=>p.slug===slug);
+ if(!person)return null;
+ const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
+ const linked=find(person.links),reading=find(person.read);
+ const image=rows.find(r=>r.slug===slug)?.image;
+ return <div className={"dd-shell dd-editorial-reader "+s.reader}>
+ <Link className="dd-text-link" href={hub+"#characters"}>← {t("Karakterler","Characters","Figuren")}</Link>
+ <div className={s.profile}><aside className={s.identity}>
+ <div className={s.idTop}><div className={s.idPhoto}>{image&&<Image src={image} fill priority sizes="170px" alt="" className="object-cover"/>}</div>
+ <div className={s.idFacts}><h1>{person.title}</h1><small>{t("Bağlantı","Connection","Verbindung")}</small><p>{person.affiliation}</p></div></div>
+ <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/></div>
+ <div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>
+ </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ <p>{person.body}</p><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2><p>{person.more}</p>
+ <h2>{t("Hikâyeyi takip et","Follow the story","Der Geschichte folgen")}</h2>
+ {reading.map(r=><details key={r.slug}><summary>{r.title}</summary><p>{r.body}</p><Link className="dd-text-link" href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} ↗</Link></details>)}
+ </article></div></div></div>
+}

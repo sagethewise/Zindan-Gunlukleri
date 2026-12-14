@@ -1,3 +1,4 @@
+import {characters} from "./realm-characters";
 import {universePaths,type Locale} from "./i18n";
 import {worldTitle} from "./universe-catalog";
 import {screenPages,arcPages} from "./realm-episodes";
@@ -73,5 +74,9 @@ export function guide(world:string,locale:Locale){
  const cut=p.copy[li].indexOf(". ")+1;
  data[i].push(row(p.slug,keys.indexOf("arcs"),k%4,p.titles[li]+" · "+label,p.copy[li].slice(0,cut),p.copy[li].slice(cut).trim()));
  });
+ for(const p of characters(world,locale)){
+ const source=data[i].find(r=>r.slug===p.read[0])??data[i][0];
+ data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:source.image});
+ }
  return {name,base,art,category,labels,keys,rows:data[i].map((r,id)=>({...r,id}))};
 }
