@@ -1,6 +1,7 @@
 "use client";
 import styles from "./DuneDiscover.module.css";
 import StarDiscover from "./StarDiscover";
+import WorldTimeline, {SpoilerAlert, isSpoiler} from "./WorldTimeline";
 
 import {useState,useEffect,useRef} from "react";
 import Image from "next/image";
@@ -56,9 +57,9 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  <label className="dd-search" style={{flex:"1 1 280px",minWidth:0}}><Search size={18}/><input aria-label={placeholder} placeholder={placeholder} value={q} onChange={e=>search(e.target.value)}/></label>
  <select aria-label={t("Sırala","Sort","Sortieren")} value={sort} onChange={e=>order(e.target.value)}><option value="default">{!star&&index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):t("Önerilen sıra","Recommended","Empfohlen")}</option><option value="az">A – Z</option><option value="za">Z – A</option></select></div>
  {(q||sort!=="default")&&<button type="button" className="dd-text-link dd-topic-reset" onClick={reset}>{t("Filtreleri temizle","Reset filters","Filter löschen")}</button>}
- <div className="dd-warcraft-rows">{matches.map(r=><Link key={r.id} href={r.href} className="dd-warcraft-row group">
+ <div className="dd-warcraft-rows">{matches.map(r=><Link key={r.href} href={r.href} className="dd-warcraft-row group">
  <div className="dd-warcraft-row-art"><Image src={r.image} alt="" fill sizes="(max-width:700px) 34vw, 360px" className="object-cover"/></div>
- <div className="dd-warcraft-row-copy"><span className="dd-warcraft-row-kind"><ArrowUpRight size={17} aria-hidden/>{labels[r.group]}</span><h3>{r.title}</h3><p>{r.body.length>130?r.body.slice(0,128).replace(/\s+\S*$/,"")+"…":r.body}</p><time dateTime="2026-12-14">{date}</time></div>
+ <div className="dd-warcraft-row-copy"><span className="dd-warcraft-row-kind"><ArrowUpRight size={17} aria-hidden/>{labels[r.group]}</span><h3>{isSpoiler(r.href)?t("Spoiler içeren rehber","Guide with spoilers","Beitrag mit Spoilern"):r.title}</h3>{isSpoiler(r.href)?<SpoilerAlert locale={locale}/>:<p>{r.body.length>130?r.body.slice(0,128).replace(/\s+\S*$/,"")+"…":r.body}</p>}<time dateTime="2026-12-14">{date}</time></div>
  <ArrowUpRight className="dd-warcraft-watermark" size={100} aria-hidden/></Link>)}</div>
  {!matches.length&&<div className="dd-empty">{t("Eşleşen içerik bulunamadı.","No matches.","Keine Treffer.")}</div>}
  </>}
@@ -71,7 +72,8 @@ function GuideDiscover({guide,rows,labels,keysList,locale}:{guide:{name:string;i
  <small>{guide.name}</small><h2>{rows[0].title}</h2><p>{guide.intro}</p><Link href={rows[0].href}>{t("Keşfet","Explore","Entdecken")} →</Link></div>
  <h2>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2>
  <div className={styles.grid}>{[3,4,2].map(i=><button key={i} className={styles.route} style={{backgroundImage:"linear-gradient(0deg,#08111dfc,#08111d44),url("+rows[i-1].image+")"}} onClick={()=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView()}}><strong>{labels[i]} ↗</strong>{rows[i-1].title}</button>)}</div>
+ <WorldTimeline world={rows[0].href.split("/").slice(-2,-1)[0]} locale={locale} rows={rows}/>
  <h2>{t("Evren rehberi","World guide","Wegweiser")}</h2>
- {rows.map(r=><details className={styles.power} key={r.id}><summary>{r.title}<ChevronRight size={18}/></summary><p>{r.body}</p><Link href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} →</Link></details>)}
+ {rows.map(r=><details className={styles.power} key={r.href}><summary>{isSpoiler(r.href)?t("Spoiler içeren rehber","Guide with spoilers","Beitrag mit Spoilern"):r.title}{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}<ChevronRight size={18}/></summary><p>{r.title}</p><p>{r.body}</p><Link href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} →</Link></details>)}
  </div>
 }
