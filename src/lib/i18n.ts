@@ -40,7 +40,7 @@ export function switchLocaleLocation(path:string,target:Locale,search="",hash=""
 
 export const universePaths = {tr:"/evrenler",en:"/en/universes",de:"/de/welten"};
 export const universeLabels = {
- tr:["Evrenler","Bilimkurgu","Fantastik","Anime","Öne çıkan evren"],
- en:["Universes","Science Fiction","Fantasy","Anime","Featured universe"],
- de:["Welten","Science-Fiction","Fantasy","Anime","Im Fokus"]
+ tr:["Diyarlar","Bilim Kurgu","Fantastik","Anime & Manga","Öne çıkan diyar"],
+ en:["Realms","Science Fiction","Fantasy","Anime & Manga","Featured realm"],
+ de:["Welten","Science-Fiction","Fantasy","Anime & Manga","Im Fokus"]
 };
