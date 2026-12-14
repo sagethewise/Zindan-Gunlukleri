@@ -1,3 +1,4 @@
+import {pageMetadata} from "@/lib/seo";
 import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
 import {middleEarthDepth} from "@/lib/middle-earth-depth";
 import {universeDepth} from "@/lib/universe-depth";
@@ -35,7 +36,7 @@ function story(locale:Locale,world:string,slug:string){
 }
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
- return {title:a.title+" | "+guide(world,locale).name+" · Dungeon Diaries",description:a.body,alternates:{canonical:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,guide(world,l).base+"/"+slug]))},openGraph:{images:[a.image]}};
+ return pageMetadata({title:a.title+" | "+guide(world,locale).name,description:a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image});
 }
 export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug:string}){
  const {name,category,base:hub,keys,rows}=guide(world,locale);
