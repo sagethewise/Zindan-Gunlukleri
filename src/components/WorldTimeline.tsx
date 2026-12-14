@@ -22,7 +22,7 @@ export default function WorldTimeline({world,locale,rows=[]}:{world:string;local
  const [ink,panel,dark]=themes[world]??themes.dune;
  const fallback=fallbackArt[world]??fallbackArt.dune;
  const heading=world==="lord-of-the-rings"?t("Orta Dünya Kronolojisi","Middle-earth chronology","Chronologie Mittelerdes"):t("Evrenin kronolojisi","Chronology of the universe","Chronologie des Universums");
- const image=!event.spoiler&&row?.image?row.image:fallback;
+ const image=world==="harry-potter"&&event.slug==="hogwarts"?"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/great-hall.webp":!event.spoiler&&row?.image?row.image:fallback;
  return <section className="dd-chronicle" style={{"--chronicle-ink":ink,"--chronicle-panel":panel,"--chronicle-dark":dark} as CSSProperties} aria-label={t("Kronoloji","Timeline","Chronologie")}>
  <div className="dd-chronicle-heading"><div><h2><Clock size={30} aria-hidden/> {heading}</h2><p>{world==="lord-of-the-rings"?t("Yaratılıştan Yüzük Savaşı'na uzanan Orta Dünya'nın başlıca dönemleri.","From creation to the War of the Ring, explore the ages of Middle-earth.","Von der Schöpfung bis zum Ringkrieg: die Zeitalter Mittelerdes."):t("Bir dönemi seç, hikâyenin nasıl şekillendiğini keşfet.","Choose an era and discover how the story unfolded.","Wähle eine Epoche und entdecke ihre Geschichte.")}</p></div></div>
  <div className="dd-chronicle-navigation"><button type="button" className="dd-chronicle-arrow" aria-label={t("Önceki dönem","Previous era","Vorherige Epoche")} disabled={active===0} onClick={()=>setIndex(active-1)}><ChevronLeft size={21}/></button>
