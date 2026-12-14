@@ -1,6 +1,6 @@
 import {universeLabels,type Locale} from "./i18n";
 export const categories=[
- {id:"bilimkurgu",worlds:[["dune","Dune"],["star-wars","Star Wars"],["warhammer-40k","Warhammer 40K"]]},
+ {id:"bilimkurgu",worlds:[["dune","Dune"],["star-wars","Star Wars"]]},
  {id:"fantastik",worlds:[["warcraft","Warcraft"]]},
  {id:"anime",worlds:[["frieren","Frieren"]]}
 ];

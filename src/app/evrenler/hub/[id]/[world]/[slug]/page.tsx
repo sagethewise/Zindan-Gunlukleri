@@ -1,12 +1,15 @@
+import {StarReader,starInfo} from "@/components/StarHub";
+import {starCatalog} from "@/lib/star-catalog";
 import {DuneReader,slugs,storyInfo} from "@/components/DuneHub";
 import {notFound} from "next/navigation";
 export const dynamicParams=false;
-export function generateStaticParams(){return slugs.map(slug=>({id:"bilimkurgu",world:"dune",slug}))}
+const locale="tr";
+export function generateStaticParams(){return [...slugs.map(slug=>({id:"bilimkurgu",world:"dune",slug})),...starCatalog(locale).rows.map(({slug})=>({id:"bilimkurgu",world:"star-wars",slug}))]}
 type Props={params:Promise<{id:string;world:string;slug:string}>};
-async function getSlug({params}:Props){
+async function read({params}:Props){
  const {id,world,slug}=await params;
- if(id!=="bilimkurgu"||world!=="dune")notFound();
- return slug;
+ if(id!=="bilimkurgu"||!["dune","star-wars"].includes(world))notFound();
+ return {world,slug};
 }
-export async function generateMetadata(props:Props){return storyInfo("tr",await getSlug(props))}
-export default async function Page(props:Props){return <DuneReader locale="tr" slug={await getSlug(props)}/>}
+export async function generateMetadata(props:Props){const {world,slug}=await read(props);return world==="dune"?storyInfo(locale,slug):starInfo(locale,slug)}
+export default async function Page(props:Props){const {world,slug}=await read(props);return world==="dune"?<DuneReader locale={locale} slug={slug}/>:<StarReader locale={locale} slug={slug}/>}
