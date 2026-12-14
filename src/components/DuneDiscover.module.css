@@ -189,3 +189,22 @@
 .reader .profile .bio h2{margin:18px 0 10px;font-size:clamp(21px,1.6vw,26px)}
 @media(min-width:768px) and (max-width:960px){.profile{grid-template-columns:300px minmax(0,1fr)}.idTop{gap:10px}.identity{padding:12px}}
 @media(max-width:767px){.idPhoto{max-width:140px;justify-self:center}.identity{padding:12px}.idTop{grid-template-columns:minmax(0, min(36%,140px)) minmax(0,1fr);gap:12px}.idLinks{margin-top:12px;padding-top:10px}}
+
+.identity .idBadges :global(.dd-reader-tags){margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.screenSheet{margin:22px 0 28px;border:1px solid #ffffff24;background:#19243177;border-radius:14px;overflow:hidden}
+.screenSheet details+details{border-top:1px solid #ffffff20}
+.screenSheet summary{cursor:pointer;padding:16px 18px;font-weight:650;line-height:1.4}
+.screenSheet summary::marker{color:#edbd83}
+.screenSheet summary:hover{background:#ffffff07}
+.screenBody{padding:0 18px 18px}
+.screenScores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.reader .screenSheet a{color:inherit;text-decoration:none}
+.reader .screenSheet a:hover{color:#f1c38a;text-decoration:underline}
+.screenScores a{background:#ffffff08;border:1px solid #ffffff15;border-radius:9px;display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:10px 12px;font-size:13px;line-height:1.4}
+.screenScores strong{color:#edbd83;font-size:19px}
+.screenSheet small{display:block;color:#b9c6d5;margin:9px 0 16px;font-size:12px}
+.screenCast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:8px 18px;margin:10px 0}
+.screenCast>div{display:grid;gap:2px;border-top:1px solid #ffffff15;padding:8px 0;line-height:1.4}
+.screenCast span{font-size:14px;color:#c6d1dd}
+.screenBody>a{font-size:14px}
+@media(max-width:620px){.screenScores{grid-template-columns:1fr}.screenScores a{flex-direction:row;align-items:center}.screenScores strong{font-size:16px;white-space:nowrap}.screenCast>div{display:flex;justify-content:space-between;gap:10px;font-size:14px}.screenCast span{text-align:right}.screenBody{padding:0 12px 12px}}
