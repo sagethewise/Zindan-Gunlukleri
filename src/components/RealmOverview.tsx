@@ -1,3 +1,4 @@
+import {SpoilerAlert} from "./WorldTimeline";
 import Link from "next/link";
 import {ArrowUpRight,BookOpen,Castle,ChevronDown,Compass,Flower2,GraduationCap,Map,Scale,ScrollText,Sparkles,Swords,TreeDeciduous,Users} from "lucide-react";
 import s from "./RealmOverview.module.css";
@@ -19,7 +20,7 @@ export default function RealmOverview({hub,intro,facts,topics,articles,clover}:P
  return <Link className={s.card} key={title} href={hub+"/"+articles[i].slug}>
  <span className={s.symbol}><Icon size={25} strokeWidth={1.5}/></span>
  <ArrowUpRight size={20} aria-hidden/>
- <strong>{title}</strong><span>{body}</span></Link>
+ {clover&&<SpoilerAlert locale="tr"/>}<strong>{title}</strong><span>{body}</span></Link>
  })}</div>
  </section>
 }

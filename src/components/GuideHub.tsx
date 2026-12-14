@@ -1,3 +1,4 @@
+import Spoiler from "./Spoiler";
 import {CloverArticle} from "./CloverLore";
 import {cloverBooks} from "@/lib/cloverBooks";
 import {cloverHub} from "@/lib/cloverHub";
@@ -51,6 +52,7 @@ function story(locale:Locale,world:string,slug:string){
 }
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
+ if(world==="black-clover"&&slug.startsWith("character-"))a.body={tr:"Karakterin hikâyesi, yetenekleri ve bağlantıları. Spoiler içeren bilgileri kendin açabilirsin.",en:"Character story, abilities and connections. Reveal spoilers on demand.",de:"Geschichte, Fähigkeiten und Beziehungen. Du kannst Spoiler selbst einblenden."}[locale];
  if((world==="frieren"||world==="black-clover")&&locale==="tr"&&!guide(world,"en").rows.some(r=>r.slug===slug)){
  const b=(world==="black-clover"?cloverBooks:books).find(r=>r.slug===slug);
  const title=b?.seo??a.title+" | "+guide(world,locale).name+" | Zindan Günlükleri";
@@ -88,6 +90,7 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
+ <Spoiler enabled={world==="black-clover"&&!clover} locale={locale} key={slug}>
  {clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
  <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
  {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
@@ -101,6 +104,7 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  {slug==="season-two"&&<a href="https://frieren-anime.jp/onair/">Frieren · On Air ↗</a>}
  {slug==="midnight"&&<a href="https://worldofwarcraft.blizzard.com/en-us/news/24264417">Blizzard · Midnight ↗</a>}
  
+ </Spoiler>
  </article><Link className="dd-text-link" href={back}>← {name} · {a.label}</Link></div></div>
  <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section></>}</div>
 }

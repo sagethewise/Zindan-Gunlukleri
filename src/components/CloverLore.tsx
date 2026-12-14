@@ -1,3 +1,4 @@
+import Spoiler from "./Spoiler";
 import RealmOverview from "./RealmOverview";
 import Link from "next/link";
 import {cloverBooks} from "@/lib/cloverBooks";
@@ -34,15 +35,24 @@ export function CloverArticle({book,hub}:{book:typeof cloverBooks[number];hub:st
  return <Link key={j} href={hub+links.get(word)}>{word}</Link>;
  });
  }
- return <>
- <aside className="my-6 rounded-xl border border-amber-200/30 bg-amber-950/20 p-4">{book.notice}</aside>
- {book.lines.map((line,i)=>{
- if(line==="TABLE")return <Comparison key={i} title={book.lines[i-1].replace(/^H2: /,"")} rows={book.table}/>;
+ function renderLine(line:string,i:number){
+ if(line==="TABLE")return <Comparison key={i} title={book.lines[i-2].replace(/^H2: /,"")} rows={book.table}/>;
  if(line.startsWith("H2: "))return <h2 key={i} id={"lore-"+i}>{line.includes("Hino Ülkesi")&&line.includes("Ötesi")&&<small className="block text-sm text-amber-300">Manga bilgisi</small>}{line.slice(4)}</h2>;
  if(line.startsWith("H3: "))return <h3 key={i}>{line.slice(4)}</h3>;
  const colon=line.indexOf(": ");
  return <p key={i}>{colon>0&&colon<65?<><strong>{inline(line.slice(0,colon))}</strong>{inline(line.slice(colon))}</>:inline(line)}</p>
- })}
+ }
+ const output:React.ReactNode[]=[];
+ let hidden:React.ReactNode[]|undefined;
+ let label="";
+ book.lines.forEach((line,i)=>{
+ if(line.startsWith("S: ")){label=line.slice(3);hidden=[]}
+ else if(line==="/S"){output.push(<Spoiler key={book.slug+i} label={label}>{hidden}</Spoiler>);hidden=undefined}
+ else (hidden??output).push(renderLine(line,i));
+ });
+ return <>
+ <aside className="my-6 rounded-xl border border-amber-200/30 bg-amber-950/20 p-4">{book.notice}</aside>
+ {output}
  <p><Link href={hub+"#characters"}>Black Clover Karakterler Rehberi</Link></p>
  <Link href={hub}>← Black Clover Evreni Ana Sayfasına Dön</Link>
  </>

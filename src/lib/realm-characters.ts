@@ -1051,7 +1051,7 @@ export function characters(world:string,locale:Locale){
  if(world==="black-clover"&&locale==="tr")return cloverCast.map(p=>{
  const old=original.find(x=>x.slug===p.slug);
  const peers=cloverCast.filter(x=>x.group===p.group&&x.slug!==p.slug).map(x=>x.slug);
- return {slug:p.slug,title:p.title,affiliation:p.group+" · "+p.role,body:p.body,more:p.more,
+ return {slug:p.slug,title:p.slug==="character-yuno"?"Yuno":p.title,affiliation:(p.slug==="character-yuno"?p.title+" · ":"")+p.group+" · "+p.role,body:p.body,more:p.more,
  links:[...new Set([...(old?.links??[]),...peers])].slice(0,3),read:[...new Set([...p.read,...(old?.read??[])])]};
  });
  if(world!=="frieren"||locale!=="tr")return original;

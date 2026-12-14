@@ -1,3 +1,4 @@
+import Spoiler from "./Spoiler";
 import Link from "next/link";
 import Image from "next/image";
 import type {Locale} from "@/lib/i18n";
@@ -11,17 +12,22 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  const person=characters(world,locale).find(p=>p.slug===slug);
  if(!person)return null;
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
+ const protect=world==="black-clover";
  const linked=find(person.links),reading=find(person.read);
  const image=rows.find(r=>r.slug===slug)?.image;
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>
  <Link className="dd-text-link" href={hub+"#characters"}>← {t("Karakterler","Characters","Figuren")}</Link>
  <div className={s.profile}><aside className={s.identity}>
  <div className={s.idTop}><div className={s.idPhoto}>{image&&<Image src={image} fill priority sizes="170px" alt="" className="object-cover"/>}</div>
- <div className={s.idFacts}><h1>{person.title}</h1><small>{t("Bağlantı","Connection","Verbindung")}</small><p>{person.affiliation}</p></div></div>
+ <div className={s.idFacts}><h1>{person.title}</h1>{!protect&&<><small>{t("Bağlantı","Connection","Verbindung")}</small><p>{person.affiliation}</p></>}</div></div>
  <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/></div>
- <div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>
+ {!protect&&<div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>}
  </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ <Spoiler key={slug} enabled={protect} locale={locale}>
+ {protect&&<strong>{person.affiliation}</strong>}
  <p>{person.body}</p>{person.more&&<><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2>{slug==="character-guneyin-kahramani"?<details><summary>İlk sezon sonrası spoiler</summary><p>{person.more}</p></details>:<p>{person.more}</p>}</>}
+ {protect&&linked.map(r=><p key={r.href}><Link href={r.href}>{r.title} ↗</Link></p>)}
+ </Spoiler>
  <h2>{t("Hikâyeyi takip et","Follow the story","Der Geschichte folgen")}</h2>
  {reading.map(r=><details key={r.slug}><summary>{r.title}</summary><p>{r.body}</p><Link className="dd-text-link" href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} ↗</Link></details>)}
  </article></div></div></div>
