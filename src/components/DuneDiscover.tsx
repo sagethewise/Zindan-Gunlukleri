@@ -8,7 +8,7 @@ import type {Locale} from "@/lib/i18n";
 import s from "./DuneDiscover.module.css";
 
 const duneStorage="https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/dune/";
-const duneUploaded=new Set(["buzzell","caladan","chapterhouse","giedi-prime","ginaz","ix","junction","kaitain","lampadas","lankiveil","poritrin","richese","rossak","synchrony","tleilax","wallach-ix"]);
+const duneUploaded=new Set(["ecaz","buzzell","caladan","chapterhouse","giedi-prime","ginaz","ix","junction","kaitain","lampadas","lankiveil","poritrin","richese","rossak","synchrony","tleilax","wallach-ix"]);
 function planetBackground(name:string,i:number){const slug=name.toLowerCase().replace(/\s+/g,"-");const fallback=i<5?`url(/images/dune/atlas-${i}.webp)`:`radial-gradient(circle at 43% 42%,hsl(${(i*47)%360} 32% 64%) 0%,hsl(${(i*47)%360} 35% 32%) 24%,#0d1928 26%,#080f1a 70%)`;return "linear-gradient(0deg,#080b0ded,transparent 75%),"+(duneUploaded.has(slug)?`url(${duneStorage}${slug}.webp),`:"")+fallback}
 type Item={group:number;title:string;href:string;image:string};
 export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];jump:(i:number)=>void}){
