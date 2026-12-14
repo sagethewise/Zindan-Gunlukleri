@@ -1,16 +1,21 @@
 import {universePaths,type Locale} from "./i18n";
+import {worldTitle} from "./universe-catalog";
+import {screenPages,arcPages} from "./realm-episodes";
 export const worlds=["harry-potter","lord-of-the-rings","black-clover","delicious-in-dungeon","warcraft","frieren"];
 export function guide(world:string,locale:Locale){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const i=worlds.indexOf(world),anime=i>=2&&i!==4,category=anime?"anime":"fantastik";
- const name=["Harry Potter",t("Yüzüklerin Efendisi","The Lord of the Rings","Der Herr der Ringe"),"Black Clover","Delicious in Dungeon","Warcraft","Frieren"][i];
+ const name=worldTitle(locale,world,["Harry Potter",t("Yüzüklerin Efendisi","The Lord of the Rings","Der Herr der Ringe"),"Black Clover","Delicious in Dungeon","Warcraft","Frieren"][i]);
  const base=universePaths[locale]+"/hub/"+category+"/"+world;
  const labels=[t("Evreni Keşfet","Explore","Entdecken"),"Lore",t("Karakterler","Characters","Figuren"),anime?"Manga":t("Kitaplar","Books","Bücher"),anime?"Anime":t("Filmler","Films","Filme")];
  const keys=["overview","lore","characters",anime?"manga":"books",anime?"anime":"films"];
  if(i===0){labels.push(t("Diğer","Other","Sonstiges"),t("Haberler","News","News"));keys.push("other","news")}
  if(i===4){labels[4]=t("Oyunlar","Games","Spiele");keys[4]="games";labels.push(t("Filmler","Films","Filme"));keys.push("films")}
+ if(i===0||i===1){keys.push("series");labels.push(t("Diziler","Series","Serien"))}
+ if(anime){keys.push("arcs");labels.push(t("Hikâye Yayları","Story arcs","Handlungsbögen"))}
+ if(i===2){keys.push("films");labels.push(t("Filmler","Films","Filme"))}
  const art="/images/universes/"+world;
- const row=(slug:string,group:number,img:number,title:string,body:string,more:string)=>({slug,group,title,body,more,label:labels[group],href:base+"/"+slug,image:i===0&&(slug==="hogwarts"||slug==="hbo")?"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/great-hall.webp":i===4?"/images/wow1.jpeg":i===5?art+".svg":slug==="grimoires"?art+"-five.svg":art+(img?"-"+img:"")+".webp"});
+ const row=(slug:string,group:number,img:number,title:string,body:string,more:string)=>({slug,group,title,body,more,label:labels[group],href:base+"/"+slug,image:i===0&&(slug==="hogwarts"||slug==="hbo"||slug==="harry-potter-series")?"/images/universes/great-hall.webp":i===4?"/images/wow1.jpeg":i===5?art+".svg":slug==="grimoires"?art+"-five.svg":art+(img?"-"+img:"")+".webp"});
  const data=[
  [
  row("hogwarts",1,2,t("Hogwarts’ın dört binası","The four Hogwarts houses","Die vier Häuser von Hogwarts"),t("Gryffindor cesarete, Hufflepuff sadakate, Ravenclaw öğrenmeye, Slytherin hırsa değer verir. Seçmen Şapka öğrencilerin hangi toplulukta yetişeceğini belirler.","Gryffindor values courage, Hufflepuff loyalty, Ravenclaw learning and Slytherin ambition. The Sorting Hat assigns each student a community.","Gryffindor schätzt Mut, Hufflepuff Treue, Ravenclaw Wissen und Slytherin Ehrgeiz. Der Sprechende Hut teilt die Schüler ein."),t("Harry’nin seçim sahnesine dönün. Şapka onun yeteneklerini sayarken Harry’nin kendi isteklerini dile getirmesi, aidiyet ile seçim arasındaki ilişkiyi gösterir.","Return to Harry’s sorting. As the hat lists his talents, Harry voices his own wishes. Notice how choice shapes belonging.","Bei Harrys Einteilung nennt der Hut seine Fähigkeiten. Harry äußert eigene Wünsche. Darin zeigt sich, wie Entscheidungen Zugehörigkeit prägen.")),
@@ -53,5 +58,20 @@ export function guide(world:string,locale:Locale){
  if(i===5) data[i].push(row("manga",3,0,t("İlk ciltte zaman nasıl geçiyor?","Time in volume one","Zeit im ersten Band"),t("Kanehito Yamada ve Tsukasa Abe ilk ciltte aynı yerleri yıllar sonra tekrar gösterir. Bir sayfayı çevirdiğinizde insan ömrünün önemli bir bölümü geçmiş olabilir.","Kanehito Yamada and Tsukasa Abe revisit places years apart in volume one. A turn of the page can cost a large part of a human lifetime.","Kanehito Yamada und Tsukasa Abe zeigen im ersten Band dieselben Orte nach Jahren. Beim Umblättern kann ein halbes Menschenleben vergehen."),t("Himmel’in heykelinin olduğu sayfalara dönün. Taş yüz sabit kalırken çevresindeki bitkiler ve onu hatırlayan insanlar değişir. Frieren’in mavi çiçekleri aramaya ayırdığı süreyi bu değişimle birlikte düşünün.","Revisit Himmel’s statue. The stone face stays still as plants and the people who remember him change. Consider how long Frieren searches for the blue flowers against that backdrop.","Sieh dir Himmels Statue wieder an. Das Gesicht aus Stein bleibt, Pflanzen und Menschen ändern sich. Wie lange sucht Frieren in dieser Zeit nach den blauen Blumen?")));
  if(i===5) data[i].push(row("season-two",4,0,t("İkinci sezona geçmeden önce","Before season two","Vor der zweiten Staffel"),t("16 Ocak 2026’da Japonya’da başlayan ikinci sezon öncesinde birinci sınıf büyücülük sınavının neden gerekli olduğunu hatırlayalım. Kuzey Platosu’na giden kafileye bu unvanı taşıyan bir büyücü eşlik etmeli.","Season two premiered in Japan on 16 January 2026. Recall why the first-class exam mattered. The party needs a first-class mage to travel through the Northern Plateau.","Staffel zwei startete in Japan am 16. Januar 2026. Für die Reise über das Nordplateau braucht die Gruppe einen Magier erster Klasse. Deshalb war die Prüfung wichtig."),t("İlk sezonun sonundaki Serie ve Fern görüşmesine dönün. Fern’in ödül olarak seçtiği büyü, yolda birlikte geçirecekleri sıradan günlere verdiği değeri gösterir.","Revisit Fern’s interview with Serie at the end of season one. Her choice of a reward spell shows how much she values ordinary days together on the road.","Sieh dir Ferns Gespräch mit Serie am Ende der ersten Staffel an. Der gewählte Zauber zeigt, wie wichtig Fern der gemeinsame Alltag unterwegs ist.")));
  if(i===4)data[i].push(row("film",5,0,"Warcraft (2016)",t("Duncan Jones’un filmi, Kara Geçit’in açılışını iki ailenin gözünden anlatır. Durotan halkına yeni bir yurt ararken Anduin Lothar, Stormwind’in karşılaştığı tehdidi anlamaya çalışır.","Duncan Jones follows two families as the Dark Portal opens. Durotan seeks a home for his people while Anduin Lothar investigates the threat to Stormwind.","Duncan Jones erzählt von zwei Familien, als sich das Dunkle Portal öffnet. Durotan sucht eine Heimat für sein Volk, während Anduin Lothar der Bedrohung für Sturmwind nachgeht."),t("Film ilk Warcraft oyununun dönemine dönüyor. Garona’nın insanlarla orklar arasında kurduğu bağ ve Kral Llane’in son kararı, filmin oyunlardan ayrılan hikâyesini anlamak için iyi bir başlangıç.","The film revisits the era of the first Warcraft game. Garona’s ties to humans and orcs and King Llane’s final decision offer a way into the film’s separate continuity.","Der Film kehrt in die Zeit des ersten Warcraft-Spiels zurück. Garonas Verbindung zu Menschen und Orcs und König Llanes letzte Entscheidung zeigen, wo die Verfilmung eigene Wege geht.")));
+ const li={tr:0,en:1,de:2}[locale];
+ const screens=screenPages.filter(p=>p.world===world);
+ const arcs=arcPages.filter(p=>p.world===world);
+ screens.forEach((p,k)=>{
+ const split=p.copy[li].indexOf(". ")+1;
+ const film=p.section==="films";
+ const note=p.slug==="rings-of-power"?t("Dizi, Tolkien’in İkinci Çağ’a yaydığı olayları daha kısa bir zaman çizelgesinde birleştirir. Üçüncü sezon Kasım 2026’da Prime Video’ya geldi.","The series compresses Tolkien’s Second Age into a shorter timeline. Season three arrived on Prime Video in November 2026.","Die Serie verdichtet Tolkiens Zweites Zeitalter. Die dritte Staffel erschien im November 2026 bei Prime Video."):p.slug==="harry-potter-series"?t("HBO ilk iki bölümün 25 Aralık 2026’da yayımlanacağını duyurdu. Dizinin ilk sezonu ilk kitabı izliyor.","HBO announced a two-episode premiere for 25 December 2026. Season one follows the first novel.","HBO kündigte die ersten beiden Folgen für den 25. Dezember 2026 an. Die erste Staffel folgt dem ersten Roman."):"";
+ const prefix=film&&i<2?(i===0?k<8?"Harry Potter":"Fantastic Beasts":k<3?"The Lord of the Rings":"The Hobbit")+" · "+(i===0?k<8?k+1:k-7:k%3+1)+"/"+(i===0&&k<8?8:3)+" · ":"";
+ data[i].push(row(p.slug,keys.indexOf(p.section),k%4,p.titles[li],p.copy[li].slice(0,split),prefix+p.copy[li].slice(split).trim()+(note?" "+note:"")));
+ });
+ arcs.forEach((p,k)=>{
+ const label=t("Bölüm","Episodes","Folgen")+" "+p.episode;
+ const cut=p.copy[li].indexOf(". ")+1;
+ data[i].push(row(p.slug,keys.indexOf("arcs"),k%4,p.titles[li]+" · "+label,p.copy[li].slice(0,cut),p.copy[li].slice(cut).trim()));
+ });
  return {name,base,art,category,labels,keys,rows:data[i].map((r,id)=>({...r,id}))};
 }

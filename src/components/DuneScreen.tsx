@@ -1,3 +1,4 @@
+import {screenPages} from "@/lib/realm-episodes";
 import type {Locale} from "@/lib/i18n";
 import s from "./DuneDiscover.module.css";
 type Production={title:string;id:string;cast:string;voice?:string;ratings?:[number,string,number|null,number|null]};
@@ -77,10 +78,10 @@ const films:Record<string,Production[]>={
  "star-wars/clone-wars-2003":[productions.tt0361243],
  "star-wars/droids-ewoks":[productions.tt0088510,productions.tt0088515],
  "star-wars/ninth-jedi":[productions.tt43337681,productions.tt13622982],
- "harry-potter/films":[productions.tt0241527,productions.tt0295297,productions.tt0304141,productions.tt0330373,productions.tt0373889,productions.tt0417741,productions.tt0926084,productions.tt1201607,productions.tt3183660,productions.tt4123430,productions.tt4123432],
+
  "harry-potter/hbo":[productions.tt13918446],
- "lord-of-the-rings/films":[productions.tt0120737,productions.tt0167261,productions.tt0167260,productions.tt0903624,productions.tt1170358,productions.tt2310332,productions.tt7631058],
- "black-clover/anime":[productions.tt7441658,productions.tt22868844],
+
+ "black-clover/anime":[productions.tt7441658],
  "delicious-in-dungeon/anime":[productions.tt21621494],
  "frieren/season-two":[productions.tt22248376],
  "warcraft/film":[productions.tt0803096],
@@ -95,14 +96,15 @@ const films:Record<string,Production[]>={
  "part-three":[{title:"Dune: Part Three (2026)",id:"tt31378509",cast:"Timothée Chalamet|Paul Atreides;Zendaya|Chani;Jason Momoa|Hayt;Florence Pugh|Irulan;Rebecca Ferguson|Jessica;Anya Taylor-Joy|Alia Atreides;Robert Pattinson|Scytale;Josh Brolin|Gurney Halleck;Javier Bardem|Stilgar;Charlotte Rampling|Gaius Helen Mohiam"}]
 };
 export default function RealmScreen({slug,locale,world}:{slug:string;locale:Locale;world?:string}){
- const records=films[world?world+'/'+slug:slug];if(!records)return null;
+ const page=screenPages.find(p=>p.world===world&&p.slug===slug);
+ const records=page?[productions[page.id]]:films[world?world+'/'+slug:slug];if(!records)return null;
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const date=new Intl.DateTimeFormat(locale,{dateStyle:"long",timeZone:"UTC"}).format(new Date("2026-12-14"));
  const percent=(value:number|null)=>value===null?t("Puan yok","Not rated","Keine Wertung"):locale==="tr"?"%"+value:value+"%";
  return <section className={s.screenSheet} aria-label={t("Yapım bilgileri","Production details","Produktionsdetails")}>{records.map(({title,id,cast,voice,ratings:r},i)=>{
  const imdb="https://www.imdb.com/title/"+id+"/";
  const rt="https://www.rottentomatoes.com/"+r?.[1];
- return <details key={id} open={i===0}><summary>{title} · {r?t("Oyuncular ve puanlar","Cast and ratings","Besetzung und Bewertungen"):t("Oyuncu kadrosu","Cast","Besetzung")}</summary>
+ return <details key={id} open={i===0}><summary>{page?page.titles[{tr:0,en:1,de:2}[locale]]:title} · {r?t("Oyuncular ve puanlar","Cast and ratings","Besetzung und Bewertungen"):t("Oyuncu kadrosu","Cast","Besetzung")}</summary>
  <div className={s.screenBody}>
  {r&&<><div className={s.screenScores}>
  <a href={imdb+"ratings/"} target="_blank" rel="noopener noreferrer">IMDb ↗<strong>{r[0].toLocaleString(locale,{minimumFractionDigits:1})}/10</strong></a>

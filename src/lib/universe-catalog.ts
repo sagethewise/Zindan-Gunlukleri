@@ -12,5 +12,5 @@ export function categoryParams(){return categories.map(({id})=>({id}))}
 export function worldParams(){return pairs.map(({id,world})=>({id,world}))}
 
 export function worldTitle(locale:Locale,id:string,name:string){
- return id==="lord-of-the-rings"?{tr:"Yüzüklerin Efendisi",en:name,de:"Der Herr der Ringe"}[locale]:name;
+ return id==="harry-potter"?{tr:"Hogwarts Dünyası",en:"The World of Hogwarts",de:"Die Welt von Hogwarts"}[locale]:id==="lord-of-the-rings"?{tr:"Orta Dünya",en:"Middle-earth",de:"Mittelerde"}[locale]:name;
 }

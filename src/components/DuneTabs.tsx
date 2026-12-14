@@ -57,7 +57,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const discover=star||guide?labels[0]:t("Evreni Keşfet","Explore Dune","Dune entdecken");
  const review=(r:Row)=>metadataFor(r.href).sources.includes(5);
  const kind=(r:Row)=>{const type=dune?metadataFor(r.href).story:r.group===lore?storyType(r.href.split("/").pop()??""):undefined;return type?"Lore · "+storyTypes(locale)[type]:dune&&review(r)?t("İnceleme","Analysis","Analyse"):labels[r.group]};
- const pool=rows.filter(r=>{if(!dune||!index)return !index||(r.group===index&&(index!==lore||!story||storyType(r.href.split("/").pop()??"")===story));
+ const pool=rows.filter(r=>{if(guide&&keysList[index]==="films"&&r.href.endsWith("/films"))return false;if(!dune||!index)return !index||(r.group===index&&(index!==lore||!story||storyType(r.href.split("/").pop()??"")===story));
  if(index===1)return (sub!=="reviews"&&r.group===1)||(sub!=="news"&&review(r));
  if(index===2)return !!metadataFor(r.href).story&&(!story||metadataFor(r.href).story===story);
  return r.group===index&&!review(r)});
@@ -79,6 +79,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
 </div>
  {main>0&&(dune||children.length>1&&main!==1)&&<nav aria-label={titles[main]} style={{display:"flex",flexWrap:"wrap",gap:"6px 10px",margin:"12px 0 20px"}}>{(!dune?children:main===1?Object.keys(feed):main===2?Object.keys(topics):keysList.slice(3)).map(k=><a key={k} href={"#"+k} aria-current={sub===k?"page":undefined} style={{padding:"8px 12px",borderRadius:8,fontSize:15,background:sub===k?"#ffffff18":"transparent",color:sub===k?"#f6c98a":"inherit"}}>{!dune?(k==='lore'?topics.lore:labels[keysList.indexOf(k)]):feed[k]??topics[k]??(k==="screen"?t("Sinema ve Diziler","Film & TV","Filme & Serien"):labels[keysList.indexOf(k)])}</a>)}</nav>}
  {extra?<Discover key={sub} locale={locale} rows={rows} view={sub} jump={i=>{location.hash=keysList[i]}}/>:!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
+ {guide&&keysList[index]==="films"&&rows.filter(r=>r.href.endsWith("/films")).map(r=><Link key={r.href} href={r.href} className="dd-text-link">{t("İzleme rehberi","Viewing guide","Reihenfolge")} · {r.title} ↗</Link>)}
  <div className="dd-filter">
  <label className="dd-search" style={{flex:"1 1 280px",minWidth:0}}><Search size={18}/><input aria-label={placeholder} placeholder={placeholder} value={q} onChange={e=>search(e.target.value)}/></label>
  {index===lore&&<select aria-label={t("Hikâye türü","Story type","Erzähltyp")} value={story} onChange={e=>filterStory(Number(e.target.value))}>{storyTypes(locale).map((name,i)=><option key={i} value={i} disabled={!!i&&!rows.some(r=>(dune?metadataFor(r.href).story:r.group===lore?storyType(r.href.split('/').pop()??''):0)===i)}>{name}</option>)}</select>}

@@ -50,6 +50,9 @@ export function guideInfo(locale:Locale,world:string,slug:string){
 export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug:string}){
  const {name,category,base:hub,keys,rows}=guide(world,locale);
  const a=story(locale,world,slug),root=universePaths[locale],labels=universeLabels[locale],back=hub+"#"+keys[a.group];
+ const serial=slug.startsWith("arc-")?"arcs":keys[a.group]==="films"&&slug!=="films"?"films":null;
+ const sequence=rows.filter(r=>serial?keys[r.group]===serial&&r.slug!=="films":slug==="films"?["films","series"].includes(keys[r.group])&&r.slug!==slug:["anime","season-two"].includes(slug)?r.slug.startsWith("arc-"):false);
+ const current=sequence.findIndex(r=>r.slug===slug);
  const depth=world==="lord-of-the-rings"?middleEarthDepth(slug,locale):universeDepth(world,slug,locale);
  const related=rows.filter(r=>r.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
@@ -71,8 +74,13 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
- <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p><RealmScreen world={world} slug={slug} locale={locale}/>
+ <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
  {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
+ <RealmScreen world={world} slug={slug} locale={locale}/>
+ {serial==="arcs"&&<small>{t("Bölüm aralıkları animeye göre hazırlanmış editoryal bir izleme rehberidir.","Episode ranges are an editorial guide to the anime.","Die Folgenbereiche sind eine redaktionelle Orientierung für den Anime.")}</small>}
+ {sequence.length>0&&<div className={s.bookLinks} style={{marginBlock:20}}>{sequence.map((r,j)=>current<0||Math.abs(current-j)===1?<Link key={r.slug} href={r.href}>{current>j?"← ":""}{r.title}{current<j?" →":""}</Link>:null)}</div>}
+ {slug==="harry-potter-series"&&<p><Link href={hub+"/hbo"}>{t("HBO’nun yayın duyurusu","HBO premiere announcement","HBO-Starttermin")} ↗</Link></p>}
+ {slug==="hbo"&&<p><Link href={hub+"/harry-potter-series"}>{t("Dizi sayfası","Series page","Zur Serie")} ↗</Link></p>}
  {slug==="hbo"&&<a href="https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas">HBO · Warner Bros. Discovery ↗</a>}
  {slug==="season-two"&&<a href="https://frieren-anime.jp/onair/">Frieren · On Air ↗</a>}
  {slug==="midnight"&&<a href="https://worldofwarcraft.blizzard.com/en-us/news/24264417">Blizzard · Midnight ↗</a>}
