@@ -117,3 +117,24 @@
  .atlas :global(.dd-chronicle-story):hover :global(.dd-chronicle-art){scale:1.02;filter:brightness(1.08);}
 }
 @media(prefers-reduced-motion:reduce){.atlas :is(.houseCard,.planetCardNew,.factionTile,.route,.news a,.watchCollection),.atlas .houseCard>svg,.atlas .factionIcon>svg,.atlas .news a>span{transition:none!important;transform:none!important;scale:1!important;}}
+
+.planetGridNew.previewPlanets{grid-template-columns:repeat(8,minmax(0,1fr))}
+.editorialCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.storyCard{display:flex;flex-direction:column;border:1px solid #ffffff20;background:#ffffff05;border-radius:14px;overflow:hidden;transition:border-color .2s}
+.storyCard:hover,.storyCard:focus-visible{border-color:#edbd83}
+.storyArt{display:block;position:relative;aspect-ratio:2.3;overflow:hidden}
+.storyText{padding:16px;min-width:0}
+.storyText small{display:flex;gap:8px;align-items:center;color:#edbd83;font-weight:600;font-size:13px}
+.storyText h3{font-size:18px;line-height:1.3;margin:8px 0 0}
+.storyText p{font-size:14px;line-height:1.5;margin:10px 0 0;color:#c6c9ce;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.featureFeed{grid-template-columns:1.15fr 1fr;align-items:stretch}
+.featureFeed .storyCard:first-child{grid-row:span 3}
+.featureFeed .storyCard:first-child h3{font-size:clamp(21px,2vw,29px)}
+.featureFeed .storyCard:first-child .storyArt{flex:1;min-height:170px}
+.featureFeed .storyCard:not(:first-child){flex-direction:row;align-items:stretch;min-height:118px}
+.featureFeed .storyCard:not(:first-child) .storyArt{flex:0 0 32%;aspect-ratio:auto}
+.featureFeed .storyCard:not(:first-child) h3{font-size:16px}
+.featureFeed .storyCard:not(:first-child) p{display:none}
+@media(max-width:1280px){.planetGridNew.previewPlanets{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:970px){.editorialCards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.editorialCards{grid-template-columns:1fr}.planetGridNew.previewPlanets{grid-template-columns:repeat(2,minmax(0,1fr))}.featureFeed .storyCard:first-child{grid-row:auto}.storyText{padding:13px}}
