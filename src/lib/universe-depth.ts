@@ -80,7 +80,7 @@ const entries:Record<string,Entry>={
           "Ergänzende Fähigkeiten"
         ],
         [
-          "İlk kitabın sonundaki engeller, farklı yeteneklerin önemini somutlaştırır. Satrançta Ron’un, mantık bulmacasında Hermione’nin katkısı belirleyicidir. Bu sahneler serinin ortak hareket temasını daha ilk yılda kurar.",
+          "İlk kitabın sonundaki engeller, farklı yeteneklerin önemini somutlaştırır. Satrançta Ron’un, mantık bulmacasında Hermione’nin katkısı belirleyicidir. Bu sahneler serinin birlikte hareket etmenin önemini daha ilk yıldan gösterir.",
           "The final obstacles of the first book demonstrate complementary skills: Ron contributes chess strategy and Hermione solves the logic puzzle. These scenes establish the series’ emphasis on collective action.",
           "Die letzten Hindernisse des ersten Buches zeigen ergänzende Fähigkeiten: Ron hilft beim Schach, Hermine beim Logikrätsel. Damit entsteht früh das Motiv gemeinsamen Handelns."
         ]
@@ -113,7 +113,7 @@ const entries:Record<string,Entry>={
           "Der Wendepunkt"
         ],
         [
-          "Ateş Kadehi ile anlatının ölçeği okulun dışına taşar. Üçbüyücü Turnuvası farklı büyü geleneklerini tanıtır; Zümrüdüanka Yoldaşlığı kurumların bilgi ve otorite üzerindeki etkisini işler. Bu aşamada macera romanı daha belirgin siyasi ve toplumsal bir boyut kazanır.",
+          "Ateş Kadehi ile hikâye artık okulun sınırlarını aşar. Üçbüyücü Turnuvası farklı büyü geleneklerini tanıtır; Zümrüdüanka Yoldaşlığı kurumların bilgi ve otorite üzerindeki etkisini işler. Bu aşamada macera romanı siyasi ve toplumsal sorunlar hikâyede daha fazla yer tutar.",
           "Goblet of Fire expands the story beyond school through the Triwizard Tournament. Order of the Phoenix examines institutions, information and authority. The adventure gains a more explicit political and social dimension.",
           "Feuerkelch erweitert die Handlung durch das Trimagische Turnier über die Schule hinaus. Orden des Phönix untersucht Institutionen, Information und Autorität. Das Abenteuer erhält eine politische und gesellschaftliche Dimension."
         ]
@@ -158,7 +158,7 @@ const entries:Record<string,Entry>={
           "Unterschiede zwischen Roman und Film"
         ],
         [
-          "Filmler iç monologları, okul yaşamının yan olaylarını ve bazı karakterlerin geçmişini kısaltır. Üçüncü romandaki Çapulcuların geçmişi buna iyi bir örnektir. Kitapları ve filmleri birbirinin yerine geçen kaynaklar olarak değil, farklı anlatım biçimleri olarak değerlendirmek gerekir.",
+          "Filmler iç monologları, okul yaşamının yan olaylarını ve bazı karakterlerin geçmişini kısaltır. Üçüncü romandaki Çapulcuların geçmişi buna iyi bir örnektir. Kitapları ve filmleri birbirinin yerine geçen kaynaklar olarak değil, her birini kendi anlatım dili içinde değerlendirmek daha doğru olur.",
           "The films compress inner monologue, school subplots and some character histories. The Marauders’ backstory in the third novel illustrates this. Books and films should be treated as distinct narrative forms rather than interchangeable sources.",
           "Die Filme kürzen innere Monologe, Schulnebenhandlungen und Vorgeschichten. Die Geschichte der Rumtreiber im dritten Roman ist ein Beispiel. Bücher und Filme sind verschiedene Erzählformen."
         ]
@@ -281,7 +281,7 @@ const entries:Record<string,Entry>={
           "Ein Ziel, verschiedene Voraussetzungen"
         ],
         [
-          "Asta ile Yuno aynı kilisede büyür ve Büyücü Kral olmayı ister. Yuno’nun doğal mana yeteneğine karşı Asta fiziksel eğitimle ilerler. Bu başlangıç, toplumun güç ve statü ölçütlerini iki ayrı karakter üzerinden sorgular.",
+          "Asta ile Yuno aynı kilisede büyür ve Büyücü Kral olmayı ister. Yuno’nun doğal mana yeteneğine karşı Asta fiziksel eğitimle ilerler. Bu başlangıç, toplumun gücün ve toplumsal konumun nasıl değerlendirildiğini sorgulatır.",
           "Asta and Yuno grow up at the same church and aspire to become Wizard King. Yuno has natural magical talent while Asta develops through physical training. Their contrasting starts question society’s measures of power and status.",
           "Asta und Yuno wachsen in derselben Kirche auf und wollen König der Magier werden. Yuno besitzt magisches Talent, Asta trainiert körperlich. Ihre Ausgangslagen hinterfragen gesellschaftliche Maßstäbe für Macht und Status."
         ]
@@ -305,7 +305,7 @@ const entries:Record<string,Entry>={
           "Verständnis von Führung"
         ],
         [
-          "Büyücü Kral hedefi yalnızca dövüş gücü değil toplumsal tanınma ve koruma sorumluluğu taşır. Asta’nın dayanışma arayışı ile Yuno’nun sakin kararlılığı, aynı hedefin farklı liderlik biçimleriyle takip edilebildiğini gösterir.",
+          "Büyücü Kral hedefi yalnızca dövüş gücü değil toplumun güvenini kazanmayı ve insanları korumayı da gerektirir. Asta’nın dayanışma arayışı ile Yuno’nun sakin kararlılığı, aynı hedefin farklı liderlik biçimleriyle takip edilebildiğini gösterir.",
           "The Wizard King ambition involves recognition and responsibility, not merely combat strength. Asta’s solidarity and Yuno’s quiet determination show that the same goal permits different leadership styles.",
           "Das Ziel umfasst Anerkennung und Verantwortung, nicht nur Kampfstärke. Astas Solidarität und Yunos ruhige Entschlossenheit zeigen unterschiedliche Führungsstile."
         ]
@@ -371,7 +371,7 @@ const entries:Record<string,Entry>={
           "Die Rolle der Schwarzen Stiere"
         ],
         [
-          "Yami’nin birliği, diğer ekiplerin dışladığı kişileri bir araya getirir. Noelle’in büyü kontrolüyle mücadelesi ve Asta’nın mana eksikliği, potansiyelin ilk izlenimle ölçülemeyeceğini gösterir. Takım üyelerinin kişisel sorunları, zamanla ortak güçlerinin parçasına dönüşür.",
+          "Yami’nin birliği, diğer ekiplerin dışladığı kişileri bir araya getirir. Noelle’in büyü kontrolüyle mücadelesi ve Asta’nın mana eksikliği, potansiyelin ilk izlenimle ölçülemeyeceğini gösterir. Takım üyelerinin tek başlarına aşamadıkları sorunları zamanla birlikte çözmeyi öğrenirler.",
           "Yami’s squad gathers people overlooked by other teams. Noelle’s difficulty controlling magic and Asta’s lack of mana show that first impressions cannot measure potential. Individual difficulties eventually become part of collective strength.",
           "Yamis Orden versammelt von anderen übersehene Menschen. Noelles Kontrollprobleme und Astas fehlendes Mana zeigen die Grenzen erster Eindrücke. Persönliche Schwierigkeiten werden zu gemeinsamer Stärke."
         ]
@@ -383,7 +383,7 @@ const entries:Record<string,Entry>={
           "Handlung und Kraftentwicklung"
         ],
         [
-          "İlk görevler takımın işleyişini kurarken sonraki çatışmalar krallıklar arası ilişkileri ve elflerin geçmişini açar. Yeni dönüşümler ve büyüler, karakterlerin önceki başarısızlıklarıyla bağlantılıdır. Bu nedenle yalnızca büyük dövüşleri izlemek, gelişimin nedenlerini kaçırmaya yol açabilir.",
+          "İlk görevler takımın işleyişini kurarken sonraki çatışmalar krallıklar arası ilişkileri ve elflerin geçmişini açar. Yeni dönüşümler ve büyüler, karakterlerin geçmişte yaşadığı başarısızlıkların ardından gelişir. Bu nedenle yalnızca büyük dövüşleri izlemek, gelişimin nedenlerini kaçırmaya yol açabilir.",
           "Early missions establish teamwork; later conflicts reveal relations between kingdoms and Elven history. New forms and spells connect to earlier failures. Watching only major battles can obscure why characters develop.",
           "Frühe Aufgaben etablieren Teamarbeit, spätere Konflikte zeigen Beziehungen der Königreiche und Elfengeschichte. Neue Formen und Zauber hängen mit früheren Misserfolgen zusammen. Nur große Kämpfe anzusehen lässt Entwicklungsgründe fehlen."
         ]
@@ -506,7 +506,7 @@ const entries:Record<string,Entry>={
           "Zeitsprünge"
         ],
         [
-          "İlk cilt yılları birkaç sayfada geçirerek Frieren’in zaman algısını biçimsel olarak yansıtır. İnsan karakterlerin yaşlanması, aynı mekânın değişen görüntüleriyle birlikte okunur. Böylece anlatı süreyi açıklamak yerine okura hissettirir.",
+          "İlk cilt yılları birkaç sayfada geçirerek Frieren’in zaman algısını biçimsel olarak yansıtır. İnsan karakterlerin yaşlanması, aynı mekânın değişen görüntüleriyle birlikte okunur. Böylece okur, zamanın geçtiğini yalnızca öğrenmez; bunu hisseder.",
           "Volume one passes years in a few pages, formally reflecting Frieren’s sense of time. Human ageing is read alongside changing views of familiar places. The narrative makes duration felt rather than merely explained.",
           "Band eins lässt Jahre in wenigen Seiten vergehen und spiegelt Frierens Zeitgefühl formal. Alternde Menschen stehen neben veränderten vertrauten Orten. Dauer wird erfahrbar statt nur erklärt."
         ]
@@ -563,7 +563,7 @@ const entries:Record<string,Entry>={
           "Serie und Fern"
         ],
         [
-          "Serie büyücülerin potansiyeline kendi deneyimleriyle yaklaşır. Fern’in sınavı geçmesi ve ödül tercihi, büyünün yalnızca savaş için olmadığını vurgular. Frieren’in gündelik büyülere verdiği değerin öğrencisinde farklı bir biçimde yaşadığını görürüz.",
+          "Serie büyücülerin potansiyeline kendi deneyimleriyle yaklaşır. Fern’in sınavı geçmesi ve ödül tercihi, büyünün savaştan ibaret olmadığını gösterir. Frieren’in gündelik büyülere verdiği değerin öğrencisinde farklı bir biçimde yaşadığını görürüz.",
           "Serie judges potential through her own experience. Fern’s success and reward choice underline that magic is not solely for combat. Frieren’s appreciation of everyday spells survives in her pupil in a distinct form.",
           "Serie beurteilt Potenzial anhand eigener Erfahrungen. Ferns Erfolg und Belohnungswahl zeigen, dass Magie nicht nur dem Kampf dient. Frierens Wertschätzung alltäglicher Zauber lebt in ihrer Schülerin weiter."
         ]
@@ -698,7 +698,7 @@ const entries:Record<string,Entry>={
           "Ryoko Kuis Weltenbau"
         ],
         [
-          "Canavar çizimleri, tarifler ve karakterlerin farklı fiziksel özellikleri dünya kurulumunun parçasıdır. Bir yemeğin hazırlanışı yaratığın anatomisini, bir alışkanlık ise bir halkın yaşam biçimini anlatabilir. Ayrıntılı görsel anlatım, açıklama metninin yerine geçebilecek kadar bilgi taşır.",
+          "Canavar çizimleri, tarifler ve karakterlerin farklı fiziksel özellikleri evrenin nasıl işlediğini anlatır. Bir yemeğin hazırlanışı yaratığın anatomisini, bir alışkanlık ise bir halkın yaşam biçimini anlatabilir. Ayrıntılı çizimler, uzun açıklamalara gerek kalmadan evren hakkında pek çok ayrıntı verir.",
           "Monster drawings, recipes and physical differences build the world. Preparing a meal can reveal anatomy; a habit can explain a culture. Visual storytelling conveys information without relying on lengthy exposition.",
           "Monsterzeichnungen, Rezepte und körperliche Unterschiede gestalten die Welt. Eine Mahlzeit erklärt Anatomie, eine Gewohnheit Kultur. Visuelles Erzählen vermittelt Wissen ohne lange Erklärtexte."
         ]
