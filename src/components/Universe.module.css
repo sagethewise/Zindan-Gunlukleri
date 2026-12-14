@@ -59,3 +59,8 @@ a:hover .art{transform:scale(1.05)}
 .duneTopics.duneTopics button{color:#f1e1ca;background:#251e18;border-color:#836342}
 .duneTopics.duneTopics button span{color:#f7d89e;background:#181411}
 .duneTopics.duneTopics button:hover,.duneTopics.duneTopics button[aria-pressed=true]{color:#fff4de;background:#593c24;border-color:#efbc78}
+
+.cards.cards.cards:has(> :global(.dd-hub-card):last-child:nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.cards.cards.cards:has(> :global(.dd-hub-card):last-child:nth-child(2)){grid-template-columns:minmax(0,1fr)}}
+.tabs a{padding:8px 16px;border:1px solid #8885;border-radius:24px;text-decoration:none}
+.tabs a:focus-visible{outline:2px solid #bfa672;outline-offset:3px}
