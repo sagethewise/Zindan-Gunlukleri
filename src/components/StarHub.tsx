@@ -2,11 +2,10 @@ import {pageMetadata} from "@/lib/seo";
 import {starDepth} from "@/lib/star-depth";
 import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
-import WorldMark,{sky} from "./WorldMark";
+import s from "./DuneDiscover.module.css";
 import Link from "next/link";
 import Image from "next/image";
 import {notFound} from "next/navigation";
-import {ArrowUpRight} from "lucide-react";
 import {type Locale,universePaths,universeLabels,messages,localizedPath} from "@/lib/i18n";
 import {starCatalog,keys,starBase} from "@/lib/star-catalog";
 import {designText} from "@/lib/game-hubs";
@@ -17,11 +16,10 @@ import DuneTabs from "./DuneTabs";
 export function StarHub({locale}:{locale:Locale}){
  const {labels,rows}=starCatalog(locale);
  return <>
- <section style={{background:sky("star-wars")}} className="dd-warcraft-hero dd-edition-hero dd-universe-hero" aria-labelledby="game-hub-title">
- <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="sr-only">Star Wars</h1><WorldMark world={"star-wars"}/>
- <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>
- <p className="dd-warcraft-subtitle">{{tr:"Filmler, diziler ve animasyonlarla galaksinin izini sür.",en:"Explore the galaxy through film, TV and animation.",de:"Entdecke die Galaxis in Filmen, Serien und Animationen."}[locale]}</p>
- <Link className="dd-warcraft-everpath" href={rows[0].href}>{{tr:"Başlangıç rehberi",en:"Starter guide",de:"Einstieg"}[locale]} <ArrowUpRight size={15}/></Link></div></section>
+ <section className={s.cinematicHero+" "+s.starHero} aria-labelledby="game-hub-title">
+ <h1 id="game-hub-title">{{tr:"Star Wars Evreni",en:"The Star Wars Universe",de:"Das Star-Wars-Universum"}[locale]}</h1>
+ <p>{{tr:"Uzak, çok uzak bir galakside Güç, kadim gelenekler ve özgürlük mücadelesi.",en:"In a galaxy far, far away: the Force, ancient traditions and the struggle for freedom.",de:"In einer weit, weit entfernten Galaxis: die Macht, alte Traditionen und der Kampf um Freiheit."}[locale]}</p>
+ </section>
  <DuneTabs star locale={locale} labels={labels} keysList={keys} rows={rows}/></>
 }
 function getStory(locale:Locale,slug:string){
