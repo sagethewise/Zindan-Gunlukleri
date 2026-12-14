@@ -1,6 +1,6 @@
 Bergbau: Fertigkeitsstufen, Sammelgebiete, Lehrer und Forever-Boni.
 
-**Passender Beruf:** Blacksmithing / Engineering. Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
+**Passender Beruf:** Blacksmithing / Engineering. Informationsstand: 6. Dezember 2026. Die Angaben wurden nicht durch eigene Live-Tests überprüft; eine Berechnung der Auktionshauskosten liegt nicht vor.
 
 ## Fertigkeitsplan 1–300
 
@@ -11,15 +11,11 @@ Bergbau: Fertigkeitsstufen, Sammelgebiete, Lehrer und Forever-Boni.
 | 150–225 | 125–175: Iron, Gold (155) · Arathi / Thousand Needles; 175+: Mithril |
 | 225–300 | 245–275: Mithril / Thorium; 275–300: Rich Thorium · Un'Goro / Winterspring / Eastern Plaguelands |
 
-Passendes Werkzeug mitnehmen und rechtzeitig den nächsten Rang lernen. Gebiete nach Charakterstufe wählen und Zugang im Spiel prüfen.
+Nimm das passende Werkzeug mit und lerne rechtzeitig den nächsten Berufsrang. Wähle Gebiete, die zu deiner Charakterstufe passen, und prüfe den Zugang im Spiel.
 
 ## Lehrer und besondere Voraussetzungen
 
-Mining Pick kaufen, Find Minerals aktivieren. Gelman Stonehand (Stormwind), Geofram Bouldertoe (Ironforge), Makaru (Orgrimmar); statt Darnassus Kurdram Stonehammer in Auberdine. Frühes Schmelzen kann Fertigkeit steigern; Erz- und Barrenpreise vergleichen. Iron ab 125, Rich Thorium ab 275.
-
-## Materialvorbereitung
-
-Passendes Werkzeug mitnehmen und rechtzeitig den nächsten Rang lernen. Gebiete nach Charakterstufe wählen und Zugang im Spiel prüfen.
+Kaufe eine Mining Pick und aktiviere Find Minerals. Gelman Stonehand (Stormwind), Geofram Bouldertoe (Ironforge), Makaru (Orgrimmar); statt Darnassus Kurdram Stonehammer in Auberdine. Frühes Schmelzen kann Fertigkeit steigern; Erz- und Barrenpreise vergleichen. Iron ab 125, Rich Thorium ab 275.
 
 ## Legacy und Camping
 
@@ -29,7 +25,7 @@ Die Meilensteine 150/225/300 dieses Berufs geben keine Legacy-Punkte; passende B
 
 ## Merchant’s Favor
 
-Waylaid Crates füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshändler prüfen; Craftsman's Writs steigern Ruf.
+Fülle Waylaid Crates und gib sie in den Handelslagern ab. Prüfe beim Berufshändler, welche neuen Rezepte verfügbar sind. Craftsman's Writs erhöhen deinen Ruf.
 
 [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Everpath](https://everpath.zindangunlukleri.com/)
 
