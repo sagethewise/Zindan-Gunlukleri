@@ -161,16 +161,17 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const members=profiles(locale),bio=biography(slug,locale);
  const scene:Record<string,number>={"paul-atreides":4,jessica:5,"leto-atreides":0,"duncan-idaho":7,"gurney-halleck":0,"thufir-hawat":6,chani:4,stilgar:4,"liet-kynes":3,mapes:0,"vladimir-harkonnen":6,"feyd-rautha":13,"shaddam-iv":6,irulan:8,"leto-ii":9};
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>
- <div className="dd-reader-head"><Link className="dd-text-link" href={hub+"#characters"}>← Dune · {t("Karakterler","Characters","Figuren")}</Link>
- <h1>{p.title}</h1><Tags locale={locale} ids={[0]}/>
- <div className="dd-reader-cover"><Image fill priority src={["stilgar","chani","mapes","liet-kynes"].includes(slug)?"/images/dune/atlas-0.webp":cover(scene[slug]??p.i)} alt="" sizes="(min-width:1760px) 1682px, 96vw" className="object-cover"/></div></div>
+ <Link className="dd-text-link" href={hub+"#characters"}>← Dune · {t("Karakterler","Characters","Figuren")}</Link>
  <div className={s.profile}><aside className={s.identity}>
+ <div className={s.idTop}><div className={s.idPhoto}><Image fill priority src={["stilgar","chani","mapes","liet-kynes"].includes(slug)?"/images/dune/atlas-0.webp":cover(scene[slug]??p.i)} alt="" sizes="(max-width:960px) 140px, 170px" className="object-cover"/></div>
+ <div className={s.idFacts}><h1>{p.title}</h1>
  <small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
  <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p>
- <small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>
- {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</aside>
+ </div></div>
+ <div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>
+ {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</div></aside>
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
- <p>{p.body}</p><h2>{bio.heading}</h2><p>{bio.story}</p>
+ <p>{p.body}</p><Tags locale={locale} ids={[0]}/><h2>{bio.heading}</h2><p>{bio.story}</p>
  <details><summary>{t("Hikâyenin devamı · Spoiler içerir","Later events · Spoilers","Spätere Ereignisse · Spoiler")}</summary><p>{bio.spoiler}</p></details>
  <h2>{t("Seçili eserler","Selected works","Ausgewählte Werke")}</h2>
  <div className={s.bookLinks}>{p.books.map(i=><Link key={i} href={hub+"/"+all[i].slug}>{all[i].title} ↗</Link>)}</div>
