@@ -1,6 +1,6 @@
 import WorldTimeline from "./WorldTimeline";
 import {useRef,useState,useId} from "react";
-import {Info} from "lucide-react";
+import {Info,Eye,Orbit,Wind,Swords,Brain} from "lucide-react";
 import Link from "next/link";
 import {ArrowRight,BookOpen,Film,Gamepad2,ChevronLeft,ChevronRight,ChevronDown,Bird,Crown,Shield} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
@@ -54,7 +54,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  <h2>{t("Büyük Hanedanlar","Great Houses","Die Großen Häuser")}</h2>
  <div className={s.grid}>{houses.map(([name,home,bio],i)=>{const Icon=[Bird,Shield,Crown][i];return <details key={name} className={s.house}><summary><Icon size={32}/><span><strong>{name}</strong>{home}</span><ChevronDown size={17}/></summary><p>{bio}</p></details>})}</div>
  <h2>{t("Evrenin güçleri","Powers of the Imperium","Mächte des Imperiums")}</h2>
- {factions.map(([name,bio,i])=><details className={s.power} key={name}><summary>{name}<ChevronDown size={16}/></summary><p>{bio}</p><Link href={rows[i].href}>{rows[i].title} →</Link></details>)}
+ <div className={s.factionGrid}>{factions.map(([name,bio,id],i)=>{const Icon=[Eye,Orbit,Wind,Swords,Brain][i];return <article key={name} className={s.factionTile} data-tone={i}><div className={s.factionTop}><span className={s.factionIcon}><Icon size={24} aria-hidden/></span><h3>{name}</h3></div><p>{bio}</p><Link href={rows[id].href} className={s.factionLink}>{t("Lore’u keşfet","Explore the lore","Lore entdecken")} <ArrowRight size={15}/></Link></article>})}</div>
  <div className={s.head}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2>
  <button aria-label={t("Önceki gezegen","Previous planet","Vorheriger Planet")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki gezegen","Next planet","Nächster Planet")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
  <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler ve uydular hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
