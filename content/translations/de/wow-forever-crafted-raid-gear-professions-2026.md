@@ -1,8 +1,8 @@
-WoW Forevers erste Raidphase ist auch für Handwerker interessant. **ForeverDB.nets Clientanalysen** führen 72 herstellbare Tier-1-Teile und 28 weitere hochstufige Herstellungen als getrennte Gruppen auf. Diese Datensätze können bei der Planung helfen, belegen aber keinen bereits verfügbaren Zugang zu jedem Rezept.
+Die erste Raidphase von WoW Forever ist auch für Handwerker interessant. Die **Clientanalysen von ForeverDB.net** führen 72 herstellbare Tier-1-Teile und 28 weitere Rezepte für hochstufige Gegenstände als getrennte Gruppen auf. Diese Datensätze können bei der Planung helfen, belegen aber keinen bereits verfügbaren Zugang zu jedem Rezept.
 
 Informationsstand: **1. Dezember 2026**. Wir unterscheiden nachfolgend Clientdaten, berichtete Entwicklerauskünfte und eigene Empfehlungen.
 
-## Wie verteilen sich die Herstellungen auf die Berufe?
+## Wie verteilen sich die Rezepte auf die Berufe?
 
 Die [Analyse der 72 Tier-1-Teile](https://foreverdb.net/article/crafted-tier-1-set-pieces-72-recipes-malleable-essence) und die [Untersuchung der 28 weiteren Herstellungen](https://foreverdb.net/article/level-60-epic-profession-crafts-client-files) ergeben folgende Verteilung:
 
@@ -21,7 +21,7 @@ Insgesamt 100 Datensätze bedeuten nicht, dass gerade 100 neue epische Gegenstä
 
 Viele Rezepte benötigen **Malleable Essence of Nature**. Die [Gegenstandsbeschreibung](https://www.wowhead.com/forever/item=274030/malleable-essence-of-nature) nennt das Entzaubern von Ausrüstung aus Hyjal Summit oder Barrow Deeps als Quelle.
 
-Allerdings braucht nicht jede weitere Herstellung dieses Material. ForeverDBs detaillierte Liste führt **Felblood Soul Bag** und **SAF-T Ultra Precision Scope** als Beispiele ohne Essence-Bedarf auf. Prüft das konkrete Rezept, bevor ihr eure Einkaufsliste auf einer allgemeinen Annahme aufbaut.
+Allerdings braucht nicht jede weitere Herstellung dieses Material. ForeverDBs detaillierte Liste führt **Felblood Soul Bag** und **SAF-T Ultra Precision Scope** als Beispiele ohne Essence-Bedarf auf. Prüfe das konkrete Rezept, bevor du deine Einkaufsliste auf einer pauschalen Annahme aufbaust.
 
 ## Rezeptbeispiel: Grovekeeper Trousers
 
@@ -46,15 +46,15 @@ Der [Raidstart am 9. Dezember](https://news.blizzard.com/en-gb/article/24303009/
 
 ## Unsere Vorbereitungstipps für Handwerker
 
-1. Wählt zuerst ein Teil aus, das ihr tatsächlich nutzen möchtet.
-2. Prüft den Lernweg des Rezepts und die benötigte Handwerksstation.
-3. Zieht vorhandene Materialien ab, um die fehlenden Mengen zu berechnen.
-4. Vergleicht im Auktionshaus den **Stückpreis** mit dem Gesamtpreis des Angebots.
-5. Lest vor der Entscheidung den aktuellen Tooltip im Spiel.
+1. Wähle zuerst ein Teil aus, das du tatsächlich nutzen möchtest.
+2. Prüfe, wie du das Rezept erlernst und welche Handwerksstation du benötigst.
+3. Ziehe vorhandene Materialien ab, um die fehlenden Mengen zu berechnen.
+4. Vergleiche im Auktionshaus den **Stückpreis** mit dem Gesamtpreis des Angebots.
+5. Lies vor der Entscheidung den aktuellen Tooltip im Spiel.
 
 Das ist keine Vorhersage garantierter Gewinne oder steigender Preise. Ein Budget für eigene Ausrüstung ist ein besser planbarer Anfang als Vorräte für Rezepte mit ungeklärtem Zugang.
 
-Für Rollenspielgruppen könnten Auftragsarbeiten, Materiallieferanten und Handwerkerrollen interessante Projekte ergeben. Das ist unsere Spielidee. Auf [Everpath](https://everpath.zindangunlukleri.com/) könnt ihr bestehende Berufe weiter recherchieren; damit behaupten wir keine dort bestätigten Bezugswege für die noch offenen Rezepte dieses Artikels.
+Für Rollenspielgruppen könnten Auftragsarbeiten, Materiallieferanten und Handwerkerrollen interessante Projekte ergeben. Das ist unsere Spielidee. Auf [Everpath](https://everpath.zindangunlukleri.com/) kannst du dich weiter über die verfügbaren Berufe informieren; damit behaupten wir keine dort bestätigten Bezugswege für die noch offenen Rezepte dieses Artikels.
 
 ## Quellen
 
