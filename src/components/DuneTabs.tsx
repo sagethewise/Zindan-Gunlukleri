@@ -11,7 +11,7 @@ import type {Locale} from "@/lib/i18n";
 
 type Row={title:string;body:string;group:number;id:number;href:string;image:string};
 export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:{guide?:{name:string;intro:string};star?:boolean;locale:Locale;labels:string[];keysList:string[];rows:Row[]}){
- const icons=guide?[Compass,ScrollText,Users,BookOpen,Film]:star?[Compass,Newspaper,ScrollText,BookOpen,Film,Tv,Clapperboard,Gamepad2]:[Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2];
+ const icons=guide?[Compass,ScrollText,Users,BookOpen,keysList[4]==="games"?Gamepad2:Film,ScrollText,Newspaper]:star?[Compass,Newspaper,ScrollText,BookOpen,Film,Tv,Clapperboard,Gamepad2]:[Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2];
  const Overview=star?StarDiscover:Discover;
  const [index,set]=useState(0),[q,search]=useState(""),[sort,order]=useState("default");
  const nav=useRef<HTMLElement>(null);

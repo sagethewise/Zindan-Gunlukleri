@@ -46,6 +46,7 @@ function Art({slug}:{slug:string}){
  if(categories.some(category=>category.id===slug)){
    return <div aria-hidden className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)"}}/>
  }
+ if(slug==="warcraft"||slug==="frieren"||slug==="black-clover")return <div className={styles.art} style={{backgroundImage:"url("+(slug==="warcraft"?"/images/wow1.jpeg":"/images/universes/"+(slug==="frieren"?"frieren":"black-clover-five")+".svg")+")"}}/>;
  if(slug==="star-wars"||worlds.includes(slug))return <div className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)",backgroundPosition:slug==="star-wars"?"27% center":slug==="lord-of-the-rings"?"85% center":"center"}}/>;
  if(slug==="dune")return <div className={styles.art} style={{backgroundImage:"url(/images/dune/20.webp)"}}/>;
  const art:Record<string,string>={dune:styles.desert,frieren:styles.forest,"star-wars":styles.stars,"warhammer-40k":styles.iron};

@@ -1,3 +1,4 @@
+import WorldMark,{sky} from "./WorldMark";
 import Link from "next/link";
 import Image from "next/image";
 import {notFound} from "next/navigation";
@@ -12,8 +13,8 @@ import DuneTabs from "./DuneTabs";
 export function StarHub({locale}:{locale:Locale}){
  const {labels,rows}=starCatalog(locale);
  return <>
- <section className="dd-warcraft-hero dd-edition-hero" aria-labelledby="game-hub-title">
- <div className="dd-edition-hero-art" aria-hidden style={{background:"linear-gradient(90deg,transparent 70%,#102138),url(/images/universes/star-wars.webp) 26% center/cover"}}/>
+ <section style={{background:sky("star-wars")}} className="dd-warcraft-hero dd-edition-hero" aria-labelledby="game-hub-title">
+ <WorldMark world={"star-wars"}/>
  <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="dd-portal-title">Star Wars</h1>
  <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>
  <p className="dd-warcraft-subtitle">{{tr:"Filmler, diziler ve animasyonlarla galaksinin izini sür.",en:"Explore the galaxy through film, TV and animation.",de:"Entdecke die Galaxis in Filmen, Serien und Animationen."}[locale]}</p>
