@@ -1,3 +1,5 @@
+import HogwartsArticle from "./HogwartsArticle";
+import {hogwartsArticle,hogwartsNewSlugs} from "@/lib/hogwarts-content";
 import {localizedBooks} from "@/lib/anime/books";
 import {animeHub} from "@/lib/anime/hubs";
 import AnimeArticle from "./AnimeArticle";
@@ -57,6 +59,12 @@ function story(locale:Locale,world:string,slug:string){
 }
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
+ const hp=world==="harry-potter"&&locale==="tr"?hogwartsArticle(slug):undefined;
+ if(hp){
+  const available=hogwartsNewSlugs.includes(slug)?(["tr"] as const):(["tr","en","de"] as const);
+  return {...pageMetadata({title:hp.seo,description:hp.metaDescription,locale,path:a.href,languages:Object.fromEntries(available.map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image}),title:{absolute:hp.seo}};
+ }
+ if(world==="harry-potter"&&isSpoiler(a.href))a.body={tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale];
  if((world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&slug.startsWith("character-"))a.body={tr:"Karakterin hikâyesi, yetenekleri ve bağlantıları. Spoiler içeren bilgileri kendin açabilirsin.",en:"Character story, abilities and connections. Reveal spoilers on demand.",de:"Geschichte, Fähigkeiten und Beziehungen. Du kannst Spoiler selbst einblenden."}[locale];
  if((world==="frieren"||world==="black-clover"||world==="delicious-in-dungeon")){
  const b=(locale!=="tr"?localizedBooks(world,locale):world==="delicious-in-dungeon"?meshiBooks:world==="black-clover"?cloverBooks:books).find(r=>r.slug===slug);
@@ -71,6 +79,7 @@ export function guideInfo(locale:Locale,world:string,slug:string){
 export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug:string}){
  const {name,category,base:hub,keys,rows}=guide(world,locale);
  const a=story(locale,world,slug),root=universePaths[locale],labels=universeLabels[locale],back=hub+"#"+keys[a.group];
+ const hp=world==="harry-potter"&&locale==="tr"?hogwartsArticle(slug):undefined;
  const localized=localizedBooks(world,locale).find(b=>b.slug===slug);
  const meshi=world==="delicious-in-dungeon"&&locale==="tr"?meshiBooks.findIndex(b=>b.slug===slug):-1;
  const clover=world==="black-clover"&&locale==="tr"?cloverBooks.find(b=>b.slug===slug):undefined;
@@ -89,7 +98,7 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className={s.idFacts}><small>{a.label}</small><h1>{a.title}</h1><p>{name}</p></div></div>
  <div className={s.idBadges}><RealmLabels locale={locale} world={world} section={keys[a.group]} slug={slug}/>{isSpoiler(a.href)&&<SpoilerAlert locale={locale}/>}</div>
  <div className={s.idLinks}><small>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</small>{related.map(b=><Link key={b.href} href={b.href}>{b.title} ↗</Link>)}</div></aside>
- <div className={"dd-reader-body "+s.bio}><article className="markdown-body" id="dd-article"><Spoiler enabled={world==="delicious-in-dungeon"} locale={locale}><p>{a.body}</p>
+ <div className={"dd-reader-body "+s.bio}><article className="markdown-body" id="dd-article"><Spoiler enabled={world==="delicious-in-dungeon"||(world==="harry-potter"&&isSpoiler(a.href))} locale={locale}><p>{a.body}</p>
  {depth?.sections.map((part,i)=><section key={i}><h2>{part.title}</h2><p>{part.body}</p></section>)}
  <h2>{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p>
  {depth&&<details><summary>{t("Kaynaklar","Sources","Quellen")}</summary><ul>{depth.sources.map(z=><li key={z.title}>{z.url?<a href={z.url}>{z.title} ↗</a>:z.title}</li>)}</ul></details>}
@@ -100,8 +109,8 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
- <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0} locale={locale} key={slug}>
- {localized&&locale!=="tr"?<AnimeArticle key={slug} {...{locale,world,slug,hub}}/>:meshi>=0?<MeshiArticle key={slug} index={meshi} hub={hub}/>:clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
+ <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0||(world==="harry-potter"&&!hp&&isSpoiler(a.href))} locale={locale} key={slug}>
+ {hp?<HogwartsArticle slug={slug} hub={hub}/>:localized&&locale!=="tr"?<AnimeArticle key={slug} {...{locale,world,slug,hub}}/>:meshi>=0?<MeshiArticle key={slug} index={meshi} hub={hub}/>:clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
  <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
  {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
  </>}

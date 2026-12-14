@@ -1,3 +1,4 @@
+import {hogwartsArticles} from "./hogwarts-content";
 import {localizedBooks} from "@/lib/anime/books";
 import {meshiBooks} from "./meshiBooks";
 import {cloverBooks} from "./cloverBooks";
@@ -90,6 +91,14 @@ export function guide(world:string,locale:Locale){
  data[i].push(item);
  });
  if(world==="frieren"&&locale==="tr")for(const b of books)data[i].push(row(b.slug,1,0,b.title,b.description,b.lines[0]));
+ if(i===0&&locale==="tr"){
+  for(const a of hogwartsArticles){
+   const item=row(a.slug,1,0,a.title,a.description,a.description);
+   if(a.slug==="hogwarts")item.image="/images/universes/great-hall.webp";
+   const existing=data[i].findIndex(r=>r.slug===a.slug);
+   if(existing>=0)data[i][existing]=item;else data[i].push(item);
+  }
+ }
  for(const p of characters(world,locale)){
  const source=data[i].find(r=>r.slug===p.read[0])??data[i][0];
  data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:source.image});

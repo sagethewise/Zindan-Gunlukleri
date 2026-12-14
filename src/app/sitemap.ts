@@ -1,3 +1,4 @@
+import {hogwartsNewSlugs} from "@/lib/hogwarts-content";
 import {allHubs} from "@/lib/game-hubs";
 import type {MetadataRoute} from "next";
 import {localizedPath,locales,universePaths,type Section} from "@/lib/i18n";
@@ -33,8 +34,9 @@ export default function sitemap():MetadataRoute.Sitemap{
   for(const slug of slugs)suffixes.push(prefix+"/"+slug);
  }
  for(const suffix of new Set(suffixes)){
-  const languages={...Object.fromEntries(locales.map(l=>[l,origin+universePaths[l]+suffix])),"x-default":origin+universePaths.tr+suffix};
-  for(const l of locales)pages.push({url:origin+universePaths[l]+suffix,alternates:{languages}});
+  const available=suffix.startsWith("/hub/fantastik/harry-potter/")&&hogwartsNewSlugs.some(slug=>suffix.endsWith("/"+slug))?locales.filter(l=>l==="tr"):locales;
+  const languages={...Object.fromEntries(available.map(l=>[l,origin+universePaths[l]+suffix])),"x-default":origin+universePaths.tr+suffix};
+  for(const l of available)pages.push({url:origin+universePaths[l]+suffix,alternates:{languages}});
  }
  return pages;
 }

@@ -1,0 +1,621 @@
+{
+  "hub": {
+    "heading": "Hogwarts, Asa İlmi ve Kadim Tarih",
+    "seo": "Harry Potter Evreni: Hogwarts, Büyü Sistemi ve Lore | Zindan Günlükleri",
+    "description": "Harry Potter (Büyücülük Dünyası) evrenindeki Hogwarts binaları, Asa İlmi, Hortkuluklar, sihirli yaratıklar ve Büyücülük Savaşları kronolojisi rehberleri.",
+    "intro": [
+      "Muggle (büyü dışı) dünyasının hemen yanı başında, yalnızca doğru tuğlaya dokunanların veya dokuz üç çeyrek peronundan geçenlerin görebildiği gizli bir evren uzanır. *Harry Potter* evreni, modern fantastik edebiyatın en kapsamlı ve en katmanlı dünyalarından biridir. İlk bakışta bir büyücülük okulunda geçen gençlik hikâyesi gibi görünse de derinlere inildikçe; bin yıllık Hogwarts tarihi, katı büyü yasaları, safkanlık ideolojisinin yol açtığı kanlı savaşlar ve ruhu parçalamaya kadar uzanan Karanlık Sanatlar ile karşılaşılır.",
+      "Bu diyar, yalnızca asalarla savrulan büyülerden ibaret değildir; Asa İlmi'nin karmaşık sadakat kuralları, Sihir Bakanlığı'nın bürokratik yapısı, sihirli yaratıkların ekolojisi ve Ölüm Yadigârları'nın kadim efsanesi bu dünyayı canlı kılar. Zindan Günlükleri'nin bu köşesinde, kitap ve film detaylarını bir araya getirerek Büyücülük Dünyası'nın coğrafyasını, büyü mekaniklerini, yaratıklarını ve tam kronolojisini mercek altına alıyoruz."
+    ],
+    "facts": [
+      [
+        "Alt Tür",
+        "Şehir Fantezisi (Urban Fantasy), Yüksek Fantezi, Gizem ve Macera"
+      ],
+      [
+        "Ana Çatışma",
+        "Safkanlık ideolojisi, Lord Voldemort ve Ölüm Yiyenler'e karşı Büyücülük Savaşları"
+      ],
+      [
+        "Büyü Sistemi",
+        "Asa İlmi (Wandlore), sözlü/sözsüz büyüler, İksircilik, Biçim Değiştirme ve Karanlık Sanatlar"
+      ],
+      [
+        "Öne Çıkan Bölgeler",
+        "Hogwarts, Diagon Yolu, Hogsmeade, Sihir Bakanlığı, Azkaban, Godric's Hollow"
+      ],
+      [
+        "Temel Irklar ve Varlıklar",
+        "Büyücüler, Muggle'lar, Ev Cinleri, Cincüceler (Goblinler), Atadamlar, Devler, Ruh Emiciler"
+      ],
+      [
+        "Ana Kurumlar",
+        "Sihir Bakanlığı, Hogwarts ve büyücülük toplumunun örgütleri"
+      ]
+    ],
+    "topics": [
+      [
+        "Büyü Sistemi ve Asa İlmi",
+        "Asa İlmi, büyünün sınırları, lanetler ve ileri düzey büyülerin kuralları."
+      ],
+      [
+        "Hogwarts ve Büyü Dünyası Coğrafyası",
+        "Hogwarts’ın dört binası, büyü coğrafyası ve dünyanın diğer büyü okulları."
+      ],
+      [
+        "Sihirli Yaratıklar Rehberi",
+        "Büyülü türler ve Sihir Bakanlığı’nın sınıflandırma sistemi."
+      ],
+      [
+        "Ölüm Yadigârları ve Büyücülük Savaşları Kronolojisi",
+        "Hogwarts’ın kuruluşundan Büyücülük Savaşları’na uzanan tarih."
+      ]
+    ]
+  },
+  "articles": [
+    {
+      "slug": "buyu-sistemi",
+      "title": "Büyü Sistemi ve Asa İlmi",
+      "fullTitle": "Harry Potter Evreninde Büyü Sistemi: Asa İlmi, Lanetler ve Hortkuluklar",
+      "seo": "Harry Potter Büyü Sistemi: Asa İlmi ve Hortkuluklar | Zindan Günlükleri",
+      "description": "Asa İlmi, büyünün sınırları, lanetler ve ileri düzey büyülerin kuralları.",
+      "metaDescription": "Harry Potter evreninde büyü nasıl çalışır? Asa İlmi kuralları, Gamp'in Yasası, Affedilemez Lanetler, Hortkuluk mekaniği ve ileri seviye büyüler rehberi.",
+      "sections": [
+        {
+          "heading": "",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "*Harry Potter* evreninde büyü, doğuştan gelen genetik bir yetenektir; ancak ham büyü enerjisi tek başına kontrolsüz ve tehlikelidir. Bir büyücünün potansiyelini gerçek bir sanata dönüştürmesi için kesin telaffuz, doğru asa hareketi, zihinsel odaklanma ve niyetin bir araya gelmesi gerekir. Üstelik bu evrende büyü her şeye kadir değildir; evrenin kendi içinde çiğnenemeyen katı fiziksel ve ahlaki yasaları vardır.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Asa İlmi'nin gizemli sadakat kurallarından Biçim Değiştirme'nin istisnalarına, ruhu parçalayan Hortkuluklardan Affedilemez Lanetler'e kadar Büyücülük Dünyası'nın temel kurallarını inceliyoruz.",
+          "spoiler": false
+        },
+        {
+          "heading": "Asa Büyücüyü Seçer: Asa İlmi (Wandlore) ve Sadakat Kuralları",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Ünlü asa yapımcısı Garrick Ollivander'ın da belirttiği gibi, **\"Asa büyücüyü seçer.\"** Bir asa yalnızca ahşaptan ibaret bir kanal değil; neredeyse bilinçli, sahibiyle birlikte öğrenen ve evrimleşen sihirli bir araçtır.",
+          "spoiler": false
+        },
+        {
+          "heading": "Asa Çekirdekleri (Üç Üstün Çekirdek)",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Ollivander'ın Britanya'da kullandığı üç temel çekirdek türü, asanın karakterini doğrudan belirler:",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Tekboynuz Kılı (Unicorn Hair):** En tutarlı büyüleri üretir, Karanlık Sanatlar'a dönmesi en zor çekirdektir ve ilk sahibine son derece sadıktır. Ancak ham güç bakımından diğer ikisinin gerisinde kalabilir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Ejderha Yüreği Teli (Dragon Heartstring):** En yüksek büyü gücüne sahip, gösterişli büyüler yapabilen ve en hızlı öğrenen çekirdektir. Ancak mizacı değişkendir, Karanlık Sanatlar'a kolayca yatkınlık gösterebilir ve kazanan yeni sahibine hızla sadakat değiştirebilir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Anka Kuşu Tüyü (Phoenix Feather):** En nadir çekirdek türüdür. En geniş büyü yelpazesine sahiptir ancak kontrol edilmesi ve güveninin kazanılması en zor olanıdır; bazen kendi inisiyatifiyle hareket edebilir. Harry Potter ve Lord Voldemort'un asaları aynı anka kuşunun (Fawkes) ikiz tüylerini taşır.",
+          "spoiler": true
+        },
+        {
+          "heading": "Asanın Sadakat Değiştirmesi",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Bir büyücü başka bir büyücüyü düelloda yenip silahsız bıraktığında (veya öldürdüğünde), mağlup olanın asası çoğunlukla galip gelene sadakatini devreder. Özellikle efsanevi **Mürver Asa**, gücüne mutlak saygı duyduğu için yalnızca kendisini yenen efendisine tam itaat eder. Başkasının sadakatini kazanmadığınız bir asayla büyü yapmak mümkündür, ancak sonuçlar asla kendi asanız kadar verimli olmaz.",
+          "spoiler": false
+        },
+        {
+          "heading": "Büyünün Sınırları: Gamp'in Temel Biçim Değiştirme Yasasının 5 İstisnası",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Büyücüler neden yoktan altın veya yiyecek var ederek tüm yoksulluğu bitiremiyor? Bu sorunun cevabı **Gamp'in Temel Biçim Değiştirme Yasası**nda yatar. Bu yasaya göre büyüyle yoktan var edilemeyecek beş temel şey vardır. Kitaplarda bunlardan ilki ve en belirgini açıkça tanımlanmıştır: **Yiyecek.**",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Yiyecek Kuralı:** Büyüyle yoktan lezzetli bir yemek yaratılamaz. Ancak elinizde zaten bir yiyecek varsa miktarını artırabilir, bozulmasını önleyebilir, başka bir yerden çağırabilir veya pişirebilirsiniz.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Ölüm ve Aşk Sınırı:** Gamp'in yasasının ötesinde, evrenin en temel metafizik sınırı şudur: **Hiçbir büyü gerçek anlamda ölüleri hayata döndüremez** (Diriltme Taşı bile yalnızca ruhların soluk birer gölgesini çağırır) ve **hiçbir iksir veya büyü gerçek aşkı yaratamaz** (Amortentia yalnızca takıntı üretir).",
+          "spoiler": false
+        },
+        {
+          "heading": "Karanlık Sanatlar ve Üç Affedilemez Lanet",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Sihir Bakanlığı tarafından kullanımı ömür boyu Azkaban hapsiyle cezalandırılan üç lanet, yalnızca sözleri söylemekle çalışmaz; büyücünün karşısındakine zarar vermeyi gerçekten ve içtenlikle **istemesi** gerekir:",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "1. **Imperius Laneti (*Imperio*):** Kurbanın iradesini tamamen ele geçirerek onu büyücünün kuklasına dönüştürür. Güçlü bir iradeye sahip büyücüler (örneğin Harry Potter) zihinsel dirençle bu laneti kırabilir.\n2. **Cruciatus Laneti (*Crucio*):** Kurbana dayanılmaz bir fiziksel işkence çektirir. Uzun süre maruz kalmak kalıcı akıl sağlığı kaybına yol açar (Neville Longbottom'ın anne ve babası bu lanetle akıl sağlıklarını yitirmiştir).\n3. **Öldüren Lanet (*Avada Kedavra*):** Yeşil bir ışık parıltısıyla hedefi anında ve iz bırakmadan öldürür. Bilinen hiçbir karşı büyüsü veya kalkanı yoktur; yalnızca fiziksel engellerin arkasına saklanarak veya kadim **sevgi fedakârlığı korumasıyla** (Lily Potter'ın Harry için yaptığı gibi) durdurulabilir.",
+          "spoiler": true
+        },
+        {
+          "heading": "Hortkuluk Nedir? Ruh Bölme Mekaniği ve Voldemort'un 7 Hortkuluğu",
+          "markdown": "**Hortkuluk (Horcrux)**, Karanlık Sanatlar'ın en iğrenç ve en yasaklı uygulamasıdır. Bir büyücünün ölümsüzlüğe ulaşmak için kendi ruhunu parçalayıp bir parçasını fiziksel bir nesneye (veya canlıya) hapsetmesidir.\n\n- **Nasıl Yapılır?** Ruhu bölmek için doğanın en büyük suçu olan **cinayet** işlenmesi gerekir. Cinayet ruhu yırttıktan sonra karanlık bir ritüelle o parça seçilen nesneye mühürlenir. Bedeni yok edilse bile Hortkuluk sağlam kaldığı sürece büyücünün ruhu dünyaya bağlı kalır.\n- **Nasıl Yok Edilir?** Bir Hortkuluk sıradan büyülerle kırılamaz; yalnızca büyülü olarak onarılamayacak derecede yıkıcı araçlarla (Basilisk zehri, bu zehri emmiş Gryffindor'un Kılıcı veya Zebani Ateşi / *Fiendfyre*) yok edilebilir.",
+          "spoiler": true
+        },
+        {
+          "heading": "Lord Voldemort'un Hortkulukları Tablosu",
+          "markdown": "| Hortkuluk Nesnesi                  | Kökeni / Önemi                         | Kim Tarafından ve Nasıl Yok Edildi?                      |\n| ---------------------------------- | -------------------------------------- | -------------------------------------------------------- |\n| **Tom Riddle'ın Günlüğü**          | Voldemort'un gençlik anıları           | Harry Potter (Basilisk dişi ile)                         |\n| **Marvolo Gaunt'un Yüzüğü**        | Peverell ailesi mirası (Diriltme Taşı) | Albus Dumbledore (Gryffindor'un Kılıcı ile)              |\n| **Salazar Slytherin'in Madalyonu** | Hogwarts kurucusu mirası               | Ron Weasley (Gryffindor'un Kılıcı ile)                   |\n| **Helga Hufflepuff'ın Kupası**     | Hogwarts kurucusu mirası               | Hermione Granger (Basilisk dişi ile)                     |\n| **Rowena Ravenclaw'ın Diademi**    | Hogwarts kurucusu mirası               | Vincent Crabbe'in başlattığı Zebani Ateşi ile            |\n| **Harry Potter (İstemsiz)**        | 1981'deki saldırıda kopan ruh parçası  | Lord Voldemort (Yasak Orman'da kendi Öldüren Laneti ile) |\n| **Nagini (Yılan)**                 | Voldemort'un sadık dev yılanı          | Neville Longbottom (Gryffindor'un Kılıcı ile)            |",
+          "spoiler": true
+        },
+        {
+          "heading": "İleri Seviye Büyüler: Patronus, Animagus ve Zihin Büyüleri",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Patronus Büyüsü (*Expecto Patronum*):** Büyücünün en mutlu anısına odaklanarak çağırdığı, Ruh Emicileri ve Lethifoldları kovan pozitif enerji koruyucusudur. Usta büyücülerde belirli bir hayvan formuna (*Cismani Patronus*) bürünür ve iletişim aracı olarak da kullanılabilir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Animagus:** İksir kullanmadan kendi iradesiyle belirli bir hayvana dönüşebilme sanatıdır. Süreci son derece tehlikeli ve uzundur; bu nedenle Sihir Bakanlığı'na kayıt zorunludur (Minerva McGonagall kayıtlı, Çapulcular ve Rita Skeeter ise kayıtsız Animaguslardır).",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "markdown": "- **Zihnefend ve Zihinbend (Legilimency & Occlumency):** Zihnefend, karşısındakinin zihnini ve anılarını okuma; Zihinbend ise zihnini dış müdahalelere karşı kapatma sanatıdır. Severus Snape ve Albus Dumbledore bu iki alanda zirvededir.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "markdown": "- **Sözsüz ve Asasız Büyü:** İleri düzey büyücüler, rakibe ne yapacaklarını belli etmemek için büyüyü zihinlerinden geçirerek **sözsüz** yapabilirler. Asasız büyü ise yalnızca olağanüstü güçlü büyücülerin veya Afrika'daki Uagadou Okulu öğrencilerinin ustalaşabildiği nadir bir yetenektir.",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "slug": "hogwarts",
+      "title": "Hogwarts ve Büyü Dünyası Coğrafyası",
+      "fullTitle": "Hogwarts ve Büyü Dünyası Coğrafyası: 4 Bina, Gizli Odalar ve Diğer Okullar",
+      "seo": "Hogwarts Binaları, Gizli Odalar ve Büyü Okulları | Zindan Günlükleri",
+      "description": "Hogwarts’ın dört binası, büyü coğrafyası ve dünyanın diğer büyü okulları.",
+      "metaDescription": "Hogwarts'ın 4 binası, İhtiyaç Odası, Sırlar Odası, Diagon Yolu, Azkaban ve dünyanın diğer büyük büyücülük okulları (Beauxbatons, Durmstrang) rehberi.",
+      "sections": [
+        {
+          "heading": "",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "*Harry Potter* evreni, Muggle dünyasıyla aynı gezegeni paylaşır ancak karmaşık gizleme büyüleri sayesinde tamamen ayrı bir harita üzerinde yaşar. İskoçya'nın sarp dağlarında saklı duran **Hogwarts Cadılık ve Büyücülük Okulu**'ndan Londra'nın göbeğindeki Diagon Yolu'na, Kuzey Denizi'ndeki korkunç Azkaban kalesinden dünyanın dört bir yanına yayılmış diğer büyü akademilerine kadar Büyücülük Dünyası'nın coğrafyasını inceliyoruz.",
+          "spoiler": false
+        },
+        {
+          "heading": "Hogwarts'ın Mimarisi ve Koruma Büyüleri",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "İskoçya'da bir gölün kıyısında yükselen Hogwarts Şatosu, haritalara işlenemez (*Haritalanamazlık Büyüsü*). Bir Muggle şatoya yaklaştığında tek gördüğü şey, üzerinde *\"Tehlike – Girilmez\"* tabelası asılı yıkık bir harabedir; ayrıca aniden çok önemli bir işini unuttuğunu hatırlayıp oradan uzaklaşır.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Canlı Mimari:** Şatodaki 142 merdivenin bazıları günlere göre yön değiştirir, bazılarında ise üzerinden atlanması gereken kayıp basamaklar vardır. Portrelerdeki figürler birbirlerinin çerçevelerini ziyaret eder ve şatonun içinde **cisimlenmek (Apparition)** mümkün değildir.",
+          "spoiler": false
+        },
+        {
+          "heading": "Hogwarts'ın Dört Binası (Kurucular, Değerler ve Hayaletler)",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Hogwarts öğrencileri, okulun ilk gününde dört kurucunun zihnini taşıyan **Seçmen Şapka** tarafından yeteneklerine ve değer verdikleri erdemlere göre dört binaya ayrılır:",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "| Bina           | Kurucu            | Sembol ve Renkler       | Öne Çıkan Değerler                             | Bina Hayaleti          | Ortak Salon Konumu                                 |\n| -------------- | ----------------- | ----------------------- | ---------------------------------------------- | ---------------------- | -------------------------------------------------- |\n| **Gryffindor** | Godric Gryffindor | Aslan / Kırmızı – Altın | Cesaret, yiğitlik, şövalyelik ve kararlılık    | Neredeyse Kafasız Nick | Gryffindor Kulesi (Şişman Hanım portresi arkası)   |\n| **Slytherin**  | Salazar Slytherin | Yılan / Yeşil – Gümüş   | Hırs, kurnazlık, liderlik ve beceriklilik      | Kanlı Baron            | Zindanlar (Kara Göl'ün altı)                       |\n| **Ravenclaw**  | Rowena Ravenclaw  | Kartal / Mavi – Bronz   | Zekâ, bilgelik, yaratıcılık ve öğrenme tutkusu | Gri Leydi (Helena)     | Ravenclaw Kulesi (Bilmece soran kapı tokmağı)      |\n| **Hufflepuff** | Helga Hufflepuff  | Porsuk / Sarı – Siyah   | Adalet, sadakat, çalışkanlık ve sabır          | Şişman Keşiş           | Mutfakların hemen yanı (Varillere ritimle vurarak) |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "markdown": "*(Not: Kitaplarda Ravenclaw'ın sembolü kartal, renkleri mavi-bronz iken; filmlerde kuzgun ve mavi-gümüş olarak uyarlanmıştır.)*",
+          "spoiler": false
+        },
+        {
+          "heading": "Okulun Gizli Mekânları: İhtiyaç Odası, Sırlar Odası ve Yasak Orman",
+          "markdown": "- **İhtiyaç Odası (Room of Requirement):** Yedinci katta, Barnabas'ın Trolleri eğitmeye çalışmasını gösteren duvar halısının karşısında yer alır. Kişi önünden üç kez geçip o an gerçekten neye ihtiyacı olduğuna odaklandığında kapısı belirir ve oda tam o amaca uygun hâle bürünür (Dumbledore'un Ordusu için eğitim salonu, gizli eşyalar için dev bir depo veya kaçış tüneli gibi).\n- **Sırlar Odası (Chamber of Secrets):** Salazar Slytherin'in okuldan ayrılmadan önce gizlice inşa ettiği, yalnızca Çatalağız (yılan dili) konuşabilen varisi tarafından açılabilen yeraltı odasıdır. Girişi ikinci kattaki Mızmız Myrtle'ın tuvaletindedir ve içinde bin yıllık bir **Basilisk** barındırır.\n- **Yasak Orman:** Şatonun sınırlarını çevreleyen, öğrencilerin girmesinin kesinlikle yasak olduğu kadim ormandır. Atadamlar, Tekboynuzlar, Testraller, Hipogrifler ve Aragog'un dev örümcek (Akromantula) kolonisine ev sahipliği yapar.",
+          "spoiler": true
+        },
+        {
+          "heading": "Britanya Büyü Dünyasının Önemli Noktaları",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Diagon Yolu (Diagon Alley):** Londra'daki Çatlak Kazan barının arka duvarından geçilen, büyücülerin alışveriş merkezidir. Cincücelerin işlettiği **Gringotts Büyücü Bankası**, Ollivander'ın Asa Dükkânı ve Weasley Büyücü Şakaları buradadır. Yan sokağı olan **Knockturn Yolu** ise Karanlık Sanatlar ticaretinin merkezidir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Hogsmeade:** Britanya'daki **tamamen büyücülerden oluşan tek köydür.** Üç Süpürge hanı, Balyumruk şekerci dükkânı ve kasabanın dışındaki ürkütücü **Bağıran Baraka** (bir zamanlar Remus Lupin'in dönüşümleri için inşa edilmiştir) burada bulunur.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "markdown": "- **Sihir Bakanlığı:** Londra'nın yeraltında yer alan yönetim merkezidir. Ziyaretçiler bozuk bir telefon kulübesinden *\"62442\"* (MAGIC) tuşlayarak içeri iner. En gizemli katı, zaman, ölüm, düşünce ve kehanetlerin incelendiği **Esrar Dairesi**dir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Azkaban:** Kuzey Denizi'nin ortasında, 15. yüzyılda karanlık büyücü Ekrizdis tarafından inşa edilmiş ada hapishanesidir. Yüzyıllar boyunca **Ruh Emiciler** tarafından korunmuş, 2. Büyücülük Savaşı'ndan sonra muhafızlığı Seherbazlara devredilmiştir.",
+          "spoiler": true
+        },
+        {
+          "heading": "Britanya'nın Ötesi: Dünyanın Diğer Büyük Büyü Okulları",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Büyücülük eğitimi yalnızca Hogwarts ile sınırlı değildir. Dünya genelinde Uluslararası Büyücüler Konfederasyonu tarafından tanınan başlıca büyük okullar şunlardır:",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Beauxbatons Sihir Akademisi (Fransa):** Pireneler'de göz alıcı bir sarayda yer alır. Zarafeti, iksir ustalığı ve Fransız/İspanyol/Portekiz öğrencileriyle tanınır.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Durmstrang Enstitüsü (Kuzey Avrupa):** Konumu en sıkı korunan okuldur. Karanlık Sanatlar'a karşı savunma yerine doğrudan Karanlık Sanatlar'ın kendisini öğretmesiyle ve yalnızca safkan/melez öğrencileri kabul etmesiyle ünlenmiştir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Ilvermorny Cadılık ve Büyücülük Okulu (ABD):** Massachusetts'teki Greylock Dağı'nda kuruludur. Hogwarts gibi dört binaya (Boynuzlu Yılan, Wampus, Yıldırım Kuşu ve Pukwudgie) ayrılır.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Mahoutokoro (Japonya):** Volkanik bir adanın zirvesindeki yeşim sarayda bulunur. Öğrencilerin cübbeleri büyü yetenekleri arttıkça renk değiştirir (altın en yüksek seviyedir, Karanlık Sanatlar'a bulaşanların cübbesi beyaza döner).",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Uagadou (Uganda / Afrika):** Dünyanın en büyük büyü okuludur. Öğrencileri asa kullanmadan **asasız büyü**, astronomi, simya ve Animagus dönüşümü konusunda olağanüstü ustalık kazanır.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Castelobruxo (Brezilya):** Amazon yağmur ormanlarının derinliklerinde, altın taşlardan yapılmış tapınak benzeri bir okuldur; Bitkibilim ve Büyülü Yaratıkların Bakımı alanında dünya lideridir.",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "slug": "sihirli-yaratiklar",
+      "title": "Sihirli Yaratıklar Rehberi",
+      "fullTitle": "Sihirli Yaratıklar Rehberi: Ruh Emiciler, Testraller ve Bakanlık Sınıfları",
+      "seo": "Harry Potter Sihirli Yaratıklar: Ruh Emiciler ve Testraller | Zindan Günlükleri",
+      "description": "Büyülü türler ve Sihir Bakanlığı’nın sınıflandırma sistemi.",
+      "metaDescription": "Harry Potter evrenindeki sihirli yaratıklar, Sihir Bakanlığı X-XXXXX tehlike sınıfları, Ruh Emiciler, Testraller, Anka Kuşları, Ev Cinleri ve Basilisk rehberi.",
+      "sections": [
+        {
+          "heading": "",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Büyücülük Dünyası yalnızca büyücülerden oluşmaz; ormanların derinliklerinden göllerin dibine, şatoların zindanlarından bulutların üzerine kadar yüzlerce farklı büyülü türle doludur. Sihir Bakanlığı, bu devasa ekolojiyi kontrol altında tutmak ve Muggle'lardan gizlemek için katı sınıflandırma yasaları oluşturmuştur.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Bakanlığın beş kademeli tehlike ölçeğinden yalnızca ölümü görenlerin seçebildiği Testrallere, mutluluğu emen Ruh Emicilerden Ev Cinlerinin hukuki statüsüne kadar evrenin en ikonik yaratıklarını inceliyoruz.",
+          "spoiler": false
+        },
+        {
+          "heading": "Sihir Bakanlığı Sınıflandırması: Varlık, Yaratık ve Ruh Ayrımı",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Sihir Bakanlığı, büyülü dünyadaki tüm canlıları üç ana hukuki kategoriye ayırır:",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "1. **Varlıklar (Beings):** Büyü toplumunun yasalarını anlayabilecek ve bu yasaların şekillenmesine katılabilecek zekâya sahip canlılar (Büyücüler, Cincüceler, Vampirler, Veela'lar, Ev Cinleri).\n2. **Yaratıklar (Beasts):** Yasaları anlayamayan veya insanlarla aynı statüde yer almayı kendi iradesiyle reddeden canlılar (Ejderhalar, Hipogrifler; ayrıca **Atadamlar** ve **Deniz Halkı**, vampirler ve cadılarla aynı sınıfta anılmamak için kendi istekleriyle \"Yaratık\" statüsünü seçmişlerdir).\n3. **Ruhlar (Spirits):** Hayaletler ve Hortlaklar (Peeves gibi).",
+          "spoiler": false
+        },
+        {
+          "heading": "Bakanlık Tehlike Derecelendirmesi (X – XXXXX)",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "| Derece    | Anlamı                                  | Örnek Yaratıklar                                                    |\n| --------- | --------------------------------------- | ------------------------------------------------------------------- |\n| **X**     | Sıkıcı / Zararsız                       | Flobberworm (Pıtrak Solucanı), Horklump                             |\n| **XX**    | Zararsız / Evcilleştirilebilir          | Peri, Gulyabani, Puffskein                                          |\n| **XXX**   | Yetkin bir büyücü başa çıkabilir        | Hipogrif, Niffler (Burnuk), Cin Perisi                              |\n| **XXXX**  | Tehlikeli / Uzmanlık ve yetenek gerekir | Anka Kuşu, Testral, Tekboynuz, Atadam                               |\n| **XXXXX** | Bilinen büyücü katili / Eğitilemez      | Basilisk, Ejderhalar, Akromantula, Kurtadam (dönüşüm anında), Nundu |",
+          "spoiler": false
+        },
+        {
+          "heading": "Karanlık ve Gizemli Varlıklar: Ruh Emiciler, Böcürtler ve Testraller",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Ruh Emiciler (Dementors):** Büyücülük Dünyası'nın en korkutucu varlıklarıdır. Aslında biyolojik olarak doğmaz, çürüme ve umutsuzluğun yoğunlaştığı yerlerde mantar gibi ürerler. Yaklaştıklarında hava donar, çevredeki tüm mutluluğu ve güzel anıları emerler. En ölümcül silahları olan **Ruh Emici Öpücüğü**, kurbanın ruhunu bedeninden çekip alarak onu ölümden beter, boş bir kabuğa dönüştürür. Yalnızca **Patronus Büyüsü** ile uzaklaştırılabilirler.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Böcürtler (Boggarts):** Karanlık ve kapalı alanlarda (dolaplar, yatak altları) saklanan şekil değiştiricilerdir. Kimse gerçek formunu bilmez; çünkü karşısına çıkan kişinin **en çok korktuğu şeyin** şekline bürünürler. Kahkaha ile yok edilirler (*Riddikulus* büyüsü).",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Testraller (Thestrals):** İskeletimsi, kanatlı ve siyah atlardır. Uğursuz oldukları yönünde batıl inançlar olsa da aslında son derece zeki, nazik ve kusursuz yön duygusuna sahip yaratıklardır. En çarpıcı özellikleri, **yalnızca birinin ölümüne bizzat tanık olmuş ve bu ölümü duygusal olarak kavramış kişiler** tarafından görülebilmeleridir.",
+          "spoiler": false
+        },
+        {
+          "heading": "Sadık ve Büyülü Dostlar: Anka Kuşları, Hipogrifler ve Ev Cinleri",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Anka Kuşları (Phoenix):** Yalnızca birkaç büyücüye sadakat gösteren, son derece nadir ve ölümsüz kuşlardır. Yaşlandıklarında alev alıp küllerinden yeniden doğarlar. Gözyaşları Basilisk zehrini bile iyileştirebilecek mutlak şifa gücüne sahiptir, çok ağır yükleri taşıyabilirler ve şarkıları saf kalplilere cesaret verir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Hipogrifler:** Ön yarısı dev bir kartal, arka yarısı at olan gururlu yaratıklardır. Bir Hipogrif'e yaklaşmadan önce göz teması kurup eğilmek ve onun da eğilmesini beklemek şarttır; saygısızlık edenlere acımasızca saldırırlar.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Ev Cinleri (House-Elves):** Eski safkan büyücü ailelerine ve Hogwarts mutfaklarına nesiller boyu hizmet eden, son derece güçlü bir büyü türüne sahip varlıklardır. Asasız büyü yapabilir ve Hogwarts gibi koruma altındaki yerlerde bile cisimlenebilirler. Efendileri tarafından kendilerine bir **kıyafet** verilmedikçe özgür kalamazlar (Dobby bu şekilde özgürlüğüne kavuşmuştur).",
+          "spoiler": true
+        },
+        {
+          "heading": "En Tehlikeli Yaratıklar (XXXXX Sınıfı)",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Basilisk (Yılanların Kralı):** Bir kurbağanın altında kuluçkaya yatırılan tavuk yumurtasından çıkan, yüzyıllarca yaşayabilen dev yılandır. Gözlerine doğrudan bakan herkesi anında öldürür (yansıma yoluyla bakanları ise taşlaştırır). Zehirli dişleri Hortkulukları yok edebilen nadir maddelerdendir; tek doğal zayıflığı horoz ötüşüdür.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "markdown": "- **Ejderhalar:** Büyü dünyasının en zor gizlenen ve en yıkıcı yaratıklarıdır. Macar Boynuzkuyruk (en agresif tür), Gal Yeşili, İsveç Kısa Burunlusu ve Ukrayna Demirgöbeği en bilinen türlerdir. Kalp telleri asa yapımında, kanları ise 12 farklı simya alanında kullanılır.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Akromantula:** Borneo yağmur ormanlarına özgü, insan konuşması yeteneğine sahip, etobur dev örümceklerdir. Hagrid'in büyüttüğü Aragog ve kolonisi Hogwarts'ın Yasak Ormanı'nda yaşar.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "- **Kurtadamlar (Werewolves):** Bir kurtadam tarafından ısırılan büyücüler, her dolunayda iradelerini kaybedip vahşi canavarlara dönüşürler. **Kurtboğan İksiri (Wolfsbane Potion)** dönüşümü engellemez ama kurtadamın dolunay boyunca insan bilincini korumasını sağlar.",
+          "spoiler": false
+        }
+      ]
+    },
+    {
+      "slug": "kronoloji",
+      "title": "Ölüm Yadigârları ve Büyücülük Savaşları Kronolojisi",
+      "fullTitle": "Ölüm Yadigârları, Hogwarts'ın Kuruluşu ve Büyücülük Savaşları Kronolojisi",
+      "seo": "Harry Potter Kronolojisi: Ölüm Yadigârları ve Savaşlar | Zindan Günlükleri",
+      "description": "Hogwarts’ın kuruluşundan Büyücülük Savaşları’na uzanan tarih.",
+      "metaDescription": "Hogwarts'ın kuruluşu, Peverell Kardeşler ve Ölüm Yadigârları, Gizlilik Statüsü, Grindelwald düellosu ve 1. ile 2. Büyücülük Savaşları tam kronolojisi.",
+      "sections": [
+        {
+          "heading": "",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "*Harry Potter* evreninde yaşanan olaylar, yalnızca Harry'nin Hogwarts'taki yedi yılıyla sınırlı değildir. Lord Voldemort'un yükselişi, Dumbledore'un stratejileri ve büyücü toplumunun Muggle'lara bakış açısı, kökleri bin yıl öncesine dayanan kadim bir tarihin sonucudur.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "Hogwarts'ın kuruluşundan Peverell Kardeşler'in efsanesine, Grindelwald'ın küresel devrim girişiminden Hogwarts Savaşı'na kadar Büyücülük Dünyası'nın tam zaman çizelgesini inceliyoruz.",
+          "spoiler": true
+        },
+        {
+          "heading": "Hogwarts'ın Kuruluşu ve Salazar Slytherin'in Ayrılışı (MS \\~990)",
+          "markdown": "Orta Çağ'da büyücülere yönelik Muggle zulmünün arttığı bir dönemde, çağın en büyük dört cadı ve büyücüsü (**Godric Gryffindor, Helga Hufflepuff, Rowena Ravenclaw ve Salazar Slytherin**) genç büyücüleri güvenle eğitmek amacıyla Hogwarts'ı kurdu.\n\n- **İlk Büyük Bölünme:** Yıllar içinde Salazar Slytherin, Muggle doğumlu büyücülerin güvenilmez olduğunu savunarak okula yalnızca safkan ailelerin çocuklarının alınmasını talep etti. Diğer üç kurucu bu fikre şiddetle karşı çıkınca Slytherin okulu terk etti; ancak gitmeden önce içine bir Basilisk yerleştirdiği **Sırlar Odası**'nı mühürledi. Bu olay, bin yıl sürecek safkanlık tartışmasının ilk kıvılcımı oldu.",
+          "spoiler": true
+        },
+        {
+          "heading": "Üç Kardeşin Hikâyesi: Peverell Kardeşler ve Ölüm Yadigârları (13. Yüzyıl)",
+          "markdown": "Ozan Beedle'ın Hikâyeleri'nde bir peri masalı gibi anlatılan **Ölüm Yadigârları**, aslında 13. yüzyılda yaşamış son derece yetenekli üç büyücü kardeş olan **Peverell Kardeşler** tarafından yaratılmış gerçek ve olağanüstü güçlü nesnelerdir:\n\n1. **Mürver Asa (Antioch Peverell):** Yenilmez olduğuna inanılan, Testral kuyruk kılı çekirdekli en güçlü asadır. Tarihi boyunca kanlı cinayetlerle el değiştirmiş, en sonunda Dumbledore'dan Draco Malfoy'a ve oradan da Harry Potter'a geçmiştir.\n2. **Diriltme Taşı (Cadmus Peverell):** Ölen sevdiklerin ruhlarını dünyaya geri çağıran taştır. Ancak dönenler gerçek yaşamın sıcaklığına sahip olmayan mutsuz gölgelerdir. Yüzük olarak nesilden nesile Gaunt ailesine (Voldemort'un dedesi) aktarılmıştır.\n3. **Görünmezlik Pelerini (Ignotus Peverell):** Sıradan görünmezlik pelerinlerinin aksine zamanla büyüsü solmayan, lanetlere dayanıklı ve sahibini kusursuzca gizleyen gerçek pelerindir. Ignotus'un soyundan doğrudan **Potter ailesine** miras kalmıştır.\n\nEfsaneye göre bu üç nesneyi birleştiren kişi **\"Ölümün Efendisi\"** olur; ancak Dumbledore'a göre gerçek Ölümün Efendisi, ölümden kaçmayan ve onu eski bir dost gibi kabul eden kişidir.",
+          "spoiler": true
+        },
+        {
+          "heading": "Uluslararası Gizlilik Statüsü (1692)",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "17. yüzyılda cadı avlarının doruğa çıkması ve Muggle devletleriyle uzlaşma çabalarının başarısız olması üzerine, Uluslararası Büyücüler Konfederasyonu **1692 yılında Uluslararası Gizlilik Statüsü**'nü kabul etti. Bu yasayla birlikte dünya genelindeki tüm büyücü toplumları tamamen yeraltına çekildi; sihirli yaratıkların gizlenmesi, Quidditch sahalarının korunması ve Muggle'ların hafızalarının silinmesi her ülkenin Sihir Bakanlığı'nın birincil görevi hâline geldi.",
+          "spoiler": false
+        },
+        {
+          "heading": "Gellert Grindelwald'ın Yükselişi ve 1945 Düellosu",
+          "markdown": "20. yüzyılın ilk yarısında, Durmstrang'dan atılan dahi karanlık büyücü **Gellert Grindelwald**, Gizlilik Statüsü'nü yıkıp büyücülerin Muggle'lar üzerinde \"Çoğunluğun İyiliği İçin\" (*For the Greater Good*) hüküm sürmesini savunan küresel bir hareket başlattı.\n\n- **Gençlik İttifakı:** Gençliğinde Albus Dumbledore ile yakın bir bağ kuran Grindelwald, birlikte Ölüm Yadigârları'nı aramaya başladı. Ancak Dumbledore'un kız kardeşi Ariana'nın ölümüne yol açan üçlü düello (Albus, Aberforth ve Grindelwald) yollarını kalıcı olarak ayırdı.\n- **Efsanevi 1945 Düellosu:** Mürver Asa'yı ele geçirip Avrupa'da terör estiren Grindelwald, 1945 yılında Albus Dumbledore ile büyücülük tarihinin en büyük düellosunda karşı karşıya geldi. Dumbledore, Mürver Asa'ya rağmen Grindelwald'ı yenerek onu kendi inşa ettiği Nurmengard hapishanesine kapattı.",
+          "spoiler": true
+        },
+        {
+          "heading": "Birinci ve İkinci Büyücülük Savaşları Kronolojisi",
+          "markdown": "| Tarih            | Dönüm Noktası                 | Kısa Özet                                                                                                                                                |\n| ---------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **1970 – 1981**  | **1. Büyücülük Savaşı**       | Lord Voldemort ve Ölüm Yiyenler Britanya'yı dehşete sürükler. Dumbledore, direniş için ilk Zümrüdüanka Yoldaşlığı'nı kurar.                              |\n| **31 Ekim 1981** | **Godric's Hollow Saldırısı** | Kehanet üzerine Potter ailesine saldıran Voldemort, Lily Potter'ın sevgi koruması yüzünden kendi lanetiyle bedensiz kalır. Harry \"Sağ Kalan Çocuk\" olur. |\n| **Haziran 1995** | **Voldemort'un Dönüşü**       | Üçbüyücü Turnuvası finalinde Little Hangleton mezarlığında yapılan ritüelle Voldemort yeni bedenine kavuşur; **2. Büyücülük Savaşı** başlar.             |\n| **Haziran 1996** | **Esrar Dairesi Savaşı**      | Voldemort'un dönüşü Sihir Bakanlığı tarafından bizzat görülür ve inkâr dönemi biter; Sirius Black hayatını kaybeder.                                     |\n| **Haziran 1997** | **Astronomi Kulesi Savaşı**   | Albus Dumbledore, önceden planladığı üzere Severus Snape tarafından öldürülür. Bakanlık kısa süre sonra Ölüm Yiyenler'in eline geçer.                    |\n| **2 Mayıs 1998** | **Hogwarts Savaşı**           | Tüm Hortkulukların yok edilmesi ve Mürver Asa'nın Harry'ye sadık çıkmasıyla Lord Voldemort kalıcı olarak yenilir ve savaş sona erer.                     |",
+          "spoiler": true
+        }
+      ]
+    },
+    {
+      "slug": "karakterler",
+      "title": "Harry Potter Karakter Rehberi",
+      "fullTitle": "Harry Potter Karakter Rehberi – Altın Üçlü, Profesörler, Yoldaşlık ve Ölüm Yiyenler",
+      "seo": "Harry Potter Karakterleri: Altın Üçlü, Yoldaşlık ve Ölüm Yiyenler",
+      "description": "Öğrenciler, profesörler ve Büyücülük Dünyası’nın önemli karakterleri.",
+      "metaDescription": "Harry Potter evrenindeki tüm önemli karakterler: Altın Üçlü, Hogwarts profesörleri, Zümrüdüanka Yoldaşlığı, Ölüm Yiyenler ve kadim figürler rehberi.",
+      "sections": [
+        {
+          "heading": "",
+          "markdown": "",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "markdown": "*Harry Potter* evreni, siyah-beyaz kahraman ve kötü adam kalıplarının ötesine geçen, derin geçmişlere ve ahlaki çatışmalara sahip unutulmaz karakterlerle örülüdür. Hogwarts koridorlarında büyüyen genç büyücülerden iki savaşta da cephede yer alan Zümrüdüanka Yoldaşlığı üyelerine ve Karanlık Lord'un en sadık hizmetkârlarına kadar serinin tüm kilit karakterlerini gruplarına göre derledik.",
+          "spoiler": false
+        },
+        {
+          "heading": "Altın Üçlü ve Öne Çıkan Hogwarts Öğrencileri",
+          "markdown": "Öğrencilerin temel bilgileri ve hikâyedeki rolleri ayrı ayrı açılabilir.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "label": "Harry Potter",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Harry Potter**       | Gryffindor | Sağ Kalan Çocuk / Seherbaz   | Voldemort'un öldüren lanetinden sağ kurtulan tek kişidir. Annesinin sevgi koruması, cesareti ve dostlarının desteğiyle Hortkulukları yok edip Karanlık Lord'u devirmiştir.                                            |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Hermione Granger",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Hermione Granger**   | Gryffindor | Muggle Doğumlu Dahi          | Çağının en zeki cadısı olarak anılır. Üçlünün stratejik beynidir; olağanüstü büyü bilgisi, mantığı ve kriz yönetimiyle ekibi defalarca ölümden kurtarmıştır.                                                          |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Ron Weasley",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Ron Weasley**        | Gryffindor | Stratejist / Sadık Dost      | Safkan Weasley ailesinin altıncı çocuğudur. Büyücü satrancındaki dehası, mizahı ve en karanlık anlarda gösterdiği sadakatiyle üçlünün duygusal dayanağıdır.                                                           |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Neville Longbottom",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Neville Longbottom** | Gryffindor | Direniş Lideri               | Başlangıçta çekingen ve unutkan görünse de 2. Savaş'ta Hogwarts içindeki Dumbledore'un Ordusu direnişine liderlik etmiş ve Gryffindor'un Kılıcı ile Nagini'yi öldürmüştür.                                            |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Luna Lovegood",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Luna Lovegood**      | Ravenclaw  | Hayalperest / Sezgisel       | Alışılmadık inançları nedeniyle dışlansa da son derece keskin bir empati ve sezgi gücüne sahiptir; Testralleri görebilir ve Harry'nin en sadık müttefiklerindendir.                                                   |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Ginny Weasley",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Ginny Weasley**      | Gryffindor | Quidditch Oyuncusu / Savaşçı | Güçlü Yarasaburnu Laneti, korkusuz mizacı ve liderlik özellikleriyle öne çıkar; savaş sonrasında Harry Potter ile evlenmiştir.                                                                                        |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Draco Malfoy",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Draco Malfoy**       | Slytherin  | Safkan Varis                 | Safkanlık ideolojisiyle büyütülmüş, Harry'nin okul rakibidir. Zorla Ölüm Yiyen yapıldığında Karanlık Sanatlar'ın gerçek dehşetiyle yüzleşmiş ve kritik anlarda tereddüt ederek taraf değiştirmenin eşiğine gelmiştir. |",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Cedric Diggory",
+          "markdown": "| Karakter               | Bina       | Rol / Öne Çıkan Özellik      | Kısa Biyografi                                                                                                                                                                                                        |\n| ---------------------- | ---------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Cedric Diggory**     | Hufflepuff | Üçbüyücü Şampiyonu           | Adaletli ve onurlu yapısıyla Hufflepuff binasının en parlak temsilcisidir; 1995'te Voldemort'un emriyle öldürülmesi 2. Savaş'ın ilk kaybı olmuştur.                                                                   |",
+          "spoiler": true
+        },
+        {
+          "heading": "Hogwarts Profesörleri ve Personeli",
+          "markdown": "Hogwarts profesörleri ve personeli.",
+          "spoiler": false
+        },
+        {
+          "heading": "",
+          "label": "Albus Dumbledore",
+          "markdown": "- **Albus Dumbledore (Müdür – Gryffindor):** Çağının en büyük büyücüsü, Zümrüdüanka Yoldaşlığı'nın kurucusu ve Voldemort'un korktuğu tek kişidir. Grindelwald'ı 1945'te yenmiş, tüm 2. Savaş stratejisini Hortkulukların yok edilmesi üzerine kurgulamıştır.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Severus Snape",
+          "markdown": "- **Severus Snape (İksir / Karanlık Sanatlara Karşı Savunma / Müdür – Slytherin):** Serinin en karmaşık karakteridir. Eski bir Ölüm Yiyen olmasına rağmen Lily Potter'a olan sarsılmaz sevgisi nedeniyle Dumbledore adına çifte ajanlık yapmış, Zihinbend ustalığıyla Voldemort'u yıllarca kandırarak Harry'yi gizlice korumuştur.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Minerva McGonagall",
+          "markdown": "- **Minerva McGonagall (Biçim Değiştirme / Müdür Yardımcısı – Gryffindor):** Katı ama son derece adil bir profesör ve kayıtlı bir Animagus'tur (tekir kedi). Hogwarts Savaşı'nda okulun savunmasını bizzat yönetmiştir.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Rubeus Hagrid",
+          "markdown": "- **Rubeus Hagrid (Anahtarların ve Arazinin Bekçisi / Büyülü Yaratıkların Bakımı – Gryffindor):** Yarı dev kökenli, koca yürekli ve tüm tehlikeli yaratıklara düşkün sadık dosttur. Harry'yi Büyücülük Dünyası'yla tanıştıran ilk kişidir.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Filius Flitwick",
+          "markdown": "- **Filius Flitwick (Tılsım – Ravenclaw):** Yarı cincüce kökenli, eski bir düello şampiyonu ve Ravenclaw bina başkanıdır.",
+          "spoiler": true
+        },
+        {
+          "heading": "",
+          "label": "Horace Slughorn",
+          "markdown": "- **Horace Slughorn (İksir – Slytherin):** Genç Tom Riddle'a Hortkuluklar hakkında kritik bilgiyi istemeden veren, yetenekli öğrencileri etrafında toplamayı seven kurnaz ama iyi kalpli profesördür.",
+          "spoiler": true
+        },
+        {
+          "heading": "Zümrüdüanka Yoldaşlığı (Direniş)",
+          "markdown": "- **Sirius Black:** Harry'nin vaftiz babası ve babası James'in en yakın dostudur. İşlemediği bir suç yüzünden 12 yıl Azkaban'da kalmış, kayıtsız Animagus (büyük siyah köpek) yeteneğiyle kaçmayı başaran ilk mahkûm olmuştur.\n- **Remus Lupin:** Çocukluğunda ısırıldığı için bir kurtadam olarak yaşayan, Harry'nin en iyi Karanlık Sanatlara Karşı Savunma öğretmenidir. Zekâsı, merhameti ve Patronus eğitimindeki ustalığıyla öne çıkar.\n- **Alastor \"Deli-Göz\" Moody:** Büyücülük tarihinin en efsanevi Seherbazıdır. *\"Sürekli Tetikte Ol!\"* mottosuyla yaşar; büyülü gözüyle duvarların ve görünmezlik pelerinlerinin arkasını görebilir.\n- **Arthur ve Molly Weasley:** Yoldaşlığın en sadık üyeleri ve Harry'nin manevi anne-babasıdır. Molly Weasley, Hogwarts Savaşı'nda Bellatrix Lestrange'ı birebir düelloda yenmiştir.\n- **Nymphadora Tonks:** İstediği zaman görünümünü değiştirebilen bir Metamorphmagus ve genç bir Seherbazdır; Remus Lupin ile evlenmiştir.\n- **Kingsley Shacklebolt:** Sakin, güçlü ve stratejik bir Seherbazdır; 2. Büyücülük Savaşı'nın ardından Sihir Bakanı olarak reformları yönetmiştir.",
+          "spoiler": true
+        },
+        {
+          "heading": "Lord Voldemort ve Ölüm Yiyenler",
+          "markdown": "- **Lord Voldemort (Tom Marvolo Riddle):** Salazar Slytherin'in son varisi ve tarihin en tehlikeli karanlık büyücüsüdür. Ölümden duyduğu saplantılı korku nedeniyle ruhunu yedi parçaya bölmüş, ancak sevginin gücünü asla anlayamadığı için kendi sonunu hazırlamıştır.\n- **Bellatrix Lestrange:** Voldemort'un en fanatik, en sadist ve en tehlikeli hizmetkârıdır. Cruciatus Laneti ustasıdır; Sirius Black ve Dobby'nin katilidir.\n- **Lucius ve Narcissa Malfoy:** Safkan Malfoy ailesinin liderleridir. Lucius politik nüfuzuyla Bakanlık'ta etki kurarken, Narcissa oğluna olan sevgisi sayesinde Yasak Orman'da Voldemort'a yalan söyleyerek Harry'nin hayatını kurtarmıştır.\n- **Peter Pettigrew (Kılkuyruk):** Çapulcular'ın dördüncü üyesidir. Korkaklığı nedeniyle Potter ailesini Voldemort'a ihbar etmiş, 12 yıl boyunca fare (Scabbers) formunda saklandıktan sonra Voldemort'un yeni bedenine kavuşmasını sağlamıştır.\n- **Barty Crouch Jr.:** Voldemort'a ölümüne sadık, son derece zeki bir Ölüm Yiyen'dir. Çok Özlü İksir ile bir yıl boyunca Deli-Göz Moody kılığına girerek Dumbledore'u bile kandırmayı başarmıştır.",
+          "spoiler": true
+        },
+        {
+          "heading": "Sihir Bakanlığı ve Kadim Figürler",
+          "markdown": "- **Cornelius Fudge:** Voldemort'un dönüşünü bir yıl boyunca inkâr ederek 2. Savaş'ın başında büyük yıkıma yol açan eski Sihir Bakanı'dır.\n- **Dolores Umbridge:** Safkanlık yanlısı, sadist ve bürokratik diktatörlüğü temsil eden Bakanlık yetkilisidir.\n- **Gellert Grindelwald:** Voldemort'tan önceki en büyük karanlık büyücü ve Dumbledore'un gençlik dönemindeki en büyük trajedisidir.\n- **Hogwarts'ın Dört Kurucusu:** Godric Gryffindor, Salazar Slytherin, Rowena Ravenclaw ve Helga Hufflepuff.",
+          "spoiler": true
+        }
+      ]
+    }
+  ]
+}

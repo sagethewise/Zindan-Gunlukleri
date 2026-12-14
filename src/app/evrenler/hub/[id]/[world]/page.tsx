@@ -1,3 +1,4 @@
+import {hogwartsHub} from "@/lib/hogwarts-content";
 import {meshiHub} from "@/lib/meshiHub";
 import {cloverHub} from "@/lib/cloverHub";
 import {pageMetadata} from "@/lib/seo";
@@ -9,6 +10,10 @@ export function generateStaticParams(){return worldParams()}
 type Props={params:Promise<{id:string;world:string}>};
 export async function generateMetadata({params}:Props){
  const {id,world}=await params;
+ if(id==="fantastik"&&world==="harry-potter"){
+ const suffix="/hub/fantastik/harry-potter";
+ return {...pageMetadata({title:hogwartsHub.seo,description:hogwartsHub.description,locale:"tr",path:universePaths.tr+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),image:"/images/universes/harry-potter.webp"}),title:{absolute:hogwartsHub.seo}};
+ }
  if(id==="anime"&&world==="delicious-in-dungeon"){
  const suffix="/hub/anime/"+world;
  return {...pageMetadata({title:meshiHub.seo,description:meshiHub.description,locale:"tr",path:universePaths.tr+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),image:"/images/universes/delicious-in-dungeon.webp"}),title:{absolute:meshiHub.seo}};
