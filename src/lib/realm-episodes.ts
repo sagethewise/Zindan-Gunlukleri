@@ -671,9 +671,9 @@ export const arcPages=[
   "episode": "14–17",
   "slug": "arc-chimera",
   "titles": [
-   "Şimera ve karşılaşan ekipler",
-   "The chimera and the parties",
-   "Die Chimäre und die Gruppen"
+   "Karşılaşan ekipler",
+   "Crossing paths",
+   "Die Gruppen treffen aufeinander"
   ],
   "copy": [
    "Kabru ile Shuro’nun ekipleri Laios’un yoluna çıkar. Aynı olayı üç farklı grubun gözünden izlemek zindanın dışındaki siyasi gerilimi görünür kılar.",

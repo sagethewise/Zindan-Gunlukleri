@@ -20,6 +20,13 @@ export function localizedPath(locale: Locale, section: Section = "home", suffix 
 export function switchLocale(path: string, target: Locale) {
   const current = localeFromPath(path);
   const base=universePaths[current];
+  const meshi=path.match(/^\/evrenler\/hub\/anime\/delicious-in-dungeon\/([^/]+)\/?$/);
+  if(meshi&&target!=="tr"){
+    const slug=meshi[1];
+    const shared=["laios","marcille","falin","senshi","chilchuck","izutsumi"];
+    if(["zindan-katmanlari-ve-ekosistem","diriltme-ve-buyu-sistemi","canavar-biyolojisi-ve-mutfak","irklar-ve-kanaryalar","karakterler"].includes(slug)||
+      (slug.startsWith("character-")&&!shared.includes(slug.slice(10))))return universePaths[target]+"/hub/anime/delicious-in-dungeon";
+  }
   const clover=path.match(/^\/evrenler\/hub\/anime\/black-clover\/([^/]+)\/?$/);
   if(clover&&target!=="tr"){
     const slug=clover[1];

@@ -1,3 +1,4 @@
+import {meshiBooks} from "./meshiBooks";
 import {cloverBooks} from "./cloverBooks";
 import {books} from "./frieren-tr";
 import {characters} from "./realm-characters";
@@ -76,6 +77,7 @@ export function guide(world:string,locale:Locale){
  const cut=p.copy[li].indexOf(". ")+1;
  data[i].push(row(p.slug,keys.indexOf("arcs"),k%4,p.titles[li]+" · "+label,p.copy[li].slice(0,cut),p.copy[li].slice(cut).trim()));
  });
+ if(world==="delicious-in-dungeon"&&locale==="tr")meshiBooks.forEach((b,k)=>data[i].push(row(b.slug,1,k%4,b.title,b.description,b.description)));
  if(world==="black-clover"&&locale==="tr")cloverBooks.forEach((b,k)=>{
  const item=row(b.slug,1,k,b.title,b.description,b.lines[0]);
  if(k===1)item.image=art+"-five.svg";

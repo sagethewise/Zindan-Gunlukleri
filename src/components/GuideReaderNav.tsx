@@ -4,7 +4,7 @@ export default function GuideReaderNav({label,articleId,locale="tr"}:{label:stri
  const [headings,setHeadings]=useState<{id:string;text:string;level:number}[]>([]),[progress,setProgress]=useState(0),[active,setActive]=useState("");
  useEffect(()=>{
   const article=document.getElementById("dd-article");if(!article)return;
-  const nodes=Array.from(article.querySelectorAll<HTMLElement>("h2[id],h3[id],h4[id]"));setHeadings(nodes.map(el=>({id:el.id,text:el.textContent??"",level:Number(el.tagName.slice(1))})));
+  const nodes=Array.from(article.querySelectorAll<HTMLElement>("h2[id],h3[id],h4[id]")).filter(el=>!el.closest("details"));setHeadings(nodes.map(el=>({id:el.id,text:el.textContent??"",level:Number(el.tagName.slice(1))})));
   const update=()=>{const b=article.getBoundingClientRect();setProgress(Math.max(0,Math.min(100,(-b.top+100)/Math.max(1,b.height-window.innerHeight+150)*100)));setActive(nodes.filter(n=>n.getBoundingClientRect().top<=150).slice(-1)[0]?.id??nodes[0]?.id??"")};
   update();window.addEventListener("scroll",update,{passive:true});window.addEventListener("resize",update);
   const cleanups:Array<()=>void>=[];

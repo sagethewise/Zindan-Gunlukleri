@@ -12,7 +12,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  const person=characters(world,locale).find(p=>p.slug===slug);
  if(!person)return null;
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
- const protect=(world==="black-clover"||world==="frieren");
+ const protect=(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon");
  const linked=find(person.links),reading=find(person.read);
  const image=rows.find(r=>r.slug===slug)?.image;
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>

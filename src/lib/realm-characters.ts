@@ -1,3 +1,4 @@
+import {meshiCast} from "./meshiCast";
 import {cloverCast} from "./cloverCast";
 import {profiles} from "./frieren-cast";
 import {books} from "./frieren-tr";
@@ -1047,6 +1048,10 @@ export function characters(world:string,locale:Locale){
  const original=(people[world]??[]).map(p=>{
  const line=p.copy[lang],i=line.indexOf(". ")+1;
  return {slug:p.slug,title:p.name,affiliation:p.group.split("/")[lang]??p.group,links:p.links,read:p.read,body:line.slice(0,i),more:line.slice(i).trim()};
+ });
+ if(world==="delicious-in-dungeon"&&locale==="tr")return meshiCast.map(p=>{
+ const old=original.find(x=>x.slug===p.slug);
+ return {...p,affiliation:p.group+" · "+p.role,links:old?.links??meshiCast.filter(x=>x.group===p.group&&x.slug!==p.slug).slice(0,3).map(x=>x.slug),read:[...p.read,...(old?.read??[])]};
  });
  if(world==="black-clover"&&locale==="tr")return cloverCast.map(p=>{
  const old=original.find(x=>x.slug===p.slug);
