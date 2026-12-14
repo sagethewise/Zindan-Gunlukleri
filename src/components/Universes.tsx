@@ -60,8 +60,8 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  const crumbs=[{name:messages[locale].home,path:localizedPath(locale)},{name:title,path:base}];
  if(category)crumbs.push({name:categoryTitle(locale,category.id),path:base+"/hub/"+category.id});
  if(item)crumbs.push({name:worldTitle(locale,item.world,item.name),path:base+"/hub/"+item.id+"/"+item.world});
+ const cards=category?category.worlds:categories.map(c=>[c.id,categoryTitle(locale,c.id)]);
  const heading=category?categoryTitle(locale,category.id):title;
- const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  if(item&&worlds.includes(item.world))return <GuideHub locale={locale} world={item.world} crumbs={crumbs}/>;
  const star=item?.world==="star-wars";
  const dune=item?.world==="dune";
@@ -71,14 +71,11 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  <section className={styles.hero}><Art slug={item.world}/><span className="dd-kicker">{heading}</span><h1>{item.name}</h1></section>
  <WorldTabs key={item.world} entries={sections(locale,item.world,item.name)}/>
  </>:<>
- <section className="dd-page-head"><p className="dd-kicker">{category?title:messages[locale].explore}</p><h1>{heading}</h1>{!category&&<p>{t("Bilim kurgu, fantastik dünyalar ve anime evrenlerini keşfet.","Discover worlds of science fiction, fantasy and anime.","Entdecke Welten der Science-Fiction, Fantasy und Anime.")}</p>}</section>
- {!category&&<nav className={styles.tabs} aria-label={title}>{categories.map(c=><a className="dd-text-link" key={c.id} href={"#"+c.id}>{categoryTitle(locale,c.id)} ↓</a>)}</nav>}
- {(category?[category]:categories).map(cat=><section key={cat.id} id={cat.id} className="dd-section" style={{scrollMarginTop:120}}>
- {!category&&<div className="dd-section-head"><h2>{categoryTitle(locale,cat.id)}</h2><Link className="dd-text-link" href={base+"/hub/"+cat.id}>{t("Tümünü keşfet","Explore all","Alle entdecken")} →</Link></div>}
- <div className={"dd-hub-grid "+styles.cards} style={{gridTemplateColumns:undefined}}>{cat.worlds.map(([slug,name],i)=>{
- const accent=["#ffc481","#82c2ff","#e7beff"][i%3];
- return <Link key={slug} className="dd-hub-card group" style={{"--hub-accent":accent} as CSSProperties} href={base+"/hub/"+cat.id+"/"+slug}>
- <Art slug={slug}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:accent}}>{categoryTitle(locale,cat.id)}</span><h3>{worldTitle(locale,slug,name)}</h3><ArrowUpRight size={18}/></div>
- </Link>})}</div></section>)}</>}
+ <section className="dd-page-head"><p className="dd-kicker">{category?title:messages[locale].explore} / {cards.length}</p><h1>{heading}</h1></section>
+ <div className={"dd-hub-grid "+styles.cards}>{cards.map(([slug,name],i)=>{
+ const accent=["#ffc481","#82c2ff","#e7beff"][i];
+ return <Link key={slug} className="dd-hub-card group" style={{"--hub-accent":accent} as CSSProperties} href={base+"/hub/"+(category?category.id+"/":"")+slug}>
+ <Art slug={slug}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:accent}}>{heading}</span><h3>{worldTitle(locale,slug,name)}</h3><ArrowUpRight size={18}/></div>
+ </Link>})}</div></>}
  </div>
 }
