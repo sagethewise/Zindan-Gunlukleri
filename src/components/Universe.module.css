@@ -26,3 +26,12 @@ a:hover .art{transform:scale(1.05)}
 @media(min-width:1024px) and (max-width:1279px){
 .header.header :global(.dd-liquid-menu){display:grid}
 }
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.tabs button{font:inherit;font-size:14px;font-weight:600;color:#dbcfc0;padding:10px 16px;border-radius:24px;border:1px solid #ffffff26;background:#182331;cursor:pointer}
+.tabs button:hover,.tabs button[aria-pressed=true]{color:#ffe6ac;background:#493927;border-color:#dfb46a}
+.content{padding:clamp(20px,4vw,44px);border-radius:18px;background:#182331;border:1px solid #ffffff20;margin-bottom:60px}
+.content h2{font-size:clamp(21px,3vw,30px);font-weight:700;color:#fff}
+.content p{max-width:72ch;line-height:1.8;color:#dae3ee;margin:16px 0}
+.space{background:radial-gradient(circle at 72% 42%,#111728 9%,#ffc875 9.5%,transparent 12%),linear-gradient(135deg,#111d35,#774455,#191c30)}
+.stars{background:radial-gradient(ellipse at 74% 115%,#071025 45%,#a6def9 46%,#244479 48%,transparent 56%),radial-gradient(#fff 1px,transparent 1px) 0 0/43px 53px,#101729}
+.iron{background:repeating-linear-gradient(120deg,#130f1666 0 8px,transparent 9px 38px),radial-gradient(circle at 70% 20%,#e89846,#6d2424,#1a1420)}

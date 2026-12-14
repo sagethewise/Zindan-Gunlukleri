@@ -1,12 +1,14 @@
 import Universes from "@/components/Universes";
-const names=["Dune","Warcraft","Frieren"];
-export const dynamicParams=false;
-export function generateStaticParams(){return names.map(name=>({id:name.toLowerCase()}))}
+import {categoryParams,categoryTitle,pairs} from "@/lib/universe-catalog";
+import {redirect} from "next/navigation";
+export function generateStaticParams(){return categoryParams()}
 type Props={params:Promise<{id:string}>};
 export async function generateMetadata({params}:Props){
- const {id}=await params;
- return {title:names.find(n=>n.toLowerCase()===id)+" | Dungeon Diaries"};
+ return {title:categoryTitle("en",(await params).id)+" | Dungeon Diaries"};
 }
 export default async function Page({params}:Props){
- return <Universes locale="en" id={(await params).id}/>
+ const {id}=await params;
+ const legacy=pairs.find(p=>p.world===id);
+ if(legacy)redirect("/en/universes/hub/"+legacy.id+"/"+id);
+ return <Universes locale="en" id={id}/>
 }

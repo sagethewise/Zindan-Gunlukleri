@@ -5,6 +5,9 @@ import Breadcrumbs from "./Breadcrumbs";
 import {messages,localizedPath,universePaths} from "@/lib/i18n";
 import {universeLabels,type Locale} from "@/lib/i18n";
 import styles from "./Universe.module.css";
+import {categories,categoryTitle,pairs} from "@/lib/universe-catalog";
+import WorldTabs,{type Entry} from "./WorldTabs";
+import {notFound} from "next/navigation";
 const copy={
  tr:[
  "Bir gezegenin en değerli kaynağı su mu, baharat mı? Arrakis’te bir Fremen ile bir imparatorluk tüccarından farklı yanıtlar alırsınız. Frank Herbert’in Dune romanıyla başlayın. Denis Villeneuve’ün ilk iki filmini izlerken suyun kimler arasında, hangi koşullarda paylaşıldığına dikkat edin.",
@@ -23,27 +26,53 @@ const copy={
  ]
 };
 
-const names=["Dune","Warcraft","Frieren"];
-const colors=["#ffc481","#82c2ff","#e7beff"];
-const intro={tr:"Keşfetmek istediğin evreni seç.",en:"Choose a universe to explore.",de:"Wähle eine Welt zum Erkunden."};
-function Art({index}:{index:number}){
- return <div aria-hidden className={styles.art+" "+([styles.desert,"",styles.forest][index])} style={index===1?{backgroundImage:"url(/images/wow1.jpeg)"}:undefined}/>
+
+function sections(locale:Locale,world:string,name:string){
+ const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
+ const overview=t("Genel Bakış","Overview","Überblick"), games=t("Oyunlar","Games","Spiele"), film=t("Film & Diziler","Film & TV","Filme & Serien"), books=t("Kitaplar","Books","Bücher");
+ const first=(body:string):Entry=>({label:overview,title:name,body});
+ const list=copy[locale];
+ switch(world){
+ case "dune":return [
+ first(list[0]),
+ {label:t("Haberler","News","Nachrichten"),title:"Dune: Awakening · Blood and Ice",body:t("1 Aralık 2026 · Funcom, ücretsiz Blood and Ice genişlemesini yayımladı. Oyuncular artık Arrakis’in kutup bölgesi Polar Sink’i keşfedebiliyor.","1 December 2026 · Funcom released Blood and Ice as a free expansion. Players can now explore the Polar Sink on Arrakis.","1. Dezember 2026 · Funcom hat die kostenlose Erweiterung Blood and Ice veröffentlicht. Spieler können nun die Polsenke auf Arrakis erkunden."),href:"https://duneawakening.com/news/",link:"Funcom"},
+ {label:"Lore",title:"Arrakis",body:t("Çölde bir kumsolucanının izini sürmek ile imparatorluğun ticaretini anlamak aynı yere çıkar. Solucanların yaşam döngüsü baharatın oluşumuyla bağlantılıdır. Uzay Loncası’nın kılavuzlarıysa yıldızlar arasında güvenli rota seçmek için bu baharata bağımlıdır.","The lifecycle of the sandworms is intertwined with spice production. Spacing Guild navigators rely on spice to chart safe routes between stars. That is how the ecology of one desert shapes an empire.","Der Lebenszyklus der Sandwürmer hängt mit der Entstehung des Gewürzes zusammen. Die Navigatoren der Raumfahrergilde brauchen es für sichere Reisen zwischen Sternen. So prägt die Ökologie einer Wüste ein ganzes Imperium.")},
+ {label:books,title:t("Frank Herbert’in altı romanı","Frank Herbert’s six novels","Frank Herberts sechs Romane"),body:t("Yayın sırasıyla okuyun. Dune → Dune Mesihi → Dune Çocukları → Dune Tanrı İmparatoru → Dune Sapkınları → Dune Rahibeler Meclisi.","Read in publication order. Dune → Dune Messiah → Children of Dune → God Emperor of Dune → Heretics of Dune → Chapterhouse: Dune.","In der Reihenfolge der Veröffentlichung mit den Originaltiteln. Dune → Dune Messiah → Children of Dune → God Emperor of Dune → Heretics of Dune → Chapterhouse: Dune.")},
+ {label:film,title:"Dune · Dune: Part Two · Dune: Prophecy",body:t("Paul Atreides’in öyküsü için önce Dune (2021), ardından Dune: Part Two (2024) ile başlayın. Bene Gesserit’in kökenini merak ediyorsanız binlerce yıl öncesine giden Dune: Prophecy dizisine geçin.","Follow Paul in Dune (2021) and Dune: Part Two (2024). For the origins of the Bene Gesserit, step back thousands of years with the series Dune: Prophecy.","Beginne mit Dune (2021) und Dune: Part Two (2024). Die Serie Dune: Prophecy führt Jahrtausende zurück zu den Ursprüngen der Bene Gesserit.")},
+ {label:games,title:"Dune: Awakening · Dune: Spice Wars",body:t("Arrakis’i yürüyerek keşfetmek, su bulmak ve üs kurmak için Awakening’i seçin. Bir hanedanı yönetip baharat ticaretine ve siyasete yön vermek istiyorsanız Spice Wars ile başlayın.","Choose Awakening for survival and base building on Arrakis. Choose Spice Wars to lead a faction through trade, diplomacy and warfare.","In Awakening erkundest du Arrakis und baust eine Basis. In Spice Wars führst du eine Fraktion durch Handel, Diplomatie und Krieg.")}
+ ];
+ case "warcraft":return [first(list[1]),{label:"Lore",title:"Azeroth",body:t("Azeroth’un geçmişini Karanlık Portal’ın açılışından itibaren takip edin.","Trace Azeroth’s history from the opening of the Dark Portal.","Verfolge Azeroths Geschichte ab der Öffnung des Dunklen Portals."),href:localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide"),link:"Warcraft Lore"},{label:games,title:"World of Warcraft",body:t("Azeroth maceranız için oyun sürümünü seçin.","Choose your edition of World of Warcraft.","Wähle deine Version von World of Warcraft."),href:localizedPath(locale,"games","hub/world-of-warcraft"),link:"World of Warcraft"}];
+ case "frieren":return [first(list[2]),{label:t("Anime & Manga","Anime & Manga","Anime & Manga"),title:"Frieren: Beyond Journey’s End",body:t("Hikâyeyi ilk ciltte veya animenin ilk bölümünde, kahramanların başkente dönüşüyle başlatın.","Start with volume one or episode one as the heroes return to the capital.","Beginne mit Band eins oder Folge eins, wenn die Helden in die Hauptstadt zurückkehren.")}];
+ case "star-wars":return [first(t("Galaktik İmparatorluk’a karşı direnişi Luke, Leia ve Han’ın gözünden izleyin. Jedi ve Sith arasındaki mücadelenin siyasi sonuçları, farklı kuşakların hikâyelerini birbirine bağlar.","Join Luke, Leia and Han in the rebellion against the Galactic Empire. The conflict between Jedi and Sith connects generations.","Begleite Luke, Leia und Han im Kampf gegen das Galaktische Imperium. Der Konflikt zwischen Jedi und Sith verbindet Generationen.")),{label:film,title:t("Orijinal üçleme","Original trilogy","Originaltrilogie"),body:"IV · A New Hope → V · The Empire Strikes Back → VI · Return of the Jedi"}];
+ default:return [first(t("Uzak gelecekte insanlığın İmparatorluğu sayısız cephede savaşıyor. Masaüstü minyatür oyunlarından romanlara uzanan bu evrende her ordu aynı galaksiyi farklı bir gözle görüyor.","In the far future, the Imperium of Man fights on countless fronts. Each army offers a different view of the galaxy, from tabletop battles to novels.","In ferner Zukunft kämpft das Imperium der Menschheit an zahllosen Fronten. Jede Armee zeigt eine andere Perspektive auf die Galaxis.")),{label:books,title:"Eisenhorn · Dan Abnett",body:t("Engizisyonun izinde bir polisiye için Gregor Eisenhorn’un ilk üç romanıyla başlayın.","Explore the Inquisition through Gregor Eisenhorn’s first three investigations.","Lerne die Inquisition mit Gregor Eisenhorns ersten drei Ermittlungen kennen.")+" Xenos → Malleus → Hereticus."}];
+ }
 }
-export default function Universes({locale,id}:{locale:Locale;id?:string}){
- const labels=universeLabels[locale],base=universePaths[locale];
- const selected=names.findIndex(n=>n.toLowerCase()===id);
- const crumbs=[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:base}];
- if(selected>=0)crumbs.push({name:names[selected],path:base+"/hub/"+id});
+
+function Art({slug}:{slug:string}){
+ const art:Record<string,string>={bilimkurgu:styles.space,anime:styles.forest,dune:styles.desert,frieren:styles.forest,"star-wars":styles.stars,"warhammer-40k":styles.iron};
+ return <div aria-hidden className={styles.art+" "+(art[slug]??"")} style={art[slug]?undefined:{backgroundImage:"url(/images/wow1.jpeg)"}}/>
+}
+export default function Universes({locale,id,world}:{locale:Locale;id?:string;world?:string}){
+ const title=universeLabels[locale][0],base=universePaths[locale];
+ const category=categories.find(c=>c.id===id);
+ const item=pairs.find(p=>p.id===id&&p.world===world);
+ if((id&&!category)||(world&&!item))notFound();
+ const crumbs=[{name:messages[locale].home,path:localizedPath(locale)},{name:title,path:base}];
+ if(category)crumbs.push({name:categoryTitle(locale,category.id),path:base+"/hub/"+category.id});
+ if(item)crumbs.push({name:item.name,path:base+"/hub/"+item.id+"/"+item.world});
+ const cards=category?category.worlds:categories.map(c=>[c.id,categoryTitle(locale,c.id)]);
+ const heading=category?categoryTitle(locale,category.id):title;
  return <div className="dd-shell dd-games-index">
  <Breadcrumbs locale={locale} items={crumbs}/>
- {selected>=0&&<article className={styles.hero}>
- <Art index={selected}/><span className="dd-kicker" style={{color:colors[selected]}}>{labels[selected+1]}</span>
- <h1>{names[selected]}</h1><p>{copy[locale][selected]}</p>
- {id==="warcraft"&&<Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>World of Warcraft →</Link>}
- </article>}
- <section className="dd-page-head">{selected<0?<><p className="dd-kicker">{labels[0]} / {names.length}</p><h1>{labels[0]}</h1><p>{intro[locale]}</p></>:<Link className="dd-text-link" href={base}>← {labels[0]}</Link>}</section>
- <div className="dd-hub-grid">{names.map((name,i)=>i===selected?null:
- <Link key={name} className="dd-hub-card group" style={{"--hub-accent":colors[i]} as CSSProperties} href={base+"/hub/"+name.toLowerCase()}>
- <Art index={i}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:colors[i]}}>{labels[i+1]}</span><h3>{name}</h3><ArrowUpRight size={18}/></div>
- </Link>)}</div></div>
+ {item?<>
+ <section className={styles.hero}><Art slug={item.world}/><span className="dd-kicker">{heading}</span><h1>{item.name}</h1></section>
+ <WorldTabs key={item.world} entries={sections(locale,item.world,item.name)}/>
+ </>:<>
+ <section className="dd-page-head"><p className="dd-kicker">{category?title:messages[locale].explore} / {cards.length}</p><h1>{heading}</h1></section>
+ <div className="dd-hub-grid">{cards.map(([slug,name],i)=>{
+ const accent=["#ffc481","#82c2ff","#e7beff"][i];
+ return <Link key={slug} className="dd-hub-card group" style={{"--hub-accent":accent} as CSSProperties} href={base+"/hub/"+(category?category.id+"/":"")+slug}>
+ <Art slug={slug}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:accent}}>{heading}</span><h3>{name}</h3><ArrowUpRight size={18}/></div>
+ </Link>})}</div></>}
+ </div>
 }
