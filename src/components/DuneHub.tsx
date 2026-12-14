@@ -1,3 +1,4 @@
+import DuneScreen from "./DuneScreen";
 import s from "./DuneDiscover.module.css";
 import {pageMetadata} from "@/lib/seo";
 import {duneDepth} from "@/lib/dune-depth";
@@ -168,10 +169,11 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
  <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p>
  </div></div>
+ <div className={s.idBadges}><Tags locale={locale} ids={metadataFor(slug).sources.length?metadataFor(slug).sources:[0]}/>{metadataFor(slug).story&&<div className="dd-reader-tags"><span>{storyTypes(locale)[metadataFor(slug).story!]}</span></div>}</div>
  <div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>
  {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</div></aside>
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
- <p>{p.body}</p><Tags locale={locale} ids={[0]}/><h2>{bio.heading}</h2><p>{bio.story}</p>
+ <p>{p.body}</p><h2>{bio.heading}</h2><p>{bio.story}</p>
  <details><summary>{t("Hikâyenin devamı · Spoiler içerir","Later events · Spoilers","Spätere Ereignisse · Spoiler")}</summary><p>{bio.spoiler}</p></details>
  <h2>{t("Seçili eserler","Selected works","Ausgewählte Werke")}</h2>
  <div className={s.bookLinks}>{p.books.map(i=><Link key={i} href={hub+"/"+all[i].slug}>{all[i].title} ↗</Link>)}</div>
@@ -198,6 +200,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
  <h2 id="intro">{[t("Caladan’dan Arrakis’e","From Caladan to Arrakis","Von Caladan nach Arrakis"),t("Duyuru","Announcement","Ankündigung"),t("Arka plan","Background","Hintergrund"),t("Okuma sırasında "+(a.pos+1)+". kitap","Book "+(a.pos+1)+" in reading order","Band "+(a.pos+1)+" der Reihe"),t("İzleme sırası","Viewing order","Reihenfolge"),t("Oynanış","Gameplay","Spielprinzip")][a.group]}</h2>
  <p>{a.body}</p>
+ <DuneScreen slug={slug} locale={locale}/>
  <h2 id="focus">{[t("Leto’nun stratejisi","Leto’s strategy","Letos Strategie"),t("Hazırlık","Getting ready","Vorbereitung"),t("Bir ayrıntı","A closer look","Ein genauerer Blick"),t("Okurken aklında olsun","Reading notes","Lesenotizen"),t("İzlerken dikkat edin","What to watch for","Worauf es ankommt"),t("İlk adım","Getting started","Erste Schritte")][a.group]}</h2>
  <p>{a.more}</p>
  {a.details?.map((block,i)=><section key={block.title}><h2 id={"part-"+i}>{block.title}</h2><p>{block.body}</p></section>)}
