@@ -19,7 +19,8 @@ export function localizedPath(locale: Locale, section: Section = "home", suffix 
 }
 export function switchLocale(path: string, target: Locale) {
   const current = localeFromPath(path);
-  if (/^\/(evrenler|en\/universes|de\/welten)\/?$/.test(path)) return universePaths[target];
+  const base=universePaths[current];
+  if(path===base||path.startsWith(base+"/"))return universePaths[target]+path.slice(base.length);
   const legal=path.match(/^\/(?:en\/|de\/)?legal\/([^/]+)\/?$/);if(legal)return (target==="tr"?"":"/"+target)+"/legal/"+legal[1];
   const parts = path.split("/").filter(Boolean).slice(current === "tr" ? 0 : 1);
   const section = (Object.keys(routes) as Section[]).find(s => routes[s][current] === (parts[0] ?? ""));

@@ -1,31 +1,27 @@
 .group{display:contents}
-.header :global(.dd-nav-link),.panel a{display:flex;align-items:center;gap:8px;cursor:pointer}
+.header :global(.dd-nav-link){display:flex;align-items:center;gap:8px;cursor:pointer}
 .header :global(.dd-nav-link){padding:8px 7px}
 .header :global(.dd-liquid-nav){gap:4px}
-.header :global(.dd-nav-link) svg,.panel svg{width:18px;height:18px;stroke-width:1.75}
+.header :global(.dd-nav-link) svg{width:18px;height:18px;stroke-width:1.75}
 .header svg.small.small{width:14px;height:14px}
 .header [aria-expanded=true] .small{transform:rotate(180deg)}
 .header a.ever.ever{color:#73e3d7;border-color:#60e9d54d;background:#46cbb411;padding-inline:12px}
 .header a.ever:hover{background:#46cbb42a}
-.wrap{position:relative}
-.panel{position:absolute;top:calc(100% + 20px);left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1.1fr;gap:12px;padding:12px;width:440px;background:#132034fa;color:#edf4ff;border:1px solid #aecdf639;border-radius:18px;box-shadow:0 16px 42px #0007}
-.panel a{padding:12px;border-radius:12px;font-size:14px}
-.panel a:hover,.panel a:focus-visible{background-color:#ffffff12;color:#ffdda5}
 .desert{background:linear-gradient(22deg,#190e0a 2%,transparent 65%),radial-gradient(ellipse 100% 60% at 90% 107%,#723623 59%,transparent 60%),radial-gradient(ellipse 105% 60% at 0 100%,#cf743b 68%,transparent 69%),radial-gradient(circle at 72% 33%,#fff3c7 12%,transparent 12.5%),linear-gradient(#9c4730,#ffb85d 65%);color:white}
-.panel .desert{flex-direction:column;align-items:start;justify-content:end;gap:0;text-shadow:0 1px 4px #30170b}
-.desert strong{letter-spacing:.22em;text-transform:uppercase;font-size:23px}
-.page{max-width:980px;margin:auto;padding:44px 20px 30vh;color:#edf4ff}
-.page h1{font-size:36px;font-weight:700}
-.page article{scroll-margin-top:120px;margin:24px 0;padding:clamp(22px,5vw,60px);border-radius:22px;background-color:#172538;border:1px solid #ffffff21}
-.page h2{font-size:clamp(28px,5vw,54px);font-weight:600}
-.page p{max-width:60ch;line-height:1.7;margin-top:14px}
-.page .desert p{background:#231510cf;padding:16px;border-radius:12px}
+.art{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .5s}
+a:hover .art{transform:scale(1.05)}
+.forest{background:radial-gradient(circle at 68% 23%,#fff3d7 6%,transparent 6.5%),linear-gradient(155deg,#515993,#a6c1d9 35%,#ebbdcd 56%,#354d61)}
+.forest:before,.forest:after{content:"";position:absolute;inset:0;background:#485c81;clip-path:polygon(0 49%,23% 20%,43% 52%,60% 36%,80% 55%,100% 27%,100% 100%,0 100%)}
+.forest:after{background:#183947;clip-path:polygon(0 23%,27% 59%,58% 70%,80% 48%,100% 36%,100% 100%,0 100%)}
+.hero{position:relative;overflow:hidden;isolation:isolate;border-radius:20px;padding:clamp(24px,5vw,76px);margin:24px 0}
+.hero .art{z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0c1323ee,#0c132377 70%,transparent)}
+.hero p{max-width:56ch;line-height:1.7;color:white}
+.hero h1{font-size:clamp(32px,5vw,62px);font-weight:700}
 @media(max-width:1279px){
 .header :global(.dd-mobile-nav){max-height:calc(100dvh - 105px);overflow:auto}
 .header :global(.dd-nav-link){width:100%;padding:11px}
-.header :global(.dd-nav-link) svg,.panel svg{width:20px;height:20px}
-.panel{position:static;transform:none;width:100%;grid-template-columns:1fr;box-shadow:none;padding:6px}
-.panel .desert{min-height:100px}
+.header :global(.dd-nav-link) svg{width:20px;height:20px}
 }
 @media(min-width:1024px) and (max-width:1279px){
 .header.header :global(.dd-liquid-menu){display:grid}

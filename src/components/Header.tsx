@@ -1,39 +1,14 @@
 "use client";
-import { useState, useRef, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import BrandMark from "./BrandMark";
 import { usePathname } from "next/navigation";
-import { Menu, X, House, Gamepad2, Orbit, ScrollText, Mail, Compass, ArrowUpRight, ChevronDown, Rocket, WandSparkles, BookOpen } from "lucide-react";
+import { Menu, X, House, Gamepad2, Orbit, ScrollText, Mail, Compass, ArrowUpRight } from "lucide-react";
 import { localeFromPath, localizedPath, switchLocale, switchLocaleLocation, messages, locales, universeLabels, universePaths } from "@/lib/i18n";
 import LanguageSuggestion from "./LanguageSuggestion";
 import { dismissLanguageSuggestion, rememberLanguageChoice } from "@/lib/language-preference";
 import styles from "./Universe.module.css";
 const sections = [["home",House],["games",Gamepad2],["about",ScrollText],["contact",Mail]] as const;
-const worlds = [["dune",Rocket],["warcraft",WandSparkles],["frieren",BookOpen]] as const;
-function Worlds({path,close}:{path:string;close:()=>void}) {
-  const [open,setOpen]=useState(false);
-  const root=useRef<HTMLDivElement>(null);
-  const locale=localeFromPath(path);
-  const labels=universeLabels[locale];
-  const url=universePaths[locale];
-  useEffect(()=>{
-    if(!open)return;
-    function outside(e:Event){if(!root.current?.contains(e.target as Node))setOpen(false)}
-    document.addEventListener("pointerdown",outside);
-    document.addEventListener("focusin",outside);
-    return ()=>{document.removeEventListener("pointerdown",outside);document.removeEventListener("focusin",outside)};
-  },[open]);
-  function select(){setOpen(false);close()}
-  return <div ref={root} className={styles.wrap} onKeyDown={e=>{if(e.key==="Escape"){setOpen(false);root.current?.querySelector("button")?.focus()}}}>
-    <button className={"dd-nav-link "+(open||path===url?"active":"")} aria-expanded={open} onClick={()=>setOpen(!open)}>
-      <Orbit aria-hidden/>{labels[0]}<ChevronDown aria-hidden className={styles.small}/>
-    </button>
-    {open&&<div className={styles.panel}>
-      <div>{worlds.map(([id,Icon],i)=><Link key={id} href={url+"#"+id} onClick={select}><Icon aria-hidden/>{labels[i+1]}</Link>)}</div>
-      <Link href={url+"#dune"} className={styles.desert} onClick={select}><small>{labels[4]}</small><strong>Dune</strong></Link>
-    </div>}
-  </div>
-}
 export default function Header({ suggestedLocale = null }: { suggestedLocale?: "en" | "de" | null }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [suggestionDismissed, setSuggestionDismissed] = useState(false);
@@ -47,7 +22,7 @@ export default function Header({ suggestedLocale = null }: { suggestedLocale?: "
       const active=pathname===url || (section!=="home"&&pathname.startsWith(url+"/"));
       return <span key={section} className={styles.group}>
         <Link href={url} onClick={close} className={"dd-nav-link "+(active?"active":"")}><Icon aria-hidden/>{m[section]}</Link>
-        {section==="games"&&<Worlds path={pathname} close={close}/>}
+        {section==="games"&&<Link href={universePaths[locale]} onClick={close} className={"dd-nav-link "+(pathname===universePaths[locale]||pathname.startsWith(universePaths[locale]+"/")?"active":"")}><Orbit aria-hidden/>{universeLabels[locale][0]}</Link>}
       </span>
     })}
     <a className={"dd-nav-link "+styles.ever} href="https://everpath.zindangunlukleri.com/" target="_blank" rel="noopener noreferrer" onClick={close}><Compass aria-hidden/>Everpath<ArrowUpRight aria-hidden className={styles.small}/></a>

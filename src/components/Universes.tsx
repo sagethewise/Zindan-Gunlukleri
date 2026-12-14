@@ -1,3 +1,8 @@
+import Link from "next/link";
+import type {CSSProperties} from "react";
+import {ArrowUpRight} from "lucide-react";
+import Breadcrumbs from "./Breadcrumbs";
+import {messages,localizedPath,universePaths} from "@/lib/i18n";
 import {universeLabels,type Locale} from "@/lib/i18n";
 import styles from "./Universe.module.css";
 const copy={
@@ -17,9 +22,28 @@ const copy={
  "Was tun Helden, nachdem sie die Welt gerettet haben? Zehn Jahre auf Reisen sind für die Elfenmagierin Frieren ein Augenblick, für ihre Gefährten ein großer Teil ihres Lebens. Manga und Anime erzählen davon, wie sich die Erinnerung an diese Reise mit der Zeit verändert."
  ]
 };
-export default function Universes({locale}:{locale:Locale}){
- const labels=universeLabels[locale];
- return <main className={styles.page}><h1>{labels[0]}</h1>
- {["Dune","Warcraft","Frieren"].map((name,i)=><article key={name} id={name.toLowerCase()} className={i===0?styles.desert:undefined}>
- <small>{labels[i+1]}</small><h2>{name}</h2><p>{copy[locale][i]}</p></article>)}</main>
+
+const names=["Dune","Warcraft","Frieren"];
+const colors=["#ffc481","#82c2ff","#e7beff"];
+const intro={tr:"Keşfetmek istediğin evreni seç.",en:"Choose a universe to explore.",de:"Wähle eine Welt zum Erkunden."};
+function Art({index}:{index:number}){
+ return <div aria-hidden className={styles.art+" "+([styles.desert,"",styles.forest][index])} style={index===1?{backgroundImage:"url(/images/wow1.jpeg)"}:undefined}/>
+}
+export default function Universes({locale,id}:{locale:Locale;id?:string}){
+ const labels=universeLabels[locale],base=universePaths[locale];
+ const selected=names.findIndex(n=>n.toLowerCase()===id);
+ const crumbs=[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:base}];
+ if(selected>=0)crumbs.push({name:names[selected],path:base+"/hub/"+id});
+ return <div className="dd-shell dd-games-index">
+ <Breadcrumbs locale={locale} items={crumbs}/>
+ {selected>=0&&<article className={styles.hero}>
+ <Art index={selected}/><span className="dd-kicker" style={{color:colors[selected]}}>{labels[selected+1]}</span>
+ <h1>{names[selected]}</h1><p>{copy[locale][selected]}</p>
+ {id==="warcraft"&&<Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>World of Warcraft →</Link>}
+ </article>}
+ <section className="dd-page-head">{selected<0?<><p className="dd-kicker">{labels[0]} / {names.length}</p><h1>{labels[0]}</h1><p>{intro[locale]}</p></>:<Link className="dd-text-link" href={base}>← {labels[0]}</Link>}</section>
+ <div className="dd-hub-grid">{names.map((name,i)=>i===selected?null:
+ <Link key={name} className="dd-hub-card group" style={{"--hub-accent":colors[i]} as CSSProperties} href={base+"/hub/"+name.toLowerCase()}>
+ <Art index={i}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:colors[i]}}>{labels[i+1]}</span><h3>{name}</h3><ArrowUpRight size={18}/></div>
+ </Link>)}</div></div>
 }
