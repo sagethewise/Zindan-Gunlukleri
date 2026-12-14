@@ -1,5 +1,6 @@
 import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
 import {middleEarthDepth} from "@/lib/middle-earth-depth";
+import {universeDepth} from "@/lib/universe-depth";
 import WorldMark,{sky} from "./WorldMark";
 import Link from "next/link";
 import Image from "next/image";
@@ -39,7 +40,7 @@ export function guideInfo(locale:Locale,world:string,slug:string){
 export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug:string}){
  const {name,category,base:hub,keys,rows}=guide(world,locale);
  const a=story(locale,world,slug),root=universePaths[locale],labels=universeLabels[locale],back=hub+"#"+keys[a.group];
- const depth=world==="lord-of-the-rings"?middleEarthDepth(slug,locale):undefined;
+ const depth=world==="lord-of-the-rings"?middleEarthDepth(slug,locale):universeDepth(world,slug,locale);
  const related=rows.filter(r=>r.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  return <div className="dd-shell dd-editorial-reader">
