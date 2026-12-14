@@ -36,7 +36,7 @@ export default function Discover({locale,rows,jump,view=''}:{view?:string;locale
  [t("İzlemek istiyorum","Watch the adaptations","Filme und Serien"),t("Film ve dizilerin izleme sırası","Viewing order","Reihenfolge der Filme und Serien")],
  [t("Oynamak istiyorum","Play Dune","Dune spielen"),t("Önerilen oynama sırası","Suggested play order","Empfohlene Spielreihenfolge")]
  ];
- const {houses,factions,planetDetails,extraWorlds,planets}=geography(locale);
+ const {houses,factions,planetDetails,planets}=geography(locale);
  const news=rows.filter(r=>r.group===1).slice(0,3);
 
  const [query,setQuery]=useState("");
