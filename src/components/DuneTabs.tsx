@@ -1,4 +1,5 @@
 "use client";
+import {trackEditorial} from "@/lib/editorial-analytics";
 import styles from "./DuneDiscover.module.css";
 import StarDiscover from "./StarDiscover";
 import WorldTimeline, {SpoilerAlert} from "./WorldTimeline";
@@ -44,6 +45,8 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const pool=rows.filter(r=>!index||r.group===index);
  const normalize=(s:string)=>s.toLocaleLowerCase(locale).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
  const matches=pool.filter(r=>normalize(r.title+" "+r.body+" "+labels[r.group]).includes(normalize(q.trim())));
+ const resultCount=matches.length;
+ useEffect(()=>{if(!q.trim())return;const timer=window.setTimeout(()=>trackEditorial("site_search",{search_area:"universe_catalog",result_count:resultCount},1000),700);return()=>window.clearTimeout(timer)},[q,resultCount]);
  if(sort!=="default")matches.sort((a,b)=>(sort==="az"?1:-1)*a.title.localeCompare(b.title,locale));
  const date=new Date("2026-12-14T12:00:00Z").toLocaleDateString(locale,{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
  return <section id="articles" style={{scrollMarginTop:110}} className={"dd-section dd-content-catalog dd-warcraft-catalog "+styles.cinematicCatalog} aria-label={guide?.name??(star?"Star Wars":"Dune")}>
@@ -78,7 +81,7 @@ function GuideDiscover({guide,rows,labels,keysList,locale}:{guide:{name:string;i
  const cancelClose=useCallback(()=>{if(closeTimer.current){clearTimeout(closeTimer.current);closeTimer.current=null}},[]);
  const dismiss=useCallback(()=>{cancelClose();pinned.current=false;setTip(null)},[cancelClose]);
  const scheduleClose=()=>{cancelClose();if(!pinned.current)closeTimer.current=setTimeout(()=>setTip(null),180)};
- const show=(data:Omit<NonNullable<typeof tip>,"anchor">,anchor:HTMLElement,lock=false)=>{cancelClose();pinned.current=lock;setTip({...data,anchor})};
+ const show=(data:Omit<NonNullable<typeof tip>,"anchor">,anchor:HTMLElement,lock=false)=>{cancelClose();pinned.current=lock;if(tip?.id!==data.id)trackEditorial("lore_tooltip_open",{universe_id:world,content_id:data.href?.split("/").pop()??data.id.slice(0,100)},1500);setTip({...data,anchor})};
  useLayoutEffect(()=>{if(!tip||!panel.current)return;const place=()=>{const a=tip.anchor.getBoundingClientRect(),p=panel.current?.getBoundingClientRect();if(!p)return;const gap=12,pad=12,w=window.innerWidth,h=window.innerHeight;let left=a.right+gap,top=a.top;if(left+p.width>w-pad)left=a.left-p.width-gap;if(left<pad){left=Math.max(pad,Math.min(a.left,w-p.width-pad));top=a.bottom+gap;if(top+p.height>h-pad&&a.top-p.height-gap>=pad)top=a.top-p.height-gap}setPosition({left:Math.max(pad,Math.min(left,w-p.width-pad)),top:Math.max(pad,Math.min(top,h-p.height-pad))})};place();window.addEventListener("resize",place);window.addEventListener("scroll",place,true);return()=>{window.removeEventListener("resize",place);window.removeEventListener("scroll",place,true)}},[tip]);
  useEffect(()=>{if(!tip)return;const key=(e:KeyboardEvent)=>{if(e.key==="Escape")dismiss()};const outside=(e:PointerEvent)=>{if(e.target instanceof Node&&!tip.anchor.contains(e.target)&&!panel.current?.contains(e.target))dismiss()};document.addEventListener("keydown",key);document.addEventListener("pointerdown",outside);return()=>{document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",outside)}},[tip,dismiss]);
  useEffect(()=>()=>{if(closeTimer.current)clearTimeout(closeTimer.current)},[]);
