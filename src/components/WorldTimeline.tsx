@@ -2,7 +2,7 @@ import type {Locale} from "@/lib/i18n";
 import Link from "next/link";
 import styles from "./DuneDiscover.module.css";
 
-const flags:Record<string,string[]>={"lord-of-the-rings":["beren-luthien","numenor","eregion"],"harry-potter":["cursed-child"],"frieren":["meteor","fern","season-two"],"black-clover":["anime"],"delicious-in-dungeon":["ecosystem"],"star-wars":["ahsoka-2","ahsoka","rebels","revenge-of-the-sith"],"dune":["messiah","children-of-dune"]};
+const flags:Record<string,string[]>={"lord-of-the-rings":["ring","fellowship","silmarils","beren-luthien","numenor","eregion"],"harry-potter":["cursed-child"],"frieren":["meteor","fern","season-two"],"black-clover":["anime"],"delicious-in-dungeon":["ecosystem"],"star-wars":["ahsoka-2","ahsoka","rebels","revenge-of-the-sith"],"dune":["messiah","children-of-dune"]};
 export function isSpoiler(href:string){const [world,slug]=href.split("#")[0].split("/").slice(-2);return flags[world]?.includes(slug)??false;}
 export function SpoilerAlert({locale}:{locale:Locale}){return <span title={{tr:"Hikâyenin önemli ayrıntılarını içerir",en:"Contains plot details",de:"Enthält Handlungsdetails"}[locale]} style={{display:"inline-block",fontSize:10,fontWeight:600,lineHeight:1.3,padding:"2px 5px",borderRadius:4,alignSelf:"center",flexShrink:0,width:"fit-content",color:"#ffce9b",background:"#42271e",border:"1px solid #ba7849",whiteSpace:"nowrap"}}>Spoiler Alert</span>}
 type Event={title:string;source:string;slug:string;spoiler?:boolean};
