@@ -1,17 +1,31 @@
 import WorldTimeline from "./WorldTimeline";
-import {useRef,useState,useId} from "react";
-import {Info} from "lucide-react";
+import {useRef,useState,useId,useEffect,useLayoutEffect,useCallback} from "react";
+import {createPortal} from "react-dom";
+import {Info,Orbit} from "lucide-react";
 import Link from "next/link";
-import {ArrowRight,BookOpen,Film,Gamepad2,Tv,Clapperboard,Compass,ChevronDown,ChevronLeft,ChevronRight} from "lucide-react";
+import {ArrowRight,BookOpen,Film,Gamepad2,Tv,Clapperboard,Compass,ChevronDown} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
 import s from "./DuneDiscover.module.css";
+const uploadedWorlds=new Set(["ahch-to","alderaan","batuu","bespin","cantonica","chandrila","christophsis","corellia","coruscant","crait","dagobah","dathomir","dromund-kaas","eadu","endor","exegol","felucia","geonosis","hoth","ilum","jakku","jedha","kamino","kashyyyk","kessel","korriban","lothal","mandalore","mon-cala","moraband","mortis","mustafar","naboo","nar-shaddaa","rakata-prime","rodia","ryloth","scarif","sullust","takodana","tatooine","tython","utapau","yavin-4"]);
+function worldSlug(name:string){return name==="Moraband / Korriban"?"moraband":name.toLowerCase().replace(/\s+/g,"-")}
+function worldBackground(name:string,i:number){const slug=worldSlug(name);const fallback=i<5?`url(/images/sw/${i}.webp)`:"radial-gradient(circle at 50% 40%,#8a9cb4 0%,#40546d 27%,#0a1420 29%)";return "linear-gradient(0deg,#080b0ded,transparent 75%),"+(uploadedWorlds.has(slug)?`url(https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/star-wars/${slug}.webp),`:"")+fallback}
 type Item={title:string;href:string;body:string;group:number;image:string};
 export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item[];jump:(i:number)=>void}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
- const rail=useRef<HTMLDivElement>(null);
- const [active,setActive]=useState<number|null>(null);
- const [pinned,setPinned]=useState<number|null>(null);
  const atlasId=useId();
+ const [tip,setTip]=useState<{id:string;name:string;summary:string;body:string;fields?:[string,string][];href?:string;anchor:HTMLElement}|null>(null);
+ const [position,setPosition]=useState({left:0,top:0});
+ const panel=useRef<HTMLDivElement>(null);
+ const closeTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
+ const pinned=useRef(false);
+ const cancelClose=useCallback(()=>{if(closeTimer.current){clearTimeout(closeTimer.current);closeTimer.current=null}},[]);
+ const dismiss=useCallback(()=>{cancelClose();pinned.current=false;setTip(null)},[cancelClose]);
+ const scheduleClose=()=>{cancelClose();if(!pinned.current)closeTimer.current=setTimeout(()=>setTip(null),180)};
+ const show=(data:Omit<NonNullable<typeof tip>,"anchor">,anchor:HTMLElement,lock=false)=>{cancelClose();pinned.current=lock;setTip({...data,anchor})};
+ useLayoutEffect(()=>{if(!tip||!panel.current)return;const place=()=>{const a=tip.anchor.getBoundingClientRect(),p=panel.current?.getBoundingClientRect();if(!p)return;const gap=12,pad=12,w=window.innerWidth,h=window.innerHeight;let left=a.right+gap,top=a.top;if(left+p.width>w-pad)left=a.left-p.width-gap;if(left<pad){left=Math.max(pad,Math.min(a.left,w-p.width-pad));top=a.bottom+gap;if(top+p.height>h-pad&&a.top-p.height-gap>=pad)top=a.top-p.height-gap}setPosition({left:Math.max(pad,Math.min(left,w-p.width-pad)),top:Math.max(pad,Math.min(top,h-p.height-pad))})};place();window.addEventListener("resize",place);window.addEventListener("scroll",place,true);return()=>{window.removeEventListener("resize",place);window.removeEventListener("scroll",place,true)}},[tip]);
+ useEffect(()=>{if(!tip)return;const key=(e:KeyboardEvent)=>{if(e.key==="Escape")dismiss()};const outside=(e:PointerEvent)=>{if(e.target instanceof Node&&!tip.anchor.contains(e.target)&&!panel.current?.contains(e.target))dismiss()};document.addEventListener("keydown",key);document.addEventListener("pointerdown",outside);return()=>{document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",outside)}},[tip,dismiss]);
+ useEffect(()=>()=>{if(closeTimer.current)clearTimeout(closeTimer.current)},[]);
+ const bind=(data:Omit<NonNullable<typeof tip>,"anchor">)=>({onPointerEnter:(e:React.PointerEvent<HTMLButtonElement>)=>{if(e.pointerType==="mouse"&&!pinned.current)show(data,e.currentTarget)},onPointerLeave:scheduleClose,onFocus:(e:React.FocusEvent<HTMLButtonElement>)=>{if(!pinned.current)show(data,e.currentTarget)},onBlur:scheduleClose,onClick:(e:React.MouseEvent<HTMLButtonElement>)=>{if(pinned.current&&tip?.id===data.id)dismiss();else show(data,e.currentTarget,true)},"aria-expanded":tip?.id===data.id,"aria-controls":tip?.id===data.id?atlasId:undefined});
  const routes=[
  [t("Filmleri izle","Watch the films","Filme"),"IV → V → VI · I → II → III · VII → VIII → IX"],
  [t("Dizileri keşfet","Live action series","Realserien"),"Andor · The Mandalorian · Ahsoka"],
@@ -32,7 +46,6 @@ export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item
  ,...extraWorlds.map(([name,tr,en,de])=>[name,t(tr,en,de)])
  ];
  planetDetails.push(...extraWorlds.map(([, , , ,tr,en,de])=>t(tr,en,de)));
- const scroll=(n:number)=>{const el=rail.current;if(el)el.scrollBy({left:n*(el.children[0].getBoundingClientRect().width+14),behavior:"smooth"})};
  return <div className={s.atlas}>
  <div className={s.intro} style={{backgroundImage:"linear-gradient(90deg,#060e20f5,#081225aa 54%,#16233b33),url(/images/sw/0.webp)"}}>
  <small>TATOOINE · OUTER RIM</small><h2>{t("İki güneşin altında","Beneath twin suns","Unter zwei Sonnen")}</h2>
@@ -51,9 +64,10 @@ export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item
  ].map(route=><article className={s.watchCollection} key={route.label}><h3>{route.label}</h3><div className={s.watchInline}>{route.stops.map(([slug,label],i)=>{const r=rows.find(x=>x.href.endsWith("/"+slug));return <span className={s.watchInlineStep} key={slug}>{i>0&&(route.sequence?<ArrowRight className={s.watchSeparator} size={12} aria-hidden/>:<span className={s.watchSeparator} aria-hidden>·</span>)}{r?<Link href={r.href} title={r.title}>{label}</Link>:<span className={s.watchUnlinked}>{label}</span>}</span>})}</div></article>)}</div>
  <h2>{t("Galaksinin güçleri","Galactic factions","Mächte der Galaxis")}</h2>
  <div className={s.grid}>{factions.map(([label,id])=><details className={s.house} key={label}><summary>{label}<ChevronDown size={16}/></summary><p>{rows[id].body}</p><p><Link href={rows[id].href}>{rows[id].title} →</Link></p></details>)}</div>
- <div className={s.head}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><button aria-label={t("Önceki","Previous","Zurück")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki","Next","Weiter")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
+ <section className={s.planetPanel} style={{background:"none"}}><div className={s.panelHeading}><h2><Orbit size={24}/>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><span className={s.planetCount}>{places.length} {t("dünya","worlds","Welten")}</span></div>
  <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler ve uydular hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
- <div className={s.rail} ref={rail} tabIndex={0}>{places.map(([name,bio],i)=>{const open=(active??pinned)===i;return <article key={name} className={open?s.planetOpen:undefined} onPointerEnter={e=>{if(e.pointerType==="mouse")setActive(i)}} onPointerLeave={()=>setActive(null)} onKeyDown={e=>{if(e.key==="Escape"){setActive(null);setPinned(null)}}}><button type="button" className={s.planetButton} aria-expanded={open} aria-controls={atlasId+"-"+i} onClick={()=>{setActive(null);setPinned(pinned===i?null:i)}}><span className={s.planetArt}><span className={s.planetImage} style={{backgroundImage:i<5?"url(/images/sw/"+i+".webp)":"radial-gradient(circle at 43% 42%,hsl("+((i*47)%360)+" 32% 64%) 0%,hsl("+((i*47)%360)+" 35% 32%) 24%,#0d1928 26%,#080f1a 70%)"}}/></span><strong>{name}<Info size={14} aria-hidden/></strong><span className={s.planetBio}>{bio}</span>{i>=5&&<span className={s.planetIllustration}>{t("Temsili şema","Illustrative diagram","Symbolische Darstellung")}</span>}</button><div id={atlasId+"-"+i} className={s.planetDetails} hidden={!open}><span><b className={s.planetDetailTitle}>{name}</b>{planetDetails[i]}</span></div></article>})}</div>
+ <div className={s.planetGridNew}>{places.map(([name,bio],i)=><button key={name} type="button" className={s.planetCardNew} data-selected={tip?.id==="planet"+i} style={{backgroundImage:worldBackground(name,i)}} {...bind({id:"planet"+i,name,summary:bio,body:planetDetails[i]})}><strong>{name}</strong>{!uploadedWorlds.has(worldSlug(name))&&i>=5&&<small>{t("Temsili şema","Illustrative diagram","Symbolische Darstellung")}</small>}</button>)}</div></section>
+ {tip&&typeof document!=="undefined"&&createPortal(<div ref={panel} id={atlasId} role="region" aria-label={tip.name} className={s.floatingLore} style={position} onPointerEnter={cancelClose} onPointerLeave={scheduleClose} onFocus={cancelClose} onBlur={scheduleClose}><button type="button" className={s.closeLore} aria-label={t("Kapat","Close","Schließen")} onClick={dismiss}>×</button><h3>{tip.name}</h3>{tip.summary&&<p>{tip.summary}</p>}{tip.fields&&<dl>{tip.fields.map(([label,value],i)=><div key={label+i}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}<p>{tip.body}</p>{tip.href&&<Link href={tip.href}>{t("İlgili lore içeriğini oku","Read related lore","Passenden Lore-Beitrag lesen")} <ArrowRight size={14}/></Link>}</div>,document.body)}
  <WorldTimeline world="star-wars" locale={locale} rows={rows}/>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2><div className={s.news}>{rows.filter(r=>r.group===1).slice(0,3).map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div></div>
 }
