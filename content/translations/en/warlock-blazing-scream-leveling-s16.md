@@ -69,8 +69,6 @@ Mobalytics requires no aspect for its baseline; use current DPS and defensive ge
 
 Weapon DPS → Maximum Life → Willpower → Armor/Resistances → Blazing Scream ranks → Movement Speed. Evaluate speed synergy with Impact Velocity.
 
-Use gems to address defensive/resource gaps. Exact gem and slot-specific tempering values remain unverified.
-
 ## Optional Unique items
 
 | Item | Stage |
@@ -117,8 +115,6 @@ Orbital Scream → Summon Abodian → next pack
 ### Elites and bosses
 
 Blazing Scream → Terror Swarm (D4Guides variant) → Nether Step / Dark Prison (alternative)
-
-No required aspect in the baseline. D4Guides gear is an alternative optimization. Unique targets from earlier endgame research; drops and compatibility need verification.
 
 ## Level 70 and endgame
 

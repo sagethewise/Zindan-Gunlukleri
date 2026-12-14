@@ -100,8 +100,6 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 İki yakın dövüş silahının DPS'i → Maximum Life → Dexterity → Armor/Resistances → Energy Regeneration → Movement/Attack Speed. Inner Sight için işaretli hedefleri değerlendir.
 
-Gem seçiminde Armor/Resistance ve kaynak açıklarına göre ilerle. Kesin Gem ve slot bazlı Tempering değerleri henüz doğrulanmadı.
-
 ## İsteğe bağlı Unique Items
 
 | Eşya | Aşama |
@@ -145,8 +143,6 @@ Dark Shroud → Imbuement → Dash → Dance of Knives
 ### Elite ve Boss
 
 Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
-
-Poison ve Shadow ayrı Imbuement seçimleridir. Ana ekipman tablosu eski önbellekten, alternatif tablo güncel Season 16 metninden; eski tabloyu güncel oyunla kontrol et.
 
 ## Level 70 ve Endgame
 

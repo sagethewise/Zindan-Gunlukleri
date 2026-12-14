@@ -94,8 +94,6 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 Maximum Life → Armor/Resistances → silah DPS → Intelligence → Minion Skill Ranks / Minion Damage / Attack Speed. Minion'ların yanında kendi dayanıklılığını da kontrol et.
 
-Gem seçiminde Armor/Resistance ve kaynak açıklarına göre ilerle. Kesin Gem ve slot bazlı Tempering değerleri henüz doğrulanmadı.
-
 ## İsteğe bağlı Unique Items
 
 | Eşya | Aşama |
@@ -139,8 +137,6 @@ Golem → Skeletal Warriors → Corpse loop → Sever (baseline)
 ### Elite ve Boss
 
 Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
-
-Book of the Dead'de ana minion'ı Sacrifice etme. Reaper Unique'leri Skirmisher'a doğrudan takma. Ana ekipman tablosu önbellek, alternatif güncel sezon metni; minion'a Attack Speed aktarımı test edilmedi.
 
 ## Level 70 ve Endgame
 

@@ -69,8 +69,6 @@ Mobalytics benötigt im Hauptbuild keinen Pflichtaspekt; aktuelle DPS- und Defen
 
 Waffen-DPS → Maximum Life → Willpower → Rüstung/Widerstände → Blazing-Scream-Ränge → Bewegungstempo. Impact Velocity beachten.
 
-Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Tempering-Werte noch nicht verifiziert.
-
 ## Optionale Unique-Gegenstände
 
 | Gegenstand | Phase |
@@ -117,8 +115,6 @@ Orbital Scream → Summon Abodian → next pack
 ### Elite und Bosse
 
 Blazing Scream → Terror Swarm (D4Guides variant) → Nether Step / Dark Prison (alternative)
-
-Kein Pflichtaspekt im Hauptbuild. D4Guides-Ausrüstung ist eine Alternative. Unique-Ziele aus früherer Endgame-Recherche; Drops und Synergien prüfen.
 
 ## Stufe 70 und Endgame
 

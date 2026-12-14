@@ -86,8 +86,6 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 Nahkampfwaffen-DPS → Maximum Life → Dexterity → Rüstung/Widerstände → Energy-Regeneration → Bewegungs-/Angriffstempo. Inner-Sight-Markierungen nutzen.
 
-Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Tempering-Werte noch nicht verifiziert.
-
 ## Optionale Unique-Gegenstände
 
 | Gegenstand | Phase |
@@ -131,8 +129,6 @@ Dark Shroud → Imbuement → Dash → Dance of Knives
 ### Elite und Bosse
 
 Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
-
-Poison und Shadow sind getrennte Imbuements. Hauptausrüstung aus Cache, Alternative aus Saison-16-Text. Alte Werte im Spiel prüfen.
 
 ## Stufe 70 und Endgame
 

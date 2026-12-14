@@ -80,8 +80,6 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 Maximum Life → Rüstung/Widerstände → Waffen-DPS → Intelligence → Minion-Ränge/Schaden/Angriffstempo. Eigene Defensive beachten.
 
-Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Tempering-Werte noch nicht verifiziert.
-
 ## Optionale Unique-Gegenstände
 
 | Gegenstand | Phase |
@@ -125,8 +123,6 @@ Golem → Skeletal Warriors → Corpse loop → Sever (baseline)
 ### Elite und Bosse
 
 Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
-
-Hauptminion im Book of the Dead nicht opfern. Reaper-Uniques nicht direkt auf Skirmisher übertragen. Haupttabelle Cache, Alternative aktuell; Angriffstempo-Vererbung nicht getestet.
 
 ## Stufe 70 und Endgame
 

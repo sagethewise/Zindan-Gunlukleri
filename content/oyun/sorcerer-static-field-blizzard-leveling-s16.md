@@ -96,8 +96,6 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 
 Staff DPS → Maximum Life → Intelligence → Armor/Resistances → Mana Regeneration → Movement Speed → Attack Speed/CDR → Lightning/DoT. Shock Aspect'lerine Static Field açıldıktan sonra yatırım yap.
 
-Gem seçiminde Armor/Resistance ve kaynak açıklarına göre ilerle. Kesin Gem ve slot bazlı Tempering değerleri henüz doğrulanmadı.
-
 ## İsteğe bağlı Unique Items
 
 | Eşya | Aşama |
@@ -141,8 +139,6 @@ Ice Armor → Blizzard → Frost Nova / Hydra (variant) → Teleport
 ### Elite ve Boss
 
 Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt if needed
-
-D4Guides 38. seviyede Static Field açılımı veriyor; yaklaşık 30 önerisi kesin eşik değil. Ana ekipman tablosu Season 14 önbelleği, alternatif güncel Season 16. Eski FAQ Rune verileri kullanılmadı.
 
 ## Level 70 ve Endgame
 

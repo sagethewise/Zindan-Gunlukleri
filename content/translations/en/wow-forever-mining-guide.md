@@ -11,8 +11,6 @@ Mining skill bands, gathering zones, trainer requirements and Forever benefits.
 | 150–225 | 125–175: Iron, Gold (155) · Arathi / Thousand Needles; 175+: Mithril |
 | 225–300 | 245–275: Mithril / Thorium; 275–300: Rich Thorium · Un'Goro / Winterspring / Eastern Plaguelands |
 
-Bring the appropriate tool and train the next rank in time. Choose zones suited to your character level and verify node or enemy access.
-
 ## Trainers and special requirements
 
 Buy a Mining Pick and enable Find Minerals. Trainers include Gelman Stonehand (Stormwind), Geofram Bouldertoe (Ironforge), Makaru (Orgrimmar); use Kurdram Stonehammer in Auberdine instead of Darnassus. Early smelting can raise skill; compare ore and bar prices. Iron requires 125, Rich Thorium 275.

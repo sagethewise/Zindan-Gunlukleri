@@ -86,8 +86,6 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 Melee weapon DPS → Maximum Life → Dexterity → Armor/Resistances → Energy Regeneration → movement/attack speed. Target Inner Sight marks.
 
-Use gems to address defensive/resource gaps. Exact gem and slot-specific tempering values remain unverified.
-
 ## Optional Unique items
 
 | Item | Stage |
@@ -131,8 +129,6 @@ Dark Shroud → Imbuement → Dash → Dance of Knives
 ### Elites and bosses
 
 Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
-
-Poison and Shadow are separate Imbuement choices. The baseline gear is cached; the alternate table is from Season 16 text. Recheck old values in game.
 
 ## Level 70 and endgame
 
