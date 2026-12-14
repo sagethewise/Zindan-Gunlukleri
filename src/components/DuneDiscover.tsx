@@ -1,3 +1,4 @@
+import {trackEditorial} from "@/lib/editorial-analytics";
 import WorldTimeline from "./WorldTimeline";
 import {useRef,useState,useId,useEffect,useLayoutEffect,useCallback} from "react";
 import {createPortal} from "react-dom";
