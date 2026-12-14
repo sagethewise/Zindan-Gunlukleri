@@ -4,7 +4,7 @@ import type {Locale} from "@/lib/i18n";
 import "./analytics-consent.css";
 const ID="G-KTBX5CLFVR", KEY="dd-analytics-consent-v1";
 type Choice="granted"|"denied";
-type GAWindow=Window & {dataLayer?:unknown[];gtag?:(...args:unknown[])=>void;__ddGAConfigured?:boolean;__ddGALastPage?:string};
+type GAWindow=Window & {__ddAnalyticsAllowed?:boolean;dataLayer?:unknown[];gtag?:(...args:unknown[])=>void;__ddGAConfigured?:boolean;__ddGALastPage?:string};
 const copy={
 tr:{title:"Gizlilik tercihleri",body:"İçeriklerimize gösterilen ilgiyi anlamak için yalnızca izninizle Google Analytics kullanıyoruz. Reklam çerezlerini etkinleştirmiyoruz.",accept:"Analitiğe izin ver",reject:"Reddet",manage:"Çerez tercihleri",close:"Kapat",preview:"Önizleme: analitik veri gönderilmez."},
 en:{title:"Privacy preferences",body:"With your permission, we use Google Analytics to understand how our content is used. We do not enable advertising cookies.",accept:"Allow analytics",reject:"Decline",manage:"Cookie preferences",close:"Close",preview:"Preview: no analytics data is sent."},
@@ -13,6 +13,7 @@ de:{title:"Datenschutzeinstellungen",body:"Mit deiner Einwilligung nutzen wir Go
 function applyConsent(choice:Choice,enabled:boolean){
  if(!enabled)return;
  const w=window as GAWindow;
+ w.__ddAnalyticsAllowed=choice==="granted";
  if(choice==="denied"){
   w.gtag?.("consent","update",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
   for(const cookie of document.cookie.split(";")){const name=cookie.split("=")[0].trim();if(/^_ga(?:_|$)/.test(name)){for(const domain of ["",location.hostname,".zindangunlukleri.com"]){document.cookie=name+"=; Max-Age=0; path=/"+(domain?"; domain="+domain:"")+"; SameSite=Lax";}}}
@@ -30,6 +31,7 @@ function applyConsent(choice:Choice,enabled:boolean){
   const script=document.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+ID;script.id="dd-ga4";script.onerror=()=>{w.__ddGAConfigured=false;script.remove();console.warn("[DD Analytics] Google tag failed to load; check browser tracking protection or network.");};document.head.appendChild(script);
   w.__ddGAConfigured=true;
  }else w.gtag("consent","update",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.dispatchEvent(new Event("dd-analytics-ready"));
 }
 export default function AnalyticsConsent({locale,enabled}:{locale:Locale;enabled:boolean}){
  const t=copy[locale];

@@ -3,6 +3,7 @@ import "../components/legal.css";
 import "./shared-design-system.css";
 import { ReactNode } from "react";
 import AnalyticsConsent from "@/components/AnalyticsConsent";
+import EditorialAnalytics from "@/components/EditorialAnalytics";
 import { cookies, headers } from "next/headers";
 import { isLocale, messages,localizedPath,locales,universePaths,type Section } from "@/lib/i18n";
 import Header from "@/components/Header";
@@ -34,6 +35,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
     <html lang={isLocale(value) ? value : "tr"}>
       <body className="overflow-x-hidden">
         <AnalyticsConsent locale={isLocale(value) ? value : "tr"} enabled={process.env.VERCEL_ENV === "production"} />
+        <EditorialAnalytics />
         <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(siteSchema())}} />
         <Header suggestedLocale={suggestedLocale} />
         <Analytics />
