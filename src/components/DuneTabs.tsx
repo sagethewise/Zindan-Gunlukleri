@@ -45,8 +45,8 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const matches=pool.filter(r=>normalize(r.title+" "+r.body+" "+labels[r.group]).includes(normalize(q.trim())));
  if(sort!=="default")matches.sort((a,b)=>(sort==="az"?1:-1)*a.title.localeCompare(b.title,locale));
  const date=new Date("2026-12-14T12:00:00Z").toLocaleDateString(locale,{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
- return <section id="articles" style={{scrollMarginTop:110}} className="dd-section dd-content-catalog dd-warcraft-catalog" aria-label={guide?.name??(star?"Star Wars":"Dune")}>
- <div className="dd-section-head"><h2>{index?labels[index]:discover}</h2>{index>0&&<span className="dd-kicker" aria-live="polite">{matches.length} / {pool.length} {t("İçerik","Articles","Beiträge")}</span>}</div>
+ return <section id="articles" style={{scrollMarginTop:110}} className={"dd-section dd-content-catalog dd-warcraft-catalog "+(!star&&!guide?styles.cinematicCatalog:"")} aria-label={guide?.name??(star?"Star Wars":"Dune")}>
+ <div className="dd-section-head" hidden={!star&&!guide&&!index}><h2>{index?labels[index]:discover}</h2>{index>0&&<span className="dd-kicker" aria-live="polite">{matches.length} / {pool.length} {t("İçerik","Articles","Beiträge")}</span>}</div>
  <div className="dd-tabrail">
  <button type="button" className="dd-tabrail-arrow" aria-label={t("Önceki sekmeler","Previous tabs","Vorherige Tabs")} disabled={!edges[0]} onClick={()=>move(-1)}><ChevronLeft size={18}/></button>
  <nav ref={nav} className="dd-content-switch dd-wow-scrollnav" aria-label={guide?.name??(star?"Star Wars":"Dune")}>

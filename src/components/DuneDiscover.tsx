@@ -2,7 +2,7 @@ import WorldTimeline from "./WorldTimeline";
 import {useRef,useState,useId} from "react";
 import {Info,Eye,Orbit,Wind,Swords,Brain} from "lucide-react";
 import Link from "next/link";
-import {ArrowRight,BookOpen,Film,Gamepad2,ChevronLeft,ChevronRight,ChevronDown,Bird,Crown,Shield} from "lucide-react";
+import {ArrowRight,BookOpen,Film,Gamepad2,ChevronDown,Bird,Crown,Shield} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
 import s from "./DuneDiscover.module.css";
 
@@ -41,24 +41,21 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  ,...extraWorlds.map(([name,tr,en,de])=>[name,t(tr,en,de)])
  ];
  planetDetails.push(...extraWorlds.map(([, , , ,tr,en,de])=>t(tr,en,de)));
- const scroll=(direction:number)=>{const el=rail.current;if(el)el.scrollBy({left:direction*(el.children[0].getBoundingClientRect().width+14),behavior:"smooth"})};
  const news=rows.filter(r=>r.group===1).slice(0,3);
 
  return <div className={s.atlas}>
- <div className={s.intro}><small>ARRAKIS · 01</small>
- <h2>{t("Dune evrenine hoş geldin","Welcome to Dune","Willkommen auf Dune")}</h2>
- <p>{t("Bir imparatorluk yıldızlar arasında yol alabilmek için tek bir çöl gezegenine muhtaç. Burada baharatın peşine düşen hanedanlarla, her damla suyu koruyan Fremenlerin yolları kesişiyor.","An empire needs one desert planet to travel between the stars. Here the houses chasing spice meet the Fremen who protect every drop of water.","Ein Imperium braucht einen einzigen Wüstenplaneten für seine Reisen zwischen den Sternen. Hier treffen die Häuser auf der Suche nach Gewürz auf die Fremen, die jeden Tropfen Wasser hüten.")}</p>
- <Link href={rows[0].href}>{t("Başlangıç rehberini oku","Read the starter guide","Einstieg lesen")} →</Link></div>
+ <div className={s.commandDeck}><section className={s.realmPanel}>
+ <div className={s.panelHeading}><h2>{t("Büyük Hanedanlar","Great Houses","Die Großen Häuser")}</h2><button onClick={()=>jump(2)}>{t("Lore","Lore","Lore")} <ArrowRight size={14}/></button></div>
+ <div className={s.houseDeck}>{houses.map(([name,home,bio],i)=>{const Icon=[Bird,Shield,Crown][i];return <details key={name} className={s.house} style={{backgroundImage:"linear-gradient(0deg,#100e0cf5,#100e0c33),url(/images/dune/atlas-"+[1,2,3][i]+".webp)"}}><summary><Icon size={32}/><span><strong>{name}</strong>{home}</span><ChevronDown size={17}/></summary><p>{bio}</p></details>})}</div>
+ </section><section className={s.realmPanel}><div className={s.panelHeading}><h2>{t("Evrenin güçleri","Powers of the Imperium","Mächte des Imperiums")}</h2><button onClick={()=>jump(2)}>{t("Lore","Lore","Lore")} <ArrowRight size={14}/></button></div>
+ <div className={s.powerDeck}>{factions.map(([name,bio,id],i)=>{const Icon=[Eye,Orbit,Wind,Swords,Brain][i];return <article key={name} className={s.factionTile} data-tone={i}><div className={s.factionTop}><span className={s.factionIcon}><Icon size={24} aria-hidden/></span><h3>{name}</h3></div><p>{bio}</p><Link href={rows[id].href} className={s.factionLink}>{t("Lore","Lore","Lore")} <ArrowRight size={13}/></Link></article>})}</div>
+ </section></div>
+ <section className={s.realmPanel+" "+s.planetPanel}><div className={s.panelHeading}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><span className={s.planetCount}>{planets.length} {t("gezegen","worlds","Welten")}</span></div>
+ <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler ve uydular hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
+ <div className={s.rail+" "+s.planetGrid} ref={rail}>{planets.map(([name,bio],i)=>{const open=(active??pinned)===i;return <article key={name} className={open?s.planetOpen:undefined} onPointerEnter={e=>{if(e.pointerType==="mouse")setActive(i)}} onPointerLeave={()=>setActive(null)} onKeyDown={e=>{if(e.key==="Escape"){setActive(null);setPinned(null)}}}><button type="button" className={s.planetButton} aria-expanded={open} aria-controls={atlasId+"-"+i} onClick={()=>{setActive(null);setPinned(pinned===i?null:i)}}><span className={s.planetArt}><span className={s.planetImage} style={{backgroundImage:i<5?"url(/images/dune/atlas-"+i+".webp)":"radial-gradient(circle at 43% 42%,hsl("+((i*47)%360)+" 32% 64%) 0%,hsl("+((i*47)%360)+" 35% 32%) 24%,#0d1928 26%,#080f1a 70%)"}}/></span><strong>{name}<Info size={14} aria-hidden/></strong><span className={s.planetBio}>{bio}</span>{i>=5&&<span className={s.planetIllustration}>{t("Temsili şema","Illustrative diagram","Symbolische Darstellung")}</span>}</button><div id={atlasId+"-"+i} className={s.planetDetails} hidden={!open}><span className={s.planetWatermark} aria-hidden>{name}</span><span><b className={s.planetDetailTitle}>{name}</b>{planetDetails[i]}</span></div></article>})}</div>
+ </section>
  <h2>{t("Nereden başlamalıyım?","Where should I start?","Wo fange ich an?")}</h2>
  <div className={s.grid}>{routes.map(([name,body],i)=>{const Icon=[BookOpen,Film,Gamepad2][i];return <button key={name} className={s.route} style={{backgroundImage:"linear-gradient(0deg,#080f1afa,#09121d77 76%),url("+rows[[7,13,16][i]].image+")"}} onClick={()=>jump(i+3)}><Icon/><strong>{name} <ArrowRight size={17}/></strong>{body}</button>})}</div>
- <h2>{t("Büyük Hanedanlar","Great Houses","Die Großen Häuser")}</h2>
- <div className={s.grid}>{houses.map(([name,home,bio],i)=>{const Icon=[Bird,Shield,Crown][i];return <details key={name} className={s.house}><summary><Icon size={32}/><span><strong>{name}</strong>{home}</span><ChevronDown size={17}/></summary><p>{bio}</p></details>})}</div>
- <h2>{t("Evrenin güçleri","Powers of the Imperium","Mächte des Imperiums")}</h2>
- <div className={s.factionGrid}>{factions.map(([name,bio,id],i)=>{const Icon=[Eye,Orbit,Wind,Swords,Brain][i];return <article key={name} className={s.factionTile} data-tone={i}><div className={s.factionTop}><span className={s.factionIcon}><Icon size={24} aria-hidden/></span><h3>{name}</h3></div><p>{bio}</p><Link href={rows[id].href} className={s.factionLink}>{t("Lore’u keşfet","Explore the lore","Lore entdecken")} <ArrowRight size={15}/></Link></article>})}</div>
- <div className={s.head}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2>
- <button aria-label={t("Önceki gezegen","Previous planet","Vorheriger Planet")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki gezegen","Next planet","Nächster Planet")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
- <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler ve uydular hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
- <div className={s.rail} ref={rail} tabIndex={0}>{planets.map(([name,bio],i)=>{const open=(active??pinned)===i;return <article key={name} className={open?s.planetOpen:undefined} onPointerEnter={e=>{if(e.pointerType==="mouse")setActive(i)}} onPointerLeave={()=>setActive(null)} onKeyDown={e=>{if(e.key==="Escape"){setActive(null);setPinned(null)}}}><button type="button" className={s.planetButton} aria-expanded={open} aria-controls={atlasId+"-"+i} onClick={()=>{setActive(null);setPinned(pinned===i?null:i)}}><span className={s.planetArt}><span className={s.planetImage} style={{backgroundImage:i<5?"url(/images/dune/atlas-"+i+".webp)":"radial-gradient(circle at 43% 42%,hsl("+((i*47)%360)+" 32% 64%) 0%,hsl("+((i*47)%360)+" 35% 32%) 24%,#0d1928 26%,#080f1a 70%)"}}/></span><strong>{name}<Info size={14} aria-hidden/></strong><span className={s.planetBio}>{bio}</span>{i>=5&&<span className={s.planetIllustration}>{t("Temsili şema","Illustrative diagram","Symbolische Darstellung")}</span>}</button><div id={atlasId+"-"+i} className={s.planetDetails} hidden={!open}><span><b className={s.planetDetailTitle}>{name}</b>{planetDetails[i]}</span></div></article>})}</div>
  <WorldTimeline world="dune" locale={locale} rows={rows}/>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2>
  <div className={s.news}>{news.map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>
