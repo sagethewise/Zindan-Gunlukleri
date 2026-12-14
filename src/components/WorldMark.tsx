@@ -18,12 +18,12 @@ export function sky(world:string){
  frieren:"/images/universes/frieren.svg",
  warcraft:"/images/wow1.jpeg"
  };
- return "linear-gradient(90deg,"+dark+"33 0%,"+dark+"99 45%,"+dark+"ed 72%, "+dark+" 100%), radial-gradient(ellipse at 22% 50%,"+light+"22,transparent 65%), url("+art[world]+") center 44% / cover no-repeat";
+ return "linear-gradient(90deg,"+dark+"f5 0%,"+dark+"22 15%,"+dark+"44 38%,"+dark+"b8 61%,"+dark+"d9 85%,"+dark+" 100%), radial-gradient(ellipse at 22% 50%,"+light+"22,transparent 65%), url("+art[world]+") center 44% / cover no-repeat";
 }
 export default function WorldMark({world}:{world:string}){
  const [ink]=palettes[world],star=world==="star-wars";
- return <div className="dd-edition-hero-art" aria-hidden style={{display:"grid",placeItems:"center",background:"none"}}>
- <svg viewBox="0 0 480 166" style={{width:"min(88%,455px)",height:"auto",maxHeight:"94%",filter:"drop-shadow(0 3px 8px #0009)"}} fill="none" stroke={ink} strokeLinejoin="round">
+ return <div aria-hidden style={{display:"grid",placeItems:"center",width:"min(100%,280px)",background:"none"}}>
+ <svg viewBox="0 0 480 166" style={{width:"100%",height:"auto",maxHeight:94,filter:"drop-shadow(0 3px 8px #0009)"}} fill="none" stroke={ink} strokeLinejoin="round">
  {Array.from({length:78},(_,j)=><circle key={j} cx={9+j*137%462} cy={6+j*j*17%153} r={j%6===0?1.3:.55} stroke="none" fill={ink} opacity={.23+j%5*.14}/>)}
  {star?<g>
  <g opacity=".55"><circle cx="355" cy="65" r="54"/><circle cx="373" cy="43" r="13"/><path d="M302 64l107 6M304 68l104 6M5 150Q240 81 475 150M5 154Q240 85 475 154"/></g>
