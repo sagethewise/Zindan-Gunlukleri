@@ -57,7 +57,7 @@ export default function Footer(){
         </div>
       </div>
     </div>
-    <nav className="legal-footer-links" aria-label={{tr:"Yasal bilgiler",en:"Legal",de:"Rechtliches"}[locale]}>{legalSlugs.map(s=><Link key={s} href={(locale==="tr"?"":"/"+locale)+"/legal/"+s}>{legalDocuments[locale][s][0]}</Link>)}</nav>
+    <nav className="legal-footer-links" aria-label={{tr:"Yasal bilgiler",en:"Legal",de:"Rechtliches"}[locale]}>{legalSlugs.map(s=><Link key={s} href={(locale==="tr"?"":"/"+locale)+"/legal/"+s}>{legalDocuments[locale][s][0]}</Link>)}<button type="button" className="dd-text-link" onClick={()=>window.dispatchEvent(new Event("dd-cookie-preferences"))}>{{tr:"Çerez tercihleri",en:"Cookie preferences",de:"Cookie-Einstellungen"}[locale]}</button></nav>
     <div className="max-w-6xl mx-auto dd-footer-legal">
       <p>© {new Date().getFullYear()} Dungeon Diaries. {m.rights}</p>
       <p>{trademark}</p>
