@@ -1,0 +1,42 @@
+.atlas{color:#e7edf4;padding:6px 0 16px;min-width:0}
+.atlas h2{font-size:clamp(21px,2vw,28px);line-height:1.25;font-weight:650;margin:34px 0 16px;color:#fff1da}
+.atlas p{line-height:1.65;color:#c5d1dd;margin:8px 0}
+.atlas a,.atlas small,.atlas svg{color:#f4c487}
+.atlas a:hover{text-decoration:underline}
+.intro{padding:clamp(24px,4vw,66px);border:1px solid #e9af673d;border-radius:14px;background:linear-gradient(90deg,#0a101bf7,#111824c7 42%,#100a070a 86%),url(/images/dune/atlas-5.webp) center 55%/cover}
+.intro small{letter-spacing:.26em}
+.intro h2{font:600 clamp(30px,3.4vw,54px)/1.12 Georgia,serif;margin:14px 0}
+.intro p{max-width:55ch;color:#fff3df;margin-bottom:20px}
+.grid,.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.route,.house,.rail article,.news a{overflow:hidden;border:1px solid #ffffff26;border-radius:12px;background:#111c29}
+.route{background-size:cover;background-position:center;text-align:left;min-height:180px;height:100%;padding:22px;color:#dbe5ee;cursor:pointer;display:flex;flex-direction:column;justify-content:end}
+.atlas strong{display:flex;align-items:center;gap:10px;color:white;font-size:19px}
+.route strong{margin:15px 0 4px}
+.atlas summary{display:flex;align-items:center;gap:15px;cursor:pointer;padding:16px 0;font-weight:600}
+.atlas summary::-webkit-details-marker{display:none}
+.atlas summary svg:last-child,.news svg{margin-left:auto;flex-shrink:0}
+.atlas details[open] summary svg:last-child{transform:rotate(180deg)}
+.house{padding:0 20px;background:linear-gradient(115deg,#193c3c,#111a25)}
+.house:nth-child(2){background:linear-gradient(115deg,#47232c,#111a25)}
+.house:nth-child(3){background:linear-gradient(115deg,#4b3724,#111a25)}
+.house span{font-size:13px;color:#c9d0db}
+.house p{margin-bottom:20px}
+.power{border-bottom:1px solid #ffffff21}
+.power[open]{padding-bottom:18px}
+.atlas summary:hover,.atlas details[open] summary{color:#f3c183}
+.head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:34px 0 16px}
+.head h2{margin:0 auto 0 0}
+.head button{background:#131d29;border:1px solid #ffffff36;border-radius:8px;padding:6px;cursor:pointer}
+.head input{accent-color:#efbc78}
+.rail{display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;scrollbar-color:#9b7952 transparent;padding-bottom:12px}
+.rail article{flex:0 0 clamp(255px,29%,475px);scroll-snap-align:start}
+.rail article div{aspect-ratio:2.26;background-size:cover;background-position:center}
+.rail strong{margin:15px 18px 0}
+.rail p{margin:6px 18px 18px}
+.eras{border-left:1px solid #93724b;margin-left:7px;padding-left:22px}
+.eras summary:before{content:"";margin-left:-28px;width:11px;height:11px;border-radius:50%;background:#f2bd78;box-shadow:0 0 0 4px #352c27}
+.news{grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr))}
+.news a{display:flex;align-items:center;gap:16px;color:white;font-weight:600;padding-right:14px;height:100%}
+.news span{flex:0 0 30%;min-height:96px;height:100%;background:center/cover}
+.route:hover,.house:hover,.news a:hover,.head button:hover{border-color:#eebc70}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:10px}.route{min-height:145px}.intro{background-image:linear-gradient(0deg,#090e19f7,#180c0477),url(/images/dune/atlas-5.webp)}.rail article{flex-basis:86%}.news a{font-size:14px;gap:10px}}
