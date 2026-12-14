@@ -429,6 +429,190 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       "Manga",
       false
     ]
+  ],
+  "dune": [
+    [
+      "Uzak geçmiş / Distant past",
+      "Butlerian Cihadı",
+      "Butlerian Jihad",
+      "Butlers Djihad",
+      "Düşünen makinelere karşı verilen mücadeleden sonra insan zihninin geliştirilmesine dayanan okullar önem kazanır. Mentatlar ve Bene Gesserit, bu dünyanın düşünce biçimini anlamak için temel kurumlardır.",
+      "Following the struggle against thinking machines, schools cultivating human abilities gain importance. Mentats and the Bene Gesserit help explain this society.",
+      "Nach dem Kampf gegen denkende Maschinen gewinnen Schulen menschlicher Fähigkeiten an Bedeutung. Mentaten und Bene Gesserit prägen diese Gesellschaft.",
+      "bene-gesserit",
+      "Dune; Dune Novels — chronology",
+      false
+    ],
+    [
+      "Paul'den yaklaşık 10.000 yıl önce / About 10,000 years before Paul",
+      "Kardeşliğin erken dönemi",
+      "Early sisterhood",
+      "Frühe Schwesternschaft",
+      "Valya ve Tula Harkonnen'in öyküsü, Bene Gesserit'in imparatorluk sarayıyla kurduğu ilişkileri ele alır. Dune: Prophecy bu dönemin ekran yorumudur; romanlarla birebir aynı kronoloji olarak okunmamalıdır.",
+      "Valya and Tula Harkonnen's story explores the sisterhood's imperial ties. Dune: Prophecy is a screen interpretation, not an identical novel chronology.",
+      "Valya und Tula Harkonnens Geschichte erkundet die Beziehungen der Schwesternschaft zum Hof. Dune: Prophecy ist eine eigenständige Bildschirmdeutung.",
+      "prophecy",
+      "Dune: Prophecy; Sisterhood of Dune",
+      false
+    ],
+    [
+      "10.191 AG",
+      "Atreides Arrakis'e geliyor",
+      "Atreides arrive on Arrakis",
+      "Atreides erreichen Arrakis",
+      "Dük Leto, İmparator'un emriyle Caladan'dan ayrılır. Baharat üretimini devralırken Harkonnen tehdidiyle karşılaşır; Paul ve Jessica'nın Fremenlerle ilişkisi imparatorluğun geleceğini değiştirir.",
+      "Duke Leto leaves Caladan by imperial order. Taking over spice production exposes him to the Harkonnen threat; Paul and Jessica's ties with the Fremen reshape the Imperium.",
+      "Herzog Leto verlässt Caladan auf kaiserlichen Befehl. Die Gewürzproduktion bringt ihn in Konflikt mit den Harkonnen; Pauls und Jessicas Beziehungen zu den Fremen verändern das Imperium.",
+      "dune-1965",
+      "Frank Herbert — Dune",
+      false
+    ],
+    [
+      "Yaklaşık 12 yıl sonra / About 12 years later",
+      "Paul'ün imparatorluğu",
+      "Paul's empire",
+      "Pauls Imperium",
+      "Paul imparator olur; onun adına yürütülen savaş büyük yıkıma yol açar. Saray çevresindeki komplo ve geleceği görmenin bedeli, Dune Mesihi'nin temel çatışmasını oluşturur.",
+      "Paul becomes emperor; war in his name causes immense destruction. A court conspiracy and the price of prescience drive Dune Messiah.",
+      "Paul wird Imperator; der Krieg in seinem Namen bringt Zerstörung. Eine Hofverschwörung und der Preis der Voraussicht prägen Dune Messiah.",
+      "messiah",
+      "Frank Herbert — Dune Messiah",
+      true
+    ],
+    [
+      "Sonraki kuşak / Next generation",
+      "İkizler ve Altın Yol",
+      "The twins and the Golden Path",
+      "Die Zwillinge und der Goldene Pfad",
+      "Leto II ve Ghanima, Alia'nın yönetiminde büyürken atalarının anılarıyla mücadele eder. Leto'nun bedenini dönüştürmesi, insanlığın geleceğini hedefleyen uzun vadeli planın başlangıcı olur.",
+      "Leto II and Ghanima confront ancestral memories under Alia's rule. Leto's transformation begins a long-term plan for humanity's future.",
+      "Leto II und Ghanima kämpfen unter Alias Herrschaft mit Ahnenerinnerungen. Letos Verwandlung leitet einen langfristigen Plan ein.",
+      "children",
+      "Frank Herbert — Children of Dune",
+      true
+    ],
+    [
+      "Yaklaşık 3.500 yıl sonra / About 3,500 years later",
+      "Tanrı İmparator'un düzeni",
+      "The God Emperor's order",
+      "Die Ordnung des Gottkaisers",
+      "Leto II, hareketliliği ve siyasi özgürlüğü kısıtlayan bir düzen kurar. Altın Yol, insanlığın tek bir iktidar tarafından denetlenemeyeceği bir geleceği amaçlar.",
+      "Leto II restricts mobility and political freedom. The Golden Path aims for a future in which no single power can control humanity.",
+      "Leto II beschränkt Mobilität und Freiheit. Der Goldene Pfad zielt auf eine Zukunft ohne einheitliche Kontrolle der Menschheit.",
+      "god-emperor",
+      "Frank Herbert — God Emperor of Dune",
+      true
+    ],
+    [
+      "Leto II sonrasında / After Leto II",
+      "Dağılış ve geri dönüş",
+      "Scattering and return",
+      "Zerstreuung und Rückkehr",
+      "İnsanlar uzak bölgelere yayılır. Honored Matres'in geri dönüşü Bene Gesserit'in alıştığı güç dengesini bozar; Rakis ve Chapterhouse'un geleceği baharatın kaderiyle iç içe geçer.",
+      "Humanity spreads into distant regions. Returning Honored Matres disrupt Bene Gesserit power; the futures of Rakis and Chapterhouse become intertwined with spice.",
+      "Die Menschheit breitet sich aus. Zurückkehrende Geehrte Matres stören das Machtgefüge; Rakis und Chapterhouse sind mit dem Gewürz verbunden.",
+      "heretics",
+      "Heretics of Dune; Chapterhouse: Dune",
+      true
+    ]
+  ],
+  "star-wars": [
+    [
+      "Yavin'den yüzyıllar önce / Centuries before Yavin",
+      "Yüksek Cumhuriyet",
+      "The High Republic",
+      "Die Hohe Republik",
+      "Jedi Düzeni, Cumhuriyet'in genişlediği dönemde yeni topluluklarla ilişkiler kurar. Young Jedi Adventures eğitim ve dostluğa, Yüksek Cumhuriyet romanları ise daha geniş siyasi ve toplumsal çatışmalara odaklanır.",
+      "The Jedi build relationships as the Republic expands. Young Jedi Adventures explores training and friendship; the novels examine wider conflicts.",
+      "Die Jedi knüpfen Beziehungen während der Expansion der Republik. Young Jedi Adventures behandelt Ausbildung und Freundschaft; Romane zeigen größere Konflikte.",
+      "young-jedi",
+      "Lucasfilm — Star Wars Eras",
+      false
+    ],
+    [
+      "32–22 BBY",
+      "Cumhuriyet'in krizi",
+      "Crisis of the Republic",
+      "Krise der Republik",
+      "Naboo krizi, Senato'nun sorunlarını ve Palpatine'in siyasi yükselişini görünür kılar. Ayrılıkçı hareket güçlenirken Anakin'in Jedi eğitimi başlar.",
+      "The Naboo crisis exposes Senate dysfunction and Palpatine's rise. Anakin begins Jedi training as separatism grows.",
+      "Die Naboo-Krise zeigt Senatsprobleme und Palpatines Aufstieg. Anakin beginnt seine Ausbildung, während der Separatismus wächst.",
+      "republic",
+      "Episodes I–II",
+      false
+    ],
+    [
+      "22–19 BBY",
+      "Klon Savaşları",
+      "The Clone Wars",
+      "Die Klonkriege",
+      "Cumhuriyet ile Ayrılıkçılar arasındaki savaş, Jedi'ları askeri komutanlara dönüştürür. Anakin ve Ahsoka'nın deneyimleriyle klonların kimlik ve sadakat sorunları aynı dönemde gelişir.",
+      "War turns Jedi into military commanders. Anakin and Ahsoka's experiences unfold alongside clone questions of identity and loyalty.",
+      "Der Krieg macht Jedi zu Kommandanten. Anakins und Ahsokas Erfahrungen begleiten Fragen der Identität und Loyalität der Klone.",
+      "clone-wars",
+      "The Clone Wars; Episodes II–III",
+      false
+    ],
+    [
+      "19 BBY",
+      "İmparatorluğun kuruluşu",
+      "Founding of the Empire",
+      "Gründung des Imperiums",
+      "Palpatine Cumhuriyet'i İmparatorluğa dönüştürür. Emir 66 Jedi Düzeni'ni parçalar; Anakin'in Darth Vader'a dönüşümü bu siyasi kırılmayla birleşir.",
+      "Palpatine transforms the Republic into the Empire. Order 66 shatters the Jedi Order; Anakin's transformation into Vader accompanies the political rupture.",
+      "Palpatine verwandelt die Republik ins Imperium. Order 66 zerschlägt den Jedi-Orden; Anakins Verwandlung in Vader begleitet den Umbruch.",
+      "republic",
+      "Episode III; The Bad Batch",
+      true
+    ],
+    [
+      "19–0 BBY",
+      "İmparatorluk ve direniş",
+      "Empire and resistance",
+      "Imperium und Widerstand",
+      "Yeni rejimin baskısı yerel direniş hücrelerinin oluşmasına yol açar. Andor ve Rebels, farklı çevrelerden gelen insanların daha geniş bir ittifak kurma sürecini anlatır.",
+      "Oppression under the new regime creates local resistance cells. Andor and Rebels show people from different backgrounds building a wider alliance.",
+      "Unterdrückung schafft lokale Widerstandszellen. Andor und Rebels zeigen den Aufbau eines größeren Bündnisses.",
+      "rebellion",
+      "Andor; Rebels; Rogue One",
+      false
+    ],
+    [
+      "0 BBY/ABY–4 ABY",
+      "Galaktik İç Savaş",
+      "Galactic Civil War",
+      "Galaktischer Bürgerkrieg",
+      "Yavin Savaşı, İsyan'ın İmparatorluğa karşı mücadelesinde önemli bir dönüm noktasıdır. Luke, Leia ve Han'ın hikâyesi Hoth'tan Endor'a uzanırken savaşın siyasi ve kişisel sonuçları birleşir.",
+      "The Battle of Yavin marks a turning point in the Rebellion's struggle. Luke, Leia and Han's journey from Hoth to Endor connects political and personal stakes.",
+      "Die Schlacht von Yavin ist ein Wendepunkt. Lukes, Leias und Hans Reise von Hoth nach Endor verbindet politische und persönliche Folgen.",
+      "saga",
+      "Episodes IV–VI",
+      false
+    ],
+    [
+      "Endor sonrası / After Endor",
+      "Yeni Cumhuriyet",
+      "The New Republic",
+      "Die Neue Republik",
+      "İmparatorluğun yenilgisi her gezegende düzenin hemen kurulmasını sağlamaz. Din Djarin ve Grogu sınır dünyalarında yol alırken Ahsoka, eski İmparatorluk kalıntılarının oluşturduğu tehdidin izini sürer.",
+      "Imperial defeat does not instantly restore order everywhere. Din Djarin and Grogu travel frontier worlds while Ahsoka investigates threats from Imperial remnants.",
+      "Die Niederlage des Imperiums schafft nicht überall sofort Ordnung. Din Djarin und Grogu reisen an die Grenzen, Ahsoka verfolgt imperiale Überreste.",
+      "mando",
+      "The Mandalorian; Ahsoka",
+      false
+    ],
+    [
+      "34–35 ABY",
+      "İlk Düzen ve yeni kuşak",
+      "First Order and a new generation",
+      "Erste Ordnung und neue Generation",
+      "İmparatorluk mirasından doğan İlk Düzen, Yeni Cumhuriyet'i tehdit eder. Rey, Finn ve Poe'nun hikâyeleri Direniş'in mücadelesiyle birleşir; eski kuşağın seçimleri yeni bir sınavdan geçer.",
+      "The First Order grows from Imperial remnants and threatens the New Republic. Rey, Finn and Poe join the Resistance struggle; the previous generation's choices face new tests.",
+      "Die Erste Ordnung wächst aus imperialen Resten und bedroht die Neue Republik. Rey, Finn und Poe verbinden sich mit dem Widerstand; frühere Entscheidungen werden neu geprüft.",
+      "saga",
+      "Episodes VII–IX",
+      false
+    ]
   ]
 };
 export function timelineEvents(world:string,locale:Locale){const i={tr:0,en:1,de:2}[locale];return (timelineData[world]??[]).map(r=>({date:r[0].includes(" / ")?r[0].split(" / ")[i===0?0:1]:r[0],title:r[1+i],body:r[4+i],slug:r[7],source:r[8],spoiler:r[9]}));}
