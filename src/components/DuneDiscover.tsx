@@ -1,8 +1,7 @@
 import WorldTimeline from "./WorldTimeline";
 import {useRef,useState,useId,useEffect,useLayoutEffect,useCallback} from "react";
 import {createPortal} from "react-dom";
-import type {ReactNode} from "react";
-import {Info,Eye,Orbit,Wind,Swords,Brain} from "lucide-react";
+import {Info,Orbit,Swords} from "lucide-react";
 import Link from "next/link";
 import {ArrowRight,BookOpen,Film,Gamepad2,Crown} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
@@ -60,7 +59,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  <div className={s.panelHeading}><h2><Crown size={23}/>{t("Büyük Hanedanlar","Great Houses","Die Großen Häuser")}</h2><Link href={rows[6].href}>{t("Hanedanların tarihi","History of the Houses","Geschichte der Häuser")} <ArrowRight size={14}/></Link></div>
  <div className={s.houseDeck}>{houses.map(([name,home,bio],i)=>{const summary=[t("Onur, sadakat ve liderlik.","Honour, loyalty and leadership.","Ehre, Loyalität und Führung."),t("Güç, kontrol ve sanayi.","Power, control and industry.","Macht, Kontrolle und Industrie."),t("İmparatorluk otoritesi.","Imperial authority.","Imperiale Autorität.")][i];return <button key={name} type="button" className={s.houseCard} data-selected={tip?.id==="house"+i} style={{backgroundImage:"linear-gradient(0deg,#0b0c0ef2,#0b0c0e22 80%),url(/images/dune/atlas-"+[1,2,3][i]+".webp)"}} {...bind({id:"house"+i,name,summary,body:bio,fields:[[t("Ana dünya","Homeworld","Heimatwelt"),home]],href:rows[6].href})}><HouseCrest index={i}/><strong>{name} {t("Hanedanı","House","")}</strong><span>{summary}</span></button>})}</div>
  </section><section className={s.realmPanel}><div className={s.panelHeading}><h2><Orbit size={23}/>{t("Evrenin güçleri","Powers of the Imperium","Mächte des Imperiums")}</h2><Link href={rows[6].href}>{t("İmparatorluk","Imperium","Imperium")} <ArrowRight size={14}/></Link></div>
- <div className={s.powerDeck}>{factions.map(([name,bio,id],i)=>{const Icon=[Eye,Orbit,Wind,Swords,Brain][i];return <button key={name} type="button" className={s.factionTile} data-tone={i} data-selected={tip?.id==="power"+i} {...bind({id:"power"+i,name,summary:"",body:bio,href:rows[id].href})}><span className={s.factionIcon}><Icon size={33} aria-hidden/></span><h3>{name}</h3></button>})}</div>
+ <div className={s.powerDeck}>{factions.map(([name,bio,id],i)=>{return <button key={name} type="button" className={s.factionTile} data-tone={i} data-selected={tip?.id==="power"+i} {...bind({id:"power"+i,name,summary:"",body:bio,href:rows[id].href})}><span className={s.factionIcon}>{i===3?<Swords size={33} aria-hidden/>:<ReferenceMark name={["bene","guild","fremen","emperor","mentat"][i]}/>}</span><h3>{name}</h3></button>})}</div>
  </section></div>
  <section className={s.planetPanel}><div className={s.panelHeading}><h2><Orbit size={24}/>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><span className={s.planetCount}>{planets.length} {t("gezegen","worlds","Welten")}</span></div>
  <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler ve uydular hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
@@ -73,10 +72,15 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  <div className={s.news}>{news.map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>
  </div>
 }
-function HouseCrest({index}:{index:number}){
- const shapes:ReactNode[]=[
- <g key="hawk" fill="currentColor"><path d="M40 11l5 13 15-12-5 15 18-9-9 19 12-3-12 15-17 8-7 13-7-13-17-8L4 34l12 3-9-19 18 9-5-15 15 12z"/><path d="M35 59l-9 12 11-3 3 9 3-9 11 3-9-12"/></g>,
- <g key="ram" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round"><path d="M40 34C27 10 8 13 8 32c0 14 17 19 21 5 3-9-8-12-11-5M40 34C53 10 72 13 72 32c0 14-17 19-21 5-3-9 8-12 11-5M27 42l4 19 9 12 9-12 4-19M34 48l6 8 6-8"/></g>,
- <g key="lion" fill="currentColor"><path d="M37 12l13 4 8 12-7 8 11 13-8 4-9-11-5 13 10 14-13 3-8-16-8 10-9-5 13-18-7-10 6-13z"/><path d="M51 40q24-2 14-21l5-6q14 26-15 35z"/><path d="M31 11l3-8 7 6 7-6 4 10z"/></g>
- ];return <svg className={s.houseCrest} data-house={index} viewBox="0 0 80 80" aria-hidden="true">{shapes[index]}</svg>
-}
+
+const referenceMarks:Record<string,[number,number,string]>={
+fremen:[67,71,"M61,47L42,47L37,50L34,50L34,66L44,64L51,60L57,54Z M4,47L6,52L12,59L23,65L31,66L31,51L30,50L27,50L23,47Z M34,23L34,47L36,47L42,43L44,39L44,31L40,25Z M28,23L21,29L20,32L20,38L21,41L26,46L31,47L31,23Z M34,4L34,20L37,20L42,23L61,23L57,16L51,10L44,6Z M31,4L23,5L13,10L11,12L6,18L4,23L23,23L27,20L30,20L31,19Z"],
+bene:[104,87,"M52,39L54,42L54,45L51,49L49,47L48,43L49,41Z M60,46L60,42L61,40L69,35L80,35L86,38L91,43L90,46L85,50L77,53L71,53L68,52Z M11,43L16,38L23,35L34,35L38,37L42,41L43,44L38,50L31,53L25,53L16,49Z M11,15L6,25L6,36L9,42L9,45L6,51L6,62L9,69L14,75L19,78L26,79L29,81L32,80L31,78L25,79L19,77L16,75L8,66L7,60L6,59L6,54L10,45L19,52L26,53L27,54L35,53L40,51L42,49L47,49L50,53L51,60L52,60L53,52L58,48L65,52L71,53L72,54L76,54L87,50L92,45L94,47L96,52L96,61L94,67L87,75L78,79L71,78L71,80L73,81L74,80L84,78L93,70L97,60L97,54L96,53L95,47L93,44L96,38L97,28L94,19L87,11L80,8L76,8L73,6L71,7L71,9L75,9L77,8L85,11L89,14L93,19L96,26L96,35L94,40L92,42L88,38L80,34L68,34L61,37L59,39L57,39L53,35L52,33L52,28L51,27L50,34L49,36L45,39L34,34L23,34L16,37L10,42L7,37L7,33L6,32L7,24L9,20L16,12L26,8L27,9L31,9L32,7L30,6L26,8L19,9Z"],
+mentat:[52,85,"M25,28L29,30L39,41L39,43L26,56L21,52L12,41Z M38,5L37,5L37,6L34,8L10,33L9,33L6,38L6,45L7,48L20,61L20,62L9,73L14,79L16,77L18,75L31,62L43,50L46,44L46,40L43,34L31,22L43,10Z"],
+guild:[108,56,"M23,18L26,18L33,21L39,27L39,29L37,32L35,33L33,36L27,39L21,39L17,37L13,31L13,26L14,24L18,20Z M49,28L61,15L69,12L77,12L81,14L87,20L90,27L90,30L87,36L83,39L76,42L69,42L68,41L65,41L56,36Z M100,22L99,19L94,12L83,6L68,6L65,8L62,8L55,12L46,21L45,21L37,13L30,10L18,10L11,14L8,18L6,23L6,32L7,35L12,40L14,40L17,42L29,42L37,38L42,34L49,41L60,47L63,47L68,49L81,49L91,45L96,41L100,33Z"],
+emperor:[76,88,"M32,5L23,8L13,16L10,20L9,24L7,27L7,32L5,34L5,37L7,39L8,46L14,56L14,54L12,52L9,45L9,39L10,38L15,38L16,39L23,40L27,44L28,46L28,50L29,51L29,58L30,59L32,81L35,82L35,35L16,35L15,34L12,35L10,33L11,27L13,25L14,22L22,15L32,11L44,11L50,13L52,15L55,16L61,22L66,32L64,35L63,34L60,35L59,34L57,35L41,35L41,82L43,82L44,69L45,68L45,61L46,60L46,54L47,53L47,47L48,44L53,40L60,39L61,38L66,38L67,39L66,46L61,56L64,53L68,45L68,41L71,35L69,33L68,26L64,18L56,10L44,5Z"],
+atreides:[98,85,"M55,31L50,31L43,38L43,39L49,45L55,39L52,35Z M87,29L86,29L78,37L76,39L58,57L57,60L57,71L63,65L63,57L66,55L82,38L87,33Z M11,28L11,34L34,57L34,65L40,71L40,58Z M6,6L6,19L24,37L44,57L44,75L48,79L50,79L54,74L54,57L73,38L92,19L92,7L81,17L61,37L48,49Z"],
+harkonnen:[74,99,"M38,12L38,49L44,50L49,54L52,60L52,67L51,70L42,78L32,78L23,70L23,67L25,64L8,64L17,67L21,75L25,79L34,84L37,94L39,91L39,88L41,84L43,82L48,80L53,75L55,70L59,66L67,64L67,63L59,61L55,57L53,52L41,42L41,35L40,34L40,28L39,27Z"]
+};
+function ReferenceMark({name,index}:{name:string;index?:number}){const [w,h,d]=referenceMarks[name];return <svg width="44" height="44" className={index===undefined?undefined:s.houseCrest} data-house={index} viewBox={`0 0 ${w} ${h}`} aria-hidden="true"><path fill="currentColor" fillRule="evenodd" d={d}/></svg>}
+function HouseCrest({index}:{index:number}){return <ReferenceMark name={["atreides","harkonnen","emperor"][index]} index={index}/>}
