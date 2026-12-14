@@ -20,7 +20,7 @@ function applyConsent(choice:Choice,enabled:boolean){
   return;
  }
  w.dataLayer=w.dataLayer||[];
- if(!w.gtag)w.gtag=function(){w.dataLayer!.push(arguments)};
+ if(!w.gtag)w.gtag=function(...args:unknown[]){w.dataLayer!.push(args)};
  if(!w.__ddGAConfigured){
   w.gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
   w.gtag("consent","update",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
