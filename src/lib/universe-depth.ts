@@ -305,7 +305,7 @@ const entries:Record<string,Entry>={
           "Verständnis von Führung"
         ],
         [
-          "Büyücü Kral hedefi yalnızca dövüş gücü değil toplumun güvenini kazanmayı ve insanları korumayı da gerektirir. Asta’nın dayanışma arayışı ile Yuno’nun sakin kararlılığı, aynı hedefin farklı liderlik biçimleriyle takip edilebildiğini gösterir.",
+          "Büyücü Kral olma hedefi yalnızca dövüş gücü değil toplumun güvenini kazanmayı ve insanları korumayı da gerektirir. Asta’nın dayanışma arayışı ile Yuno’nun sakin kararlılığı, aynı hedefin farklı liderlik biçimleriyle takip edilebildiğini gösterir.",
           "The Wizard King ambition involves recognition and responsibility, not merely combat strength. Asta’s solidarity and Yuno’s quiet determination show that the same goal permits different leadership styles.",
           "Das Ziel umfasst Anerkennung und Verantwortung, nicht nur Kampfstärke. Astas Solidarität und Yunos ruhige Entschlossenheit zeigen unterschiedliche Führungsstile."
         ]
@@ -473,7 +473,7 @@ const entries:Record<string,Entry>={
           "Meisterin und Schülerin"
         ],
         [
-          "Fern büyüde Frieren’den öğrenirken gündelik düzeni çoğu zaman kendisi yönetir. Sabahları onu uyandırması, yaş ile sorumluluğun aynı şey olmadığını gösterir. İki karakterin zaman algısındaki fark mizahın yanında duygusal gerilim de üretir.",
+          "Fern büyüde Frieren’den öğrenirken günlük işleri çoğu zaman kendisi yönetir. Sabahları onu uyandırması, yaş ile sorumluluğun aynı şey olmadığını gösterir. İki karakterin zaman algısındaki fark mizahın yanında duygusal gerilim de üretir.",
           "Fern learns magic from Frieren but often manages daily life herself. Waking her teacher shows that age and responsibility are distinct. Their different sense of time creates both humour and emotional tension.",
           "Fern lernt Magie von Frieren, organisiert aber häufig den Alltag. Dass sie ihre Lehrerin weckt, trennt Alter von Verantwortung. Ihr unterschiedliches Zeitgefühl erzeugt Humor und emotionale Spannung."
         ]
