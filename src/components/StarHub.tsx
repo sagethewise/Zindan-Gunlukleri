@@ -14,9 +14,8 @@ import DuneTabs from "./DuneTabs";
 export function StarHub({locale}:{locale:Locale}){
  const {labels,rows}=starCatalog(locale);
  return <>
- <section style={{background:sky("star-wars")}} className="dd-warcraft-hero dd-edition-hero" aria-labelledby="game-hub-title">
- <WorldMark world={"star-wars"}/>
- <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="dd-portal-title">Star Wars</h1>
+ <section style={{background:sky("star-wars")}} className="dd-warcraft-hero dd-edition-hero dd-universe-hero" aria-labelledby="game-hub-title">
+ <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="sr-only">Star Wars</h1><WorldMark world={"star-wars"}/>
  <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>
  <p className="dd-warcraft-subtitle">{{tr:"Filmler, diziler ve animasyonlarla galaksinin izini sür.",en:"Explore the galaxy through film, TV and animation.",de:"Entdecke die Galaxis in Filmen, Serien und Animationen."}[locale]}</p>
  <Link className="dd-warcraft-everpath" href={rows[0].href}>{{tr:"Başlangıç rehberi",en:"Starter guide",de:"Einstieg"}[locale]} <ArrowUpRight size={15}/></Link></div></section>
