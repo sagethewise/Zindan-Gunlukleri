@@ -16,21 +16,21 @@ WoW Forever startete am 4. November 2026. Gegen Ende des ersten Monats ist die b
 | Priester | 9,5% | 48.399 | 6,1% |
 | Schurke | 8,4% | 44.823 | 6,5% |
 
-Die neun Stufe-60-Zahlen ergeben zusammen **475.268**. Paladin führt absolut mit 68.262 Charakteren; Schamane führt beim klasseninternen Anteil mit 7,2 %. Schurke liegt insgesamt hinten, erreicht bei der zweiten Kennzahl aber Rang zwei.
+Insgesamt ergeben die neun Tabellenzeilen **475.268 Charaktere auf Stufe 60**. Paladine stellen mit 68.262 Charakteren die größte Gruppe auf Maximalstufe. Bei der Quote innerhalb der jeweiligen Klasse führen Schamanen mit 7,2 %. Schurken sind insgesamt am seltensten vertreten, belegen bei dieser Quote jedoch den zweiten Platz.
 
 ## Warum könnten Hybridklassen auffallen?
 
-Paladine und Druiden können verschiedene Gruppenrollen übernehmen. Auch Krieger und Schamanen erfüllen unterschiedliche Aufgaben. Diese Flexibilität könnte für gemeinsam spielende Freunde und Gruppensuchende attraktiv sein. Der Census erfasst jedoch keine Beweggründe. Neue Volk-Klassen-Kombinationen, Twinks und Spielzeit müssten separat untersucht werden.
+Paladine und Druiden können verschiedene Gruppenrollen übernehmen. Auch Krieger und Schamanen erfüllen unterschiedliche Aufgaben. Diese Flexibilität könnte für gemeinsam spielende Freunde und Gruppensuchende attraktiv sein. Der Census erfasst jedoch keine Beweggründe. Neue Kombinationen aus Völkern und Klassen, Twinks und Spielzeit müssten separat untersucht werden.
 
 ## Was zeigen andere Erhebungen?
 
-Am 2. Dezember umfasst die Launch-Erhebung von 60.tools 7,44 Millionen beobachtete Charaktere: Jäger 15,4 %, Schurke 8,6 %. Die separate Stichprobe ab Stufe 10 enthält 2.474.133 Charaktere, davon 192.026 auf Stufe 60. Raider.IO meldet zum Stand 14:15 UTC 8.556.524 Charaktere und zählt Stufen unter 10 nicht mit. Wegen unterschiedlicher Erfassungsmethoden führen wir diese Zahlen nicht zusammen.
+Am 2. Dezember umfasst die Launch-Erhebung von 60.tools 7,44 Millionen beobachtete Charaktere: Jäger 15,4 %, Schurke 8,6 %. Die separate Stichprobe ab Stufe 10 enthält 2.474.133 Charaktere, davon 192.026 auf Stufe 60. Raider.IO meldet mit Datenstand 14:15 UTC 8.556.524 Charaktere und zählt Stufen unter 10 nicht mit. Wegen unterschiedlicher Erfassungsbereiche und -methoden führen wir diese Zahlen nicht zusammen.
 
 ## Was sagt das über die Klassenstärke?
 
 Die Tabelle misst weder Schaden noch Heilung, Tankleistung oder Leveldauer. Wir halten die Verteilung als Ausgangspunkt vor dem Raidstart am 9. Dezember fest. Kampflogs, Dungeon-Ergebnisse und spätere Hotfixes ermöglichen danach sinnvollere Leistungsvergleiche.
 
-Unsere Empfehlung: Wähle nicht allein nach Beliebtheit. Solo-Erkundung, Rollenspiel, Dungeons und gemeinsame Abenteuer profitieren von unterschiedlichen Stärken.
+Unsere Empfehlung: Die Beliebtheit allein sollte nicht über die Klassenwahl entscheiden. Solo-Erkundung, Rollenspiel, Dungeons und gemeinsame Abenteuer profitieren von unterschiedlichen Stärken.
 
 ## Weitere Klassenanalysen
 
