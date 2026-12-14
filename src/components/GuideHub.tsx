@@ -1,3 +1,5 @@
+import RealmScreen from "./DuneScreen";
+import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
 import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
@@ -51,10 +53,21 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  const depth=world==="lord-of-the-rings"?middleEarthDepth(slug,locale):universeDepth(world,slug,locale);
  const related=rows.filter(r=>r.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
- return <div className="dd-shell dd-editorial-reader">
+ return <div className={"dd-shell dd-editorial-reader "+s.reader}>
+ {a.group===2?<><Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[category==="anime"?3:2],path:root+"/hub/"+category},{name,path:hub,href:back},{name:a.title,path:a.href}]}/>
+ <div className={s.profile}><aside className={s.identity}>
+ <div className={s.idTop}><div className={s.idPhoto}><Image fill priority src={a.image} sizes="170px" alt="" className="object-cover"/></div>
+ <div className={s.idFacts}><small>{a.label}</small><h1>{a.title}</h1><p>{name}</p></div></div>
+ <div className={s.idBadges}><RealmLabels locale={locale} world={world} section={keys[a.group]} slug={slug}/>{isSpoiler(a.href)&&<SpoilerAlert locale={locale}/>}</div>
+ <div className={s.idLinks}><small>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</small>{related.map(b=><Link key={b.href} href={b.href}>{b.title} ↗</Link>)}</div></aside>
+ <div className={"dd-reader-body "+s.bio}><article className="markdown-body" id="dd-article"><p>{a.body}</p><RealmScreen world={world} slug={slug} locale={locale}/>
+ {depth?.sections.map((part,i)=><section key={i}><h2>{part.title}</h2><p>{part.body}</p></section>)}
+ <h2>{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p>
+ {depth&&<details><summary>{t("Kaynaklar","Sources","Quellen")}</summary><ul>{depth.sources.map(z=><li key={z.title}>{z.url?<a href={z.url}>{z.title} ↗</a>:z.title}</li>)}</ul></details>}
+ </article><Link className="dd-text-link" href={back}>← {name} · {a.label}</Link></div></div></>:<>
  <div className="dd-reader-head"><Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[category==="anime"?3:2],path:root+"/hub/"+category},{name,path:hub,href:back},{name:a.title,path:a.href}]}/>
  <div className="dd-kicker mt-5"><time dateTime="2026-12-14">{new Date("2026-12-14T12:00Z").toLocaleDateString(locale,{dateStyle:"long",timeZone:"UTC"})}</time> · Dungeon Diaries</div>
- <div className="dd-reader-tags"><span>{name}</span><span>{a.label}</span>{isSpoiler(a.href)&&<SpoilerAlert locale={locale}/>}</div><h1>{a.title}</h1>
+ <div className="dd-reader-tags"><span>{name}</span><span>{a.label}</span>{isSpoiler(a.href)&&<SpoilerAlert locale={locale}/>}</div><h1>{a.title}</h1><RealmLabels locale={locale} world={world} section={keys[a.group]} slug={slug}/>
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
@@ -65,5 +78,5 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  {slug==="midnight"&&<a href="https://worldofwarcraft.blizzard.com/en-us/news/24264417">Blizzard · Midnight ↗</a>}
  
  </article><Link className="dd-text-link" href={back}>← {name} · {a.label}</Link></div></div>
- <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section></div>
+ <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section></>}</div>
 }
