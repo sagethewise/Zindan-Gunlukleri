@@ -3,7 +3,7 @@ import {timelineEvents} from "@/lib/universe-timeline";
 import type {Locale} from "@/lib/i18n";
 import Link from "next/link";
 import {useState,useRef,useEffect} from "react";
-import {ChevronLeft,ChevronRight,Compass,Clock,Eye,BookOpen} from "lucide-react";
+import {ChevronLeft,ChevronRight,Clock,Eye,BookOpen} from "lucide-react";
 import type {CSSProperties} from "react";
 
 const flags:Record<string,string[]>={"lord-of-the-rings":["ring","fellowship","silmarils","beren-luthien","numenor","eregion"],"harry-potter":["cursed-child","trio"],"frieren":["meteor","fern","season-two"],"black-clover":["grimoires","anime"],"delicious-in-dungeon":["ecosystem"],"star-wars":["ahsoka-2","ahsoka","rebels","republic"],"dune":["messiah","children","god-emperor","heretics","chapterhouse","villeneuve","part-three"]};
