@@ -1,3 +1,5 @@
+import RealmScreen from "./DuneScreen";
+import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
 import {starDepth} from "@/lib/star-depth";
 import {SpoilerAlert} from "./WorldTimeline";
@@ -36,14 +38,14 @@ export function StarReader({locale,slug}:{locale:Locale;slug:string}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const depth=starDepth(slug,locale);
  const related=starCatalog(locale).rows.filter(b=>b.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
- return <div className="dd-shell dd-editorial-reader">
+ return <div className={"dd-shell dd-editorial-reader "+s.reader}>
  <div className="dd-reader-head"><Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[1],path:root+"/hub/bilimkurgu"},{name:"Star Wars",path:hub,href:back},{name:a.title,path:a.href}]}/>
  <div className="dd-kicker mt-5"><time dateTime="2026-12-14">{new Date("2026-12-14T12:00Z").toLocaleDateString(locale,{dateStyle:"long",timeZone:"UTC"})}</time> · Dungeon Diaries</div>
- <div className="dd-reader-tags"><span>Star Wars</span><span>{a.label}</span>{isSpoiler(a.href)&&<SpoilerAlert locale={locale}/>}</div><h1>{a.title}</h1>
+ <div className="dd-reader-tags"><span>Star Wars</span><span>{a.label}</span>{isSpoiler(a.href)&&<SpoilerAlert locale={locale}/>}</div><h1>{a.title}</h1><RealmLabels locale={locale} world="star-wars" section={keys[a.group]} slug={slug}/>
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={"sw-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
- <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
+ <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p><RealmScreen locale={locale} world="star-wars" slug={slug}/>
  <h2 id="focus">{a.group===3?t("Okuma önerisi","Reading notes","Lesetipp"):a.group===7?t("Oyun önerisi","Playing tips","Spieltipps"):t("İzleme önerisi","Viewing notes","Sehtipp")}</h2><p>{a.more}</p>
  {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.source&&<p><a href={a.source}>StarWars.com ↗</a></p>}
