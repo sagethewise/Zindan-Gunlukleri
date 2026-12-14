@@ -19,6 +19,8 @@ export function localizedPath(locale: Locale, section: Section = "home", suffix 
 }
 export function switchLocale(path: string, target: Locale) {
   const current = localeFromPath(path);
+  const base=universePaths[current];
+  if(path===base||path.startsWith(base+"/"))return universePaths[target]+path.slice(base.length);
   const legal=path.match(/^\/(?:en\/|de\/)?legal\/([^/]+)\/?$/);if(legal)return (target==="tr"?"":"/"+target)+"/legal/"+legal[1];
   const parts = path.split("/").filter(Boolean).slice(current === "tr" ? 0 : 1);
   const section = (Object.keys(routes) as Section[]).find(s => routes[s][current] === (parts[0] ?? ""));
@@ -35,3 +37,10 @@ export const messages = {
 
 /** Preserve catalog view and scroll anchor when switching languages. */
 export function switchLocaleLocation(path:string,target:Locale,search="",hash=""){return switchLocale(path,target)+search+hash;}
+
+export const universePaths = {tr:"/evrenler",en:"/en/universes",de:"/de/welten"};
+export const universeLabels = {
+ tr:["Diyarlar","Bilim Kurgu","Fantastik","Anime & Manga","Öne çıkan diyar"],
+ en:["Realms","Science Fiction","Fantasy","Anime & Manga","Featured realm"],
+ de:["Welten","Science-Fiction","Fantasy","Anime & Manga","Im Fokus"]
+};

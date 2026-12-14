@@ -1367,3 +1367,98 @@ body{
 @media(min-width:1600px){
   .dd-games-index .dd-content-catalog .dd-guide-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
 }
+
+/* Universe heroes: compact illustrated title, independent of game edition layouts. */
+.dd-edition-page.dd-game-portal .dd-universe-hero .dd-warcraft-hero-center{grid-column:2;grid-row:1;justify-items:center;text-align:center;padding:20px 26px;gap:5px;min-width:0}
+.dd-universe-hero .dd-warcraft-subtitle{text-wrap:balance}
+@media(max-width:520px){.dd-edition-page.dd-game-portal .dd-universe-hero .dd-warcraft-hero-center{grid-column:1;grid-row:1;padding:22px 16px;justify-items:center;text-align:center;background:linear-gradient(90deg,#090e1566,#090e15aa,#090e1566)}}
+
+.dd-chronicle{margin:32px 0 20px;padding:clamp(16px,3vw,30px);border:1px solid color-mix(in srgb,var(--chronicle-ink) 28%,transparent);border-radius:14px;background:radial-gradient(ellipse at 16% 0%,var(--chronicle-panel),transparent 65%),var(--chronicle-dark);color:#e8e8e4;min-width:0;overflow:hidden}.dd-chronicle-heading{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap}.dd-chronicle-heading h2{font:600 clamp(24px,3vw,36px)/1.2 Georgia,serif!important;color:var(--chronicle-ink)!important;margin:8px 0!important}.dd-chronicle-heading p{margin:4px 0 12px!important}.dd-chronicle-eyebrow{display:flex;align-items:center;gap:8px;color:var(--chronicle-ink);font-size:11px;letter-spacing:.15em;text-transform:uppercase}.dd-chronicle-controls{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--chronicle-ink)}.dd-chronicle-controls button,.dd-chronicle-reveal{border:1px solid color-mix(in srgb,var(--chronicle-ink) 45%,transparent);border-radius:8px;background:var(--chronicle-panel);color:var(--chronicle-ink);padding:7px;cursor:pointer}.dd-chronicle-controls button:disabled{opacity:.35;cursor:default}.dd-chronicle-rail{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--chronicle-ink) transparent;margin:18px 0;padding:0 0 12px}.dd-chronicle-node{position:relative;flex:0 0 160px;display:grid;grid-template-rows:44px 22px auto;align-items:center;justify-items:center;padding:0 8px;color:#bdc6cc;background:none;border:0;cursor:pointer;scroll-snap-align:center;font-size:12px;text-align:center}.dd-chronicle-node:before{content:"";position:absolute;top:54px;left:0;right:0;height:1px;background:var(--chronicle-ink);opacity:.5}.dd-chronicle-date{font-size:11px;color:var(--chronicle-ink);line-height:1.25}.dd-chronicle-dot{position:relative;width:9px;height:9px;border-radius:50%;background:var(--chronicle-panel);border:1px solid var(--chronicle-ink);z-index:1}.dd-chronicle-node[aria-pressed=true] .dd-chronicle-dot{background:var(--chronicle-ink);box-shadow:0 0 0 5px color-mix(in srgb,var(--chronicle-ink) 20%,transparent),0 0 16px var(--chronicle-ink)}.dd-chronicle-node[aria-pressed=true] .dd-chronicle-node-title{color:var(--chronicle-ink);font-weight:700}.dd-chronicle-node:focus-visible,.dd-chronicle-controls button:focus-visible,.dd-chronicle-reveal:focus-visible{outline:2px solid var(--chronicle-ink);outline-offset:2px}.dd-chronicle-story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);min-height:220px;border:1px solid color-mix(in srgb,var(--chronicle-ink) 20%,transparent);border-radius:12px;overflow:hidden;background:var(--chronicle-dark)}.dd-chronicle-art{background-position:center;background-size:cover;min-height:190px}.dd-chronicle-copy{padding:24px;min-width:0;grid-column:2}.dd-chronicle-story:not(:has(.dd-chronicle-art)) .dd-chronicle-copy{grid-column:1/-1}.dd-chronicle-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--chronicle-ink)}.dd-chronicle-copy h3{font:600 clamp(22px,2.2vw,30px)/1.25 Georgia,serif;color:var(--chronicle-ink);margin:8px 0}.dd-chronicle-copy p{line-height:1.7;color:#e0e3e0}.dd-chronicle-copy small{display:block;color:#b0b7b5;font-size:11px;letter-spacing:0!important;margin-top:12px}.dd-chronicle-more{display:inline-block;margin-top:12px;color:var(--chronicle-ink)!important;font-size:13px;font-weight:600}.dd-chronicle-reference{font-size:12px}.dd-chronicle-reference a{color:var(--chronicle-ink)!important}@media(max-width:650px){.dd-chronicle-story{grid-template-columns:1fr}.dd-chronicle-art{min-height:130px;background-position:center 40%}.dd-chronicle-copy{grid-column:1;padding:16px}.dd-chronicle-node{flex-basis:132px}.dd-chronicle-heading{align-items:start}}
+
+
+/* Cinematic universe chronicles: framed artwork, uninterrupted era rail. */
+.dd-chronicle{background:radial-gradient(ellipse at 48% 0%,color-mix(in srgb,var(--chronicle-panel) 48%,#0a1012),transparent 65%),var(--chronicle-dark);padding:clamp(14px,2.2vw,32px);border-color:color-mix(in srgb,var(--chronicle-ink) 18%,transparent)}
+.dd-chronicle-heading h2{display:flex;align-items:center;gap:13px;color:#f4f1e7!important;font-size:clamp(25px,3vw,38px)!important}
+.dd-chronicle-heading h2 svg{color:var(--chronicle-ink);flex-shrink:0}
+.dd-chronicle-heading p{padding-left:43px;color:#d9dcd9}
+.dd-chronicle-navigation{display:grid;grid-template-columns:46px minmax(0,1fr) 46px;align-items:start;gap:12px;margin:24px 0 28px}
+.dd-chronicle-arrow{display:grid;place-items:center;border:1px solid var(--chronicle-ink);width:44px;height:44px;border-radius:50%;background:transparent;color:var(--chronicle-ink);cursor:pointer;margin-top:0}
+.dd-chronicle-arrow:disabled{opacity:.35;cursor:default}
+.dd-chronicle-rail{margin:0;padding:0 0 12px;align-items:stretch;min-width:0}
+.dd-chronicle-node{grid-template-rows:42px auto auto;align-content:start;align-items:center;flex:1 0 145px;gap:5px;min-width:0;font-family:Georgia,serif}
+.dd-chronicle-node:before{top:21px;background:#a9b4b8;opacity:.55;height:1px}
+.dd-chronicle-node[aria-pressed=true]:before{background:linear-gradient(90deg,transparent,var(--chronicle-ink),transparent);height:2px;opacity:1}
+.dd-chronicle-dot{width:13px;height:13px;background:#a9afb0;border:1px solid #e5e6dc}
+.dd-chronicle-node[aria-pressed=true] .dd-chronicle-dot{width:20px;height:20px;background:var(--chronicle-ink);border:4px solid #23201b;outline:2px solid var(--chronicle-ink);box-shadow:0 0 17px var(--chronicle-ink)}
+.dd-chronicle-node-title{font-size:15px;line-height:1.35;color:#e9e7df}
+.dd-chronicle-date{font-family:inherit;color:#b9c1c0;font-size:12px}
+.dd-chronicle-story{grid-template-columns:minmax(0,1.38fr) minmax(0,1fr);gap:clamp(16px,2vw,30px);padding:16px;align-items:start;background:color-mix(in srgb,var(--chronicle-dark) 90%,#fff);min-height:0}
+.dd-chronicle-art{width:100%;aspect-ratio:16/9;min-height:0;border-radius:10px;background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px #ffffff18}
+.dd-chronicle-copy{grid-column:2;padding:8px 4px 0;align-self:center}
+.dd-chronicle-copy h3{color:#f3f0e8;font-size:clamp(24px,2.65vw,37px);margin:12px 0}
+.dd-chronicle-copy p{font-size:clamp(15px,1.2vw,18px);line-height:1.65}
+.dd-chronicle-meta>span:first-child{border:1px solid color-mix(in srgb,var(--chronicle-ink) 30%,transparent);border-radius:5px;padding:3px 9px}
+.dd-chronicle-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:20px}
+.dd-chronicle-reveal{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:color-mix(in srgb,var(--chronicle-ink) 14%,var(--chronicle-dark));border-color:var(--chronicle-ink)}
+.dd-chronicle-more{display:inline-flex;align-items:center;gap:7px;margin:0}
+.dd-chronicle-foot{grid-column:1/-1;display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap;border:1px solid #ffffff19;border-radius:8px;padding:12px 16px;font-size:13px;color:#d9dcd9}
+.dd-chronicle-foot span{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.dd-chronicle-foot svg{color:var(--chronicle-ink);flex-shrink:0}
+.dd-chronicle-arrow:focus-visible{outline:2px solid var(--chronicle-ink);outline-offset:4px}
+@media(max-width:800px){.dd-chronicle-story{grid-template-columns:1fr;gap:14px;padding:12px}.dd-chronicle-copy{grid-column:1;padding:4px}.dd-chronicle-navigation{grid-template-columns:34px minmax(0,1fr) 34px;gap:7px}.dd-chronicle-arrow{width:34px;height:34px;margin-top:4px}.dd-chronicle-node{flex-basis:132px}.dd-chronicle-heading p{padding-left:0}.dd-chronicle-foot{justify-content:flex-start}}
+
+
+/* Compact chronicles: preserve the entire original illustration, never crop. */
+.dd-chronicle{margin:20px 0 16px;padding:clamp(12px,1.5vw,20px)}
+.dd-chronicle-heading h2{font-size:clamp(19px,1.6vw,24px)!important;line-height:1.3!important;gap:9px;margin:4px 0!important}
+.dd-chronicle-heading h2 svg{width:21px;height:21px}
+.dd-chronicle-heading p{padding-left:30px;font-size:13px;line-height:1.5;margin:4px 0 6px!important}
+.dd-chronicle-navigation{grid-template-columns:34px minmax(0,1fr) 34px;gap:8px;margin:12px 0 16px}
+.dd-chronicle-arrow{width:34px;height:34px}
+.dd-chronicle-arrow svg{width:17px;height:17px}
+.dd-chronicle-rail{padding-bottom:7px}
+.dd-chronicle-node{flex-basis:126px;grid-template-rows:32px auto auto;gap:3px}
+.dd-chronicle-node:before{top:16px}
+.dd-chronicle-dot{width:10px;height:10px}
+.dd-chronicle-node[aria-pressed=true] .dd-chronicle-dot{width:15px;height:15px;border-width:3px}
+.dd-chronicle-node-title{font-size:13px}
+.dd-chronicle-date{font-size:11px}
+.dd-chronicle-story{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:14px;padding:12px;align-items:start}
+.dd-chronicle-art{width:100%;max-width:340px;aspect-ratio:16/9;min-height:0;max-height:192px;align-self:start;background-size:contain;background-position:center;background-repeat:no-repeat;box-shadow:none}
+.dd-chronicle-copy{padding:2px 4px 0;align-self:start}
+.dd-chronicle-copy h3{font-size:clamp(19px,1.7vw,25px);line-height:1.3;margin:7px 0}
+.dd-chronicle-copy p{font-size:14px;line-height:1.6}
+.dd-chronicle-meta{font-size:11px}
+.dd-chronicle-actions{margin-top:12px;gap:12px}
+.dd-chronicle-reveal{padding:7px 10px;font-size:12px}
+.dd-chronicle-foot{font-size:12px;padding:8px 12px;gap:10px}
+@media(max-width:900px) and (min-width:701px){.dd-chronicle-story{grid-template-columns:minmax(0,260px) minmax(0,1fr)}}
+@media(max-width:700px){.dd-chronicle-story{grid-template-columns:minmax(0,1fr);gap:10px;padding:10px}.dd-chronicle-art{justify-self:center;max-width:340px;max-height:192px}.dd-chronicle-copy{grid-column:1;padding:2px}.dd-chronicle-heading p{padding-left:0}.dd-chronicle-node{flex-basis:116px}.dd-chronicle-foot{padding:8px}}
+
+
+/* Home discovery cards: compact density, scoped to homepage only. */
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-card{border-radius:12px;min-width:0}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-image{aspect-ratio:2.35/1;min-height:0;max-height:145px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info{padding:10px 12px;gap:5px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info h3{font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info p{font-size:12px;line-height:1.45;-webkit-line-clamp:2}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info .dd-kicker{font-size:10px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-tags{gap:4px;margin-top:0}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-tags span{font-size:10px;padding:3px 6px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info .dd-text-link{font-size:12px}
+.dd-home .dd-home-realms .dd-hub-grid{gap:12px}
+.dd-home .dd-home-realms .dd-hub-grid>.dd-hub-card:nth-child(n){height:clamp(135px,12vw,175px);min-height:0;aspect-ratio:auto;border-radius:12px}
+.dd-home .dd-home-realms .dd-hub-info{padding:12px}
+.dd-home .dd-home-realms .dd-hub-info h3{font-size:19px}
+.dd-home .dd-home-realms .dd-hub-info p{font-size:12px;line-height:1.4}
+.dd-home .dd-home-jump{gap:10px}
+.dd-home .dd-home-jump a{padding:10px 12px;font-size:13px}
+@media(min-width:1200px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:1600px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid,.dd-home .dd-home-realms .dd-hub-grid{max-width:none;width:100%;margin-inline:0}
+@media(max-width:1000px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:1fr}.dd-home .dd-home-realms .dd-hub-grid>.dd-hub-card:nth-child(n){height:145px}.dd-home .dd-home-jump a{padding:8px;font-size:11px}}
+
+/* Six cards fill one desktop row in both home editorial sections. */
+@media(min-width:1200px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}

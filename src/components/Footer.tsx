@@ -6,7 +6,7 @@ import Link from "next/link";
 import {usePathname} from "next/navigation";
 import {FaInstagram,FaYoutube} from "react-icons/fa";
 import {BriefcaseBusiness,Code2,MoonStar} from "lucide-react";
-import {localeFromPath,localizedPath,messages,type Section} from "@/lib/i18n";
+import {localeFromPath,localizedPath,messages,universeLabels,universePaths,type Section} from "@/lib/i18n";
 const sections:Section[]=["about","games","contact"];
 const creatorCopy={
  tr:{roles:["Gündüz Project Manager.","Aralarda Webmistress.","Gece WoW Forever Feral Druid."],description:"Çalışan bir kadın oyuncunun toplantılar ve dungeon koşuları arasında geliştirdiği bağımsız fan projesi."},
@@ -35,7 +35,7 @@ export default function Footer(){
       </div>
       <nav className="dd-footer-column" aria-label={m.explore}>
         <p className="dd-footer-heading">{m.explore}</p>
-        <div className="dd-footer-links">{sections.map(s=><Link key={s} href={localizedPath(locale,s)}>{m[s]}</Link>)}</div>
+        <div className="dd-footer-links">{sections.map(s=><Link key={s} href={localizedPath(locale,s)}>{m[s]}</Link>)}<Link href={universePaths[locale]}>{universeLabels[locale][0]}</Link></div>
       </nav>
       <nav className="dd-footer-column" aria-label={useful.title}>
         <p className="dd-footer-heading">{useful.title}</p>

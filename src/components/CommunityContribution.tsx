@@ -13,6 +13,11 @@ export default function CommunityContribution({locale}:{locale:Locale}){
  const [open,setOpen]=useState(false),[ready,setReady]=useState(false);const pathname=usePathname(),t=copy[locale];
  useEffect(()=>{let dismissed=false;try{dismissed=localStorage.getItem(KEY)==="1"}catch{}setOpen(!dismissed);setReady(true)},[]);
  function close(){setOpen(false);try{localStorage.setItem(KEY,"1")}catch{}}
+ useEffect(()=>{
+   if(!open)return;
+   const timer=window.setTimeout(()=>setOpen(false),5000);
+   return ()=>window.clearTimeout(timer);
+ },[open]);
  useEffect(()=>{if(!open)return;const onKey=(e:KeyboardEvent)=>{if(e.key==="Escape"){setOpen(false);try{localStorage.setItem(KEY,"1")}catch{}}};window.addEventListener("keydown",onKey);return()=>window.removeEventListener("keydown",onKey)},[open]);
  if(!ready)return null;
  const href="mailto:info.dungeondiaries@zindangunlukleri.com?subject="+encodeURIComponent(t.subject)+"&body="+encodeURIComponent("Page: "+pathname+"\n\n"+t.template);

@@ -3,7 +3,9 @@ import {type CSSProperties} from "react";
 import Link from "next/link";
 import {ArrowRight,ArrowUpRight,BarChart3,Compass,Map,Route,Pickaxe} from "lucide-react";
 import {hubs,designText,wowEditions,wowEditionForHub,type Hub} from "@/lib/game-hubs";
-import {localizedPath,messages,type Locale} from "@/lib/i18n";
+import {localizedPath,messages,universePaths,type Locale} from "@/lib/i18n";
+import {categories,categoryTitle,worldTitle} from "@/lib/universe-catalog";
+import realmStyles from "./Universe.module.css";
 import {getAllPostsByType} from "@/lib/posts";
 import GuideCatalog from "./GuideCatalog";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
@@ -30,9 +32,9 @@ function HubCards({locale}:{locale:Locale}){
  return <div className="dd-hub-grid">{hubs.map(h=><Link key={h.id} href={localizedPath(locale,"games","hub/"+h.id)} style={{"--hub-accent":h.accent} as CSSProperties} className={"dd-hub-card group"+(h.id==="world-of-warcraft"?" dd-wow-hub":"")}>{h.id==="world-of-warcraft"?<WowCollage/>:<Image src={h.image} alt={h.name} fill sizes="(max-width:767px) 50vw, (max-width:1840px) 33vw, 590px" className="object-cover group-hover:scale-105 transition-transform duration-500"/>}<div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:h.accent}}>{h.slugs.length?String(h.slugs.length).padStart(2,"0")+" / "+({tr:"İÇERİK",en:"ARTICLES",de:"BEITRÄGE"}[locale]):designText[locale].gameLabel}</span><h3>{h.name}</h3><p>{h.text[locale]}</p><ArrowUpRight size={18}/></div></Link>)}</div>
 }
 const homeCopy={
- tr:{news:"Diyarlardan Haberler",newsIntro:"Oyun dünyalarından en yeni gelişmeler, duyurular ve sezon haberleri.",guides:"Oyuncu Rehberleri",guideIntro:"Build’ler, başlangıç rehberleri ve maceralarını kolaylaştıracak ipuçları.",videos:"YouTube'da İzle",videoIntro:"Kanalımıza yüklenen son videolar. Birlikte keşfetmeye devam ediyoruz.",newsLabel:"HABERLER",guideLabel:"REHBERLER",videoLabel:"VİDEOLAR"},
- en:{news:"News from the Realms",newsIntro:"The latest updates, announcements and seasons across gaming worlds.",guides:"Player Guides",guideIntro:"Builds, beginner guides and tips for your next adventure.",videos:"Watch on YouTube",videoIntro:"The newest uploads from our channel. Keep exploring with us.",newsLabel:"NEWS",guideLabel:"GUIDES",videoLabel:"VIDEOS"},
- de:{news:"Nachrichten aus den Reichen",newsIntro:"Aktuelle Meldungen, Ankündigungen und Saisons aus der Spielewelt.",guides:"Spielleitfäden",guideIntro:"Charakteraufbauten, Einsteigerleitfäden und Tipps für dein nächstes Abenteuer.",videos:"Auf YouTube ansehen",videoIntro:"Die neuesten Uploads unseres Kanals. Entdecke die Welten mit uns.",newsLabel:"NACHRICHTEN",guideLabel:"LEITFÄDEN",videoLabel:"VIDEOS"}
+ tr:{news:"Oyun Günlükleri",newsIntro:"Oyun dünyalarından en yeni gelişmeler, duyurular ve sezon haberleri.",guides:"Oyuncu Rehberleri",guideIntro:"Build’ler, başlangıç rehberleri ve maceralarını kolaylaştıracak ipuçları.",videos:"YouTube'da İzle",videoIntro:"Kanalımıza yüklenen son videolar. Birlikte keşfetmeye devam ediyoruz.",newsLabel:"HABERLER",guideLabel:"REHBERLER",videoLabel:"VİDEOLAR"},
+ en:{news:"Gaming Diaries",newsIntro:"The latest updates, announcements and seasons across gaming worlds.",guides:"Player Guides",guideIntro:"Builds, beginner guides and tips for your next adventure.",videos:"Watch on YouTube",videoIntro:"The newest uploads from our channel. Keep exploring with us.",newsLabel:"NEWS",guideLabel:"GUIDES",videoLabel:"VIDEOS"},
+ de:{news:"Gaming-Tagebücher",newsIntro:"Aktuelle Meldungen, Ankündigungen und Saisons aus der Spielewelt.",guides:"Spieler-Guides",guideIntro:"Charakteraufbauten, Einsteigerleitfäden und Tipps für dein nächstes Abenteuer.",videos:"Auf YouTube ansehen",videoIntro:"Die neuesten Uploads unseres Kanals. Entdecke die Welten mit uns.",newsLabel:"NACHRICHTEN",guideLabel:"LEITFÄDEN",videoLabel:"VIDEOS"}
 } as const;
 function ForeverAnalyticsFeature({locale}:{locale:Locale}){
  const t={
@@ -44,7 +46,7 @@ function ForeverAnalyticsFeature({locale}:{locale:Locale}){
  return <section className="dd-section dd-home-forever" aria-labelledby="forever-feature-title"><div className="dd-home-forever-art" aria-hidden="true"><Image src="/images/wow-forever-cover.webp" alt="" fill sizes="(max-width:640px) 100vw, (max-width:1840px) 28vw, 500px" className="object-contain"/></div><div className="dd-home-forever-copy"><span className="dd-kicker"><BarChart3 size={16} aria-hidden="true"/>{t.label}</span><h2 id="forever-feature-title">{t.title}</h2><p>{t.description}</p><div className="dd-home-forever-links"><Link className="dd-button primary" href={foreverAnalyticsPath(locale)}>{t.cta}<ArrowRight size={16}/></Link><Link className="dd-text-link" href={hub+"?view=class-insights#articles"}>{t.insights}<ArrowRight size={15}/></Link></div></div></section>;
 }
 // Always place Forever news first, then retain chronological order and same-day editorial priority.
-// Homepage remains compact: a maximum of eight news cards.
+// Homepage remains compact: a maximum of six news cards.
 function homeNews(posts:ReturnType<typeof getAllPostsByType>){
  const priority=(post:ReturnType<typeof getAllPostsByType>[number])=>{
   const tags=post.metadata.tags??[];
@@ -55,20 +57,29 @@ function homeNews(posts:ReturnType<typeof getAllPostsByType>){
  };
  const day=(post:ReturnType<typeof getAllPostsByType>[number])=>post.metadata.date.slice(0,10);
  const sorted=posts.filter(isNews).sort((a,b)=>foreverNewsPriority(a)-foreverNewsPriority(b)||day(b).localeCompare(day(a))||priority(a)-priority(b)||(Date.parse(b.metadata.date)||0)-(Date.parse(a.metadata.date)||0)||a.slug.localeCompare(b.slug));
- return sorted.slice(0,8);
+ return sorted.slice(0,6);
 }
 function EverpathFeature({locale}:{locale:Locale}){const t={tr:{label:"03 / KEŞİF",title:"Everpath yolculuğunu başlat",body:"Azeroth’u kendi hızında keşfet. Etkileşimli atlas, meslekler, görevler ve seyahat bilgileriyle World of Warcraft Forever maceranı planla.",atlas:"Living Atlas",prof:"Meslekler",travel:"Seyahat",cta:"Everpath’i keşfet"},en:{label:"03 / EXPLORE",title:"Start your Everpath journey",body:"Explore Azeroth at your own pace. Plan your World of Warcraft Forever adventure with an interactive atlas, professions, quests and travel information.",atlas:"Living Atlas",prof:"Professions",travel:"Travel",cta:"Explore Everpath"},de:{label:"03 / ENTDECKEN",title:"Beginne deine Everpath-Reise",body:"Entdecke Azeroth in deinem eigenen Tempo. Plane dein World-of-Warcraft-Forever-Abenteuer mit interaktivem Atlas, Berufen, Quests und Reiseinformationen.",atlas:"Living Atlas",prof:"Berufe",travel:"Reisen",cta:"Everpath entdecken"}}[locale];return <section id="everpath" className="dd-section dd-everpath-feature" aria-labelledby="everpath-feature-title"><div className="dd-everpath-art"><Image src="/images/wow-world-map.webp" alt="" fill sizes="(max-width:767px) 100vw, 40vw" className="object-cover"/><Compass size={70} strokeWidth={1.25} aria-hidden="true"/></div><div className="dd-everpath-copy"><p className="dd-kicker">{t.label} · EVERPATH</p><h2 id="everpath-feature-title">{t.title}</h2><p>{t.body}</p><div className="dd-everpath-tools"><span><Map size={16}/>{t.atlas}</span><span><Pickaxe size={16}/>{t.prof}</span><span><Route size={16}/>{t.travel}</span></div><a className="dd-button primary" href="https://everpath.zindangunlukleri.com/">{t.cta}<ArrowUpRight size={17}/></a></div></section>}
+function RealmsFeature({locale}:{locale:Locale}){
+ const copy={tr:{title:"Diyarları Keşfet",body:"Her dünyanın anlatılmayı bekleyen bir hikâyesi var.",label:"DİYARLAR",cta:"Tüm diyarlar"},en:{title:"Explore the Realms",body:"Every world has a story waiting to be told.",label:"REALMS",cta:"All realms"},de:{title:"Entdecke die Welten",body:"Jede Welt hat eine Geschichte, die darauf wartet, erzählt zu werden.",label:"WELTEN",cta:"Alle Welten"}}[locale];
+ const base=universePaths[locale];
+ return <section id="realms" className="dd-section dd-home-realms" aria-labelledby="home-realms-title">
+ <div className="dd-section-head"><div><p className="dd-kicker">04 / {copy.label}</p><h2 id="home-realms-title">{copy.title}</h2><p>{copy.body}</p></div><Link href={base} className="dd-text-link">{copy.cta}<ArrowRight size={16}/></Link></div>
+ <div className={"dd-hub-grid "+realmStyles.cards}>{categories.map((category,i)=><Link key={category.id} href={base+"/hub/"+category.id} className="dd-hub-card group" style={{"--hub-accent":["#ffc481","#82c2ff","#e7beff"][i]} as CSSProperties}><Image src={"/images/universes/"+category.id+".webp"} alt="" fill sizes="(max-width:640px) 100vw, (max-width:1000px) 50vw, 33vw" className="object-cover group-hover:scale-105 transition-transform duration-500"/><div className="dd-hub-fade"/><div className="dd-hub-info"><h3>{categoryTitle(locale,category.id)}</h3><p>{category.worlds.map(([slug,name])=>worldTitle(locale,slug,name)).join(" · ")}</p><ArrowUpRight size={18}/></div></Link>)}</div>
+ </section>
+}
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
- const posts=getAllPostsByType("oyun"),news=homeNews(posts),guides=posts.filter(isGuide).slice(0,4);
+ const posts=getAllPostsByType("oyun"),news=homeNews(posts),guides=posts.filter(isGuide).slice(0,6);
  return <div className="dd-shell dd-home"><HomeMotion/>
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption" lang="en">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
-  <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#everpath"><span>03</span>{{tr:"Everpath’i keşfet",en:"Explore Everpath",de:"Everpath entdecken"}[locale]}<ArrowRight size={15}/></a></nav>
+  <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#realms"><span>03</span>{{tr:"Diyarları Keşfet",en:"Explore the Realms",de:"Entdecke die Welten"}[locale]}<ArrowRight size={15}/></a></nav>
   <DungeonTimer locale={locale} initialNow={Date.now()}/>
   <section id="latest-news" className="dd-section dd-home-news"><div className="dd-section-head"><div><p className="dd-kicker">01 / {copy.newsLabel}</p><h2>{copy.news}</h2><p>{copy.newsIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=news#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={news} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <ForeverAnalyticsFeature locale={locale}/>
   <section id="player-guides" className="dd-section dd-home-guides"><div className="dd-section-head"><div><p className="dd-kicker">02 / {copy.guideLabel}</p><h2>{copy.guides}</h2><p>{copy.guideIntro}</p></div><Link className="dd-text-link" href={localizedPath(locale,"games")+"?view=guides#articles"}>{d.viewAll}<ArrowRight size={16}/></Link></div><GuideCards posts={guides} locale={locale} imageSizes={HOME_CARD_SIZES}/></section>
   <EverpathFeature locale={locale}/>
+  <RealmsFeature locale={locale}/>
  </div>
 }
 export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){const d=designText[locale];return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><section className="dd-page-head"><p className="dd-kicker">{d.gameLabel} / {hubs.length}</p><h1>{d.hubTitle}</h1><p>{d.hubIntro}</p></section><HubCards locale={locale}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
