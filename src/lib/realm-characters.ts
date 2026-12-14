@@ -1,3 +1,6 @@
+import {cloverCast} from "./cloverCast";
+import {profiles} from "./frieren-cast";
+import {books} from "./frieren-tr";
 import type {Locale} from "./i18n";
 type Person={slug:string;name:string;group:string;links:string[];read:string[];copy:string[]};
 const people:Record<string,Person[]>={
@@ -1041,8 +1044,19 @@ const people:Record<string,Person[]>={
 };
 export function characters(world:string,locale:Locale){
  const lang={tr:0,en:1,de:2}[locale];
- return (people[world]??[]).map(p=>{
+ const original=(people[world]??[]).map(p=>{
  const line=p.copy[lang],i=line.indexOf(". ")+1;
  return {slug:p.slug,title:p.name,affiliation:p.group.split("/")[lang]??p.group,links:p.links,read:p.read,body:line.slice(0,i),more:line.slice(i).trim()};
+ });
+ if(world==="black-clover"&&locale==="tr")return cloverCast.map(p=>{
+ const old=original.find(x=>x.slug===p.slug);
+ const peers=cloverCast.filter(x=>x.group===p.group&&x.slug!==p.slug).map(x=>x.slug);
+ return {slug:p.slug,title:p.title,affiliation:p.group+" · "+p.role,body:p.body,more:p.more,
+ links:[...new Set([...(old?.links??[]),...peers])].slice(0,3),read:[...new Set([...p.read,...(old?.read??[])])]};
+ });
+ if(world!=="frieren"||locale!=="tr")return original;
+ return profiles.map(p=>{
+ const old=original.find(x=>x.slug===p.slug);
+ return {...p,links:old?.links??[],read:[books[p.index].slug,...(old?.read??[])],more:p.more+(old?" "+old.body+" "+old.more:"")};
  });
 }

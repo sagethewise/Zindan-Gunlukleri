@@ -1,3 +1,6 @@
+import {cloverHub} from "@/lib/cloverHub";
+import {pageMetadata} from "@/lib/seo";
+import {universePaths} from "@/lib/i18n";
 import Universes from "@/components/Universes";
 import {pairs,worldParams,worldTitle} from "@/lib/universe-catalog";
 export const dynamicParams=false;
@@ -5,6 +8,15 @@ export function generateStaticParams(){return worldParams()}
 type Props={params:Promise<{id:string;world:string}>};
 export async function generateMetadata({params}:Props){
  const {id,world}=await params;
+ if(id==="anime"&&world==="black-clover"){
+ const suffix="/hub/anime/black-clover";
+ return {...pageMetadata({title:cloverHub.seo,locale:"tr",description:cloverHub.description,path:universePaths.tr+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),image:"/images/universes/black-clover.webp"}),title:{absolute:cloverHub.seo}};
+ }
+ if(id==="anime"&&world==="frieren"){
+ const title="Frieren Evreni Rehberi: Büyü Sistemi, Harita ve Lore | Zindan Günlükleri";
+ const suffix="/hub/anime/frieren";
+ return {...pageMetadata({title,locale:"tr",path:universePaths.tr+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),description:"Frieren: Beyond Journey's End evreninin büyü kuralları, Aureole rotası, iblislerin doğası ve Kıta Büyü Birliği üzerine kapsamlı lore rehberleri.",image:"/images/universes/frieren.svg"}),title:{absolute:title}};
+ }
  return {title:worldTitle("tr",world,pairs.find(p=>p.id===id&&p.world===world)?.name??"")+" | Dungeon Diaries"};
 }
 export default async function Page({params}:Props){

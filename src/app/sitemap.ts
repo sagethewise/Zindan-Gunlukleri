@@ -30,7 +30,11 @@ export default function sitemap():MetadataRoute.Sitemap{
   const prefix="/hub/"+id+"/"+world;
   suffixes.push(prefix);
   const slugs=world==="dune"?duneSlugs:world==="star-wars"?starCatalog("tr").rows.map(r=>r.slug):worlds.includes(world)?guide(world,"tr").rows.map(r=>r.slug):[];
-  for(const slug of slugs)suffixes.push(prefix+"/"+slug);
+  const common=(world==="frieren"||world==="black-clover")?new Set(guide(world,"en").rows.map(r=>r.slug)):null;
+  for(const slug of slugs){
+   if(common&&!common.has(slug))pages.push({url:origin+universePaths.tr+prefix+"/"+slug});
+   else suffixes.push(prefix+"/"+slug);
+  }
  }
  for(const suffix of new Set(suffixes)){
   const languages={...Object.fromEntries(locales.map(l=>[l,origin+universePaths[l]+suffix])),"x-default":origin+universePaths.tr+suffix};

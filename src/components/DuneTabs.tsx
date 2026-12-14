@@ -1,4 +1,6 @@
 "use client";
+import {CloverOverview} from "./CloverLore";
+import {FrierenOverview} from "./FrierenLore";
 import {storyType} from "./RealmLabels";
 import {trackEditorial} from "@/lib/editorial-analytics";
 import styles from "./DuneDiscover.module.css";
@@ -126,6 +128,8 @@ function GuideDiscover({guide,rows,labels,keysList,locale}:{guide:{name:string;i
  <section className={styles.realmPanel}><div className={styles.panelHeading}><h2><Compass size={23}/>{headings[world]??guide.name}</h2><button type="button" onClick={()=>jump(1)}>{t("Lore’u keşfet","Explore lore","Lore entdecken")} <ArrowUpRight size={14}/></button></div>
  <p className={styles.planetHint}>{t("Kartların üzerine gel veya dokun; ilgili hikâyeyi keşfet.","Hover over a card or tap to discover its story.","Entdecke die Geschichte per Maus oder Antippen.")}</p>
  <div className={styles.guideLoreGrid}>{lore.map(r=><button type="button" key={r.href} className={styles.houseCard+" "+styles.guideLoreCard} data-selected={tip?.id===r.href} style={{backgroundImage:"linear-gradient(0deg,#090c0ff5,#090c0f22 85%),url("+r.image+")"}} {...bind({id:r.href,name:r.title,summary:labels[r.group],body:r.body,href:r.href})}><span className={styles.guideLoreKind}>{labels[r.group]}</span><strong>{r.title}</strong>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</button>)}</div></section>
+ {world==="black-clover"&&locale==="tr"&&<CloverOverview hub={rows[0].href.split("/").slice(0,-1).join("/")}/>}
+ {world==="frieren"&&locale==="tr"&&<FrierenOverview hub={rows[0].href.split("/").slice(0,-1).join("/")}/>}
  <WorldTimeline world={world} locale={locale} rows={rows}/>
  {rows.some(r=>keysList[r.group]==="news")&&<><h2>{t("Son gelişmeler","More stories and latest news","Weitere Beiträge und Aktuelles")}</h2><div className={styles.news}>{rows.filter(r=>keysList[r.group]==="news").map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowUpRight size={16}/></Link>)}</div></>}
  <h2>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2>

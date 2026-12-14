@@ -20,6 +20,20 @@ export function localizedPath(locale: Locale, section: Section = "home", suffix 
 export function switchLocale(path: string, target: Locale) {
   const current = localeFromPath(path);
   const base=universePaths[current];
+  const clover=path.match(/^\/evrenler\/hub\/anime\/black-clover\/([^/]+)\/?$/);
+  if(clover&&target!=="tr"){
+    const slug=clover[1];
+    const shared=["asta","yuno","noelle","yami","vanessa","finral"];
+    if(["dort-krallik-ve-harita","grimoire-ve-buyu-sistemi","buyu-sovalyesi-birlikleri","seytanlar-ve-qliphoth-agaci"].includes(slug)||
+      (slug.startsWith("character-")&&!shared.includes(slug.slice(10))))return universePaths[target]+"/hub/anime/black-clover";
+  }
+  const frieren=path.match(/^\/evrenler\/hub\/anime\/frieren\/([^/]+)\/?$/);
+  if(frieren&&target!=="tr"){
+    const slug=frieren[1];
+    const shared=["frieren","fern","stark","himmel","heiter","eisen","flamme","sein"];
+    if(["buyu-sistemi-rehberi","aureole-ve-kita-haritasi","iblisler-ve-dogasi","kita-buyu-birligi-ve-sinavlar"].includes(slug)||
+      (slug.startsWith("character-")&&!shared.includes(slug.slice(10))))return universePaths[target]+"/hub/anime/frieren";
+  }
   if(path===base||path.startsWith(base+"/"))return universePaths[target]+path.slice(base.length);
   const legal=path.match(/^\/(?:en\/|de\/)?legal\/([^/]+)\/?$/);if(legal)return (target==="tr"?"":"/"+target)+"/legal/"+legal[1];
   const parts = path.split("/").filter(Boolean).slice(current === "tr" ? 0 : 1);

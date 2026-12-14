@@ -1,3 +1,8 @@
+import {CloverArticle} from "./CloverLore";
+import {cloverBooks} from "@/lib/cloverBooks";
+import {cloverHub} from "@/lib/cloverHub";
+import {FrierenArticle} from "./FrierenLore";
+import {books} from "@/lib/frieren-tr";
 import RealmPerson from "./RealmPerson";
 import RealmScreen from "./DuneScreen";
 import {RealmLabels} from "./RealmLabels";
@@ -36,7 +41,7 @@ export function GuideHub({locale,world,crumbs}:{locale:Locale;world:string;crumb
  ][i][locale];
  return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-universe-editorial "+s.cinematicGuide} data-world={world} style={{"--hub-accent":accent,"--edition-accent":accent,"--realm-bg":themes[i],"--realm-glow":glow[i],"--edition-dark":themes[i],"--edition-panel":glow[i],"--edition-glow":["#4d5181","#415c37","#68303b","#774627","#315c8e","#417c80"][i],"--edition-line":"#657489"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={crumbs}/>
- <section className={s.cinematicHero+" "+s.guideHero} style={{backgroundImage:"linear-gradient(90deg,"+themes[i]+"ed,"+themes[i]+"55 57%,transparent),linear-gradient(0deg,"+themes[i]+",transparent 48%),url("+art+")"}} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{name}</h1><p>{subtitle}</p></section>
+ <section className={s.cinematicHero+" "+s.guideHero} style={{backgroundImage:"linear-gradient(90deg,"+themes[i]+"ed,"+themes[i]+"55 57%,transparent),linear-gradient(0deg,"+themes[i]+",transparent 48%),url("+art+")"}} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{world==="black-clover"&&locale==="tr"?<>Black Clover<span className="sr-only">{cloverHub.title.slice(12)}</span></>:world==="frieren"&&locale==="tr"?<>Frieren<span className="sr-only">: Beyond Journey's End Evreni – Zaman, Büyü ve Unutulmuş Hatıralar</span></>:name}</h1><p>{world==="black-clover"&&locale==="tr"?"Büyü, Sınıf Çatışması ve Şeytan Anlaşmaları":world==="frieren"&&locale==="tr"?"Zaman, Büyü ve Unutulmuş Hatıralar":subtitle}</p></section>
  {world==="warcraft"&&<div style={{display:"flex",gap:24,justifyContent:"center",paddingTop:16}}><Link className="dd-text-link" href={localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide")}>Warcraft Lore ↗</Link><Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>World of Warcraft ↗</Link></div>}
  <DuneTabs guide={{name,intro}} locale={locale} labels={labels} keysList={keys} rows={rows}/></div>
 }
@@ -46,11 +51,18 @@ function story(locale:Locale,world:string,slug:string){
 }
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
+ if((world==="frieren"||world==="black-clover")&&locale==="tr"&&!guide(world,"en").rows.some(r=>r.slug===slug)){
+ const b=(world==="black-clover"?cloverBooks:books).find(r=>r.slug===slug);
+ const title=b?.seo??a.title+" | "+guide(world,locale).name+" | Zindan Günlükleri";
+ return {...pageMetadata({title,description:a.body,locale,path:a.href,languages:{tr:a.href},image:a.image}),title:{absolute:title}};
+ }
  return pageMetadata({title:a.title+" | "+guide(world,locale).name,description:a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image});
 }
 export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug:string}){
  const {name,category,base:hub,keys,rows}=guide(world,locale);
  const a=story(locale,world,slug),root=universePaths[locale],labels=universeLabels[locale],back=hub+"#"+keys[a.group];
+ const clover=world==="black-clover"&&locale==="tr"?cloverBooks.find(b=>b.slug===slug):undefined;
+ const book=world==="frieren"&&locale==="tr"?books.find(b=>b.slug===slug):undefined;
  const serial=slug.startsWith("arc-")?"arcs":keys[a.group]==="films"&&slug!=="films"?"films":null;
  const sequence=rows.filter(r=>serial?keys[r.group]===serial&&r.slug!=="films":slug==="films"?["films","series"].includes(keys[r.group])&&r.slug!==slug:["anime","season-two"].includes(slug)?r.slug.startsWith("arc-"):false);
  const current=sequence.findIndex(r=>r.slug===slug);
@@ -76,8 +88,10 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
+ {clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
  <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
  {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
+ </>}
  <RealmScreen world={world} slug={slug} locale={locale}/>
  {serial==="arcs"&&<small>{t("Bölüm aralıkları animeye göre hazırlanmış editoryal bir izleme rehberidir.","Episode ranges are an editorial guide to the anime.","Die Folgenbereiche sind eine redaktionelle Orientierung für den Anime.")}</small>}
  {sequence.length>0&&<div className={s.bookLinks} style={{marginBlock:20}}>{sequence.map((r,j)=>current<0||Math.abs(current-j)===1?<Link key={r.slug} href={r.href}>{current>j?"← ":""}{r.title}{current<j?" →":""}</Link>:null)}</div>}

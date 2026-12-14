@@ -21,7 +21,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/></div>
  <div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>
  </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">
- <p>{person.body}</p><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2><p>{person.more}</p>
+ <p>{person.body}</p>{person.more&&<><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2>{slug==="character-guneyin-kahramani"?<details><summary>İlk sezon sonrası spoiler</summary><p>{person.more}</p></details>:<p>{person.more}</p>}</>}
  <h2>{t("Hikâyeyi takip et","Follow the story","Der Geschichte folgen")}</h2>
  {reading.map(r=><details key={r.slug}><summary>{r.title}</summary><p>{r.body}</p><Link className="dd-text-link" href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} ↗</Link></details>)}
  </article></div></div></div>
