@@ -24,3 +24,4 @@ This is a selection of fixes, not the complete tuning announcement. Consult the 
 
 - [Blizzard — December 4 hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
 - [Blue Tracker — December 4 hotfixes](https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-4-2026/)
+- [Cover image source (illustration, not necessarily footage from the new patch or raid)](https://us.millenium.gg/guide/4950.html)

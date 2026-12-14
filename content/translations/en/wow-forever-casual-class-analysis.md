@@ -36,3 +36,4 @@ Try Hunter for pet collections, Druid for exploration flexibility and Paladin fo
 - [WoW Forever 1–60: Which classes offer easier leveling?](/en/games/wow-forever-leveling-class-analysis)
 - [Which hybrid class is best in WoW Forever?](/en/games/wow-forever-hybrid-class-comparison)
 - [WoW Forever endgame: pre-raid tank, healer and DPS outlook](/en/games/wow-forever-endgame-class-outlook)
+- [Cover image source](https://www.moddb.com/downloads/patch-1-12-to-1-12-1-uk)

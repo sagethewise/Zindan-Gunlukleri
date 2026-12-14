@@ -24,3 +24,4 @@ Update this list as confirmed hotfixes arrive. A forum report does not establish
 - [Blizzard forums — PC bug reports](https://us.forums.blizzard.com/en/d4/c/bug-report/7)
 - [Blizzard forums — latest reports](https://us.forums.blizzard.com/en/d4/latest?page=1)
 - [Blizzard — official patch notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+- [Cover image source (illustration, not necessarily footage from the new patch or raid)](https://gamewave.fr/diablo-iv/diablo-4-lord-of-hatred-va-amener-un-endgame-totalement-inedit-les-details-des-nouveautes/)

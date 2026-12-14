@@ -36,3 +36,4 @@ Jäger für Begleiter, Druide für flexible Erkundung und Paladin für defensive
 - [WoW Forever 1–60: Mit welchen Klassen levelt es sich leichter?](/de/spiele/wow-forever-leveling-class-analysis)
 - [Welche Hybridklasse ist in WoW Forever die beste?](/de/spiele/wow-forever-hybrid-class-comparison)
 - [WoW Forever Endgame: Ausblick auf Tanks, Heiler und DPS vor dem Raidstart](/de/spiele/wow-forever-endgame-class-outlook)
+- [Bildnachweis für das Titelbild](https://www.moddb.com/downloads/patch-1-12-to-1-12-1-uk)

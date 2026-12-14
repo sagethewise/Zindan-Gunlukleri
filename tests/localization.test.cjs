@@ -54,3 +54,13 @@ test('navigation keys and chronology labels are complete in each locale', t => {
   }
   t.diagnostic(Object.values(timelineData).flat().length + ' events');
 });
+
+test('translated editions preserve cover attribution links', () => {
+  for (const post of posts) {
+    for (const [,url] of post.content.matchAll(/^- \[Kapak görseli.*?\]\((https?:\/\/.*)\)$/gm)) {
+      for (const locale of ['en','de']) {
+        assert.ok(getTranslatedContent(locale,post.slug).includes(url), locale + '/' + post.slug);
+      }
+    }
+  }
+});

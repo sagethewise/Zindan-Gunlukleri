@@ -24,3 +24,4 @@ Guides anhand offizieller Notizen und Live-Tests aktualisieren. Unbestätigte Fa
 - [Community tracking — December 3](https://diablo4.evergamer.com/season-16-changes-not-in-the-patch-notes)
 - [Player discussion — undocumented changes](https://www.reddit.com/r/diablo4/comments/1ybh5ob/biggest_undocumented_changes_in_season_16/)
 - [Blizzard — Patch 3.3.0](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+- [Bildnachweis für das Titelbild (Symbolbild, keine bestätigte Aufnahme aus dem neuen Patch oder Raid)](https://dotesports.com/diablo/news/diablo-4-season-4-blood-maiden-anidia)
