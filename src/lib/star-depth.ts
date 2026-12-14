@@ -59,7 +59,7 @@ const entries:Record<string,E>={
           "Offene Fragen der ersten Staffel"
         ],
         [
-          "Rebels finalinde başlayan Ezra ve Thrawn bağlantısı, Ahsoka'nın ilk sezonunda yeniden önem kazanır. Peridea ve Sabine'in kararları ikinci sezona devreden başlıca konulardır. Hazırlık için Rebels'ın son bölümleri ile Ahsoka'nın ilk sezonunu izlemek yeterli bir temel sağlar.",
+          "Rebels finalinde başlayan Ezra ve Thrawn bağlantısı, Ahsoka'nın ilk sezonunda yeniden önem kazanır. Peridea ve Sabine'in kararları ikinci sezona devreden başlıca konulardır. Hazırlık için Rebels'ın son bölümleri ile Ahsoka'nın ilk sezonunu izlemek iyi bir başlangıç olur.",
           "Ezra and Thrawn's connection from the Rebels finale becomes central again in Ahsoka. Peridea and Sabine's decisions carry questions into the next season. The closing Rebels episodes and Ahsoka season one provide useful preparation.",
           "Ezras und Thrawns Verbindung aus dem Rebels-Finale wird in Ahsoka erneut zentral. Peridea und Sabines Entscheidungen hinterlassen offene Fragen. Das Rebels-Finale und Ahsokas erste Staffel bereiten gut vor."
         ]
@@ -84,7 +84,7 @@ const entries:Record<string,E>={
           "Vom Kurzfilm zur Serie"
         ],
         [
-          "The Ninth Jedi, 2021'de Visions'ın ilk cildinde tanıtılan Kara'nın hikâyesini geliştiriyor. Child of Hope adlı kısa öykü üçüncü ciltte bu dünyaya geri döndü. 5 Ağustos 2026'da başlayan bağımsız anime dizisi, aynı anlatının bir sonraki adımını oluşturuyor.",
+          "The Ninth Jedi, 2021'de Visions'ın ilk cildinde tanıtılan Kara'nın hikâyesini geliştiriyor. Child of Hope adlı kısa öykü üçüncü ciltte bu dünyaya geri döndü. 5 Ağustos 2026'da başlayan bağımsız anime dizisi, aynı anlatının devamı niteliğinde.",
           "The Ninth Jedi develops Kara's story introduced in Visions volume one in 2021. Child of Hope revisited it in volume three. The standalone anime launched on August 5, 2026 continues that narrative.",
           "The Ninth Jedi entwickelt Karas Geschichte aus Visions Band eins von 2021. Child of Hope kehrte in Band drei zurück. Die eigenständige Anime-Serie vom 5. August 2026 setzt diese Erzählung fort."
         ]
@@ -158,7 +158,7 @@ const entries:Record<string,E>={
           "Die Macht und das Leben"
         ],
         [
-          "Güç, Star Wars anlatısında canlıları birbirine bağlayan bir olgudur. Jedi eğitimi bu bağlantıyı denge, özdenetim ve başkalarını koruma amacıyla kullanmaya çalışır. Jedi Düzeni'nin tarihsel kurumları ile Güç'ün kendisini ayırmak önemlidir; bir kurumun hataları Güç'ün doğasını tek başına açıklamaz.",
+          "Güç, Star Wars anlatısında canlıları birbirine bağlayan bir olgudur. Jedi eğitimi bu bağlantıyı denge, özdenetim ve başkalarını koruma amacıyla kullanmaya çalışır. Jedi Düzeni'ni ve Güç'ün kendisini ayırmak önemlidir; bir kurumun hataları Güç'ün doğasını tek başına açıklamaz.",
           "The Force connects living things. Jedi training seeks balance, self-control and protection of others. Distinguish the historical Jedi institution from the Force itself; institutional failures do not define its nature.",
           "Die Macht verbindet Lebewesen. Jedi-Ausbildung sucht Gleichgewicht, Selbstkontrolle und Schutz anderer. Der historische Jedi-Orden ist von der Macht selbst zu unterscheiden; institutionelle Fehler erklären nicht ihre Natur."
         ]
@@ -170,7 +170,7 @@ const entries:Record<string,E>={
           "Jedi und Sith"
         ],
         [
-          "Sith geleneği güç kazanmayı, tutkuyu ve başkaları üzerinde denetim kurmayı öne çıkarır. İkinin Kuralı, usta ve çırak üzerinden bu düzenin sürekliliğini sağlamaya çalışır. Buna karşılık Jedi'ların bağlılık konusundaki katı yaklaşımları da öncül üçlemede sorgulanır. Çatışma, yalnızca iki farklı kılıç renginden ibaret değildir.",
+          "Sith geleneği güç kazanmayı, tutkuyu ve başkaları üzerinde denetim kurmayı öne çıkarır. İki Kuralı, usta ve çırak üzerinden bu düzenin sürekliliğini sağlamaya çalışır. Buna karşılık Jedi'ların bağlılık konusundaki katı yaklaşımları da öncül üçlemede sorgulanır. Çatışma, yalnızca iki farklı kılıç renginden ibaret değildir.",
           "Sith tradition emphasises power, passion and control. The Rule of Two maintains continuity through master and apprentice. The prequels also question rigid Jedi attitudes to attachment. The conflict goes beyond different lightsaber colours.",
           "Die Sith betonen Macht, Leidenschaft und Kontrolle. Die Regel der Zwei sichert Kontinuität durch Meister und Schüler. Die Prequels hinterfragen auch die strenge Jedi-Haltung zu Bindungen. Der Konflikt geht über Lichtschwertfarben hinaus."
         ]
@@ -207,7 +207,7 @@ const entries:Record<string,E>={
           "Order 66 und die neue Ordnung"
         ],
         [
-          "Palpatine'in Sith kimliği açığa çıktığında Cumhuriyet'in kurumları zaten büyük ölçüde onun denetimindedir. Emir 66 Jedi Düzeni'ni hedef alır; ardından İmparatorluğun ilanı savaş dönemindeki yetki yoğunlaşmasını kalıcılaştırır. The Bad Batch, rejim değişikliğinin klon askerler ve sıradan yerleşimler açısından sonuçlarına odaklanır.",
+          "Palpatine'in Sith kimliği açığa çıktığında Cumhuriyet'in kurumları zaten büyük ölçüde onun denetimindedir. Emir 66 Jedi Düzeni'ni hedef alır; ardından İmparatorluğun ilanı savaş sırasında tek elde toplanan yetkileri kalıcı hâle getirir. The Bad Batch, rejim değişikliğinin klon askerler ve sıradan yerleşimler açısından sonuçlarına odaklanır.",
           "When Palpatine's Sith identity is exposed, much of the Republic's machinery is already under his control. Order 66 targets the Jedi; the Empire makes wartime centralisation permanent. The Bad Batch examines consequences for clones and ordinary communities.",
           "Als Palpatines Sith-Identität bekannt wird, kontrolliert er bereits große Teile der Republik. Order 66 richtet sich gegen die Jedi; das Imperium verstetigt die Zentralisierung. The Bad Batch zeigt Folgen für Klone und Gemeinden."
         ]
@@ -228,7 +228,7 @@ const entries:Record<string,E>={
           "Vom Widerstand zum Bündnis"
         ],
         [
-          "İmparatorluğa karşı ilk direniş hareketleri aynı yöntemleri veya siyasi hedefleri paylaşmaz. Yerel hücreler baskıya karşı koyarken Mon Mothma gibi siyasetçiler daha geniş bir örgütlenme kurmaya çalışır. Rebels ve Andor bu süreci farklı toplumsal çevrelerden gösterir.",
+          "İmparatorluğa karşı ilk direniş hareketleri aynı yöntemleri veya siyasi hedefleri paylaşmaz. Yerel hücreler baskıya karşı koyarken Mon Mothma gibi siyasetçiler daha geniş bir örgütlenme kurmaya çalışır. Rebels ve Andor bu süreci farklı kesimlerden insanların gözünden anlatır.",
           "Early resistance movements do not share every method or objective. Local cells resist oppression while politicians such as Mon Mothma build wider coordination. Rebels and Andor show this from different social settings.",
           "Frühe Widerstandsbewegungen teilen nicht alle Methoden und Ziele. Lokale Zellen leisten Widerstand, während Mon Mothma und andere eine größere Organisation aufbauen. Rebels und Andor zeigen verschiedene Milieus."
         ]
@@ -273,7 +273,7 @@ const entries:Record<string,E>={
           "Ein anderer Blick auf die Filme"
         ],
         [
-          "Orijinal üçlemenin önemli olayları burada sıradan askerlerin ve pilotların deneyimleri üzerinden yeniden görülür. Filmleri bilmek tarihsel bağlamı zenginleştirir ancak roman kendi karakter ilişkileriyle de okunabilir. Özellikle sadakat ile vicdan arasındaki çatışma, galaktik savaşın kişisel boyutunu ortaya çıkarır.",
+          "Orijinal üçlemenin önemli olayları burada sıradan askerlerin ve pilotların deneyimleri üzerinden yeniden görülür. Filmleri bilmek tarihsel bağlamı zenginleştirir ancak roman filmleri bilmeden de karakterleri üzerinden keyifle okunabilir. Özellikle sadakat ile vicdan arasındaki çatışma, galaktik savaşın kişisel boyutunu ortaya çıkarır.",
           "Major original-trilogy events appear through soldiers and pilots. Knowing the films enriches context, but the novel works through its own relationships. Loyalty versus conscience reveals the personal dimension of galactic war.",
           "Ereignisse der Originaltrilogie erscheinen aus Sicht von Soldaten und Piloten. Filmkenntnis bereichert den Kontext, doch der Roman trägt eigene Beziehungen. Loyalität und Gewissen zeigen die persönliche Seite des Krieges."
         ]
@@ -294,7 +294,7 @@ const entries:Record<string,E>={
           "Zwei Kontinuitäten"
         ],
         [
-          "Timothy Zahn'ın 1991'de başlayan Heir to the Empire üçlemesi Legends kapsamındadır. 2017 tarihli Thrawn romanı ise modern kanonda karakterin İmparatorluk içindeki yükselişini işler. İki dizinin aynı yazara sahip olması olayların tek bir kronolojiye ait olduğu anlamına gelmez.",
+          "Timothy Zahn'ın 1991'de başlayan Heir to the Empire üçlemesi Legends kapsamındadır. 2017 tarihli Thrawn romanı ise modern kanonda karakterin İmparatorluk içindeki yükselişini işler. İki roman serisinin de aynı yazarın kaleminden çıkması olayların tek bir kronolojiye ait olduğu anlamına gelmez.",
           "Zahn's Heir to the Empire trilogy beginning in 1991 belongs to Legends. The 2017 Thrawn novel follows his rise within modern canon. Shared authorship does not make the two series one chronology.",
           "Zahns ab 1991 erschienene Heir-to-the-Empire-Trilogie gehört zu Legends. Thrawn von 2017 zeigt seinen Aufstieg im modernen Kanon. Derselbe Autor bedeutet keine gemeinsame Chronologie."
         ]
@@ -376,7 +376,7 @@ const entries:Record<string,E>={
           "Rogue One und Eine neue Hoffnung"
         ],
         [
-          "Jyn Erso ve Cassian Andor'un görevi Ölüm Yıldızı planlarına ulaşmayı amaçlar. Rogue One'ın sonu doğrudan A New Hope'un başlangıcına bağlanır. Andor'u önce izlemek, Cassian'ın örgütlü direnişe katılmasının nedenlerini ve görevde taşıdığı siyasi yükü daha iyi anlamayı sağlar.",
+          "Jyn Erso ve Cassian Andor, Ölüm Yıldızı'nın planlarını ele geçirmekle görevlidir. Rogue One'ın sonu doğrudan A New Hope'un başlangıcına bağlanır. Andor'u önce izlemek, Cassian'ın örgütlü direnişe katılmasının nedenlerini ve görevde taşıdığı siyasi yükü daha iyi anlamayı sağlar.",
           "Jyn Erso and Cassian Andor seek the Death Star plans. Rogue One leads directly into A New Hope. Watching Andor beforehand deepens understanding of Cassian's political commitment and the burden he carries.",
           "Jyn Erso und Cassian Andor suchen die Todessternpläne. Rogue One führt direkt zu Eine neue Hoffnung. Andor zuvor anzusehen vertieft Cassians politisches Engagement und seine Verantwortung."
         ]
@@ -430,7 +430,7 @@ const entries:Record<string,E>={
           "Die Galaxis nach dem Imperium"
         ],
         [
-          "Endor'daki zafer bütün bölgelerde aynı anda düzen kurmaz. Din Djarin'in çalıştığı sınır dünyalarında yerel çıkarlar ve eski İmparatorluk kalıntıları etkisini sürdürür. Dizi bu boşluğu ödül avcılığı, küçük yerleşimler ve Mandalor kültürü üzerinden anlatır.",
+          "Endor'daki zafer bütün bölgelerde aynı anda düzen kurmaz. Din Djarin'in çalıştığı galaksinin uzak köşelerinde yerel çıkarlar ve İmparatorluk'tan geriye kalan güçler etkisini sürdürür. Dizi bu boşluğu ödül avcılığı, küçük yerleşimler ve Mandalor kültürü üzerinden anlatır.",
           "Victory at Endor does not restore order everywhere at once. Local interests and Imperial remnants persist on frontier worlds. Bounty hunting, settlements and Mandalorian culture illuminate that vacuum.",
           "Der Sieg bei Endor stellt nicht überall sofort Ordnung her. Lokale Interessen und imperiale Reste bleiben an Randwelten bestehen. Kopfgeldjagd, Siedlungen und Mandalorianerkultur zeigen dieses Vakuum."
         ]
@@ -508,7 +508,7 @@ const entries:Record<string,E>={
           "Ahsoka und chronologisches Sehen"
         ],
         [
-          "Ahsoka'nın eğitimi Anakin'in öğretmen ve komutan rollerini bir araya getirir. Serinin bazı bölümleri yayın sırasında kronolojik olarak ilerlemediğinden Lucasfilm'in resmi kronolojik bölüm rehberi alternatif bir rota sunar. İlk izleyişte yayın sırası da kullanılabilir; karakter gelişiminin ana çizgisi korunur.",
+          "Ahsoka'nın eğitimi Anakin'in öğretmen ve komutan rollerini bir araya getirir. Serinin bazı bölümleri olayların gerçekleştiği sırayla yayımlanmadığından Lucasfilm'in resmi kronolojik bölüm rehberi alternatif bir rota sunar. İlk kez izlerken yayın sırası da kullanılabilir; karakter gelişiminin ana çizgisi korunur.",
           "Ahsoka's training combines Anakin's roles as teacher and commander. Some episodes were released out of chronological order, so Lucasfilm's official chronological guide offers an alternative. Release order is also viable for a first viewing.",
           "Ahsokas Ausbildung verbindet Anakins Rollen als Lehrer und Kommandant. Einige Folgen erschienen nicht chronologisch; Lucasfilms offizieller Leitfaden bietet eine Alternative. Die Veröffentlichungsreihenfolge eignet sich ebenfalls."
         ]
@@ -566,7 +566,7 @@ const entries:Record<string,E>={
           "Lothal und die Ghost-Crew"
         ],
         [
-          "Ezra'nın Ghost ekibine katılmasıyla yerel direnişin gündelik işleri öne çıkar. Hera'nın liderliği, Kanan'ın eğitmenliği ve Sabine'in Mandalor geçmişi ekibe farklı beceriler kazandırır. Küçük ölçekli görevler zamanla daha geniş İsyan'ın örgütlenmesine bağlanır.",
+          "Ezra'nın Ghost ekibine katılmasıyla yerel direnişin günlük mücadelesi öne çıkar. Hera'nın liderliği, Kanan'ın eğitmenliği ve Sabine'in Mandalor geçmişi ekibe farklı beceriler kazandırır. Küçük ölçekli görevler zamanla daha geniş İsyan'ın örgütlenmesine bağlanır.",
           "Ezra joining the Ghost reveals everyday local resistance. Hera's leadership, Kanan's teaching and Sabine's Mandalorian background provide distinct skills. Small missions gradually connect to the wider Rebellion.",
           "Ezras Eintritt in die Ghost-Crew zeigt lokalen Widerstand. Heras Führung, Kanans Unterricht und Sabines mandalorianische Herkunft bringen unterschiedliche Fähigkeiten. Kleine Missionen verbinden sich mit der größeren Rebellion."
         ]
@@ -698,7 +698,7 @@ const entries:Record<string,E>={
           "Die Ära der Hohen Republik"
         ],
         [
-          "Seri, Jedi Düzeni'nin galakside etkin olduğu Yüksek Cumhuriyet döneminde geçer. Kai, Lys ve Nubs gibi genç öğrenciler eğitim, işbirliği ve yeni topluluklarla tanışma üzerinden büyür. Anlatı küçük yaş gruplarına uygun maceralarla Jedi değerlerini tanıtır.",
+          "Seri, Jedi Düzeni'nin galakside etkin olduğu Yüksek Cumhuriyet döneminde geçer. Kai, Lys ve Nubs gibi genç öğrenciler eğitim, işbirliği ve yeni topluluklarla tanışma üzerinden büyür. Anlatı küçük izleyicilere hitap eden maceralarla Jedi değerlerini tanıtır.",
           "The series takes place in the High Republic when the Jedi are active across the galaxy. Young students including Kai, Lys and Nubs learn through training, cooperation and new communities. Age-appropriate adventures introduce Jedi values.",
           "Die Serie spielt in der Hohen Republik mit einem aktiven Jedi-Orden. Kai, Lys und Nubs lernen durch Ausbildung, Zusammenarbeit und Begegnungen. Altersgerechte Abenteuer vermitteln Jedi-Werte."
         ]
@@ -710,7 +710,7 @@ const entries:Record<string,E>={
           "Weitere Geschichten der Hohen Republik"
         ],
         [
-          "Yüksek Cumhuriyet romanları ve The Acolyte aynı geniş dönemin farklı zamanlarına ve yaş gruplarına yönelir. Young Jedi Adventures'ı anlamak için bunları okumak veya izlemek gerekmez. Evreni daha derinlemesine öğrenmek isteyenler resmi dönem rehberinden sonraki adımı seçebilir.",
+          "Yüksek Cumhuriyet romanları ve The Acolyte aynı çağın farklı dönemlerini ele alır ve farklı yaş gruplarına seslenir. Young Jedi Adventures'ı anlamak için bunları okumak veya izlemek gerekmez. Evreni daha derinlemesine öğrenmek isteyenler resmi dönem rehberinden sonraki adımı seçebilir.",
           "High Republic novels and The Acolyte address different times and audiences within the broad era. They are not required for Young Jedi Adventures. The official era guide helps choose further exploration.",
           "Romane der Hohen Republik und The Acolyte behandeln andere Zeiten und Zielgruppen derselben weiten Ära. Sie sind keine Voraussetzung. Der offizielle Ärenleitfaden hilft bei weiteren Schritten."
         ]
@@ -772,7 +772,7 @@ const entries:Record<string,E>={
           "Erzählweise der Mikroserie"
         ],
         [
-          "Genndy Tartakovsky'nin kısa bölümleri hızlı aksiyon, güçlü siluetler ve sınırlı diyalogla ilerler. Karakterlerin hareketleri ve dövüşlerin görsel ritmi, uzun açıklamalara gerek kalmadan çatışmayı aktarır. Bu biçim 2008 yapımı daha uzun anlatıdan belirgin biçimde farklıdır.",
+          "Genndy Tartakovsky'nin kısa bölümleri tempolu aksiyon, güçlü siluetler ve sınırlı diyalogla ilerler. Karakterlerin hareketleri ve dövüşlerin görsel ritmi, uzun açıklamalara gerek kalmadan çatışmayı aktarır. Bu biçim 2008 yapımı daha uzun anlatıdan belirgin biçimde farklıdır.",
           "Tartakovsky's brief episodes rely on fast action, silhouettes and limited dialogue. Movement and visual rhythm communicate conflict without exposition. This differs from the longer-form 2008 series.",
           "Tartakovskys kurze Folgen nutzen schnelle Action, Silhouetten und wenig Dialog. Bewegung und visueller Rhythmus vermitteln Konflikte ohne lange Erklärung. Das unterscheidet sie von der Serie ab 2008."
         ]
@@ -904,7 +904,7 @@ const entries:Record<string,E>={
           "Humorvolle Adaption von neun Filmen"
         ],
         [
-          "Oyun Skywalker destanının dokuz filmini LEGO'nun abartılı mizahı ve erişilebilir oynanışıyla yeniden anlatır. Film olayları oyun görevlerine göre kısaltılır veya farklılaştırılır. Bu nedenle lore araştırmasında sinema filmlerini, eğlenceli tekrar deneyiminde ise oyunu temel almak daha uygundur.",
+          "Oyun Skywalker destanının dokuz filmini LEGO'nun abartılı mizahı ve erişilebilir oynanışıyla yeniden anlatır. Film olayları oyun görevlerine göre kısaltılır veya farklılaştırılır. Bu nedenle lore araştırmasında sinema filmlerini, eğlenceli yeniden deneyimlemek istediğinizde ise oyunu temel almak daha uygundur.",
           "The game retells all nine films with LEGO humour and accessible gameplay. Film events are compressed or altered for missions. Use the films for lore research and the game for playful revisits.",
           "Das Spiel erzählt neun Filme mit LEGO-Humor und zugänglichem Gameplay. Ereignisse werden für Missionen verkürzt oder verändert. Filme dienen der Lore-Recherche, das Spiel dem humorvollen Wiedererleben."
         ]
