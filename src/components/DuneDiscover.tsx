@@ -1,5 +1,5 @@
-import {SpoilerAlert} from "./WorldTimeline";
-import {useRef,useState} from "react";
+import WorldTimeline from "./WorldTimeline";
+import {useRef} from "react";
 import Link from "next/link";
 import {ArrowRight,BookOpen,Film,Gamepad2,ChevronLeft,ChevronRight,ChevronDown,Bird,Crown,Shield} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
@@ -7,7 +7,6 @@ import s from "./DuneDiscover.module.css";
 
 type Item={group:number;title:string;href:string;image:string};
 export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];jump:(i:number)=>void}){
- const [spoilers,reveal]=useState(false);
  const rail=useRef<HTMLDivElement>(null);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const routes=[
@@ -34,13 +33,6 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  ["Kaitain",t("İmparatorluk sarayının ve Corrino iktidarının merkezi.","Seat of the imperial court and Corrino rule.","Sitz des Kaiserhofs und der Corrino.")],
  ["Salusa Secundus",t("Corrino’nun eski başkenti ve Sardaukar’ın eğitim dünyası.","The former Corrino capital and Sardaukar training world.","Frühere Hauptstadt der Corrino und Ausbildungswelt der Sardaukar.")]
  ];
- const eras=[
- [t("Uzak geçmiş","Distant past","Ferne Vergangenheit"),t("Düşünen makinelerin yasaklanması, insan zihninin sınırlarını zorlayan okulların önünü açar.","The ban on thinking machines opens the way for schools that push the limits of the human mind.","Das Verbot denkender Maschinen ebnet den Weg für neue geistige Schulen.")],
- ["Dune: Prophecy",t("Paul’den yaklaşık on bin yıl önce Valya ve Tula Harkonnen, kardeşliğin geleceğini şekillendirir.","About ten millennia before Paul, Valya and Tula Harkonnen shape the sisterhood.","Rund zehntausend Jahre vor Paul prägen Valya und Tula Harkonnen die Schwesternschaft.")],
- ["Dune",t("Dük Leto, Arrakis’in yönetimini devralmak üzere ailesiyle Caladan’dan ayrılır.","Duke Leto leaves Caladan with his family to govern Arrakis.","Herzog Leto verlässt Caladan mit seiner Familie, um Arrakis zu regieren.")],
- [t("Dune Mesihi","Dune Messiah","Der Herr des Wüstenplaneten"),t("Paul’ün tahta çıkışından on iki yıl sonra, adına yürütülen savaşın sonuçları saraya ulaşır.","Twelve years after Paul takes the throne, the consequences of the war fought in his name reach the court.","Zwölf Jahre nach Pauls Thronbesteigung erreichen die Folgen des Krieges seinen Hof.")],
- [t("Dune Çocukları","Children of Dune","Die Kinder des Wüstenplaneten"),t("Alia’nın naipliği sırasında ikizler Leto ve Ghanima, babalarının bıraktığı siyasi mirasla yüzleşir.","During Alia’s regency, twins Leto and Ghanima confront their father’s political legacy.","Während Alias Regentschaft stellen sich die Zwillinge Leto und Ghanima dem Erbe ihres Vaters.")]
- ];
  const scroll=(direction:number)=>{const el=rail.current;if(el)el.scrollBy({left:direction*(el.children[0].getBoundingClientRect().width+14),behavior:"smooth"})};
  const news=rows.filter(r=>r.group===1).slice(0,3);
 
@@ -58,8 +50,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  <div className={s.head}><h2>{t("Gezegenleri keşfet","Explore the planets","Planeten entdecken")}</h2>
  <button aria-label={t("Önceki gezegen","Previous planet","Vorheriger Planet")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki gezegen","Next planet","Nächster Planet")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
  <div className={s.rail} ref={rail} tabIndex={0}>{planets.map(([name,bio],i)=><article key={name}><div style={{backgroundImage:"url(/images/dune/atlas-"+i+".webp)"}}/><strong>{name}</strong><p>{bio}</p></article>)}</div>
- <div className={s.head}><h2>{t("Kronoloji","Timeline","Chronologie")}</h2><label><input type="checkbox" checked={spoilers} onChange={e=>reveal(e.target.checked)}/> {t("Spoiler içeren olayları göster","Show spoilers","Spoiler anzeigen")}</label></div>
- <div className={s.eras}>{eras.slice(0,spoilers?eras.length:3).map(([name,body],i)=><details key={name} open={i===0}><summary>{name}{i>=3&&<SpoilerAlert locale={locale}/>}<ChevronDown size={16}/></summary><p>{body}</p></details>)}</div>
+ <WorldTimeline world="dune" locale={locale} rows={rows}/>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2>
  <div className={s.news}>{news.map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>
  </div>
