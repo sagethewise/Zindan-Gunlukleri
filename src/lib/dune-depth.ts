@@ -10,7 +10,7 @@ const entries:Record<string,E>={
           "Wasser und Gewürz"
         ],
         [
-          "Arrakis'in iki temel kaynağı farklı iktidar ilişkileri yaratır. Su gündelik yaşamın koşuludur; melanj ise imparatorluk ekonomisini ve yıldızlararası ulaşımı ayakta tutar. Fremenlerin suyu korumak için geliştirdiği giysiler ve gelenekler, dışarıdan gelen hanedanların ekonomik önceliklerinden farklı bir yaşam anlayışına dayanır.",
+          "Arrakis'in iki temel kaynağı iki farklı güç mücadelesinin merkezindedir. Su gündelik yaşamın koşuludur; melanj ise imparatorluk ekonomisini ve yıldızlararası ulaşımı ayakta tutar. Fremenlerin suyu korumak için geliştirdiği giysiler ve gelenekler, dışarıdan gelen hanedanların ekonomik önceliklerinden farklı bir yaşam anlayışına dayanır.",
           "Water sustains everyday life while melange underpins the imperial economy and interstellar travel. Fremen clothing and customs conserve water, reflecting priorities distinct from those of the ruling houses.",
           "Wasser sichert das tägliche Leben, Melange die imperiale Wirtschaft und Raumfahrt. Kleidung und Bräuche der Fremen schützen Wasser und folgen anderen Prioritäten als die Herrscherhäuser."
         ]
@@ -43,7 +43,7 @@ const entries:Record<string,E>={
           "Wirtschaftliche Abhängigkeit"
         ],
         [
-          "Melanjın yaşlanmayı geciktiren ve algıyı değiştiren özellikleri, onu zenginler ve özel eğitimli topluluklar için vazgeçilmez kılar. Lonca'nın seyrüsefer yetenekleri de baharata bağlıdır. Bu nedenle Arrakis üzerindeki denetim, tek bir gezegenin kaynaklarını yönetmekten çok daha büyük bir siyasi anlam taşır.",
+          "Melanjın yaşlanmayı geciktiren ve algıyı değiştiren özellikleri, onu zenginler ve özel eğitimden geçmiş topluluklar için vazgeçilmez kılar. Lonca'nın yıldızlararası yolculuklarda kullandığı öngörü yeteneği de baharata bağlıdır. Bu nedenle Arrakis üzerindeki denetim, tek bir gezegenin kaynaklarını yönetmekten çok daha büyük bir siyasi anlam taşır.",
           "Melange extends life and alters perception, making it valuable to elites and specially trained groups. Guild navigation also depends on it. Control of Arrakis thus has political significance far beyond one planet.",
           "Melange verlängert das Leben und verändert die Wahrnehmung. Auch die Navigation der Gilde hängt davon ab. Die Kontrolle über Arrakis hat daher politische Bedeutung weit über den Planeten hinaus."
         ]
@@ -88,7 +88,7 @@ const entries:Record<string,E>={
           "Glaube und Politik"
         ],
         [
-          "Fremenler tek bir siyasi görüşe sahip değildir. Ekolojik dönüşüm umudu, özgürlük arzusu ve dini beklentiler zaman zaman aynı harekette buluşur. Paul'ün yükselişini anlamak için bu beklentilerin hem yerel tarihini hem de Bene Gesserit'in önceden yaydığı inançların etkisini göz önünde bulundurmak gerekir.",
+          "Fremenler tek bir siyasi görüşe sahip değildir. Ekolojik dönüşüm umudu, özgürlük arzusu ve dini beklentiler zaman zaman aynı harekette buluşur. Paul'ün yükselişini anlamak için bu beklentilerin hem Fremen tarihindeki köklerini hem de Bene Gesserit'in önceden yaydığı inançların etkisini göz önünde bulundurmak gerekir.",
           "Fremen do not share a single political outlook. Ecological hopes, freedom and religious expectations sometimes converge. Paul's rise must be understood through both local history and beliefs previously seeded by the Bene Gesserit.",
           "Die Fremen vertreten keine einheitliche politische Haltung. Ökologische Hoffnungen, Freiheit und religiöse Erwartungen überschneiden sich. Pauls Aufstieg erschließt sich aus lokaler Geschichte und dem Einfluss der Bene Gesserit."
         ]
@@ -121,7 +121,7 @@ const entries:Record<string,E>={
           "Missionaria Protectiva"
         ],
         [
-          "Kardeşlik, farklı toplumlarda gerektiğinde kullanılabilecek dini anlatılar yaymıştır. Jessica'nın Arrakis'te karşılaştığı beklentiler bu çalışmanın sonuçlarını gösterir. Ancak inanç, onu kullanmaya çalışan kurumların denetiminden çıkabilir; Paul'ün hikâyesi bu tehlikeyi görünür kılar.",
+          "Kardeşlik, farklı toplumlarda gerektiğinde kullanılabilecek dini anlatılar yaymıştır. Jessica'nın Arrakis'te karşılaştığı beklentiler yıllar önce ekilen bu inançların izlerini taşır. Ancak inanç, onu kullanmaya çalışan kurumların denetiminden çıkabilir; Paul'ün hikâyesi bu tehlikeyi görünür kılar.",
           "The sisterhood seeded religious narratives that could be used when needed. Jessica encounters the consequences on Arrakis. Belief can escape institutional control, a danger Paul's story makes visible.",
           "Die Schwesternschaft verbreitete religiöse Erzählungen für spätere Nutzung. Jessica erlebt deren Folgen auf Arrakis. Glaube kann institutioneller Kontrolle entgleiten, wie Pauls Geschichte zeigt."
         ]
@@ -154,7 +154,7 @@ const entries:Record<string,E>={
           "Warum Arrakis zentral ist"
         ],
         [
-          "Hanedanlar arasındaki rekabetin sınırını baharatın kesintisiz üretilmesi belirler. Bir hanedana Arrakis'in yönetimini vermek büyük bir servet fırsatı yaratırken diğer güçlerin dikkatini de üzerine çeker. Dune'un siyasi gerilimi bu kırılgan dengeden doğar.",
+          "Hanedanlar ne kadar rekabet ederse etsin baharat üretiminin durmasına göz yumamaz. Bir hanedana Arrakis'in yönetimini vermek büyük bir servet fırsatı yaratırken diğer güçlerin dikkatini de üzerine çeker. Dune'un siyasi gerilimi bu kırılgan dengeden doğar.",
           "Continuous spice production constrains rivalry between houses. Granting Arrakis offers wealth but attracts scrutiny from other powers. Dune's political tension emerges from this fragile equilibrium.",
           "Kontinuierliche Gewürzproduktion begrenzt die Rivalität. Arrakis verspricht Reichtum, zieht aber andere Mächte an. Dunes politische Spannung entsteht aus diesem fragilen Gleichgewicht."
         ]
@@ -220,7 +220,7 @@ const entries:Record<string,E>={
           "Chani und Pauls Entscheidung"
         ],
         [
-          "Chani ikizlerini doğururken ölür. Paul, fiziksel görme yetisini kaybetmesine rağmen bir süre öngörüsüyle hareket eder; ardından Fremen geleneğine uygun biçimde çöle yürür. Bu son, geleceği bilmenin her kaybı engelleyebilmek anlamına gelmediğini ortaya koyar.",
+          "Chani ikizlerini doğururken ölür. Paul, gözlerini kaybetmesine rağmen bir süre öngörüsüyle hareket eder; ardından Fremen geleneğine uygun biçimde çöle yürür. Bu son, geleceği bilmenin her kaybı engelleyebilmek anlamına gelmediğini ortaya koyar.",
           "Chani dies giving birth to twins. Paul loses physical sight but briefly relies on prescience before walking into the desert according to Fremen custom. Knowing the future does not mean preventing every loss.",
           "Chani stirbt bei der Geburt der Zwillinge. Paul verliert sein Augenlicht, nutzt zeitweise seine Voraussicht und geht schließlich nach Fremenbrauch in die Wüste. Zukunftswissen verhindert nicht jeden Verlust."
         ]
@@ -274,7 +274,7 @@ const entries:Record<string,E>={
           "Jahrtausende der Herrschaft"
         ],
         [
-          "Leto II'nin insan-kumsolucanı dönüşümü ona binlerce yıl süren bir iktidar sağlar. Altın Yol kapsamında insan hareketliliğini ve siyasi özgürlüğü sınırlar. Arrakis'in ekolojik dönüşümü de eski çöl kültürünü büyük ölçüde değiştirir.",
+          "Leto II'nin insan-kumsolucanı dönüşümü ona binlerce yıl süren bir iktidar sağlar. Altın Yol kapsamında insanların seyahat özgürlüğünü ve siyasi özgürlüğü sınırlar. Arrakis'in ekolojik dönüşümü de eski çöl kültürünü büyük ölçüde değiştirir.",
           "Leto II's human-sandworm transformation enables millennia of rule. His Golden Path restricts mobility and political freedom. Ecological transformation also reshapes the old desert culture.",
           "Leto IIs Mensch-Sandwurm-Verwandlung ermöglicht jahrtausendelange Herrschaft. Der Goldene Pfad beschränkt Mobilität und Freiheit. Ökologischer Wandel verändert die Wüstenkultur."
         ]
@@ -286,7 +286,7 @@ const entries:Record<string,E>={
           "Goldener Pfad und Zerstreuung"
         ],
         [
-          "Leto'nun amacı, insanlığın tek bir merkezden denetlenebildiği kırılgan düzenden çıkmasıdır. Siona'nın öngörüyle izlenemeyen kalıtsal özelliği ve Leto'nun ölümünün ardından başlayan Dağılış bu hedefle bağlantılıdır. Roman, bu hedefin baskıcı yöntemleri haklı çıkarıp çıkarmadığını açık bir ahlaki soru olarak bırakır.",
+          "Leto'nun amacı, insanlığın tek bir merkezden denetlenebildiği kırılgan düzenden çıkmasıdır. Siona'nın öngörüyle izlenemeyen kalıtsal özelliği ve Leto'nun ölümünün ardından başlayan Dağılış bu planın önemli parçalarıdır. Roman, bu hedefin baskıcı yöntemleri haklı çıkarıp çıkarmadığını açık bir ahlaki soru olarak bırakır.",
           "Leto aims to end humanity's vulnerability to centralised control. Siona's hereditary invisibility to prescience and the Scattering after Leto's death relate to that goal. Whether oppression justifies the outcome remains a moral question.",
           "Leto will die Verwundbarkeit durch zentrale Kontrolle überwinden. Sionas erbliche Unsichtbarkeit für Voraussicht und die Zerstreuung nach seinem Tod dienen diesem Ziel. Ob Unterdrückung dadurch gerechtfertigt ist, bleibt fraglich."
         ]
@@ -319,7 +319,7 @@ const entries:Record<string,E>={
           "Die veränderte Rolle der Schwesternschaft"
         ],
         [
-          "Odrade ve diğer Bene Gesserit üyeleri kurumsal sadakat ile bireysel ilişkiler arasında seçim yapmak zorunda kalır. Duncan Idaho'nun yeni ghola olarak dönüşü de geçmişin bilgisinin gelecekte ne işe yaradığı sorusunu gündeme getirir. Roman, geleneklerin korunması kadar değişebilmesini önemser.",
+          "Odrade ve diğer Bene Gesserit üyeleri kurumsal sadakat ile bireysel ilişkiler arasında seçim yapmak zorunda kalır. Duncan Idaho'nun yeni ghola olarak dönüşü de geçmişin bilgisinin gelecekte ne işe yaradığı sorusunu gündeme getirir. Roman, gelenekleri korumak kadar gerektiğinde değiştirebilmenin de önemini vurgular.",
           "Odrade and other Bene Gesserit confront institutional loyalty and personal relationships. Duncan Idaho's return as a ghola raises questions about the value of inherited knowledge. The novel values adaptation as well as continuity.",
           "Odrade und andere Bene Gesserit stehen zwischen institutioneller Loyalität und Beziehungen. Duncan Idahos Rückkehr als Ghola hinterfragt den Wert überlieferten Wissens. Anpassung zählt ebenso wie Kontinuität."
         ]
@@ -373,7 +373,7 @@ const entries:Record<string,E>={
           "Umfang der beiden Filme"
         ],
         [
-          "İlk film Atreides hanedanının Arrakis'e gelişini ve Paul'ün Fremenlerle karşılaşmasını kurar. İkinci film onun çölde kazandığı siyasi ve dini konumu merkeze alır. İkisi birlikte ilk romanın uyarlamasıdır; Dune Mesihi'nin olaylarını bütünüyle anlatmaz.",
+          "İlk film Atreides hanedanının Arrakis'e gelişini ve Paul'ün Fremenlerle tanışmasını anlatır. İkinci film onun çölde kazandığı siyasi ve dini konumu merkeze alır. İkisi birlikte ilk romanın uyarlamasıdır; Dune Mesihi'nin olaylarını bütünüyle anlatmaz.",
           "The first film establishes the Atreides arrival and Paul's encounter with the Fremen. The second focuses on his political and religious position in the desert. Together they adapt the first novel, not all of Dune Messiah.",
           "Der erste Film zeigt die Ankunft der Atreides und Pauls Begegnung mit den Fremen. Der zweite konzentriert sich auf seine politische und religiöse Stellung. Beide adaptieren den ersten Roman, nicht Dune Messiah."
         ]
@@ -385,7 +385,7 @@ const entries:Record<string,E>={
           "Entscheidungen der Adaption"
         ],
         [
-          "Villeneuve, romanın iç monologlarını görsel ve işitsel anlatıma dönüştürür. Chani'nin Paul'ün yükselişine karşı daha açık şüpheleri, ikinci filmin sonundaki gerilimi belirginleştirir. Kitapla karşılaştırırken bu değişiklikleri sonraki romanlara geçiş üzerindeki etkileriyle birlikte değerlendirmek gerekir.",
+          "Villeneuve, romanın iç monologlarını görsel ve işitsel anlatıma dönüştürür. Chani'nin Paul'ün yükselişine karşı daha belirgin kuşkuları, ikinci filmin sonundaki gerilimi belirginleştirir. Kitapla karşılaştırırken bu değişiklikleri sonraki romanlara geçiş üzerindeki etkileriyle birlikte değerlendirmek gerekir.",
           "Villeneuve translates inner monologues into visual and sonic storytelling. Chani's more explicit doubts sharpen the second film's ending. Compare these choices with their implications for the transition to later novels.",
           "Villeneuve übersetzt innere Monologe in Bild und Ton. Chanis deutlichere Zweifel verschärfen das Ende des zweiten Films. Der Vergleich sollte die Folgen für spätere Romane einbeziehen."
         ]
@@ -439,7 +439,7 @@ const entries:Record<string,E>={
           "Dune in verschiedenen Epochen"
         ],
         [
-          "Lynch'in 1984 filmi ilk romanı tek uzun metraja sığdırır. 2000 mini dizisi ilk kitabı, 2003 yapımı Children of Dune ise ikinci ve üçüncü romanları uyarlar. Villeneuve'ün iki filmi ilk kitabı iki parçaya bölerek farklı bir tempo kurar.",
+          "Lynch'in 1984 filmi ilk romanı tek bir uzun metrajlı filme sığdırır. 2000 mini dizisi ilk kitabı, 2003 yapımı Children of Dune ise ikinci ve üçüncü romanları uyarlar. Villeneuve'ün iki filmi ilk kitabı iki parçaya bölerek farklı bir tempo kurar.",
           "Lynch's 1984 film compresses the first novel into one feature. The 2000 miniseries adapts book one; the 2003 Children of Dune covers books two and three. Villeneuve divides the first book into two films.",
           "Lynchs Film von 1984 verdichtet den ersten Roman. Die Miniserie von 2000 adaptiert Band eins, Children of Dune von 2003 die Bände zwei und drei. Villeneuve teilt den ersten Band in zwei Filme."
         ]
@@ -451,7 +451,7 @@ const entries:Record<string,E>={
           "Vergleichsmethode"
         ],
         [
-          "Aynı sahnenin farklı sürümlerinde kostüm, ses, iç monolog ve mekânın nasıl kullanıldığına bakmak yararlıdır. Bir uyarlamanın atladığı ayrıntı ile hikâyenin anlamını değiştiren tercih aynı şey değildir. Romanları temel alarak her yapımın kendi sinema veya televizyon koşullarını değerlendirin.",
+          "Aynı sahnenin farklı sürümlerinde kostüm, ses, iç monolog ve mekânın nasıl kullanıldığına bakmak yararlıdır. Bir uyarlamanın atladığı ayrıntı ile hikâyenin anlamını değiştiren tercih aynı şey değildir. Romanları temel alarak her yapımın ait olduğu mecranın özelliklerini değerlendirin.",
           "Compare costume, sound, internal monologue and space in the same scene. An omitted detail is not necessarily a change to thematic meaning. Use the novels as a baseline while considering each production's medium.",
           "Vergleiche Kostüm, Ton, innere Monologe und Raum derselben Szene. Eine Auslassung ist nicht automatisch eine Bedeutungsänderung. Die Romane bilden die Grundlage, jedes Medium hat eigene Bedingungen."
         ]
@@ -521,7 +521,7 @@ const entries:Record<string,E>={
           "Fraktionswahl und Wirtschaft"
         ],
         [
-          "Her fraksiyon farklı bir oyun tarzı sunar. Yeni oyuncular ilk olarak kaynak gelirleri ile su ve ikmal dengesini öğrenebilir. Siyasi oyların ve rakiplerin hamlelerinin genişleme planını nasıl etkilediğini görmek, yalnızca saldırı gücüne yatırım yapmaktan daha sürdürülebilir bir yaklaşım sağlar.",
+          "Her fraksiyon farklı bir oyun tarzı sunar. Yeni oyuncular ilk olarak kaynak gelirleri ile su ve ikmal dengesini öğrenebilir. Landsraad oylamalarının ve rakiplerin hamlelerinin genişleme planını nasıl etkilediğini görmek, yalnızca saldırı gücüne yatırım yapmaktan daha sürdürülebilir bir yaklaşım sağlar.",
           "Each faction offers a different style. New players can begin by learning income, water and supply. Watching political votes and rival actions supports more sustainable expansion than investing solely in attacks.",
           "Jede Fraktion bietet einen eigenen Stil. Einsteiger lernen Einnahmen, Wasser und Versorgung. Politische Abstimmungen und gegnerische Züge fördern nachhaltigere Expansion als reine Angriffskraft."
         ]
@@ -554,7 +554,7 @@ const entries:Record<string,E>={
           "Timing und Einfluss"
         ],
         [
-          "Çatışma ödülleri, fraksiyon nüfuzu ve kart satın alma kararları birbiriyle yarışır. Her çatışmaya bütün kaynakları yatırmak gelecekteki seçenekleri daraltabilir. Başlangıçta birkaç farklı strateji deneyip hangi hamlelerin diğer oyuncuların tercihleriyle etkileşime girdiğini gözlemlemek daha faydalıdır.",
+          "Çatışma ödülleri, fraksiyon nüfuzu ve kart satın alma kararları birbiriyle yarışır. Her çatışmaya bütün kaynakları yatırmak gelecekteki seçenekleri daraltabilir. Başlangıçta birkaç farklı strateji deneyip hangi hamlelerin diğer oyuncuların kararlarını nasıl etkilediğini gözlemlemek daha faydalıdır.",
           "Conflict rewards, faction influence and purchases compete for resources. Committing everything to each conflict limits future choices. Experiment with different strategies and observe their interaction with other players.",
           "Konfliktbelohnungen, Einfluss und Kartenkäufe konkurrieren um Ressourcen. Alles in jeden Konflikt zu investieren begrenzt Optionen. Verschiedene Strategien und ihre Wechselwirkungen zu beobachten hilft."
         ]
@@ -624,7 +624,7 @@ const entries:Record<string,E>={
           "Vorbereitung fürs Publikum"
         ],
         [
-          "İlk iki filmi yeniden izlerken Paul'ün kararları, Jessica'nın siyasi hedefleri ve Chani'nin Fremen özgürlüğüne ilişkin beklentileri arasındaki ayrışmaya dikkat edin. Bunlar devam filmine ilişkin tartışmalar için sağlam bir temel sunar; bu haber henüz film incelemesi değildir.",
+          "İlk iki filmi yeniden izlerken Paul'ün kararları, Jessica'nın siyasi hedefleri ve Chani'nin Fremen özgürlüğüne ilişkin beklentileri arasındaki görüş ayrılıklarına dikkat edin. Bunlar devam filmine ilişkin tartışmalar için sağlam bir temel sunar; bu haber henüz film incelemesi değildir.",
           "Revisit the divergence between Paul's choices, Jessica's goals and Chani's hopes for Fremen freedom in the first two films. They provide context for discussing the sequel; this is not yet a film review.",
           "Achte in den ersten beiden Filmen auf Unterschiede zwischen Pauls Entscheidungen, Jessicas Zielen und Chanis Hoffnungen auf Fremenfreiheit. Sie bilden den Kontext für die Fortsetzung; dies ist noch keine Filmkritik."
         ]
