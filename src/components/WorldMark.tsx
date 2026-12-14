@@ -9,7 +9,16 @@ const palettes:Record<string,string[]>={
 };
 export function sky(world:string){
  const [,light,dark]=palettes[world];
- return "radial-gradient(ellipse 65% 95% at 22% 50%,"+light+","+dark+")";
+ const art:Record<string,string>={
+ "star-wars":"/images/universes/star-wars.webp",
+ "harry-potter":"/images/universes/harry-potter.webp",
+ "lord-of-the-rings":"/images/universes/lord-of-the-rings.webp",
+ "black-clover":"/images/universes/black-clover.webp",
+ "delicious-in-dungeon":"/images/universes/delicious-in-dungeon.webp",
+ frieren:"/images/universes/frieren.svg",
+ warcraft:"/images/wow1.jpeg"
+ };
+ return "linear-gradient(90deg,"+dark+"33 0%,"+dark+"99 45%,"+dark+"ed 72%, "+dark+" 100%), radial-gradient(ellipse at 22% 50%,"+light+"22,transparent 65%), url("+art[world]+") center 44% / cover no-repeat";
 }
 export default function WorldMark({world}:{world:string}){
  const [ink]=palettes[world],star=world==="star-wars";
