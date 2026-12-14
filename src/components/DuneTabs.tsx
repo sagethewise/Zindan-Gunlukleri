@@ -12,7 +12,7 @@ import Link from "next/link";
 import {Users,Tv,Clapperboard,Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2,Search,ArrowUpRight,ArrowRight} from "lucide-react";
 import Discover from "./DuneDiscover";
 import type {Locale} from "@/lib/i18n";
-import {metadataFor,indexSlug,indexName,storyTypes} from "./dune-registry";
+import {metadataFor,storyTypes} from "./dune-registry";
 
 type Row={title:string;body:string;group:number;id:number;href:string;image:string};
 export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:{guide?:{name:string;intro:string};star?:boolean;locale:Locale;labels:string[];keysList:string[];rows:Row[]}){
@@ -70,7 +70,6 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
 
  <nav ref={nav} className="dd-content-switch dd-wow-scrollnav" aria-label={guide?.name??(star?"Star Wars":"Dune")}>
  {dune?[0,2,3,1].map(i=>{const Icon=icons[i];return <a key={i} href={"#"+(i===1?"feed":keysList[i])} aria-current={main===i?"page":undefined}><Icon size={20} aria-hidden/>{titles[i]}</a>}):labels.map((label,i)=>{const Icon=icons[i];return <a key={label} href={"#"+keysList[i]} aria-current={i===index?"page":undefined}><Icon size={20} aria-hidden/>{i?label:discover}{i>0&&<span>{rows.filter(r=>r.group===i).length}</span>}</a>})}
- {dune&&<Link href={rows[0].href.replace(/arrakis$/,indexSlug)} style={{marginInlineStart:"auto",color:"#edbd83"}}><BookOpen size={19} aria-hidden/>{indexName(locale)}</Link>}
  </nav>
 </div>
  {dune&&main>0&&<nav aria-label={titles[main]} style={{display:"flex",flexWrap:"wrap",gap:"6px 10px",margin:"12px 0 20px"}}>{(main===1?Object.keys(feed):main===2?Object.keys(topics):keysList.slice(3)).map(k=><a key={k} href={"#"+k} aria-current={sub===k?"page":undefined} style={{padding:"8px 12px",borderRadius:8,fontSize:15,background:sub===k?"#ffffff18":"transparent",color:sub===k?"#f6c98a":"inherit"}}>{feed[k]??topics[k]??(k==="screen"?t("Sinema ve Diziler","Film & TV","Filme & Serien"):labels[keysList.indexOf(k)])}</a>)}</nav>}
