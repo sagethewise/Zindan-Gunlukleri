@@ -1,3 +1,5 @@
+import en from "./anime/cast-en.json";
+import de from "./anime/cast-de.json";
 import {meshiCast} from "./meshiCast";
 import {cloverCast} from "./cloverCast";
 import {profiles} from "./frieren-cast";
@@ -1044,6 +1046,15 @@ const people:Record<string,Person[]>={
  ]
 };
 export function characters(world:string,locale:Locale){
+ if(locale==="tr"||!Object.hasOwn(en,world))return baseCharacters(world,locale);
+ const source=new Map(baseCharacters(world,"tr").map(p=>[p.slug,p]));
+ return {en,de}[locale][world as keyof typeof en].map(p=>{
+  const {links,read}=source.get(p.slug)!;
+  return {...p,links,read};
+ });
+}
+
+function baseCharacters(world:string,locale:Locale){
  const lang={tr:0,en:1,de:2}[locale];
  const original=(people[world]??[]).map(p=>{
  const line=p.copy[lang],i=line.indexOf(". ")+1;

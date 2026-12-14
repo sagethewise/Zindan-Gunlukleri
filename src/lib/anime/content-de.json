@@ -1,0 +1,2833 @@
+{
+  "buyu-sistemi-rehberi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Frieren: Beyond Journey’s End wandelt sich die Kunst, Feuerbälle zu werfen und Schilde zu errichten, ständig. Magier untersuchen einen Zauber, erproben seine Wirkungsweise und erweitern durch ihre Vorstellungskraft die Grenzen des Machbaren. In nur achtzig Jahren kann ein verbotener Todeszauber, der einen ganzen Kontinent in Angst versetzte, zum Stoff der ersten Unterrichtsstunde werden.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Was setzt einem Magier Grenzen? Garantiert ein größerer Manavorrat den Sieg oder kann der Geist die Regeln beugen? Am Anfang steht das Bild, das sich ein Magier vor dem Zaubern macht.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Die Grundregel der Vorstellungskraft",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Was du dir nicht vorstellen kannst, kannst du mit Magie nicht vollbringen. Diese eine Regel macht aus einem scheinbar einfachen Vergleich von Manavorräten ein psychologisches Kräftemessen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Selbst mit gewaltiger Kraft und dem passenden Zauber kann ein Magier scheitern, wenn ihm die gewünschte Wirkung unmöglich erscheint. Eine gründliche Ausbildung kann solche Zweifel noch verstärken. Wer genau versteht, weshalb eine verzauberte Rüstung einer Klinge widersteht, kann sich womöglich keinen Schnitt durch sie vorstellen. Die Intuition eines anderen Magiers führt zu einem ganz anderen Ergebnis.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Übels Technik",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Übel denkt an Dinge, die eine Schere ganz selbstverständlich schneidet, etwa Haare und Stoff. Hunderte Schutzzauber auf einem Umhang ändern wenig an ihrem inneren Bild. Sie sieht Stoff und kann sich ohne zu zögern vorstellen, wie er unter der Klinge auseinanderfällt.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Mana wahrnehmen und verbergen",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Lebewesen strahlen Mana aus. Geschulte Magier nehmen es als Aura wahr und schätzen daran die Stärke ihrer Umgebung ab. Mit dem Alter und den Jahren der Übung wächst meist der Manavorrat. Wie viel davon ein anderer Magier wahrnimmt, ist eine eigene Frage.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Flammes Lektion",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Flamme, eine Begründerin der menschlichen Magie, lehrte Frieren eine ungewöhnliche Überlebenstechnik. Sie sollte ihr Mana selbst dann unterdrücken, wenn weit und breit kein Feind zu sehen war. Dämonen messen Rang und Kampfstärke am sichtbaren Mana. Die eigene Macht zu verbergen erscheint ihnen demütigend und widersinnig.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren gewöhnt sich an, im Alltag nur einen Bruchteil ihrer Reserven zu zeigen. Die ständige Konzentration zahlt sich aus, sobald ihr Gegner die Deckung vernachlässigt. Diese jahrhundertelange Täuschung trug zu ihrem Beinamen Frieren die Schlächterin bei.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Vier magische Traditionen",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Magie des Kontinents lässt sich nach ihrer Herkunft und der Art ihrer Weitergabe in vier Traditionen gliedern.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Menschliche Magie und Volkszauber",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Auf Flammes Arbeit aufbauend haben Generationen menschlicher Magier gelernt, Zauber systematisch zu erforschen, in Formeln zu fassen und in Grimoires festzuhalten. Ein solches Buch kann eine Kampftechnik ebenso bewahren wie einen bescheidenen Trick, der die tägliche Arbeit erleichtert.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Dämonenmagie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ein Dämon kann sein ganzes Leben damit verbringen, eine einzige Technik zu vollenden, die in seiner Natur wurzelt. Wirkungen, die sich dem gegenwärtigen Verständnis der Menschen entziehen, bezeichnen diese oft als Flüche. Solange die Wirkungsweise unbekannt bleibt, lässt sich der Effekt kaum aufheben.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Die Magie der Göttin und die heiligen Schriften",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Priester wie Heiter und Sein greifen auf alte heilige Schriften zurück, um zu heilen, Gifte zu entfernen, Flüche zu lösen und den Körper zu stärken. Die Lektüre allein genügt nicht. Man braucht eine angeborene Begabung. Bis heute kann die menschliche Forschung diese Zauber nur teilweise erklären.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Magie des mythischen Zeitalters",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Manche Künste sind älter als die schriftliche Überlieferung der Menschen und sprengen die Grenzen dessen, was heutige Magier für möglich halten. Viele scheinen sich nicht mehr nachbilden zu lassen. Serie, die Gründerin des Kontinentalen Magierverbands, bewahrt Techniken, die sonst wohl verloren wären.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Die Geschichte von Zoltraak",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Kaum ein Zauber zeigt so deutlich wie Zoltraak, wie schnell die Menschen dazulernen. Seine Geschichte umfasst fast ein ganzes Menschenleben und für Frieren doch nur eine kurze Zeitspanne.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Begegnung mit Qual",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Vor achtzig Jahren entwickelte Qual, der alte Weise der Verderbnis, Zoltraak. Der Zauber durchdrang Abwehrmagie und magieresistente Rüstungen wie Papier. Gegen den als Menschenkiller gefürchteten Zauber fand die Heldengruppe kein Mittel, um seinen Erfinder zu besiegen. Sie versiegelte ihn.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Während Qual versiegelt war, zerlegten menschliche Forscher den Zauber in seine Bestandteile. Sie entwickelten die moderne Abwehrmagie aus sechseckigen Feldern, die ihn aufhalten konnte. Dann passten sie seine Struktur für den Kampf gegen Dämonen an. Daraus entstand ein gewöhnlicher Angriffszauber.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Als Qual zurückkehrt, kann schon eine junge Schülerin wie Fern seinen berühmtesten Angriff in Sekunden abwehren. Viele kurze Menschenleben haben gemeinsam etwas erreicht, das ihm in seiner langen Isolation verborgen blieb.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Warum scheinbar nutzlose Zauber sammeln?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Eine der mächtigsten Magierinnen des Kontinents liebt es, saure Trauben zu süßen, Bronzestatuen zu reinigen und Blumenfelder entstehen zu lassen. Nach solchen kleinen Wundern sucht Frieren in den Zauberbüchern der Dörfer.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Himmel und die Blumen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Serie hält diese Beschäftigung für Zeitverschwendung. Frieren trägt Flammes Überzeugung weiter, Magie solle den Menschen im Frieden kleine Freuden schenken. Gerade der Blumenfeldzauber trug dazu bei, dass Himmel sie auf die Reise einlud, die der Herrschaft des Dämonenkönigs ein Ende setzte.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "aureole-ve-kita-haritasi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Frieren bewahrt die Landschaft die Erinnerung an vergangene Zeiten. Vertraute Orte zeigen, was Frieden und der Wechsel der Generationen verändert haben. Etwa achtzig Jahre nach dem zehnjährigen Feldzug gegen den Dämonenkönig wandert Frieren mit einem ganz anderen Ziel erneut nach Norden.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Wenn Aureole wirklich existiert, liegt es am äußersten Rand des Kontinents. Was trennt die ruhigen Städte der Zentralregion vom gefährlichen Hochplateau im Norden? An einer Reihe von Orten kreuzen sich die beiden großen Reisen und geben darauf eine Antwort.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Aureole, der Ruheort der Seelen, und das Geheimnis von Ende",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "An der Nordspitze des Kontinents liegt Ende, der Standort des Schlosses des Dämonenkönigs. Dort soll es einen Ort namens Aureole geben, den Ruheort der Seelen, oft schlicht Himmel genannt. Jahrhundertelang galt er den meisten Menschen und selbst vielen Magiern als Legende.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Das Ziel der Reise",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Frierens Lehrerin, die große Magierin Flamme, hinterließ Aufzeichnungen über ihre Reise nach Ende. Dort habe sie unmittelbar mit den Seelen der Toten gesprochen. Ihr Bericht gibt Frieren Anlass, die alte Geschichte ernst zu nehmen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Bei Himmels Beerdigung weinte Frieren, als ihr bewusst wurde, wie wenig sie über ihn erfahren hatte. Flammes Aufzeichnungen geben ihr ein neues Ziel. Sie zieht mit Fern los, später schließt sich Stark an. Frieren hofft auf ein weiteres Gespräch mit Himmel. Wo einst das Schloss des Dämonenkönigs auf sie wartete, könnte sie nun die Stimme des Freundes hören, der damals neben ihr ging.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Von der Zentralregion zum nördlichen Hochplateau",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Drei Landschaftsgürtel prägen die Reise. Mit jeder Etappe nach Norden werden die Winter länger, die Siedlungen seltener und die Wege gefährlicher.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "1. Zentralregion",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mildes Klima, fruchtbare Ebenen und Wälder machen diesen Abschnitt zum sichersten der Reise. In der königlichen Hauptstadt der Region Strahl, dem politischen Zentrum, brachen die Helden auf und feierten später ihre Rückkehr. Himmel verbrachte dort seine letzten Jahre.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Nach dem Sieg über den Dämonenkönig ließ die Bedrohung durch Dämonen stark nach. Hier liegen die Siedlung, in der Heiter Fern aufzog, und der alte Wald, in dem Flamme ihre Aufzeichnungen verbarg.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "2. Nördliche Länder",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "In dieser Übergangszone sind die Winter hart und Monster greifen noch immer Dörfer an. Das Dorf des Schwertes und das Gebiet des Grafen Granat tragen Spuren des früheren Feldzugs. Jede Statue Himmels am Weg ruft in Frieren einen bestimmten Augenblick wach.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Äußerst, die Stadt der Magie, zählt zu den letzten großen Zentren vor dem Hochplateau. Hier richtet der Kontinentale Magierverband eine Prüfung aus, die über die Weiterreise der Gruppe entscheidet.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "3. Nördliches Hochplateau und Ende",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hinter Äußerst steigt das Gelände zu einer eisigen Wildnis an. Wer Ende an der Nordspitze des Kontinents erreichen will, muss das Hochplateau überqueren.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Warum braucht die Gruppe einen Magier erster Klasse?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Rund achtzig Jahre nach dem Krieg bedrohen mächtige Dämonen und überlebende Befehlshaber noch immer die Siedlungen im Norden. Die Kreaturen der Berge können selbst erfahrenen Kriegern und geübten Magiern zum Verhängnis werden. Zwischen den Orten liegen weite Strecken. Hilfe ist selten nah.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Jede Gruppe muss deshalb mindestens einen Magier erster Klasse mitführen. Um die Durchreise zu sichern, melden sich Frieren und Fern in Äußerst zur dreistufigen Prüfung an.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Zwei Reisen auf denselben Wegen",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren, Fern und Stark folgen häufig den Wegen, die Frieren vor etwa achtzig Jahren mit Himmel, Heiter und Eisen ging. Auf dem zehnjährigen Feldzug nach Norden retteten die Helden ganze Dörfer. Die Menschen erinnern sich auch an Himmels kleine Gesten der Güte.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Auch für die zweite Reise sind ungefähr zehn Jahre veranschlagt. Diesmal verweilt Frieren in Orten, durch die sie einst eilte. Blumen um eine Statue, eine reparierte Brücke und die Enkel geretteter Dorfbewohner zeigen, wie weit Himmels Wirken reicht.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Stationen der Reise",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Quals Dorf",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Im Norden der Zentralregion lag der Erfinder von Zoltraak achtzig Jahre unter einem Siegel. Hier steht Fern zum ersten Mal einem wirklichen Dämon gegenüber.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Grafschaft Granat",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Aura die Guillotine belagert mit ihrem Heer diese strategisch wichtige Festung im Norden. Hier zeigt Frieren ihr wahres Mana und besiegt Aura.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Dorf des Schwertes",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Das legendäre Heldenschwert steckt noch im Stein. Obwohl Himmel es nicht herausziehen konnte, erklärte er, er werde die Welt trotzdem retten.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Ereignisse in Äußerst",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Bei der Prüfung für Magier erster Klasse begegnet Frieren Serie. Fern erwirbt den Titel, der ihrer Gruppe den Weg auf das nördliche Hochplateau öffnet.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Die Regionen im Überblick",
+          "rows": []
+        },
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Region",
+              "Gelände und Klima",
+              "Gefahr",
+              "Wichtige Orte"
+            ],
+            [
+              "Zentralregion",
+              "Milde Ebenen und Wälder",
+              "Gering, weitgehend friedlich",
+              "Hauptstadt in Strahl, Flammes Wald"
+            ],
+            [
+              "Nördliche Länder",
+              "Kühl, lange Winter",
+              "Mittel bis hoch",
+              "Dorf des Schwertes, Granat, Äußerst"
+            ],
+            [
+              "Nördliches Hochplateau",
+              "Eisiges Hochgebirge",
+              "Sehr hoch, Begleitung erforderlich",
+              "Grenzposten, Kaiserreich"
+            ],
+            [
+              "Ende und Aureole",
+              "Äußerster Norden",
+              "Unbekannt, möglicherweise extrem",
+              "Schloss des Dämonenkönigs, Ruheort der Seelen"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "iblisler-ve-dogasi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In der modernen Fantasy erscheinen Dämonen oft als missverstandenes Volk mit tragischer Vergangenheit oder als politische Macht, mit der Menschen verhandeln könnten. Frieren: Beyond Journey’s End stellt diese Erwartung mit der Stimme eines Kindes auf die Probe, das um Hilfe ruft.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Wenn ein Dämon lächelt, Frieden anbietet oder um Hilfe fleht, hört ein Mensch instinktiv zu. Laut Frieren genügt einem Jäger dieses kurze Zögern. Wie kam es dazu, dass Dämonen uns so sehr ähneln?",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Menschliche Züge und Sprache als evolutionärer Köder",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren führt die Dämonen auf Monster zurück, die Menschen mit Hilferufen in die Dunkelheit lockten. Menschliche Gesichtszüge und die Beherrschung der Sprache erleichterten die Annäherung an ihre Beute. Ein Wesen kann lernen, bei welchen Worten jemand die Klinge senkt, ohne die Gefühle dahinter zu teilen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Das Dorf und die Gesandten",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "An den Wörtern „Mutter“ und „Vater“ wird die Kluft sichtbar. Als ein kleiner Dämon im Dorf nach seiner Mutter ruft, zögern die Bewohner. Dämonen wachsen von Geburt an allein auf. Das Kind hat gelernt, dass Menschen es verschonen, wenn sie dieses eine Wort hören.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Lügner spricht gegenüber Graf Granat, der seinen Sohn verloren hat, von seinem eigenen Vater. Der Graf glaubt, der Gesandte kenne denselben Schmerz. Lügner findet genau die richtigen Worte, ohne den Verlust selbst zu empfinden. Darum ist das fehlende Mitgefühl so schwer zu erkennen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Wie Mana den Rang bestimmt",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Dämonen sind ausgesprochene Einzelgänger. Dennoch erkennen sie sofort, wer in einem Heer die Befehle erteilt. Das Mana, das ein Dämon ausstrahlt, verrät seine Macht und seinen Rang.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ein Dämon zeigt sein Mana so stolz, wie ein Mensch seinen Reichtum oder Adelstitel zur Schau stellen mag. Es ständig zu unterdrücken erschiene ihm entwürdigend. Gefährlich wird die Annahme, sein Gegenüber empfinde ebenso.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Besondere Fähigkeiten",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Viele Dämonen widmen ihr Leben der Vollendung eines einzigen Zaubers. Lügner beherrscht sein Blut, Linie liest die Bewegungen eines Kämpfers. Beide zeigen, wie unterschiedlich diese Spezialisierung ausfallen kann.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Die Sieben Weisen der Zerstörung und das Heer des Dämonenkönigs",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Sieben Weisen der Zerstörung zählten zu den ranghöchsten Befehlshabern des Dämonenkönigs. In der ersten Staffel erleben wir ihre Macht am deutlichsten am Beispiel Auras.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Aura die Guillotine",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Auras Zauber",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Aura legt ihre eigene Seele und die ihres Gegners auf die Waage des Gehorsams. Wer mehr Mana besitzt, beherrscht den Willen des anderen. Im Vertrauen auf das Mana aus Jahrhunderten hat Aura ein Heer kopfloser Krieger aufgebaut.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Qual, der alte Weise der Verderbnis",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Quals Geschichte",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Als Erfinder von Zoltraak, das die damalige Abwehr durchdrang, nimmt Qual im Heer eine Sonderstellung ein. Da die Helden ihn nicht besiegen konnten, versiegelten sie ihn. Als das Siegel bricht, zeigt Fern, wie weit die menschliche Magie in achtzig Jahren gekommen ist.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Lügner, Linie und Draht",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Der Auftrag der Gesandten",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Auras drei Untergebene kommen als Friedensgesandte in die Grafschaft Granat. Sie müssen das Vertrauen des Grafen gewinnen, um die Schutzbarriere der Stadt zu beseitigen. Die Diplomatie eröffnet ihnen einen Weg, die Tore von innen zu öffnen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Warum nennen Dämonen sie Frieren die Schlächterin?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Menschen erinnern sich an die stille, zerstreute Elfe aus der Gruppe, die den Dämonenkönig besiegte. Dämonen kennen sie als die Magierin, die mehr von ihnen getötet hat als jeder andere Magier. Zwei Gewohnheiten erklären die Furcht hinter ihrem Beinamen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Frierens Begegnung mit Aura",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Tausend Jahre der Täuschung",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Flammes Technik der Manaunterdrückung gehört zu Frierens Alltag. Aura sieht nur einen kleinen Vorrat und setzt voller Zuversicht die Waage ein. Als Frieren ihr ganzes Mana freigibt, kehrt sich das Verhältnis um. Aura fällt ihrem eigenen Zauber zum Opfer.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Handeln ohne zu zögern",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Am Stadttor erkennt Frieren die Gefahr hinter den tadellosen Umgangsformen der Gesandten. Die Worte, mit denen Dämonen Menschen zögern lassen, verlieren vor einer Elfe ihre Wirkung, die ihnen seit einem Jahrtausend zuhört.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "kita-buyu-birligi-ve-sinavlar": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Jahrhundertelang gaben Meister ihre Magie an Schüler weiter. Heute beurteilt der Kontinentale Magierverband die Fähigkeiten der Magier nach gemeinsamen Maßstäben. Seine Prüfung in der nördlichen Stadt Äußerst entscheidet, ob Frierens Gruppe zum Hochplateau weiterreisen kann.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die uralte Elfe Serie hat den Verband gegründet. Wer besteht, darf von ihr einen Zauber aus ihrer Sammlung lernen. Warum fällt diese Prüfung einer Magierin mit über tausend Jahren Erfahrung schwer? Die Antwort liegt darin, was die beiden Elfen von der Magie erwarten.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Gründung und Aufgaben des Verbands",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Serie lebt seit dem mythischen Zeitalter. Sie gründete den Verband etwa dreißig Jahre nach dem Sieg über den Dämonenkönig, rund fünfzig Jahre vor Frierens Prüfung.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Manche Urkunden aus Kriegszeiten erkennt heute kaum noch jemand. Der Verband schuf einheitliche Ränge, an denen sich ablesen lässt, welchen Aufträgen ein Magier gewachsen ist. Schon um Frierens altes Abzeichen bei der Anmeldung zu erkennen, braucht es Fachwissen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Das Dämonenheer ist zerfallen, doch versprengte Einheiten und mächtige Monster bedrohen weiterhin Reisende. Durch die Pflicht zur Begleitung auf dem Hochplateau bekommt das Zertifikat unmittelbaren praktischen Wert.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Ränge und Privilegien",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Ränge reichen von der neunten bis zur ersten Klasse. Auf dem ganzen Kontinent haben nur wenige Dutzend Magier die höchste Stufe erreicht. Die Prüfung findet alle drei Jahre statt.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Magier erster Klasse dürfen Gruppen auf dem Weg nach Ende über das Hochplateau begleiten. Ihr Rang qualifiziert sie für besonders gefährliche Aufträge. Manche, darunter Genau und Sense, beurteilen auch neue Bewerber.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Series Privileg",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Wer besteht, darf einen beliebigen Zauber aus Series jahrtausendealter Sammlung wählen und unmittelbar von ihr lernen. Fern überrascht Serie mit dem Wunsch nach einem Zauber, der unterwegs ihre Kleidung reinigt und frisch duften lässt.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Die drei Prüfungsstufen",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Neben der Manakraft zählen Zusammenarbeit, Überlebenskunst, Strategie und Entschlossenheit. Bewerber müssen mindestens die fünfte Klasse vorweisen. Historische Nachweise wie Frierens Heiliges Emblem werden ebenfalls anerkannt.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "1. Genau und die Jagd auf eine Stille",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Genau teilt die Teilnehmer in Dreiergruppen ein. Im Wald hinter einer Barriere muss jede Gruppe eine Stille fangen. Dieser äußerst manaempfindliche Vogel erreicht Schallgeschwindigkeit. Bei Sonnenuntergang am nächsten Tag muss er im Käfig sitzen und die gesamte Gruppe noch am Leben sein.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Lösung der ersten Aufgabe",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Den Vogel gegen andere Gruppen zu verteidigen ist so schwer wie der Fang selbst. Frieren, Kanne und Lawine beobachten seine Trinkgewohnheiten. Lawine lässt den See gefrieren, während Frieren ihr Mana verbirgt und an einer Pfütze wartet. Im letzten Gefecht durchbricht Frieren die Barriere. Regen erreicht wieder das Gelände und liefert Kanne Wasser für ihre Magie.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "2. Sense und die Ruinen des Königsgrabs",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Sense verlangt, dass die Teilnehmer die tiefste Kammer eines bislang unbezwungenen Verlieses erreichen. Wer in Gefahr die Rettungsflasche zerbricht, wird von einem Golem geborgen und scheidet damit aus.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Das Geheimnis der Ruinen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In der Tiefe kopiert das Wasserspiegelmonster Spiegel das Mana, die Zauber und die Kampfweise jedes eintretenden Magiers. Neben ihren eigenen Doppelgängern müssen die Teilnehmer eine Kopie Frierens überwinden, die vor der letzten Kammer wacht.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Fern weiß, dass ihre Lehrerin beim Zaubern für einen Moment kein Mana wahrnimmt. Frieren beschäftigt ihre Kopie und Fern nutzt die kurze Lücke. Ihr gemeinsamer Plan ermöglicht es den Teilnehmern, den letzten Raum zu erreichen und das Verlies erstmals zu bezwingen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "3. Das Gespräch mit Serie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mehr Teilnehmer als erwartet überstehen die Ruinen. Serie ersetzt die praktische Abschlussprüfung durch Einzelgespräche. Nun geht es um das eigene Vorstellungsvermögen. Können sich die Bewerber vor Serie als Magier erster Klasse sehen? Sie vertraut ihrer Intuition und achtet auf Ehrgeiz und Auftreten.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Prüfungsergebnisse",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Fern, Denken, Übel, Land, Wirbel und Methode erhalten den Titel. Serie lässt Frieren durchfallen und verbietet ihr tausend Jahre lang den Zutritt zu den Einrichtungen des Verbands.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Die Prüfungen im Überblick",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Aufgaben und Fähigkeiten",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Stufe",
+              "Prüfer",
+              "Aufgabe",
+              "Fähigkeiten"
+            ],
+            [
+              "1",
+              "Genau",
+              "Bis Sonnenuntergang eine Stille fangen",
+              "Teamarbeit, Kampftaktik und Manakontrolle"
+            ],
+            [
+              "2",
+              "Sense",
+              "Die letzte Kammer erreichen",
+              "Erkundung, Krisenbewältigung und Kampf gegen Kopien"
+            ],
+            [
+              "3",
+              "Serie",
+              "Einzelgespräch",
+              "Ehrgeiz, Belastbarkeit und Vorstellungskraft"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Serie und Frieren: Waffe oder Leidenschaft?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Serie unterrichtete Flamme, die wiederum Frieren ausbildete. Die Lieblingszauber zeigen die Unterschiede zwischen drei Generationen. Geprägt von den Konflikten des mythischen Zeitalters betrachtet Serie Magie als gewaltige Macht, die in die Hände ehrgeiziger Talente gehört. In ihren Augen hat Frieren ein Jahrtausend mit Kleinigkeiten wie dem Blumenfeldzauber vergeudet.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren hält Flammes Traum lebendig. Magie kann den Alltag jedes Menschen berühren. Was die Blumen für Himmel bedeuteten, lässt sich an ihrem Nutzen im Kampf kaum ermessen. Auch Ferns Wahl eines Wäschezaubers steht in dieser Tradition.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Fern und Serie",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Trotz ihres Spotts über Flammes Friedenstraum erinnert sich Serie nach Jahrhunderten an die Lieblingszauber ihrer Schüler. Fern bemerkt im Gespräch die winzigen Schwankungen in Series unterdrücktem Mana. Das beeindruckt Serie so sehr, dass sie Frierens Schülerin selbst ausbilden möchte. In einer Begegnung zeigt sich, was die beiden Elfen trennt und wie nah sie einander stehen.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "dort-krallik-ve-harita": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Vier Königreiche prägen den Hauptkontinent von Black Clover. Ihre Wappen entsprechen den Farben eines Kartenspiels. Jenseits einer Grenze gelten oft völlig andere Vorstellungen davon, wem Macht zusteht, wie Kinder Magie lernen und was ein Reich seinen Bewohnern schuldet.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Folge den Gebieten wilder Magie, die den Kontinent gliedern. Jenseits des östlichen Meeres liegt Hino, wo die Menschen sogar ihre Zauber auf andere Weise festhalten.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Natürliche Grenzen und Regionen starker Magie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die vier Königreiche können kaum ungehindert ins Nachbarland einmarschieren. Wo natürliches Mana außer Kontrolle gerät, halten unwirtliches Gelände und extremes Wetter ganze Heere auf. Selbst geschulte Magier müssen ihren Körper vor dem Druck der umgebenden Magie schützen. Diese Regionen trennen die Reiche und bieten ehrgeizigen Rittern Gelegenheit, ihre Grenzen auszuloten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der Meerestempel, der Hexenwald, der Vulkan Yultim und die Gravito-Felsregion zeigen die Vielfalt dieser Landschaften. Natürliche Festungen und verborgene Dungeons bergen ungewöhnliche Gemeinschaften, seltene magische Ressourcen und Geheimnisse, die trotz aller Gefahren Forscher anziehen.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Clover: Ein Königreich im Zeichen der Herkunft",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der wichtigste Schauplatz der Geschichte verfügt über fruchtbare Böden und mildes Klima. Die magischen Attribute seiner Bewohner sind außerordentlich vielfältig. Dennoch bestimmen Herkunft und ererbtes Mana, wo jemand lebt und wessen Stimme Gewicht hat.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Drei Regionen, drei Lebenswelten",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Adelsregion umgibt die Hauptstadt. Königliche Familien und einflussreiche Adlige mit großen Manavorräten leben nahe den Institutionen, die das Land regieren. In der anschließenden Bürgerregion tragen Händler, Handwerker und andere Einwohner die Wirtschaft der Städte und Dörfer.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ganz außen liegt die Verlassene Region. Arme Dörfer wie Hage, wo Asta und Yuno aufwuchsen, verfügen über wenig Mittel und politischen Einfluss. Wer dort geboren wird, erlebt oft Geringschätzung, lange bevor jemand sein Können gesehen hat.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Zwei Machtzentren",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "König Augustus Kira Clover XIII ist das formelle Staatsoberhaupt. In Krisen vertraut ein großer Teil der Bevölkerung auf den König der Magier, der die neun magischen Ritterorden befehligt. Für dieses Amt zählen Verdienste und Erfolge im Kampf statt der königlichen Erbfolge.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Diamond: Knappheit und militärische Forschung",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Nordöstlich von Clover kämpft Diamond mit trockenen, kargen Böden und knappen Ressourcen. Gebietserweiterungen versprechen die fehlenden Vorräte. Im Wettlauf mit den Nachbarreichen sind Militär und magische Forschung eng miteinander verwachsen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Experimente in Diamond",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Forscher setzen magisch begabte Kinder brutalen Wettkämpfen und Experimenten aus, um mächtige Soldaten zu schaffen. Durch die Verschmelzung von Grimoires kann ein Kämpfer zwei Attribute erhalten. Mars und seine Kristall- und Feuerzauber zeigen den menschlichen Preis dieses Programms.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Acht Glänzenden Generäle bilden die Führungselite des Heeres. Auch sie können die vernichtende Niederlage gegen die von Teufeln unterstützten Angreifer aus Spade nicht abwenden. Diamond verliert einen Großteil seines Gebiets.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Heart: Natur und Wassergeist",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Im tropischen Süden sind Wälder und Flüsse reich an natürlichem Mana. Die magische Kultur von Heart beruht darauf, diesen Reichtum zu nutzen. Die Landschaft selbst ist Teil der Landesverteidigung.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der Wassergeist Undine steht seit Jahrhunderten den jeweiligen Königinnen zur Seite. Die Verbindung mit Undine erlaubt Königin Lolopechka, ein ganzes Land zu überwachen und zu schützen. Die Geisterwächter verteidigen die Regionen und lehren die Techniken, die eine so enge Zusammenarbeit mit der Natur ermöglichen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Bei der Manamethode entstehen Runen aus dem Mana der Umgebung. Ihre Anordnung gibt dem Zauber Anweisungen und erweitert die Möglichkeiten über die persönlichen Reserven hinaus.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Spade: Eine Macht im eisigen Norden",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Spade nimmt weite Teile des Nordens ein. Berge und strenge Winter erschweren den Zugang und die Versorgung. Durch die Entfernung zu den Nachbarreichen bleibt das Ausmaß der Veränderungen im Inneren lange verborgen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Spades Geschichte",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Einst regierte die Dynastie Grinberryall das Reich. Dante, Vanica und Zenon Zogratis rissen die Macht an sich und errichteten die Diktatur der Dunklen Triade. Zu ihren Streitkräften zählen Dunkle Jünger, denen ein Teil der Teufelsmacht verliehen wird.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Pakte der Triade machen ihre Expansion zu einer Gefahr weit über die Nachbarstaaten hinaus. Der Baum des Qliphoth könnte die Unterwelt mit der Welt der Lebenden verbinden. Die Öffnung seiner Tore würde den gesamten Kontinent gefährden.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Jenseits des Kontinents: Hino, das Land der Sonne",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Manga • Leben und Magie in Hino",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Weit im Osten, jenseits stürmischer Meere, liegt das Inselreich, in dem Yami Sukehiro geboren wurde. Fernab der vier Königreiche entstanden eine eigene politische Ordnung und ein eigener Wortschatz für Magie.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Wer Yojutsu praktiziert, verwendet Schriftrollen anstelle von Grimoires. Krieger lernen, das Ki zu lesen, die feinen Signale eines lebenden Körpers. Beim Zetten bündelt sich die Kraft und entlädt sich schlagartig. Präzision und Zeitpunkt sind dabei ebenso wichtig wie die Größe der Reserven.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Shogun Ryuya Ryudo wacht mit seinem allsehenden Auge Tengentsu über Hino. Die sieben stärksten Krieger des Landes, die Ryuzen Seven, bilden den Kern seiner Verteidigung.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Fünf Länder im Vergleich",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Regierungen und Streitkräfte",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Land",
+              "Klima",
+              "Regierung",
+              "Verteidigung",
+              "Magische Tradition"
+            ],
+            [
+              "Clover",
+              "Mild, fruchtbar",
+              "Krone und König der Magier",
+              "Neun Orden",
+              "Vielfältige Attribute, Manazone"
+            ],
+            [
+              "Diamond",
+              "Trocken, karg",
+              "Militärmonarchie",
+              "Acht Glänzende Generäle",
+              "Experimente, verschmolzene Grimoires"
+            ],
+            [
+              "Heart",
+              "Tropisch, manareich",
+              "Königin und Undine",
+              "Geisterwächter",
+              "Manamethode und Naturrunen"
+            ],
+            [
+              "Spade",
+              "Eisiges Gebirge",
+              "Diktatur der Dunklen Triade",
+              "Dunkle Jünger",
+              "Teufelspakte, verbotene Magie"
+            ],
+            [
+              "Hino",
+              "Östliche Inseln",
+              "Shogun Ryuya Ryudo",
+              "Ryuzen Seven",
+              "Yojutsu-Schriftrollen, Ki und Zetten"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "grimoire-ve-buyu-sistemi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Black Clover gehört ein magisches Attribut gewöhnlich von Geburt an zum Menschen. Feuer, Wasser oder eine seltenere Gabe können sich lange vor dem ersten Zauberbuch zeigen. Wie sich das Talent entfaltet, hängt von Übung, Erfahrung und dem Grimoire ab, das seinen Besitzer erwählt.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Zeremonie mit fünfzehn Jahren markiert einen Wendepunkt. Um Astas Besonderheit zu verstehen, lohnt sich der Weg vom ersten Buch eines gewöhnlichen Magiers bis zu den höchsten Formen der Manakontrolle.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Wie ein Grimoire seinen Magier wählt",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ein Grimoire erlaubt seinem Besitzer, aus einem angeborenen Attribut komplexe, individuelle Zauber zu formen. Zur jährlichen Zeremonie im März versammeln sich die Fünfzehnjährigen in den Grimoire-Türmen. Ein Buch fliegt zu dem Menschen, den es erwählt hat. Weder Reichtum noch Familienwünsche bestimmen diese Wahl.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die meisten Seiten sind anfangs leer. Training, starke Gefühle und der Wunsch, in einer Krise jemanden zu schützen, können neue Zauber entstehen lassen. Das Buch wächst mit seinem Besitzer. Andere können es gewöhnlich nicht an sich nehmen und seine Zauber nutzen. Stirbt der Besitzer, zerfällt es meist. Besondere Grimoires weichen von dieser Regel ab.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Wappen und Kleeblätter",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Einbände tragen das Zeichen ihres Königreichs, ein Kleeblatt, eine Raute, ein Herz oder ein Pik. Beim gewöhnlichen Grimoire aus Clover stehen die drei Blätter für Glaube, Hoffnung und Liebe. Ein viertes oder fünftes Blatt verändert die Bedeutung des Zeichens grundlegend.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Das Geheimnis von vier und fünf Blättern",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Im vierten Blatt wohnt das Glück. Solche Bücher sind außerordentlich selten. Der erste König der Magier Lumiere, der Elfenanführer Licht und Yuno gehören zu den Erwählten. Versinkt der Besitzer eines vierblättrigen Grimoires in tiefster Verzweiflung, kann sich das Buch verwandeln und ein fünftes Blatt entwickeln.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Im fünften Blatt kann ein Teufel wohnen. Das schwarze Grimoire, das zu Asta gelangt, hat eine fünfhundertjährige Geschichte. Dass es den Tod seines früheren Besitzers überdauerte, ist ein Hinweis auf diese Vergangenheit.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Asta und das fehlende Mana",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mana durchströmt die Lebewesen, doch Asta kam ohne nutzbares Mana zur Welt. Nicht einmal der einfachste gewöhnliche Zauber gelingt ihm. Was ihn zum Außenseiter machte, bestimmt auch sein besonderes Verhältnis zur Kraft in seinem Grimoire.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Woher die Antimagie stammt",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Liebe, der Teufel im Buch, erzeugt eine Energie, die Magie bei Berührung aufhebt. Antimagie kann Zauber auflösen oder ihre Folgen beseitigen. Ein Magier, dessen Kraft auf Mana beruht, riskiert dabei, sein Mana zu verlieren. Asta hat keines zu verlieren und hat die Körperkraft aufgebaut, die er für die schweren Schwerter braucht, durch die diese Kraft fließt.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Astas spätere Fähigkeiten",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Das breite Dämonentöterschwert durchtrennt Zauber und kann sie mit seiner flachen Seite zurückwerfen. Das Dämonenbewohnerschwert nimmt die Magie von Verbündeten auf und gibt sie als Energiewelle wieder ab.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Das Dämonenzerstörerschwert trennt die Verbindung zwischen einem Zauber und seinen anhaltenden Auswirkungen. So lassen sich fortwirkende Verzauberungen lösen. Das Dämonenschlitzer-Katana, das Hauptmann Yami Asta anvertraut, trägt die Antimagie über große Entfernungen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Fortgeschrittene Manatechniken",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der Rang eines Ritters verrät wenig darüber, wie er Magie kontrolliert. Entscheidend ist, woher sein Mana stammt und wie weit er es über den eigenen Körper hinaus lenken kann.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Manahaut",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Eine dünne, beständige Schicht aus eigenem Mana schützt den Körper vor extremen Bedingungen. Regionen starker Magie eignen sich zum Training, weil schon eine kurze Unachtsamkeit den Magier der Umgebung ausliefert.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Manazone",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der Magier dehnt seine Kontrolle auf das natürliche Mana der Umgebung aus. Innerhalb dieses Raums kann ein Zauber hinter einem Gegner oder über dem Magier entstehen. Geschärfte Wahrnehmung erleichtert es, Bewegungen vorherzusehen und sich in der Luft zu bewegen.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Manamethode und wahre Magie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Magier von Heart ordnen mit natürlichem Mana Runen an, die einem Zauber etwa befehlen, ein Ziel zu verfolgen oder zu wachsen. Mit genügend Naturkraft bringt wahre Magie das Element selbst hervor, beispielsweise einen echten Blitz anstelle eines magischen Abbilds.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Geistermagie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Vier große Geister verkörpern die klassischen Elemente. Ein Geist wählt einen passenden Magier. Mit wachsender Bindung kann dieser die Kräfte des Geistes nutzen und sich durch Spirit Dive schließlich mit ihm vereinen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Geister und ihre Partner",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Der Windgeist Sylph wählt Yuno. Der Feuergeist Salamander verbindet sich mit Fuegoleon. Undine, der Wassergeist, schützt Königin Lolopechka und Heart. Gnome steht für die Erde, das vierte Element.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Ki lesen",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ki beruht auf körperlichen Sinnen. Atmung, Muskelspannung, Blickrichtung und kleinste Bewegungen verraten die nächste Handlung eines Gegners, selbst wenn dessen Mana nicht wahrnehmbar ist.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Wer liest Ki?",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Yami brachte die Technik aus Hino mit und lehrte sie Asta. Damit kann ein Kämpfer ohne Managespür Angriffe vorausahnen und unsichtbare Gegner orten.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Stufen neun bis null und die arkane Stufe",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Heart ordnet die Kampfkraft von Stufe neun bis null ein. Auf der arkanen Stufe stehen Fähigkeiten, die Naturgesetze beugen und der Skala entgehen. Die folgenden Beispiele dienen dem Vergleich. Eine feste Entsprechung zu den militärischen Rängen von Clover gibt es nicht.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Stufen und Beispiele",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Stufe",
+              "Typisches Niveau",
+              "Einsatz im Kampf"
+            ],
+            [
+              "9–7",
+              "Anfänger und Bevölkerung",
+              "Alltagsmagie, geringe Kampfkraft"
+            ],
+            [
+              "6–4",
+              "Reguläre magische Ritter",
+              "Regionale Aufträge und gewöhnliche Gefechte"
+            ],
+            [
+              "3–1",
+              "Erfahrene Ritter und Hochadel",
+              "Hohe Zerstörungskraft und präzise Kontrolle"
+            ],
+            [
+              "0",
+              "Hauptleute und Geisterwächter",
+              "Selbst höchste Naturmagie kann an der endgültigen Vernichtung eines hochrangigen Teufels scheitern"
+            ],
+            [
+              "Arkan",
+              "Kräfte jenseits der Naturgesetze",
+              "Dunkelheits-, Weltenbaum-, Zeit- und Schicksalsmagie sowie Antimagie können hochrangige Teufel gefährden"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "buyu-sovalyesi-birlikleri": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Clover kann ein begabter Magier bei Hofe Aufsehen erregen. Die Ehre, unter dem König der Magier zu dienen, erwirbt er bei den magischen Rittern. Neun Orden bewachen die Grenzen, erkunden Dungeons, schützen Dörfer und begegnen Gefahren im Inneren.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die folgenden Namen entsprechen der Führung bei der Vorstellung der Orden. Kräfte, Führungswechsel und spätere Entwicklungen kannst du einzeln einblenden. Warum ein Orden gefeiert wird und ein anderer einen miserablen Ruf hat, wird mit dem Sternesystem verständlich.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Aufnahmeprüfung und Verdienststerne",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Nach dem Erhalt eines Grimoires mit fünfzehn Jahren können Bürger zur jährlichen Aufnahmeprüfung antreten. Sie zeigen Manakontrolle, Flugkunst, Zielgenauigkeit, Einfallsreichtum und ihr Können im Duell. Die Hauptleute beobachten, wie Bewerber reagieren, wenn ein vertrauter Zauber versagt.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Am Ende heben die Hauptleute für die gewünschten Kandidaten die Hand. Melden sich mehrere, darf der Bewerber den Orden wählen. Bleiben alle Hände unten, gibt es in diesem Jahr keinen Platz. Ein Hauptmann kann auch Potenzial erkennen, das bei den üblichen Aufgaben verborgen blieb.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Erfolgreiche Einsätze bringen dem Orden Sterne. Fehlschläge und Regelverstöße können schwarze Sterne und damit Punktabzüge einbringen. Beim jährlichen Sternenfest siegt der Orden mit der höchsten Gesamtzahl. Selbst ein spektakulärer Sieg kann teuer werden, wenn danach die halbe Stadt in Trümmern liegt.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Die neun Orden und ihre Führung",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Alle Orden verteidigen dasselbe Reich. Wie der Alltag eines Neulings aussieht, hängt jedoch von den Familientraditionen, der Führung und der Kampfweise seines Ordens ab.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "1. Schwarzer Stier",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann Yami Sukehiro nimmt Außenseiter, einfache Bürger, ehemalige Häftlinge und von Adelsfamilien verstoßene Talente auf. Die Verwüstung, die sie bei Einsätzen hinterlassen, bringt ihnen Strafpunkte und den schlechtesten Ruf im Königreich ein.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft des Hauptmanns",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Yami leitet Dunkelheitsmagie durch sein Katana. Weil seine Kraft gewöhnliche magische Grenzen überschreiten kann, gehört er zur arkanen Stufe.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Vizehauptmann",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Nacht Faust ist Vizehauptmann und beherrscht Schattenmagie.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "2. Goldene Morgendämmerung",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann William Vangeance führt einen der jüngsten und angesehensten Orden von Clover. Fast alle Mitglieder kommen aus dem Hochadel. Seit Jahren dominieren sie das Sternenfest.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft des Hauptmanns",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "William beherrscht Weltenbaummagie. Die weit verzweigte Struktur seiner Zauber erfasst riesige Gebiete.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Vizehauptmann",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Yuno folgt Langris Vaude als Vizehauptmann der Goldenen Morgendämmerung.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Manga • Eine später enthüllte Kraft",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Neben Windmagie beherrscht Yuno auch Sternenmagie.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "3. Silberner Adler",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann Nozel Silva gehört dem Königshaus an, das diesen Eliteorden führt. Adelsstolz, eine strenge Hierarchie und eiserne Disziplin prägen die Auswahl. Einfache Bürger finden nur selten Aufnahme.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft des Hauptmanns",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Nozel formt mit Quecksilbermagie wandelbare Schutzschilde und präzise Angriffe.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "4. Roter Löwe",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann Fuegoleon Vermillion führt den Orden der anderen großen Königsfamilie von Clover. Mut, Ehre und Kampfgeist wiegen bei den Löwen schwerer als der Stammbaum. Viele Mitglieder setzen auf direkte Angriffe und das Element Feuer.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft des Hauptmanns",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Fuegoleon beherrscht Feuermagie und wird vom Feuergeist Salamander erwählt.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Geschichte des Ordens",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Als Fuegoleon ins Koma fällt, übernimmt seine ältere Schwester Mereoleona vorübergehend die Führung.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "5. Blaue Rose",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptfrau Charlotte Roselei führt einen disziplinierten Orden, der für Strategie und abgestimmtes Handeln bekannt ist. Die meisten Mitglieder sind Frauen. Die wenigen Männer übernehmen meist Botengänge oder unterstützende Aufgaben.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft der Hauptfrau",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Charlotte kontrolliert das Schlachtfeld mit Dornenmagie.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "6. Grüne Gottesanbeterin",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann Jack the Ripper stammt selbst aus einfachen Verhältnissen und legt wenig Wert auf Abstammung. Für ihn zählt das Kampftalent. Sein Orden kämpft aggressiv und unberechenbar und lässt den Einzelnen viel Freiheit.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft des Hauptmanns",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Jacks Schnittmagie passt sich der gegnerischen Abwehr an, bis seine Klingen sie durchdringen können.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "7. Korallenpfau",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptfrau Dorothy Unsworth schläft fast immer. Seine Mitglieder zeichnen sich durch besondere Fantasie aus.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft der Hauptfrau",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Im Wachzustand sperrt Dorothy ihre Gegner mit Traummagie in die Glamour World. Dort bestimmt ihre Vorstellungskraft, was Wirklichkeit wird. Das macht sie zu einer der gefährlichsten Gegnerinnen unter den Hauptleuten.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Vizehauptmann",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Vizehauptmann Kirsch Vermillion regelt einen Großteil der täglichen Geschäfte des geheimnisvollen Ordens.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "8. Lila Orca",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann Gueldre Poizot steht bei der ersten Begegnung an der Spitze des Lila Orcas.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft des Hauptmanns",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Gueldre beherrscht Durchdringungsmagie.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Geschichte des Ordens",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Gueldre wird wegen Verrats und Korruption seines Amtes enthoben. Kaiser Granvorka übernimmt die Führung. Als größter Schild des Reiches bekannt, bemüht er sich nach Bestechungsskandalen und illegalen Geschäften um neues Vertrauen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kräfte in späteren Folgen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Kaiser Granvorka ist auf die defensive Wirbelmagie spezialisiert.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "9. Wasserhirsch",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann Rill Boismortier ist mit neunzehn Jahren der jüngste Hauptmann in der Geschichte des Reiches. Im Orden herrscht eine lockere, künstlerische Atmosphäre, die zum Improvisieren einlädt. Julius Novachrono führte einst den Vorgänger dieses Ordens, bevor er König der Magier wurde.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Kraft des Hauptmanns",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Rills Malereimagie lässt die Geschöpfe und Elemente seiner Bilder Wirklichkeit werden.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Die Orden im Vergleich",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Hauptleute und Kräfte",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Orden",
+              "Führung",
+              "Besonderheit",
+              "Mitglieder"
+            ],
+            [
+              "Schwarzer Stier",
+              "Yami Sukehiro",
+              "Dunkelheitsmagie, Antimagie, unberechenbare Kräfte",
+              "Außenseiter, einfache Bürger und eigenwillige Talente"
+            ],
+            [
+              "Goldene Morgendämmerung",
+              "William Vangeance",
+              "Viel Mana, Disziplin und Einsatzerfolge",
+              "Hochadel mit Yuno als Ausnahme"
+            ],
+            [
+              "Silberner Adler",
+              "Nozel Silva",
+              "Quecksilber, strenge Hierarchie",
+              "Haus Silva und Hochadel"
+            ],
+            [
+              "Roter Löwe",
+              "Fuegoleon Vermillion",
+              "Feuer und ehrenhafter Fronteinsatz",
+              "Haus Vermillion und mutige Kämpfer"
+            ],
+            [
+              "Blaue Rose",
+              "Charlotte Roselei",
+              "Dornen und Teamarbeit",
+              "Überwiegend Frauen"
+            ],
+            [
+              "Grüne Gottesanbeterin",
+              "Jack the Ripper",
+              "Schnittmagie, individuelle Stärke",
+              "Talente aus dem Volk"
+            ],
+            [
+              "Korallenpfau",
+              "Dorothy Unsworth",
+              "Träume und Illusionen",
+              "Kreative, ungewöhnliche Magier"
+            ],
+            [
+              "Lila Orca",
+              "Kaiser Granvorka",
+              "Wirbel, starke Verteidigung",
+              "Gemischter Orden im Wiederaufbau"
+            ],
+            [
+              "Wasserhirsch",
+              "Rill Boismortier",
+              "Malerei, vielseitige Elemente",
+              "Junge Freigeister"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Wie Ritter aufsteigen",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Jeder Ritter gehört einem Orden an und besitzt zugleich einen persönlichen Rang. Besondere Leistungen bringen Anerkennung. Die Sterne, die ein Ritter für seinen Orden erringt, zeugen von seinen Verdiensten. Die fünf Hauptränge reichen vom Oberbefehl bis zu den jüngsten Rekruten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "1. Der König der Magier befehligt alle Orden. Königliches Blut allein verleiht dieses Amt nicht. Entscheidend sind Verdienste, Erfolge im Kampf und das Vertrauen der Bevölkerung.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "2. Großmagieritter ist der höchste militärische Rang der Ordensführer.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "3. Höhere magische Ritter gehören den Klassen eins bis fünf an. Hier dienen häufig Vizehauptleute und andere erfahrene Offiziere.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "4. Magische Ritter mittleren Ranges sind ebenfalls in fünf Klassen unterteilt. Sie übernehmen anspruchsvolle Aufträge im gesamten Reich.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "5. Junge magische Ritter beginnen in den unteren Klassen und steigen über fünf Klassen auf, während sie sich im Einsatz bewähren.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Die Geschichte des Schwarzen Stiers",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Entwicklung des Ordens",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Der Schwarze Stier beginnt mit minus 31 Sternen auf dem letzten Platz. Der Aufstieg zum Rivalen der Goldenen Morgendämmerung beginnt mit Yamis Gespür dafür, wer über sich hinauswachsen kann. Geburt und Manavorrat verraten ihm darüber wenig.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ungewöhnliche Fähigkeiten wie Antimagie, die Beeinflussung des Schicksals und räumliche Unterstützung entfalten zusammen enorme Kraft. Mit Asta und Noelle wächst aus einer zerstörerischen Außenseitergruppe eine eingespielte Einheit. Wo Beförderungen Kameraden zu Rivalen machen könnten, lässt der Schwarze Stier niemanden zurück. Astas Beharrlichkeit bewegt Menschen, die ihr Talent lange verdrängt haben, gemeinsam die schwersten Krisen des Reiches zu bestehen.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "seytanlar-ve-qliphoth-agaci": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Auf der Oberfläche der Welt von Black Clover ringen vier Königreiche um Macht. Tief unter ihnen lenken Teufel die Ereignisse durch Wirte, verbotene Rituale und Pakte mit machtgierigen Menschen. Ein fünfhundert Jahre alter Konflikt verbindet beide Welten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Folge der Rangordnung bis in die tiefste Ebene und erfahre, wie der Baum des Qliphoth die Grenze zwischen den Lebenden und der Unterwelt bedroht. Die Geschichte der Elfen erklärt, warum diese Grenze schon so lange von Bedeutung ist.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Sieben Ebenen der Unterwelt",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Unterwelt ist räumlich von der Welt der Lebenden getrennt. Ihre sieben Ebenen bilden eine Hierarchie, in der mächtigere Teufel meist tiefer leben. Der Rang entscheidet, wer anderen befehlen, sie quälen oder ausnutzen kann.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Niederrangige Teufel leben in den oberen Ebenen. Verglichen mit den Bewohnern der Tiefe haben sie wenig Macht. Ein Teufel ohne Mana ist selbst unter seinesgleichen schutzlos. Je niedriger der Rang, desto geringer die Aussicht, der Willkür zu entkommen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Ränge und Verbindungen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Teufel mittleren Ranges besitzen eigene Attribute und Fähigkeiten. Die vier an Nacht Faust gebundenen Teufel zeigen, wie unterschiedliche Eigenschaften einem Wirt dienen können. Hochrangige Teufel wie Zagred können allein ein ganzes Königreich bedrohen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Über ihnen stehen die obersten Teufel. An der Spitze herrschen drei Wesen über Schwerkraft, Raum und Zeit. Lucifero und Beelzebub zeigen, wie solche Kräfte die Bedingungen eines Kampfes für alle Beteiligten verändern.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Was ist das Ritual des Qliphoth-Baums?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Teufel können die Welt der Lebenden gewöhnlich nicht einfach betreten. Durch einen Pakt kann ein Mensch ihre Kraft nutzen. Ein dauerhafter Durchgang würde dagegen den Teufeln selbst den Übertritt erlauben. Genau diesen Durchgang will die Dunkle Triade in Spade wachsen lassen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Wie das Ritual funktioniert",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Der Baum des Qliphoth verbindet als magischer Kanal die sieben Ebenen der Unterwelt mit der Welt der Lebenden. Er benötigt zwei Kräfte der arkanen Stufe. Yami Sukehiros Dunkelheitsmagie erreicht die Unterwelt. William Vangeances Weltenbaummagie lässt die körperliche Struktur des Kanals wachsen. Deshalb greift die Triade Clover an und verschleppt beide Hauptleute.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mit dem Baum öffnen sich nacheinander sieben Tore. Jedes entlässt mächtigere Teufel als das vorherige. Öffnet sich das siebte und tiefste Tor, soll Lucifero selbst in die Welt gelangen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Teufelspakte, Teufelsvereinigung und verbotene Magie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Bedingungen, unter denen ein Mensch Teufelsmacht erhält, bestimmen das Risiko und seine verbleibende Kontrolle. Ein Handel um geliehene Macht schafft ein anderes Verhältnis als ein Ritual, das einen Teufel an seinen Wirt bindet.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Wirte und Teufelsvereinigung",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ein verbotenes Bindungsritual ruft einen Teufel vor seinen künftigen Wirt. Ein Sieg eröffnet dem Menschen die Möglichkeit, einen Vertrag aufzuzwingen. In der Teufelsvereinigung können beide ihre Kräfte umfassender verbinden. Dabei wiegen die Bedingungen des Bundes ebenso schwer wie der Ausgang des Duells.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Pakte und ihre Beteiligten",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Dante, Vanica und Zenon greifen auf die Macht oberster Teufel zu. Der verfügbare Anteil wird in Prozent angegeben. Aus 50 oder 80 Prozent kann bei entsprechender Verbindung die volle Kraft werden. Mit dem Zugriff verändern sich ihre Körper und die Reichweite ihrer Magie.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Asta weigert sich nach dem Duell, Liebe zu seinem Diener zu machen. Er bietet ihm einen Pakt unter Gleichen an. Ihre Zusammenarbeit lässt die Teufelsvereinigung aus gegenseitigem Vertrauen entstehen und eröffnet Asta einen neuen Zugang zu Liebes Antimagie.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Verbotene Magie und Weg",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Verbotene Magie schöpft aus dem dunklen Mana der Unterwelt. Sie beugt die gewöhnlichen Gesetze der Magie, um Tote zu erwecken, Seelen zu versiegeln oder gewaltige Dämonen zu erschaffen. Wer sie intensiv nutzt, zahlt einen bleibenden körperlichen Preis namens Weg. Hörner oder eine dauerhafte Verwandlung können den Anwender zeichnen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Ein Beispiel für Weg",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Secre Swallowtail trägt nach dem Einsatz verbotener Magie Hörner und verbringt fünf Jahrhunderte als Vogel Nero. Ihre Geschichte verbindet die Folgen des Weg mit den Ereignissen hinter Clovers ältester Heldensage.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Was geschah vor fünfhundert Jahren mit den Elfen?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Clovers Geschichtsbücher feiern den ersten König der Magier als Retter des Landes vor einem riesigen Dämon. Die Legende verschweigt die Freundschaft, die Hochzeit und den Verrat, die ihn in diesen Kampf führten.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Vergangenheit der Elfen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Prinz Lumiere Silvamillion Clover und Licht, der Anführer der Elfen, wurden durch ihren Traum vom dauerhaften Frieden enge Freunde. Die Hochzeit von Lumieres Schwester Tetia mit Licht sollte die Verbindung ihrer Völker besiegeln.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Zagred wollte einen Körper und ein fünfblättriges Grimoire. Er nutzte Neid und Gier der menschlichen Königsfamilie aus. Am Hochzeitstag setzten die Verschwörer Lumiere außer Gefecht und griffen das Elfendorf mit Lichtmagie an. Unter den Hochzeitsgästen richteten sie ein Massaker an.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Beim Anblick seiner niedergestreckten Familie und seines Volkes verzweifelte Licht. Sein vierblättriges Grimoire wurde schwarz und entwickelte ein fünftes Blatt. Um Zagred den Zugriff auf seinen Körper zu verwehren, verwandelte Licht sich mit verbotener Magie in einen willenlosen uralten Dämon und bat Lumiere, ihn zu töten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Fünf Jahrhunderte später kehrten durch Zagreds Zauber Elfenseelen in menschliche Körper mit passender magischer Wellenlänge zurück. Patry erwachte in William Vangeance und gründete das Kalte Auge der weißen Nacht, um die anderen zu erwecken und Rache zu nehmen. Als Zagreds Rolle ans Licht kam, besiegten Lumiere, Licht, Asta, Yuno und Yami ihn gemeinsam und ermöglichten den Elfenseelen Frieden.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Teufel im Überblick",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Teufel und ihre Verbindungen",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Teufel",
+              "Rang",
+              "Kraft",
+              "Wirt oder Rolle"
+            ],
+            [
+              "Lucifero",
+              "Oberster Herrscher",
+              "Schwerkraft",
+              "Dante Zogratis, Herrscher der tiefsten Ebene"
+            ],
+            [
+              "Megicula",
+              "Oberster Rang",
+              "Fluchmagie",
+              "Vanica Zogratis, Flüche auf Acier und Lolopechka"
+            ],
+            [
+              "Beelzebub",
+              "Oberster Herrscher",
+              "Raum",
+              "Zenon Zogratis, Kontrolle über Raum und Mana"
+            ],
+            [
+              "Zagred",
+              "Hoch",
+              "Wortseele",
+              "Eigenständiger Drahtzieher des Massakers"
+            ],
+            [
+              "Gimodelo und Gefährten",
+              "Mittel",
+              "Meute, Zerstörung, Beweglichkeit und Schreie",
+              "Die vier Teufel von Nacht Faust"
+            ],
+            [
+              "Liebe",
+              "Niedrig",
+              "Antimagie",
+              "Asta, manaloser Teufel im fünfblättrigen Grimoire"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "zindan-katmanlari-ve-ekosistem": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Im Herzen von Delicious in Dungeon liegt das Labyrinth des Goldenen Königreichs. Vor tausend Jahren verschwand eine blühende Zivilisation in einer einzigen Nacht unter der Erde. In ihren Überresten besitzt jede Ebene ein eigenes Klima, eine eigene Vegetation und eine eigene Nahrungskette.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Vom geschäftigen Inselmarkt bis zur verborgenen Stadt in der Tiefe bringt jeder Wandel der Architektur neue Nahrungsquellen und Gefahren mit sich. Wie hängen all diese Orte zusammen?",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Die Inselsiedlung und die Wirtschaft des Labyrinths",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Eine ruhige Fischerinsel wurde zum Handelszentrum, als die Erscheinung eines alten Königs aus dem Friedhof unter der Insel trat und vom Goldenen Königreich berichtete. Er versprach sein ganzes Reich demjenigen, der den verrückten Magier besiegen würde. Tausende Abenteurer reisten aus aller Welt an.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Gilden und Gasthäuser leben von den Expeditionen. Händler statten Gruppen aus, verkaufen Proviant für lange Reisen und bieten Karten veränderlicher Wege an. Auch die Rückkehr ist ein Geschäft. Da Tote innerhalb des Labyrinths wiederbelebt werden können, bergen professionelle Leichensammler gegen hohe Gebühren die Körper aus der Tiefe und bringen sie zu Heilern.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der Inselherr fürchtet um Steuereinnahmen und florierenden Handel. Die Westelfen sehen in Labyrinthen eine Gefahr über alle Grenzen hinweg. Ihr Drängen, die Kontrolle zu übernehmen und das Labyrinth zu versiegeln, bringt sie in Konflikt mit dem Inselherrn.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Sechs Ebenen, sechs Lebensräume",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mit jedem Abstieg werden die Ruinen verwinkelter, die Beziehungen der Arten komplexer und die Gefahren größer.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die ersten beiden Ebenen",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "1. Steingänge",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hier sammeln die meisten Abenteurer ihre ersten Schätze und lernen die Regeln des Labyrinths. Schwaches Licht, feuchte Gänge, enge Kammern und zahlreiche Fallen machen selbst diese vertraute Umgebung riskant. Wanderpilze, Riesenskorpione, Riesenfledermäuse, Schleime und Basilisken bevölkern die oberen Gänge. Erdgolems bieten Senshi sogar ungewöhnliche Ackerflächen.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "2. Unterirdischer Wald",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Steinwände weichen gewaltigen feuchten Höhlen. Unter hohen Decken hängen Wurzeln, Sümpfe unterbrechen die Wege und dichter Bewuchs verbirgt menschenfressende Pflanzen. Alraunen und Riesenspinnen teilen sich die Region mit Orkstämmen, die weite Teile des Gebiets beherrschen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Dritte und vierte Ebene",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "3. Friedhof und Burgruinen",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Befestigungen des alten Reiches führen in ausgedehnte, von Magie durchdrungene Gräberfelder. Zwischen zerfallenen Gängen, Sarkophagen und den Ruhestätten alter Ritter lauern lebende Rüstungen, Geister, Zombies und Schatzinsekten. Die Seelen zurückgelassener oder nie wiederbelebter Abenteurer können ebenso gefährlich sein wie die Wesen zwischen den Gräbern.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "4. Wasserstadt und unterirdischer See",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ein gewaltiger See hat alte Gebäude verschlungen und ein eigenes Mikroklima geschaffen. Unterwassertunnel verbinden Ruinen, Inseln ragen aus dem Wasser. Für die Überquerung braucht man ein Boot oder einen Wasserlaufzauber. Meerjungfrauen, Seeschlangen, Riesenfrösche, der Kraken, Wassergeister namens Undinen und Tentakelwesen erschweren die Reise.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die tieferen Ebenen",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "5. Die Goldene Stadt und der rote Drache",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hier liegt das Reich, das einst an der Oberfläche stand. Breite Steinstraßen, Häuser und Paläste wirken unter einem künstlichen Himmel wie erstarrt. Ein komplizierter magischer Mechanismus verlagert und verbirgt die Stadt. Der rote Drache, das mächtigste Raubtier der Gegend, hat hier seinen Hort. Weiter unten täuschen Gestaltwandler in Menschengestalt und Albtraumwesen die Wahrnehmung der Reisenden.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "6. Das Gebiet des verrückten Magiers",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Nur wenige Abenteurer kennen dieses verbotene Gebiet nahe dem Kern. Der Herr des Labyrinths bestimmt Klima und Architektur unmittelbar. Ein Schneesturm oder ein Palastgang kann unvermittelt auftauchen. Drachen und chimärische Wächter des verrückten Magiers sichern die Zugänge.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Die Ebenen im Vergleich",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Ebene",
+              "Lebensraum",
+              "Gefahr",
+              "Bewohner"
+            ],
+            [
+              "1",
+              "Feuchte Steinräume",
+              "Gering bis mittel",
+              "Wanderpilz, Riesenskorpion, Basilisk, Golem"
+            ],
+            [
+              "2",
+              "Wald und Sumpf",
+              "Mittel",
+              "Alraunen, fleischfressende Pflanzen, Orks"
+            ],
+            [
+              "3",
+              "Friedhof und Burgruinen",
+              "Mittel bis hoch",
+              "Lebende Rüstungen, Geister, Schatzinsekten"
+            ],
+            [
+              "4",
+              "See und Wasserstadt",
+              "Hoch",
+              "Meerjungfrauen, Kraken, Undinen, Riesenfrösche"
+            ],
+            [
+              "5",
+              "Versunkene Goldene Stadt",
+              "Sehr hoch",
+              "Roter Drache, Mimiken, Gestaltwandler"
+            ],
+            [
+              "6",
+              "Wandelbares Gelände am Kern",
+              "Tödlich",
+              "Drachen und Chimären des verrückten Magiers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Wie das Labyrinth Leben erhält",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Wie wächst ein Wald ohne Sonnenlicht? Wovon ernährt sich unter der Erde ein Drache? Betrachte das Labyrinth als geschlossenes Ökosystem. Dichtes Mana strömt aus der Tiefe nach oben. In diesem Modell beziehen Pflanzen daraus die Energie, die sonst Sonnenlicht liefert. Pflanzenfresser fressen die Pflanzen, Raubtiere jagen die Pflanzenfresser. So wandert die Energie durch die Nahrungskette.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Schleime und Pilzkolonien zersetzen organische Abfälle der Reisenden und Überreste von Monstern. Die Nährstoffe gelangen zurück in den Waldboden der zweiten Ebene. Abenteurer bringen Metalle, Ausrüstung und organisches Material mit. Davon profitieren besonders auf der dritten Ebene Schatzinsekten und Mimiken. Selbst wer sich nur als Besucher versteht, gehört zum Nahrungsnetz.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Der Untergang des Goldenen Königreichs",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Die fünfte Ebene enthüllt die Tragödie hinter den Schätzen. Vor tausend Jahren wollte König Delgal sein blühendes Reich vor äußeren Gefahren und dem Tod schützen. Der junge Hofelf Thistle wurde als verrückter Magier bekannt. Sein Wille, die Königsfamilie und das Volk zu bewahren, wurde zur alles beherrschenden Besessenheit.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mit verbotener alter Magie versenkte Thistle die Stadt und sperrte ihre Bewohner in einen Kreislauf ohne Altern und Tod. Als Herr des Labyrinths kann er Wände verschieben, Räume neu anordnen und das Wetter verändern. Gegen die Abenteurer, die er für Eindringlinge hält, erschafft er Monster wie den roten Drachen und setzt sie als Wächter ein.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "diriltme-ve-buyu-sistemi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In vielen Rollenspielen bringt ein Trank oder ein kurzer Zauber einen gefallenen Gefährten wieder auf die Beine. Delicious in Dungeon betrachtet diese vertraute Spielregel aus Sicht der Biologie, Physik und Wirtschaft. Eine Wiederbelebung erfordert medizinisches Können, verbraucht Kalorien und gelingt nur innerhalb bestimmter geografischer Grenzen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Regeln des Labyrinths erklären, warum Heiler auf den Zustand des Körpers achten und warum die Westelfen bestimmte Forschungen so genau verfolgen.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Die Grenze zwischen Leben und Tod",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Das magische Gesetz des Labyrinths",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "An der Oberfläche trennt der Tod die Seele vom Körper. Ist ein Mensch oder Elf gestorben, können Heiler die Seele nicht einfach zurückrufen. Im Labyrinth des Goldenen Königreichs hält ein uralter Bindungszauber die Seelen selbst bei einsetzender Verwesung an ihren Überresten fest.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Dieses Gesetz trägt einen ganzen Berufszweig. Leichensammler bergen gefallene Abenteurer gegen Bezahlung und bringen sie zu Heilern. Ein Todesfall kann so zu einem teuren Arbeitsunfall werden. Jenseits der Reichweite des Bindungszaubers droht die Seele den Körper endgültig zu verlassen. Die Behandlung muss daher im Wirkungsbereich des Fluchs erfolgen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Vier Bedingungen für die Wiederbelebung",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Wiederbelebung ist eine anspruchsvolle Form der Heilung und Rekonstruktion bei noch gebundener Seele. Vier Faktoren bestimmen die Möglichkeiten des Heilers.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "1. Körperliche Unversehrtheit. Heilung verbindet vorhandenes Gewebe und Organe. Bei einem zerrissenen Körper müssen die Teile geborgen werden. Gewöhnliche Zauber können einen vollständig verdauten oder zu Asche verbrannten Körper nicht neu erschaffen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "2. Energie. Die rasche Neubildung von Blut und Gewebe zehrt von den Reserven des Patienten. Wiederbelebte Abenteurer erwachen erschöpft und ausgehungert. Gute Mahlzeiten vor einer Krise entscheiden mit darüber, ob die Kraft zur Erholung reicht.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "3. Zeit. Je länger ein Körper unversorgt bleibt, desto größer werden die Risiken durch Verfall, Aasfresser oder dunkle Energie. Fehler beim anatomischen Zusammensetzen können bleibende Schäden verursachen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "4. Seele. Lässt sich der Körper nicht mehr herstellen oder bleibt die Seele zu lange gefangen, können die Toten als gefährliche Geister durch das Labyrinth ziehen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Zwei Schulen der modernen Magie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Beide auf dem Kontinent öffentlich gelehrten Traditionen greifen auf das Mana des Zaubernden zurück. Überbeanspruchung führt zur Manaerschöpfung mit Schwindel, Übelkeit und bisweilen Bewusstlosigkeit.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Die elfische Methode",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Westelfen formen Mana durch mathematische und logische Schaltungen. Magier lenken ihre innere Energie mit auswendig gelernten Formeln und genauen Regeln. Schnelle, vorhersehbare und wiederholbare Ergebnisse eignen sich für Kampf und gewöhnliche Heilung. Marcilles Ausbildung an der Akademie folgt dieser Tradition.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Die gnomische Methode",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Gnome verständigen sich mit den Geistern von Wasser, Feuer, Erde und Luft und leihen sich deren Kraft. Die Zusammenarbeit mit der Natur macht Zauber flexibel und schont die eigenen Reserven. Schwierig ist die intuitive und emotionale Bindung zu den Geistern. Gerade Elfen und Langbeinern mit streng logischer Ausbildung fällt dieser Schritt oft schwer.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Warum alte Magie verboten ist",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Alte Magie und ihr Preis",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Alte Magie, im Volksmund schwarze Magie, greift in die Naturgesetze und das Gleichgewicht von Leben und Tod ein. Sie erschließt Kräfte weit jenseits des eigenen Manas, die sich nur schwer beherrschen lassen. Dazu gehören die Erschaffung von Labyrinthen, das Streben nach Unsterblichkeit und die künstliche Verbindung von Seelen. Nach früheren Katastrophen verboten die Westelfen diese Magie. Die Kanarienvögel verfolgen ihre Anwender und nehmen sie fest.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Als die Gruppe Falin erreicht, hat der rote Drache bis auf die Knochen alles verdaut. Gewöhnliche Wiederbelebung kann Fleisch und Blut nicht aus dem Nichts erschaffen. An dieser Grenze greift Marcille auf die alte Magie zurück, die sie heimlich an der Akademie erforscht hat.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Ein Wendepunkt der ersten Staffel",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Marcille braucht organisches Material, um Falins Fleisch, Blut und Organe zu ersetzen. Die einzige frische Quelle für so viel Energie und Gewebe ist der rote Drache selbst. Die Gruppe verwendet sein Fleisch und Blut für das Ritual.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Falin erwacht in einem Körper aus Drachengewebe. Ihre Seele vermischt sich mit der verbliebenen Essenz des Drachen. Thistle, der verrückte Magier, der den Drachen beherrscht, spürt dessen Präsenz in ihr. Er weckt diesen Teil, unterdrückt Falins Bewusstsein und verwandelt sie in eine gewaltige Chimäre unter seinem Befehl, halb Mensch und halb Drache.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die Rettung verändert das Ziel der Reise. Biologie, Magie und die Ökologie des Labyrinths entscheiden nun darüber, ob die Gruppe den Menschen retten kann, den sie gerade ins Leben zurückgeholt hat.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Moderne und alte Magie im Vergleich",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Merkmal",
+              "Moderne elfische und gnomische Magie",
+              "Alte Magie"
+            ],
+            [
+              "Status",
+              "Erlaubt und an Akademien gelehrt",
+              "Von den Westelfen verboten"
+            ],
+            [
+              "Quelle",
+              "Eigenes Mana oder Naturgeister",
+              "Tiefe Quellen jenseits gewöhnlicher Naturgesetze"
+            ],
+            [
+              "Wiederbelebung",
+              "Repariert ausreichend erhaltene Körper",
+              "Kann mit fremdem Fleisch und Blut einen Körper aufbauen"
+            ],
+            [
+              "Risiken",
+              "Manaerschöpfung, unvollständige Heilung",
+              "Vermischte Seelen, Chimären, instabile Labyrinthe und Festnahme durch die Kanarienvögel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "canavar-biyolojisi-ve-mutfak": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Im Rollenspiel steht ein Monster oft zwischen der Gruppe und ihrem nächsten Ziel. In Delicious in Dungeon hat das Wesen eigene Bedürfnisse. Wo findet es Nahrung? Wie versteckt, bewegt oder verteidigt es sich? Und wie könnte es schmecken?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Laios’ Begeisterung für Anatomie und Senshis Erfahrung am Herd ergänzen sich überraschend gut. Dieser Leitfaden folgt ihren Beobachtungen durch das Nahrungsnetz des fiktiven Labyrinths bis in den Kochtopf.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Naturgeschichte vertrauter Monster",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Magie allein erklärt die Bewegungen eines Monsters selten vollständig. Aus der Nähe betrachtet ähnelt manches vertraute Wesen der Fantasy einem Tier, einer Pflanze oder einem Pilz mit einer eigenen, nachvollziehbaren Lebensweise.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Lebende Rüstungen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In vielen Geschichten bewegt ein verfluchter Geist eine leere Rüstung. Hier steckt eine Kolonie großer Weichtiere darin. Muskulöse, muschelähnliche Wesen haften innen an Helm, Brustpanzer und Handschuhen. An den Gelenken verbinden sie sich und bewegen die Rüstung wie eine Marionette.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ein zerbrochenes Panzerstück legt das weiche Fleisch darunter frei. Gedämpft oder gegrillt erinnert es mit seinem kräftigen Meeresaroma an Austern und Jakobsmuscheln. Erst als die Gruppe versteht, was im Metall lebt, erschließt sich das Gericht.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Truhen und Schätze",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Mimiken",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der Mimik, der einem gierigen Abenteurer auflauert, ist ein riesiger Einsiedlerkrebs. Eine verlassene Holztruhe schützt seinen weichen Hinterleib. Nur Augen und lange Scheren ragen heraus. Gegart erinnert das Fleisch an teure Königskrabben oder Hummer.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Schatzinsekten",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Goldmünzen, Perlenketten und Edelsteine können getarnte Gliederfüßer sein. Die Tarnung schützt vor Fressfeinden und verleitet Reisende dazu, sie im Gepäck mitzunehmen. Gewicht, feine Gelenknähte und winzige Bewegungen verraten sie. In Öl gebraten werden sie knusprig. Aus den perlenartigen Eiern entsteht eine erstaunlich süße Marmelade oder Soße.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Wanderpilze und Riesenskorpione",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Diese Grundzutaten der oberen Ebenen zeigen, wie unterschiedlich Lebewesen Nahrung finden. Wurzelartige Beine tragen Wanderpilze zu neuen Nährstoffquellen. Geputzt und geschnitten schmecken sie so würzig wie Shiitake. In Senshis Eintopf liefert der Schwanz eines Riesenskorpions nach Entfernung der Giftblasen das Eiweiß.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Die Nahrungskette und Senshis Philosophie",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Das Labyrinth des Goldenen Königreichs funktioniert weitgehend als geschlossenes Ökosystem. Jedes Lebewesen erfüllt auf seiner Stufe der Nahrungskette eine Aufgabe. Entnimmt man zu viele Exemplare einer Art, kann sich das noch mehrere Stufen weiter auswirken.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Golems und das Nahrungsnetz",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Schleime, Pilze und Insekten zersetzen tote Monster und die Abfälle der Abenteurer. So erhält der Boden Nährstoffe zurück, die sonst verloren gingen. Senshi nutzt diesen Kreislauf an einem Ort, an dem kaum jemand einen Garten anlegen würde.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Magier formen Erdgolems als Wächter. Für Senshi sind sie bewegliche Beete. Mit Mineralien und Dünger aus dem Labyrinth zieht er auf dem Rücken ruhender Golems Kohl, Möhren, Rettich und Kräuter. Frisches Gemüse sorgt auch tief unter der Erde für ausgewogene Mahlzeiten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Senshi verwertet jedes Teil seiner Beute, schont geschrumpfte Bestände und führt Reste behutsam in den Kreislauf zurück. Essen ist für ihn ein Vorrecht der Lebenden. Den Kreislauf zu achten, der es ermöglicht, gehört zu den Pflichten eines Abenteurers.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Drei Regeln der Labyrinthküche",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Die meisten Abenteurer finden Monstergerichte ebenso ekelhaft wie gefährlich. In der Geschichte unterscheiden Senshi und Laios drei Risiken. Das erste geht von der Abwehr der Wesen aus. Eine Alraune schreit beim Ausgraben. Die Gruppe muss ihr Gehör schützen oder den Schrei verhindern, bevor der Kopf aus der Erde kommt. Bei Basilisken und Riesenskorpionen kann dagegen Gift ins Fleisch gelangen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Das zweite Risiko sind Parasiten. Laios möchte unbedingt rohen Kraken kosten und macht eine schmerzhafte Entdeckung über dessen riesige Parasiten. Senshis Beharren auf gründlichem Garen erscheint plötzlich sehr vernünftig.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Das dritte Risiko ist Mana. Mächtige Monster speichern dichte magische Energie im Gewebe. In dieser Welt kann das eine Mahlzeit besonders nahrhaft machen. Konzentriertes Mana oder die Substanz von Elementargeistern wie Undinen kann aber auch den Magen belasten. Beides muss der Koch berücksichtigen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Gerichte und ihre Herkunft",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Zutat",
+              "Biologie",
+              "Gericht",
+              "Geschmack und Konsistenz"
+            ],
+            [
+              "Wanderpilz und Riesenskorpion",
+              "Beweglicher Pilz und giftiger Gliederfüßer",
+              "Skorpion-Pilz-Eintopf",
+              "Kräftige Pilze, Schwanzfleisch wie Garnelen oder Hummer"
+            ],
+            [
+              "Basilisk",
+              "Vogel und Reptil mit Schlangenschwanz",
+              "Basiliskenbraten und Omelett",
+              "Helles Geflügelfleisch und ein aromatisches Riesenei"
+            ],
+            [
+              "Lebende Rüstung",
+              "Weichtierkolonie",
+              "Gedämpfte Rüstung und Suppe",
+              "Intensives Austern- und Muschelaroma"
+            ],
+            [
+              "Alraune und Fledermaus",
+              "Schreiende Wurzel und Höhlensäuger",
+              "Kakiage und Suppe",
+              "Süßlich und knusprig, zwischen Lauch und Rettich"
+            ],
+            [
+              "Roter Drache",
+              "Riesenreptil mit Flammensack",
+              "Steak, Braten und Knochenbrühe",
+              "Wie kräftiges, marmoriertes Rindfleisch, sehr nahrhaft"
+            ],
+            [
+              "Mimik",
+              "Riesiger Einsiedlerkrebs in einer Truhe",
+              "Gekochtes Mimikbein",
+              "Süße Fasern wie bei Königskrabben"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Das Geheimnis der Küchenausrüstung",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Zwei außergewöhnliche Ausrüstungsstücke ermöglichen Senshi aufwendige Gerichte im Labyrinth. Sein fast unzerstörbarer Adamanttopf war einst ein Zwergenschild. Er kann die Gruppe immer noch vor einem Monster schützen und verteilt die Hitze im Eintopf gleichmäßig. Das Mithrilmesser bewältigt harte Schalen und Drachenschuppen, die gewöhnlicher Stahl kaum anritzt.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mit Laios’ Kenntnis der Anatomie kann selbst ein Raubtier, das die Gruppe morgens noch fürchtete, am Abend zur stärkenden Mahlzeit werden.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "irklar-ve-kanaryalar": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Die Elfen, Zwerge und Menschen in Dungeon Meshi wirken zunächst vertraut. Dann verändert ein Gespräch über das Alter unseren Blick auf sie. Ein biologischer Unterschied, die Lebenserwartung, prägt politische Konflikte, kulturelle Missverständnisse und den Streit um die Kontrolle der Labyrinthe.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Was bedeutet Geduld für jemanden, der fünfzig Jahre lebt, und was für jemanden mit vierhundert Jahren? Diese Frage begleitet uns von der Zusammensetzung einer Abenteurergruppe bis zu den Entscheidungen der Westelfen und ihrer Spezialeinheit, der Kanarienvögel.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Wie Lebenszeit die Kultur prägt",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Einige Jahrzehnte umfassen für den einen ein ganzes Berufsleben und für den anderen kaum eine Ausbildungszeit. Selbst der Eindruck, wer alt genug für eine Aufgabe aussieht, kann gründlich täuschen.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Kurzlebige Völker",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Langbeiner wie Laios, Falin, Kabru und Shuro ähneln den Menschen unserer Welt am stärksten. Sie leben etwa sechzig Jahre. Körperlich und magisch liegen sie meist im Mittelfeld. Ihre Zahl, Anpassungsfähigkeit, ihr Ehrgeiz und das rasche Bevölkerungswachstum verleihen ihnen großen politischen Einfluss.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Halblinge leben ungefähr fünfzig Jahre und werden trotz geringer Größe und jugendlicher Gesichtszüge früh erwachsen. Chilchuck ist mit 29 ein erfahrener Handwerker und Vater dreier Kinder. Scharfe Sinne, leise Schritte und geschickte Hände machen Halblinge zu hervorragenden Fallen- und Schlossexperten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Oger, auch Oni genannt, stammen aus dem Osten. Hörner und außergewöhnliche Körperkraft kennzeichnen dieses kurzlebige Volk.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Langlebige Völker",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Elfen leben etwa vier Jahrhunderte. Ihr schlanker Körperbau geht oft mit geringerer Kraft einher, doch ihr Manavorrat und ihre akademische Magie sind außergewöhnlich. Wer Jahrhunderte planen kann, deutet die Eile kurzlebiger Völker leicht als Ungeduld, Leichtsinn oder kindliches Verhalten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Gnome leben im Schnitt rund 240 Jahre. Ihr Ruf als weises und friedliches Volk geht mit einer magischen Tradition einher, die auf dem direkten Gespräch mit Naturgeistern beruht.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Zwerge wie Senshi leben etwa zweihundert Jahre. Sie sind klein, muskulös und ausdauernd. Ihre Stärken liegen in der Metallverarbeitung, im Handwerk und in der Überlebenskunst. Ihre magischen Reserven sind meist kleiner als die der Elfen.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Wer bestimmt die Grenze des Menschlichen?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Der Begriff Halbmensch verweist auf einen politischen Konflikt. Mächtige Gesellschaften haben die Grenze zwischen Menschen und Monstern immer wieder nach eigenen Interessen gezogen. Mit den Folgen leben die Ausgegrenzten.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Orks, Kobolde und Tiermenschen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Langbeiner und Elfen vertrieben die Orks aus ihren Gebieten an der Oberfläche. Viele leben heute in Stämmen unter der Erde. Ihr Ruf als wilde Krieger verdeckt den engen Familienzusammenhalt und ihr umfassendes Wissen über das Überleben im Labyrinth.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Kobolde haben hundeartige Züge und einen feinen Geruchssinn. Sie halten ihren Gefährten oft treu die Seite und arbeiten bei Langbeinern als Fährtenleser oder Söldner.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die hier beschriebenen Tiermenschen verdanken ihren Zustand alter Magie, die menschliche Seelen gewaltsam mit Monsterseelen verbindet. Izutsumi, die später mit Laios reist, trägt die verbundenen Seelen eines Menschen und einer großen Katze. Hinter der Bezeichnung verbirgt sich eine Geschichte des Zwangs.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Warum die Westelfen eingreifen",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Die Westelfen verfügen über große militärische und magische Mittel. Sie wollen neu entdeckte Labyrinthe unter ihre Kontrolle bringen und schließen. Viele Langbeiner vermuten dahinter den Wunsch nach einem Monopol auf Schätze und altes Wissen. Die Elfen fürchten, ein unkontrolliert wachsendes Labyrinth könne die Oberfläche verschlingen oder eine eingeschlossene Katastrophe freisetzen.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Alte Magie macht diese Gebilde gefährlich instabil. Elfen leben lange genug, um Katastrophen selbst erlebt zu haben, die andere Völker nur aus Büchern kennen. Diese Erinnerung fördert Verantwortungsgefühl und Hochmut zugleich. Weil sie kurzlebige Völker für zu ungeduldig oder gierig halten, ziehen sie bei der Nachricht vom Goldenen Königreich das direkte Eingreifen der Diplomatie vor.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Wer sind die Kanarienvögel?",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Diese gefürchtete Einheit der Westelfen sichert Labyrinthe, verhaftet Anwender alter Magie und stoppt außer Kontrolle geratene Labyrinthherren. Viele Mitglieder sind wegen verbotener Experimente, alter Magie oder anderer schwerer Vergehen verurteilt. Gefährliche Einsätze bieten ihnen Aussicht auf Strafminderung oder schlicht aufs Überleben.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Bergleute nahmen einst Kanarienvögel in Käfigen mit, die früh vor giftigen Gasen warnten. Der Name der Einheit folgt derselben bitteren Logik. Eine entbehrliche Vorhut trifft zuerst auf die gefährlichste Magie. Unbescholtene elfische Wächter beaufsichtigen die Gefangenen und halten sie unter Kontrolle.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Hauptmann Mithrun leitet die zehnte Einheit im Goldenen Königreich. Er überlebte eine Katastrophe in einem Labyrinth, die ihn fast aller Gefühle und selbst seines Überlebensinstinkts beraubte.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Über die erste Staffel hinaus • Die Vergangenheit einer Figur",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Marcille Donato wirkt wie eine Elfe. Ihre Mutter ist eine Elfe, ihr Vater war ein Langbeiner. Das unterschiedliche Altern ihrer Familie prägt ihren größten Wunsch an die Magie.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Kinder von Elfen und Langbeinern sind in dieser Welt unfruchtbar und entwickeln sich in unvorhersehbaren Schüben. Ein Halbelf kann sogar Elfen überleben und annähernd tausend Jahre alt werden. Marcille sah schon als Kind zu, wie ihr Vater alterte und starb.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Wenn Laios, Falin und Chilchuck längst alt geworden und gestorben sind, könnten noch Jahrhunderte vor ihr liegen. Diese Aussicht erklärt ihre heimliche Forschung an der Akademie und ihren Traum, die Lebensdauer aller Völker anzugleichen.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Lebensdauer und Fähigkeiten im Vergleich",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Volk",
+              "Lebensdauer",
+              "Körperbau",
+              "Stärken"
+            ],
+            [
+              "Langbeiner",
+              "Etwa 60 Jahre",
+              "Ausgewogen",
+              "Anpassung, Politik, vielseitige Kämpfer"
+            ],
+            [
+              "Halblinge",
+              "Etwa 50 Jahre",
+              "Klein, jugendlich",
+              "Sinne, Schlösser und Fallen"
+            ],
+            [
+              "Zwerge",
+              "Etwa 200 Jahre",
+              "Klein, breit, muskulös",
+              "Ausdauer, Schmiedekunst und Handwerk"
+            ],
+            [
+              "Gnome",
+              "Etwa 240 Jahre",
+              "Klein, zierlich",
+              "Gespräch mit Naturgeistern"
+            ],
+            [
+              "Elfen",
+              "Etwa 400 Jahre",
+              "Schlank, spitze Ohren",
+              "Mana, akademische Magie und Labyrinthaufsicht"
+            ],
+            [
+              "Halbelfen",
+              "Bis zu 1.000 Jahre",
+              "Ungleichmäßige Entwicklung, elfische Züge",
+              "Magisches Potenzial und außergewöhnliche Langlebigkeit"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "karakterler": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Delicious in Dungeon teilen sich vier Abenteurer ihre Mahlzeiten. Unter der Insel kreuzen sich aber auch die Wege rivalisierender Expeditionen. Eine Spezialeinheit kommt aus dem Westen. Die Menschen, die seit tausend Jahren unter einem Fluch stehen, haben eigene Gründe, Fremde willkommen zu heißen oder zu fürchten.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Die folgenden Gruppen führen dich durch Laios’ Rettungstrupp, die Teams von Kabru und Shuro und die Geschichten der Menschen im Goldenen Königreich. Fähigkeiten, Loyalitäten und spätere Enthüllungen bleiben verborgen, bis du den jeweiligen Eintrag öffnest.",
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

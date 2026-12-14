@@ -1,3 +1,6 @@
+import {localizedBooks} from "@/lib/anime/books";
+import {animeHub} from "@/lib/anime/hubs";
+import AnimeArticle from "./AnimeArticle";
 import Spoiler from "./Spoiler";
 import MeshiArticle from "./MeshiArticle";
 import {meshiBooks} from "@/lib/meshiBooks";
@@ -44,7 +47,7 @@ export function GuideHub({locale,world,crumbs}:{locale:Locale;world:string;crumb
  ][i][locale];
  return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-universe-editorial "+s.cinematicGuide} data-world={world} style={{"--hub-accent":accent,"--edition-accent":accent,"--realm-bg":themes[i],"--realm-glow":glow[i],"--edition-dark":themes[i],"--edition-panel":glow[i],"--edition-glow":["#4d5181","#415c37","#68303b","#774627","#315c8e","#417c80"][i],"--edition-line":"#657489"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={crumbs}/>
- <section className={s.cinematicHero+" "+s.guideHero} style={{backgroundImage:"linear-gradient(90deg,"+themes[i]+"ed,"+themes[i]+"55 57%,transparent),linear-gradient(0deg,"+themes[i]+",transparent 48%),url("+art+")"}} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{world==="black-clover"&&locale==="tr"?<>Black Clover<span className="sr-only">{cloverHub.title.slice(12)}</span></>:world==="frieren"&&locale==="tr"?<>Frieren<span className="sr-only">: Beyond Journey&apos;s End Evreni – Zaman, Büyü ve Unutulmuş Hatıralar</span></>:name}</h1><p>{world==="delicious-in-dungeon"&&locale==="tr"?"Dungeon Meshi · Zindan Ekolojisi, Büyü ve Gastronomi":world==="black-clover"&&locale==="tr"?"Büyü, Sınıf Çatışması ve Şeytan Anlaşmaları":world==="frieren"&&locale==="tr"?"Zaman, Büyü ve Unutulmuş Hatıralar":subtitle}</p></section>
+ <section className={s.cinematicHero+" "+s.guideHero} style={{backgroundImage:"linear-gradient(90deg,"+themes[i]+"ed,"+themes[i]+"55 57%,transparent),linear-gradient(0deg,"+themes[i]+",transparent 48%),url("+art+")"}} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{world==="black-clover"&&locale==="tr"?<>Black Clover<span className="sr-only">{cloverHub.title.slice(12)}</span></>:world==="frieren"&&locale==="tr"?<>Frieren<span className="sr-only">: Beyond Journey&apos;s End Evreni – Zaman, Büyü ve Unutulmuş Hatıralar</span></>:name}</h1><p>{world==="delicious-in-dungeon"&&locale==="tr"?"Dungeon Meshi · Zindan Ekolojisi, Büyü ve Gastronomi":world==="black-clover"&&locale==="tr"?"Büyü, Sınıf Çatışması ve Şeytan Anlaşmaları":world==="frieren"&&locale==="tr"?"Zaman, Büyü ve Unutulmuş Hatıralar":animeHub(world,locale)?.subtitle??subtitle}</p></section>
  {world==="warcraft"&&<div style={{display:"flex",gap:24,justifyContent:"center",paddingTop:16}}><Link className="dd-text-link" href={localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide")}>Warcraft Lore ↗</Link><Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>World of Warcraft ↗</Link></div>}
  <DuneTabs guide={{name,intro}} locale={locale} labels={labels} keysList={keys} rows={rows}/></div>
 }
@@ -55,10 +58,12 @@ function story(locale:Locale,world:string,slug:string){
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
  if((world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&slug.startsWith("character-"))a.body={tr:"Karakterin hikâyesi, yetenekleri ve bağlantıları. Spoiler içeren bilgileri kendin açabilirsin.",en:"Character story, abilities and connections. Reveal spoilers on demand.",de:"Geschichte, Fähigkeiten und Beziehungen. Du kannst Spoiler selbst einblenden."}[locale];
- if((world==="frieren"||world==="black-clover"||world==="delicious-in-dungeon")&&locale==="tr"&&!guide(world,"en").rows.some(r=>r.slug===slug)){
- const b=(world==="delicious-in-dungeon"?meshiBooks:world==="black-clover"?cloverBooks:books).find(r=>r.slug===slug);
+ if((world==="frieren"||world==="black-clover"||world==="delicious-in-dungeon")){
+ const b=(locale!=="tr"?localizedBooks(world,locale):world==="delicious-in-dungeon"?meshiBooks:world==="black-clover"?cloverBooks:books).find(r=>r.slug===slug);
+ if(b||slug.startsWith("character-")){
  const title=b?.seo??a.title+" | "+guide(world,locale).name+" | Zindan Günlükleri";
- return {...pageMetadata({title,description:a.body,locale,path:a.href,languages:{tr:a.href},image:a.image}),title:{absolute:title}};
+ return {...pageMetadata({title,description:a.body,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/anime/"+world+"/"+slug])),image:a.image}),title:{absolute:title}};
+ }
  }
  if(world==="delicious-in-dungeon"&&locale==="tr")a.body="Dungeon Meshi rehberi · "+a.title+". Hikâye ayrıntılarını isteğe bağlı olarak açabilirsin.";
  return pageMetadata({title:a.title+" | "+guide(world,locale).name,description:a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image});
@@ -66,6 +71,7 @@ export function guideInfo(locale:Locale,world:string,slug:string){
 export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug:string}){
  const {name,category,base:hub,keys,rows}=guide(world,locale);
  const a=story(locale,world,slug),root=universePaths[locale],labels=universeLabels[locale],back=hub+"#"+keys[a.group];
+ const localized=localizedBooks(world,locale).find(b=>b.slug===slug);
  const meshi=world==="delicious-in-dungeon"&&locale==="tr"?meshiBooks.findIndex(b=>b.slug===slug):-1;
  const clover=world==="black-clover"&&locale==="tr"?cloverBooks.find(b=>b.slug===slug):undefined;
  const book=world==="frieren"&&locale==="tr"?books.find(b=>b.slug===slug):undefined;
@@ -94,8 +100,8 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
- <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!clover&&!book&&meshi<0} locale={locale} key={slug}>
- {meshi>=0?<MeshiArticle key={slug} index={meshi} hub={hub}/>:clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
+ <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0} locale={locale} key={slug}>
+ {localized&&locale!=="tr"?<AnimeArticle key={slug} {...{locale,world,slug,hub}}/>:meshi>=0?<MeshiArticle key={slug} index={meshi} hub={hub}/>:clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
  <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
  {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
  </>}

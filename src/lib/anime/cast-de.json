@@ -1,0 +1,832 @@
+{
+  "frieren": [
+    {
+      "slug": "character-frieren",
+      "title": "Frieren",
+      "group": "Neue Gefährten",
+      "affiliation": "Neue Gefährten · Elfe · Magierin",
+      "body": "Für die über tausendjährige Frieren war der zehnjährige Feldzug eine kurze Reise.",
+      "more": "Nach Himmels Tod bricht sie nach Aureole auf, um die Menschen besser zu verstehen. Unterwegs sammelt sie kleine Alltagszauber. Jahrelang sucht sie nach Himmels Lieblingsblume. Erst nach und nach begreift sie, wie viel ihr die gemeinsame Zeit bedeutet hat."
+    },
+    {
+      "slug": "character-fern",
+      "title": "Fern",
+      "group": "Neue Gefährten",
+      "affiliation": "Neue Gefährten · Mensch · Magierin",
+      "body": "Heiter nahm die Kriegswaise Fern bei sich auf.",
+      "more": "Als Frierens Schülerin sorgt sie für einen geregelten Tagesablauf, verbirgt ihr Mana meisterhaft und wirkt Zoltraak in rascher Folge. Einst übte sie täglich, um Heiter seine Sorgen zu nehmen. Heute holt sie ihre Lehrerin aus dem Bett."
+    },
+    {
+      "slug": "character-stark",
+      "title": "Stark",
+      "group": "Neue Gefährten",
+      "affiliation": "Neue Gefährten · Mensch · Frontkämpfer",
+      "body": "Eisens Schüler kann seine Angst kaum verbergen.",
+      "more": "Trotzdem stellt er sich schützend vor seine Freunde und bringt mit einem einzigen Schlag einen Drachen zu Fall. Die Dorfbewohner erkennen seinen Mut lange vor ihm selbst."
+    },
+    {
+      "slug": "character-sein",
+      "title": "Sein",
+      "group": "Neue Gefährten",
+      "affiliation": "Neue Gefährten · Mensch · Priester",
+      "body": "Der Dorfpriester hat ein besonderes Talent dafür, Flüche zu lösen und Gifte zu neutralisieren.",
+      "more": "Er trinkt und spielt gern. Auf der Suche nach seinem Jugendfreund Gorilla-Krieger schließt er sich Frieren an. An einer Weggabelung entscheidet er sich schließlich für die Spur seines Freundes."
+    },
+    {
+      "slug": "character-himmel",
+      "title": "Himmel",
+      "group": "Frühere Heldengruppe",
+      "affiliation": "Frühere Heldengruppe · Mensch · Held",
+      "body": "Der Schwertkämpfer führte die Gruppe an, die den Dämonenkönig besiegte.",
+      "more": "Hinter seiner Freude am Posieren für Statuen steckt der Wunsch, die Erinnerung an seine Freunde zu bewahren. Sein Tod verändert Frierens Zeitgefühl. In den Geschichten der Menschen, denen er half, lebt er weiter."
+    },
+    {
+      "slug": "character-heiter",
+      "title": "Heiter",
+      "group": "Frühere Heldengruppe",
+      "affiliation": "Frühere Heldengruppe · Mensch · Priester",
+      "body": "Seine Trinkfreude brachte ihm den Spitznamen „korrupter Priester“ ein.",
+      "more": "Im Alter nimmt er Fern auf und verschafft Frieren Zeit für ihre Ausbildung. Die langwierige Aufgabe, die er seiner alten Gefährtin stellt, gibt dem Mädchen Gelegenheit, seine Eignung für die Reise zu beweisen."
+    },
+    {
+      "slug": "character-eisen",
+      "title": "Eisen",
+      "group": "Frühere Heldengruppe",
+      "affiliation": "Frühere Heldengruppe · Zwerg · Krieger",
+      "body": "Der wortkarge Eisen übersteht Gifte und Stürze aus schwindelerregender Höhe.",
+      "more": "Er lehrt Stark, dass Angst einen Krieger am Leben hält. Als ihm das Alter zusetzt, hilft er Frieren bei der Suche nach Flammes Aufzeichnungen und weist ihr den Weg nach Norden."
+    },
+    {
+      "slug": "character-flamme",
+      "title": "Flamme",
+      "group": "Gestalten der Vorzeit",
+      "affiliation": "Gestalten der Vorzeit · Mensch · Große Magierin",
+      "body": "Flamme ist eine Wegbereiterin der menschlichen Magie und Frierens Lehrerin.",
+      "more": "Sie macht die magische Ausbildung im Kaiserreich weiten Teilen der Bevölkerung zugänglich und lehrt Frieren, ihr Mana ständig zu unterdrücken. In einem Blumenfeld lebt ihr Traum von Magie für alle fort."
+    },
+    {
+      "slug": "character-serie",
+      "title": "Serie",
+      "group": "Gestalten der Vorzeit",
+      "affiliation": "Gestalten der Vorzeit · Elfe · Lebendes Grimoire",
+      "body": "Die Gründerin des Kontinentalen Magierverbands lebt seit dem mythischen Zeitalter.",
+      "more": "Der hohe Stellenwert, den sie der Macht beimisst, kollidiert mit Frierens Liebe zu Alltagszaubern."
+    },
+    {
+      "slug": "character-kraft",
+      "title": "Kraft",
+      "group": "Gestalten der Vorzeit",
+      "affiliation": "Gestalten der Vorzeit · Elf · Mönch",
+      "body": "Kraft ist älter als Frieren und hat die Erinnerung an seine eigenen Heldentaten überlebt.",
+      "more": "Als sie gemeinsam in einer Hütte im Norden überwintern, erzählt er ihr von seinem Glauben und dem Wunsch, dass sich jemand an ihn erinnert."
+    },
+    {
+      "slug": "character-guneyin-kahramani",
+      "title": "Held des Südens",
+      "group": "Gestalten der Vorzeit",
+      "affiliation": "Gestalten der Vorzeit · Mensch · Held",
+      "body": "Der legendäre Krieger zog vor Himmel nach Norden.",
+      "more": "Er konnte die Zukunft sehen, stellte sich den Sieben Weisen der Zerstörung und tötete drei von ihnen. Damit ebnete er Himmel den Weg."
+    },
+    {
+      "slug": "character-sense",
+      "title": "Sense",
+      "group": "Prüfer und Magier erster Klasse",
+      "affiliation": "Prüfer und Magier erster Klasse · Mensch · Magierin",
+      "body": "Sense leitet die zweite Prüfung in den Ruinen des Königsgrabs.",
+      "more": "Sie meidet Konflikte, kann ihr langes Haar aber gleichermaßen für Angriff und Verteidigung einsetzen."
+    },
+    {
+      "slug": "character-genau",
+      "title": "Genau",
+      "group": "Prüfer und Magier erster Klasse",
+      "affiliation": "Prüfer und Magier erster Klasse · Mensch · Magier",
+      "body": "Der unerschütterliche Prüfer leitet die erste Runde.",
+      "more": "Bei der Jagd auf eine Stille beobachtet er, wie die Teilnehmer auf Gefahr reagieren."
+    },
+    {
+      "slug": "character-lernen",
+      "title": "Lernen",
+      "group": "Prüfer und Magier erster Klasse",
+      "affiliation": "Prüfer und Magier erster Klasse · Mensch · Magier",
+      "body": "Series Schüler war der erste Magier erster Klasse.",
+      "more": "Ein Blick genügt ihm, um die Schwankungen in Frierens unterdrücktem Mana zu erkennen."
+    },
+    {
+      "slug": "character-denken",
+      "title": "Denken",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Kaiserlicher Hofmagier",
+      "body": "Der erfahrene Hofmagier möchte im Norden das Grab seiner Frau besuchen.",
+      "more": "Als sein Mana zur Neige geht, ist er jederzeit bereit, mit den Fäusten weiterzukämpfen."
+    },
+    {
+      "slug": "character-ubel",
+      "title": "Übel",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Magierin",
+      "body": "Übel kann die Zauber der Menschen erlernen, in die sie sich einfühlt.",
+      "more": "Mit Reelseiden durchtrennt sie alles, was sie sich als zerschneidbar vorstellen kann."
+    },
+    {
+      "slug": "character-land",
+      "title": "Land",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Magier",
+      "body": "Land begegnet anderen mit Distanz und Kalkül.",
+      "more": "Seine Doppelgänger sind so überzeugend, dass er für die gesamte Prüfung sein Haus im Dorf nicht verlassen muss."
+    },
+    {
+      "slug": "character-wirbel",
+      "title": "Wirbel",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Kampfmagier",
+      "body": "Wirbel ist Hauptmann im nördlichen Magierkorps.",
+      "more": "Mit Sorganeil macht er seine Gegner bewegungsunfähig. Hinter seiner rauen Art steckt viel Mitgefühl."
+    },
+    {
+      "slug": "character-kanne",
+      "title": "Kanne",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Wassermagierin",
+      "body": "Kanne kontrolliert das Wasser in ihrer Umgebung.",
+      "more": "Zur ersten Prüfung tritt sie mit Frieren und ihrer Jugendfreundin Lawine an."
+    },
+    {
+      "slug": "character-lawine",
+      "title": "Lawine",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Eismagierin",
+      "body": "Indem Lawine Wasser gefrieren lässt, schränkt sie die Trinkplätze der Stille ein.",
+      "more": "Sie streitet ständig mit Kanne, doch ihre Zauber ergänzen sich hervorragend."
+    },
+    {
+      "slug": "character-richter",
+      "title": "Richter",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Erdmagier",
+      "body": "Richter führt in Äußerst ein Geschäft für magische Gegenstände.",
+      "more": "In der Prüfung verändert er das Gelände und setzt so Kanne und Lawine unter Druck."
+    },
+    {
+      "slug": "character-laufen",
+      "title": "Laufen",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Magierin",
+      "body": "Mit Jilwer legt Laufen im Handumdrehen große Entfernungen zurück.",
+      "more": "Während der Prüfung entsteht zwischen ihr und Denken eine Vertrautheit wie zwischen Enkelin und Großvater."
+    },
+    {
+      "slug": "character-methode",
+      "title": "Methode",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Magierin",
+      "body": "Methode kennt sich mit Geistesmagie und der Bekämpfung von Dämonen aus.",
+      "more": "Für die kleine Frieren, die sie ausgesprochen niedlich findet, hat sie eine besondere Schwäche."
+    },
+    {
+      "slug": "character-edel",
+      "title": "Edel",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Geistesmagierin",
+      "body": "Edel ist auf Gedankenlesen und Hypnose spezialisiert.",
+      "more": "Bei der Begegnung mit einer Kopie von Sense zeigt sich, wie verwundbar sie gegen körperliche Angriffe ist."
+    },
+    {
+      "slug": "character-ehre",
+      "title": "Ehre",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Magierin",
+      "body": "Ehre gehört zu Wirbels Gruppe und entfesselt mit Steinen einen mächtigen Angriff.",
+      "more": "Mit Ferns Geschwindigkeit kann sie dennoch nicht mithalten."
+    },
+    {
+      "slug": "character-scharf",
+      "title": "Scharf",
+      "group": "Prüflinge",
+      "affiliation": "Prüflinge · Mensch · Magier",
+      "body": "Scharf tritt mit Wirbel und Ehre zur ersten Prüfung an.",
+      "more": "Seine Magie verwandelt Blütenblätter in scharfe Stahlklingen."
+    },
+    {
+      "slug": "character-iblis-krali",
+      "title": "Dämonenkönig",
+      "group": "Dämonen",
+      "affiliation": "Dämonen · Dämon · Herrscher",
+      "body": "Er vereinte die Dämonen unter einem Banner.",
+      "more": "Mit seinem Sturz in Ende ging der zehnjährige Feldzug der Heldengruppe zu Ende."
+    },
+    {
+      "slug": "character-aura",
+      "title": "Aura die Guillotine",
+      "group": "Dämonen",
+      "affiliation": "Dämonen · Dämonin · Sieben Weise der Zerstörung",
+      "body": "Aura raubt Kriegern mit der Waage des Gehorsams ihren freien Willen.",
+      "more": "Als sie Frierens Mana falsch einschätzt, wendet sich ihr eigener Zauber gegen sie."
+    },
+    {
+      "slug": "character-qual",
+      "title": "Qual",
+      "group": "Dämonen",
+      "affiliation": "Dämonen · Dämon · Magier",
+      "body": "Qual erfand Zoltraak.",
+      "more": "Nach achtzig Jahren wird sein Siegel gelöst. Frieren und Fern begegnen ihm mit der Abwehr, die gegen seinen eigenen Zauber entwickelt wurde."
+    },
+    {
+      "slug": "character-lugner",
+      "title": "Lügner",
+      "group": "Dämonen",
+      "affiliation": "Dämonen · Dämon · Blutmagier",
+      "body": "Auras rechte Hand tritt im Gebiet des Grafen Granat als Gesandter auf.",
+      "more": "Im Kampf lenkt er sein eigenes Blut, unterliegt aber Fern."
+    },
+    {
+      "slug": "character-linie",
+      "title": "Linie",
+      "group": "Dämonen",
+      "affiliation": "Dämonen · Dämonin · Kriegerin",
+      "body": "Linie liest den Manafluss, um die Bewegungen anderer Krieger nachzuahmen.",
+      "more": "Gegen Stark setzt sie Eisens Kampfstil ein."
+    },
+    {
+      "slug": "character-draht",
+      "title": "Draht",
+      "group": "Dämonen",
+      "affiliation": "Dämonen · Dämon · Magier",
+      "body": "Der ungeduldigste von Auras Gesandten versucht, Frieren in ihrer Zelle zu töten.",
+      "more": "Sie überwindet ihn und seine magischen Fäden in wenigen Augenblicken."
+    }
+  ],
+  "black-clover": [
+    {
+      "slug": "character-asta",
+      "title": "Asta",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Einfacher Bürger · Antimagie",
+      "body": "Asta kam ohne einen Funken Mana zur Welt und will König der Magier werden.",
+      "more": "Seine Körperkraft, sein Gespür für Ki und die Antimagie-Schwerter aus dem fünfblättrigen Grimoire, das er mit Liebe teilt, stellen die Regeln der Magie auf den Kopf."
+    },
+    {
+      "slug": "character-yami",
+      "title": "Yami Sukehiro",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Hauptmann · Dunkelheitsmagie",
+      "body": "Der Gründer und Hauptmann des Schwarzen Stiers stammt aus Hino im Osten.",
+      "more": "Als Magier der arkanen Stufe kann er mit seinem Katana Dimensionen durchtrennen."
+    },
+    {
+      "slug": "character-nacht",
+      "title": "Nacht Faust",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Adliger · Schattenmagie",
+      "body": "Der geheime Vizehauptmann spionierte jahrelang im Königreich Spade.",
+      "more": "Er hat vier Teufel mittleren Ranges an sich gebunden und bringt Asta die Teufelsvereinigung bei."
+    },
+    {
+      "slug": "character-noelle",
+      "title": "Noelle Silva",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Königshaus · Wassermagie",
+      "body": "Das Haus Silva verstieß seine jüngste Tochter, weil sie ihr gewaltiges Mana nicht beherrschte.",
+      "more": "Beim Schwarzen Stier erweckt Noelle ihr Walkürenkleid und wird eine der stärksten Angriffsmagierinnen des Reiches."
+    },
+    {
+      "slug": "character-magna",
+      "title": "Magna Swing",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Einfacher Bürger · Feuermagie",
+      "body": "Hinter der rebellischen Fassade steckt ein treuer Freund Astas.",
+      "more": "Mit einfallsreichen Feuerbällen, taktischem Geschick und Ausdauer gleicht Magna seinen kleinen Manavorrat aus."
+    },
+    {
+      "slug": "character-luck",
+      "title": "Luck Voltia",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Einfacher Bürger · Blitzmagie",
+      "body": "Der lächelnde Kampfnarr sucht ständig stärkere Gegner.",
+      "more": "Er verbindet Geschwindigkeit und feines Managespür mit der wahren Blitzmagie, die er in Heart erlernt hat."
+    },
+    {
+      "slug": "character-vanessa",
+      "title": "Vanessa Enoteca",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Hexe · Fadenmagie",
+      "body": "Yami half Vanessa bei der Flucht aus dem Hexenwald.",
+      "more": "Sie trinkt gern und hängt an ihrem Orden. Mit Rouge, dem roten Faden des Schicksals, kann sie den Tod ihrer Gefährten abwenden."
+    },
+    {
+      "slug": "character-finral",
+      "title": "Finral Roulacase",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Adliger · Raummagie",
+      "body": "Der Erbe des Hauses Vaude gerät mit seiner Familie in Konflikt, weil er Angriffsmagie ablehnt.",
+      "more": "Im Gruppenkampf ist er unentbehrlich, denn er versetzt Verbündete augenblicklich an jeden benötigten Ort."
+    },
+    {
+      "slug": "character-gauche",
+      "title": "Gauche Adlai",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Ehemaliger Adliger · Spiegelmagie",
+      "body": "Der ehemalige Häftling vergöttert seine kleine Schwester Marie.",
+      "more": "Mithilfe von Spiegelbildern verschießt er blitzschnelle Lichtstrahlen und erschafft Kopien seiner Verbündeten."
+    },
+    {
+      "slug": "character-charmy",
+      "title": "Charmy Pappitson",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Mensch und Zwerg · Baumwoll- und Speisemagie",
+      "body": "Die kleine, fröhliche Charmy isst ständig.",
+      "more": "Ihre Gerichte füllen die Manavorräte des Ordens rasch wieder auf. Als ihr zwergisches Erbe erwacht, kann sie feindliche Zauber verschlingen und in eigenes Mana umwandeln."
+    },
+    {
+      "slug": "character-grey",
+      "title": "Grey",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Bürgerliche · Verwandlung und Transmutation",
+      "body": "Aus großer Schüchternheit verbarg Grey sich lange in der Gestalt eines riesigen Mannes.",
+      "more": "Ihre Magie kann die Beschaffenheit von Stoffen verändern und verletztes Gewebe wiederherstellen."
+    },
+    {
+      "slug": "character-gordon",
+      "title": "Gordon Agrippa",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Adliger · Gift- und Fluchmagie",
+      "body": "Hinter dem unheimlichen Äußeren und der flüsternden Stimme steckt ein freundlicher Mensch, der an seinen Gefährten hängt.",
+      "more": "Sein Wissen über die Abwehr von Flüchen entscheidet über den Erfolg gefährlicher Einsätze."
+    },
+    {
+      "slug": "character-henry",
+      "title": "Henry Legolant",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Adliger · Kombinationsmagie",
+      "body": "Der Besitzer des beweglichen Hauptquartiers hielt sich jahrelang verborgen, weil er zum Überleben anderen Mana entziehen muss.",
+      "more": "Zum Schutz des Ordens verwandelt er dessen Zuhause in eine riesige Kampfmaschine."
+    },
+    {
+      "slug": "character-zora",
+      "title": "Zora Ideale",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Einfacher Bürger · Asche- und Fallenmagie",
+      "body": "Der maskierte Stratege verachtet korrupte Adlige.",
+      "more": "Seine raffinierten magischen Fallen werfen Angriffe mit doppelter Kraft zurück."
+    },
+    {
+      "slug": "character-secre",
+      "title": "Secre Swallowtail (Nero)",
+      "group": "Schwarzer Stier",
+      "affiliation": "Schwarzer Stier · Adlige · Siegelmagie",
+      "body": "Asta kannte sie lange als Nero, den Vogel auf seinem Kopf.",
+      "more": "Fünf Jahrhunderte zuvor half sie Lumiere, dem ersten König der Magier. Verbotene Magie zeichnete sie mit Hörnern, dem Weg. Die Jahrhunderte überdauerte sie in Vogelgestalt."
+    },
+    {
+      "slug": "character-julius",
+      "title": "Julius Novachrono",
+      "group": "König der Magier und Goldene Morgendämmerung",
+      "affiliation": "König der Magier und Goldene Morgendämmerung · 28. König der Magier · Zeitmagie",
+      "body": "Der mächtige und beliebte Herrscher begeistert sich wie ein Kind für seltene Zauber.",
+      "more": "Er kann die Zeit anhalten, beschleunigen und zurückdrehen. Im Kampf gegen Patry verbraucht er fast seine gesamte Kraft, um das Reich zu retten, und kehrt im Körper eines Dreizehnjährigen zurück."
+    },
+    {
+      "slug": "character-yuno",
+      "title": "Yuno",
+      "group": "König der Magier und Goldene Morgendämmerung",
+      "affiliation": "König der Magier und Goldene Morgendämmerung · Vizehauptmann der Goldenen Morgendämmerung · Windmagie und Sylph",
+      "body": "Astas Jugendfreund und Rivale besitzt ein vierblättriges Grimoire.",
+      "more": "Der Windgeist Sylph erwählt den hochbegabten Magier. Später erfährt er, dass er Yuno Grinberryall ist, der verschollene Prinz von Spade."
+    },
+    {
+      "slug": "character-william",
+      "title": "William Vangeance",
+      "group": "König der Magier und Goldene Morgendämmerung",
+      "affiliation": "König der Magier und Goldene Morgendämmerung · Hauptmann der Goldenen Morgendämmerung · Weltenbaummagie",
+      "body": "Viele sehen in dem geheimnisvollen Hauptmann den nächsten König der Magier.",
+      "more": "Er teilte seinen Körper mit dem Elfen Patry. Nach der Wiedergeburt der Elfen wird er bei der Verteidigung des Reiches gegen Spade entführt."
+    },
+    {
+      "slug": "character-mimosa",
+      "title": "Mimosa Vermillion",
+      "group": "König der Magier und Goldene Morgendämmerung",
+      "affiliation": "König der Magier und Goldene Morgendämmerung · Goldene Morgendämmerung · Pflanzenmagie",
+      "body": "Noelles Cousine aus dem Haus Vermillion ist die verlässlichste Heilerin ihres Ordens.",
+      "more": "Sie schließt Wunden rasch und weist ihren Gefährten mit Zaubern den Weg, die die Umgebung erfassen."
+    },
+    {
+      "slug": "character-klaus",
+      "title": "Klaus Lunettes",
+      "group": "König der Magier und Goldene Morgendämmerung",
+      "affiliation": "König der Magier und Goldene Morgendämmerung · Goldene Morgendämmerung · Stahlmagie",
+      "body": "Der disziplinierte Adlige blickt zunächst auf einfache Leute herab.",
+      "more": "Gemeinsame Einsätze mit Asta und Yuno machen ihn zu einem ihrer entschiedensten Fürsprecher."
+    },
+    {
+      "slug": "character-langris",
+      "title": "Langris Vaude",
+      "group": "König der Magier und Goldene Morgendämmerung",
+      "affiliation": "König der Magier und Goldene Morgendämmerung · Ehemaliger Vizehauptmann der Goldenen Morgendämmerung · Raummagie",
+      "body": "Finrals jüngerer Bruder beherrscht die offensive Raummagie.",
+      "more": "Seine verheerenden Angriffe tilgen alles aus dem Raum, was sie berühren."
+    },
+    {
+      "slug": "character-nozel",
+      "title": "Nozel Silva",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Hauptmann des Silbernen Adlers · Quecksilbermagie",
+      "body": "Noelles älterer Bruder begegnet ihr mit eisiger Strenge.",
+      "more": "Dahinter steht sein Versuch, sie vor dem Fluch zu schützen, der ihre Mutter Acier Silva das Leben kostete."
+    },
+    {
+      "slug": "character-fuegoleon",
+      "title": "Fuegoleon Vermillion",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Hauptmann des Roten Löwen · Feuermagie",
+      "body": "Ehre, Führungsstärke und Gerechtigkeitssinn verschaffen ihm den Respekt der anderen Ritter.",
+      "more": "Nach dem Erwachen aus dem Koma erwählt ihn der Feuergeist Salamander und verleiht ihm ungeahnte Kraft."
+    },
+    {
+      "slug": "character-mereoleona",
+      "title": "Mereoleona Vermillion",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Haus Vermillion · Feuermagie",
+      "body": "Fuegoleons ältere Schwester lebt in der Wildnis und gilt als ungekrönte, unbesiegte Löwin.",
+      "more": "Sie verbindet die Manazone mit ihren Faustschlägen. Ihre körperliche und magische Kraft reicht aus, um es allein mit einer Armee aufzunehmen."
+    },
+    {
+      "slug": "character-leopold",
+      "title": "Leopold Vermillion",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Roter Löwe · Feuermagie",
+      "body": "Fuegoleons jüngerer Bruder ist Astas feuriger Rivale.",
+      "more": "In Heart lernt er, Runen anzuordnen, und macht rasch Fortschritte."
+    },
+    {
+      "slug": "character-charlotte",
+      "title": "Charlotte Roselei",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Hauptfrau der Blauen Rose · Dornenmagie",
+      "body": "Die stolze und mächtige Charlotte bewundert Yami insgeheim.",
+      "more": "Er half ihr, den Fluch ihrer Familie zu überwinden."
+    },
+    {
+      "slug": "character-jack",
+      "title": "Jack the Ripper",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Hauptmann der Grünen Gottesanbeterin · Schnittmagie",
+      "body": "Der unberechenbare Hauptmann stammt aus einfachen Verhältnissen und lebt für den Kampf.",
+      "more": "Mit der Zeit passen sich seine Klingen der gegnerischen Magie an und durchschneiden ihre Abwehr."
+    },
+    {
+      "slug": "character-dorothy",
+      "title": "Dorothy Unsworth",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Hauptfrau des Korallenpfaus · Traummagie",
+      "body": "Dorothy verschläft fast den ganzen Tag.",
+      "more": "Im Wachzustand kann sie Gegner in der Glamour World gefangen halten, wo alles Wirklichkeit wird, was sie sich vorstellt."
+    },
+    {
+      "slug": "character-rill",
+      "title": "Rill Boismortier",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Hauptmann des Wasserhirsches · Malereimagie",
+      "body": "Mit neunzehn ist das junge Ausnahmetalent bereits Hauptmann.",
+      "more": "Sein Pinsel erweckt die Elemente und Geschöpfe seiner Bilder zum Leben."
+    },
+    {
+      "slug": "character-kaiser",
+      "title": "Kaiser Granvorka",
+      "group": "Hauptleute und Königshäuser",
+      "affiliation": "Hauptleute und Königshäuser · Hauptmann des Lila Orcas · Wirbelmagie",
+      "body": "Der erfahrene Verteidigungsspezialist übernimmt nach einem Korruptionsskandal die Führung.",
+      "more": "Er gilt als der größte Schild des Königreichs."
+    },
+    {
+      "slug": "character-dante",
+      "title": "Dante Zogratis",
+      "group": "Spade und die Dunkle Triade",
+      "affiliation": "Spade und die Dunkle Triade · Körpermagie und Luciferos Schwerkraft",
+      "body": "Der Anführer der Dunklen Triade hält das Böse für den Kern der menschlichen Natur.",
+      "more": "Mit Schwerkraftmagie und seiner nahezu grenzenlosen Regeneration bringt er Yami und Asta an ihre Grenzen."
+    },
+    {
+      "slug": "character-vanica",
+      "title": "Vanica Zogratis",
+      "group": "Spade und die Dunkle Triade",
+      "affiliation": "Spade und die Dunkle Triade · Blutmagie und Megiculas Flüche",
+      "body": "Vanica liebt das Chaos und den Kampf gegen starke Gegner.",
+      "more": "Durch ihren Pakt mit Megicula trägt sie die Verantwortung für Acier Silvas Tod und den Fluch auf Königin Lolopechka."
+    },
+    {
+      "slug": "character-zenon",
+      "title": "Zenon Zogratis",
+      "group": "Spade und die Dunkle Triade",
+      "affiliation": "Spade und die Dunkle Triade · Knochenmagie und Beelzebubs Raummagie",
+      "body": "Das kühlste und berechnendste Mitglied der Triade stürmt das Hauptquartier der Goldenen Morgendämmerung.",
+      "more": "Zenon entführt William Vangeance und fügt Yuno die schwerste Niederlage seines Lebens zu."
+    },
+    {
+      "slug": "character-lolopechka",
+      "title": "Königin Lolopechka",
+      "group": "Königreich Heart",
+      "affiliation": "Königreich Heart · Wassermagie und Undine",
+      "body": "Die gütige, aber ungeschickte Königin von Heart beschützt durch ihren Pakt mit dem Wassergeist Undine das gesamte Land.",
+      "more": "Auf ihr lastet ein tödlicher Fluch Megiculas."
+    },
+    {
+      "slug": "character-gaja",
+      "title": "Gaja",
+      "group": "Königreich Heart",
+      "affiliation": "Königreich Heart · Geisterwächter · Blitzmagie",
+      "body": "Hearts stärkster Geisterwächter schützt die Königin in unverbrüchlicher Treue.",
+      "more": "Er unterrichtet die Magier aus Clover in der Manamethode."
+    },
+    {
+      "slug": "character-mars",
+      "title": "Mars",
+      "group": "Diamond und unabhängige Gebiete",
+      "affiliation": "Diamond und unabhängige Gebiete · Diamond · Kristall- und Feuermagie",
+      "body": "Experimente vereinten zwei Grimoires für diesen mächtigen Krieger.",
+      "more": "Nach einer Begegnung mit Asta im Dungeon schwört er, Diamond von innen heraus zu verändern."
+    },
+    {
+      "slug": "character-cadi-kralicesi",
+      "title": "Hexenkönigin",
+      "group": "Diamond und unabhängige Gebiete",
+      "affiliation": "Diamond und unabhängige Gebiete · Hexenwald · Blutmagie",
+      "body": "Vanessas Mutter herrscht uneingeschränkt über den Hexenwald.",
+      "more": "Sie löst den uralten Fluch auf Astas Armen und versucht anschließend, die Antimagie unter ihre Kontrolle zu bringen."
+    },
+    {
+      "slug": "character-lumiere",
+      "title": "Lumiere Silvamillion Clover",
+      "group": "Elfen und legendäre Gestalten",
+      "affiliation": "Elfen und legendäre Gestalten · Erster König der Magier · Lichtmagie",
+      "body": "Vor fünf Jahrhunderten suchte die legendäre Gestalt aus Clover Frieden zwischen Menschen und Elfen.",
+      "more": "Nach dem Sieg über den uralten Dämon wurde Lumiere in Stein versiegelt. Ein letztes Mal erwacht er, um Zagred zu besiegen."
+    },
+    {
+      "slug": "character-licht",
+      "title": "Licht",
+      "group": "Elfen und legendäre Gestalten",
+      "affiliation": "Elfen und legendäre Gestalten · Anführer der Elfen · Schwertmagie",
+      "body": "Licht gehörten einst das vierblättrige Grimoire und die Schwerter, die Asta heute führt.",
+      "more": "Beim Massaker vor fünfhundert Jahren opferte er sich, um Zagred aufzuhalten."
+    },
+    {
+      "slug": "character-patry",
+      "title": "Patry / Patolli",
+      "group": "Elfen und legendäre Gestalten",
+      "affiliation": "Elfen und legendäre Gestalten · Elf · Lichtmagie",
+      "body": "Der junge Elf erwacht in William Vangeances Körper und gründet das Kalte Auge der weißen Nacht, um sich an der Menschheit zu rächen.",
+      "more": "Als er die Wahrheit erfährt, kämpft er zur Wiedergutmachung auf der Seite der Lebenden."
+    },
+    {
+      "slug": "character-ucuncu-goz",
+      "title": "Drittes Auge",
+      "group": "Elfen und legendäre Gestalten",
+      "affiliation": "Elfen und legendäre Gestalten · Rhya, Vetto und Fana",
+      "body": "Patrys drei treueste elfische Befehlshaber versetzen Clover schwere Schläge.",
+      "more": "Rhya kopiert Zauber, Vetto beherrscht Bestienmagie und Fana gebietet über Feuer und Salamander."
+    },
+    {
+      "slug": "character-liebe",
+      "title": "Liebe",
+      "group": "Teufel der Unterwelt",
+      "affiliation": "Teufel der Unterwelt · Niedriger Rang · Antimagie",
+      "body": "Der Teufel in Astas fünfblättrigem Grimoire wurde in der Unterwelt wegen seines fehlenden Manas gequält.",
+      "more": "Astas Mutter Licita zog ihn liebevoll auf. Nach ihrem Tod schwor er, alle Teufel zu vernichten, und erweckte die Antimagie."
+    },
+    {
+      "slug": "character-zagred",
+      "title": "Zagred",
+      "group": "Teufel der Unterwelt",
+      "affiliation": "Teufel der Unterwelt · Hoher Rang · Wortseelenmagie",
+      "body": "Dieser verschlagene Teufel lässt seine Worte Wirklichkeit werden.",
+      "more": "Er plante sowohl das Massaker an den Elfen vor fünfhundert Jahren als auch die Krise um ihre Wiedergeburt."
+    },
+    {
+      "slug": "character-lucifero",
+      "title": "Lucifero",
+      "group": "Teufel der Unterwelt",
+      "affiliation": "Teufel der Unterwelt · Oberster Teufel · Schwerkraftmagie",
+      "body": "Der mächtige Teufelskönig herrscht in der tiefsten Ebene der Unterwelt.",
+      "more": "Er leiht Dante Zogratis seine Kraft."
+    },
+    {
+      "slug": "character-megicula",
+      "title": "Megicula",
+      "group": "Teufel der Unterwelt",
+      "affiliation": "Teufel der Unterwelt · Oberster Teufel · Fluchmagie",
+      "body": "Megicula steht am Ursprung der Fluchmagie.",
+      "more": "Durch Vanica Zogratis greift dieser Teufel in die Welt ein."
+    },
+    {
+      "slug": "character-beelzebub",
+      "title": "Beelzebub",
+      "group": "Teufel der Unterwelt",
+      "affiliation": "Teufel der Unterwelt · Oberster Teufel · Raummagie",
+      "body": "Beelzebub gehört zu den drei Herrschern der Unterwelt.",
+      "more": "Er verleiht Zenon Zogratis die Macht der Raummagie."
+    }
+  ],
+  "delicious-in-dungeon": [
+    {
+      "slug": "character-laios",
+      "title": "Laios Touden",
+      "group": "Laios’ Gruppe",
+      "affiliation": "Laios’ Gruppe · Langbeiner · Kämpfer und Anführer",
+      "body": "Laios kehrt ins Labyrinth zurück, um seine Schwester Falin zu retten.",
+      "more": "Im Umgang mit Menschen ist er unbeholfen, doch über Anatomie und Verhalten von Monstern weiß er fast alles. In seinem Schwert Kensuke lebt ein Weichtier aus einer lebenden Rüstung."
+    },
+    {
+      "slug": "character-marcille",
+      "title": "Marcille Donato",
+      "group": "Laios’ Gruppe",
+      "affiliation": "Laios’ Gruppe · Halbelfe · Magierin",
+      "body": "Die begabte Akademieabsolventin ist Falins engste Freundin.",
+      "more": "Anfangs ekelt sie sich vor Monstergerichten, doch bald ist sie aus der Gruppe kaum wegzudenken. Als sie Falin mit verbotener alter Magie wiederbelebt, werden die Westelfen auf sie aufmerksam."
+    },
+    {
+      "slug": "character-chilchuck",
+      "title": "Chilchuck Tims",
+      "group": "Laios’ Gruppe",
+      "affiliation": "Laios’ Gruppe · Halbling · Schlösser und Fallen",
+      "body": "Chilchuck wirkt kindlich, ist aber ein erfahrener Profi von 29 Jahren und Vater dreier Kinder.",
+      "more": "Er trennt Beruf und Privatleben strikt. Mit scharfen Sinnen und feinem Fingerspitzengefühl bewahrt er seine Gefährten vor tödlichen Fallen."
+    },
+    {
+      "slug": "character-senshi",
+      "title": "Senshi",
+      "group": "Laios’ Gruppe",
+      "affiliation": "Laios’ Gruppe · Zwerg · Koch und Kämpfer",
+      "body": "Nach über zehn Jahren im Labyrinth beherrscht Senshi die Monsterküche meisterhaft.",
+      "more": "Mit einem Topf aus Adamant und einem Mithrilmesser bereitet er ausgewogene Mahlzeiten zu. Seine Küche zeugt von tiefem Respekt vor dem Ökosystem und seiner Nahrungskette."
+    },
+    {
+      "slug": "character-falin",
+      "title": "Falin Touden",
+      "group": "Laios’ Gruppe",
+      "affiliation": "Laios’ Gruppe · Langbeinerin · Heilerin",
+      "body": "Laios’ sanftmütige, einfühlsame Schwester besitzt ein außergewöhnliches Talent für Magie.",
+      "more": "Sie opfert sich, um die Gruppe vor dem roten Drachen zu retten. Nachdem alte Magie sie mithilfe von Drachenfleisch ins Leben zurückholt, verwandelt der verrückte Magier sie in eine riesige Chimäre."
+    },
+    {
+      "slug": "character-izutsumi",
+      "title": "Izutsumi",
+      "group": "Laios’ Gruppe",
+      "affiliation": "Laios’ Gruppe · Tiermensch · Ninja",
+      "body": "Alte Magie verband die Seelen eines Menschen und einer großen Katze gewaltsam miteinander.",
+      "more": "Die verfluchte junge Kämpferin flieht aus Shuros Gefolge und schließt sich Laios an, um den Fluch zu brechen und frei zu sein."
+    },
+    {
+      "slug": "character-shuro",
+      "title": "Shuro",
+      "group": "Shuros Gruppe und frühere Gefährten",
+      "affiliation": "Shuros Gruppe und frühere Gefährten · Toshiro Nakamoto · Langbeiner und Samurai",
+      "body": "Der adlige Krieger aus dem östlichen Archipel liebt Falin und kehrt mit seinem Gefolge zurück, um sie zu retten.",
+      "more": "Laios übersieht seit Langem seine stillen Signale. Der Konflikt bricht offen aus, als Shuro erfährt, wie alte Magie Falin zurückgebracht hat."
+    },
+    {
+      "slug": "character-namari",
+      "title": "Namari",
+      "group": "Shuros Gruppe und frühere Gefährten",
+      "affiliation": "Shuros Gruppe und frühere Gefährten · Zwergin · Kriegerin",
+      "body": "Wegen der Schulden ihrer Familie verlässt Namari Laios’ Gruppe und nimmt eine bezahlte Stelle als Leibwächterin des Forschers Tansu an.",
+      "more": "Sie kennt sich mit Waffen und Metallurgie aus."
+    },
+    {
+      "slug": "character-maizuru",
+      "title": "Maizuru",
+      "group": "Shuros Gruppe und frühere Gefährten",
+      "affiliation": "Shuros Gruppe und frühere Gefährten · Langbeinerin · Magierin und Erzieherin",
+      "body": "Die strenge Magierin aus dem Osten hat Shuro aufgezogen und ist ihm treu ergeben.",
+      "more": "Sie verwendet Papierwesen namens Shikigami und belegte Izutsumi einst mit einem Gehorsamsfluch."
+    },
+    {
+      "slug": "character-inutade",
+      "title": "Inutade",
+      "group": "Shuros Gruppe und frühere Gefährten",
+      "affiliation": "Shuros Gruppe und frühere Gefährten · Tade · Ogerkriegerin",
+      "body": "Die hochgewachsene Ogerin in Shuros Gefolge besitzt außergewöhnliche Körperkraft.",
+      "more": "Dabei ist sie ausgesprochen gutgläubig und sanftmütig."
+    },
+    {
+      "slug": "character-hien-ve-benichidori",
+      "title": "Hien und Benichidori",
+      "group": "Shuros Gruppe und frühere Gefährten",
+      "affiliation": "Shuros Gruppe und frühere Gefährten · Langbeinerinnen · Ninja",
+      "body": "Die beiden Kämpferinnen dienen Shuro im Verborgenen.",
+      "more": "Sie lesen Spuren und erkunden den Weg."
+    },
+    {
+      "slug": "character-kabru",
+      "title": "Kabru",
+      "group": "Kabrus Gruppe",
+      "affiliation": "Kabrus Gruppe · Langbeiner · Anführer und Kämpfer",
+      "body": "Der charismatische Kabru durchschaut Menschen mühelos.",
+      "more": "Anders als Laios hasst er Monster und interessiert sich für menschliche Beweggründe. Als Kind verlor er seine Familie bei einer Katastrophe in einem Labyrinth. Im Goldenen Königreich will er eine Wiederholung verhindern."
+    },
+    {
+      "slug": "character-rinsha",
+      "title": "Rinsha",
+      "group": "Kabrus Gruppe",
+      "affiliation": "Kabrus Gruppe · Rin · Langbeinerin und Magierin",
+      "body": "Die aufbrausende, aber loyale Rinsha übernimmt die Angriffsmagie der Gruppe.",
+      "more": "Insgeheim schwärmt sie für Kabru."
+    },
+    {
+      "slug": "character-mickbell",
+      "title": "Mickbell",
+      "group": "Kabrus Gruppe",
+      "affiliation": "Kabrus Gruppe · Halbling · Fallenspezialist",
+      "body": "Der listige Halbling denkt meist zuerst an sich.",
+      "more": "Seinen Partner Kuro beschützt er mit einem Eifer, der bisweilen an Besitzdenken grenzt."
+    },
+    {
+      "slug": "character-kuro",
+      "title": "Kuro",
+      "group": "Kabrus Gruppe",
+      "affiliation": "Kabrus Gruppe · Kobold · Krieger",
+      "body": "Der wortkarge Krieger verfügt über einen außergewöhnlichen Geruchssinn.",
+      "more": "Mickbell hält er unerschütterlich die Treue."
+    },
+    {
+      "slug": "character-holm",
+      "title": "Holm",
+      "group": "Kabrus Gruppe",
+      "affiliation": "Kabrus Gruppe · Gnom · Magier",
+      "body": "Holm verständigt sich nach gnomischer Tradition mit Naturgeistern.",
+      "more": "Besonders gut beherrscht er Wiederbelebung und unterstützende Magie."
+    },
+    {
+      "slug": "character-daya",
+      "title": "Daya",
+      "group": "Kabrus Gruppe",
+      "affiliation": "Kabrus Gruppe · Zwergin · Kriegerin",
+      "body": "Daya kämpft in der ersten Reihe.",
+      "more": "Sie bringt Erfahrung und eine pragmatische Sicht in die Gruppe ein."
+    },
+    {
+      "slug": "character-mithrun",
+      "title": "Mithrun",
+      "group": "Westelfen und Kanarienvögel",
+      "affiliation": "Westelfen und Kanarienvögel · Elf · Hauptmann",
+      "body": "Bei einer früheren Katastrophe in einem Labyrinth verlor der rätselhafte Hauptmann ein Auge und einen Teil eines Ohrs.",
+      "more": "Gefühle und selbst elementare Bedürfnisse sind ihm fast völlig abhandengekommen. Ihn treibt eine unerbittliche Fixierung auf die Herren der Labyrinthe an."
+    },
+    {
+      "slug": "character-pattadol",
+      "title": "Pattadol",
+      "group": "Westelfen und Kanarienvögel",
+      "affiliation": "Westelfen und Kanarienvögel · Elfe · Wächterin und Stellvertreterin",
+      "body": "Die junge Offizierin aus adligem Haus hält sich streng an die Vorschriften.",
+      "more": "Die verurteilten Mitglieder der Kanarienvögel unter Kontrolle zu halten, bringt sie oft an ihre Grenzen."
+    },
+    {
+      "slug": "character-fleki-ve-ekibi",
+      "title": "Fleki, Lycion, Cithis und Otta",
+      "group": "Westelfen und Kanarienvögel",
+      "affiliation": "Westelfen und Kanarienvögel · Elfen · Mitglieder der Kanarienvögel",
+      "body": "Diese Elfen wurden wegen alter Magie oder anderer schwerer Vergehen verurteilt und verbüßen ihre Strafe im Labyrinth.",
+      "more": "Fleki ruft Vertraute, Lycion verwandelt sich in ein Tier, Cithis wirkt Illusionen und Otta ist auf Diebstahl und Erkundung spezialisiert."
+    },
+    {
+      "slug": "character-thistle",
+      "title": "Thistle",
+      "group": "Goldenes Königreich und Bewohner des Labyrinths",
+      "affiliation": "Goldenes Königreich und Bewohner des Labyrinths · Elf · Verrückter Magier und Herr des Labyrinths",
+      "body": "Vor tausend Jahren war Thistle Hofnarr und Magier des Goldenen Königreichs.",
+      "more": "Besessen vom Schutz seines Königs und der Stadt, bannte er das Reich mit verbotener alter Magie unter die Erde. Er kann das Labyrinth augenblicklich umgestalten und selbst den roten Drachen beherrschen."
+    },
+    {
+      "slug": "character-delgal",
+      "title": "König Delgal",
+      "group": "Goldenes Königreich und Bewohner des Labyrinths",
+      "affiliation": "Goldenes Königreich und Bewohner des Labyrinths · Langbeiner · König",
+      "body": "Der Herrscher des versunkenen Goldenen Königreichs kam an die Oberfläche, um sein Volk vom Fluch der Unsterblichkeit zu erlösen.",
+      "more": "Wer den verrückten Magier besiegte, sollte sein Reich erhalten."
+    },
+    {
+      "slug": "character-yaad",
+      "title": "Yaad",
+      "group": "Goldenes Königreich und Bewohner des Labyrinths",
+      "affiliation": "Goldenes Königreich und Bewohner des Labyrinths · Langbeiner · Stadtführer",
+      "body": "König Delgals Enkel führt Besucher durch die Goldene Stadt auf der fünften Ebene.",
+      "more": "Er erzählt Laios und seinen Gefährten die wahre Geschichte der vergangenen tausend Jahre."
+    },
+    {
+      "slug": "character-tansu",
+      "title": "Ehepaar Tansu",
+      "group": "Goldenes Königreich und Bewohner des Labyrinths",
+      "affiliation": "Goldenes Königreich und Bewohner des Labyrinths · Gnome · Forscherpaar",
+      "body": "Das wohlhabende Gnomenpaar untersucht gemeinsam mit der Inselverwaltung das ökologische Gleichgewicht und den Magiefluss im Labyrinth.",
+      "more": "Namari und die Zwillinge Kiki und Kaka dienen ihnen als Leibwächter."
+    },
+    {
+      "slug": "character-zon-ve-leed",
+      "title": "Zon und Leed",
+      "group": "Goldenes Königreich und Bewohner des Labyrinths",
+      "affiliation": "Goldenes Königreich und Bewohner des Labyrinths · Orks · Geschwister",
+      "body": "Zon führt den Orkstamm auf der zweiten Ebene an.",
+      "more": "Leed ist seine Schwester. Nach dem anfänglichen Streit mit Laios’ Gruppe entsteht beim Brotbacken mit Senshi und beim gemeinsamen Essen unerwartetes Vertrauen."
+    }
+  ]
+}

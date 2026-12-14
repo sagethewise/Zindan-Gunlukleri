@@ -1,0 +1,86 @@
+{
+  "frieren": [
+    {
+      "slug": "buyu-sistemi-rehberi",
+      "title": "Magie in Frieren: Vorstellungskraft, Mana und Magieschulen",
+      "seo": "Magie in Frieren: Mana, Vorstellungskraft und Zoltraak",
+      "description": "Wie wirken Magier in Frieren Zauber, wie unterdrücken sie Mana und wie erforschen sie Zoltraak? Entdecke Volksmagie, Dämonen und die Magie der Göttin."
+    },
+    {
+      "slug": "aureole-ve-kita-haritasi",
+      "title": "Was ist Aureole? Frierens Kontinent und die zehnjährige Reise",
+      "seo": "Aureole und Ende: Frierens Weg durch den Kontinent",
+      "description": "Folge der Route von der Zentralregion zum nördlichen Hochplateau und erfahre, warum Frieren in Ende den Ruheort der Seelen sucht."
+    },
+    {
+      "slug": "iblisler-ve-dogasi",
+      "title": "Warum sehen Dämonen in Frieren wie Menschen aus und sprechen wie sie?",
+      "seo": "Frierens Dämonen: Warum sprechen sie wie Menschen?",
+      "description": "Erfahre, welche Rolle Mitgefühl und Mana bei Dämonen spielen, wer die Sieben Weisen der Zerstörung sind und woher Frierens Beiname stammt."
+    },
+    {
+      "slug": "kita-buyu-birligi-ve-sinavlar",
+      "title": "Serie, der Kontinentale Magierverband und die Prüfung erster Klasse",
+      "seo": "Frieren: Serie und die Prüfung für Magier erster Klasse",
+      "description": "Entdecke die drei Prüfungen in Äußerst, das Privileg der Magier erster Klasse und den Streit zwischen Serie und Frieren über den Sinn der Magie."
+    }
+  ],
+  "black-clover": [
+    {
+      "slug": "dort-krallik-ve-harita",
+      "title": "Die vier Königreiche von Black Clover und das Land der Sonne",
+      "seo": "Black Clover: Die vier Königreiche und Hino",
+      "description": "Entdecke Geografie, Herrschaftsformen, Streitkräfte und magische Traditionen von Clover, Diamond, Heart, Spade und Hino."
+    },
+    {
+      "slug": "grimoire-ve-buyu-sistemi",
+      "title": "Magie in Black Clover: Grimoires, Antimagie und fortgeschrittene Techniken",
+      "seo": "Black Clover: Grimoires, Mana und Antimagie",
+      "description": "Was bedeuten die Blätter auf einem Grimoire? Entdecke das fünfblättrige Kleeblatt, die Manazone, die arkane Stufe und die vier großen Geister."
+    },
+    {
+      "slug": "buyu-sovalyesi-birlikleri",
+      "title": "Die neun magischen Ritterorden in Black Clover, ihre Hauptleute und Ränge",
+      "seo": "Black Clover: Ritterorden, Hauptleute und Ränge",
+      "description": "Lerne alle neun Orden von Clover kennen. So funktionieren Aufnahmeprüfung, Verdienststerne und Beförderungen auf dem Weg zum König der Magier."
+    },
+    {
+      "slug": "seytanlar-ve-qliphoth-agaci",
+      "title": "Teufel, der Baum des Qliphoth und die Wiedergeburt der Elfen",
+      "seo": "Black Clover: Teufel, Qliphoth und die Elfen",
+      "description": "Erkunde die sieben Ebenen der Unterwelt, Teufelspakte und die verbotene Magie hinter einer fünfhundert Jahre alten Tragödie."
+    }
+  ],
+  "delicious-in-dungeon": [
+    {
+      "slug": "zindan-katmanlari-ve-ekosistem",
+      "title": "Das Labyrinth des Goldenen Königreichs: Ebenen und Ökosysteme",
+      "seo": "Dungeon Meshi: Sechs Ebenen des Goldenen Königreichs",
+      "description": "Folge der Wirtschaft der Insel durch sechs Ebenen des Goldenen Königreichs. Wie gedeihen Wälder und riesige Raubtiere ohne Tageslicht?"
+    },
+    {
+      "slug": "diriltme-ve-buyu-sistemi",
+      "title": "Wiederbelebung und die Regeln der alten Magie in Dungeon Meshi",
+      "seo": "Dungeon Meshi: Wiederbelebung und alte Magie",
+      "description": "Warum spielt der Ort bei einer Wiederbelebung eine Rolle? Vergleiche elfische und gnomische Magie, die Grenzen der Heilung und den Preis alter Rituale."
+    },
+    {
+      "slug": "canavar-biyolojisi-ve-mutfak",
+      "title": "Monsterbiologie im Labyrinth: Nahrungsketten und Küche",
+      "seo": "Dungeon Meshi: Monsterbiologie und Kochkunst",
+      "description": "Entdecke die Biologie von lebenden Rüstungen, Mimiken und dem roten Drachen. Wie liest Senshi die Nahrungskette und macht aus Begegnungen Mahlzeiten?"
+    },
+    {
+      "slug": "irklar-ve-kanaryalar",
+      "title": "Die Völker von Dungeon Meshi: Lebensdauer, Elfen und Kanarienvögel",
+      "seo": "Dungeon Meshi: Völker, Westelfen und Kanarienvögel",
+      "description": "Wie prägt die Lebensdauer die Politik? Wer zieht die Grenze zwischen Mensch und Monster und warum entsenden die Westelfen die Kanarienvögel?"
+    },
+    {
+      "slug": "karakterler",
+      "title": "Figuren aus Delicious in Dungeon: Gruppen, Kanarienvögel und Bewohner",
+      "seo": "Dungeon Meshi: Figuren und Abenteurergruppen",
+      "description": "Lerne Laios’ Gefährten, Shuros Gefolge, Kabrus Gruppe, die Kanarienvögel und die Bewohner des Goldenen Königreichs kennen. Öffne jedes Profil einzeln."
+    }
+  ]
+}

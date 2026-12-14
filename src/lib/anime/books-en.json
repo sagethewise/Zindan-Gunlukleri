@@ -1,0 +1,86 @@
+{
+  "frieren": [
+    {
+      "slug": "buyu-sistemi-rehberi",
+      "title": "Magic in Frieren: Visualization, Mana and Schools of Magic",
+      "seo": "Frieren’s Magic System: Mana, Visualization and Zoltraak",
+      "description": "Learn how Frieren’s mages visualize spells, suppress mana and study Zoltraak. Explore folk spells, demons, the Goddess and magic from the mythical era."
+    },
+    {
+      "slug": "aureole-ve-kita-haritasi",
+      "title": "What Is Aureole? Frieren’s Continent and the Ten-Year Journey",
+      "seo": "Aureole and Ende: Frieren’s Route Across the Continent",
+      "description": "Trace the route from the Central Lands to the Northern Plateau and find out why Frieren seeks the resting place of souls in Ende."
+    },
+    {
+      "slug": "iblisler-ve-dogasi",
+      "title": "Why Do Demons in Frieren Look and Sound Human?",
+      "seo": "Frieren’s Demons: Why Do They Speak Like Humans?",
+      "description": "Explore the role of empathy and mana among demons, the Seven Sages of Destruction and the origin of the name Frieren the Slayer."
+    },
+    {
+      "slug": "kita-buyu-birligi-ve-sinavlar",
+      "title": "Serie, the Continental Magic Association and the First-Class Mage Exam",
+      "seo": "Frieren: Serie and the First-Class Mage Exam",
+      "description": "Discover the three tests in Äußerst, the privilege Serie grants first-class mages and the difference between her philosophy and Frieren’s."
+    }
+  ],
+  "black-clover": [
+    {
+      "slug": "dort-krallik-ve-harita",
+      "title": "The Four Kingdoms of Black Clover and the Land of the Sun",
+      "seo": "Black Clover Map Guide: The Four Kingdoms and Hino",
+      "description": "Explore Clover, Diamond, Heart, Spade and Hino through their geography, governments, military traditions and schools of magic."
+    },
+    {
+      "slug": "grimoire-ve-buyu-sistemi",
+      "title": "Black Clover Magic: Grimoires, Anti Magic and Advanced Techniques",
+      "seo": "Black Clover: Grimoires, Mana and Anti Magic",
+      "description": "What do the leaves of a grimoire mean? Discover the five-leaf clover, Mana Zone, Arcane Stage and the four great spirits."
+    },
+    {
+      "slug": "buyu-sovalyesi-birlikleri",
+      "title": "Black Clover’s Nine Magic Knight Squads, Captains and Ranks",
+      "seo": "Black Clover: Magic Knight Squads, Captains and Ranks",
+      "description": "Meet all nine squads of the Clover Kingdom. Learn how the entrance exam, merit stars and promotions work on the road to Wizard King."
+    },
+    {
+      "slug": "seytanlar-ve-qliphoth-agaci",
+      "title": "Devils, the Tree of Qliphoth and the Reincarnation of the Elves",
+      "seo": "Black Clover: Devils, Qliphoth and the History of the Elves",
+      "description": "Explore the seven levels of the underworld, devil contracts and the forbidden magic behind a tragedy five hundred years ago."
+    }
+  ],
+  "delicious-in-dungeon": [
+    {
+      "slug": "zindan-katmanlari-ve-ekosistem",
+      "title": "The Golden Kingdom’s Dungeon: A Floor Guide and Map of Its Ecosystems",
+      "seo": "Dungeon Meshi: Six Floors of the Golden Kingdom",
+      "description": "Follow the island economy underground through six floors of the Golden Kingdom. Discover what keeps forests and giant predators alive without daylight."
+    },
+    {
+      "slug": "diriltme-ve-buyu-sistemi",
+      "title": "Resurrection and the Rules of Ancient Magic in Dungeon Meshi",
+      "seo": "Dungeon Meshi: Resurrection and Ancient Magic",
+      "description": "Why does location matter when a healer tries to bring someone back? Compare elven and gnomish magic, the limits of healing and the cost of ancient rituals."
+    },
+    {
+      "slug": "canavar-biyolojisi-ve-mutfak",
+      "title": "Dungeon Monster Biology: Food Chains and the Kitchen",
+      "seo": "Dungeon Meshi: Monster Biology and Cooking",
+      "description": "Explore the biology behind living armor, mimics and the red dragon. Discover how Senshi reads the food chain and turns encounters into meals."
+    },
+    {
+      "slug": "irklar-ve-kanaryalar",
+      "title": "Peoples of Dungeon Meshi: Lifespans, Elves and the Canaries",
+      "seo": "Dungeon Meshi: Peoples, Western Elves and the Canaries",
+      "description": "Explore how lifespans shape politics, who draws the line between people and monsters and why the western elves send the Canaries into dungeons."
+    },
+    {
+      "slug": "karakterler",
+      "title": "Delicious in Dungeon Character Guide: Parties, Canaries and Dungeon Residents",
+      "seo": "Dungeon Meshi Characters and Adventuring Parties",
+      "description": "Meet Laios’s companions, Shuro’s retainers, Kabru’s party, the Canaries and the inhabitants of the Golden Kingdom. Open each profile separately."
+    }
+  ]
+}

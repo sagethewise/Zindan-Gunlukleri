@@ -1,3 +1,6 @@
+import {animeHub} from "@/lib/anime/hubs";
+import {pageMetadata} from "@/lib/seo";
+import {universePaths} from "@/lib/i18n";
 import Universes from "@/components/Universes";
 import {pairs,worldParams,worldTitle} from "@/lib/universe-catalog";
 export const dynamicParams=false;
@@ -5,6 +8,11 @@ export function generateStaticParams(){return worldParams()}
 type Props={params:Promise<{id:string;world:string}>};
 export async function generateMetadata({params}:Props){
  const {id,world}=await params;
+ const info=id==="anime"?animeHub(world,"de"):undefined;
+ if(info){
+  const suffix="/hub/anime/"+world;
+  return {...pageMetadata({title:info.seo,description:info.description,locale:"de",path:universePaths.de+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),image:"/images/universes/"+world+(world==="frieren"?".svg":".webp")}),title:{absolute:info.seo}};
+ }
  return {title:worldTitle("de",world,pairs.find(p=>p.id===id&&p.world===world)?.name??"")+" | Dungeon Diaries"};
 }
 export default async function Page({params}:Props){

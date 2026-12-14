@@ -1,0 +1,2833 @@
+{
+  "buyu-sistemi-rehberi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Frieren: Beyond Journey’s End, the craft of casting fireballs and raising shields is constantly changing. Mages can study a spell, test its workings and expand its reach through imagination. In just eighty years, a forbidden killing spell that once terrified an entire continent can become a basic technique taught in a novice’s first lesson.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "What sets a mage’s limits? Can a greater reserve of mana guarantee victory, or can the mind bend the rules? Start with the image a mage holds in mind before casting.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The fundamental rule of visualization",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "You cannot achieve through magic what you cannot picture. That single rule puts psychology at the heart of a contest that might otherwise look like a simple comparison of mana reserves.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Even a mage with immense power and the right spell can fail if the intended effect seems impossible. Formal training can reinforce that doubt. Someone who knows exactly why enchanted armor resists a blade may be unable to imagine a cut passing through it. Instinct can lead another mage to a different conclusion.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Übel’s technique",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Übel thinks of the things scissors cut every day, like hair and cloth. Hundreds of protective spells on a cloak do little to change the image in her mind. She sees fabric and can picture it coming apart without the slightest hesitation.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Sensing and concealing mana",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Living beings give off mana. Trained mages sense it as an aura and use it to estimate the strength of those around them. Age and years of practice usually increase a mage’s reserves. How much of that reserve another mage can sense is a separate question.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Flamme’s lesson",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Flamme, a founder of human magic, taught Frieren an unusual survival skill. She was to keep suppressing her mana even when no enemy was in sight. Demons measure rank and an opponent’s strength by the mana on display. To them, hiding power is humiliating and irrational.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren trains herself to show only a fraction of her reserves throughout her waking life. The constant concentration pays off when an enemy lets its guard down. This centuries-long deception is one reason demons came to call her Frieren the Slayer.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Four traditions of magic",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "One way to understand magic on the continent is to group it by origin and by how its practitioners pass it on.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Human and folk magic",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Building on Flamme’s work, generations of human mages have developed a systematic way of studying spells, expressing them as formulas and recording them in grimoires. A book might preserve a battlefield technique or a humble trick that makes a day’s work easier.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Demon magic",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A demon may devote an entire lifetime to perfecting one technique rooted in its own nature. Humans often describe effects beyond the reach of their current understanding as curses. Without knowing the mechanism, they have little hope of undoing the effect.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Goddess magic and the scriptures",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Priests such as Heiter and Sein draw on ancient scripture to heal, purge poison, lift curses and support the body. Reading the text alone is insufficient. The practitioner needs an innate aptitude, and human scholars still cannot fully explain how these spells work.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Magic of the mythical era",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Some arts predate written human history and strain what modern practitioners consider possible. Many seem impossible to reproduce. Serie, founder of the Continental Magic Association, is a living repository of techniques that might otherwise have vanished.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The history of Zoltraak",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Few spells show the speed of human adaptation as clearly as Zoltraak. Its history spans most of a human lifetime, yet only a brief interval for Frieren.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Facing Qual",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Eighty years ago Qual, the Elder Sage of Corruption, devised Zoltraak. It cut through defensive magic and resistant armor like paper. Known as the spell that kills humans, it left the hero’s party unable to defeat its inventor. They sealed him away.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "While Qual lay sealed, human researchers took the spell apart. They developed modern defensive magic made of hexagonal panels to stop it, then adapted its structure for use against demons. The result became a standard offensive spell.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "When Qual returns, even a young apprentice like Fern can counter his signature attack in seconds. A succession of short human lives has achieved something his long isolation concealed from him.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Why collect seemingly useless spells?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "One of the continent’s strongest mages delights in sweetening sour grapes, cleaning bronze statues and conjuring fields of flowers. These are the small wonders Frieren hunts for in village grimoires.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Himmel and the flowers",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Serie considers the hobby a waste of time. Frieren carries on Flamme’s belief that magic should bring people small joys in peacetime. The spell that makes a field of flowers helped persuade Himmel to invite her along on the very journey that ended the Demon King’s reign.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "aureole-ve-kita-haritasi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Frieren, geography keeps a record of time. Familiar places reveal what survival, peace and the passing of generations have changed. Roughly eighty years after the ten-year campaign to defeat the Demon King, Frieren walks north again with a very different purpose.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Aureole lies at the far edge of the continent, if it exists at all. What separates the quiet towns of the Central Lands from the perilous Northern Plateau? The two great journeys cross at a series of places that help answer that question.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Aureole, the resting place of souls, and the mystery of Ende",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "At the northern tip of the continent lies Ende, the site of the Demon King’s castle. People speak of a place there called Aureole, the resting place of souls, sometimes simply called heaven. For centuries most people, including many mages, regarded it as a legend.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The purpose of the journey",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Frieren’s teacher, the great mage Flamme, left notes describing how she reached Ende and spoke directly with the souls of the dead. Her account gives Frieren a reason to take the old story seriously.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "At Himmel’s funeral Frieren wept when she realized how little she had learned about him. Reading Flamme’s notes gives her a new aim. She sets out with Fern, later joined by Stark, hoping to talk to Himmel once more. The same land where the Demon King’s castle once awaited them might now let her hear the voice of the friend who walked there beside her.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "From the Central Lands to the Northern Plateau",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Three belts of country shape the journey. Winters lengthen, settlements thin out and travel grows more dangerous with each stage north.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "1. Central Lands",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mild weather, fertile plains and forests make this the safest stretch. The royal capital in the Strahl region was the political center where the heroes began their campaign and returned in triumph. Himmel spent his final years there.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "After the Demon King’s defeat the danger from demons receded sharply. Here lie the settlement where Heiter raised Fern and the ancient forest where Flamme hid her notes.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "2. Northern Lands",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "In this transition zone, winters are harsh and monsters still raid the countryside. The Village of the Sword and Count Granat’s domain bear traces of the earlier campaign. Along the roads, each statue of Himmel brings Frieren back to a particular moment.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Äußerst, the city of magic, is among the last major centers before the plateau. Here the Continental Magic Association holds an exam that will determine whether the party can continue north.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "3. Northern Plateau and Ende",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Beyond Äußerst the ground rises into a freezing wilderness. To reach Ende at the continent’s northern tip the travelers must cross the plateau.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Why is a first-class mage required?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Roughly eighty years after the war, powerful demons and surviving commanders still threaten northern settlements. Mountain creatures can kill even veteran warriors and skilled mages. With long distances between towns, help is rarely close at hand.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Every group entering the plateau must therefore travel with at least one first-class mage. Securing passage is the reason Frieren and Fern enter the three-stage examination in Äußerst.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Two journeys along the same roads",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren, Fern and Stark often walk the routes Frieren took with Himmel, Heiter and Eisen some eighty years earlier. In ten years of fighting their way north the heroes saved entire villages. People also remember the smaller kindnesses Himmel showed them.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The second journey may take another decade. This time Frieren lingers in towns she once hurried through. Flowers around a statue, a repaired bridge and the grandchildren of villagers they saved all show how far Himmel’s influence reached.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Stops along the way",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Qual’s village",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In the northern Central Lands the inventor of Zoltraak spent eighty years under seal. Here Fern faces a real demon for the first time.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Count Granat’s domain",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Aura the Guillotine and her army besiege this strategic stronghold in the Northern Lands. Frieren reveals her true mana and defeats Aura here.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Village of the Sword",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The legendary Hero’s Sword still stands in the stone. Even though Himmel could not draw it, he declared he would save the world anyway.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Events in Äußerst",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The first-class mage exam brings Frieren face to face with Serie. Fern earns the title that opens the route to the Northern Plateau for the group.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Regions at a glance",
+          "rows": []
+        },
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Region",
+              "Terrain and climate",
+              "Risk",
+              "Key sites"
+            ],
+            [
+              "Central Lands",
+              "Mild plains and forests",
+              "Low, largely peaceful",
+              "Strahl capital, Flamme’s forest"
+            ],
+            [
+              "Northern Lands",
+              "Cool, long winters",
+              "Moderate to high",
+              "Village of the Sword, Granat, Äußerst"
+            ],
+            [
+              "Northern Plateau",
+              "High, frozen mountains",
+              "Very high, escort required",
+              "Border posts, imperial lands"
+            ],
+            [
+              "Ende and Aureole",
+              "Far north",
+              "Unknown, potentially extreme",
+              "Demon King’s castle, resting place of souls"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "iblisler-ve-dogasi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Modern fantasy often casts demons as a misunderstood people with a tragic past, or a political force humans could negotiate with. Frieren: Beyond Journey’s End tests that expectation with the sound of a child calling for help.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "When a demon smiles, offers peace or begs for help, a human instinctively stops to listen. Frieren says that brief hesitation is all the opening a predator needs. How did demons come to resemble us so closely?",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "A human face and voice as an evolutionary lure",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren traces demons back to monsters that lured people into the darkness by crying out for rescue. Human features and a command of language made approaching prey easier. A creature can learn which words make someone lower a blade without sharing the feelings behind them.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The village and the envoys",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The words “mother” and “father” reveal the gap. When a little demon caught in a village cries for its mother, the villagers hesitate. Demons grow up on their own from birth. The child has learned that people spare it when they hear this one word.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Lügner mentions his father to Count Granat, who lost a son. The count believes the envoy knows the same grief. Lügner can choose exactly the right words without feeling that loss himself. That is what makes the absence of empathy so difficult to detect.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "How mana determines rank",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Demons are intensely individualistic. Yet they know at a glance who gives orders in an army. The mana a demon radiates announces both its power and its standing.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A demon displays mana as proudly as a human might display wealth or a noble title. Suppressing it continuously would seem degrading. Assuming an opponent feels the same way leaves a dangerous blind spot.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Specialized abilities",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Many demons dedicate their lives to mastering a single spell. Lügner’s control of blood and Linie’s ability to read a fighter’s movements illustrate two very different paths to mastery.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "The Seven Sages of Destruction and the Demon King’s army",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Seven Sages of Destruction were among the elite commanders serving the Demon King. Aura gives us our closest look at their power in the first season.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Aura the Guillotine",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Aura’s spell",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Aura places her soul and her opponent’s on the Scales of Obedience. Whoever possesses more mana takes command of the other’s will. Confident in the mana she accumulated over centuries, Aura has built an army of headless warriors.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Qual, Elder Sage of Corruption",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Qual’s story",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Qual holds a distinct place in the army as the inventor of Zoltraak, a spell that pierced the defenses of the day. Unable to defeat him, the heroes sealed him away. When the seal breaks, Fern shows just how far human magic has come in eighty years.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Lügner, Linie and Draht",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The envoys’ mission",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Aura’s three subordinates come to Count Granat’s domain as peace envoys. They must win his confidence to bring down the barrier guarding the city. Diplomacy offers a way to open the gates from inside.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Why do demons call her Frieren the Slayer?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Humans remember the quiet, absent-minded elf in the party that defeated the Demon King. Demons know her as the mage who has slain more of their kind than any other. Two habits explain the fear behind her name.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Frieren’s encounter with Aura",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "A thousand years of deception",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Flamme’s technique of suppressing mana is part of Frieren’s daily life. Aura sees only a small reserve and confidently invokes the scales. When Frieren releases her full mana the balance reverses. Aura falls victim to her own spell.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Acting without hesitation",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "At the city gates Frieren sees the danger behind the envoys’ impeccable manners. The words demons use to make humans hesitate lose their force against an elf who has listened to them for a millennium.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "kita-buyu-birligi-ve-sinavlar": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "For centuries, magic passed from masters to apprentices. In the modern era the Continental Magic Association measures ability against shared standards. Its examination in the northern city of Äußerst decides whether Frieren’s party can travel on to the Northern Plateau.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The ancient elf Serie, founder of the association, teaches successful candidates a spell from her own collection. Why would a mage with more than a thousand years of experience struggle with her test? The answer lies in what each elf wants from magic.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The association’s origins and purpose",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Serie has lived since the mythical era. She founded the association about thirty years after the Demon King’s defeat, roughly fifty years before Frieren takes the exam.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Few people still recognize some of the credentials issued during the war. The association established common ranks to show which assignments a mage could undertake. Even recognizing the old emblem Frieren presents at registration requires an expert.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The demon army has scattered, but surviving units and powerful monsters still threaten travelers. The escort requirement on the Northern Plateau gives a certificate immediate practical value.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Ranks and privileges",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The association ranks mages from ninth to first class. Only a few dozen on the continent have reached the top. The exam takes place once every three years.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "First-class mages can accompany groups across the Northern Plateau on the way to Ende. Their standing qualifies them for especially dangerous assignments. Some, including Genau and Sense, also evaluate new candidates.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Serie’s privilege",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Each successful candidate may choose any spell Serie has collected over thousands of years and learn it directly from her. Fern surprises Serie by asking for a spell to clean her traveling clothes and leave them smelling fresh.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Three stages of the first-class exam",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The exam tests cooperation, survival, strategy and resolve alongside raw mana. Applicants normally need at least fifth-class certification. Historical credentials such as Frieren’s Holy Emblem are also accepted.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "1. Genau and the hunt for a Stille",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Genau divides the candidates into teams of three in a forest enclosed by a barrier. Each must catch a Stille, a bird sensitive to mana that can reach the speed of sound. At sunset the following day it must be in a cage and all three teammates must be alive.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Solving the first test",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Keeping the bird away from rival teams is as hard as catching it. Frieren, Kanne and Lawine study where it drinks. Lawine freezes the lake, while Frieren conceals her mana and waits beside a puddle. In the final clash Frieren breaks the barrier. Rain reaches the arena again and gives Kanne water to control.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "2. Sense and the Ruins of the King’s Tomb",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Sense asks the candidates to reach the deepest chamber of a dungeon no expedition has conquered. Breaking an escape bottle summons a golem to rescue the bearer. Accepting that help means elimination.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The secret of the ruins",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Spiegel, the water-mirror monster below, copies the mana, spells and fighting style of every mage who enters. Beyond their own doubles, candidates must face a replica of Frieren guarding the final chamber.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Fern knows that her teacher briefly loses track of mana while casting. Frieren occupies her own copy and Fern exploits that fleeting opening. Their plan lets the candidates reach the final room and conquer the ruins for the first time.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "3. Serie’s interview",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "More candidates than expected survive the ruins. Serie replaces the planned practical test with individual interviews. Visualization now concerns the candidates themselves. Standing before Serie, can they picture themselves as first-class mages? Serie trusts her intuition, judging their ambition and how they carry themselves in her presence.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Exam results",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Fern, Denken, Übel, Land, Wirbel and Methode earn the title. Serie fails Frieren and bars her from association premises for a thousand years.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Exam stages at a glance",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Tasks and skills",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Stage",
+              "Examiner",
+              "Task",
+              "Skills"
+            ],
+            [
+              "1",
+              "Genau",
+              "Catch a Stille by sunset",
+              "Teamwork, combat tactics and mana control"
+            ],
+            [
+              "2",
+              "Sense",
+              "Reach the last chamber",
+              "Exploration, crisis management and facing replicas"
+            ],
+            [
+              "3",
+              "Serie",
+              "Individual interview",
+              "Ambition, resilience and visualization"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Serie and Frieren: a weapon or a passion?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Serie taught Flamme, who in turn taught Frieren. The spells each values most reveal the differences across three generations. Raised in the conflicts of the mythical era, Serie sees magic as immense power best entrusted to gifted, ambitious minds. She thinks Frieren has squandered a millennium on trifles like the flower-field spell.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Frieren keeps Flamme’s dream alive. Magic can touch ordinary lives. What the flowers meant to Himmel cannot be measured by their use in battle. Fern’s choice of a laundry spell belongs to that same tradition.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Fern and Serie",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "For all her disdain for Flamme’s dream of peace, Serie remembers each pupil’s favorite spell centuries later. Fern notices the minute fluctuations in Serie’s suppressed mana during the interview. So impressed is Serie that she offers to take Frieren’s apprentice as her own. In one exchange we see both the distance between the elves and their unexpected closeness.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "dort-krallik-ve-harita": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Four kingdoms dominate the main continent of Black Clover. Their emblems mirror the suits of a deck of cards. A border can separate two entirely different ideas about who deserves power, how a child should learn magic and what a country owes its people.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Follow the regions of wild magic that draw the borders of the continent. Then look beyond the eastern sea to Hino, where even the way people record a spell is different.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Natural borders and strong magic regions",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The four kingdoms cannot simply march into one another’s territory. In places where natural mana runs wild, hostile terrain and extreme weather repel armies. Even skilled mages must protect their bodies from the pressure of the surrounding magic. These regions divide the kingdoms and give ambitious knights a place to test their limits.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Seabed Temple, the Witches’ Forest, Yultim Volcano and the Gravito Rock Zone show the range of these environments. Natural fortresses and hidden dungeons shelter unusual communities, rare magical resources and secrets that attract explorers despite the risks.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Clover: a kingdom divided by birth",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The main setting of the story enjoys fertile land and a mild climate. Its people possess an extraordinary variety of magical attributes, yet birth and inherited mana still shape where they live and whose voice carries weight.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Three regions, three experiences of the kingdom",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Noble Realm surrounds the capital. Royal families and powerful nobles with large reserves of mana live close to the institutions that rule the country. In the Common Realm beyond it, merchants, artisans and other citizens sustain the everyday economy of towns and villages.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Forsaken Realm lies at the outer edge. Poor villages such as Hage, where Asta and Yuno grew up, have fewer resources and little political influence. People born there often face contempt before anyone has seen what they can do.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Two seats of power",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "King Augustus Kira Clover XIII is the official sovereign. In a crisis much of the public looks to the Wizard King, who commands the nine Magic Knight squads. The path to that office rests on merit and achievements in battle rather than royal succession.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Diamond: scarcity and military research",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Northeast of Clover, the Diamond Kingdom struggles with dry, barren land and scarce resources. Expansion promises supplies the country lacks. Military strength and magical research have become closely entwined in its efforts to keep pace with its neighbors.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Experiments in Diamond",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Researchers subject children with magical potential to brutal competition and experiments designed to produce powerful soldiers. The fusion of grimoires can grant one fighter access to two attributes. Mars and his crystal and fire spells show the human cost of that program.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Eight Shining Generals are Diamond’s elite commanders. Even their presence cannot prevent a devastating defeat when Spade attacks with devil power. Diamond loses much of its territory.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Heart: nature and the water spirit",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "In the tropical south, forests and rivers teem with natural mana. The Heart Kingdom has built its magical culture around working with this abundance. Its landscape forms part of the country’s defenses.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The water spirit Undine has served successive queens for centuries. Through her bond with Undine, Queen Lolopechka can watch over and protect an entire country. The Spirit Guardians defend its regions and teach the techniques that make such close cooperation with nature possible.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mana Method draws runes with the mana already present in the environment. Their arrangement gives a spell instructions and extends what a caster can accomplish with personal reserves alone.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Spade: a frozen northern power",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Spade occupies much of the north. Mountains and punishing winters make it hard to enter and harder to supply. Its distance from the other kingdoms helps conceal the scale of developments within its borders.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The history of Spade",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Grinberryall dynasty once ruled the kingdom. Dante, Vanica and Zenon Zogratis seized power and established the dictatorship of the Dark Triad. Their forces include Dark Disciples who receive a fraction of the devils’ power.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Triad’s contracts make expansion a threat to more than neighboring states. The Tree of Qliphoth could connect the underworld to the living world. Opening its gates would put the entire continent at risk.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Beyond the continent: Hino, the Land of the Sun",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Manga • Life and magic in Hino",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Far east across stormy seas lies the island country where Yami Sukehiro was born. Its distance from the four kingdoms has allowed a distinct political order and magical vocabulary to develop.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Practitioners of yojutsu use scrolls in place of grimoires. Warriors learn to read ki, the subtle signs of a living body. Zetten concentrates the user’s power and releases it in a sudden burst, making precision and timing as important as the size of one’s reserves.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Shogun Ryuya Ryudo watches over Hino with his all-seeing eye, Tengentsu. The Ryuzen Seven, the land’s seven strongest warriors, stand at the heart of its defense.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Comparing the five lands",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Governments and military forces",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Land",
+              "Climate",
+              "Government",
+              "Defense",
+              "Magical tradition"
+            ],
+            [
+              "Clover",
+              "Mild, fertile",
+              "Crown and Wizard King",
+              "Nine squads",
+              "Diverse attributes, Mana Zone"
+            ],
+            [
+              "Diamond",
+              "Dry, barren",
+              "Military monarchy",
+              "Eight Shining Generals",
+              "Experiments, fused grimoires"
+            ],
+            [
+              "Heart",
+              "Tropical, rich in mana",
+              "Queen and Undine",
+              "Spirit Guardians",
+              "Mana Method and natural runes"
+            ],
+            [
+              "Spade",
+              "Frozen mountains",
+              "Dark Triad dictatorship",
+              "Dark Disciples",
+              "Devil contracts, forbidden magic"
+            ],
+            [
+              "Hino",
+              "Eastern islands",
+              "Shogun Ryuya Ryudo",
+              "Ryuzen Seven",
+              "Yojutsu scrolls, ki and Zetten"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "grimoire-ve-buyu-sistemi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Black Clover a magical attribute is usually part of a person from birth. A child can show signs of fire, water or a rarer gift long before receiving a book. How that gift develops depends on training, experience and the grimoire that eventually chooses its owner.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The ceremony at fifteen marks a turning point. To understand what makes Asta different, it helps to follow a typical mage from that first book to the most advanced forms of mana control.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "How a grimoire chooses a mage",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A grimoire allows its owner to shape an innate attribute into complex, individual spells. At the annual March ceremony, fifteen-year-olds gather in grimoire towers. A book flies to the person it has chosen. Neither wealth nor a family’s wishes can dictate that choice.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Most pages are blank at first. Training, profound emotion and the need to protect someone in a crisis can cause new spells to appear. The book grows with its owner. Another person cannot ordinarily take it and use the spells, and when the owner dies it normally disintegrates. Exceptional grimoires complicate that rule.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Kingdom emblems and clover leaves",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The covers bear the emblem of their kingdom, a clover, diamond, heart or spade. On an ordinary Clover grimoire, the three leaves stand for faith, hope and love. A fourth or fifth leaf changes the meaning of the emblem dramatically.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The secret of four and five leaves",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The fourth leaf holds good luck. Such books are exceptionally rare. The first Wizard King Lumiere, the elf leader Licht and Yuno are among those chosen by one. When the owner of a four-leaf grimoire falls into the depths of despair, the book can change and grow a fifth leaf.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A devil can dwell in the fifth leaf. The black grimoire that comes to Asta carries a history stretching back five hundred years. Its survival after its earlier owner’s death is one clue to that history.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Asta and the absence of mana",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mana flows through living things, yet Asta was born unable to use it. He cannot cast even the simplest ordinary spell. The condition that made him an outsider also gives him an unusual relationship with the force in his grimoire.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Where Anti Magic comes from",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Liebe, the devil inside the book, generates an energy that cancels magic on contact. Anti Magic can break down a spell or strip away its effects. A mage whose strength relies on mana risks having that mana drained. Asta has none to lose and has built the physical strength needed to carry the heavy swords through which this power flows.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Abilities Asta gains later",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The broad Demon-Slayer Sword cuts spells and can reflect them with its flat. The Demon-Dweller Sword absorbs allied magic and sends it back out as a wave of energy.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Demon-Destroyer Sword severs the link between a spell and its continuing effects, which can undo lingering enchantments. The Demon-Slasher Katana entrusted to Asta by Captain Yami lets him project Anti Magic over great distances.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Advanced mana techniques",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A knight’s rank alone tells you little about how they control magic. The crucial question is where their mana comes from and how far beyond their body they can direct it.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Mana Skin",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A thin, continuous layer of personal mana protects the body from extreme conditions. Strong magic regions make useful training grounds because even a brief lapse in concentration exposes the caster to the environment.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Mana Zone",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The mage extends control into the surrounding natural mana. Within this space a spell may originate behind an opponent or above the caster. Heightened perception also makes movement easier to anticipate and lets skilled users maneuver in the air.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Mana Method and True Magic",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Heart’s mages use natural mana to arrange runes that tell a spell to pursue a target or grow in size. With enough natural power, True Magic produces the actual element, such as real lightning, instead of a magical imitation.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Spirit Magic",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Four great spirits embody the classical elements. A spirit chooses a compatible mage. As their bond grows, a mage can draw on the spirit’s reserves and eventually unite with it through Spirit Dive.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The spirits and their partners",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Sylph, the wind spirit, chooses Yuno. Salamander, the fire spirit, bonds with Fuegoleon. Undine, the water spirit, protects Queen Lolopechka and Heart. Gnome represents earth, the fourth element.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Reading ki",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ki relies on physical senses. Breathing, muscle tension, the direction of a gaze and subtle movements reveal an opponent’s next action even when their mana is imperceptible.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Who reads ki?",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Yami brought the technique from Hino and taught it to Asta. It gives a fighter who cannot sense mana a way to anticipate attacks and locate opponents he cannot see.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Stages nine to zero and the Arcane Stage",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Heart classifies combat potential from nine down to zero. The Arcane Stage describes abilities that bend natural laws and fall outside that scale. The following examples are comparisons, not automatic equivalents of Clover’s military ranks.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Stages and examples",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Stage",
+              "Typical level",
+              "Use against enemies"
+            ],
+            [
+              "9–7",
+              "Beginners and ordinary citizens",
+              "Everyday spells, little combat power"
+            ],
+            [
+              "6–4",
+              "Regular Magic Knights",
+              "Regional missions and routine encounters"
+            ],
+            [
+              "3–1",
+              "Senior knights and elite nobles",
+              "Destructive spells and advanced control"
+            ],
+            [
+              "0",
+              "Captains and Spirit Guardians",
+              "Peak natural magic may still fail to kill a high-ranking devil permanently"
+            ],
+            [
+              "Arcane",
+              "Abilities beyond natural laws",
+              "Dark, World Tree, Time, Fate and Anti Magic can threaten high-ranking devils"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "buyu-sovalyesi-birlikleri": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In Clover, a talented mage can earn attention at court, but the honor of serving under the Wizard King comes through the Magic Knights. Nine squads guard the borders, investigate dungeons, protect villages and respond to threats inside the kingdom.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The names below reflect the captains as the squads are introduced. You can reveal powers, changes of command and later developments separately. The exceptional popularity of one squad or the terrible reputation of another makes more sense once you understand how stars work.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The entrance exam and merit stars",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "After receiving a grimoire at fifteen, a citizen can enter the annual selection exam. Candidates demonstrate control of mana, flight, accuracy, creative uses of their attributes and the ability to face another mage. The captains watch how each applicant responds when a familiar technique fails.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "At the end the captains raise their hands for candidates they want. Several raised hands give the applicant a choice of squads. No hands means no place that year. A captain can recognize potential the standard tests overlook.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Successful missions earn stars for the squad. Failure or misconduct can bring black stars that reduce its score. At the annual Star Awards Festival the squad with the highest total takes first place. A spectacular victory can still be costly if it leaves half a town in ruins.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The nine squads and their captains",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Each squad defends the same kingdom, but a recruit’s daily life depends on the family traditions, leadership and fighting style of the squad that takes them in.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "1. Black Bulls",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Yami Sukehiro welcomes outcasts, commoners, former prisoners and troublesome talents rejected by noble families. Their habit of leaving destruction behind earns them penalties and the worst reputation in the kingdom.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Yami channels Dark Magic through his katana. His ability to reach beyond ordinary magical boundaries puts him in the Arcane Stage.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Vice-captain",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Nacht Faust serves as vice-captain and uses Shadow Magic.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "2. Golden Dawn",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain William Vangeance leads one of Clover’s newest and most prestigious squads. Its members come almost entirely from the high nobility. For years they have dominated the Star Awards Festival.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "William uses World Tree Magic. Its branching structure lets him cast over a vast area.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Vice-captain",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Yuno succeeds Langris Vaude as vice-captain of the Golden Dawn.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Manga • A power revealed later",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Alongside Wind Magic, Yuno can also use Star Magic.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "3. Silver Eagles",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Nozel Silva belongs to the royal house that leads this elite squad. Pride in noble blood, a rigid hierarchy and exacting discipline shape recruitment. Commoners rarely gain entry.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Nozel uses Mercury Magic to form shifting defenses and precise attacks.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "4. Crimson Lion Kings",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Fuegoleon Vermillion leads the squad associated with Clover’s other great royal family. The Lions value courage, honor and the will to fight above pedigree. Many members favor direct attacks and the fire element.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Fuegoleon commands Fire Magic and is chosen by the fire spirit Salamander.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Squad history",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "When Fuegoleon falls into a coma, his older sister Mereoleona temporarily assumes command.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "5. Blue Rose Knights",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Charlotte Roselei leads a disciplined squad known for strategy and coordinated action. Most members are women. The few men in the squad generally run errands or perform support duties.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Charlotte controls the battlefield with Briar Magic.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "6. Green Praying Mantises",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Jack the Ripper grew up a commoner and cares little for ancestry. He recruits for raw fighting talent. The Mantises favor aggressive, unpredictable combat and give individual fighters considerable freedom.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Jack’s Slash Magic adapts to the defenses it encounters until his blades can cut through them.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "7. Coral Peacocks",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Dorothy Unsworth spends almost all her time asleep. Its members bring an unusual degree of imagination to magic.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Awake, Dorothy uses Dream Magic to trap opponents in Glamour World, where her imagination determines what becomes real. That makes her one of the most dangerous captains to confront.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Vice-captain",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Vice-captain Kirsch Vermillion handles much of the mysterious squad’s daily business.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "8. Purple Orcas",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Gueldre Poizot is the first commander we meet at the head of the Purple Orcas.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Gueldre uses Permeation Magic.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Squad history",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Gueldre is removed on charges of treason and corruption. Kaiser Granvorka takes over. Known as the kingdom’s greatest shield, he works to rebuild trust after scandals involving bribery and illicit trade.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Powers in later episodes",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Kaiser Granvorka specializes in defensive Vortex Magic.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "9. Aqua Deer",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Rill Boismortier is just nineteen, the youngest captain in the kingdom’s history. The squad has a relaxed, artistic atmosphere that encourages improvisation. Julius Novachrono also commanded an earlier incarnation of this squad before becoming Wizard King.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captain’s power",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Rill’s Painting Magic brings the creatures and elements he paints into the world.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Squad comparison",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Captains and powers",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Squad",
+              "Captain",
+              "Specialty",
+              "Recruits"
+            ],
+            [
+              "Black Bulls",
+              "Yami Sukehiro",
+              "Dark Magic, Anti Magic, unpredictable power",
+              "Outcasts, commoners and misfit prodigies"
+            ],
+            [
+              "Golden Dawn",
+              "William Vangeance",
+              "High mana, discipline, mission record",
+              "Elite nobles with Yuno an exception"
+            ],
+            [
+              "Silver Eagles",
+              "Nozel Silva",
+              "Mercury, strict hierarchy",
+              "House Silva and high nobility"
+            ],
+            [
+              "Crimson Lion Kings",
+              "Fuegoleon Vermillion",
+              "Fire and honorable front-line combat",
+              "House Vermillion and bold fighters"
+            ],
+            [
+              "Blue Rose",
+              "Charlotte Roselei",
+              "Briars and teamwork",
+              "Mostly women"
+            ],
+            [
+              "Green Praying Mantises",
+              "Jack the Ripper",
+              "Slashing, individual strength",
+              "Talented commoners"
+            ],
+            [
+              "Coral Peacocks",
+              "Dorothy Unsworth",
+              "Dreams and illusion",
+              "Unconventional creative mages"
+            ],
+            [
+              "Purple Orcas",
+              "Kaiser Granvorka",
+              "Vortices, strong defense",
+              "Mixed squad rebuilding its reputation"
+            ],
+            [
+              "Aqua Deer",
+              "Rill Boismortier",
+              "Painting and elemental versatility",
+              "Young free spirits"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "How knights rise through the ranks",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A knight belongs to a squad and also holds an individual rank. Distinguished service earns recognition, and the stars a knight helps win build a record of merit. The five main ranks run from the commander of all squads to the newest recruits.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "1. The Wizard King commands every squad. Royal blood does not confer the office. Service, achievements in battle and the trust of the people are central to earning it.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "2. Grand Magic Knight is the highest military rank held by squad captains.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "3. Senior Magic Knights occupy classes one to five. Vice-captains and other experienced officers typically serve at this level.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "4. Intermediate Magic Knights, also divided into five classes, take on challenging assignments across the kingdom.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "5. Junior Magic Knights begin their careers in the lower classes and advance through five grades as they prove themselves on missions.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The story of the Black Bulls",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "How the squad develops",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Bulls start at the bottom with minus 31 stars. Their rise to challenge the Golden Dawn begins with Yami’s habit of recruiting for the ability to surpass one’s limits. Birth and mana reserves tell him little about that potential.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Unusual abilities such as Anti Magic, control of fate and spatial support become formidable when used together. Asta and Noelle help turn a destructive group of outsiders into a tightly coordinated force. Where promotion might make teammates rivals, the Bulls refuse to abandon one another. Asta’s persistence gives people who had long avoided their own potential a reason to face the kingdom’s worst crises together.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "seytanlar-ve-qliphoth-agaci": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The rivalries of four kingdoms occupy the surface of Black Clover’s world. Far below, a hierarchy of devils shapes events through hosts, forbidden rituals and bargains made by people seeking power. A conflict five centuries old ties these two worlds together.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Follow the hierarchy down to its deepest level, then examine how the Tree of Qliphoth threatens the boundary between the living and the underworld. The history of the elves explains why that boundary has mattered for so long.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Seven levels of the underworld",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The underworld is physically separate from the realm of the living. Its seven levels form a hierarchy in which stronger devils generally inhabit the deeper regions. Rank governs who can command, torment or exploit others.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Low-ranking devils occupy the upper reaches. They have little power compared with those below, and a devil without mana is vulnerable even among its peers. The lower one’s standing, the fewer ways there are to escape abuse.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Ranks and connections",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Mid-ranking devils have distinct attributes and abilities. The four bound to Nacht Faust show how different traits can serve one host. High-ranking devils such as Zagred possess enough power to endanger a kingdom on their own.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Supreme devils stand above them. At the summit are three rulers associated with gravity, space and time. Lucifero and Beelzebub demonstrate how these powers can change the conditions of a battle for everyone present.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "What is the Tree of Qliphoth ritual?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Devils cannot ordinarily walk into the physical world. A contract may let a person draw on their power, but a permanent passage would allow the devils themselves to cross. The Dark Triad intends to grow just such a passage in Spade.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "How the ritual works",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Tree of Qliphoth is a magical channel connecting the seven levels of the underworld to the living world. It needs two Arcane Stage abilities. Yami Sukehiro’s Dark Magic reaches the underworld, while William Vangeance’s World Tree Magic gives the channel its growing physical structure. That is why the Triad attacks Clover and captures both captains.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Seven gates open in sequence as the tree grows. Each releases devils more powerful than those of the preceding level. The opening of the seventh and deepest gate is expected to bring Lucifero himself into the world.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Devil contracts, Devil Union and forbidden magic",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The conditions under which a human gains access to devil power determine both the risks they take and how much control they retain. A bargain for borrowed power and a ritual binding a devil to a host create different relationships.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Hosts and Devil Union",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A forbidden binding ritual summons a devil to face the prospective host. Defeating it gives the human the chance to impose a contract. Devil Union allows the two to combine their powers more completely, but the terms of the bond matter as much as the result of the duel.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Contracts and characters",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Dante, Vanica and Zenon draw on the power of supreme devils. The share they can use is expressed as a percentage, rising from partial access such as 50 or 80 percent toward full power as the connection permits. Greater access changes their bodies and the scale of their magic.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Asta refuses to make Liebe a servant after their duel. He offers a contract between equals. Their cooperation makes Devil Union an extension of mutual trust and allows Asta to draw on Liebe’s Anti Magic in a new way.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Forbidden magic and Weg",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Forbidden magic draws on the underworld’s dark mana. It can distort ordinary magical laws to revive the dead, seal souls or create enormous demons. Heavy use exacts a lasting physical price known as Weg. Horns or a permanent change in form can mark the caster.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "An example of Weg",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Secre Swallowtail bears horns and spends five centuries as the bird Nero after using forbidden magic. Her story links the consequences of Weg to the events behind Clover’s oldest heroic legend.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "What happened to the elves five hundred years ago?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Clover’s histories celebrate the first Wizard King for saving the country from a giant demon. The legend leaves out the friendship, the wedding and the betrayal that brought him to that battle.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The past of the elves",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Prince Lumiere Silvamillion Clover and Licht, leader of the elves, became close friends through their dream of lasting peace. The marriage of Lumiere’s sister Tetia to Licht was to symbolize the union of their peoples.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Zagred wanted a body and a five-leaf grimoire. He exploited the envy and greed of human royalty. On the wedding day the conspirators incapacitated Lumiere and struck the elven village with light magic, massacring the wedding party.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Seeing his family and people struck down plunged Licht into despair. His four-leaf grimoire turned black and grew a fifth leaf. To keep Zagred from possessing him, Licht used forbidden magic to become a mindless ancient demon and asked Lumiere to kill him.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Five centuries later Zagred’s spell brought elven souls back in human bodies with compatible magical wavelengths. Patry awoke in William Vangeance and founded the Eye of the Midnight Sun to awaken the others and take revenge. Once Zagred’s role came to light, Lumiere, Licht, Asta, Yuno and Yami combined their efforts to defeat him and bring the elven souls peace.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Devils at a glance",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Devils and their connections",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Devil",
+              "Rank",
+              "Power",
+              "Host or role"
+            ],
+            [
+              "Lucifero",
+              "Supreme ruler",
+              "Gravity",
+              "Dante Zogratis, ruler of the deepest level"
+            ],
+            [
+              "Megicula",
+              "Supreme",
+              "Curse-Warding",
+              "Vanica Zogratis, curses on Acier and Lolopechka"
+            ],
+            [
+              "Beelzebub",
+              "Supreme ruler",
+              "Space",
+              "Zenon Zogratis, control of space and mana"
+            ],
+            [
+              "Zagred",
+              "High",
+              "Word Soul",
+              "Independent architect of the massacre"
+            ],
+            [
+              "Gimodelo and companions",
+              "Middle",
+              "Pack, destruction, agility and cries",
+              "Nacht Faust’s four devils"
+            ],
+            [
+              "Liebe",
+              "Low",
+              "Anti Magic",
+              "Asta, manaless devil in the five-leaf grimoire"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "zindan-katmanlari-ve-ekosistem": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "At the heart of Delicious in Dungeon lies the Golden Kingdom’s dungeon. A prosperous civilization vanished underground in a single night a thousand years ago. Its remains now support a different climate, vegetation and food chain on every floor.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "From the busy island market to a hidden city in the depths, each change in architecture brings new ways of finding food and new dangers. Here is how the pieces fit together.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The island settlement and the dungeon economy",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A quiet fishing island became a center of trade when the apparition of an old king emerged from the cemetery beneath it and announced the existence of the Golden Kingdom. He offered his entire realm to whoever could defeat the Mad Mage. Thousands of adventurers came from far and wide.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Guilds and inns live off the expeditions. Equipment dealers outfit new parties, provisioners supply long journeys and mapmakers sell knowledge of routes that can change. Returning from the dungeon has become a business in its own right. Because the dead can be revived inside its boundaries, professional corpse retrievers charge to bring bodies up from the depths and deliver them to healers.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The island lord has tax revenue and a thriving market to lose. The western elves see dungeons as a danger that crosses borders. Their pressure to take control and seal the dungeon puts them at odds with the island’s ruler.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Six floors, six habitats",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "With each descent the ruins become more intricate, the relationships among species more complex and the dangers greater.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The first two floors",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "1. Stone corridors",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Most adventurers begin here, finding modest treasure and learning how the dungeon works. Dim light, damp corridors, cramped chambers and frequent traps make even this familiar ground risky. Walking mushrooms, giant scorpions, giant bats, slimes and basilisks inhabit the upper passages. Earth golems also provide Senshi with unlikely plots of farmland.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "2. Underground forest",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Stone walls give way to vast humid caverns. Roots hang beneath high ceilings, marshes interrupt the paths and dense vegetation conceals man-eating plants. Mandrakes and giant spiders share the region with orc tribes that control much of the surrounding territory.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Third and fourth floors",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "3. Cemetery and castle ruins",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The defenses of the old kingdom lead into great burial grounds saturated with magic. Ruined passages, sarcophagi and the resting places of knights shelter living armor, ghosts, zombies and treasure insects. The spirits of adventurers left behind or never revived can pose as much danger as the creatures among the tombs.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "4. The water city and underground lake",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A vast lake has swallowed ancient buildings and created a striking microclimate. Submerged tunnels connect ruins, and islands interrupt the open water. Crossing requires a boat or a water-walking spell. Mermaids, sea serpents, giant frogs, the kraken, water spirits known as undines and tentacled creatures all make the crossing hazardous.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The deeper floors",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "5. The Golden City and the red dragon",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Here lies the kingdom that once stood on the surface. Broad stone streets, homes and palaces seem frozen beneath an artificial sky. An intricate magical mechanism shifts the city’s position and keeps it hidden. The red dragon, the region’s apex predator, makes its lair here. Farther down, shapeshifters that imitate people and nightmares that invade the mind make perception itself unreliable.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "6. The Mad Mage’s domain",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Few adventurers know this forbidden region near the core exists. The dungeon lord controls climate and architecture directly. A blizzard or a palace corridor can appear without warning. Dragons and chimeric guardians fashioned by the Mad Mage defend the approaches.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Floor comparison",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Floor",
+              "Habitat",
+              "Danger",
+              "Inhabitants"
+            ],
+            [
+              "1",
+              "Damp stone rooms",
+              "Low to moderate",
+              "Walking mushroom, giant scorpion, basilisk, golem"
+            ],
+            [
+              "2",
+              "Forest and marsh",
+              "Moderate",
+              "Mandrakes, carnivorous plants, orcs"
+            ],
+            [
+              "3",
+              "Cemetery and castle ruins",
+              "Moderate to high",
+              "Living armor, ghosts, treasure insects"
+            ],
+            [
+              "4",
+              "Lake and water city",
+              "High",
+              "Mermaids, kraken, undines, giant frogs"
+            ],
+            [
+              "5",
+              "Sunken Golden City",
+              "Very high",
+              "Red dragon, mimics, shapeshifters"
+            ],
+            [
+              "6",
+              "Shifting terrain near the core",
+              "Lethal",
+              "The Mad Mage’s dragons and chimeras"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "How the dungeon sustains life",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "How does a forest grow without sunlight, and what feeds a dragon underground? Look at the dungeon as a closed ecosystem. Dense mana streams upward from the depths. In this model, plants draw energy from the flow in place of sunlight. Herbivores eat them and carnivores hunt the herbivores, carrying that energy along the food chain.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Slimes and fungal colonies quickly break down organic waste from travelers and the remains of monsters. The nutrients return to the soil of the second-floor forest. Adventurers bring in metals, equipment and biological material. Their presence helps sustain treasure insects and mimics, especially around the third floor. Even those who think of themselves as visitors have joined the food web.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The fall of the Golden Kingdom",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The fifth floor reveals the tragedy behind the treasure. A thousand years ago King Delgal wanted to protect a prosperous kingdom from outside danger and death. The young elf at court, Thistle, came to be known as the Mad Mage. His determination to protect the royal family and its people grew into a consuming obsession.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Using forbidden ancient magic, Thistle buried the city and trapped its inhabitants in a cycle without aging or death. As dungeon lord he can move walls, rearrange chambers and alter the weather at will. He creates and stations monsters such as the red dragon to keep out the adventurers he sees as invaders.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "diriltme-ve-buyu-sistemi": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In many role-playing games a potion or a quick spell can bring a fallen companion back to their feet. Delicious in Dungeon reimagines that familiar convention through biology, physics and economics. Restoring life calls for medical skill, consumes calories and works only within particular geographical boundaries.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The dungeon’s rules explain why healers worry about the condition of the body and why the western elves take such an interest in certain kinds of research.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "The boundary between life and death",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "The dungeon’s magical law",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On the surface, death separates the soul from the body. Once a person or elf has died, healers cannot simply call the soul back. Within the Golden Kingdom’s dungeon an ancient binding spell holds souls to their remains even after decay has begun.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "This law supports an entire profession. Corpse retrievers find fallen adventurers for a fee and deliver them to healers. A death can become an expensive accident at work. The boundary matters because taking a body beyond the binding spell’s reach risks letting its soul depart for good. The healer needs to work inside the area of the curse.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Four conditions for resurrection",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Resurrection is an advanced form of healing and reconstruction performed while the soul remains attached. Four constraints determine how much a healer can do.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "1. Physical integrity. Healing reconnects available tissue and organs. If a body has been torn apart, the pieces must be recovered. Ordinary spells cannot recreate a body reduced to ash or completely digested.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "2. Energy. Rapid regrowth consumes the patient’s own reserves to replace blood and tissue. A revived adventurer wakes exhausted and ravenous. Good meals before a crisis help determine whether a person has the strength to recover.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "3. Time. The longer a body lies unattended, the greater the risk of decomposition, scavengers or exposure to the dungeon’s dark energy. A mistake in aligning the anatomy can leave a lasting disability.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "4. The soul. If the body cannot be restored or the soul is trapped for too long, the dead may become dangerous ghosts wandering the dungeon.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Two schools of modern magic",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Both traditions taught openly on the continent draw on the caster’s mana. Overdraw it and the mage suffers mana exhaustion, with dizziness, nausea and sometimes loss of consciousness.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "The elven approach",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Western elves shape mana through mathematical and logical circuits. A mage follows memorized formulas and precise rules to direct internal energy. Fast, predictable, repeatable results make this approach ideal for combat and conventional healing. Marcille’s academy training is rooted in this tradition.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "The gnomish approach",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Gnomes communicate with spirits of water, fire, earth and air to borrow their power. Working with local conditions gives a spell flexibility and conserves the caster’s reserves. The difficulty lies in forming an intuitive and emotional bond with the spirits. Elves and tall-men trained in formal logic may find that step especially elusive.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Why ancient magic is forbidden",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Ancient magic and its cost",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Ancient magic, popularly called black magic, manipulates natural law and the balance between life and death. It taps forces far beyond the caster’s own mana that are extraordinarily difficult to control. Creating dungeons, pursuing immortality and joining souls artificially are among its possible uses. Past disasters led the western elves to ban it. The Canaries pursue and imprison practitioners.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "By the time the party reaches Falin, the red dragon has digested everything but her bones. Conventional resurrection cannot build flesh and blood from nothing. Facing that limit, Marcille turns to the ancient magic she studied secretly at the academy.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "A turning point in the first season",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Marcille needs enough organic material to replace Falin’s flesh, blood and organs. The only fresh source of that much energy and tissue within reach is the red dragon itself. The party uses its flesh and blood in the ritual.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Falin returns to life in a body made from dragon tissue. Her soul becomes entangled with the dragon’s remaining essence. Thistle, the Mad Mage who controls the dragon, senses its presence within her. He awakens that part, suppresses Falin’s consciousness and transforms her into a huge chimera, part human and part dragon, under his command.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The rescue changes the terms of the journey. Biology, magic and the dungeon’s ecology now determine whether the group can save the very person they have just brought back.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Modern and ancient magic compared",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Feature",
+              "Modern elven and gnomish magic",
+              "Ancient magic"
+            ],
+            [
+              "Status",
+              "Legal and taught in academies",
+              "Banned by the western elves"
+            ],
+            [
+              "Source",
+              "Personal mana or nature spirits",
+              "Deep sources beyond ordinary natural laws"
+            ],
+            [
+              "Resurrection",
+              "Repairs sufficiently intact remains",
+              "Can rebuild a body with external flesh and blood"
+            ],
+            [
+              "Risks",
+              "Mana exhaustion, incomplete repairs",
+              "Entangled souls, chimeras, destabilized dungeons and arrest by the Canaries"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "canavar-biyolojisi-ve-mutfak": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In a tabletop campaign, a dungeon monster usually stands between the party and its next objective. In Delicious in Dungeon, the creature has needs of its own. Where does it find food? How does it hide, move or defend itself? And what might it taste like?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Laios’s fascination with anatomy and Senshi’s experience at the stove make an unlikely partnership. This guide follows their observations through the fictional dungeon’s food web and into the cooking pot.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "A natural history of familiar monsters",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Magic is rarely the whole explanation for a monster’s movements. Look closely and a familiar fantasy creature begins to resemble an animal, plant or fungus with a convincing way of life.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Living armor",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In many stories, a cursed spirit animates an empty suit of armor. Here the occupants are a colony of large mollusks. Muscular, mussel-like creatures cling to the inside of each helmet, breastplate and gauntlet. They connect at the joints and move the suit like a puppet.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A broken plate exposes the soft flesh beneath. Steamed or grilled, it has the intense seafood flavor of oysters and scallops. The meal makes sense once the party understands what actually lives inside the metal.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Chests and treasure",
+      "blocks": []
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "Mimics",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The mimic that ambushes a greedy explorer is a giant hermit crab. An abandoned wooden chest protects its soft hindquarters. Only its eyes and long claws need to reach outside. Once cooked, the meat resembles expensive king crab or lobster.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Treasure insects",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Gold coins, strings of pearls and gems can be arthropods in disguise. Camouflage protects them from predators and persuades travelers to carry them away in bags. Weight, fine seams at the joints and tiny movements give them away. Fried in oil they make a crisp snack. The pearl-like eggs can become a surprisingly sweet jam or sauce.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Walking mushrooms and giant scorpions",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "These upper-floor staples show how different organisms solve the problem of finding food. Walking mushrooms have rootlike legs that carry them to nutrients. Cleaned and sliced, they have a deep umami flavor like shiitake. In Senshi’s stew the tail of a giant scorpion supplies protein once the venom sacs are removed.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "The dungeon food chain and Senshi’s philosophy",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The Golden Kingdom’s dungeon functions much like a closed ecosystem. Each organism performs a task at its own level of the food chain. Removing too many of one species can change what happens several steps away.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Golems and the food web",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Slimes, fungi and insects break down dead monsters and the waste adventurers leave behind. The soil recovers nutrients that would otherwise be lost. Senshi puts this cycle to work in a place few people would think to plant a garden.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Mages shape earth golems to guard places. For Senshi they are mobile fields. With minerals and compost from the dungeon, he grows cabbage, carrots, radishes and herbs on their backs while they rest. Fresh vegetables keep the party’s meals balanced far below the surface.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Senshi uses every part of a kill, leaves depleted populations alone and finds ways to return scraps to the ecosystem without disrupting it. For him, eating is a privilege of the living. Respect for the cycle that makes it possible is part of an adventurer’s job.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Three rules of dungeon cooking",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Most adventurers find eating monsters both disgusting and dangerous. In the story, Senshi and Laios distinguish three kinds of risk. The first comes from a creature’s defenses. A mandrake screams as it leaves the earth. The party has to avoid hearing it or silence it before its head emerges. Basilisks and giant scorpions pose a different problem because their venom can contaminate the meat.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The second risk is parasites. Laios’s eagerness to taste raw kraken leads to a painful discovery about the enormous parasites it carries. Senshi’s insistence on thoroughly cooking a meal suddenly seems well founded.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The third is mana. Powerful monsters store dense magical energy in their tissues. In this world that can make a meal exceptionally nourishing, but concentrated mana or the substance of elemental spirits like undines can also upset the stomach. The preparation must account for both qualities.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Memorable dishes and their origins",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "Ingredient",
+              "Biology",
+              "Dish",
+              "Taste and texture"
+            ],
+            [
+              "Walking mushroom and giant scorpion",
+              "Mobile fungus and venomous arthropod",
+              "Scorpion and mushroom hot pot",
+              "Earthy mushrooms, tail like shrimp or lobster"
+            ],
+            [
+              "Basilisk",
+              "Bird and reptile with a serpent’s tail",
+              "Roast basilisk and omelet",
+              "Pale poultry meat and a rich giant egg"
+            ],
+            [
+              "Living armor",
+              "Mollusk colony",
+              "Steamed armor and soup",
+              "Rich oyster and mussel flavors"
+            ],
+            [
+              "Mandrake and bat",
+              "Screaming root and cave mammal",
+              "Kakiage fritters and soup",
+              "Sweet crunch between leek and radish"
+            ],
+            [
+              "Red dragon",
+              "Giant reptile with a flame sac",
+              "Steak, roast and bone broth",
+              "Rich, marbled beef texture and high energy"
+            ],
+            [
+              "Mimic",
+              "Giant hermit crab in a chest",
+              "Boiled mimic leg",
+              "Sweet strands like king crab"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "The tools behind the meals",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Two pieces of extraordinary equipment help Senshi cook elaborate meals in a dungeon. His nearly indestructible adamantine pot was once a dwarven shield. It can still shelter the party from a monster, and it spreads heat evenly through a stew. His mithril kitchen knife handles tough shells and dragon scales that ordinary steel scarcely scratches.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Add Laios’s knowledge of anatomy and even a predator the party feared that morning can become the dinner that keeps everyone going.",
+          "rows": []
+        }
+      ]
+    }
+  ],
+  "irklar-ve-kanaryalar": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "At first glance the elves, dwarves and humans in Dungeon Meshi look familiar. Then a conversation about age changes how we understand them. One biological difference, life expectancy, runs through political disputes, cultural misunderstandings and the struggle to control dungeons.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "What does patience mean to someone with fifty years to live and to someone with four hundred? That question follows us from the composition of an adventuring party to the decisions of the western elves and their special unit, the Canaries.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "How lifespan shapes culture",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "A few decades can cover an entire career for one person and barely a period of study for another. Even judgments about who looks mature enough for a job can be wildly misleading.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Short-lived peoples",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Tall-men such as Laios, Falin, Kabru and Shuro most closely resemble humans in our world. They live about sixty years. They rarely occupy either extreme of physical or magical ability, but their numbers, adaptability, ambition and rapid population growth make them politically influential across the continent.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Half-foots live roughly fifty years and mature early despite their small stature and youthful faces. Chilchuck is a seasoned craftsman and father of three at twenty-nine. Excellent senses, quiet steps and nimble hands make half-foots exceptional at spotting traps and opening locks.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ogres, also called oni, come from the east. Horns and exceptional strength distinguish these short-lived people.",
+          "rows": []
+        },
+        {
+          "kind": "h3",
+          "text": "Long-lived peoples",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Elves live about four centuries. Their slender frames tend to offer less physical strength, but their mana capacity and academic magic are exceptional. With centuries to plan, they often mistake the urgency of shorter-lived peoples for impatience, rashness or childishness.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Gnomes average about 240 years. Their reputation for wisdom and a peaceful temperament accompanies a magical tradition based on speaking directly to nature spirits.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Dwarves such as Senshi live roughly two hundred years. Short, densely muscled and enduring, they excel in metalwork, other crafts and survival. Their magical reserves are usually smaller than those of elves.",
+          "rows": []
+        },
+        {
+          "kind": "h2",
+          "text": "Who decides where humanity ends?",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The term demi-human reveals a political dispute. Powerful societies have repeatedly drawn the line between people and monsters to suit their own interests. Those classified as outsiders live with the consequences.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Orcs, kobolds and beastkin",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Tall-men and elves drove orcs from their lands on the surface. Many now live in tribes underground. Their reputation as fierce warriors conceals strong family ties and considerable knowledge of how to survive in a dungeon.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Kobolds have canine features and a keen sense of smell. Often loyal to their companions, they commonly find work with tall-men as trackers or mercenaries.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "The beastkin discussed here owe their condition to ancient magic that forcibly joins human and monster souls. Izutsumi, who later travels with Laios, carries the combined souls of a human and a great cat. The classification hides a history of coercion.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Why the western elves intervene",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The western elves command great military and magical resources. Their policy is to take control of newly discovered dungeons and close them. Many tall-men suspect an attempt to monopolize treasure and ancient learning. The elves fear a dungeon left to grow could engulf the surface or release a catastrophe sealed within it.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Ancient magic makes these structures dangerously unstable. Elves can live long enough to remember disasters that other peoples know only from history books. That memory encourages both responsibility and arrogance. Convinced shorter-lived peoples are too impatient or greedy to understand the risk, they favor direct intervention over diplomacy when word of the Golden Kingdom reaches them.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Who are the Canaries?",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "This feared western elven unit suppresses dungeons, apprehends practitioners of ancient magic and stops dungeon lords who have lost control. Many members are prisoners convicted of forbidden experiments, ancient magic or other serious offenses. Hazardous missions give them a chance to reduce a sentence or simply to survive.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Miners once carried caged canaries as an early warning of poisonous gas. The unit’s name evokes the same grim logic. An expendable advance party encounters the most dangerous magic first. Elven guards with clean records supervise the prisoners and keep them in check.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Captain Mithrun leads the tenth unit sent to the Golden Kingdom. He survived a dungeon disaster that left him almost entirely without emotion or the instinct to preserve his own life.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Beyond the first season • A character’s past",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Marcille Donato appears to be an elf. Her mother is elven and her father was a tall-man. The different rates at which the members of her family aged shaped what she wanted most from magic.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Children of elves and tall-men in this setting are infertile and develop at an unpredictable pace. A half-elf can outlive even an elf, with a potential lifespan approaching a thousand years. Marcille watched her father grow old and die while she was still a child.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "She may have centuries ahead of her after Laios, Falin and Chilchuck have grown old and died. That prospect helps explain the forbidden research she undertook in secret at the academy and her dream of making lifespans equal across all peoples.",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "label": "Lifespans and abilities compared",
+      "blocks": [
+        {
+          "kind": "table",
+          "text": "",
+          "rows": [
+            [
+              "People",
+              "Typical lifespan",
+              "Build",
+              "Strengths"
+            ],
+            [
+              "Tall-men",
+              "About 60 years",
+              "Balanced proportions",
+              "Adaptability, politics, versatile fighters"
+            ],
+            [
+              "Half-foots",
+              "About 50 years",
+              "Small, youthful",
+              "Senses, locks and traps"
+            ],
+            [
+              "Dwarves",
+              "About 200 years",
+              "Short, broad, muscular",
+              "Endurance, smithing and crafts"
+            ],
+            [
+              "Gnomes",
+              "About 240 years",
+              "Small, delicate",
+              "Speaking with nature spirits"
+            ],
+            [
+              "Elves",
+              "About 400 years",
+              "Slender, pointed ears",
+              "Mana, academic magic and dungeon oversight"
+            ],
+            [
+              "Half-elves",
+              "Up to 1,000 years",
+              "Uneven development, elven features",
+              "Magical potential and exceptional longevity"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "karakterler": [
+    {
+      "label": "",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Delicious in Dungeon follows more than four adventurers sharing meals. Rival expeditions cross paths beneath the island. A special unit arrives from the west, and people caught in a thousand-year-old curse have their own reasons to welcome or fear outsiders.",
+          "rows": []
+        },
+        {
+          "kind": "p",
+          "text": "Use the groups below to follow Laios’s rescue party, the teams led by Kabru and Shuro and the people tied to the Golden Kingdom. Each entry keeps abilities, loyalties and later revelations hidden until you choose to read them.",
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

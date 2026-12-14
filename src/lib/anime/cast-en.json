@@ -1,0 +1,832 @@
+{
+  "frieren": [
+    {
+      "slug": "character-frieren",
+      "title": "Frieren",
+      "group": "New companions",
+      "affiliation": "New companions · Elf · Mage",
+      "body": "Over a thousand years old, Frieren thinks of the ten-year campaign as a short trip.",
+      "more": "After Himmel dies, she sets out for Aureole to learn more about humans, collecting little household spells along the way. She spends years searching for his favorite flower. Only gradually does she understand how much their time together meant to her."
+    },
+    {
+      "slug": "character-fern",
+      "title": "Fern",
+      "group": "New companions",
+      "affiliation": "New companions · Human · Mage",
+      "body": "Heiter raised Fern after the war left her an orphan.",
+      "more": "As Frieren’s apprentice she keeps the party on schedule, conceals her mana with exceptional skill and fires Zoltraak in rapid succession. The child who practiced every day to reassure Heiter is now the one getting her teacher out of bed."
+    },
+    {
+      "slug": "character-stark",
+      "title": "Stark",
+      "group": "New companions",
+      "affiliation": "New companions · Human · Vanguard",
+      "body": "Eisen’s pupil makes little secret of his fear.",
+      "more": "Yet he steps between his friends and danger and can bring down a dragon with one blow. The villagers see courage in him long before he can see it in himself."
+    },
+    {
+      "slug": "character-sein",
+      "title": "Sein",
+      "group": "New companions",
+      "affiliation": "New companions · Human · Priest",
+      "body": "A village priest with a gift for lifting curses and neutralizing poisons, Sein also enjoys drinking and gambling.",
+      "more": "He travels with Frieren for a while in search of his childhood friend Gorilla Warrior. When their paths diverge, he takes the road that might lead him to his friend."
+    },
+    {
+      "slug": "character-himmel",
+      "title": "Himmel",
+      "group": "Original hero’s party",
+      "affiliation": "Original hero’s party · Human · Hero",
+      "body": "The swordsman led the party that defeated the Demon King.",
+      "more": "His delight in posing for statues belies a wish to leave a record of his friends for those who come after them. His death changes Frieren’s sense of time, and the people they helped keep his memory alive."
+    },
+    {
+      "slug": "character-heiter",
+      "title": "Heiter",
+      "group": "Original hero’s party",
+      "affiliation": "Original hero’s party · Human · Priest",
+      "body": "His fondness for drink earned him the nickname Corrupt Priest.",
+      "more": "In old age he adopts Fern and finds a way to give Frieren time to train her. The long task he sets his old companion gives the girl a chance to prove she can travel safely."
+    },
+    {
+      "slug": "character-eisen",
+      "title": "Eisen",
+      "group": "Original hero’s party",
+      "affiliation": "Original hero’s party · Dwarf · Warrior",
+      "body": "Quiet Eisen can survive poisons and falls from astonishing heights.",
+      "more": "He teaches Stark that fear keeps a warrior alive. When age catches up with him, he helps Frieren find Flamme’s notes and points her north."
+    },
+    {
+      "slug": "character-flamme",
+      "title": "Flamme",
+      "group": "Legends of old",
+      "affiliation": "Legends of old · Human · Great mage",
+      "body": "A pioneer of human magic and Frieren’s teacher, Flamme makes magical education widely available in the Empire.",
+      "more": "She teaches Frieren to suppress her mana at all times. Her dream of ordinary people learning magic lives on in a field of flowers."
+    },
+    {
+      "slug": "character-serie",
+      "title": "Serie",
+      "group": "Legends of old",
+      "affiliation": "Legends of old · Elf · Living grimoire",
+      "body": "The founder of the Continental Magic Association has lived since the mythical era.",
+      "more": "The importance she places on power brings her into conflict with Frieren’s love of everyday spells."
+    },
+    {
+      "slug": "character-kraft",
+      "title": "Kraft",
+      "group": "Legends of old",
+      "affiliation": "Legends of old · Elf · Monk",
+      "body": "Older than Frieren, Kraft has outlived the memory of his heroic deeds.",
+      "more": "As they share a cabin through the northern winter, he speaks of faith and the need for someone to remember him."
+    },
+    {
+      "slug": "character-guneyin-kahramani",
+      "title": "Hero of the South",
+      "group": "Legends of old",
+      "affiliation": "Legends of old · Human · Hero",
+      "body": "The legendary warrior marched north before Himmel did.",
+      "more": "Gifted with foresight, he fought the Seven Sages of Destruction and killed three of them, clearing the way for Himmel."
+    },
+    {
+      "slug": "character-sense",
+      "title": "Sense",
+      "group": "Examiners and first-class mages",
+      "affiliation": "Examiners and first-class mages · Human · Mage",
+      "body": "Sense oversees the second exam in the Ruins of the King’s Tomb.",
+      "more": "She shuns conflict but can turn her long hair to both attack and defense."
+    },
+    {
+      "slug": "character-genau",
+      "title": "Genau",
+      "group": "Examiners and first-class mages",
+      "affiliation": "Examiners and first-class mages · Human · Mage",
+      "body": "The unflappable examiner runs the first test.",
+      "more": "He watches how candidates respond to danger during the hunt for a Stille."
+    },
+    {
+      "slug": "character-lernen",
+      "title": "Lernen",
+      "group": "Examiners and first-class mages",
+      "affiliation": "Examiners and first-class mages · Human · Mage",
+      "body": "Serie’s pupil was the first mage to attain first class.",
+      "more": "One glance tells him that Frieren’s suppressed mana is fluctuating."
+    },
+    {
+      "slug": "character-denken",
+      "title": "Denken",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Imperial court mage",
+      "body": "The veteran court mage wants to visit his wife’s grave in the north.",
+      "more": "When his mana runs out, he is quite prepared to fight with his fists."
+    },
+    {
+      "slug": "character-ubel",
+      "title": "Übel",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Mage",
+      "body": "Übel learns spells from people she empathizes with.",
+      "more": "With Reelseiden she can cut anything she believes can be cut."
+    },
+    {
+      "slug": "character-land",
+      "title": "Land",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Mage",
+      "body": "A distant, calculating candidate, Land relies on lifelike doubles.",
+      "more": "His copies let him sit the entire exam without leaving his village home."
+    },
+    {
+      "slug": "character-wirbel",
+      "title": "Wirbel",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Combat mage",
+      "body": "A captain in the Northern Magic Corps, Wirbel immobilizes opponents with Sorganeil.",
+      "more": "His brusque manner hides a compassionate streak."
+    },
+    {
+      "slug": "character-kanne",
+      "title": "Kanne",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Water mage",
+      "body": "Kanne controls the water around her.",
+      "more": "She takes the first test with Frieren and her childhood friend Lawine."
+    },
+    {
+      "slug": "character-lawine",
+      "title": "Lawine",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Ice mage",
+      "body": "Freezing water limits the places a Stille can drink.",
+      "more": "Lawine bickers constantly with Kanne, but their spells complement each other perfectly."
+    },
+    {
+      "slug": "character-richter",
+      "title": "Richter",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Earth mage",
+      "body": "Richter runs a shop selling magical items in Äußerst.",
+      "more": "In the exam he reshapes the terrain to put Kanne and Lawine under pressure."
+    },
+    {
+      "slug": "character-laufen",
+      "title": "Laufen",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Mage",
+      "body": "Jilwer lets Laufen cover great distances in an instant.",
+      "more": "During the exam she and Denken grow as close as a granddaughter and grandfather."
+    },
+    {
+      "slug": "character-methode",
+      "title": "Methode",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Mage",
+      "body": "Methode is experienced in mental magic and in fighting demons.",
+      "more": "She has a soft spot for Frieren, whom she finds small and adorable."
+    },
+    {
+      "slug": "character-edel",
+      "title": "Edel",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Mental mage",
+      "body": "Edel specializes in mind reading and hypnosis.",
+      "more": "Her vulnerability to physical attacks becomes apparent when she encounters Sense’s replica."
+    },
+    {
+      "slug": "character-ehre",
+      "title": "Ehre",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Mage",
+      "body": "A member of Wirbel’s team, Ehre can turn stones into a formidable attack.",
+      "more": "Even so, she cannot keep pace with Fern."
+    },
+    {
+      "slug": "character-scharf",
+      "title": "Scharf",
+      "group": "Exam candidates",
+      "affiliation": "Exam candidates · Human · Mage",
+      "body": "Scharf joins Wirbel and Ehre for the first test.",
+      "more": "His magic turns flower petals into sharp blades of steel."
+    },
+    {
+      "slug": "character-iblis-krali",
+      "title": "Demon King",
+      "group": "Demons",
+      "affiliation": "Demons · Demon · Ruler",
+      "body": "He united the demons under a single banner.",
+      "more": "The hero’s party ended its ten-year campaign by defeating him at Ende."
+    },
+    {
+      "slug": "character-aura",
+      "title": "Aura the Guillotine",
+      "group": "Demons",
+      "affiliation": "Demons · Demon · Seven Sages of Destruction",
+      "body": "Aura uses the Scales of Obedience to strip warriors of their free will.",
+      "more": "When she misjudges Frieren’s mana, her own spell turns against her."
+    },
+    {
+      "slug": "character-qual",
+      "title": "Qual",
+      "group": "Demons",
+      "affiliation": "Demons · Demon · Mage",
+      "body": "Qual invented Zoltraak.",
+      "more": "Released after eighty years under seal, he faces Frieren and Fern and the defenses developed to counter his own spell."
+    },
+    {
+      "slug": "character-lugner",
+      "title": "Lügner",
+      "group": "Demons",
+      "affiliation": "Demons · Demon · Blood mage",
+      "body": "Aura’s right-hand man enters Count Granat’s domain posing as an envoy.",
+      "more": "He manipulates his blood in battle but loses to Fern."
+    },
+    {
+      "slug": "character-linie",
+      "title": "Linie",
+      "group": "Demons",
+      "affiliation": "Demons · Demon · Warrior",
+      "body": "Linie reads the flow of mana to imitate other warriors’ movements.",
+      "more": "Against Stark she uses Eisen’s fighting style."
+    },
+    {
+      "slug": "character-draht",
+      "title": "Draht",
+      "group": "Demons",
+      "affiliation": "Demons · Demon · Mage",
+      "body": "The most impatient of Aura’s envoys tries to kill Frieren in her cell.",
+      "more": "She quickly overcomes him and his magical threads."
+    }
+  ],
+  "black-clover": [
+    {
+      "slug": "character-asta",
+      "title": "Asta",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Commoner · Anti Magic",
+      "body": "Born without a drop of mana, Asta aims to become Wizard King.",
+      "more": "His strength, ability to read ki and the Anti Magic swords he draws from the five-leaf grimoire he shares with Liebe overturn every assumption about magic."
+    },
+    {
+      "slug": "character-yami",
+      "title": "Yami Sukehiro",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Captain · Dark Magic",
+      "body": "The founder and captain of the Black Bulls came from Hino in the east.",
+      "more": "An Arcane Stage mage, he can cut through dimensions with his katana."
+    },
+    {
+      "slug": "character-nacht",
+      "title": "Nacht Faust",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Noble · Shadow Magic",
+      "body": "The squad’s secret vice-captain spent years spying in the Spade Kingdom.",
+      "more": "Bound to four mid-ranking devils, he trains Asta in Devil Union."
+    },
+    {
+      "slug": "character-noelle",
+      "title": "Noelle Silva",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Royalty · Water Magic",
+      "body": "House Silva shunned its youngest daughter because she could not control her immense mana.",
+      "more": "With the Black Bulls, Noelle awakens Valkyrie Dress and becomes one of the kingdom’s strongest offensive mages."
+    },
+    {
+      "slug": "character-magna",
+      "title": "Magna Swing",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Commoner · Fire Magic",
+      "body": "Beneath his rebellious exterior, Asta’s close friend is fiercely loyal.",
+      "more": "Ingenious fireballs, tactical thinking and sheer persistence make up for his limited mana."
+    },
+    {
+      "slug": "character-luck",
+      "title": "Luck Voltia",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Commoner · Lightning Magic",
+      "body": "The smiling battle fanatic is always looking for a stronger opponent.",
+      "more": "He combines speed and acute mana perception with the True Lightning Magic he learned in Heart."
+    },
+    {
+      "slug": "character-vanessa",
+      "title": "Vanessa Enoteca",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Witch · Thread Magic",
+      "body": "Yami helped Vanessa escape the Witches’ Forest.",
+      "more": "Fond of a drink and devoted to her squad, she uses Rouge, the Red Thread of Fate, to change an ally’s otherwise fatal destiny."
+    },
+    {
+      "slug": "character-finral",
+      "title": "Finral Roulacase",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Noble · Spatial Magic",
+      "body": "The heir to House Vaude clashes with his family over his refusal to use offensive magic.",
+      "more": "His ability to move allies instantly across a battlefield makes him indispensable in team fights."
+    },
+    {
+      "slug": "character-gauche",
+      "title": "Gauche Adlai",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Former noble · Mirror Magic",
+      "body": "This former prisoner dotes obsessively on his little sister Marie.",
+      "more": "He uses reflections to fire swift beams of light and create copies of his allies."
+    },
+    {
+      "slug": "character-charmy",
+      "title": "Charmy Pappitson",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Human and dwarf · Cotton and Food Magic",
+      "body": "Small, cheerful Charmy is always eating.",
+      "more": "Her cooking rapidly restores the squad’s mana. When her dwarven heritage awakens, she can devour enemy spells and turn them into mana of her own."
+    },
+    {
+      "slug": "character-grey",
+      "title": "Grey",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Commoner · Transformation and Transmutation",
+      "body": "Painfully shy, Grey spent years hiding behind the appearance of a huge man.",
+      "more": "Her magic can alter the very substance of matter and reconstruct injured tissue."
+    },
+    {
+      "slug": "character-gordon",
+      "title": "Gordon Agrippa",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Noble · Poison and Curse Magic",
+      "body": "His eerie appearance and whispering voice mask a friendly man who adores his teammates.",
+      "more": "His knowledge of countering curses proves crucial on dangerous missions."
+    },
+    {
+      "slug": "character-henry",
+      "title": "Henry Legolant",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Noble · Recombination Magic",
+      "body": "The owner of the squad’s moving hideout spent years in hiding because he must absorb mana from others to survive.",
+      "more": "He protects the Bulls by transforming their home into a giant fighting machine."
+    },
+    {
+      "slug": "character-zora",
+      "title": "Zora Ideale",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Commoner · Ash and Trap Magic",
+      "body": "The masked strategist despises corrupt nobles.",
+      "more": "His intricate magical traps can send attacks back at twice their original strength."
+    },
+    {
+      "slug": "character-secre",
+      "title": "Secre Swallowtail (Nero)",
+      "group": "Black Bulls",
+      "affiliation": "Black Bulls · Noble · Sealing Magic",
+      "body": "For years Asta knew her as Nero, the bird perched on his head.",
+      "more": "Five centuries earlier she assisted Lumiere, the first Wizard King. Forbidden magic marked her with horns known as Weg, and she endured the centuries in bird form."
+    },
+    {
+      "slug": "character-julius",
+      "title": "Julius Novachrono",
+      "group": "Wizard King and Golden Dawn",
+      "affiliation": "Wizard King and Golden Dawn · 28th Wizard King · Time Magic",
+      "body": "This powerful and beloved leader has a child’s fascination with rare spells.",
+      "more": "He can stop, accelerate and reverse time. Saving the kingdom during his fight with Patry costs him most of his power, leaving him in the body of a thirteen-year-old."
+    },
+    {
+      "slug": "character-yuno",
+      "title": "Yuno",
+      "group": "Wizard King and Golden Dawn",
+      "affiliation": "Wizard King and Golden Dawn · Golden Dawn vice-captain · Wind Magic and Sylph",
+      "body": "Asta’s childhood friend and rival bears a four-leaf grimoire.",
+      "more": "The wind spirit Sylph chooses the prodigy, who later learns he is Yuno Grinberryall, the lost prince of Spade."
+    },
+    {
+      "slug": "character-william",
+      "title": "William Vangeance",
+      "group": "Wizard King and Golden Dawn",
+      "affiliation": "Wizard King and Golden Dawn · Golden Dawn captain · World Tree Magic",
+      "body": "Many consider this enigmatic captain the likeliest next Wizard King.",
+      "more": "He shared his body with the elf Patry. After the elf reincarnation crisis, he is kidnapped while defending the kingdom against Spade."
+    },
+    {
+      "slug": "character-mimosa",
+      "title": "Mimosa Vermillion",
+      "group": "Wizard King and Golden Dawn",
+      "affiliation": "Wizard King and Golden Dawn · Golden Dawn · Plant Magic",
+      "body": "Noelle’s cousin from House Vermillion is the squad’s most dependable healer.",
+      "more": "She closes wounds quickly and guides her companions with spells that map the surrounding area."
+    },
+    {
+      "slug": "character-klaus",
+      "title": "Klaus Lunettes",
+      "group": "Wizard King and Golden Dawn",
+      "affiliation": "Wizard King and Golden Dawn · Golden Dawn · Steel Magic",
+      "body": "The disciplined noble initially looks down on commoners.",
+      "more": "Missions with Asta and Yuno turn him into one of their staunchest supporters."
+    },
+    {
+      "slug": "character-langris",
+      "title": "Langris Vaude",
+      "group": "Wizard King and Golden Dawn",
+      "affiliation": "Wizard King and Golden Dawn · Former Golden Dawn vice-captain · Spatial Magic",
+      "body": "Finral’s younger brother specializes in offensive spatial magic.",
+      "more": "His devastating attacks erase whatever they touch from space."
+    },
+    {
+      "slug": "character-nozel",
+      "title": "Nozel Silva",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Silver Eagles captain · Mercury Magic",
+      "body": "Noelle’s older brother treats her with icy severity.",
+      "more": "Behind it lies his attempt to protect her from the curse that killed their mother, Acier Silva."
+    },
+    {
+      "slug": "character-fuegoleon",
+      "title": "Fuegoleon Vermillion",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Crimson Lion Kings captain · Fire Magic",
+      "body": "Honor, leadership and a sense of justice earn him the respect of fellow knights.",
+      "more": "After he wakes from a coma, the fire spirit Salamander chooses him, bringing his power to new heights."
+    },
+    {
+      "slug": "character-mereoleona",
+      "title": "Mereoleona Vermillion",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · House Vermillion · Fire Magic",
+      "body": "Fuegoleon’s elder sister lives in the wilderness and is known as the Uncrowned, Undefeated Lioness.",
+      "more": "She combines Mana Zone with her fists, wielding enough physical and magical force to overwhelm an army alone."
+    },
+    {
+      "slug": "character-leopold",
+      "title": "Leopold Vermillion",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Crimson Lion Kings · Fire Magic",
+      "body": "Fuegoleon’s younger brother is Asta’s fiery rival.",
+      "more": "Learning to arrange runes in the Heart Kingdom rapidly advances his skills."
+    },
+    {
+      "slug": "character-charlotte",
+      "title": "Charlotte Roselei",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Blue Rose captain · Briar Magic",
+      "body": "Proud and powerful, Charlotte secretly admires Yami.",
+      "more": "He helped her overcome the curse hanging over her family."
+    },
+    {
+      "slug": "character-jack",
+      "title": "Jack the Ripper",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Green Praying Mantises captain · Slash Magic",
+      "body": "A commoner by birth, the unpredictable captain lives for combat.",
+      "more": "Given time, his blades adapt to opposing magic and slice through its defenses."
+    },
+    {
+      "slug": "character-dorothy",
+      "title": "Dorothy Unsworth",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Coral Peacocks captain · Dream Magic",
+      "body": "Dorothy spends most of her time asleep.",
+      "more": "Awake, she can trap opponents in Glamour World, where anything she imagines becomes real."
+    },
+    {
+      "slug": "character-rill",
+      "title": "Rill Boismortier",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Aqua Deer captain · Painting Magic",
+      "body": "The young prodigy is already a captain at nineteen.",
+      "more": "His brush brings the elements and creatures he paints to life."
+    },
+    {
+      "slug": "character-kaiser",
+      "title": "Kaiser Granvorka",
+      "group": "Captains and royal houses",
+      "affiliation": "Captains and royal houses · Purple Orcas captain · Vortex Magic",
+      "body": "The veteran defensive specialist takes charge after a corruption scandal.",
+      "more": "His reputation earns him the name of the kingdom’s greatest shield."
+    },
+    {
+      "slug": "character-dante",
+      "title": "Dante Zogratis",
+      "group": "Spade and the Dark Triad",
+      "affiliation": "Spade and the Dark Triad · Body Magic and Lucifero’s gravity",
+      "body": "The leader of the Dark Triad believes evil lies at the heart of human nature.",
+      "more": "Gravity Magic and near-immortal regeneration push Yami and Asta to their limits."
+    },
+    {
+      "slug": "character-vanica",
+      "title": "Vanica Zogratis",
+      "group": "Spade and the Dark Triad",
+      "affiliation": "Spade and the Dark Triad · Blood Magic and Megicula’s curses",
+      "body": "Vanica thrives on chaos and the thrill of fighting strong opponents.",
+      "more": "Through her pact with Megicula she is responsible for Acier Silva’s death and the curse on Queen Lolopechka."
+    },
+    {
+      "slug": "character-zenon",
+      "title": "Zenon Zogratis",
+      "group": "Spade and the Dark Triad",
+      "affiliation": "Spade and the Dark Triad · Bone Magic and Beelzebub’s space",
+      "body": "The coldest and most calculating member of the Triad storms the Golden Dawn headquarters.",
+      "more": "He abducts William Vangeance and inflicts the worst defeat of Yuno’s life."
+    },
+    {
+      "slug": "character-lolopechka",
+      "title": "Queen Lolopechka",
+      "group": "Heart Kingdom",
+      "affiliation": "Heart Kingdom · Water Magic and Undine",
+      "body": "Heart’s compassionate but clumsy queen protects the entire country through her pact with the water spirit Undine.",
+      "more": "Megicula has placed a deadly curse on her."
+    },
+    {
+      "slug": "character-gaja",
+      "title": "Gaja",
+      "group": "Heart Kingdom",
+      "affiliation": "Heart Kingdom · Spirit Guardian · Lightning Magic",
+      "body": "Heart’s strongest Spirit Guardian is the queen’s loyal protector.",
+      "more": "He teaches the mages from Clover to use Mana Method."
+    },
+    {
+      "slug": "character-mars",
+      "title": "Mars",
+      "group": "Diamond and independent territories",
+      "affiliation": "Diamond and independent territories · Diamond · Crystal and Fire Magic",
+      "body": "Experiments fused two grimoires for this powerful warrior.",
+      "more": "After facing Asta on a dungeon mission, he vows to change Diamond from within."
+    },
+    {
+      "slug": "character-cadi-kralicesi",
+      "title": "Witch Queen",
+      "group": "Diamond and independent territories",
+      "affiliation": "Diamond and independent territories · Witches’ Forest · Blood Magic",
+      "body": "Vanessa’s mother rules the Witches’ Forest with absolute authority.",
+      "more": "She heals the ancient curse on Asta’s arms, then tries to seize control of Anti Magic."
+    },
+    {
+      "slug": "character-lumiere",
+      "title": "Lumiere Silvamillion Clover",
+      "group": "Elves and figures of legend",
+      "affiliation": "Elves and figures of legend · First Wizard King · Light Magic",
+      "body": "Five centuries ago this legendary figure of Clover sought peace between humans and elves.",
+      "more": "Sealed in stone after stopping the ancient demon, he awakens once more to help defeat Zagred."
+    },
+    {
+      "slug": "character-licht",
+      "title": "Licht",
+      "group": "Elves and figures of legend",
+      "affiliation": "Elves and figures of legend · Elf leader · Sword Magic",
+      "body": "Licht originally owned the four-leaf grimoire and the swords Asta now wields.",
+      "more": "During the massacre five hundred years ago he sacrificed himself to stop Zagred."
+    },
+    {
+      "slug": "character-patry",
+      "title": "Patry / Patolli",
+      "group": "Elves and figures of legend",
+      "affiliation": "Elves and figures of legend · Elf · Light Magic",
+      "body": "A young elf awakened in William Vangeance’s body, Patry founds the Eye of the Midnight Sun to take revenge on humanity.",
+      "more": "Learning the truth, he seeks atonement by fighting for the living."
+    },
+    {
+      "slug": "character-ucuncu-goz",
+      "title": "Third Eye",
+      "group": "Elves and figures of legend",
+      "affiliation": "Elves and figures of legend · Rhya, Vetto and Fana",
+      "body": "Patry’s three most loyal elven commanders strike devastating blows against Clover.",
+      "more": "Rhya copies spells, Vetto uses Beast Magic and Fana commands fire and Salamander."
+    },
+    {
+      "slug": "character-liebe",
+      "title": "Liebe",
+      "group": "Devils of the underworld",
+      "affiliation": "Devils of the underworld · Low rank · Anti Magic",
+      "body": "The devil in Asta’s five-leaf grimoire was persecuted in the underworld for lacking mana.",
+      "more": "Asta’s mother Licita raised him with love. After her death he swore to destroy all devils and awakened Anti Magic."
+    },
+    {
+      "slug": "character-zagred",
+      "title": "Zagred",
+      "group": "Devils of the underworld",
+      "affiliation": "Devils of the underworld · High rank · Word Soul Magic",
+      "body": "This cunning devil can make his words real.",
+      "more": "He engineered both the massacre of the elves five hundred years ago and the reincarnation crisis."
+    },
+    {
+      "slug": "character-lucifero",
+      "title": "Lucifero",
+      "group": "Devils of the underworld",
+      "affiliation": "Devils of the underworld · Supreme devil · Gravity Magic",
+      "body": "The mighty king of devils reigns in the deepest layer of the underworld.",
+      "more": "He lends his power to Dante Zogratis."
+    },
+    {
+      "slug": "character-megicula",
+      "title": "Megicula",
+      "group": "Devils of the underworld",
+      "affiliation": "Devils of the underworld · Supreme devil · Curse-Warding Magic",
+      "body": "Megicula stands at the origin of curse magic.",
+      "more": "Vanica Zogratis is the vessel through whom this devil acts in the world."
+    },
+    {
+      "slug": "character-beelzebub",
+      "title": "Beelzebub",
+      "group": "Devils of the underworld",
+      "affiliation": "Devils of the underworld · Supreme devil · Spatial Magic",
+      "body": "One of the three rulers of the underworld, Beelzebub grants Zenon Zogratis the power of Spatial Magic.",
+      "more": ""
+    }
+  ],
+  "delicious-in-dungeon": [
+    {
+      "slug": "character-laios",
+      "title": "Laios Touden",
+      "group": "Laios’s party",
+      "affiliation": "Laios’s party · Tall-man · Fighter and leader",
+      "body": "Laios returns to the dungeon to rescue his sister Falin.",
+      "more": "Awkward with people, he has an encyclopedic knowledge of monster anatomy and behavior. His sword Kensuke is home to a mollusk from a suit of living armor."
+    },
+    {
+      "slug": "character-marcille",
+      "title": "Marcille Donato",
+      "group": "Laios’s party",
+      "affiliation": "Laios’s party · Half-elf · Mage",
+      "body": "This gifted academy graduate is Falin’s closest friend.",
+      "more": "Though horrified by the idea of eating monsters, she becomes indispensable to the party. Using forbidden ancient magic to resurrect Falin draws the attention of the western elves."
+    },
+    {
+      "slug": "character-chilchuck",
+      "title": "Chilchuck Tims",
+      "group": "Laios’s party",
+      "affiliation": "Laios’s party · Half-foot · Locks and traps",
+      "body": "Despite his boyish looks, Chilchuck is a seasoned professional of twenty-nine and a father of three.",
+      "more": "He draws a firm line between work and private life. Keen senses and sensitive fingertips keep his companions clear of deadly traps."
+    },
+    {
+      "slug": "character-senshi",
+      "title": "Senshi",
+      "group": "Laios’s party",
+      "affiliation": "Laios’s party · Dwarf · Cook and fighter",
+      "body": "More than a decade in the dungeon has made Senshi a master of monster cuisine.",
+      "more": "With an adamantine pot and a mithril knife he cooks balanced meals for the party. His methods reflect deep respect for the ecosystem and its food chain."
+    },
+    {
+      "slug": "character-falin",
+      "title": "Falin Touden",
+      "group": "Laios’s party",
+      "affiliation": "Laios’s party · Tall-man · Healer",
+      "body": "Laios’s gentle, empathetic sister has an exceptional gift for magic.",
+      "more": "She sacrifices herself to save the party from the red dragon. After ancient magic restores her using dragon flesh, the Mad Mage transforms her into a giant chimera."
+    },
+    {
+      "slug": "character-izutsumi",
+      "title": "Izutsumi",
+      "group": "Laios’s party",
+      "affiliation": "Laios’s party · Beastkin · Ninja",
+      "body": "Ancient magic forcibly joined the souls of a human and a great cat, leaving this young fighter cursed.",
+      "more": "She flees Shuro’s retainers and joins Laios to break the curse and win her freedom."
+    },
+    {
+      "slug": "character-shuro",
+      "title": "Shuro",
+      "group": "Shuro’s party and former companions",
+      "affiliation": "Shuro’s party and former companions · Toshiro Nakamoto · Tall-man and samurai",
+      "body": "A noble warrior from the Eastern Archipelago, Shuro loves Falin and returns with his own retainers to rescue her.",
+      "more": "Laios has long missed his social cues. Their simmering tension erupts when Shuro learns how ancient magic brought Falin back."
+    },
+    {
+      "slug": "character-namari",
+      "title": "Namari",
+      "group": "Shuro’s party and former companions",
+      "affiliation": "Shuro’s party and former companions · Dwarf · Warrior",
+      "body": "Family debts force Namari to leave Laios’s party for paid work guarding the researcher Tansu.",
+      "more": "She has extensive knowledge of weapons and metallurgy."
+    },
+    {
+      "slug": "character-maizuru",
+      "title": "Maizuru",
+      "group": "Shuro’s party and former companions",
+      "affiliation": "Shuro’s party and former companions · Tall-man · Mage and caretaker",
+      "body": "The stern eastern mage raised Shuro and remains utterly devoted to him.",
+      "more": "She uses paper familiars called shikigami and once placed a curse of obedience on Izutsumi."
+    },
+    {
+      "slug": "character-inutade",
+      "title": "Inutade",
+      "group": "Shuro’s party and former companions",
+      "affiliation": "Shuro’s party and former companions · Tade · Ogre warrior",
+      "body": "The towering ogre in Shuro’s party possesses extraordinary physical strength.",
+      "more": "Her trusting nature and gentle heart often surprise people."
+    },
+    {
+      "slug": "character-hien-ve-benichidori",
+      "title": "Hien and Benichidori",
+      "group": "Shuro’s party and former companions",
+      "affiliation": "Shuro’s party and former companions · Tall-men · Ninja",
+      "body": "These two warriors serve Shuro in the shadows.",
+      "more": "They track the party’s quarry and scout ahead."
+    },
+    {
+      "slug": "character-kabru",
+      "title": "Kabru",
+      "group": "Kabru’s party",
+      "affiliation": "Kabru’s party · Tall-man · Leader and fighter",
+      "body": "Charismatic Kabru reads people brilliantly.",
+      "more": "Unlike Laios he hates monsters and focuses on human motives. He lost his family in a dungeon disaster as a child and is determined to keep the Golden Kingdom’s dungeon from spiraling out of control."
+    },
+    {
+      "slug": "character-rinsha",
+      "title": "Rinsha",
+      "group": "Kabru’s party",
+      "affiliation": "Kabru’s party · Rin · Tall-man and mage",
+      "body": "Quick-tempered but loyal, Rinsha supplies the party’s offensive magic.",
+      "more": "She secretly admires Kabru."
+    },
+    {
+      "slug": "character-mickbell",
+      "title": "Mickbell",
+      "group": "Kabru’s party",
+      "affiliation": "Kabru’s party · Half-foot · Trap specialist",
+      "body": "The shrewd half-foot usually looks out for himself.",
+      "more": "His fierce protectiveness toward his partner Kuro borders on possessiveness."
+    },
+    {
+      "slug": "character-kuro",
+      "title": "Kuro",
+      "group": "Kabru’s party",
+      "affiliation": "Kabru’s party · Kobold · Warrior",
+      "body": "A warrior of few words, Kuro has a remarkably sharp nose.",
+      "more": "He is fiercely loyal to Mickbell."
+    },
+    {
+      "slug": "character-holm",
+      "title": "Holm",
+      "group": "Kabru’s party",
+      "affiliation": "Kabru’s party · Gnome · Mage",
+      "body": "Holm practices the gnomish tradition of communicating with nature spirits.",
+      "more": "He excels at resurrection and support magic."
+    },
+    {
+      "slug": "character-daya",
+      "title": "Daya",
+      "group": "Kabru’s party",
+      "affiliation": "Kabru’s party · Dwarf · Warrior",
+      "body": "Daya fights on the front line.",
+      "more": "She brings experience and a practical outlook to the party."
+    },
+    {
+      "slug": "character-mithrun",
+      "title": "Mithrun",
+      "group": "Western elves and the Canaries",
+      "affiliation": "Western elves and the Canaries · Elf · Captain",
+      "body": "A past dungeon disaster cost the enigmatic captain an eye and part of an ear.",
+      "more": "He has lost almost all feeling and even his most basic desires. A ruthless obsession with dungeon lords drives him on."
+    },
+    {
+      "slug": "character-pattadol",
+      "title": "Pattadol",
+      "group": "Western elves and the Canaries",
+      "affiliation": "Western elves and the Canaries · Elf · Guard and deputy",
+      "body": "A young officer from a noble family, Pattadol believes in following the rules.",
+      "more": "Maintaining discipline among the convicts in the Canaries frequently tests her resolve."
+    },
+    {
+      "slug": "character-fleki-ve-ekibi",
+      "title": "Fleki, Lycion, Cithis and Otta",
+      "group": "Western elves and the Canaries",
+      "affiliation": "Western elves and the Canaries · Elves · Canary operatives",
+      "body": "Convicted of using ancient magic or other serious crimes, these elves serve their sentences on dungeon missions.",
+      "more": "Fleki summons familiars, Lycion transforms into a beast, Cithis casts illusions and Otta specializes in theft and scouting."
+    },
+    {
+      "slug": "character-thistle",
+      "title": "Thistle",
+      "group": "Golden Kingdom and dungeon residents",
+      "affiliation": "Golden Kingdom and dungeon residents · Elf · Mad Mage and dungeon lord",
+      "body": "A thousand years ago Thistle was the Golden Kingdom’s court jester and mage.",
+      "more": "Obsessed with protecting king and city, he used forbidden ancient magic to trap the realm underground. He can reshape the dungeon in an instant and control monsters as large as the red dragon."
+    },
+    {
+      "slug": "character-delgal",
+      "title": "King Delgal",
+      "group": "Golden Kingdom and dungeon residents",
+      "affiliation": "Golden Kingdom and dungeon residents · Tall-man · King",
+      "body": "The ruler of the sunken Golden Kingdom came to the surface seeking freedom for his people from the curse of immortality.",
+      "more": "He promised his kingdom to whoever could defeat the Mad Mage."
+    },
+    {
+      "slug": "character-yaad",
+      "title": "Yaad",
+      "group": "Golden Kingdom and dungeon residents",
+      "affiliation": "Golden Kingdom and dungeon residents · Tall-man · Guide",
+      "body": "King Delgal’s grandson guides visitors through the Golden City on the fifth floor.",
+      "more": "He tells Laios and his companions the true history of the last thousand years."
+    },
+    {
+      "slug": "character-tansu",
+      "title": "Mr. and Mrs. Tansu",
+      "group": "Golden Kingdom and dungeon residents",
+      "affiliation": "Golden Kingdom and dungeon residents · Gnomes · Researchers",
+      "body": "The wealthy gnomes work closely with the island authorities to study the dungeon’s ecology and the flow of magic.",
+      "more": "They hire Namari and the twins Kiki and Kaka as guards."
+    },
+    {
+      "slug": "character-zon-ve-leed",
+      "title": "Zon and Leed",
+      "group": "Golden Kingdom and dungeon residents",
+      "affiliation": "Golden Kingdom and dungeon residents · Orcs · Siblings",
+      "body": "Zon leads the orc tribe on the second floor.",
+      "more": "Leed is his sister. After an initial clash with Laios’s party, baking bread with Senshi and sharing food give rise to an unlikely trust."
+    }
+  ]
+}
