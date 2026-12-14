@@ -55,3 +55,7 @@ a:hover .art{transform:scale(1.05)}
 .content .topic{border-top:1px solid #ffffff21;padding-top:22px;margin-top:24px}
 .topic h3{font-weight:600;font-size:clamp(18px,2vw,22px);color:#f6d69c;line-height:1.35}
 .content .topic p{margin:10px 0;max-width:76ch}
+
+.duneTopics.duneTopics button{color:#f1e1ca;background:#251e18;border-color:#836342}
+.duneTopics.duneTopics button span{color:#f7d89e;background:#181411}
+.duneTopics.duneTopics button:hover,.duneTopics.duneTopics button[aria-pressed=true]{color:#fff4de;background:#593c24;border-color:#efbc78}

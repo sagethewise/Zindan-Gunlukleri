@@ -57,7 +57,8 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  if(item)crumbs.push({name:item.name,path:base+"/hub/"+item.id+"/"+item.world});
  const cards=category?category.worlds:categories.map(c=>[c.id,categoryTitle(locale,c.id)]);
  const heading=category?categoryTitle(locale,category.id):title;
- return <div className="dd-shell dd-games-index">
+ const dune=item?.world==="dune";
+ return <div className={dune?"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-dune":"dd-shell dd-games-index"} style={dune?{"--hub-accent":"#efbc78","--edition-accent":"#efbc78","--edition-dark":"#1c1716","--edition-panel":"#392a20","--edition-glow":"#825330","--edition-line":"#876442"} as CSSProperties:undefined}>
  <Breadcrumbs locale={locale} items={crumbs}/>
  {item?.world==="dune"?<DuneHub locale={locale}/>:item?<>
  <section className={styles.hero}><Art slug={item.world}/><span className="dd-kicker">{heading}</span><h1>{item.name}</h1></section>

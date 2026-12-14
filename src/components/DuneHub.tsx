@@ -9,7 +9,7 @@ import GuideReaderNav from "./GuideReaderNav";
 import Breadcrumbs from "./Breadcrumbs";
 import {duneSections} from "./dune-content";
 import DuneTabs from "./DuneTabs";
-import styles from "./Universe.module.css";
+
 
 const extra=[
  [
@@ -131,14 +131,18 @@ function Cards({items,locale}:{items:Story[];locale:Locale}){
 export function DuneHub({locale}:{locale:Locale}){
  const all=catalog(locale),sections=duneSections(locale);
  return <>
- <section className={styles.hero} style={{paddingBlock:"clamp(50px,7vw,120px)"}}>
- <div className={styles.art} style={{backgroundImage:"url(/images/dune/20.webp)"}}/>
- <span className="dd-kicker">{universeLabels[locale][1]}</span><h1 style={{letterSpacing:".32em",textTransform:"uppercase"}}>Dune</h1>
- <p>{sections[0].body}</p></section>
- <DuneTabs keysList={groups} labels={sections.map(s=>s.label)} panels={sections.map((s,i)=><div key={s.label}>
- <div className="dd-section-head"><h2>{i?s.title:{tr:"Öne çıkan içerikler",en:"Featured stories",de:"Im Fokus"}[locale]}</h2></div>
- {i>0&&<p className="mb-5">{s.body}</p>}
- <Cards locale={locale} items={i?all.filter(a=>a.group===i):[0,1,5,7,13,16].map(k=>all[k])}/></div>)}/>
+ <section className="dd-warcraft-hero dd-edition-hero" aria-labelledby="game-hub-title">
+ <div className="dd-edition-hero-art" aria-hidden="true" style={{display:"grid",placeItems:"center"}}>
+ <svg viewBox="0 0 480 155" style={{width:"min(86%,440px)",height:"auto",maxHeight:"90%",filter:"drop-shadow(0 4px 9px #120905)"}} fill="none" stroke="#ffdc9d">
+ <circle cx="240" cy="74" r="69" strokeOpacity=".45"/><circle cx="240" cy="74" r="62" strokeOpacity=".25"/>
+ <path d="M44 119Q144 89 240 119T436 119M95 130Q170 110 240 130T385 130" opacity=".65"/>
+ <g strokeWidth="5" strokeLinecap="round"><path d="M51 44h25a30 30 0 0 1 0 60H51V44M151 44v30a30 30 0 0 0 60 0V44M269 104V44l60 60V44M374 44h55M374 74h44M374 104h55"/></g>
+ </svg></div>
+ <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="dd-portal-title">Dune</h1>
+ <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>
+ <p className="dd-warcraft-subtitle">{{tr:"Arrakis’in tarihi, kitaplar, filmler ve oyunlar.",en:"The history of Arrakis, books, films and games.",de:"Die Geschichte von Arrakis, Bücher, Filme und Spiele."}[locale]}</p>
+ <Link className="dd-warcraft-everpath" href={base(locale)+"/arrakis"}>{{tr:"Dune’a başlangıç",en:"Start with Dune",de:"Einstieg in Dune"}[locale]} <ArrowUpRight size={15}/></Link></div></section>
+ <DuneTabs locale={locale} labels={sections.map(s=>s.label)} keysList={groups} rows={all.map(a=>({title:a.title,body:a.body,group:a.group,href:base(locale)+"/"+a.slug,image:cover(a.i),id:a.i}))}/>
  </>
 }
 export function storyInfo(locale:Locale,slug:string){
