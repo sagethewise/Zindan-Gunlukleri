@@ -4,19 +4,51 @@ import {timelineEvents} from "@/lib/universe-timeline";
 import type {Locale} from "@/lib/i18n";
 import Link from "next/link";
 import {useState,useRef,useEffect} from "react";
-import {ChevronLeft,ChevronRight,Clock,Eye,BookOpen} from "lucide-react";
+import {Clock,Eye,BookOpen} from "lucide-react";
 import type {CSSProperties} from "react";
 
 export function SpoilerAlert({locale}:{locale:Locale}){return <span title={{tr:"Hikâyenin önemli ayrıntılarını içerir",en:"Contains plot details",de:"Enthält Handlungsdetails"}[locale]} style={{display:"inline-block",fontSize:10,fontWeight:600,lineHeight:1.3,padding:"2px 5px",borderRadius:4,alignSelf:"center",flexShrink:0,width:"fit-content",color:"#ffce9b",background:"#42271e",border:"1px solid #ba7849",whiteSpace:"nowrap"}}>{{tr:"Spoiler uyarısı",en:"Spoiler alert",de:"Spoilerwarnung"}[locale]}</span>}
 const themes:Record<string,string[]>={"lord-of-the-rings":["#d9bd83","#26382e","#111d19"],"harry-potter":["#dec0ff","#3a2b54","#1c162c"],dune:["#edbd83","#553724","#211a16"],"star-wars":["#91c9ff","#233c59","#101c2d"],frieren:["#b5e0d7","#294a49","#142a30"],"black-clover":["#f0a8a5","#512e3b","#281b29"],"delicious-in-dungeon":["#f2ca91","#51432c","#25251b"]};
 const fallbackArt:Record<string,string>={dune:"/images/dune/20.webp","star-wars":"/images/universes/star-wars.webp","lord-of-the-rings":"/images/universes/lord-of-the-rings.webp","harry-potter":"/images/universes/harry-potter.webp",frieren:"/images/universes/frieren.svg","black-clover":"/images/universes/black-clover.webp","delicious-in-dungeon":"/images/universes/delicious-in-dungeon.webp"};
+export function useDragRail(ref:{current:HTMLElement|null},selection:string|number){
+ useEffect(()=>{
+  const el=ref.current;if(!el)return;
+  let start=0, left=0, pointer=-1, dragged=false;
+  const down=(e:PointerEvent)=>{
+   dragged=false;
+   if(e.pointerType!=="mouse"||e.button!==0||el.scrollWidth<=el.clientWidth)return;
+   pointer=e.pointerId;start=e.clientX;left=el.scrollLeft;
+  };
+  const move=(e:PointerEvent)=>{
+   if(pointer!==e.pointerId||!(e.buttons&1))return;
+   if(!dragged&&Math.abs(e.clientX-start)<6)return;
+   if(!dragged){dragged=true;el.setPointerCapture(pointer);el.style.cursor="grabbing"}
+   el.scrollLeft=left+start-e.clientX;
+  };
+  const finish=(e:PointerEvent)=>{if(e.pointerId===pointer){pointer=-1;el.style.cursor=""}};
+  const click=(e:MouseEvent)=>{if(dragged&&e.detail){e.preventDefault();e.stopPropagation();dragged=false}};
+  const block=(e:Event)=>e.preventDefault();
+  el.addEventListener("pointerdown",down);el.addEventListener("pointermove",move);
+  window.addEventListener("pointerup",finish);window.addEventListener("pointercancel",finish);
+  el.addEventListener("click",click,true);el.addEventListener("dragstart",block);
+  return ()=>{el.removeEventListener("pointerdown",down);el.removeEventListener("pointermove",move);
+   window.removeEventListener("pointerup",finish);window.removeEventListener("pointercancel",finish);
+   el.removeEventListener("click",click,true);el.removeEventListener("dragstart",block)};
+ },[ref]);
+ useEffect(()=>{
+  const el=ref.current, item=el?.querySelector<HTMLElement>('[aria-current="page"],[aria-pressed="true"]');
+  if(!el||!item)return;
+  const a=item.getBoundingClientRect(),b=el.getBoundingClientRect();
+  el.scrollTo({left:el.scrollLeft+a.left-b.left+(a.width-b.width)/2,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+ },[ref,selection]);
+}
 export default function WorldTimeline({world,locale,rows=[]}:{world:string;locale:Locale;rows?:{href:string;title:string;image?:string}[]}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const events=timelineEvents(world,locale);
  const [index,setIndex]=useState(0),[revealed,setRevealed]=useState<string[]>([]);
  const rail=useRef<HTMLDivElement>(null);
  const active=Math.min(index,Math.max(0,events.length-1));
- useEffect(()=>{const el=rail.current;const button=el?.children[active] as HTMLElement|undefined;if(el&&button)el.scrollTo({left:button.offsetLeft-(el.clientWidth-button.clientWidth)/2,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});},[active,world]);
+ useDragRail(rail,world+active);
  if(!events.length)return null;
  const event=events[active],row=event.slug?rows.find(r=>r.href.endsWith("/"+event.slug)):undefined;
  const key=world+":"+event.date+":"+event.title,visible=!event.spoiler||revealed.includes(key);
@@ -26,9 +58,9 @@ export default function WorldTimeline({world,locale,rows=[]}:{world:string;local
  const image=world==="harry-potter"&&event.slug==="hogwarts"?"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/great-hall.webp":!event.spoiler&&row?.image?row.image:fallback;
  return <section className="dd-chronicle" style={{"--chronicle-ink":ink,"--chronicle-panel":panel,"--chronicle-dark":dark} as CSSProperties} aria-label={t("Kronoloji","Timeline","Chronologie")}>
  <div className="dd-chronicle-heading"><div><h2><Clock size={30} aria-hidden/> {heading}</h2><p>{world==="lord-of-the-rings"?t("Yaratılıştan Yüzük Savaşı'na uzanan Orta Dünya'nın başlıca dönemleri.","From creation to the War of the Ring, explore the ages of Middle-earth.","Von der Schöpfung bis zum Ringkrieg: die Zeitalter Mittelerdes."):t("Bir dönemi seç, hikâyenin nasıl şekillendiğini keşfet.","Choose an era and discover how the story unfolded.","Wähle eine Epoche und entdecke ihre Geschichte.")}</p></div></div>
- <div className="dd-chronicle-navigation"><button type="button" className="dd-chronicle-arrow" aria-label={t("Önceki dönem","Previous era","Vorherige Epoche")} disabled={active===0} onClick={()=>setIndex(active-1)}><ChevronLeft size={21}/></button>
- <div className="dd-chronicle-rail" ref={rail} aria-label={t("Dönemler","Eras","Epochen")}>{events.map((item,i)=><button type="button" key={item.date+item.title} aria-pressed={i===active} className="dd-chronicle-node" onClick={()=>setIndex(i)}><span className="dd-chronicle-dot"/><span className="dd-chronicle-node-title">{item.title}</span><span className="dd-chronicle-date">{item.date}</span></button>)}</div>
- <button type="button" className="dd-chronicle-arrow" aria-label={t("Sonraki dönem","Next era","Nächste Epoche")} disabled={active===events.length-1} onClick={()=>setIndex(active+1)}><ChevronRight size={21}/></button></div>
+ <div className="dd-chronicle-navigation" style={{display:"block",minWidth:0}}>
+ <div className="dd-chronicle-rail" ref={rail} style={{width:"100%",overflowX:"auto",userSelect:"none",scrollSnapType:"none",scrollBehavior:"auto",cursor:"grab"}} aria-label={t("Dönemler","Eras","Epochen")}>{events.map((item,i)=><button type="button" key={item.date+item.title} aria-pressed={i===active} className="dd-chronicle-node" onClick={()=>setIndex(i)}><span className="dd-chronicle-dot"/><span className="dd-chronicle-node-title">{item.title}</span><span className="dd-chronicle-date">{item.date}</span></button>)}</div>
+</div>
  <div className="dd-chronicle-story" key={key} aria-live="polite">
  <div className="dd-chronicle-art" style={{backgroundColor:panel,backgroundImage:"url("+JSON.stringify(image)+")"}} aria-hidden="true"/>
  <div className="dd-chronicle-copy"><div className="dd-chronicle-meta"><span>{event.date}</span>{event.spoiler&&<SpoilerAlert locale={locale}/>}</div><h3>{event.title}</h3>{visible?<p>{event.body}</p>:<><p>{t("Bu dönem, evrenin tarihini şekillendiren önemli olaylara sahne olur. Hikâyenin ayrıntılarını dilersen açabilirsin.","This era marks important turning points in the history of the universe. Reveal the story if you wish.","Diese Epoche prägt die Geschichte des Universums. Details kannst du bei Bedarf öffnen.")}</p></>}
