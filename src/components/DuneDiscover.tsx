@@ -58,7 +58,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  <button aria-label={t("Önceki gezegen","Previous planet","Vorheriger Planet")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki gezegen","Next planet","Nächster Planet")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
  <div className={s.rail} ref={rail} tabIndex={0}>{planets.map(([name,bio],i)=><article key={name}><div style={{backgroundImage:"url(/images/dune/atlas-"+i+".webp)"}}/><strong>{name}</strong><p>{bio}</p></article>)}</div>
  <div className={s.head}><h2>{t("Kronoloji","Timeline","Chronologie")}</h2><label><input type="checkbox" checked={spoilers} onChange={e=>reveal(e.target.checked)}/> {t("Spoiler içeren olayları göster","Show spoilers","Spoiler anzeigen")}</label></div>
- <div className={s.eras}>{eras.slice(0,spoilers?eras.length:3).map(([name,body],i)=><details key={name} open={i===0}><summary>{name}<ChevronDown size={16}/></summary><p>{body}</p></details>)}</div>
+ <div className={s.eras}>{eras.slice(0,spoilers?eras.length:3).map(([name,body],i)=><details key={name} open={i===0}><summary>{name}{i>=3&&<SpoilerAlert locale={locale}/>}<ChevronDown size={16}/></summary><p>{body}</p></details>)}</div>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2>
  <div className={s.news}>{news.map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>
  </div>
