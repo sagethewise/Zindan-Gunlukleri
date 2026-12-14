@@ -1,3 +1,4 @@
+import RealmOverview from "./RealmOverview";
 import Link from "next/link";
 import {cloverBooks} from "@/lib/cloverBooks";
 import {cloverHub} from "@/lib/cloverHub";
@@ -5,13 +6,7 @@ import {cloverCast} from "@/lib/cloverCast";
 import {Comparison} from "./FrierenLore";
 
 export function CloverOverview({hub}:{hub:string}){
- return <section className="markdown-body mx-auto my-8 min-w-0 max-w-4xl">
- {cloverHub.intro.map(p=><p key={p}>{p}</p>)}
- <details><summary>Diyar künyesi</summary><Comparison title="Diyar künyesi" rows={cloverHub.facts}/></details>
- <h2>Bu diyarda neleri keşfedeceksiniz?</h2>
- <ul>{cloverHub.topics.map(([title,body],i)=><li key={title}><Link href={hub+"/"+cloverBooks[i].slug}>{title}</Link> — {body}</li>)}</ul>
- <Link href={hub+"#characters"}>Black Clover karakterler rehberi ↗</Link>
- </section>
+ return <RealmOverview clover hub={hub} intro={cloverHub.intro} facts={cloverHub.facts.slice(1)} topics={cloverHub.topics} articles={cloverBooks}/>
 }
 
 const terms=[

@@ -1,21 +1,21 @@
+import RealmOverview from "./RealmOverview";
 import Link from "next/link";
 import {books,overview,landscape} from "@/lib/frieren-tr";
 
 export function FrierenOverview({hub}:{hub:string}){
- return <section className="markdown-body mx-auto my-8 max-w-4xl">
- <p>{overview}</p><p>{landscape}</p>
- <details><summary>Diyar künyesi</summary>
- <dl>{[
+ return <RealmOverview hub={hub} intro={[overview,landscape]} articles={books} facts={[
  ["Alt tür","Melankolik yüksek fantezi, yolculuk ve gündelik yaşam"],
  ["Ana çatışma","Elflerin uzun ömrü, insan hayatının geçiciliği ve süren iblis tehdidi"],
  ["Büyü sistemi","Görselleştirme, mana kapasitesi ve öğrenilen teknikler"],
  ["Bölgeler","Merkez Topraklar, Kuzey Toprakları, Äußerst, Kuzey Platosu ve Ende"],
  ["Halklar","İnsanlar, elfler, cüceler ve iblisler"],
  ["Kurumlar ve topluluklar","Kıta Büyü Birliği, İmparatorluk ve Yıkımın Yedi Bilgesi"]
- ].map(([k,v])=><div key={k} className="my-3"><dt><strong>{k}</strong></dt><dd>{v}</dd></div>)}</dl></details>
- <h2>Bu diyarda neleri keşfedeceksiniz?</h2>
- <ul>{books.map(b=><li key={b.slug}><Link href={hub+"/"+b.slug}>{b.title}</Link><p>{b.description}</p></li>)}</ul>
- </section>
+ ]} topics={[
+ ["Büyünün dili","Übel’in makası, Fern’in Zoltraak’ı ve Flamme’nin çiçekleri büyünün sınırlarını nasıl çiziyor?"],
+ ["Aureole’ye giden yol","Himmel’le yürüdüğü yollara dönen Frieren’i Granat Kontluğu’ndan Äußerst’e kadar takip edin."],
+ ["İblislerin doğası","Bir iblis neden “Anne!” diye seslenir? Aura’nın terazisinden Lügner’in sözlerine uzanan aldatmacaları keşfedin."],
+ ["Kıta Büyü Birliği","Stille avından Serie’nin mülakatına, birinci sınıf büyücü adaylarını bekleyen üç sınavı inceleyin."]
+ ]}/>
 }
 
 const targets:Record<string,number>={"Katil Frieren":2,"Kıta Büyü Birliği'nin kurucusu Serie":3,"Granat Kontluğu":1,"Zoltraak":0,"mana bastırma tekniği":0,"Kıta Büyü Birliği":3};
