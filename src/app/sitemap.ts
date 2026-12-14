@@ -1,10 +1,14 @@
 import {allHubs} from "@/lib/game-hubs";
 import type {MetadataRoute} from "next";
-import {localizedPath,locales,type Section} from "@/lib/i18n";
+import {localizedPath,locales,universePaths,type Section} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
 import {getTranslatedContent} from "@/lib/translated-content";
 import {articleDates} from "@/lib/seo";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
+import {categories,pairs} from "@/lib/universe-catalog";
+import {guide,worlds} from "@/lib/world-guide";
+import {starCatalog} from "@/lib/star-catalog";
+import {slugs as duneSlugs} from "@/components/DuneHub";
 const origin="https://zindangunlukleri.com";
 function alternateUrls(available: readonly (typeof locales)[number][], section: Section, suffix = "") {
  const languages = Object.fromEntries(available.map(l => [l, origin + localizedPath(l, section, suffix)]));
@@ -19,6 +23,18 @@ export default function sitemap():MetadataRoute.Sitemap{
   const available=locales.filter(l=>l==="tr"||getTranslatedContent(l,p.slug));
   const dates=articleDates(p.metadata),lastModified=dates.modified??dates.published;
   for(const l of available)pages.push({url:origin+localizedPath(l,"games",p.slug),...(lastModified?{lastModified}:{}),alternates:{languages:alternateUrls(available,"games",p.slug)}});
+ }
+ // Index only worlds exposed in the public catalog, not deferred/hidden worlds.
+ const suffixes=["",...categories.map(c=>"/hub/"+c.id)];
+ for(const {id,world} of pairs){
+  const prefix="/hub/"+id+"/"+world;
+  suffixes.push(prefix);
+  const slugs=world==="dune"?duneSlugs:world==="star-wars"?starCatalog("tr").rows.map(r=>r.slug):worlds.includes(world)?guide(world,"tr").rows.map(r=>r.slug):[];
+  for(const slug of slugs)suffixes.push(prefix+"/"+slug);
+ }
+ for(const suffix of new Set(suffixes)){
+  const languages={...Object.fromEntries(locales.map(l=>[l,origin+universePaths[l]+suffix])),"x-default":origin+universePaths.tr+suffix};
+  for(const l of locales)pages.push({url:origin+universePaths[l]+suffix,alternates:{languages}});
  }
  return pages;
 }
