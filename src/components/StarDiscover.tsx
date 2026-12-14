@@ -1,3 +1,4 @@
+import {SpoilerAlert} from "./WorldTimeline";
 import {useState,useRef} from "react";
 import Link from "next/link";
 import {ArrowRight,BookOpen,Film,Gamepad2,Tv,Clapperboard,Compass,ChevronDown,ChevronLeft,ChevronRight} from "lucide-react";
