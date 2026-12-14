@@ -163,7 +163,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>
  <div className="dd-reader-head"><Link className="dd-text-link" href={hub+"#characters"}>← Dune · {t("Karakterler","Characters","Figuren")}</Link>
  <h1>{p.title}</h1><Tags locale={locale} ids={[0]}/>
- <div className="dd-reader-cover"><Image fill priority src={cover(scene[slug]??p.i)} alt="" sizes="(min-width:1760px) 1682px, 96vw" className="object-cover"/></div></div>
+ <div className="dd-reader-cover"><Image fill priority src={["stilgar","chani","mapes","liet-kynes"].includes(slug)?"/images/dune/atlas-0.webp":cover(scene[slug]??p.i)} alt="" sizes="(min-width:1760px) 1682px, 96vw" className="object-cover"/></div></div>
  <div className={s.profile}><aside className={s.identity}>
  <small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
  <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p>
@@ -184,7 +184,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const depth=duneDepth(slug,locale);
  const related=all.filter(b=>b!==a).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
- return <div className="dd-shell dd-editorial-reader">
+ return <div className={"dd-shell dd-editorial-reader "+s.reader}>
  <div className="dd-reader-head">
  <Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[1],path:root+"/hub/bilimkurgu"},{name:"Dune",path:hub,href:back},{name:a.title,path:hub+"/"+slug}]}/>
  <div className="dd-kicker mt-5"><time dateTime="2026-12-14">{date(locale)}</time> · Dungeon Diaries</div>
