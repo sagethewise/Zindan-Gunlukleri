@@ -25,7 +25,7 @@ Höllenfluten überlappen sich; Aberrant Cinders bleiben nach dem Ende bis zum L
 
 Neun Saisonränge bieten Fertigkeits- und Paragonpunkte, Sparks und Mythic-Caches. Rang sechs enthält das Hirsch-Haustier Stamper. Das kostenlose Reliquary bietet unter anderem das Ki-Rin-Reittier. Jagged Impaler erfordert zwei Stunden geeigneter Twitch-Streams vom 1. bis 15. Dezember.
 
-Beginnt mit der Saisonquest, passt War Plans an und achtet auf Horadric-Set-Synergien. Unsere Barbarian- und Druid-Guides helfen beim Übergang ins Endgame.
+Nach der Saisonquest lohnt es sich, War Plans anzupassen und die Boni der Horadric-Sets aufeinander abzustimmen. Unsere Barbarian- und Druid-Guides helfen beim Übergang ins Endgame.
 
 ## Quellen
 

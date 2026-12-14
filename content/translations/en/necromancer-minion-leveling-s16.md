@@ -80,8 +80,6 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 Maximum Life → Armor/Resistances → weapon DPS → Intelligence → minion ranks/damage/attack speed. Keep your own defenses up.
 
-Use gems to address defensive/resource gaps. Exact gem and slot-specific tempering values remain unverified.
-
 ## Optional Unique items
 
 | Item | Stage |
@@ -125,8 +123,6 @@ Golem → Skeletal Warriors → Corpse loop → Sever (baseline)
 ### Elites and bosses
 
 Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
-
-Do not sacrifice your core minion in Book of the Dead. Reaper Uniques are not direct Skirmisher upgrades. Baseline cached; alternative current. Minion attack-speed inheritance not tested.
 
 ## Level 70 and endgame
 

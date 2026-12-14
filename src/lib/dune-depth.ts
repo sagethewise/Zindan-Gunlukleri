@@ -11,8 +11,8 @@ const entries:Record<string,E>={
         ],
         [
           "Arrakis'te su, hayatta kalmanın; melanj ise iktidarın anahtarıdır. Fremenler bedenlerinden kaybettikleri her damlayı geri kazanmak için giysiler ve gelenekler geliştirmiştir. Oysa gezegene hükmetmek isteyen hanedanların gözünde asıl servet baharattır. Biri çölü yurt edinmiş, diğeri onu imparatorluğun vazgeçilmez kaynağına dönüştürmüştür. Herbert'in kurduğu bu karşıtlık, Arrakis'teki mücadelenin neden yalnızca toprak kavgası olmadığını açıklar.",
-          "Water sustains everyday life while melange underpins the imperial economy and interstellar travel. Fremen clothing and customs conserve water, reflecting priorities distinct from those of the ruling houses.",
-          "Wasser sichert das tägliche Leben, Melange die imperiale Wirtschaft und Raumfahrt. Kleidung und Bräuche der Fremen schützen Wasser und folgen anderen Prioritäten als die Herrscherhäuser."
+          "On Arrakis, water means survival and melange means power. The Fremen have woven the recovery of every drop of moisture their bodies lose into their clothing and customs. The great houses looking down on that same desert see a fortune in spice. To one people, the desert is home. To the houses, it is the source of a substance the empire cannot do without. In Herbert’s telling, the struggle for Arrakis is as much a clash between these visions as a fight for territory.",
+          "Auf Arrakis bedeutet Wasser Leben und Melange Macht. Kleidung und Bräuche der Fremen dienen dazu, jeden Tropfen Feuchtigkeit zurückzugewinnen, den der Körper verliert. Die großen Häuser, die nach der Herrschaft über den Planeten greifen, sehen im Gewürz seinen wahren Reichtum. Wo die Fremen ihre Heimat haben, sehen die Häuser die Quelle eines für das Imperium unentbehrlichen Rohstoffs. In diesem Gegensatz liegt für Herbert der Kern des Konflikts um Arrakis."
         ]
       ],
       [
@@ -23,8 +23,8 @@ const entries:Record<string,E>={
         ],
         [
           "Dük Leto, Caladan'dan ayrılırken yalnızca yeni bir yönetim merkezine taşınmaz. Harkonnenlerden kalan üretim düzenini devralmak, Fremenlerin güvenini kazanmak ve imparatorun siyasi hesaplarına karşı hazırlıklı olmak zorundadır. Arrakis'in sunduğu servet ile beraberinde getirdiği tehlike birbirinden ayrılamaz. Atreides hanedanına verilen bu görev, görünürde bir yükseliş olsa da aslında son derece kırılgan bir sınavdır.",
-          "Leto must maintain spice production, inherit Harkonnen infrastructure, gain local trust and prepare for imperial intrigue. The move to Arrakis is less a promotion than a dangerous test.",
-          "Leto muss die Gewürzproduktion sichern, die Infrastruktur der Harkonnen übernehmen, Vertrauen gewinnen und sich gegen imperiale Intrigen wappnen. Der Umzug ist weniger eine Beförderung als eine gefährliche Prüfung."
+          "When Duke Leto leaves Caladan, far more than the seat of his government is about to change. He must take over the spice industry the Harkonnens left behind, win the trust of the Fremen and anticipate the emperor’s political designs. The wealth of Arrakis comes bound to its dangers. What looks like a rise in the fortunes of House Atreides becomes a test in which the slightest misstep could cost the family everything.",
+          "Als Herzog Leto Caladan verlässt, steht weit mehr auf dem Spiel als der Wechsel seines Regierungssitzes. Er muss die Gewürzproduktion der Harkonnen übernehmen, das Vertrauen der Fremen gewinnen und die politischen Absichten des Imperators durchschauen. Der Reichtum von Arrakis lässt sich von seinen Gefahren nicht trennen. Was dem Haus Atreides wie ein Aufstieg erscheinen mag, erweist sich als Prüfung, bei der jeder Schritt zählt."
         ]
       ]
     ],
@@ -386,8 +386,8 @@ const entries:Record<string,E>={
         ],
         [
           "Romanın iç monologlarını sinemaya taşımak, Villeneuve'ün görüntü, ses ve oyunculuk yoluyla yeni çözümler üretmesini gerektirir. Chani'nin Paul'ün yükselişine karşı daha belirgin kuşkuları da ikinci filmin sonuna farklı bir gerilim kazandırır. Bu değişiklikleri değerlendirirken yalnızca kitapla birebir uyuma değil, sonraki romanların sorguladığı kahramanlık anlayışına nasıl bir zemin hazırladıklarına bakmak gerekir.",
-          "Villeneuve translates inner monologues into visual and sonic storytelling. Chani's more explicit doubts sharpen the second film's ending. Compare these choices with their implications for the transition to later novels.",
-          "Villeneuve übersetzt innere Monologe in Bild und Ton. Chanis deutlichere Zweifel verschärfen das Ende des zweiten Films. Der Vergleich sollte die Folgen für spätere Romane einbeziehen."
+          "Where the novel lets us hear a character’s thoughts, Villeneuve has to find an image, a sound or a gesture that can carry the same weight. Chani’s more visible doubts about Paul’s rise give the closing moments of the second film a particular tension. Fidelity to the book is only one measure of those choices. They also prepare the ground for the questions the later novels ask about what it means to hail someone as a hero.",
+          "Wo der Roman die Gedanken seiner Figuren hörbar macht, sucht Villeneuve nach Bildern, Klängen und Gesten, die ebenso viel erzählen. Chanis deutlichere Zweifel an Pauls Aufstieg verleihen dem Ende des zweiten Films eine eigene Spannung. Wie eng sich der Film an die Vorlage hält, ist dabei nur eine Frage. Ebenso aufschlussreich ist, wie er den Boden für die späteren Romane bereitet, die das Bild des Helden selbst infrage stellen."
         ]
       ]
     ],

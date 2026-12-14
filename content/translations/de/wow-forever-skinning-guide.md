@@ -1,6 +1,6 @@
 Kürschnerei: Fertigkeitsstufen, Sammelgebiete, Lehrer und Forever-Boni.
 
-**Passender Beruf:** Leatherworking. Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
+**Passender Beruf:** Leatherworking. Informationsstand: 6. Dezember 2026. Die Angaben wurden nicht durch eigene Live-Tests überprüft; eine Berechnung der Auktionshauskosten liegt nicht vor.
 
 ## Fertigkeitsplan 1–300
 
@@ -11,15 +11,11 @@ Kürschnerei: Fertigkeitsstufen, Sammelgebiete, Lehrer und Forever-Boni.
 | 150–225 | Stranglethorn Vale / Desolace / Badlands · Medium and Heavy Leather |
 | 225–300 | Feralas / Un'Goro Crater · Thick and Rugged Leather; 280+ dinosaurs |
 
-Passendes Werkzeug mitnehmen und rechtzeitig den nächsten Rang lernen. Gebiete nach Charakterstufe wählen und Zugang im Spiel prüfen.
+Nimm das passende Werkzeug mit und lerne rechtzeitig den nächsten Berufsrang. Wähle Gebiete, die zu deiner Charakterstufe passen, und prüfe den Zugang im Spiel.
 
 ## Lehrer und besondere Voraussetzungen
 
-Skinning Knife mitnehmen. Wildtiere erst plündern, dann häuten; passende Gegnerstufen wählen. Ränge beim Lehrer erhöhen. Un'Goro-Dinosaurier sind eine späte Option für hochstufige Charaktere.
-
-## Materialvorbereitung
-
-Passendes Werkzeug mitnehmen und rechtzeitig den nächsten Rang lernen. Gebiete nach Charakterstufe wählen und Zugang im Spiel prüfen.
+Nimm ein Skinning Knife mit. Plündere Wildtiere zuerst und häute sie anschließend. Wähle Gegner einer passenden Stufe und lerne die nächsten Berufsränge beim Lehrer. Un'Goro-Dinosaurier sind eine späte Option für hochstufige Charaktere.
 
 ## Legacy und Camping
 
@@ -29,7 +25,7 @@ Die Meilensteine 150/225/300 dieses Berufs geben keine Legacy-Punkte; passende B
 
 ## Merchant’s Favor
 
-Waylaid Crates füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshändler prüfen; Craftsman's Writs steigern Ruf.
+Fülle Waylaid Crates und gib sie in den Handelslagern ab. Prüfe beim Berufshändler, welche neuen Rezepte verfügbar sind. Craftsman's Writs erhöhen deinen Ruf.
 
 [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Everpath](https://everpath.zindangunlukleri.com/)
 

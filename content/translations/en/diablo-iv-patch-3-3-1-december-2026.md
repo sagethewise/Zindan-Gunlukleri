@@ -16,7 +16,7 @@ The patch addresses incorrect Under the Cold Skin rewards, missing visual indica
 
 ## Dungeon Diaries assessment
 
-Once the patch is live, we should review item and set usage in Blazing Scream Warlock, Minion Necromancer and Leap Druid guides. No tier rankings or live patch badges are being changed on the basis of advance notes.
+Once the patch goes live, we’ll revisit the item and set recommendations in our [Blazing Scream Warlock](/en/games/warlock-blazing-scream-leveling-s16), [Minion Necromancer](/en/games/necromancer-minion-leveling-s16) and [Leap Druid](/en/games/druid-leap-trample-endgame-s16) guides. The advance notes alone don’t warrant changes to our tier rankings or live patch labels.
 
 ## Sources
 

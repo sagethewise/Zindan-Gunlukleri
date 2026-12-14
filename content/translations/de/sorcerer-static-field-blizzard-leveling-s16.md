@@ -82,8 +82,6 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 
 Stab-DPS → Maximum Life → Intelligence → Rüstung/Widerstände → Mana-Regeneration → Bewegungstempo → Angriffstempo/CDR → Lightning/DoT. Shock-Aspekte erst nach Wechsel priorisieren.
 
-Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Tempering-Werte noch nicht verifiziert.
-
 ## Optionale Unique-Gegenstände
 
 | Gegenstand | Phase |
@@ -127,8 +125,6 @@ Ice Armor → Blizzard → Frost Nova / Hydra (variant) → Teleport
 ### Elite und Bosse
 
 Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt if needed
-
-D4Guides nennt Stufe 38 für Static Field; etwa 30 ist keine feste Schwelle. Hauptausrüstung Saison-14-Cache, Alternative Saison 16. Alte FAQ-Runen ausgeschlossen.
 
 ## Stufe 70 und Endgame
 

@@ -8,7 +8,7 @@ Bei einer Hybridklasse zählt neben Schaden auch die Anpassung an verschiedene S
 | Druide | 12,0 % | 61.574 | 6,2 % |
 | Schamane | 9,6 % | 57.051 | 7,2 % |
 
-Der Schamane liegt beim klasseninternen Anteil einen Prozentpunkt vorne; der Paladin bei der absoluten Anzahl. Beides misst weder Stärke noch Zufriedenheit.
+Der Schamane liegt beim Anteil der Charaktere auf Stufe 60 innerhalb der eigenen Klasse einen Prozentpunkt vor den beiden anderen Klassen. Der Paladin führt bei der absoluten Anzahl. Beides misst weder Stärke noch Zufriedenheit.
 
 ## Drei Hybrididentitäten
 
@@ -21,7 +21,7 @@ Der Schamane liegt beim klasseninternen Anteil einen Prozentpunkt vorne; der Pal
 
 ## Welche Klasse wählen?
 
-Paladin eignet sich für defensive Unterstützung, Druide verbindet Erkundung mit Rollenvielfalt, Schamane bietet elementares Spiel und Gruppennutzen. Die tatsächliche Leistung hängt von Spezialisierung, Ausrüstung, Gruppe und Balance ab.
+Der Paladin eignet sich für defensive Unterstützung, der Druide verbindet Erkundung mit Rollenvielfalt, und der Schamane bietet elementare Fähigkeiten und vielfältige Unterstützung für die Gruppe. Die tatsächliche Leistung hängt von Spezialisierung, Ausrüstung, Gruppe und Balance ab.
 
 ## Fazit
 
@@ -35,3 +35,4 @@ Druide für flexible Erkundung, Paladin für Verteidigung und Schamane für elem
 - [WoW Forever 1–60: Mit welchen Klassen levelt es sich leichter?](/de/spiele/wow-forever-leveling-class-analysis)
 - [Die besten WoW Forever-Klassen für Gelegenheitsspieler](/de/spiele/wow-forever-casual-class-analysis)
 - [WoW Forever Endgame: Ausblick auf Tanks, Heiler und DPS vor dem Raidstart](/de/spiele/wow-forever-endgame-class-outlook)
+- [Bildnachweis für das Titelbild](https://us.millenium.gg/guide/2196.html)

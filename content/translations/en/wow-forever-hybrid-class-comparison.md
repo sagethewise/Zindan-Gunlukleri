@@ -35,3 +35,4 @@ Try Druid for flexible exploration, Paladin for defense and Shaman for elemental
 - [WoW Forever 1–60: Which classes offer easier leveling?](/en/games/wow-forever-leveling-class-analysis)
 - [Best WoW Forever classes for casual players](/en/games/wow-forever-casual-class-analysis)
 - [WoW Forever endgame: pre-raid tank, healer and DPS outlook](/en/games/wow-forever-endgame-class-outlook)
+- [Cover image source](https://us.millenium.gg/guide/2196.html)

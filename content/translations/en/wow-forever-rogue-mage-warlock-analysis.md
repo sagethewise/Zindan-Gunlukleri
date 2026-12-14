@@ -1,8 +1,8 @@
-An uncommon class is not necessarily a badly designed class. Nevertheless, Rogue, Mage and Warlock deserve a closer look in WoW Forever's first month.
+Low popularity alone says little about class design. In WoW Forever’s first month, Rogues, Mages and Warlocks stand out for different reasons.
 
 **Snapshot: December 2, 2026.** We compare the AOTC census with community discussions dated November 19–December 2. Reddit comments are not a representative satisfaction survey.
 
-## Three different forms of low representation
+## Why do these three classes stand out?
 
 | Class | Overall share | Level 60 count | Within-class level 60 share |
 | --- | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ Rogue is last in overall population, whereas Warlock is last in absolute max-lev
 
 ## Rogue: Repetition or specialization?
 
-In a November 26 discussion, one player describes finding Rogue repetitive and enjoying another class instead. That is one personal experience, not a verdict from every Rogue. Stealth, crowd control and single-target play still matter for players who want to choose their engagements. Limited group-role flexibility may be a drawback for those seeking variety.
+In a November 26 discussion, one player describes finding Rogue repetitive and enjoying another class instead. That is one player's experience, not a representative assessment of the class. Stealth, crowd control and single-target play still matter for players who want to choose their engagements. Limited group-role flexibility may be a drawback for those seeking variety.
 
 ## Mage: Mana and pacing
 
@@ -26,7 +26,7 @@ Pets, damage over time and resource management make Warlock an appealing solo op
 
 ## What remains unknown?
 
-We lack representative satisfaction data, class abandonment rates and time played per character. We therefore investigate the reasons behind low representation rather than declaring these classes the most hated or weakest. Raid logs will allow a separate encounter- and role-based evaluation.
+We lack representative satisfaction data, class-switching rates and hours played per player. We therefore investigate the reasons behind low representation rather than declaring these classes the most hated or weakest. Raid logs will allow a separate encounter- and role-based evaluation.
 
 ## More Class Insights
 
@@ -41,3 +41,4 @@ We lack representative satisfaction data, class abandonment rates and time playe
 - [Reddit — The most boring class (26 Nov)](https://www.reddit.com/r/wowforever/comments/1y6b1fb/the_most_boring_class/)
 - [Reddit — Why no mages? (19 Nov)](https://www.reddit.com/r/wowforever/comments/1y080ch/why_no_mages/)
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
+- [Cover artwork](https://us.millenium.gg/guide/2022.html)

@@ -77,10 +77,16 @@ async function checkPage(e) {
     check(schemas.some(s=>s["@type"]==="WebSite"),"missing WebSite schema");
     const path=new URL(e.url).pathname;
     if (/^\/(?:oyun|en\/games|de\/spiele)\/[^/]+$/.test(path)) {
-      const article=schemas.find(s=>["NewsArticle","BlogPosting","Article"].includes(s["@type"]));
-      check(article && article.headline && article.image?.length && article.author?.name && article.url && key(article.url)===e.url,"missing or incomplete Article schema");
-      check(schemas.some(s=>s["@type"]==="BreadcrumbList"&&s.itemListElement?.length>=2),"missing article BreadcrumbList");
-      if(article&&!article.datePublished) warnings.push(e.url+": article datePublished absent");
+      // The live analytics dashboard shares the article route but has no publication date.
+      if (path.endsWith("/wow-forever-analytics")) {
+        check(/<h1\b[^>]*>[^<]+<\/h1>/i.test(html), "missing dashboard heading");
+        check(/<table\b/i.test(html), "missing analytics archive");
+      } else {
+        const article=schemas.find(s=>["NewsArticle","BlogPosting","Article"].includes(s["@type"]));
+        check(article && article.headline && article.image?.length && article.author?.name && article.url && key(article.url)===e.url,"missing or incomplete Article schema");
+        if(article&&!article.datePublished) warnings.push(e.url+": article datePublished absent");
+      }
+      check(schemas.some(s=>s["@type"]==="BreadcrumbList"&&s.itemListElement?.length>=2),"missing BreadcrumbList");
     }
     for(const property of ["og:title","og:description","og:image","og:url"]) {
       check([...html.matchAll(/<meta\b[^>]*>/gi)].map(m=>attrs(m[0])).some(m=>m.property===property&&m.content),"missing "+property);

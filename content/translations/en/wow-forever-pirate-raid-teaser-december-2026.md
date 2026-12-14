@@ -18,3 +18,4 @@ Another ten-player raid could provide options for smaller rosters. Difficulty an
 
 - [Archon — Podcast episode 9](https://www.archon.gg/wow-forever/articles/news/wow-forever-podcast-raiding)
 - [Warcraft Tavern — Pirate raid teaser](https://www.warcrafttavern.com/news/future-pirate-themed-10-player-raid-teased-for-wow-forever/)
+- [Cover image source (illustration, not necessarily footage from the new patch or raid)](https://news.blizzard.com/de-de/world-of-warcraft/24056987/der-selber-finden-modus-von-wow-hardcore-ist-jetzt-verfugbar)

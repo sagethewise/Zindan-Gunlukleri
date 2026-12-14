@@ -16,7 +16,7 @@ WoW Forever launched on November 4, 2026. As its first month draws to a close, t
 | Priest | 9.5% | 48,399 | 6.1% |
 | Rogue | 8.4% | 44,823 | 6.5% |
 
-The nine level 60 counts add up to **475,268**. Paladin leads the absolute count with 68,262; Shaman leads the within-class share at 7.2%. Rogue is last in overall popularity but second in its own level 60 share.
+The nine level 60 counts add up to **475,268**. Paladin leads the absolute count with 68,262; Shaman leads the within-class share at 7.2%. Rogues have the smallest share of the overall population, but the second-highest proportion of level 60 characters within their class.
 
 ## Why might hybrids stand out?
 
@@ -28,7 +28,7 @@ On December 2, 60.tools' launch observations cover 7.44 million characters, with
 
 ## What would establish class strength?
 
-These numbers measure neither damage nor healing, tanking performance or time to level 60. We want to preserve this distribution as a baseline before raids open on December 9. Actual encounter logs, dungeon outcomes and subsequent hotfixes will make performance comparisons more meaningful.
+These figures do not measure damage, healing, tanking performance or the time needed to reach level 60. We want to preserve this distribution as a baseline before raids open on December 9. Actual encounter logs, dungeon outcomes and subsequent hotfixes will make performance comparisons more meaningful.
 
 Our Dungeon Diaries recommendation is to choose for the experience you want, not popularity alone. Solo exploration, roleplay, dungeons and co-op adventures reward different strengths.
 

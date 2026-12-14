@@ -1,4 +1,4 @@
-Schlossknacken ist eine Schurkenfertigkeit und belegt keinen Hauptberuf. Pick Lock ab Stufe 16 beim Schurkenlehrer lernen. Wiederverwendbare Thieves' Tools im Inventar behalten. Pick Lock anwenden und das verschlossene Objekt oder die Kiste auswählen. Der Fertigkeitsanstieg erfolgt beim Öffnen, nicht beim Plündern.
+Schlossknacken ist eine Schurkenfertigkeit und belegt keinen Hauptberuf. Lerne ab Stufe 16 Pick Lock beim Schurkenlehrer und behalte die wiederverwendbaren Thieves' Tools im Inventar. Ziehe Pick Lock aus dem Zauberbuch auf deine Aktionsleiste. Aktiviere die Fähigkeit und wähle das verschlossene Objekt oder die Kiste aus. Der Fertigkeitsanstieg erfolgt beim Öffnen, nicht beim Plündern.
 
 Informationsstand: 6. Dezember 2026. Empfohlene Routen und ungefähre Standorte; keine garantierten Spawns oder Steigerungen.
 
@@ -17,13 +17,13 @@ Das Limit entspricht der fünffachen Charakterstufe. Am Limit bringen weitere Sc
 
 ## Einführungsquests ab Stufe 16
 
-### Alliance
+### Allianz
 
 Renzik „The Shiv“ in der Altstadt von Stormwind gibt Redridge Rendezvous. Bei Lucius am Steg von Lakeshire Alther's Mill annehmen. Werkzeuge holen und in der Mühle östlich von Lakeshire üben. Lucius's Lockbox (etwa 47.0, 44.7) benötigt 25 Fertigkeit. Token of Thievery zu Lucius bringen. Für die Giftquest ab Stufe 20 etwa 80 Fertigkeit anstreben.
 
 ### Horde
 
-Mennet Carkad in Undercity oder Kaplak in Razor Hill schicken zu Shenthul nach Orgrimmar. Über Zando'zan zu Wrenix the Wretched in Ratchet. Plundering the Plunderers annehmen und Thieves' Tools sowie E.C.A.C. vom Gizmotronic Apparatus holen. Auf den unteren Decks der Tide Razor südlich von Ratchet üben. The Jewel of the Southsea beschwört Polly; mit E.C.A.C. schwächen, Southsea Treasure holen und zu Wrenix zurückkehren.
+Mennet Carkad in Undercity oder Kaplak in Razor Hill schicken zu Shenthul nach Orgrimmar. Über Zando'zan zu Wrenix the Wretched in Ratchet. Plundering the Plunderers annehmen und Thieves' Tools sowie E.C.A.C. vom Gizmotronic Apparatus holen. Öffne die Buccaneer's Strongboxes auf den unteren Decks der Tide Razor südlich von Ratchet. The Jewel of the Southsea beschwört Polly; mit E.C.A.C. schwächen, Southsea Treasure holen und zu Wrenix zurückkehren. Übe an den übrigen Kisten weiter, um dich auf die Giftquest vorzubereiten.
 
 ## Route 1–300
 
@@ -40,7 +40,7 @@ Die Fraktionsspalten empfehlen günstige Anreisewege; die Schlösser sind nicht 
 | 225–250 | The Slag Pit (oben); Lost Rigger Cove oder Bay of Storms | The Slag Pit (oben); Lost Rigger Cove oder Bay of Storms | Dented / Mossy Footlocker · 225 |
 | 250–300 | Hochstufige Humanoide; Tyr's Hand | Hochstufige Humanoide; Tyr's Hand | Heavy Junkbox · 250; Scarlet Footlocker |
 
-Bei früh grauen Übungskisten zuerst das Limit prüfen. Ohne Fortschritt einen Engineering Practice Lock oder Battered Junkbox aus Pick Pocket versuchen. Atemzeit für Unterwassergebiete einplanen; Draught of Water Breathing hilft in Desolace. Alternativen für überfüllte Gebiete nutzen.
+Bei früh grauen Übungskisten zuerst das Limit prüfen. Ohne Fortschritt einen Engineering Practice Lock oder Battered Junkbox aus Pick Pocket versuchen. Atemzeit für Unterwassergebiete einplanen; Draught of Water Breathing hilft in Desolace. Halte dir Alternativen für die Schlösser im oberen Bereich von The Slag Pit ab 225 Fertigkeit und für Tyr's Hand offen.
 
 ## 250–300 und Dungeontüren
 

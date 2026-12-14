@@ -22,8 +22,6 @@ Herbalism için skill aşamaları, toplama bölgeleri, trainer koşulları ve Fo
 | 150–225 | Arathi Highlands / Stranglethorn Vale / Tanaris · Kingsblood, Goldthorn, Firebloom |
 | 225–300 | The Hinterlands (230–270) / Felwood (270–300) · Sungrass, Ghost Mushroom (245), Dreamfoil, Plaguebloom |
 
-Toplama aracı ve uygun skill rank hazır olsun. Bölgeye karakter seviyene göre git; node ve mob erişimini oyun içinde kontrol et.
-
 ## Trainer ve özel koşullar
 
 Find Herbs'i minimap takibinde aç. Başkentteki Herbalism trainer tüm rank'ları öğretebilir; 200 skill'de Artisan öğrenip yola çık. Rotalar bölge önerisidir; bitkilerin skill eşiği ve spawn yoğunluğu farklıdır.

@@ -14,6 +14,6 @@ With Hyjal Summit opening shortly, the story offers a way to explore the region'
 
 - [Official narrated video](https://www.youtube.com/watch?v=kuB1dkCGJjg)
 - [Blizzard announcement and PDF link](https://news.blizzard.com/en-us/article/24315648/watch-the-wow-forever-short-story-the-road-to-eternity)
-- [Forever raid preparation](/oyun/wow-forever-raid-podcast-9-reset-december-2026)
+- [Forever raid preparation](/en/games/wow-forever-raid-podcast-9-reset-december-2026)
 
 Checked **December 8, 2026**. Cover: official video.

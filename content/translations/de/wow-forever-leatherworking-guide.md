@@ -15,7 +15,7 @@ Dies ist ein stufenweiser Vorbereitungsplan, keine lückenlose optimierte Herste
 
 ## Lehrer und besondere Voraussetzungen
 
-Artisan bei Caryssia Moonhunter oder Hahrana Ironhide (Feralas) bzw. Drakk Stonehand (Hinterlands) prüfen. Später Runic Leather Headband und Blue Suede Bracers vergleichen. Blue Suede Hat benötigt eine Sewing Machine eines Spielers mit 300 Fertigkeit. Tanning-Rack-Voraussetzungen prüfen.
+Für Artisan kommen Caryssia Moonhunter oder Hahrana Ironhide in Feralas sowie Drakk Stonehand in The Hinterlands infrage. Sobald deine Fertigkeit über 275 liegt, kannst du die Muster für Runic Leather Headband und Blue Suede Bracers vergleichen. Für Blue Suede Hat brauchst du eine Sewing Machine. Möglicherweise bist du dabei auf die Station eines anderen Spielers mit Fertigkeitsstufe 300 angewiesen. Prüfe vorab, welche Rezepte ein Tanning Rack voraussetzen.
 
 ## Materialvorbereitung
 

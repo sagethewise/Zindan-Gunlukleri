@@ -41,3 +41,4 @@ Der Schamane führt beim klasseninternen Anteil, der Paladin bei der absoluten A
 - [Die besten WoW Forever-Klassen für Gelegenheitsspieler](/de/spiele/wow-forever-casual-class-analysis)
 - [Welche Hybridklasse ist in WoW Forever die beste?](/de/spiele/wow-forever-hybrid-class-comparison)
 - [WoW Forever Endgame: Ausblick auf Tanks, Heiler und DPS vor dem Raidstart](/de/spiele/wow-forever-endgame-class-outlook)
+- [Bildnachweis für das Titelbild](https://www.millenium.org/guide/361179.html)

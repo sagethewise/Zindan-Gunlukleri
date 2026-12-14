@@ -80,13 +80,13 @@ Für **Midnight** gewinnen Quel’Thalas, der Sonnenbrunnen und die Vergangenhei
 
 Dass Forever am Ende dieses Beitrags steht, ordnet es zeitlich nicht hinter allen Erweiterungen ein. Ein eigener Abschnitt bewahrt den Kontext der gespielten Version. Was wir aus der Zukunft des modernen WoW kennen, muss eine Forever-Figur nicht selbst erlebt haben oder wissen.
 
-Für diesen Erzählzweig könnt ihr mit unserem veröffentlichten [Beitrag zu Al’Aketh Rising](/de/spiele/wow-forever-al-aketh-rising-2026) weiterlesen. Dort findet ihr auch die Video- und PDF-Links des offiziellen Comics.
+Diesen Erzählstrang vertieft unser [Beitrag zu Al’Aketh Rising](/de/spiele/wow-forever-al-aketh-rising-2026). Er enthält auch Links zum Video und zur PDF-Ausgabe des offiziellen Comics.
 
 ## Welche Geschichten bauen auf diesem Einstieg auf?
 
 Unsere ausführlicheren Beiträge werden sechs Hauptlinien verfolgen: Azeroths alte Ursprünge; die Nachtelfengeschichte; Draenor und die Entstehung der Horde; die drei großen Kriege; Vanillas Völker und Regionen; sowie die jeweiligen Erzählungen des modernen WoW und von Forever. Dabei verbinden wir Spielereignisse, passende Bücher und Figurenperspektiven.
 
-Vor der ersten Lektüre müsst ihr nicht sämtliche Romane ordnen. Für Weltgeschichte bietet sich *Chronicle Volume I* an, für Draenor *Rise of the Horde*, für Medivh und Karazhan *The Last Guardian*. Bei der nächsten Rückkehr ins Spiel kann ein Name oder eine Ruine dadurch eine andere Bedeutung bekommen.
+Für den Einstieg braucht es keine vollständige Chronologie der Romane. Für Weltgeschichte bietet sich *Chronicle Volume I* an, für Draenor *Rise of the Horde*, für Medivh und Karazhan *The Last Guardian*. Bei der nächsten Rückkehr ins Spiel kann ein Name oder eine Ruine dadurch eine andere Bedeutung bekommen.
 
 ## Quellen und Lesehinweise
 

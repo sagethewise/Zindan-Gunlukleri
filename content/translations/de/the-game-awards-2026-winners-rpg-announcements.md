@@ -12,7 +12,7 @@ Die Game Awards fanden am 10. Dezember 2026 im Peacock Theater in Los Angeles st
 | Bestes RPG | The Blood of Dawnwalker |
 | Bestes Independent-Spiel | Mina the Hollower |
 
-GTA VI gewann acht seiner neun Nominierungen. Der Erfolg zeigt die anhaltende Anziehungskraft großer Open-World-Spiele. Für unseren redaktionellen Schwerpunkt ist jedoch der RPG-Sieg von Rebel Wolves mit The Blood of Dawnwalker besonders interessant.
+GTA VI erhielt bei neun Nominierungen insgesamt acht Auszeichnungen. Der Erfolg zeigt die anhaltende Anziehungskraft großer Open-World-Spiele. Für unseren redaktionellen Schwerpunkt ist jedoch der RPG-Sieg von Rebel Wolves mit The Blood of Dawnwalker besonders interessant.
 
 ## The Blood of Dawnwalker: Erfolg für Dark Fantasy
 

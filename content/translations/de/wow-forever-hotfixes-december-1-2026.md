@@ -1,6 +1,6 @@
 Die Gesundheitsberechnung für Spieler hat sich geändert. Gleichzeitig wurden Gegner in der offenen Welt und in hochstufigen Dungeons angepasst. Das Update korrigiert außerdem Zutaten einiger Berufsrezepte.
 
-**Hotfix-Datum: 1. Dezember 2026. Zuletzt geprüft: 2. Dezember 2026.** Frühere Änderungen findet ihr in unserem [Hotfix-Artikel zum 25. November](https://zindangunlukleri.com/de/spiele/wow-forever-hotfixes-november-25-2026).
+**Hotfix-Datum: 1. Dezember 2026. Zuletzt geprüft: 2. Dezember 2026.** Frühere Änderungen dokumentiert unser [Hotfix-Artikel zum 25. November](https://zindangunlukleri.com/de/spiele/wow-forever-hotfixes-november-25-2026).
 
 ## Gesundheit und Gegnerschaden ändern sich gemeinsam
 
@@ -18,7 +18,7 @@ Die Gesundheitsberechnung für Spieler hat sich geändert. Gleichzeitig wurden G
 
 Ein Rechenbeispiel: Oberhalb des Schwellenwerts lieferten zusätzliche 10 Ausdauer bisher 100 und liefern nun 150 Gesundheit. Verglichen wird der Beitrag dieser zehn Punkte; daraus folgt keine Erhöhung der gesamten Charaktergesundheit um 50%.
 
-Unsere Empfehlung: Prüft die maximale Gesundheit im Charakterfenster und lest eure Verbrauchsgüter erneut. Falls ihr einen früheren Ausrüstungsvergleich gespeichert habt, verwendet beim Vergleich dieselbe Ausrüstung, um die geänderten Werte zu erkennen.
+Die maximale Gesundheit steht im Charakterfenster. Auch die Werte der Verbrauchsgüter verdienen einen zweiten Blick. Ein Vergleich mit früher gespeicherten Werten ist nur bei gleicher Ausrüstung aussagekräftig.
 
 ## Einkaufsliste für Berufe prüfen
 
@@ -26,13 +26,13 @@ Unsere Empfehlung: Prüft die maximale Gesundheit im Charakterfenster und lest e
 - **Skywall Souffle:** **Ein Small Egg**.
 - **SAF-T Tabs und SAF-T Copper Bomb:** **Linen Cloth** statt des irrtümlich verlangten Linen Cloak.
 
-Diese Korrekturen stehen in den [offiziellen Abschnitten zu Cooking und Engineering](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026). Öffnet unserer Empfehlung nach zuerst das aktuelle Rezept und berechnet dann die fehlenden Mengen. Ähnliche Namen können sonst zum Kauf der falschen Zutat führen.
+Diese Korrekturen stehen in den [offiziellen Abschnitten zu Cooking und Engineering](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026). Das aktuelle Rezept zeigt, welche Mengen noch fehlen. Ähnliche Namen können sonst zum Kauf der falschen Zutat führen.
 
 ## Ausgewählte Dungeon- und Klassenkorrekturen
 
 Das erneute Erscheinen mehrerer Bosse nach Resets wurde korrigiert. Jarien und Sothos gewähren ihre Beute in Stratholme der Gruppe. Fingers of Frost würfelt je Blizzard-Welle; Frigid Power gilt jetzt als bannbare Magie.
 
-Das sind [ausgewählte Änderungen vom 1. Dezember](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026). Für Dungeongruppen empfehlen wir, bei den ersten Gegnergruppen den eingehenden Schaden zu beobachten und Tank, Heilerressourcen und Kontrollfähigkeiten gemeinsam zu betrachten. Stimmt euch beim Gewöhnen an die neuen Werte miteinander ab.
+Das sind [ausgewählte Änderungen vom 1. Dezember](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026). Für Dungeongruppen empfehlen wir, bei den ersten Gegnergruppen den eingehenden Schaden zu beobachten und Tank, Heilerressourcen und Kontrollfähigkeiten gemeinsam zu betrachten. Bei der Umstellung hilft eine kurze Absprache in der Gruppe.
 
 ## Vor der nächsten Spielsitzung
 

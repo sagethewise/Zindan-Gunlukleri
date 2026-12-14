@@ -19,13 +19,13 @@ Beispiele: Herbalism + Alchemy, Mining + Blacksmithing oder Engineering, Skinnin
 | Expert | 225 |
 | Artisan | 300 |
 
-Stufen- und Fertigkeitsvoraussetzungen beim Trainer prüfen. Erstmalige Meilensteine 150/225/300 in Herstellungsberufen geben Legacy-Punkte. Sammel- und Nebenberufe geben diese Punkte nicht, profitieren aber von Boni.
+Prüfe beim Berufslehrer die Voraussetzungen für Charakterstufe und Fertigkeit. Erstmalige Meilensteine 150/225/300 in Herstellungsberufen geben Legacy-Punkte. Sammel- und Nebenberufe geben diese Punkte nicht, profitieren aber von Boni.
 
 ## Änderungen in Forever
 
-Waylaid Crates und Merchant’s Favor unterstützen den Zugang zu Rezepten. Berufe stellen auch Lagerobjekte her. Quellen, Fertigkeit und Materialien vor dem Herstellen prüfen. Beim Verlernen können Fortschritt und Rezepte verloren gehen.
+Waylaid Crates und Merchant’s Favor unterstützen den Zugang zu Rezepten. Berufe stellen auch Lagerobjekte her. Prüfe vor der Herstellung, woher das Rezept stammt, welche Fertigkeit du benötigst und welche Materialien erforderlich sind. Beim Verlernen können Fortschritt und Rezepte verloren gehen.
 
-Rezepte und Einkaufslisten in [Everpath Professions & Crafting](https://everpath.zindangunlukleri.com/) planen. Dazu unsere [Legacy-](/de/spiele/wow-forever-legacy-system-guide) und [Camping-Guides](/de/spiele/wow-forever-camping-guide).
+Plane deine Rezepte und Einkaufslisten mit [Everpath Professions & Crafting](https://everpath.zindangunlukleri.com/). Ergänzend findest du unsere [Legacy-](/de/spiele/wow-forever-legacy-system-guide) und [Camping-Guides](/de/spiele/wow-forever-camping-guide).
 
 ## Einzelne Berufs-Guides
 
@@ -59,4 +59,4 @@ Für jeden Beruf gibt es einen stufenweisen Plan von 1–300. Exakte Herstellung
 - [Zockify: Forever Professions](https://www.zockify.com/forever/professions/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
-Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
+Informationsstand: 6. Dezember 2026. Die Angaben wurden nicht durch eigene Live-Tests überprüft; eine Berechnung der Auktionshauskosten liegt nicht vor.

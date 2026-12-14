@@ -1,9 +1,12 @@
 "use client";
+import { usePathname } from "next/navigation";
+import { localeFromPath } from "@/lib/i18n";
 import { useEffect, useMemo, useState } from "react";
 
 type TocItem = { id: string; text: string; level: number };
 
 export default function StickyToc({ className = "" }: { className?: string }) {
+  const locale = localeFromPath(usePathname());
   const [items, setItems] = useState<TocItem[]>([]);
   const [activeId, setActiveId] = useState<string | null>(null);
 
@@ -15,7 +18,7 @@ export default function StickyToc({ className = "" }: { className?: string }) {
       .filter((h) => h.id)
       .map((h) => ({
         id: h.id,
-        text: h.innerText.replace(/^[^\wığüşöçİĞÜŞÖÇ]+/, ""),
+        text: h.innerText.replace(/^[^\p{L}\p{N}]+/u, ""),
         level: Number(h.tagName.replace("H", "")),
       }));
     setItems(toc);
@@ -50,7 +53,7 @@ export default function StickyToc({ className = "" }: { className?: string }) {
   if (!has) return null;
 
   return (
-    <nav aria-label="Table of contents" className={className}>
+    <nav aria-label={{tr:"İçindekiler",en:"Table of contents",de:"Inhaltsverzeichnis"}[locale]} className={className}>
       <ul className="space-y-1">
         {items.map(({ id, text, level }) => {
           const isActive = id === activeId;

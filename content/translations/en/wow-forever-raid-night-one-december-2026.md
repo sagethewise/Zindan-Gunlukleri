@@ -26,7 +26,7 @@ Reducing boss damage is not the only possible approach. Preserving consumable ef
 
 ## Preparing for progression
 
-World buffs are removed when entering raids. The first EU reset is December 16 at 05:00 CET. Budget consumables around planned attempts, and distinguish client-derived spell information from live observations.
+World buffs are removed when entering raids. The first EU reset is December 16 at 04:00 UTC (05:00 CET). Budget consumables around planned attempts, and distinguish client-derived spell information from live observations.
 
 We checked the December 9 official hotfix list; no post-launch boss nerf was verified in this review. Preserving meaningful difficulty and reducing unnecessary resource expenditure are separate design questions.
 

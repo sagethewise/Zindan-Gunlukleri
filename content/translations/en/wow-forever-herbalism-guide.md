@@ -11,8 +11,6 @@ Herbalism skill bands, gathering zones, trainer requirements and Forever benefit
 | 150–225 | Arathi Highlands / Stranglethorn Vale / Tanaris · Kingsblood, Goldthorn, Firebloom |
 | 225–300 | The Hinterlands (230–270) / Felwood (270–300) · Sungrass, Ghost Mushroom (245), Dreamfoil, Plaguebloom |
 
-Bring the appropriate tool and train the next rank in time. Choose zones suited to your character level and verify node or enemy access.
-
 ## Trainers and special requirements
 
 Enable Find Herbs. Capital herbalism trainers can teach all ranks; train Artisan at 200 before leaving. Routes are suggested zones, not guaranteed node spawns; check individual skill thresholds.

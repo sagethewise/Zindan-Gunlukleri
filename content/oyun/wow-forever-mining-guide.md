@@ -22,8 +22,6 @@ Mining için skill aşamaları, toplama bölgeleri, trainer koşulları ve Forev
 | 150–225 | 125–175: Iron, Gold (155) · Arathi / Thousand Needles; 175+: Mithril |
 | 225–300 | 245–275: Mithril / Thorium; 275–300: Rich Thorium · Un'Goro / Winterspring / Eastern Plaguelands |
 
-Toplama aracı ve uygun skill rank hazır olsun. Bölgeye karakter seviyene göre git; node ve mob erişimini oyun içinde kontrol et.
-
 ## Trainer ve özel koşullar
 
 Mining Pick al ve Find Minerals'i aç. Stormwind Gelman Stonehand, Ironforge Geofram Bouldertoe, Orgrimmar Makaru; Darnassus'ta trainer yok, Auberdine'de Kurdram Stonehammer. Smelting ile başlangıçta skill kazanabilirsin; Copper/Tin/Bronze maliyetini karşılaştır. Iron 125, Rich Thorium 275.

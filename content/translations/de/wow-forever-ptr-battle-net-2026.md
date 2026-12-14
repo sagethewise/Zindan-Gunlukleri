@@ -12,7 +12,7 @@ Drei praktische Fragen helfen bei der Vorbereitung:
 - Welche Systeme, Quests oder Klassenänderungen lassen sich ausprobieren?
 - Über welchen Kanal sollen Feedback und Fehlerberichte eingereicht werden?
 
-Das sind unsere Fragen zur Vorbereitung, keine angekündigten Teilnahmebedingungen. Lest zuerst die Zugangsinformationen, bevor ihr eure Pläne im regulären Spiel auf unbekannte Testinhalte ausrichtet.
+Das sind unsere Fragen zur Vorbereitung, keine angekündigten Teilnahmebedingungen. Für die Planung im regulären Spiel sind die veröffentlichten Zugangsinformationen verlässlicher als Annahmen über unbekannte Testinhalte.
 
 ## Der 9. Dezember gehört zum Raid-Kalender
 

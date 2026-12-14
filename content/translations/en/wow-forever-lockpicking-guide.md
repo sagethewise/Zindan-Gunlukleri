@@ -23,7 +23,7 @@ In Stormwind Old Town, speak with Renzik “The Shiv” for Redridge Rendezvous.
 
 ### Horde
 
-Mennet Carkad in Undercity or Kaplak in Razor Hill can direct you to Shenthul in Orgrimmar. Follow Zando'zan's quest to Wrenix the Wretched in Ratchet. Accept Plundering the Plunderers and collect tools and E.C.A.C. from the nearby Gizmotronic Apparatus. Practice on the lower decks of Tide Razor south of Ratchet. Opening The Jewel of the Southsea summons Polly; weaken it with E.C.A.C., recover Southsea Treasure and return to Wrenix. Practice for the poison quest.
+Mennet Carkad in Undercity or Kaplak in Razor Hill can direct you to Shenthul in Orgrimmar. Follow Zando'zan's quest to Wrenix the Wretched in Ratchet. Accept Plundering the Plunderers and collect tools and E.C.A.C. from the nearby Gizmotronic Apparatus. Open Buccaneer's Strongboxes on the lower decks of the Tide Razor south of Ratchet. Opening The Jewel of the Southsea summons Polly; weaken it with E.C.A.C., recover Southsea Treasure and return to Wrenix. Practice for the poison quest.
 
 ## 1–300 leveling route
 
@@ -40,7 +40,7 @@ Faction columns suggest convenient travel routes, not faction-exclusive locks (e
 | 225–250 | The Slag Pit (upper); Lost Rigger Cove or Bay of Storms | The Slag Pit (upper); Lost Rigger Cove or Bay of Storms | Dented / Mossy Footlocker · 225 |
 | 250–300 | High-level humanoids; Tyr's Hand | High-level humanoids; Tyr's Hand | Heavy Junkbox · 250; Scarlet Footlocker |
 
-If practice boxes become gray early, check your cap first. If several attempts give no points, try an engineered Practice Lock or a Battered Junkbox from Pick Pocket. Plan underwater breathing for coastal routes; Draught of Water Breathing can help in Desolace. Keep alternatives for crowded areas.
+If practice boxes become gray early, check your cap first. If several attempts give no points, try an engineered Practice Lock or a Battered Junkbox from Pick Pocket. Plan underwater breathing for coastal routes; Draught of Water Breathing can help in Desolace. Keep alternative routes in mind for the upper Slag Pit locks at 225 skill and for Tyr's Hand.
 
 ## 250–300 and dungeon doors
 

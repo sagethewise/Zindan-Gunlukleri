@@ -2,7 +2,7 @@ Eine selten gespielte Klasse ist nicht zwangsläufig schlecht gestaltet. Dennoch
 
 **Datenstand: 2. Dezember 2026.** Wir vergleichen AOTC-Censusdaten mit Community-Diskussionen vom 19. November bis 2. Dezember. Reddit-Kommentare sind keine repräsentative Zufriedenheitsbefragung.
 
-## Drei unterschiedliche Formen geringer Repräsentation
+## Warum fallen diese drei Klassen auf?
 
 | Klasse | Gesamtanteil | Stufe 60 | Klasseninterner Anteil auf Stufe 60 |
 | --- | ---: | ---: | ---: |
@@ -10,7 +10,7 @@ Eine selten gespielte Klasse ist nicht zwangsläufig schlecht gestaltet. Dennoch
 | Magier | 11,0 % | 42.870 | 4,7 % |
 | Hexenmeister | 9,6 % | 38.001 | 4,8 % |
 
-Schurke liegt beim Gesamtanteil hinten, Hexenmeister bei der absoluten Zahl auf Stufe 60. Geringe Repräsentation und ein geringer Anteil auf Maximalstufe sind nicht dasselbe.
+Schurken haben den geringsten Anteil an der Gesamtpopulation, Hexenmeister die niedrigste absolute Zahl an Charakteren auf Stufe 60. Geringe Repräsentation und ein geringer Anteil auf Maximalstufe sind nicht dasselbe.
 
 ## Schurke: Eintönigkeit oder Spezialisierung?
 
@@ -22,11 +22,11 @@ In der Magier-Diskussion vom 19. November geht es unter anderem um Leveltempo un
 
 ## Hexenmeister: Wenige Charaktere, vielseitige Werkzeuge
 
-Begleiter, Schaden über Zeit und Ressourcenmanagement machen Hexenmeister für Solo-Abenteuer interessant. In der Diskussion vom 29. November berichtet ein Hexenmeister auf Stufe 60 von schnellen Dungeon-Einladungen. Ein hilfreiches Gegenbeispiel, aber keine Messung der Nachfrage auf allen Realms.
+Begleiter, Schaden über Zeit und Ressourcenmanagement machen Hexenmeister für Solo-Abenteuer interessant. In der Diskussion vom 29. November berichtet ein Hexenmeister auf Stufe 60 von schnellen Dungeon-Einladungen. Das ist ein hilfreiches Gegenbeispiel, aber kein Maß für die Nachfrage auf allen Realms.
 
 ## Was bleibt offen?
 
-Repräsentative Zufriedenheitsdaten, Abbruchquoten und Spielzeit pro Charakter fehlen. Wir untersuchen daher geringe Repräsentation und unterschiedliche Spielerfahrungen, statt diese Klassen als die unbeliebtesten oder schwächsten zu bezeichnen. Raidlogs ermöglichen später eine gesonderte Bewertung nach Rolle und Encounter.
+Es fehlen repräsentative Daten zur Spielerzufriedenheit, zur Häufigkeit von Klassenwechseln und zur Spielzeit pro Spieler. Wir untersuchen daher geringe Repräsentation und unterschiedliche Spielerfahrungen, statt diese Klassen als die unbeliebtesten oder schwächsten zu bezeichnen. Raidlogs ermöglichen später eine gesonderte Bewertung nach Rolle und Encounter.
 
 ## Weitere Klassenanalysen
 
@@ -41,3 +41,4 @@ Repräsentative Zufriedenheitsdaten, Abbruchquoten und Spielzeit pro Charakter f
 - [Reddit — The most boring class (26 Nov)](https://www.reddit.com/r/wowforever/comments/1y6b1fb/the_most_boring_class/)
 - [Reddit — Why no mages? (19 Nov)](https://www.reddit.com/r/wowforever/comments/1y080ch/why_no_mages/)
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
+- [Titelbild](https://us.millenium.gg/guide/2022.html)

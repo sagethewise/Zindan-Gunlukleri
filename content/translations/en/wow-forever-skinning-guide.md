@@ -11,8 +11,6 @@ Skinning skill bands, gathering zones, trainer requirements and Forever benefits
 | 150–225 | Stranglethorn Vale / Desolace / Badlands · Medium and Heavy Leather |
 | 225–300 | Feralas / Un'Goro Crater · Thick and Rugged Leather; 280+ dinosaurs |
 
-Bring the appropriate tool and train the next rank in time. Choose zones suited to your character level and verify node or enemy access.
-
 ## Trainers and special requirements
 
 Carry a Skinning Knife. Loot beasts before skinning and choose suitable enemy levels. Raise skill caps at trainers. Zone choice depends on character and beast requirements; Un'Goro dinosaurs are a late option for high-level characters.

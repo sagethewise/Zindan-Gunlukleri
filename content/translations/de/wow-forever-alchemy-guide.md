@@ -1,6 +1,6 @@
 Alchemie: Fertigkeitsstufen, Material- und Rezeptziele, Lehrer und Forever-Boni.
 
-**Passender Beruf:** Herbalism. Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
+**Passender Beruf:** Herbalism. Informationsstand: 6. Dezember 2026. Die Angaben wurden nicht durch eigene Live-Tests überprüft; eine Berechnung der Auktionshauskosten liegt nicht vor.
 
 ## Fertigkeitsplan 1–300
 
@@ -11,7 +11,7 @@ Alchemie: Fertigkeitsstufen, Material- und Rezeptziele, Lehrer und Forever-Boni.
 | 150–225 | Kingsblood, Goldthorn, Khadgar's Whisker · elixirs |
 | 225–300 | Blindweed, Sungrass, Stonescale Eel · Elixir of Greater Defense / Superior Mana Potion |
 
-Dies ist ein stufenweiser Vorbereitungsplan, keine lückenlose optimierte Herstellungsroute. Rezeptanforderungen und Farben prüfen; gelbe und grüne Rezepte benötigen gegebenenfalls Wiederholungen.
+Dies ist ein stufenweiser Vorbereitungsplan, keine lückenlose optimierte Herstellungsroute. Prüfe die Rezeptanforderungen und Farben: Bei gelben und grünen Rezepten können mehrere Herstellungsversuche nötig sein.
 
 ## Lehrer und besondere Voraussetzungen
 
@@ -19,7 +19,7 @@ Heiltränke gehören zu First Aid. Manatränke, Elixiere und Transmutationen nut
 
 ## Materialvorbereitung
 
-Materialien abschnittsweise sammeln und Rezept- sowie Stationsanforderungen unter Berufe (K) prüfen. Mengen hängen von Rezeptfarben, Steigerungschancen und Realm-Preisen ab. Exakte Einkaufsmengen wurden noch nicht berechnet.
+Sammle die Materialien für jeden Fertigkeitsabschnitt und prüfe im Berufsfenster (K), welche Rezepte und Handwerksstationen du benötigst. Mengen hängen von Rezeptfarben, Steigerungschancen und Realm-Preisen ab. Exakte Einkaufsmengen wurden noch nicht berechnet.
 
 ## Legacy und Camping
 
@@ -29,7 +29,7 @@ Die ersten Meilensteine 150, 225 und 300 dieses Herstellungsberufs geben je eine
 
 ## Merchant’s Favor
 
-Waylaid Crates füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshändler prüfen; Craftsman's Writs steigern Ruf.
+Fülle Waylaid Crates und gib sie in den Handelslagern ab. Prüfe beim Berufshändler, welche neuen Rezepte verfügbar sind. Craftsman's Writs erhöhen deinen Ruf.
 
 [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Everpath](https://everpath.zindangunlukleri.com/)
 

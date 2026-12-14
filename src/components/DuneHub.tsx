@@ -1,5 +1,8 @@
+import s from "./DuneDiscover.module.css";
+import {pageMetadata} from "@/lib/seo";
 import {duneDepth} from "@/lib/dune-depth";
-import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
+import {SpoilerAlert} from "./WorldTimeline";
+import {isSpoiler} from "@/lib/spoilers";
 import Image from "next/image";
 import Link from "next/link";
 import {ArrowUpRight} from "lucide-react";
@@ -133,24 +136,14 @@ function Cards({items,locale}:{items:Story[];locale:Locale}){
 export function DuneHub({locale}:{locale:Locale}){
  const all=catalog(locale),sections=duneSections(locale);
  return <>
- <section style={{background:"linear-gradient(90deg,#1c1716f5 0%,#1c171622 15%,#1c171644 38%,#1c1716b8 61%,#1c1716d9 85%,#1c1716 100%),url(/images/dune/20.webp) center 44% / cover no-repeat"}} className="dd-warcraft-hero dd-edition-hero dd-universe-hero" aria-labelledby="game-hub-title">
- <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="sr-only">Dune</h1>
- <div aria-hidden="true" style={{display:"grid",placeItems:"center",width:"min(100%,245px)"}}>
- <svg viewBox="0 0 480 155" style={{width:"100%",height:"auto",maxHeight:84,filter:"drop-shadow(0 4px 9px #120905)"}} fill="none" stroke="#ffdc9d">
- <circle cx="240" cy="74" r="69" strokeOpacity=".45"/><circle cx="240" cy="74" r="62" strokeOpacity=".25"/>
- <path d="M44 119Q144 89 240 119T436 119M95 130Q170 110 240 130T385 130" opacity=".65"/>
- <g strokeWidth="5" strokeLinecap="round"><path d="M51 44h25a30 30 0 0 1 0 60H51V44M151 44v30a30 30 0 0 0 60 0V44M269 104V44l60 60V44M374 44h55M374 74h44M374 104h55"/></g>
- </svg></div>
- <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>
- <p className="dd-warcraft-subtitle">{{tr:"Arrakis’in tarihi, kitaplar, filmler ve oyunlar.",en:"The history of Arrakis, books, films and games.",de:"Die Geschichte von Arrakis, Bücher, Filme und Spiele."}[locale]}</p>
- <Link className="dd-warcraft-everpath" href={base(locale)+"/arrakis"}>{{tr:"Dune’a başlangıç",en:"Start with Dune",de:"Einstieg in Dune"}[locale]} <ArrowUpRight size={15}/></Link></div></section>
+ <section className={s.cinematicHero} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{{tr:"Dune Evreni",en:"The Dune Universe",de:"Das Dune-Universum"}[locale]}</h1><p>{{tr:"Baharat, güç ve insanlığın geleceği üzerine kurulu epik bir evren.",en:"An epic universe of spice, power and humanity’s future.",de:"Ein episches Universum voller Gewürz, Macht und der Zukunft der Menschheit."}[locale]}</p></section>
  <DuneTabs locale={locale} labels={sections.map(s=>s.label)} keysList={groups} rows={all.map(a=>({title:a.title,body:a.body,group:a.group,href:base(locale)+"/"+a.slug,image:cover(a.i),id:a.i}))}/>
  </>
 }
 export function storyInfo(locale:Locale,slug:string){
  const a=catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
- return {title:a.title+" | Dune · Dungeon Diaries",description:a.body.slice(0,158),alternates:{canonical:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug]))},openGraph:{images:[cover(a.i)]}};
+ return pageMetadata({title:a.title+" | Dune",description:a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale),a=all.find(s=>s.slug===slug);

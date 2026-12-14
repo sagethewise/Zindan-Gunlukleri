@@ -83,8 +83,6 @@ Mobalytics ana yapısı herhangi bir Aspect zorunlu kılmıyor; bütün yuvalard
 
 Silah DPS → Maximum Life → Willpower → Armor/Resistances → Blazing Scream ranks → Movement Speed. Impact Velocity varsa hızın hasar sinerjisini değerlendir.
 
-Gem seçiminde Armor/Resistance ve kaynak açıklarına göre ilerle. Kesin Gem ve slot bazlı Tempering değerleri henüz doğrulanmadı.
-
 ## İsteğe bağlı Unique Items
 
 | Eşya | Aşama |
@@ -131,8 +129,6 @@ Orbital Scream → Summon Abodian → next pack
 ### Elite ve Boss
 
 Blazing Scream → Terror Swarm (D4Guides variant) → Nether Step / Dark Prison (alternative)
-
-Ana build'de zorunlu Aspect yok. D4Guides ekipman tablosu alternatif optimizasyondur. Unique hedefleri önceki endgame incelemesinden; güncel düşüş/uyumluluk doğrulanmalı.
 
 ## Level 70 ve Endgame
 

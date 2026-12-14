@@ -82,8 +82,6 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 
 Staff DPS → Maximum Life → Intelligence → Armor/Resistances → Mana Regeneration → movement speed → attack speed/CDR → Lightning/DoT. Invest in Shock aspects after the switch.
 
-Use gems to address defensive/resource gaps. Exact gem and slot-specific tempering values remain unverified.
-
 ## Optional Unique items
 
 | Item | Stage |
@@ -127,8 +125,6 @@ Ice Armor → Blizzard → Frost Nova / Hydra (variant) → Teleport
 ### Elites and bosses
 
 Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt if needed
-
-D4Guides gives level 38 for Static Field; around 30 is not a guaranteed threshold. Baseline gear is cached Season 14; alternative is Season 16. Old FAQ runes excluded.
 
 ## Level 70 and endgame
 

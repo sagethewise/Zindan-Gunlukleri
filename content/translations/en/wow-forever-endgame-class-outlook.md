@@ -35,3 +35,4 @@ Prepare a character suited to your role and group. After raids open, this framew
 - [WoW Forever 1–60: Which classes offer easier leveling?](/en/games/wow-forever-leveling-class-analysis)
 - [Best WoW Forever classes for casual players](/en/games/wow-forever-casual-class-analysis)
 - [Which hybrid class is best in WoW Forever?](/en/games/wow-forever-hybrid-class-comparison)
+- [Cover image source](https://www.alza.cz/world-of-warcraft-classic-info)

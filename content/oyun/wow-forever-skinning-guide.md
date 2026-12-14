@@ -22,8 +22,6 @@ Skinning için skill aşamaları, toplama bölgeleri, trainer koşulları ve For
 | 150–225 | Stranglethorn Vale / Desolace / Badlands · Medium and Heavy Leather |
 | 225–300 | Feralas / Un'Goro Crater · Thick and Rugged Leather; 280+ dinosaurs |
 
-Toplama aracı ve uygun skill rank hazır olsun. Bölgeye karakter seviyene göre git; node ve mob erişimini oyun içinde kontrol et.
-
 ## Trainer ve özel koşullar
 
 Skinning Knife taşı. Mob'u lootladıktan sonra skin et; uygun seviyedeki beast'leri seç. Başkent trainer'ında skill sınırlarını yükselt. Bölge seçimi karakter seviyene ve mob'un skinning şartına göre değişir; 280 sonrası Un'Goro dinozorları yüksek seviye karakterler için seçenek.
