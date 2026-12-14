@@ -1454,6 +1454,8 @@ body{
 .dd-home .dd-home-realms .dd-hub-info p{font-size:12px;line-height:1.4}
 .dd-home .dd-home-jump{gap:10px}
 .dd-home .dd-home-jump a{padding:10px 12px;font-size:13px}
-@media(min-width:1450px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1320px;margin-inline:auto}.dd-home .dd-home-realms .dd-hub-grid{max-width:1320px;margin-inline:auto}}
+@media(min-width:1200px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:1600px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid,.dd-home .dd-home-realms .dd-hub-grid{max-width:none;width:100%;margin-inline:0}
 @media(max-width:1000px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:1fr}.dd-home .dd-home-realms .dd-hub-grid>.dd-hub-card:nth-child(n){height:145px}.dd-home .dd-home-jump a{padding:8px;font-size:11px}}
