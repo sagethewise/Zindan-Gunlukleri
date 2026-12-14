@@ -318,7 +318,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       true
     ],
     [
-      "Himmel'den sonra / After Himmel / Nach Himmel",
+      "Yeni yolculuk / New journey / Neue Reise",
       "Fern'in eğitimi",
       "Fern's training",
       "Ferns Ausbildung",

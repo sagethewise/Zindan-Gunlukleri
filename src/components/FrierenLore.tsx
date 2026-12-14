@@ -1,3 +1,4 @@
+import Spoiler from "./Spoiler";
 import RealmOverview from "./RealmOverview";
 import Link from "next/link";
 import {books,overview,landscape} from "@/lib/frieren-tr";
@@ -38,10 +39,8 @@ export function FrierenArticle({book,hub}:{book:typeof books[number];hub:string}
  const phrases=[...Object.keys(links),...names].sort((a,b)=>b.length-a.length);
  const pattern=new RegExp("("+phrases.join("|")+")","g");
  const seen=new Set<string>();
- return <>
- <aside className="my-6 rounded-xl border border-teal-200/30 bg-teal-950/30 p-4"><strong>Bilgilendirme: </strong>{book.notice??(book===books[0]?"Bu rehber Frieren animesinin 1. sezonu kapsamındaki bilgileri içerir; ileri manga arklarına dair spoiler barındırmaz.":"Bu rehber Frieren animesinin 1. sezonu kapsamındaki olayları temel alır; ileri manga arklarına dair spoiler içermez.")}</aside>
- {book.lines.map((line,i)=>{
- if(line==="TABLE"&&book.table)return <Comparison key={i} rows={book.table} title={book.lines[i-1].slice(4)}/>;
+ function renderLine(line:string,i:number){
+ if(line==="TABLE"&&book.table)return <Comparison key={i} rows={book.table} title={book.lines[i-2].slice(4)}/>;
  const Tag=line.startsWith("H2: ")?"h2":line.startsWith("H3: ")?"h3":"p";
  const content=Tag==="p"?line:line.slice(4);
  return <Tag key={i} id={Tag==="h2"?"lore-"+i:undefined}>{content.split(pattern).map((word,j)=>{
@@ -52,7 +51,18 @@ export function FrierenArticle({book,hub}:{book:typeof books[number];hub:string}
  seen.add(word);
  return <Link key={j} href={character?hub+"#characters":hub+"/"+dest.slug}>{word}</Link>
  })}</Tag>
- })}
+ }
+ const output:React.ReactNode[]=[];
+ let hidden:React.ReactNode[]|undefined;
+ let label="";
+ book.lines.forEach((line,i)=>{
+ if(line.startsWith("S: ")){label=line.slice(3);hidden=[]}
+ else if(line==="/S"){output.push(<Spoiler key={book.slug+i} label={label}>{hidden}</Spoiler>);hidden=undefined}
+ else (hidden??output).push(renderLine(line,i));
+ });
+ return <>
+ <aside className="my-6 rounded-xl border border-teal-200/30 bg-teal-950/30 p-4"><strong>Bilgilendirme: </strong>{book.notice??(book===books[0]?"Bu rehber Frieren animesinin 1. sezonu kapsamındaki bilgileri içerir; ileri manga arklarına dair spoiler barındırmaz.":"Bu rehber Frieren animesinin 1. sezonu kapsamındaki olayları temel alır; ileri manga arklarına dair spoiler içermez.")}</aside>
+ {output}
  <Link href={hub}>← Frieren Evreni Ana Sayfasına Dön</Link>
  </>
 }

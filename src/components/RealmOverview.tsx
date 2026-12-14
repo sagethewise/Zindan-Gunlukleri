@@ -20,7 +20,7 @@ export default function RealmOverview({hub,intro,facts,topics,articles,clover}:P
  return <Link className={s.card} key={title} href={hub+"/"+articles[i].slug}>
  <span className={s.symbol}><Icon size={25} strokeWidth={1.5}/></span>
  <ArrowUpRight size={20} aria-hidden/>
- {clover&&<SpoilerAlert locale="tr"/>}<strong>{title}</strong><span>{body}</span></Link>
+ <SpoilerAlert locale="tr"/><strong>{title}</strong><span>{body}</span></Link>
  })}</div>
  </section>
 }
