@@ -1,3 +1,4 @@
+import {pageMetadata} from "@/lib/seo";
 import {starDepth} from "@/lib/star-depth";
 import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
 import WorldMark,{sky} from "./WorldMark";
@@ -29,7 +30,7 @@ function getStory(locale:Locale,slug:string){
 }
 export function starInfo(locale:Locale,slug:string){
  const a=getStory(locale,slug);
- return {title:a.title+" | Star Wars · Dungeon Diaries",description:a.body,alternates:{canonical:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,starBase(l)+"/"+slug]))},openGraph:{images:[a.image]}};
+ return pageMetadata({title:a.title+" | Star Wars",description:a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,starBase(l)+"/"+slug])),image:a.image});
 }
 export function StarReader({locale,slug}:{locale:Locale;slug:string}){
  const a=getStory(locale,slug),root=universePaths[locale],labels=universeLabels[locale],hub=starBase(locale),back=hub+"#"+keys[a.group];
