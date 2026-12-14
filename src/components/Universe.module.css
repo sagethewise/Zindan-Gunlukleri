@@ -32,6 +32,22 @@ a:hover .art{transform:scale(1.05)}
 .content{padding:clamp(20px,4vw,44px);border-radius:18px;background:#182331;border:1px solid #ffffff20;margin-bottom:60px}
 .content h2{font-size:clamp(21px,3vw,30px);font-weight:700;color:#fff}
 .content p{max-width:72ch;line-height:1.8;color:#dae3ee;margin:16px 0}
-.space{background:radial-gradient(circle at 72% 42%,#111728 9%,#ffc875 9.5%,transparent 12%),linear-gradient(135deg,#111d35,#774455,#191c30)}
+
 .stars{background:radial-gradient(ellipse at 74% 115%,#071025 45%,#a6def9 46%,#244479 48%,transparent 56%),radial-gradient(#fff 1px,transparent 1px) 0 0/43px 53px,#101729}
 .iron{background:repeating-linear-gradient(120deg,#130f1666 0 8px,transparent 9px 38px),radial-gradient(circle at 70% 20%,#e89846,#6d2424,#1a1420)}
+
+.cards.cards.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cards.cards > :global(.dd-hub-card):nth-child(n){
+ grid-column:auto;
+ height:auto;
+ aspect-ratio:2.1/1;
+ min-height:180px;
+ width:100%;
+}
+@media(max-width:1000px){
+ .cards.cards.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+ .cards.cards.cards{grid-template-columns:minmax(0,1fr)}
+ .cards.cards > :global(.dd-hub-card):nth-child(n){min-height:155px}
+}

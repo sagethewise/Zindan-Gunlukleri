@@ -49,7 +49,10 @@ function sections(locale:Locale,world:string,name:string){
 }
 
 function Art({slug}:{slug:string}){
- const art:Record<string,string>={bilimkurgu:styles.space,anime:styles.forest,dune:styles.desert,frieren:styles.forest,"star-wars":styles.stars,"warhammer-40k":styles.iron};
+ if(categories.some(category=>category.id===slug)){
+   return <div aria-hidden className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)"}}/>
+ }
+ const art:Record<string,string>={dune:styles.desert,frieren:styles.forest,"star-wars":styles.stars,"warhammer-40k":styles.iron};
  return <div aria-hidden className={styles.art+" "+(art[slug]??"")} style={art[slug]?undefined:{backgroundImage:"url(/images/wow1.jpeg)"}}/>
 }
 export default function Universes({locale,id,world}:{locale:Locale;id?:string;world?:string}){
@@ -69,7 +72,7 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  <WorldTabs key={item.world} entries={sections(locale,item.world,item.name)}/>
  </>:<>
  <section className="dd-page-head"><p className="dd-kicker">{category?title:messages[locale].explore} / {cards.length}</p><h1>{heading}</h1></section>
- <div className="dd-hub-grid">{cards.map(([slug,name],i)=>{
+ <div className={"dd-hub-grid "+styles.cards}>{cards.map(([slug,name],i)=>{
  const accent=["#ffc481","#82c2ff","#e7beff"][i];
  return <Link key={slug} className="dd-hub-card group" style={{"--hub-accent":accent} as CSSProperties} href={base+"/hub/"+(category?category.id+"/":"")+slug}>
  <Art slug={slug}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:accent}}>{heading}</span><h3>{name}</h3><ArrowUpRight size={18}/></div>
