@@ -1,7 +1,7 @@
 import WorldTimeline from "./WorldTimeline";
 import {useRef,useState,useId,useEffect,useLayoutEffect,useCallback} from "react";
 import {createPortal} from "react-dom";
-import {Info,Orbit,Swords} from "lucide-react";
+import {Info,Orbit} from "lucide-react";
 import Link from "next/link";
 import {ArrowRight,BookOpen,Film,Gamepad2,Crown} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
@@ -59,7 +59,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  <div className={s.panelHeading}><h2><Crown size={23}/>{t("Büyük Hanedanlar","Great Houses","Die Großen Häuser")}</h2><Link href={rows[6].href}>{t("Hanedanların tarihi","History of the Houses","Geschichte der Häuser")} <ArrowRight size={14}/></Link></div>
  <div className={s.houseDeck}>{houses.map(([name,home,bio],i)=>{const summary=[t("Onur, sadakat ve liderlik.","Honour, loyalty and leadership.","Ehre, Loyalität und Führung."),t("Güç, kontrol ve sanayi.","Power, control and industry.","Macht, Kontrolle und Industrie."),t("İmparatorluk otoritesi.","Imperial authority.","Imperiale Autorität.")][i];return <button key={name} type="button" className={s.houseCard} data-selected={tip?.id==="house"+i} style={{backgroundImage:"linear-gradient(0deg,#0b0c0ef2,#0b0c0e22 80%),url(/images/dune/atlas-"+[1,2,3][i]+".webp)"}} {...bind({id:"house"+i,name,summary,body:bio,fields:[[t("Ana dünya","Homeworld","Heimatwelt"),home]],href:rows[6].href})}><HouseCrest index={i}/><strong>{name} {t("Hanedanı","House","")}</strong><span>{summary}</span></button>})}</div>
  </section><section className={s.realmPanel}><div className={s.panelHeading}><h2><Orbit size={23}/>{t("Evrenin güçleri","Powers of the Imperium","Mächte des Imperiums")}</h2><Link href={rows[6].href}>{t("İmparatorluk","Imperium","Imperium")} <ArrowRight size={14}/></Link></div>
- <div className={s.powerDeck}>{factions.map(([name,bio,id],i)=>{return <button key={name} type="button" className={s.factionTile} data-tone={i} data-selected={tip?.id==="power"+i} {...bind({id:"power"+i,name,summary:"",body:bio,href:rows[id].href})}><span className={s.factionIcon}>{i===3?<Swords size={33} aria-hidden/>:<ReferenceMark name={["bene","guild","fremen","emperor","mentat"][i]}/>}</span><h3>{name}</h3></button>})}</div>
+ <div className={s.powerDeck}>{factions.map(([name,bio,id],i)=>{return <button key={name} type="button" className={s.factionTile} data-tone={i} data-selected={tip?.id==="power"+i} {...bind({id:"power"+i,name,summary:"",body:bio,href:rows[id].href})}><span className={s.factionIcon}><ReferenceMark name={["bene","guild","fremen","sardaukar","mentat"][i]}/></span><h3>{name}</h3></button>})}</div>
  </section></div>
  <section className={s.planetPanel}><div className={s.panelHeading}><h2><Orbit size={24}/>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><span className={s.planetCount}>{planets.length} {t("gezegen","worlds","Welten")}</span></div>
  <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler ve uydular hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
@@ -74,6 +74,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
 }
 
 const referenceMarks:Record<string,[number,number,string]>={
+sardaukar:[80,86,"M9 8L14 5L23 7L25 13L21 39L16 67L12 45Z M30 6L35 2L45 5L49 11L43 54L39 84L34 58Z M56 8L63 4L71 8L74 15L68 43L60 69L58 40Z"],
 fremen:[67,71,"M61,47L42,47L37,50L34,50L34,66L44,64L51,60L57,54Z M4,47L6,52L12,59L23,65L31,66L31,51L30,50L27,50L23,47Z M34,23L34,47L36,47L42,43L44,39L44,31L40,25Z M28,23L21,29L20,32L20,38L21,41L26,46L31,47L31,23Z M34,4L34,20L37,20L42,23L61,23L57,16L51,10L44,6Z M31,4L23,5L13,10L11,12L6,18L4,23L23,23L27,20L30,20L31,19Z"],
 bene:[104,87,"M52,39L54,42L54,45L51,49L49,47L48,43L49,41Z M60,46L60,42L61,40L69,35L80,35L86,38L91,43L90,46L85,50L77,53L71,53L68,52Z M11,43L16,38L23,35L34,35L38,37L42,41L43,44L38,50L31,53L25,53L16,49Z M11,15L6,25L6,36L9,42L9,45L6,51L6,62L9,69L14,75L19,78L26,79L29,81L32,80L31,78L25,79L19,77L16,75L8,66L7,60L6,59L6,54L10,45L19,52L26,53L27,54L35,53L40,51L42,49L47,49L50,53L51,60L52,60L53,52L58,48L65,52L71,53L72,54L76,54L87,50L92,45L94,47L96,52L96,61L94,67L87,75L78,79L71,78L71,80L73,81L74,80L84,78L93,70L97,60L97,54L96,53L95,47L93,44L96,38L97,28L94,19L87,11L80,8L76,8L73,6L71,7L71,9L75,9L77,8L85,11L89,14L93,19L96,26L96,35L94,40L92,42L88,38L80,34L68,34L61,37L59,39L57,39L53,35L52,33L52,28L51,27L50,34L49,36L45,39L34,34L23,34L16,37L10,42L7,37L7,33L6,32L7,24L9,20L16,12L26,8L27,9L31,9L32,7L30,6L26,8L19,9Z"],
 mentat:[52,85,"M25,28L29,30L39,41L39,43L26,56L21,52L12,41Z M38,5L37,5L37,6L34,8L10,33L9,33L6,38L6,45L7,48L20,61L20,62L9,73L14,79L16,77L18,75L31,62L43,50L46,44L46,40L43,34L31,22L43,10Z"],
