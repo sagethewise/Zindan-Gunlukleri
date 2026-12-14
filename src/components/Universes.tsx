@@ -1,4 +1,4 @@
-import {duneSections} from "./dune-content";
+import {DuneHub} from "./DuneHub";
 import Link from "next/link";
 import type {CSSProperties} from "react";
 import {ArrowUpRight} from "lucide-react";
@@ -31,7 +31,7 @@ function sections(locale:Locale,world:string,name:string){
  const first=(body:string):Entry=>({label:overview,title:name,body});
  const list=copy[locale];
  switch(world){
- case "dune":return duneSections(locale);
+
  case "warcraft":return [first(list[0]),{label:"Lore",title:"Azeroth",body:t("Azeroth’un geçmişini Karanlık Portal’ın açılışından itibaren takip edin.","Trace Azeroth’s history from the opening of the Dark Portal.","Verfolge Azeroths Geschichte ab der Öffnung des Dunklen Portals."),href:localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide"),link:"Warcraft Lore"},{label:games,title:"World of Warcraft",body:t("Azeroth maceranız için oyun sürümünü seçin.","Choose your edition of World of Warcraft.","Wähle deine Version von World of Warcraft."),href:localizedPath(locale,"games","hub/world-of-warcraft"),link:"World of Warcraft"}];
  case "frieren":return [first(list[1]),{label:t("Anime & Manga","Anime & Manga","Anime & Manga"),title:"Frieren: Beyond Journey’s End",body:t("Hikâyeyi ilk ciltte veya animenin ilk bölümünde, kahramanların başkente dönüşüyle başlatın.","Start with volume one or episode one as the heroes return to the capital.","Beginne mit Band eins oder Folge eins, wenn die Helden in die Hauptstadt zurückkehren.")}];
  case "star-wars":return [first(t("Galaktik İmparatorluk’a karşı direnişi Luke, Leia ve Han’ın gözünden izleyin. Jedi ve Sith arasındaki mücadelenin siyasi sonuçları, farklı kuşakların hikâyelerini birbirine bağlar.","Join Luke, Leia and Han in the rebellion against the Galactic Empire. The conflict between Jedi and Sith connects generations.","Begleite Luke, Leia und Han im Kampf gegen das Galaktische Imperium. Der Konflikt zwischen Jedi und Sith verbindet Generationen.")),{label:film,title:t("Orijinal üçleme","Original trilogy","Originaltrilogie"),body:"IV · A New Hope → V · The Empire Strikes Back → VI · Return of the Jedi"}];
@@ -43,6 +43,7 @@ function Art({slug}:{slug:string}){
  if(categories.some(category=>category.id===slug)){
    return <div aria-hidden className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)"}}/>
  }
+ if(slug==="dune")return <div className={styles.art} style={{backgroundImage:"url(/images/dune/20.webp)"}}/>;
  const art:Record<string,string>={dune:styles.desert,frieren:styles.forest,"star-wars":styles.stars,"warhammer-40k":styles.iron};
  return <div aria-hidden className={styles.art+" "+(art[slug]??"")} style={art[slug]?undefined:{backgroundImage:"url(/images/wow1.jpeg)"}}/>
 }
@@ -58,7 +59,7 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  const heading=category?categoryTitle(locale,category.id):title;
  return <div className="dd-shell dd-games-index">
  <Breadcrumbs locale={locale} items={crumbs}/>
- {item?<>
+ {item?.world==="dune"?<DuneHub locale={locale}/>:item?<>
  <section className={styles.hero}><Art slug={item.world}/><span className="dd-kicker">{heading}</span><h1>{item.name}</h1></section>
  <WorldTabs key={item.world} entries={sections(locale,item.world,item.name)}/>
  </>:<>
