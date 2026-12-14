@@ -1,7 +1,8 @@
 "use client";
 import {useState} from "react";
 import styles from "./Universe.module.css";
-export type Entry={label:string;title:string;body:string;href?:string;link?:string};
+type Block={title:string;body:string;href?:string;link?:string};
+export type Entry={blocks?:Block[];label:string;title:string;body:string;href?:string;link?:string};
 export default function WorldTabs({entries}:{entries:Entry[]}){
  const [index,select]=useState(0);
  const current=entries[index]??entries[0];
@@ -12,5 +13,9 @@ export default function WorldTabs({entries}:{entries:Entry[]}){
  <article id="world-content" className={styles.content} aria-live="polite">
  <h2>{current.title}</h2><p>{current.body}</p>
  {current.href&&<a className="dd-text-link" href={current.href}>{current.link} →</a>}
+ {current.blocks?.map(block=><section className={styles.topic} key={block.title}>
+   <h3>{block.title}</h3><p>{block.body}</p>
+   {block.href&&<a className="dd-text-link" href={block.href}>{block.link} →</a>}
+ </section>)}
  </article></>
 }
