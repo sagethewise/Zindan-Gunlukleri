@@ -3,7 +3,7 @@ import "../components/legal.css";
 import "./shared-design-system.css";
 import { ReactNode } from "react";
 import { cookies, headers } from "next/headers";
-import { isLocale, messages,localizedPath,locales,type Section } from "@/lib/i18n";
+import { isLocale, messages,localizedPath,locales,universePaths,type Section } from "@/lib/i18n";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CommunityContribution from "@/components/CommunityContribution";
@@ -18,7 +18,10 @@ export async function generateMetadata() {
   const path=(await headers()).get("x-dd-path")??"/";
   const sections:Section[]=["home","games","videos","about","contact"];
   const section=sections.find(s=>localizedPath(locale,s)===path);
-  return {...pageMetadata({title:section==="home"?HOME_TITLE:SITE_NAME,description:messages[locale].description,locale,path,languages:section?Object.fromEntries(locales.map(l=>[l,localizedPath(l,section)])):undefined}),icons:{icon:[{url:BRAND_ICON,type:"image/png",sizes:"144x144"}],apple:[{url:BRAND_ICON,sizes:"144x144",type:"image/png"}]}};
+  const realmBase=universePaths[locale];
+  const realmSuffix=path===realmBase||path.startsWith(realmBase+"/")?path.slice(realmBase.length):null;
+  const languages=realmSuffix!==null?Object.fromEntries(locales.map(l=>[l,universePaths[l]+realmSuffix])):section?Object.fromEntries(locales.map(l=>[l,localizedPath(l,section)])):undefined;
+  return {...pageMetadata({title:section==="home"?HOME_TITLE:SITE_NAME,description:messages[locale].description,locale,path,languages}),icons:{icon:[{url:BRAND_ICON,type:"image/png",sizes:"144x144"}],apple:[{url:BRAND_ICON,sizes:"144x144",type:"image/png"}]}};
 }
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
