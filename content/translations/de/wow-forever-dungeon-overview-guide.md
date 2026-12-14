@@ -1,16 +1,16 @@
 Plane Dungeon-Runden von den ersten Stufen bis zur Raid-Vorbereitung. Wähle passende Instanzen, sammle Quests und bestimme Beuteziele. Jeder Dungeonname führt zu unserem eigenen Boss-, Beute- und Quest-Guide.
 
-**Informationsstand: 6. Dezember 2026.** Die Stufenbereiche sind Empfehlungen unseres Katalogs, keine Mindestzugangsstufen. Die Gruppensuche kann Flügel anders zusammenfassen.
+**Informationsstand: 6. Dezember 2026.** Die Stufenbereiche sind Empfehlungen unseres Katalogs, keine Mindestzugangsstufen. In der Gruppensuche können einzelne Dungeon-Flügel anders zusammengefasst sein.
 
 ## Dungeons nach Stufe
 
 <!-- DD_DUNGEON_CATALOG -->
 
-Ragefire Chasm und Hall of Thanes sind frühe Ziele für Horde und Allianz. In feindlichen Städten vorsichtig reisen. Standarddungeons sind für fünf Spieler, Upper Blackrock Spire für zehn.
+Für die ersten Dungeon-Runden bieten sich Ragefire Chasm auf Horde-Seite und Hall of Thanes auf Allianz-Seite an. Sei bei der Anreise durch feindliche Städte besonders vorsichtig. Standarddungeons sind für fünf Spieler, Upper Blackrock Spire für zehn.
 
 ## Neun neue Forever-Dungeons
 
-Hall of Thanes, Ruins of Lordaeron, Excavation Site: Wetlands, City of Dalaran, Drowned City, Krol'dok Stronghold, Alcaz Prison, Blackmaw Hold und Shaper's Terrace sind neue Optionen. Dalarans Zugangskette vor der Reise abschließen und den Unterwasserzugang der Drowned City einplanen. Anreise, NPCs und Quests stehen unter Zugang & Quests.
+Hall of Thanes, Ruins of Lordaeron, Excavation Site: Wetlands, City of Dalaran, Drowned City, Krol'dok Stronghold, Alcaz Prison, Blackmaw Hold und Shaper's Terrace sind neue Optionen. Schließe die Zugangsquestreihe für Dalaran vor der Reise ab und plane für Drowned City den Zugang unter Wasser ein. Im jeweiligen Abschnitt „Zugang & Quests“ findest du Informationen zur Anreise, zu NPCs und Questzielen.
 
 ## Eine Runde planen
 
