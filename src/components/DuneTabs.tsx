@@ -2,14 +2,14 @@
 import {trackEditorial} from "@/lib/editorial-analytics";
 import styles from "./DuneDiscover.module.css";
 import StarDiscover from "./StarDiscover";
-import WorldTimeline, {SpoilerAlert} from "./WorldTimeline";
+import WorldTimeline, {useDragRail,SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 
 import {useState,useEffect,useRef,useId,useLayoutEffect,useCallback} from "react";
 import {createPortal} from "react-dom";
 import Image from "next/image";
 import Link from "next/link";
-import {Users,Tv,Clapperboard,Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2,ChevronLeft,ChevronRight,Search,ArrowUpRight,ArrowRight} from "lucide-react";
+import {Users,Tv,Clapperboard,Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2,Search,ArrowUpRight,ArrowRight} from "lucide-react";
 import Discover from "./DuneDiscover";
 import type {Locale} from "@/lib/i18n";
 
@@ -19,7 +19,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const Overview=star?StarDiscover:Discover;
  const [index,set]=useState(0),[q,search]=useState(""),[sort,order]=useState("default");
  const nav=useRef<HTMLElement>(null);
- const [edges,change]=useState([false,false]);
+
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const placeholder=t("Başlık veya konuda ara...","Search titles or topics…","Titel oder Thema suchen…");
  const reset=()=>{search("");order("default")};
@@ -34,19 +34,19 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
   sync();window.addEventListener("hashchange",sync);
   return ()=>window.removeEventListener("hashchange",sync);
  },[keysList,dune]);
- useEffect(()=>{
-  const el=nav.current;if(!el)return;
-  const refresh=()=>change([el.scrollLeft>1,el.scrollLeft+el.clientWidth<el.scrollWidth-1]);
-   const active=el.querySelector('[aria-current]') as HTMLElement;
-  if(active){
-   const box=active.getBoundingClientRect(),rail=el.getBoundingClientRect();
-   if(box.left<rail.left||box.right>rail.right)el.scrollLeft+=box.left-rail.left-(rail.width-box.width)/2;
-  }
-  refresh();const watcher=new ResizeObserver(refresh);watcher.observe(el);
-  el.addEventListener("scroll",refresh);
-  return ()=>{watcher.disconnect();el.removeEventListener("scroll",refresh)};
- },[index]);
- const move=(dir:number)=>nav.current?.scrollBy({left:dir*240,behavior:"smooth"});
+ useDragRail(nav,index);
+
+
+
+
+
+
+
+
+
+
+
+
  const discover=star||guide?labels[0]:t("Evreni Keşfet","Explore Dune","Dune entdecken");
  const review=(r:Row)=>/\/(fremen|imperium)$/.test(r.href);
  const kind=(r:Row)=>dune&&review(r)?t("İnceleme","Analysis","Analyse"):labels[r.group];
@@ -64,13 +64,13 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  return <section id="articles" style={{scrollMarginTop:110}} className={"dd-section dd-content-catalog dd-warcraft-catalog "+styles.cinematicCatalog} aria-label={guide?.name??(star?"Star Wars":"Dune")}>
  <div className="dd-section-head" hidden={!index||extra}><h2>{dune?titles[main]:index?labels[index]:discover}</h2>{index>0&&<span className="dd-kicker" aria-live="polite">{matches.length} / {pool.length} {t("İçerik","Articles","Beiträge")}</span>}</div>
  <div className="dd-tabrail">
- <button type="button" className="dd-tabrail-arrow" aria-label={t("Önceki sekmeler","Previous tabs","Vorherige Tabs")} disabled={!edges[0]} onClick={()=>move(-1)}><ChevronLeft size={18}/></button>
+
  <nav ref={nav} className="dd-content-switch dd-wow-scrollnav" aria-label={guide?.name??(star?"Star Wars":"Dune")}>
  {dune?[0,2,3,1].map(i=>{const Icon=icons[i];return <a key={i} href={"#"+(i===1?"feed":keysList[i])} aria-current={main===i?"page":undefined}><Icon size={20} aria-hidden/>{titles[i]}</a>}):labels.map((label,i)=>{const Icon=icons[i];return <a key={label} href={"#"+keysList[i]} aria-current={i===index?"page":undefined}><Icon size={20} aria-hidden/>{i?label:discover}{i>0&&<span>{rows.filter(r=>r.group===i).length}</span>}</a>})}
  </nav>
- <button type="button" className="dd-tabrail-arrow" aria-label={t("Sonraki sekmeler","Next tabs","Weitere Tabs")} disabled={!edges[1]} onClick={()=>move(1)}><ChevronRight size={18}/></button></div>
+</div>
  {dune&&main>0&&<nav aria-label={titles[main]} style={{display:"flex",flexWrap:"wrap",gap:"6px 10px",margin:"12px 0 20px"}}>{(main===1?Object.keys(feed):main===2?Object.keys(topics):keysList.slice(3)).map(k=><a key={k} href={"#"+k} aria-current={sub===k?"page":undefined} style={{padding:"8px 12px",borderRadius:8,fontSize:15,background:sub===k?"#ffffff18":"transparent",color:sub===k?"#f6c98a":"inherit"}}>{feed[k]??topics[k]??(k==="screen"?t("Sinema ve Diziler","Film & TV","Filme & Serien"):labels[keysList.indexOf(k)])}</a>)}</nav>}
- {extra?(sub==="characters"||sub==="encyclopedia"?<div className={styles.grid}>{(sub==="characters"?[["Paul Atreides",7],["Lady Jessica",5],["Stilgar",4],["Shaddam IV",6],["Chani",8],["Leto II",10]] as const:[[t("Melanj","Melange","Melange"),3],["Shai-Hulud",3],["Lisan al-Gaib",5],["CHOAM",6],["Sietch",4],["Bene Gesserit",5]] as const).map(([name,id])=><Link href={rows[id].href} key={name} style={{padding:20,background:"#ffffff08",borderRadius:12}}><h3>{name}</h3><p>{rows[id].title} ↗</p></Link>)}</div>:<Discover key={sub} locale={locale} rows={rows} view={sub} jump={i=>{location.hash=keysList[i]}}/>):!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
+ {extra?<Discover key={sub} locale={locale} rows={rows} view={sub} jump={i=>{location.hash=keysList[i]}}/>:!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
  <div className="dd-filter">
  <label className="dd-search" style={{flex:"1 1 280px",minWidth:0}}><Search size={18}/><input aria-label={placeholder} placeholder={placeholder} value={q} onChange={e=>search(e.target.value)}/></label>
  <select aria-label={t("Sırala","Sort","Sortieren")} value={sort} onChange={e=>order(e.target.value)}><option value="default">{dune&&index>=3?orderLabel:!star&&index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):t("Önerilen sıra","Recommended","Empfohlen")}</option><option value="az">A – Z</option><option value="za">Z – A</option></select></div>
