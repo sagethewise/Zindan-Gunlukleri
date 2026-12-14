@@ -12,7 +12,7 @@ export default function DuneTabs({locale,labels,keysList,rows}:{locale:Locale;la
  const nav=useRef<HTMLElement>(null);
  const [edges,change]=useState([false,false]);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
- const all=t("Tümü","All","Alle"),placeholder=t("Başlık veya konuda ara...","Search titles or topics…","Titel oder Thema suchen…");
+ const placeholder=t("Başlık veya konuda ara...","Search titles or topics…","Titel oder Thema suchen…");
  const reset=()=>{search("");order("default")};
  useEffect(()=>{
   const sync=()=>{set(Math.max(0,keysList.indexOf(location.hash.slice(1))));reset()};
