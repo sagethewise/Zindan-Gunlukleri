@@ -47,7 +47,7 @@ export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item
  <div className={s.head}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><button aria-label={t("Önceki","Previous","Zurück")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki","Next","Weiter")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
  <div className={s.rail} ref={rail} tabIndex={0}>{places.map(([name,bio],i)=><article key={name}><div style={{backgroundImage:"url(/images/sw/"+i+".webp)"}}/><strong>{name}</strong><p>{bio}</p></article>)}</div>
  <div className={s.head}><h2>{t("Galaktik kronoloji","Galactic timeline","Galaktische Zeitlinie")}</h2><label><input type="checkbox" checked={spoilers} onChange={e=>set(e.target.checked)}/> {t("Spoiler içeren notları göster","Show spoilers","Spoiler anzeigen")}</label></div>
- <div className={s.eras}>{periods.map(([name,list],i)=><details key={name} open={i===0}><summary>{name}<ChevronDown size={16}/></summary><p>{list}</p>{spoilers&&<p>{[
+ <div className={s.eras}>{periods.map(([name,list],i)=><details key={name} open={i===0}><summary>{name}<ChevronDown size={16}/></summary><p>{list}</p>{spoilers&&<p><SpoilerAlert locale={locale}/> {[
  t("Jedi henüz Cumhuriyet’in koruyucularıdır.","The Jedi still protect the Republic.","Die Jedi beschützen die Republik."),
  t("Emir 66 Jedi Düzeni’ni parçalar.","Order 66 shatters the Jedi Order.","Order 66 zerschlägt den Jedi-Orden."),
  t("Ezra, Thrawn’ı Lothal’dan uzaklaştırır.","Ezra takes Thrawn away from Lothal.","Ezra entfernt Thrawn von Lothal."),
