@@ -1434,3 +1434,26 @@ body{
 .dd-chronicle-foot{font-size:12px;padding:8px 12px;gap:10px}
 @media(max-width:900px) and (min-width:701px){.dd-chronicle-story{grid-template-columns:minmax(0,260px) minmax(0,1fr)}}
 @media(max-width:700px){.dd-chronicle-story{grid-template-columns:minmax(0,1fr);gap:10px;padding:10px}.dd-chronicle-art{justify-self:center;max-width:340px;max-height:192px}.dd-chronicle-copy{grid-column:1;padding:2px}.dd-chronicle-heading p{padding-left:0}.dd-chronicle-node{flex-basis:116px}.dd-chronicle-foot{padding:8px}}
+
+
+/* Home discovery cards: compact density, scoped to homepage only. */
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-card{border-radius:12px;min-width:0}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-image{aspect-ratio:2.35/1;min-height:0;max-height:145px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info{padding:10px 12px;gap:5px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info h3{font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info p{font-size:12px;line-height:1.45;-webkit-line-clamp:2}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info .dd-kicker{font-size:10px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-tags{gap:4px;margin-top:0}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-tags span{font-size:10px;padding:3px 6px}
+.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-info .dd-text-link{font-size:12px}
+.dd-home .dd-home-realms .dd-hub-grid{gap:12px}
+.dd-home .dd-home-realms .dd-hub-grid>.dd-hub-card:nth-child(n){height:clamp(135px,12vw,175px);min-height:0;aspect-ratio:auto;border-radius:12px}
+.dd-home .dd-home-realms .dd-hub-info{padding:12px}
+.dd-home .dd-home-realms .dd-hub-info h3{font-size:19px}
+.dd-home .dd-home-realms .dd-hub-info p{font-size:12px;line-height:1.4}
+.dd-home .dd-home-jump{gap:10px}
+.dd-home .dd-home-jump a{padding:10px 12px;font-size:13px}
+@media(min-width:1450px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1320px;margin-inline:auto}.dd-home .dd-home-realms .dd-hub-grid{max-width:1320px;margin-inline:auto}}
+@media(max-width:1000px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.dd-home :is(.dd-home-news,.dd-home-guides) .dd-guide-grid{grid-template-columns:1fr}.dd-home .dd-home-realms .dd-hub-grid>.dd-hub-card:nth-child(n){height:145px}.dd-home .dd-home-jump a{padding:8px;font-size:11px}}
