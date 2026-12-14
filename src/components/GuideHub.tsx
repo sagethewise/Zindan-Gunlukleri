@@ -1,3 +1,4 @@
+import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
 import WorldMark,{sky} from "./WorldMark";
 import Link from "next/link";
 import Image from "next/image";
@@ -43,7 +44,7 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  return <div className="dd-shell dd-editorial-reader">
  <div className="dd-reader-head"><Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[category==="anime"?3:2],path:root+"/hub/"+category},{name,path:hub,href:back},{name:a.title,path:a.href}]}/>
  <div className="dd-kicker mt-5"><time dateTime="2026-12-14">{new Date("2026-12-14T12:00Z").toLocaleDateString(locale,{dateStyle:"long",timeZone:"UTC"})}</time> · Dungeon Diaries</div>
- <div className="dd-reader-tags"><span>{name}</span><span>{a.label}</span></div><h1>{a.title}</h1>
+ <div className="dd-reader-tags"><span>{name}</span><span>{a.label}</span>{isSpoiler(a.href)&&<SpoilerAlert locale={locale}/>}</div><h1>{a.title}</h1>
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
@@ -54,5 +55,5 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  {slug==="midnight"&&<a href="https://worldofwarcraft.blizzard.com/en-us/news/24264417">Blizzard · Midnight ↗</a>}
  
  </article><Link className="dd-text-link" href={back}>← {name} · {a.label}</Link></div></div>
- <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><span className="dd-kicker">{r.label}</span><h3>{r.title}</h3><p>{r.body}</p></div></Link>)}</div></section></div>
+ <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><span className="dd-kicker">{r.label}</span><h3>{isSpoiler(r.href)?t("Spoiler içeren rehber","Guide with spoilers","Beitrag mit Spoilern"):r.title}</h3>{isSpoiler(r.href)?<SpoilerAlert locale={locale}/>:<p>{r.body}</p>}</div></Link>)}</div></section></div>
 }
