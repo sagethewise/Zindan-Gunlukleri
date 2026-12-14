@@ -14,6 +14,6 @@ Kurz vor der Öffnung von Hyjal Summit bietet die Geschichte einen Einblick in d
 
 - [Offizielle vertonte Lesung](https://www.youtube.com/watch?v=kuB1dkCGJjg)
 - [Blizzards Ankündigung mit PDF-Link](https://news.blizzard.com/en-us/article/24315648/watch-the-wow-forever-short-story-the-road-to-eternity)
-- [Forever-Raid-Vorbereitung](/oyun/wow-forever-raid-podcast-9-reset-december-2026)
+- [Forever-Raid-Vorbereitung](/de/spiele/wow-forever-raid-podcast-9-reset-december-2026)
 
 Stand: **8. Dezember 2026**. Titelbild: offizielles Video.

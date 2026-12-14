@@ -1,4 +1,4 @@
-An uncommon class is not necessarily a badly designed class. Nevertheless, Rogue, Mage and Warlock deserve a closer look in WoW Forever's first month.
+Low popularity alone says little about class design. In WoW Forever’s first month, Rogues, Mages and Warlocks stand out for different reasons.
 
 **Snapshot: December 2, 2026.** We compare the AOTC census with community discussions dated November 19–December 2. Reddit comments are not a representative satisfaction survey.
 

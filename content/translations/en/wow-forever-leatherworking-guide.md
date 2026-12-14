@@ -15,7 +15,7 @@ This is a staged preparation plan, not a continuous optimized crafting route. Ch
 
 ## Trainers and special requirements
 
-Check Caryssia Moonhunter or Hahrana Ironhide (Feralas) and Drakk Stonehand (Hinterlands) for Artisan. Compare Runic Leather Headband and Blue Suede Bracers at the late stage. Blue Suede Hat needs a Sewing Machine, which may require a station placed by a 300-skill player. Check Tanning Rack requirements.
+Check Caryssia Moonhunter or Hahrana Ironhide (Feralas) and Drakk Stonehand (Hinterlands) for Artisan. Compare Runic Leather Headband and Blue Suede Bracers once your Leatherworking skill exceeds 275. Blue Suede Hat needs a Sewing Machine, which may require a station placed by a 300-skill player. Check Tanning Rack requirements.
 
 ## Material preparation
 

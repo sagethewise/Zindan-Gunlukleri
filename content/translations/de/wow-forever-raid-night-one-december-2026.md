@@ -26,7 +26,7 @@ Weniger Bossschaden ist nicht der einzige denkbare Ansatz. Auch Verbrauchsgüter
 
 ## Vorbereitung auf den Fortschritt
 
-Weltbuffs werden beim Betreten eines Raids entfernt. Der erste EU-Reset ist am 16. Dezember um 05:00 Uhr MEZ. Verbrauchsgüter entsprechend den geplanten Versuchen einkalkulieren und Clientdaten von Live-Beobachtungen unterscheiden.
+Weltbuffs werden beim Betreten eines Raids entfernt. Der erste EU-Reset ist am 16. Dezember um 04:00 Uhr UTC (05:00 Uhr MEZ). Verbrauchsgüter entsprechend den geplanten Versuchen einkalkulieren und Clientdaten von Live-Beobachtungen unterscheiden.
 
 Wir haben die offiziellen Hotfixes vom 9. Dezember geprüft; ein Boss-Nerf nach der Öffnung wurde bei dieser Recherche nicht bestätigt. Sinnvolle Schwierigkeit und unnötigen Ressourcenverbrauch betrachten wir als getrennte Designfragen.
 

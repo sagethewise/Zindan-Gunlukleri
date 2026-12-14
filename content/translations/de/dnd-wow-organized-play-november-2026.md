@@ -6,7 +6,7 @@ Neue Unterklassen, Talente, Battle-Master-Manöver und Goblins können nach den 
 
 ## Wichtiger Unterschied
 
-Nicht alle Inhalte sind automatisch zugelassen. Prüft vor der Teilnahme die Regeln eurer Kampagne.
+Nicht alle Inhalte sind automatisch zugelassen. Maßgeblich sind die Regeln der jeweiligen Kampagne.
 
 Eine spannende Verbindung zwischen Azeroth und dem Pen-&-Paper-Rollenspiel.
 

@@ -7,11 +7,11 @@ const labels:Record<string,[string,string]>={
  "Reputation":["İtibar","Ruf"],
  "Guide": [
   "Rehber",
-  "Guide"
+  "Leitfaden"
  ],
  "Guides": [
   "Rehberler",
-  "Guides"
+  "Leitfäden"
  ],
  "News": [
   "Haber",
@@ -418,7 +418,7 @@ const labels:Record<string,[string,string]>={
  "ARPG": ["Aksiyon RPG","Action-Rollenspiel"],
  "Leveling Build": ["Seviye kasma build'i","Leveling-Build"],
  "Endgame Build": ["Oyun sonu build'i","Endgame-Build"],
- "Rehber": ["Rehber","Guide"],
+ "Rehber": ["Rehber","Leitfaden"],
  "Books": ["Kitaplar","Bücher"],
  "RTS": ["Gerçek zamanlı strateji","Echtzeitstrategie"],
  "Whirlwind": ["Whirlwind","Wirbelwind"],

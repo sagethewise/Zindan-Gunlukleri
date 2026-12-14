@@ -16,7 +16,7 @@ Korrigiert werden unter anderem die Belohnungen von Under the Cold Skin, fehlend
 
 ## Einschätzung von Dungeon Diaries
 
-Nach Veröffentlichung sollten die Gegenstands- und Set-Empfehlungen in den Guides Blazing Scream Warlock, Minion Necromancer und Leap Druid überprüft werden. Tier-Listen und Live-Patch-Badges bleiben auf Grundlage der Vorabinformationen unverändert.
+Nach Veröffentlichung des Patches werden die Empfehlungen für Gegenstände und Sets in den Leitfäden [Blazing Scream Warlock](/de/spiele/warlock-blazing-scream-leveling-s16), [Minion Necromancer](/de/spiele/necromancer-minion-leveling-s16) und [Leap Druid](/de/spiele/druid-leap-trample-endgame-s16) überprüft. Die vorläufigen Patchnotes allein rechtfertigen keine Änderungen an Ranglisten oder Versionshinweisen.
 
 ## Quellen
 

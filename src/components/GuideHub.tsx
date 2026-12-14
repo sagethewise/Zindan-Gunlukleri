@@ -1,5 +1,6 @@
 import {pageMetadata} from "@/lib/seo";
-import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
+import {SpoilerAlert} from "./WorldTimeline";
+import {isSpoiler} from "@/lib/spoilers";
 import {middleEarthDepth} from "@/lib/middle-earth-depth";
 import {universeDepth} from "@/lib/universe-depth";
 import WorldMark,{sky} from "./WorldMark";

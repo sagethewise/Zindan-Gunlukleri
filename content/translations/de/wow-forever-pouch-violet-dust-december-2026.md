@@ -1,4 +1,4 @@
-Wenn **Pouch of Violet Dust** bereits in eurer Sammlung liegt, lohnt sich ein Blick auf den verbleibenden Nutzungszeitraum. [Blizzards Ankündigung](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust) bindet das Spielzeug an die Startfeier von Forever, die **Anfang Dezember** endet. Ein genauer Tag oder eine Uhrzeit wird dort nicht genannt; deshalb zeigen wir keinen Countdown.
+Wenn **Pouch of Violet Dust** bereits in deiner Sammlung liegt, lohnt sich ein Blick auf den verbleibenden Nutzungszeitraum. [Blizzards Ankündigung](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust) bindet das Spielzeug an die Startfeier von Forever, die **Anfang Dezember** endet. Ein genauer Tag oder eine Uhrzeit wird dort nicht genannt; deshalb zeigen wir keinen Countdown.
 
 ## Erhalt und Nutzung haben unterschiedliche Zeitfenster
 
@@ -17,7 +17,7 @@ Das Spielzeug färbt das Feuer violett. Die Dauer der Lagervorteile erhöht sich
 
 ## Eine Idee für die nächste Lagerpause
 
-Unsere Empfehlung: Probiert das bereits erhaltene Spielzeug bei einer Pause mit Freunden aus. Prüft den Ereignisstatus im Spiel und berücksichtigt bei eurer Sammlungsplanung, dass es vorübergehend ist.
+Unsere Empfehlung: Probiere das Spielzeug in einer Pause mit Freunden aus. Prüfe den Ereignisstatus im Spiel und denke daran, dass das Spielzeug nur vorübergehend verfügbar ist.
 
 Auch eine kurze Lagerszene mit der Rollenspielgruppe bietet sich an. Einen EP-Bonus oder eine neue Questbelohnung versprechen wir damit nicht; beides steht nicht in der Ankündigung.
 

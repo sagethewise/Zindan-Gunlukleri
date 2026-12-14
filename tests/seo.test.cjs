@@ -2,15 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const Module = require('node:module');
-const ts = require('typescript');
 const matter = require('gray-matter');
-
-const filename = path.join(__dirname, '../src/lib/seo.ts');
-const compiled = ts.transpileModule(fs.readFileSync(filename, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
-const runtime = new Module(filename, module);
-runtime._compile(compiled, filename);
-const seo = runtime.exports;
+const seo = require('./load-lib.cjs')('seo');
 const post = { slug: 'test-guide', content: 'Example', metadata: { title: 'Example', summary: 'Summary', date: '2026-11-25', category: 'World of Warcraft', coverImage: '/images/wow-forever-cover.webp', tags: [] } };
 const args = { post, title: 'Beispiel', description: 'Zusammenfassung', locale: 'de', path: '/de/spiele/test-guide', authorPath: '/de/ueber-uns', languages: { tr: '/oyun/test-guide', de: '/de/spiele/test-guide' }, breadcrumbs: [{ name: 'Startseite', path: '/de' }, { name: 'Beispiel', path: '/de/spiele/test-guide' }] };
 

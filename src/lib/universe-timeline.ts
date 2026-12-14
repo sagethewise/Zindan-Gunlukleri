@@ -2,7 +2,7 @@ import type {Locale} from "./i18n";
 export const timelineData:Record<string,[string,string,string,string,string,string,string,string,string,boolean][]>={
   "harry-potter": [
     [
-      "yaklaşık 990 / c. 990",
+      "yaklaşık 990 / c. 990 / um 990",
       "Hogwarts'ın kuruluşu",
       "Founding of Hogwarts",
       "Gründung von Hogwarts",
@@ -74,7 +74,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "1970'ler–1981 / 1970s–1981",
+      "1970'ler–1981 / 1970s–1981 / 1970er-Jahre bis 1981",
       "Birinci Büyücülük Savaşı",
       "First Wizarding War",
       "Erster Zaubererkrieg",
@@ -182,7 +182,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       true
     ],
     [
-      "2017 ve sonrası / 2017 onward",
+      "2017 ve sonrası / 2017 onward / ab 2017",
       "Yeni kuşak · Lanetli Çocuk",
       "Next generation · Cursed Child",
       "Neue Generation · Verwunschenes Kind",
@@ -196,7 +196,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
   ],
   "lord-of-the-rings": [
     [
-      "Zaman öncesi / Before time",
+      "Zaman öncesi / Before time / Vor Beginn der Zeit",
       "Arda'nın yaratılışı",
       "Creation of Arda",
       "Erschaffung Ardas",
@@ -208,7 +208,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "İki Ağaç devri / Years of the Trees",
+      "İki Ağaç devri / Years of the Trees / Die Jahre der Bäume",
       "Valinor ve Silmariller",
       "Valinor and the Silmarils",
       "Valinor und die Silmaril",
@@ -220,7 +220,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "I. Çağ / First Age",
+      "I. Çağ / First Age / Erstes Zeitalter",
       "Beleriand ve Morgoth'a karşı savaşlar",
       "Beleriand and the wars against Morgoth",
       "Beleriand und die Kriege gegen Morgoth",
@@ -232,7 +232,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "II. Çağ 32 / Second Age 32",
+      "II. Çağ 32 / Second Age 32 / Zweites Zeitalter, 32",
       "Númenor'un kuruluşu",
       "Founding of Númenor",
       "Gründung Númenors",
@@ -244,7 +244,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "II. Çağ 750–1697 / Second Age",
+      "II. Çağ 750–1697 / Second Age 750–1697 / Zweites Zeitalter, 750–1697",
       "Eregion ve Güç Yüzükleri",
       "Eregion and the Rings of Power",
       "Eregion und die Ringe der Macht",
@@ -256,7 +256,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "II. Çağ 3319–3441 / Second Age",
+      "II. Çağ 3319–3441 / Second Age 3319–3441 / Zweites Zeitalter, 3319–3441",
       "Númenor'un çöküşü ve Son İttifak",
       "Downfall and Last Alliance",
       "Untergang und Letztes Bündnis",
@@ -268,7 +268,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       true
     ],
     [
-      "III. Çağ 2941 / Third Age",
+      "III. Çağ 2941 / Third Age 2941 / Drittes Zeitalter, 2941",
       "Bilbo'nun macerası",
       "Bilbo's adventure",
       "Bilbos Abenteuer",
@@ -280,7 +280,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "III. Çağ 3018–3019 / Third Age",
+      "III. Çağ 3018–3019 / Third Age 3018–3019 / Drittes Zeitalter, 3018–3019",
       "Yüzük Savaşı",
       "War of the Ring",
       "Ringkrieg",
@@ -306,7 +306,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "50 yıl sonra / 50 years later",
+      "50 yıl sonra / 50 years later / 50 Jahre später",
       "Göktaşı yağmuru ve vedalaşma",
       "Meteor shower and farewell",
       "Sternschnuppen und Abschied",
@@ -318,7 +318,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       true
     ],
     [
-      "Himmel'den sonra / After Himmel",
+      "Himmel'den sonra / After Himmel / Nach Himmel",
       "Fern'in eğitimi",
       "Fern's training",
       "Ferns Ausbildung",
@@ -330,7 +330,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "Sonraki yolculuk / Later journey",
+      "Sonraki yolculuk / Later journey / Die weitere Reise",
       "Kuzey ve büyücülük sınavı",
       "The north and mage examination",
       "Norden und Magierprüfung",
@@ -344,7 +344,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
   ],
   "black-clover": [
     [
-      "Çocukluk / Childhood",
+      "Çocukluk / Childhood / Kindheit",
       "Hage'de ortak hedef",
       "Shared ambition in Hage",
       "Gemeinsames Ziel in Hage",
@@ -356,7 +356,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "15 yaş / Age 15",
+      "15 yaş / Age 15 / Mit 15 Jahren",
       "Grimoire töreni",
       "Grimoire ceremony",
       "Grimoire-Zeremonie",
@@ -368,7 +368,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "İlk görevler / Early missions",
+      "İlk görevler / Early missions / Erste Aufträge",
       "Büyü Şövalyeleri ve Kara Boğalar",
       "Magic Knights and Black Bulls",
       "Magieritter und Schwarze Stiere",
@@ -380,7 +380,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "Elflerin geçmişi / Elven history",
+      "Elflerin geçmişi / Elven history / Die Vergangenheit der Elfen",
       "Beşinci yaprağın kökeni",
       "Origin of the fifth leaf",
       "Ursprung des fünften Blattes",
@@ -394,7 +394,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
   ],
   "delicious-in-dungeon": [
     [
-      "Başlangıç / Beginning",
+      "Başlangıç / Beginning / Der Anfang",
       "Kızıl ejderha karşılaşması",
       "The Red Dragon encounter",
       "Begegnung mit dem Roten Drachen",
@@ -406,7 +406,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "Üst katlar / Upper floors",
+      "Üst katlar / Upper floors / Obere Ebenen",
       "Senshi ve yeni hayatta kalma yöntemi",
       "Senshi and a new survival strategy",
       "Senshi und eine neue Überlebensstrategie",
@@ -418,7 +418,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "Derin katlar / Deeper floors",
+      "Derin katlar / Deeper floors / Tiefere Ebenen",
       "Zindanın ekosistemi",
       "Dungeon ecology",
       "Dungeon-Ökologie",
@@ -432,7 +432,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
   ],
   "dune": [
     [
-      "Uzak geçmiş / Distant past",
+      "Uzak geçmiş / Distant past / Ferne Vergangenheit",
       "Butlerian Cihadı",
       "Butlerian Jihad",
       "Butlers Djihad",
@@ -444,7 +444,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "Paul'den yaklaşık 10.000 yıl önce / About 10,000 years before Paul",
+      "Paul'den yaklaşık 10.000 yıl önce / About 10,000 years before Paul / Etwa 10.000 Jahre vor Paul",
       "Kardeşliğin erken dönemi",
       "Early sisterhood",
       "Frühe Schwesternschaft",
@@ -468,7 +468,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "Yaklaşık 12 yıl sonra / About 12 years later",
+      "Yaklaşık 12 yıl sonra / About 12 years later / Etwa 12 Jahre später",
       "Paul'ün imparatorluğu",
       "Paul's empire",
       "Pauls Imperium",
@@ -480,7 +480,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       true
     ],
     [
-      "Sonraki kuşak / Next generation",
+      "Sonraki kuşak / Next generation / Die nächste Generation",
       "İkizler ve Altın Yol",
       "The twins and the Golden Path",
       "Die Zwillinge und der Goldene Pfad",
@@ -492,7 +492,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       true
     ],
     [
-      "Yaklaşık 3.500 yıl sonra / About 3,500 years later",
+      "Yaklaşık 3.500 yıl sonra / About 3,500 years later / Etwa 3.500 Jahre später",
       "Tanrı İmparator'un düzeni",
       "The God Emperor's order",
       "Die Ordnung des Gottkaisers",
@@ -504,7 +504,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       true
     ],
     [
-      "Leto II sonrasında / After Leto II",
+      "Leto II sonrasında / After Leto II / Nach Leto II.",
       "Dağılış ve geri dönüş",
       "Scattering and return",
       "Zerstreuung und Rückkehr",
@@ -518,7 +518,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
   ],
   "star-wars": [
     [
-      "Yavin'den yüzyıllar önce / Centuries before Yavin",
+      "Yavin'den yüzyıllar önce / Centuries before Yavin / Jahrhunderte vor Yavin",
       "Yüksek Cumhuriyet",
       "The High Republic",
       "Die Hohe Republik",
@@ -590,7 +590,7 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
       false
     ],
     [
-      "Endor sonrası / After Endor",
+      "Endor sonrası / After Endor / Nach Endor",
       "Yeni Cumhuriyet",
       "The New Republic",
       "Die Neue Republik",
@@ -615,4 +615,4 @@ export const timelineData:Record<string,[string,string,string,string,string,stri
     ]
   ]
 };
-export function timelineEvents(world:string,locale:Locale){const i={tr:0,en:1,de:2}[locale];return (timelineData[world]??[]).map(r=>({date:r[0].includes(" / ")?r[0].split(" / ")[i===0?0:1]:r[0],title:r[1+i],body:r[4+i],slug:r[7],source:r[8],spoiler:r[9]}));}
+export function timelineEvents(world:string,locale:Locale){const i={tr:0,en:1,de:2}[locale];return (timelineData[world]??[]).map(r=>({date:r[0].includes(" / ")?r[0].split(" / ")[i]:r[0],title:r[1+i],body:r[4+i],slug:r[7],source:r[8],spoiler:r[9]}));}

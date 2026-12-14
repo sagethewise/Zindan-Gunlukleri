@@ -20,13 +20,13 @@ Die Berufsbedingung ist wichtig: Die gleiche Fertigkeit in Kräuterkunde, Bergba
 | Schlachtzüge | 3 | Onyxia, Hyjalgipfel und Tiefengrabhügel |
 | **Gesamt** | **65** | Kontoweiter Herausforderungspool |
 
-Jede Herausforderung gibt einen Punkt, kontoweit für Nicht-Hardcore-Charaktere. Wir empfehlen die Fortschrittskontrolle im Herausforderungsfenster. Plant keine unbegrenzten Punkte durch wiederholtes Erreichen desselben Klassenmeilensteins.
+Jede Herausforderung gibt einen Punkt, kontoweit für Nicht-Hardcore-Charaktere. Wir empfehlen die Fortschrittskontrolle im Herausforderungsfenster. Derselbe Klassenmeilenstein bringt dir bei Wiederholung keine unbegrenzten Punkte.
 
 ## Was bedeutet das 16-Punkte-Limit?
 
 Zum Start kann jeder Charakter **16 Punkte** in seinen Bäumen ausgeben. Das Konto kann mehr verdienen; weiterer Fortschritt trägt auch zu Sammlungsbelohnungen bei. Die Charaktere verteilen ihre gemeinsamen Punkte unabhängig voneinander.
 
-Bei zwei Charakteren könntet ihr einen auf Handwerk und den anderen auf Reisen und Erkundung ausrichten. Fragt getrennt: „Wie viele Punkte hat mein Konto verdient?“ und „Wie viele darf dieser Charakter ausgeben?“.
+Bei zwei Charakteren kannst du einen auf Handwerk und den anderen auf Reisen und Erkundung ausrichten. Unterscheide dabei zwei Fragen: „Wie viele Punkte hat mein Konto verdient?“ und „Wie viele darf dieser Charakter ausgeben?“
 
 ## Welche Optionen bieten die drei Bäume?
 
@@ -64,7 +64,7 @@ Thrill of Adventure und Well Rested für den Stufenaufstieg, Working Overtime un
 
 **Ködermeister** bietet mit aktivem Köder eine Chance auf zusätzliche Fische. **Feldmedizin** wirkt nicht in Dungeons, Schlachtzügen oder Schlachtfeldern. **Talentiert** lässt Talentpunkte früher beginnen, ohne die Grenze von **51 Talentpunkten** anzuheben.
 
-Wählt einen Bonus in unserem Legacy-Rechner aus, um diese Bedingungen zu sehen. Unsere Empfehlung sind drei Fragen:
+Wähle einen Bonus in unserem Vermächtnisrechner aus, um diese Bedingungen zu sehen. Unsere Empfehlung sind drei Fragen:
 
 - Bei welcher Aktivität wirkt der Vorteil?
 - Wie viele Ränge braucht der gewünschte Effekt?
@@ -96,7 +96,7 @@ Im [Legacy-Challenge-Tracker](#legacy-challenges) lassen sich Ziele für Klassen
 
 ## Unser Ansatz für Entdecker und Handwerker
 
-Beginnt mit Aktivitäten, die euch gefallen. Wer Handwerk, Angeln und die offene Welt mag, kann einige Herausforderungen darum herum planen. Für einen Begleiter oder ein Reittier kann eine getrennte Sammlungsliste hilfreich sein.
+Beginne mit Aktivitäten, die dir gefallen. Wer Handwerk, Angeln und die offene Welt mag, kann einige Herausforderungen darum herum planen. Für einen Begleiter oder ein Reittier kann eine getrennte Sammlungsliste hilfreich sein.
 
 Für unseren eigenen Charakter empfehlen wir diese Reihenfolge:
 

@@ -1,4 +1,4 @@
-Ruf ist charakterbezogen, Legacy-Freischaltungen sind kontoweit. Wählt zuerst ein Ziel: Rezepte, Reittiere, Ausrüstung oder Raid-Fortschritt.
+Ruf ist charakterbezogen, Legacy-Freischaltungen sind kontoweit. Wähle zuerst ein Ziel: Rezepte, Reittiere, Ausrüstung oder Raid-Fortschritt.
 
 ## Rufstufen
 

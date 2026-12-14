@@ -16,12 +16,12 @@ Das Video eignet sich zum Zuhören; die PDF erlaubt es, Details im eigenen Tempo
 
 ## Drei Leseimpulse für Rollenspieler
 
-Unsere Empfehlung: Nutzt die Geschichte, um über die Entscheidungen eures Charakters nachzudenken.
+Unsere Empfehlung: Nutze die Geschichte, um über die Entscheidungen deines Charakters nachzudenken.
 
-1. Unter welchen Umständen vertraut euer Charakter den Autoritäten einer Siedlung?
+1. Unter welchen Umständen vertraut dein Charakter den Autoritäten einer Siedlung?
 2. Würde er einen Verdacht still untersuchen oder offen widersprechen?
 3. Was geschieht, wenn der Wunsch nach Zugehörigkeit dem eigenen Urteil widerspricht?
 
-Das sind unsere Rollenspielimpulse. Sie ergänzen keine kanonischen Fakten und versprechen weder Quests noch Gegenstände oder Belohnungen im Spiel. Lest zunächst die offizielle Geschichte und wählt anschließend Ideen, die zu eurem eigenen Charakterhintergrund passen.
+Das sind unsere Rollenspielimpulse. Sie ergänzen keine kanonischen Fakten und versprechen weder Quests noch Gegenstände oder Belohnungen im Spiel. Lies zunächst die offizielle Geschichte und wähle anschließend Ideen, die zu deinem eigenen Charakterhintergrund passen.
 
 Informationsstand: **1. Dezember 2026**. Quelle und Titelbild: [Blizzards Ankündigung und offizielles Video zu Al’Aketh Rising](https://news.blizzard.com/en-gb/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising).

@@ -1,7 +1,8 @@
 "use client";
 import styles from "./DuneDiscover.module.css";
 import StarDiscover from "./StarDiscover";
-import WorldTimeline, {SpoilerAlert, isSpoiler} from "./WorldTimeline";
+import WorldTimeline, {SpoilerAlert} from "./WorldTimeline";
+import {isSpoiler} from "@/lib/spoilers";
 
 import {useState,useEffect,useRef} from "react";
 import Image from "next/image";
