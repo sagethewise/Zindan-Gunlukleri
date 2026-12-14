@@ -1,3 +1,4 @@
+import {pageMetadata} from "@/lib/seo";
 import {duneDepth} from "@/lib/dune-depth";
 import {SpoilerAlert,isSpoiler} from "./WorldTimeline";
 import Image from "next/image";
@@ -150,7 +151,7 @@ export function DuneHub({locale}:{locale:Locale}){
 export function storyInfo(locale:Locale,slug:string){
  const a=catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
- return {title:a.title+" | Dune · Dungeon Diaries",description:a.body.slice(0,158),alternates:{canonical:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug]))},openGraph:{images:[cover(a.i)]}};
+ return pageMetadata({title:a.title+" | Dune",description:a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale),a=all.find(s=>s.slug===slug);
