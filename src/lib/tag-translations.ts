@@ -7,11 +7,11 @@ const labels:Record<string,[string,string]>={
  "Reputation":["İtibar","Ruf"],
  "Guide": [
   "Rehber",
-  "Leitfaden"
+  "Guide"
  ],
  "Guides": [
   "Rehberler",
-  "Leitfäden"
+  "Guides"
  ],
  "News": [
   "Haber",
@@ -83,7 +83,7 @@ const labels:Record<string,[string,string]>={
  ],
  "Endgame": [
   "Oyun sonu",
-  "Endspiel"
+  "Endgame"
  ],
  "Hunter": [
   "Avcı",
@@ -159,7 +159,7 @@ const labels:Record<string,[string,string]>={
  ],
  "Raid Gear": [
   "Raid ekipmanı",
-  "Schlachtzugsausrüstung"
+  "Raid-Ausrüstung"
  ],
  "Dungeon": [
   "Zindan",
@@ -195,11 +195,11 @@ const labels:Record<string,[string,string]>={
  ],
  "Build": [
   "Build",
-  "Charakteraufbau"
+  "Build"
  ],
  "Builds": [
   "Build'ler",
-  "Charakteraufbauten"
+  "Builds"
  ],
  "Talent": [
   "Yetenek",
@@ -363,7 +363,7 @@ const labels:Record<string,[string,string]>={
  ],
  "Endgame Preview": [
   "Oyun sonu ön izlemesi",
-  "Endspiel-Ausblick"
+  "Endgame-Ausblick"
  ],
  "Level 60 Census": [
   "Seviye 60 sayımı",
@@ -416,9 +416,9 @@ const labels:Record<string,[string,string]>={
  "oyun haber": ["Oyun haberleri","Spielenachrichten"],
  "donanım": ["Donanım","Hardware"],
  "ARPG": ["Aksiyon RPG","Action-Rollenspiel"],
- "Leveling Build": ["Seviye kasma build'i","Charakteraufbau zum Stufenaufstieg"],
- "Endgame Build": ["Oyun sonu build'i","Endspiel-Charakteraufbau"],
- "Rehber": ["Rehber","Leitfaden"],
+ "Leveling Build": ["Seviye kasma build'i","Leveling-Build"],
+ "Endgame Build": ["Oyun sonu build'i","Endgame-Build"],
+ "Rehber": ["Rehber","Guide"],
  "Books": ["Kitaplar","Bücher"],
  "RTS": ["Gerçek zamanlı strateji","Echtzeitstrategie"],
  "Whirlwind": ["Whirlwind","Wirbelwind"],
