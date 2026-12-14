@@ -3,11 +3,10 @@ import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import {middleEarthDepth} from "@/lib/middle-earth-depth";
 import {universeDepth} from "@/lib/universe-depth";
-import WorldMark,{sky} from "./WorldMark";
+import s from "./DuneDiscover.module.css";
 import Link from "next/link";
 import Image from "next/image";
 import {notFound} from "next/navigation";
-import {ArrowUpRight} from "lucide-react";
 import {type Locale,universePaths,universeLabels,messages,localizedPath} from "@/lib/i18n";
 import {worlds,guide} from "@/lib/world-guide";
 import type {CSSProperties} from "react";
@@ -21,13 +20,20 @@ export function GuideHub({locale,world,crumbs}:{locale:Locale;world:string;crumb
  const {name,rows,keys,labels}=guide(world,locale);
  const i=worlds.indexOf(world),accent=["#f5ce8c","#e0d698","#ffa390","#f5c878","#ffda88","#ccfff3"][i];
  const intro=rows[0].body;
- return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-universe-editorial" data-world={world} style={{"--hub-accent":accent,"--edition-accent":accent,"--edition-dark":"#111925","--edition-panel":"#1e2c3e","--edition-glow":["#4d5181","#415c37","#68303b","#774627","#315c8e","#417c80"][i],"--edition-line":"#657489"} as CSSProperties}>
+ const themes=["#17121e","#111a13","#19111c","#1b1710","#111925","#11201e"];
+ const glow=["#493044","#364a2e","#46283f","#594025","#315c8e","#31584e"];
+ const art=world==="frieren"?"/images/universes/frieren.svg":world==="warcraft"?"/images/wow1.jpeg":"/images/universes/"+world+".webp";
+ const subtitle=[
+ {tr:"Büyücülük dünyasının sırları, Hogwarts ve büyülü maceralar.",en:"Secrets of the wizarding world, Hogwarts and magical adventures.",de:"Geheimnisse der Zauberwelt, Hogwarts und magische Abenteuer."},
+ {tr:"Orta Dünya’nın tarihi, halkları, güçleri ve unutulmaz hikâyeleri.",en:"The history, peoples, powers and unforgettable stories of Middle-earth.",de:"Geschichte, Völker, Mächte und unvergessliche Geschichten Mittelerdes."},
+ {tr:"Büyü krallıkları, grimoires ve Büyücü Kral olma yolculuğu.",en:"Magic kingdoms, grimoires and the journey to become Wizard King.",de:"Magische Königreiche, Grimoires und der Weg zum König der Magier."},
+ {tr:"Zindanın ekosistemi, yaratıkları ve lezzetli maceraları.",en:"Dungeon ecosystems, creatures and culinary adventures.",de:"Ökosysteme, Kreaturen und kulinarische Abenteuer im Dungeon."},
+ {tr:"Azeroth’un tarihi ve hikâyeleri.",en:"The history and stories of Azeroth.",de:"Geschichte und Geschichten Azeroths."},
+ {tr:"Bir maceranın ardından zaman, anılar ve büyüyle dolu yeni bir yolculuk.",en:"After the adventure, a new journey through time, memory and magic.",de:"Nach dem Abenteuer beginnt eine Reise durch Zeit, Erinnerungen und Magie."}
+ ][i][locale];
+ return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-universe-editorial "+s.cinematicGuide} data-world={world} style={{"--hub-accent":accent,"--edition-accent":accent,"--realm-bg":themes[i],"--realm-glow":glow[i],"--edition-dark":themes[i],"--edition-panel":glow[i],"--edition-glow":["#4d5181","#415c37","#68303b","#774627","#315c8e","#417c80"][i],"--edition-line":"#657489"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={crumbs}/>
- <section style={{background:world==="lord-of-the-rings"?"linear-gradient(90deg,#0a1516 0%,#0a1516d9 27%,#0a151633 63%,#0a151600 100%),url(/images/universes/lord-of-the-rings.webp) center / cover no-repeat":sky(world)}} className="dd-warcraft-hero dd-edition-hero dd-universe-hero" aria-labelledby="game-hub-title">
- <div className="dd-warcraft-hero-center">{world==="lord-of-the-rings"?<><span className="dd-universe-hero-kicker">{{tr:"Evren",en:"Universe",de:"Universum"}[locale]}</span><h1 id="game-hub-title" className="dd-universe-title">{name}</h1><p className="dd-universe-intro">{{tr:"Orta Dünya’nın tarihi, halkları, güçleri ve unutulmaz hikâyeleri üzerine kapsamlı bir rehber.",en:"A comprehensive guide to the history, peoples, powers and unforgettable stories of Middle-earth.",de:"Ein umfassender Wegweiser durch die Geschichte, Völker, Mächte und unvergesslichen Geschichten Mittelerdes."}[locale]}</p></>:<><h1 id="game-hub-title" className="sr-only">{name}</h1><WorldMark world={world}/></>}
- {world!=="lord-of-the-rings"&&<p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>}
- {world!=="lord-of-the-rings"&&<p className="dd-warcraft-subtitle">{labels.slice(1,5).join(" · ")}</p>}
- <Link className="dd-warcraft-everpath" href={rows[2].href}>{{tr:"Okuma rehberi",en:"Reading guide",de:"Lesetipp"}[locale]} <ArrowUpRight size={15}/></Link></div></section>
+ <section className={s.cinematicHero+" "+s.guideHero} style={{backgroundImage:"linear-gradient(90deg,"+themes[i]+"ed,"+themes[i]+"55 57%,transparent),linear-gradient(0deg,"+themes[i]+",transparent 48%),url("+art+")"}} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{name}</h1><p>{subtitle}</p></section>
  {world==="warcraft"&&<div style={{display:"flex",gap:24,justifyContent:"center",paddingTop:16}}><Link className="dd-text-link" href={localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide")}>Warcraft Lore ↗</Link><Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>World of Warcraft ↗</Link></div>}
  <DuneTabs guide={{name,intro}} locale={locale} labels={labels} keysList={keys} rows={rows}/></div>
 }
