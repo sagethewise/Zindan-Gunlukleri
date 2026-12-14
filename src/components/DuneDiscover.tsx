@@ -49,7 +49,7 @@ export default function Discover({locale,rows,jump}:{locale:Locale;rows:Item[];j
  {factions.map(([name,bio,i])=><details className={s.power} key={name}><summary>{name}<ChevronDown size={16}/></summary><p>{bio}</p><Link href={rows[i].href}>{rows[i].title} →</Link></details>)}
  <div className={s.head}><h2>{t("Gezegenleri keşfet","Explore the planets","Planeten entdecken")}</h2>
  <button aria-label={t("Önceki gezegen","Previous planet","Vorheriger Planet")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki gezegen","Next planet","Nächster Planet")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
- <div className={s.rail} ref={rail} tabIndex={0}>{planets.map(([name,bio],i)=><article key={name}><div style={{backgroundImage:"url(/images/dune/atlas-"+i+".webp)"}}/><strong>{name}</strong><p>{bio}</p></article>)}</div>
+ <div className={s.rail} ref={rail} tabIndex={0}>{planets.map(([name,bio],i)=><article key={name}><div className={s.planetArt}><div className={s.planetImage} style={{backgroundImage:"url(/images/dune/atlas-"+i+".webp)"}}/></div><strong>{name}</strong><p>{bio}</p></article>)}</div>
  <WorldTimeline world="dune" locale={locale} rows={rows}/>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2>
  <div className={s.news}>{news.map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>

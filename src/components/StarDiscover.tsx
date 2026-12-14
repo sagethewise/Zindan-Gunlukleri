@@ -37,7 +37,7 @@ export default function StarDiscover({locale,rows,jump}:{locale:Locale;rows:Item
  <h2>{t("Galaksinin güçleri","Galactic factions","Mächte der Galaxis")}</h2>
  <div className={s.grid}>{factions.map(([label,id])=><details className={s.house} key={label}><summary>{label}<ChevronDown size={16}/></summary><p>{rows[id].body}</p><p><Link href={rows[id].href}>{rows[id].title} →</Link></p></details>)}</div>
  <div className={s.head}><h2>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2><button aria-label={t("Önceki","Previous","Zurück")} onClick={()=>scroll(-1)}><ChevronLeft/></button><button aria-label={t("Sonraki","Next","Weiter")} onClick={()=>scroll(1)}><ChevronRight/></button></div>
- <div className={s.rail} ref={rail} tabIndex={0}>{places.map(([name,bio],i)=><article key={name}><div style={{backgroundImage:"url(/images/sw/"+i+".webp)"}}/><strong>{name}</strong><p>{bio}</p></article>)}</div>
+ <div className={s.rail} ref={rail} tabIndex={0}>{places.map(([name,bio],i)=><article key={name}><div className={s.planetArt}><div className={s.planetImage} style={{backgroundImage:"url(/images/sw/"+i+".webp)"}}/></div><strong>{name}</strong><p>{bio}</p></article>)}</div>
  <WorldTimeline world="star-wars" locale={locale} rows={rows}/>
  <h2>{t("Son gelişmeler","Latest news","Aktuelles")}</h2><div className={s.news}>{rows.filter(r=>r.group===1).slice(0,3).map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div></div>
 }

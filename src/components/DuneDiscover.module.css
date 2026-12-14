@@ -29,14 +29,17 @@
 .head button{background:#131d29;border:1px solid #ffffff36;border-radius:8px;padding:6px;cursor:pointer}
 .head input{accent-color:#efbc78}
 .rail{display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;scrollbar-color:#9b7952 transparent;padding-bottom:12px}
-.rail article{flex:0 0 clamp(255px,29%,475px);scroll-snap-align:start}
-.rail article div{aspect-ratio:2.26;background-size:cover;background-position:center}
-.rail strong{margin:15px 18px 0}
-.rail p{margin:6px 18px 18px}
+.rail article{flex:0 0 clamp(210px,19%,280px);scroll-snap-align:start;transition:border-color .25s ease,box-shadow .25s ease}
+.rail .planetArt{aspect-ratio:2.45;overflow:hidden;position:relative}
+.rail .planetImage{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .45s cubic-bezier(.2,.65,.3,1),filter .45s ease}
+.rail strong{font-size:16px;line-height:1.3;margin:10px 12px 0}
+.rail p{font-size:13px;line-height:1.45;margin:5px 12px 12px;overflow-wrap:anywhere}
+@media(hover:hover) and (pointer:fine){.rail article:hover{border-color:#eebc7090;box-shadow:0 5px 18px #0003}.rail article:hover .planetImage{transform:scale(1.07);filter:brightness(1.08)}}
+@media(prefers-reduced-motion:reduce){.rail article,.rail .planetImage{transition:none}.rail article:hover .planetImage{transform:none}}
 .eras{border-left:1px solid #93724b;margin-left:7px;padding-left:22px}
 .eras summary:before{content:"";margin-left:-28px;width:11px;height:11px;border-radius:50%;background:#f2bd78;box-shadow:0 0 0 4px #352c27}
 .news{grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr))}
 .news a{display:flex;align-items:center;gap:16px;color:white;font-weight:600;padding-right:14px;height:100%}
 .news span{flex:0 0 30%;min-height:96px;height:100%;background:center/cover}
 .route:hover,.house:hover,.news a:hover,.head button:hover{border-color:#eebc70}
-@media(max-width:760px){.grid{grid-template-columns:1fr;gap:10px}.route{min-height:145px}.intro{background-image:linear-gradient(0deg,#090e19f7,#180c0477),url(/images/dune/atlas-5.webp)}.rail article{flex-basis:86%}.news a{font-size:14px;gap:10px}}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:10px}.route{min-height:145px}.intro{background-image:linear-gradient(0deg,#090e19f7,#180c0477),url(/images/dune/atlas-5.webp)}.rail article{flex-basis:clamp(185px,62vw,240px)}.news a{font-size:14px;gap:10px}}
