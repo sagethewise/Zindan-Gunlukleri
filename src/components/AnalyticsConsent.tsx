@@ -1,6 +1,5 @@
 "use client";
 import {useEffect,useState} from "react";
-import {usePathname} from "next/navigation";
 import type {Locale} from "@/lib/i18n";
 import "./analytics-consent.css";
 const ID="G-KTBX5CLFVR", KEY="dd-analytics-consent-v1";
@@ -20,21 +19,23 @@ function applyConsent(choice:Choice,enabled:boolean){
   return;
  }
  w.dataLayer=w.dataLayer||[];
- if(!w.gtag)w.gtag=function(...args:unknown[]){w.dataLayer!.push(args)};
+ // Google gtag requires the Arguments object, not a rest-parameter Array.
+ // eslint-disable-next-line prefer-rest-params
+ if(!w.gtag)w.gtag=function(){w.dataLayer!.push(arguments)};
  if(!w.__ddGAConfigured){
   w.gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
   w.gtag("consent","update",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
   w.gtag("js",new Date());
-  w.gtag("config",ID,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});
-  const script=document.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+ID;script.id="dd-ga4";document.head.appendChild(script);
+  w.gtag("config",ID,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,...(new URLSearchParams(location.search).get("dd_ga_debug")==="1"?{debug_mode:true}:{})});
+  const script=document.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+ID;script.id="dd-ga4";script.onerror=()=>{w.__ddGAConfigured=false;script.remove();console.warn("[DD Analytics] Google tag failed to load; check browser tracking protection or network.");};document.head.appendChild(script);
   w.__ddGAConfigured=true;
  }else w.gtag("consent","update",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
 }
 export default function AnalyticsConsent({locale,enabled}:{locale:Locale;enabled:boolean}){
- const t=copy[locale],pathname=usePathname();
+ const t=copy[locale];
  const [choice,setChoice]=useState<Choice|null>(null),[ready,setReady]=useState(false),[open,setOpen]=useState(false);
  useEffect(()=>{let saved:string|null=null;try{saved=localStorage.getItem(KEY)}catch{}if(saved==="granted"||saved==="denied"){setChoice(saved);applyConsent(saved,enabled)}else setOpen(true);setReady(true)},[enabled]);
- useEffect(()=>{if(!ready||!enabled||choice!=="granted")return;const w=window as GAWindow;const page=location.origin+pathname;if(w.__ddGALastPage===page)return;w.__ddGALastPage=page;w.gtag?.("event","page_view",{page_location:page,page_title:document.title,page_path:pathname,language:locale})},[pathname,choice,enabled,ready,locale]);
+ // GA4 Enhanced Measurement handles browser history page views; avoid duplicate manual events.
  function choose(next:Choice){try{localStorage.setItem(KEY,next)}catch{}applyConsent(next,enabled);setChoice(next);setOpen(false);if(next==="denied"&&enabled&&(window as GAWindow).__ddGAConfigured)location.reload()}
  if(!ready)return null;
  return <><button type="button" className="dd-consent-manage" onClick={()=>setOpen(true)}>{t.manage}</button>{open&&<aside className="dd-consent-panel" aria-label={t.title}><div className="dd-consent-heading"><h2>{t.title}</h2>{choice&&<button type="button" aria-label={t.close} onClick={()=>setOpen(false)}>×</button>}</div><p>{t.body}</p>{!enabled&&<p className="dd-consent-note">{t.preview}</p>}<div className="dd-consent-actions"><button type="button" onClick={()=>choose("denied")}>{t.reject}</button><button type="button" onClick={()=>choose("granted")}>{t.accept}</button></div></aside>}</>
