@@ -70,7 +70,7 @@ function RealmsFeature({locale}:{locale:Locale}){
 }
 export async function DungeonHome({locale}:{locale:Locale}){
  const d=designText[locale],m=messages[locale],copy=homeCopy[locale];
- const posts=getAllPostsByType("oyun"),news=homeNews(posts),guides=posts.filter(isGuide).slice(0,4);
+ const posts=getAllPostsByType("oyun"),news=homeNews(posts),guides=posts.filter(isGuide).slice(0,6);
  return <div className="dd-shell dd-home"><HomeMotion/>
   <section className="dd-hero"><div className="dd-hero-content"><span className="dd-kicker">{d.eyebrow}</span><h1>{d.heroTitle}</h1><p className="dd-hero-line">{d.heroLine}</p><p className="dd-hero-description">{m.intro}</p><div className="dd-actions"><Link className="dd-button primary" href={localizedPath(locale,"games")}>{d.browse}<ArrowRight size={18}/></Link></div></div><div className="dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/><span className="dd-art-caption" lang="en">DUNGEON<br/>DIARIES</span></div><div className="dd-hero-index">D / D</div></section>
   <nav className="dd-home-jump" aria-label={m.explore}><a href="#latest-news"><span>01</span>{copy.news}<ArrowRight size={15}/></a><a href="#player-guides"><span>02</span>{copy.guides}<ArrowRight size={15}/></a><a href="#everpath"><span>03</span>{{tr:"Everpath’i keşfet",en:"Explore Everpath",de:"Everpath entdecken"}[locale]}<ArrowRight size={15}/></a></nav>
