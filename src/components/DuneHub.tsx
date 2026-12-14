@@ -113,7 +113,16 @@ const extra=[
   "Prüfe die Konfliktbelohnung und zähle die gegnerischen Garnisonen. Wer sofort alle Truppen einsetzt, verpasst womöglich nächste Runde eine bessere Gelegenheit."
  ]
 ];
-export const slugs="arrakis part-three blood-and-ice spice fremen bene-gesserit imperium dune-1965 messiah children god-emperor heretics chapterhouse villeneuve prophecy adaptations awakening spice-wars dune-imperium".split(" ");
+import {profiles,articleSlugs,indexSlug,indexName,metadataFor,sources,storyTypes} from "./dune-registry";
+import DuneIndex from "./DuneIndex";
+export const slugs=[...articleSlugs,indexSlug,...profiles("tr").map(p=>p.slug)];
+function reference(locale:Locale,slug:string){
+ if(slug===indexSlug)return {title:indexName(locale),body:{tr:"Dune evreninin karakterleri, hikâyeleri, gezegenleri ve eserleri için aranabilir indeks.",en:"Search Dune characters, stories, planets and works.",de:"Durchsuche Figuren, Geschichten, Planeten und Werke aus Dune."}[locale],i:3};
+ return profiles(locale).find(p=>p.slug===slug);
+}
+function Tags({locale,ids}:{locale:Locale;ids:number[]}){
+ return <div className="dd-reader-tags">{ids.map(i=><span key={i} style={{border:"1px solid "+["#e5b966","#83b9fc","#cd9cf9","#8bd3b1","#c7cbd2","#f29965"][i]}}>{sources(locale)[i]}</span>)}</div>
+}
 const groups=["overview","news","lore","books","screen","games"];
 export const base=(locale:Locale)=>universePaths[locale]+"/hub/bilimkurgu/dune";
 const cover=(i:number)=>"/images/dune/"+i+".webp";
@@ -141,14 +150,35 @@ export function DuneHub({locale}:{locale:Locale}){
  </>
 }
 export function storyInfo(locale:Locale,slug:string){
- const a=catalog(locale).find(s=>s.slug===slug);
+ const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
  return pageMetadata({title:a.title+" | Dune",description:a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
- const all=catalog(locale),a=all.find(s=>s.slug===slug);
+ const all=catalog(locale);
+ const p=profiles(locale).find(x=>x.slug===slug);
+ if(p||slug===indexSlug){
+ const hub=base(locale),t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
+ const directory=t("Karakterler","Characters","Figuren");
+ const members=profiles(locale);
+ return <main className="dd-shell dd-editorial-reader">
+ <header className="dd-reader-head"><Link className="dd-text-link" href={hub+(p?"#characters":"#overview")}>← Dune · {p?directory:t("Evreni Keşfet","Explore Dune","Dune entdecken")}</Link>
+ <h1>{p?.title??indexName(locale)}</h1>{p&&<><Tags locale={locale} ids={[0]}/><div className="dd-reader-cover"><Image fill priority src={cover(p.i)} alt="" sizes={READER_COVER_SIZES} className="object-cover"/></div></>}</header>
+ {p?<div className="dd-reader-body" style={{maxWidth:880,marginInline:"auto"}}><article className="markdown-body">
+ <div className="dd-reader-tags"><span>{p.house}</span><span>{p.place}</span></div>
+ <p>{p.body}</p><h2>{t("Okurken düşün","Reading prompt","Beim Lesen")}</h2><p>{p.question}</p>
+ <h2>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</h2>
+ <div style={{display:"flex",gap:20,flexWrap:"wrap"}}>{p.links.map(id=><Link className="dd-text-link" key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</div>
+ {!p.books.includes(p.i)&&<><h2>{t("İlgili yazı","Related article","Passender Beitrag")}</h2><Link href={hub+"/"+all[p.i].slug}>{all[p.i].title} ↗</Link></>}
+ <h2>{t("Seçili eserler","Selected works","Ausgewählte Werke")}</h2>
+ {p.books.map(i=><p key={i}><Link href={hub+"/"+all[i].slug}>{all[i].title} ↗</Link></p>)}
+ <Link className="dd-text-link" href={hub+"/"+indexSlug}>{indexName(locale)} ↗</Link></article></div>:<DuneIndex locale={locale} hub={hub} articles={all.map(({title,slug})=>({title,slug}))}/>}
+ </main>
+ }
+ const a=all.find(s=>s.slug===slug);
  if(!a)notFound();
- const labels=universeLabels[locale],root=universePaths[locale],hub=base(locale),back=hub+"#"+groups[a.group];
+ const meta=metadataFor(slug),review=meta.sources.includes(5);
+ const labels=universeLabels[locale],root=universePaths[locale],hub=base(locale),back=hub+"#"+(review?"reviews":meta.story?"lore":groups[a.group]);
  const depth=duneDepth(slug,locale);
  const related=all.filter(b=>b!==a).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
@@ -156,8 +186,9 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <div className="dd-reader-head">
  <Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[1],path:root+"/hub/bilimkurgu"},{name:"Dune",path:hub,href:back},{name:a.title,path:hub+"/"+slug}]}/>
  <div className="dd-kicker mt-5"><time dateTime="2026-12-14">{date(locale)}</time> · Dungeon Diaries</div>
- <div className="dd-reader-tags"><span>Dune</span><span>{a.label}</span>{isSpoiler(hub+"/"+slug)&&<SpoilerAlert locale={locale}/>}</div>
+ <div className="dd-reader-tags"><span>Dune</span><span>{review?t("İnceleme","Review","Analyse"):meta.story?"Lore · "+storyTypes(locale)[meta.story]:a.label}</span>{isSpoiler(hub+"/"+slug)&&<SpoilerAlert locale={locale}/>}</div>
  <h1>{a.title}</h1>
+ <Tags ids={meta.sources} locale={locale}/>
  <div className="dd-reader-cover"><Image priority fill src={cover(a.i)} sizes={READER_COVER_SIZES} alt="" className="object-cover"/></div>
  </div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={"dune-"+slug} locale={locale}/>
@@ -170,6 +201,6 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.href&&<p><a href={a.href}>{a.link} ↗</a></p>}
  {a.group===3&&<p>{all.filter(b=>b.group===3&&Math.abs(b.pos-a.pos)===1).map(b=><Link key={b.slug} href={hub+"/"+b.slug} className="block">{b.pos<a.pos?"← ":"→ "}{b.title}</Link>)}</p>}
- </article><Link className="dd-text-link" href={back}>← Dune · {a.label}</Link></div></div>
+ </article><Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link> <Link href={hub+"/"+indexSlug} className="dd-text-link">{indexName(locale)} ↗</Link></div></div>
  <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><Cards locale={locale} items={related}/></section></div>
 }
