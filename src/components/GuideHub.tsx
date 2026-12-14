@@ -19,9 +19,8 @@ export function GuideHub({locale,world,crumbs}:{locale:Locale;world:string;crumb
  const intro=rows[0].body;
  return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page" style={{"--hub-accent":accent,"--edition-accent":accent,"--edition-dark":"#111925","--edition-panel":"#1e2c3e","--edition-glow":["#4d5181","#415c37","#68303b","#774627","#315c8e","#417c80"][i],"--edition-line":"#657489"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={crumbs}/>
- <section style={{background:sky(world)}} className="dd-warcraft-hero dd-edition-hero" aria-labelledby="game-hub-title">
- <WorldMark world={world}/>
- <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="dd-portal-title" style={{fontSize:"clamp(24px,2.6vw,46px)"}}>{name}</h1>
+ <section style={{background:sky(world)}} className="dd-warcraft-hero dd-edition-hero dd-universe-hero" aria-labelledby="game-hub-title">
+ <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="sr-only">{name}</h1><WorldMark world={world}/>
  <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>
  <p className="dd-warcraft-subtitle">{labels.slice(1,5).join(" · ")}</p>
  <Link className="dd-warcraft-everpath" href={rows[2].href}>{{tr:"Okuma rehberi",en:"Reading guide",de:"Lesetipp"}[locale]} <ArrowUpRight size={15}/></Link></div></section>
