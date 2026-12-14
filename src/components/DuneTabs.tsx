@@ -1,16 +1,17 @@
 "use client";
+import styles from "./DuneDiscover.module.css";
 import StarDiscover from "./StarDiscover";
 
 import {useState,useEffect,useRef} from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {Tv,Clapperboard,Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2,ChevronLeft,ChevronRight,Search,ArrowUpRight} from "lucide-react";
+import {Users,Tv,Clapperboard,Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2,ChevronLeft,ChevronRight,Search,ArrowUpRight} from "lucide-react";
 import Discover from "./DuneDiscover";
 import type {Locale} from "@/lib/i18n";
 
 type Row={title:string;body:string;group:number;id:number;href:string;image:string};
-export default function DuneTabs({locale,labels,keysList,rows,star=false}:{star?:boolean;locale:Locale;labels:string[];keysList:string[];rows:Row[]}){
- const icons=star?[Compass,Newspaper,ScrollText,BookOpen,Film,Tv,Clapperboard,Gamepad2]:[Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2];
+export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:{guide?:{name:string;intro:string};star?:boolean;locale:Locale;labels:string[];keysList:string[];rows:Row[]}){
+ const icons=guide?[Compass,ScrollText,Users,BookOpen,Film]:star?[Compass,Newspaper,ScrollText,BookOpen,Film,Tv,Clapperboard,Gamepad2]:[Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2];
  const Overview=star?StarDiscover:Discover;
  const [index,set]=useState(0),[q,search]=useState(""),[sort,order]=useState("default");
  const nav=useRef<HTMLElement>(null);
@@ -36,21 +37,21 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false}:{star?
   return ()=>{watcher.disconnect();el.removeEventListener("scroll",refresh)};
  },[index]);
  const move=(dir:number)=>nav.current?.scrollBy({left:dir*240,behavior:"smooth"});
- const discover=star?labels[0]:t("Evreni Keşfet","Explore Dune","Dune entdecken");
+ const discover=star||guide?labels[0]:t("Evreni Keşfet","Explore Dune","Dune entdecken");
  const pool=rows.filter(r=>!index||r.group===index);
  const normalize=(s:string)=>s.toLocaleLowerCase(locale).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
  const matches=pool.filter(r=>normalize(r.title+" "+r.body+" "+labels[r.group]).includes(normalize(q.trim())));
  if(sort!=="default")matches.sort((a,b)=>(sort==="az"?1:-1)*a.title.localeCompare(b.title,locale));
  const date=new Date("2026-12-14T12:00:00Z").toLocaleDateString(locale,{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
- return <section id="articles" style={{scrollMarginTop:110}} className="dd-section dd-content-catalog dd-warcraft-catalog" aria-label={star?"Star Wars":"Dune"}>
+ return <section id="articles" style={{scrollMarginTop:110}} className="dd-section dd-content-catalog dd-warcraft-catalog" aria-label={guide?.name??(star?"Star Wars":"Dune")}>
  <div className="dd-section-head"><h2>{index?labels[index]:discover}</h2>{index>0&&<span className="dd-kicker" aria-live="polite">{matches.length} / {pool.length} {t("İçerik","Articles","Beiträge")}</span>}</div>
  <div className="dd-tabrail">
  <button type="button" className="dd-tabrail-arrow" aria-label={t("Önceki sekmeler","Previous tabs","Vorherige Tabs")} disabled={!edges[0]} onClick={()=>move(-1)}><ChevronLeft size={18}/></button>
- <nav ref={nav} className="dd-content-switch dd-wow-scrollnav" aria-label={star?"Star Wars":"Dune"}>
+ <nav ref={nav} className="dd-content-switch dd-wow-scrollnav" aria-label={guide?.name??(star?"Star Wars":"Dune")}>
  {labels.map((label,i)=>{const Icon=icons[i];return <a key={label} href={"#"+keysList[i]} aria-current={i===index?"page":undefined}><Icon size={20} aria-hidden/>{i?label:discover}{i>0&&<span>{rows.filter(r=>r.group===i).length}</span>}</a>})}
  </nav>
  <button type="button" className="dd-tabrail-arrow" aria-label={t("Sonraki sekmeler","Next tabs","Weitere Tabs")} disabled={!edges[1]} onClick={()=>move(1)}><ChevronRight size={18}/></button></div>
- {!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
+ {!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
  <div className="dd-filter">
  <label className="dd-search" style={{flex:"1 1 280px",minWidth:0}}><Search size={18}/><input aria-label={placeholder} placeholder={placeholder} value={q} onChange={e=>search(e.target.value)}/></label>
  <select aria-label={t("Sırala","Sort","Sortieren")} value={sort} onChange={e=>order(e.target.value)}><option value="default">{!star&&index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):t("Önerilen sıra","Recommended","Empfohlen")}</option><option value="az">A – Z</option><option value="za">Z – A</option></select></div>
@@ -62,4 +63,15 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false}:{star?
  {!matches.length&&<div className="dd-empty">{t("Eşleşen içerik bulunamadı.","No matches.","Keine Treffer.")}</div>}
  </>}
  </section>
+}
+function GuideDiscover({guide,rows,labels,keysList,locale}:{guide:{name:string;intro:string};rows:Row[];labels:string[];keysList:string[];locale:Locale}){
+ const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
+ return <div className={styles.atlas}>
+ <div className={styles.intro} style={{backgroundImage:"linear-gradient(90deg,#091321fa,#0d1425a8 55%,#1113),url("+rows[0].image+")"}}>
+ <small>{guide.name}</small><h2>{rows[0].title}</h2><p>{guide.intro}</p><Link href={rows[0].href}>{t("Keşfet","Explore","Entdecken")} →</Link></div>
+ <h2>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2>
+ <div className={styles.grid}>{[3,4,2].map(i=><button key={i} className={styles.route} style={{backgroundImage:"linear-gradient(0deg,#08111dfc,#08111d44),url("+rows[i-1].image+")"}} onClick={()=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView()}}><strong>{labels[i]} ↗</strong>{rows[i-1].title}</button>)}</div>
+ <h2>{t("Evren rehberi","World guide","Wegweiser")}</h2>
+ {rows.map(r=><details className={styles.power} key={r.id}><summary>{r.title}<ChevronRight size={18}/></summary><p>{r.body}</p><Link href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} →</Link></details>)}
+ </div>
 }

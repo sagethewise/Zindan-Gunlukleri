@@ -1,3 +1,6 @@
+import {worldTitle} from "@/lib/universe-catalog";
+import {worlds} from "@/lib/world-guide";
+import {GuideHub} from "./GuideHub";
 import {StarHub} from "./StarHub";
 import {DuneHub} from "./DuneHub";
 import Link from "next/link";
@@ -43,7 +46,7 @@ function Art({slug}:{slug:string}){
  if(categories.some(category=>category.id===slug)){
    return <div aria-hidden className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)"}}/>
  }
- if(slug==="star-wars")return <div className={styles.art} style={{backgroundImage:"url(/images/sw/5.webp)"}}/>;
+ if(slug==="star-wars"||worlds.includes(slug))return <div className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)",backgroundPosition:slug==="star-wars"?"27% center":slug==="lord-of-the-rings"?"85% center":"center"}}/>;
  if(slug==="dune")return <div className={styles.art} style={{backgroundImage:"url(/images/dune/20.webp)"}}/>;
  const art:Record<string,string>={dune:styles.desert,frieren:styles.forest,"star-wars":styles.stars,"warhammer-40k":styles.iron};
  return <div aria-hidden className={styles.art+" "+(art[slug]??"")} style={art[slug]?undefined:{backgroundImage:"url(/images/wow1.jpeg)"}}/>
@@ -55,9 +58,10 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  if((id&&!category)||(world&&!item))notFound();
  const crumbs=[{name:messages[locale].home,path:localizedPath(locale)},{name:title,path:base}];
  if(category)crumbs.push({name:categoryTitle(locale,category.id),path:base+"/hub/"+category.id});
- if(item)crumbs.push({name:item.name,path:base+"/hub/"+item.id+"/"+item.world});
+ if(item)crumbs.push({name:worldTitle(locale,item.world,item.name),path:base+"/hub/"+item.id+"/"+item.world});
  const cards=category?category.worlds:categories.map(c=>[c.id,categoryTitle(locale,c.id)]);
  const heading=category?categoryTitle(locale,category.id):title;
+ if(item&&worlds.includes(item.world))return <GuideHub locale={locale} world={item.world} crumbs={crumbs}/>;
  const star=item?.world==="star-wars";
  const dune=item?.world==="dune";
  return <div className={star?"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-star":dune?"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-dune":"dd-shell dd-games-index"} style={star?{"--hub-accent":"#ffd663","--edition-accent":"#ffd663","--edition-dark":"#09121f","--edition-panel":"#142642","--edition-glow":"#284a7c","--edition-line":"#536e95"} as CSSProperties:dune?{"--hub-accent":"#efbc78","--edition-accent":"#efbc78","--edition-dark":"#1c1716","--edition-panel":"#392a20","--edition-glow":"#825330","--edition-line":"#876442"} as CSSProperties:undefined}>
@@ -70,7 +74,7 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  <div className={"dd-hub-grid "+styles.cards}>{cards.map(([slug,name],i)=>{
  const accent=["#ffc481","#82c2ff","#e7beff"][i];
  return <Link key={slug} className="dd-hub-card group" style={{"--hub-accent":accent} as CSSProperties} href={base+"/hub/"+(category?category.id+"/":"")+slug}>
- <Art slug={slug}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:accent}}>{heading}</span><h3>{name}</h3><ArrowUpRight size={18}/></div>
+ <Art slug={slug}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:accent}}>{heading}</span><h3>{worldTitle(locale,slug,name)}</h3><ArrowUpRight size={18}/></div>
  </Link>})}</div></>}
  </div>
 }

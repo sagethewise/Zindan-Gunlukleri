@@ -1,0 +1,53 @@
+import Link from "next/link";
+import Image from "next/image";
+import {notFound} from "next/navigation";
+import {ArrowUpRight} from "lucide-react";
+import {type Locale,universePaths,universeLabels,messages,localizedPath} from "@/lib/i18n";
+import {worlds,guide} from "@/lib/world-guide";
+import type {CSSProperties} from "react";
+import {designText} from "@/lib/game-hubs";
+import GuideReaderNav from "./GuideReaderNav";
+import Breadcrumbs from "./Breadcrumbs";
+import DuneTabs from "./DuneTabs";
+
+
+export function GuideHub({locale,world,crumbs}:{locale:Locale;world:string;crumbs:{name:string;path:string}[]}){
+ const {name,rows,keys,labels,art}=guide(world,locale);
+ const i=worlds.indexOf(world),accent=["#f5ce8c","#e0d698","#ffa390","#f5c878"][i];
+ const intro=rows[0].body;
+ return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page" style={{"--hub-accent":accent,"--edition-accent":accent,"--edition-dark":"#111925","--edition-panel":"#1e2c3e","--edition-glow":["#4d5181","#415c37","#68303b","#774627"][i],"--edition-line":"#657489"} as CSSProperties}>
+ <Breadcrumbs locale={locale} items={crumbs}/>
+ <section className="dd-warcraft-hero dd-edition-hero" aria-labelledby="game-hub-title">
+ <div className="dd-edition-hero-art" aria-hidden style={{background:"linear-gradient(90deg,transparent 80%,#152131),url("+art+".webp) "+(i===1?"83%":"center")+" center/cover"}}/>
+ <div className="dd-warcraft-hero-center"><h1 id="game-hub-title" className="dd-portal-title" style={{fontSize:"clamp(24px,2.6vw,46px)"}}>{name}</h1>
+ <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p>
+ <p className="dd-warcraft-subtitle">{labels.slice(1).join(" · ")}</p>
+ <Link className="dd-warcraft-everpath" href={rows[2].href}>{{tr:"Okuma rehberi",en:"Reading guide",de:"Lesetipp"}[locale]} <ArrowUpRight size={15}/></Link></div></section>
+ <DuneTabs guide={{name,intro}} locale={locale} labels={labels} keysList={keys} rows={rows}/></div>
+}
+function story(locale:Locale,world:string,slug:string){
+ const a=guide(world,locale).rows.find(r=>r.slug===slug);
+ if(!a)notFound();return a;
+}
+export function guideInfo(locale:Locale,world:string,slug:string){
+ const a=story(locale,world,slug);
+ return {title:a.title+" | "+guide(world,locale).name+" · Dungeon Diaries",description:a.body,alternates:{canonical:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,guide(world,l).base+"/"+slug]))},openGraph:{images:[a.image]}};
+}
+export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug:string}){
+ const {name,category,base:hub,keys,rows}=guide(world,locale);
+ const a=story(locale,world,slug),root=universePaths[locale],labels=universeLabels[locale],back=hub+"#"+keys[a.group];
+ const related=rows.filter(r=>r.slug!==slug);
+ const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
+ return <div className="dd-shell dd-editorial-reader">
+ <div className="dd-reader-head"><Breadcrumbs locale={locale} items={[{name:messages[locale].home,path:localizedPath(locale)},{name:labels[0],path:root},{name:labels[category==="anime"?3:2],path:root+"/hub/"+category},{name,path:hub,href:back},{name:a.title,path:a.href}]}/>
+ <div className="dd-kicker mt-5"><time dateTime="2026-12-14">{new Date("2026-12-14T12:00Z").toLocaleDateString(locale,{dateStyle:"long",timeZone:"UTC"})}</time> · Dungeon Diaries</div>
+ <div className="dd-reader-tags"><span>{name}</span><span>{a.label}</span></div><h1>{a.title}</h1>
+ <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
+ <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
+ <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
+ <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
+ <h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p>
+ 
+ </article><Link className="dd-text-link" href={back}>← {name} · {a.label}</Link></div></div>
+ <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><span className="dd-kicker">{r.label}</span><h3>{r.title}</h3><p>{r.body}</p></div></Link>)}</div></section></div>
+}
