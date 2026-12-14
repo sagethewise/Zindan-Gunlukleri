@@ -32,7 +32,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const main=dune?(index>=3?3:index):index;
  const titles=[t("Evreni Keşfet","Explore Dune","Dune entdecken"),t("Haberler ve İncelemeler","News & Reviews","News & Rezensionen"),t("Hikâye ve Lore","Story & Lore","Geschichte & Lore"),t("Kitaplar ve Medya","Books & Media","Bücher & Medien")];
  useEffect(()=>{
- const sync=()=>{const key=location.hash.slice(1);choose(key);set(dune&&['feed','reviews'].includes(key)?1:dune&&Object.prototype.hasOwnProperty.call(topics,key)?2:Math.max(0,keysList.indexOf(key)));reset();if(dune&&['houses','powers','atlas','news'].includes(key))document.getElementById('articles')?.scrollIntoView({block:'start'})};
+ const sync=()=>{const key=location.hash.slice(1);choose(key);set(dune&&['feed','reviews'].includes(key)?1:dune&&["lore","characters","houses","powers","atlas","encyclopedia"].includes(key)?2:Math.max(0,keysList.indexOf(key)));reset();if(dune&&['houses','powers','atlas','news'].includes(key))document.getElementById('articles')?.scrollIntoView({block:'start'})};
   sync();window.addEventListener("hashchange",sync);
   return ()=>window.removeEventListener("hashchange",sync);
  },[keysList,dune]);
