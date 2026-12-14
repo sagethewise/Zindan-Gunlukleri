@@ -12,6 +12,7 @@ import Link from "next/link";
 import {Users,Tv,Clapperboard,Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2,Search,ArrowUpRight,ArrowRight} from "lucide-react";
 import Discover from "./DuneDiscover";
 import type {Locale} from "@/lib/i18n";
+import {metadataFor,indexSlug,indexName,storyTypes} from "./dune-registry";
 
 type Row={title:string;body:string;group:number;id:number;href:string;image:string};
 export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:{guide?:{name:string;intro:string};star?:boolean;locale:Locale;labels:string[];keysList:string[];rows:Row[]}){
@@ -22,7 +23,8 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
 
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const placeholder=t("Başlık veya konuda ara...","Search titles or topics…","Titel oder Thema suchen…");
- const reset=()=>{search("");order("default")};
+ const [story,filterStory]=useState(0);
+ const reset=()=>{filterStory(0);search("");order("default")};
  const dune=!guide&&!star;
  const [sub,choose]=useState("");
  const topics:Record<string,string>={lore:t("Hikâyeler","Stories","Geschichten"),characters:t("Karakterler","Characters","Figuren"),houses:t("Hanedanlar","Houses","Häuser"),powers:t("Organizasyonlar","Organizations","Organisationen"),atlas:"Atlas",encyclopedia:t("Ansiklopedi","Encyclopedia","Lexikon")};
@@ -48,10 +50,11 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
 
 
  const discover=star||guide?labels[0]:t("Evreni Keşfet","Explore Dune","Dune entdecken");
- const review=(r:Row)=>/\/(fremen|imperium)$/.test(r.href);
- const kind=(r:Row)=>dune&&review(r)?t("İnceleme","Analysis","Analyse"):labels[r.group];
+ const review=(r:Row)=>metadataFor(r.href).sources.includes(5);
+ const kind=(r:Row)=>{const type=dune&&metadataFor(r.href).story;return type?"Lore · "+storyTypes(locale)[type]:dune&&review(r)?t("İnceleme","Analysis","Analyse"):labels[r.group]};
  const pool=rows.filter(r=>{if(!dune||!index)return !index||r.group===index;
  if(index===1)return (sub!=="reviews"&&r.group===1)||(sub!=="news"&&review(r));
+ if(index===2)return !!metadataFor(r.href).story&&(!story||metadataFor(r.href).story===story);
  return r.group===index&&!review(r)});
  const feed:Record<string,string>={feed:t("Tümü","All","Alle"),news:labels[1],reviews:t("İncelemeler","Reviews","Rezensionen")};
  const orderLabel=index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):index===4?t("İzleme sırası","Viewing order","Reihenfolge zum Ansehen"):t("Önerilen oynama sırası","Suggested play order","Empfohlene Spielreihenfolge");
@@ -67,14 +70,16 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
 
  <nav ref={nav} className="dd-content-switch dd-wow-scrollnav" aria-label={guide?.name??(star?"Star Wars":"Dune")}>
  {dune?[0,2,3,1].map(i=>{const Icon=icons[i];return <a key={i} href={"#"+(i===1?"feed":keysList[i])} aria-current={main===i?"page":undefined}><Icon size={20} aria-hidden/>{titles[i]}</a>}):labels.map((label,i)=>{const Icon=icons[i];return <a key={label} href={"#"+keysList[i]} aria-current={i===index?"page":undefined}><Icon size={20} aria-hidden/>{i?label:discover}{i>0&&<span>{rows.filter(r=>r.group===i).length}</span>}</a>})}
+ {dune&&<Link href={rows[0].href.replace(/arrakis$/,indexSlug)} style={{marginInlineStart:"auto",color:"#edbd83"}}><BookOpen size={19} aria-hidden/>{indexName(locale)}</Link>}
  </nav>
 </div>
  {dune&&main>0&&<nav aria-label={titles[main]} style={{display:"flex",flexWrap:"wrap",gap:"6px 10px",margin:"12px 0 20px"}}>{(main===1?Object.keys(feed):main===2?Object.keys(topics):keysList.slice(3)).map(k=><a key={k} href={"#"+k} aria-current={sub===k?"page":undefined} style={{padding:"8px 12px",borderRadius:8,fontSize:15,background:sub===k?"#ffffff18":"transparent",color:sub===k?"#f6c98a":"inherit"}}>{feed[k]??topics[k]??(k==="screen"?t("Sinema ve Diziler","Film & TV","Filme & Serien"):labels[keysList.indexOf(k)])}</a>)}</nav>}
  {extra?<Discover key={sub} locale={locale} rows={rows} view={sub} jump={i=>{location.hash=keysList[i]}}/>:!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
  <div className="dd-filter">
  <label className="dd-search" style={{flex:"1 1 280px",minWidth:0}}><Search size={18}/><input aria-label={placeholder} placeholder={placeholder} value={q} onChange={e=>search(e.target.value)}/></label>
+ {dune&&index===2&&<select aria-label={t("Hikâye türü","Story type","Erzähltyp")} value={story} onChange={e=>filterStory(Number(e.target.value))}>{storyTypes(locale).map((name,i)=><option key={i} value={i} disabled={!!i&&!rows.some(r=>metadataFor(r.href).story===i)}>{name}</option>)}</select>}
  <select aria-label={t("Sırala","Sort","Sortieren")} value={sort} onChange={e=>order(e.target.value)}><option value="default">{dune&&index>=3?orderLabel:!star&&index===3?t("Okuma sırası","Reading order","Lesereihenfolge"):t("Önerilen sıra","Recommended","Empfohlen")}</option><option value="az">A – Z</option><option value="za">Z – A</option></select></div>
- {(q||sort!=="default")&&<button type="button" className="dd-text-link dd-topic-reset" onClick={reset}>{t("Filtreleri temizle","Reset filters","Filter löschen")}</button>}
+ {(story!==0||q||sort!=="default")&&<button type="button" className="dd-text-link dd-topic-reset" onClick={reset}>{t("Filtreleri temizle","Reset filters","Filter löschen")}</button>}
  {dune?<div className={styles.editorialCards+" "+(index===1&&sort==="default"&&matches.length>1?styles.featureFeed:"")}>{matches.map((r,i)=><Link key={r.href} href={r.href} className={styles.storyCard}>
  <div className={styles.storyArt}><Image src={r.image} alt="" fill sizes="(max-width:760px) 95vw, 42vw" className="object-cover"/></div>
  <div className={styles.storyText}><small>{index>=3&&sort==="default"?String(pool.indexOf(r)+1).padStart(2,"0")+" · "+orderLabel:kind(r)} <ArrowUpRight size={15}/></small>
