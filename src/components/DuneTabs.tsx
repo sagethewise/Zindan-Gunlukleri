@@ -29,8 +29,8 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const extra=dune&&sub in topics&&sub!=="lore";
  const main=dune?(index>=3?3:index):index;
  const titles=[t("Evreni Keşfet","Explore Dune","Dune entdecken"),t("Haberler ve İncelemeler","News & Reviews","News & Rezensionen"),t("Hikâye ve Lore","Story & Lore","Geschichte & Lore"),t("Kitaplar ve Medya","Books & Media","Bücher & Medien")];
+ useEffect(()=>{
  const sync=()=>{const key=location.hash.slice(1);choose(key);set(dune&&Object.prototype.hasOwnProperty.call(topics,key)?2:Math.max(0,keysList.indexOf(key)));reset()};
-  const sync=()=>{set(Math.max(0,keysList.indexOf(location.hash.slice(1))));reset()};
   sync();window.addEventListener("hashchange",sync);
   return ()=>window.removeEventListener("hashchange",sync);
  },[keysList,dune]);
