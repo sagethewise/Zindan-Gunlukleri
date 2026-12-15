@@ -29,6 +29,7 @@ export function useLoreOverlay(world:string){
   closeTimer.current=setTimeout(()=>{closeTimer.current=null;if(pinned.current)return;active.current=null;warmUntil.current=performance.now()+WARM;setTip(null)},CLOSE);
  },[cancelOpen,cancelClose]);
  const bind=(data:LorePreview)=>({
+  id:"dune-"+data.id,
   onPointerEnter:(e:PointerEvent<HTMLButtonElement>)=>{if(e.pointerType!=="mouse"||pinned.current||e.buttons)return;cancelOpen();cancelClose();const anchor=e.currentTarget;if(active.current||performance.now()<warmUntil.current)show(data,anchor);else openTimer.current=setTimeout(()=>show(data,anchor),COLD)},
   onPointerLeave:scheduleClose,
   onFocus:(e:FocusEvent<HTMLButtonElement>)=>{if(!pinned.current&&e.currentTarget.matches(":focus-visible"))show(data,e.currentTarget)},
@@ -55,7 +56,7 @@ export function useLoreOverlay(world:string){
   return()=>{cancelAnimationFrame(frame);observer?.disconnect();window.removeEventListener("resize",update);window.removeEventListener("scroll",scroll,true)};
  },[opened,place,dismiss]);
  useEffect(()=>{
-  const key=(e:KeyboardEvent)=>{if(e.key==="Escape"){const anchor=active.current?.anchor;const inside=panel.current?.contains(document.activeElement);dismiss();if(inside)anchor?.focus()}};
+  const key=(e:KeyboardEvent)=>{if(e.key==="Escape"){const anchor=active.current?.anchor;const inside=panel.current?.contains(document.activeElement);dismiss();if(inside&&anchor){anchor.focus();dismiss()}}};
   const outside=(e:globalThis.PointerEvent)=>{if(e.target instanceof Node&&!active.current?.anchor.contains(e.target)&&!panel.current?.contains(e.target))dismiss()};
   document.addEventListener("keydown",key);document.addEventListener("pointerdown",outside);
   return()=>{document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",outside);cancelOpen();cancelClose()};

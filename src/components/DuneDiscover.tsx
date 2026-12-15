@@ -1,11 +1,12 @@
 import {useLoreOverlay} from "./useLoreOverlay";
-import {safeLoreSummary,safeCharacterSummary} from "@/lib/safe-editorial-summary";
+import {safeLoreSummary} from "@/lib/safe-editorial-summary";
 import RealmIntro from "./RealmIntro";
 import RealmGuidePreview from "./RealmGuidePreview";
 import WorldTimeline,{SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import Spoiler from "./Spoiler";
 
+import {useState,useEffect} from "react";
 import {createPortal} from "react-dom";
 import {Info,Orbit} from "lucide-react";
 import Link from "next/link";
