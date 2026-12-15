@@ -11,7 +11,7 @@ export const hogwartsMedia={
  army:base+"dumbledors-army.webp",
  ministry:base+"ministry-of-magic.webp",
  hallows:base+"deathly-hallow.webp",
- greatHall:base+"great-hall.webp",
+ greatHall:base+"great-hall.webp?v=20261215-125231",
  wandlore:base+"wandlore.webp",
  creatures:base+"fantastic-beat.webp",
  war:base+"wizardy-war.webp",

@@ -257,3 +257,10 @@
 @supports ((background-clip:text) or (-webkit-background-clip:text)){
  .cinematicGuide[data-world="harry-potter"] :is(.guideHero h1,.guideAtlas .panelHeading h2>span,.guideAtlas>h2,.schoolStageCenter strong,:global(.dd-section-head) h2){background-image:var(--hogwarts-gilding);background-clip:text;-webkit-background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 6px #d7ae4729);text-shadow:none}
 }
+
+.hogwartsGuideLibrary .hogwartsGuideGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hogwartsGuideGrid .hogwartsGuideLink{min-height:190px;position:relative;text-decoration:none!important;padding:15px;gap:4px;background:#100e17;color:#fff!important}
+.hogwartsGuideLink .hogwartsGuideArrow{position:absolute;right:12px;top:12px;padding:3px;width:24px;height:24px;border-radius:7px;background:#100e17a8;color:var(--hogwarts-gold,#e8c575)}
+.hogwartsGuideGrid .hogwartsGuideLink strong{font-size:16px;color:#fff7e8}
+@media(min-width:1100px){.hogwartsGuideLibrary .hogwartsGuideGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.hogwartsGuideGrid .hogwartsGuideLink{min-height:205px}}
+@media(max-width:620px){.hogwartsGuideLibrary .hogwartsGuideGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hogwartsGuideGrid .hogwartsGuideLink{min-height:160px;padding:10px}.hogwartsGuideGrid .hogwartsGuideLink strong{font-size:13px}.hogwartsGuideLibrary .panelHeading{align-items:flex-start;flex-wrap:wrap}}

@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   images: {
     domains: ["img.youtube.com"],
     remotePatterns: [
+      {protocol:"https",hostname:"sabqnocmojsvqchufplj.supabase.co",pathname:"/storage/v1/object/public/universes/harry-potter/great-hall.webp",search:"?v=20261215-125231"},
       {protocol:"https", hostname:"sabqnocmojsvqchufplj.supabase.co", pathname:"/storage/v1/object/public/universes/harry-potter/**",search:""},
       {protocol: "https", hostname: "sabqnocmojsvqchufplj.supabase.co", pathname: "/storage/v1/object/public/dungeon-diaries-media/**", search: ""},
       {"protocol":"https","hostname":"static1-us.millenium.gg","pathname":"/articles/2/28/62/%40/30882-1043895-rhokdelar-orig-1-article_cover_bd-1.jpg","search":""},

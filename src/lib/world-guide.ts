@@ -23,7 +23,7 @@ export function guide(world:string,locale:Locale){
  if(anime){keys.push("arcs");labels.push(t("Hikâye Yayları","Story arcs","Handlungsbögen"))}
  if(i===2){keys.push("films");labels.push(t("Filmler","Films","Filme"))}
  const art="/images/universes/"+world;
- const row=(slug:string,group:number,img:number,title:string,body:string,more:string)=>({slug,group,title,body,more,label:labels[group],href:base+"/"+slug,image:i===0&&(slug==="hogwarts"||slug==="hbo"||slug==="harry-potter-series")?"/images/universes/great-hall.webp":i===4?"/images/wow1.jpeg":i===5?art+".svg":slug==="grimoires"?art+"-five.svg":art+(img?"-"+img:"")+".webp"});
+ const row=(slug:string,group:number,img:number,title:string,body:string,more:string)=>({slug,group,title,body,more,label:labels[group],href:base+"/"+slug,image:i===0&&hogwartsArticleImages[slug]?hogwartsArticleImages[slug]:i===4?"/images/wow1.jpeg":i===5?art+".svg":slug==="grimoires"?art+"-five.svg":art+(img?"-"+img:"")+".webp"});
  const data=[
  [
  row("hogwarts",1,2,t("Hogwarts’ın dört binası","The four Hogwarts houses","Die vier Häuser von Hogwarts"),t("Gryffindor cesarete, Hufflepuff sadakate, Ravenclaw öğrenmeye, Slytherin hırsa değer verir. Seçmen Şapka öğrencilerin hangi toplulukta yetişeceğini belirler.","Gryffindor values courage, Hufflepuff loyalty, Ravenclaw learning and Slytherin ambition. The Sorting Hat assigns each student a community.","Gryffindor schätzt Mut, Hufflepuff Treue, Ravenclaw Wissen und Slytherin Ehrgeiz. Der Sprechende Hut teilt die Schüler ein."),t("Harry’nin seçim sahnesine dönün. Şapka onun yeteneklerini sayarken Harry’nin kendi isteklerini dile getirmesi, aidiyet ile seçim arasındaki ilişkiyi gösterir.","Return to Harry’s sorting. As the hat lists his talents, Harry voices his own wishes. Notice how choice shapes belonging.","Bei Harrys Einteilung nennt der Hut seine Fähigkeiten. Harry äußert eigene Wünsche. Darin zeigt sich, wie Entscheidungen Zugehörigkeit prägen.")),
@@ -104,14 +104,13 @@ export function guide(world:string,locale:Locale){
  if(i===0&&locale==="tr"){
   for(const a of hogwartsArticles){
    const item=row(a.slug,1,0,a.title,a.description,a.description);
-   if(a.slug==="hogwarts")item.image="/images/universes/great-hall.webp";
    const existing=data[i].findIndex(r=>r.slug===a.slug);
    if(existing>=0)data[i][existing]=item;else data[i].push(item);
   }
  }
  for(const p of characters(world,locale)){
  const source=data[i].find(r=>r.slug===p.read[0])??data[i][0];
- data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:source.image});
+ data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:i===0&&source.image==="/images/universes/great-hall.webp"?hogwartsArticleImages.hogwarts:source.image});
  }
  // Apply only explicit article matches after individual character profiles have been created.
  // The uploaded characters cover is an encyclopedia illustration, not an individual portrait.
