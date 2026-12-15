@@ -279,3 +279,24 @@
 /* Smaller directory previews, with complete cards on the Lore sub-view. */
 .sharedFactionPanel .guideLoreGrid:not(.hogwartsHouseStage){grid-template-columns:repeat(auto-fit,minmax(min(100%,176px),1fr))}
 @media(max-width:620px){.sharedFactionPanel .guideLoreGrid:not(.hogwartsHouseStage){grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Shared headings/actions keep icon and label on one baseline. */
+.atlas .panelHeading h2{display:flex;align-items:center;gap:9px}
+.atlas .panelHeading h2>svg{flex:none;color:var(--hub-accent,#e9ba83)}
+.previewActions>a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:12px}
+.sharedGuidePreview .sharedGuideGrid{grid-template-columns:repeat(var(--preview-count,4),minmax(0,1fr))}
+.sharedGuideGrid .sharedGuideCard .hogwartsGuideArrow{right:12px;top:12px;left:auto;bottom:auto}
+.sharedGuideGrid .sharedGuideCard strong{margin-right:5px}
+.middleCommandDeck{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;align-items:start}
+.middlePeoplePanel .guideLoreGrid,.middlePowerPanel .guideLoreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px}
+.middleCommandDeck .guideLoreGrid .guideLoreCard{min-height:164px}
+.middlePowerPanel .middlePowerCard{align-items:center;justify-content:center;text-align:center;padding:12px 6px;gap:8px}
+.middlePowerCard .middlePowerIcon{color:#e5cc94;filter:drop-shadow(0 2px 7px #0006);flex-shrink:0}
+.middlePowerCard strong{font-size:13px;overflow-wrap:anywhere}
+.middlePowerCard>span{font-size:10px}
+.watchSection{margin-top:16px}
+.starAtlas .watchCompact .watchCollection{background:radial-gradient(ellipse at 0% 0%,#5978a42b,transparent 75%),linear-gradient(145deg,#ffffff0d,#131e2b88 60%,#9e80c010);border:1px solid #ffffff29;box-shadow:inset 0 1px 0 #ffffff26,0 6px 20px #0003;backdrop-filter:blur(18px) saturate(145%);-webkit-backdrop-filter:blur(18px) saturate(145%);border-radius:14px}
+.starAtlas .watchCompact .watchInlineStep a{background:#ffffff0a;border:1px solid #ffffff22;box-shadow:inset 0 1px 0 #ffffff15}
+@media(max-width:1050px){.middleCommandDeck{grid-template-columns:1fr;gap:12px}}
+@media(max-width:900px){.sharedGuidePreview .sharedGuideGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.middlePeoplePanel .guideLoreGrid,.middlePowerPanel .guideLoreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.middleCommandDeck .guideLoreGrid .guideLoreCard{min-height:128px}}

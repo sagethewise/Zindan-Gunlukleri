@@ -1,3 +1,4 @@
+import Spoiler from "./Spoiler";
 import LorePager from "./LorePager";
 import DuneScreen from "./DuneScreen";
 import s from "./DuneDiscover.module.css";
@@ -153,7 +154,7 @@ export function DuneHub({locale}:{locale:Locale}){
 export function storyInfo(locale:Locale,slug:string){
  const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
- return pageMetadata({title:a.title+" | Dune",description:a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:cover(a.i)});
+ return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?({tr:"Hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale);
@@ -170,12 +171,12 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
  <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p>
  </div></div>
- <div className={s.idBadges}><Tags locale={locale} ids={metadataFor(slug).sources.length?metadataFor(slug).sources:[0]}/>{metadataFor(slug).story&&<div className="dd-reader-tags"><span>{storyTypes(locale)[metadataFor(slug).story!]}</span></div>}</div>
+ <div className={s.idBadges}><SpoilerAlert locale={locale}/><Tags locale={locale} ids={metadataFor(slug).sources.length?metadataFor(slug).sources:[0]}/>{metadataFor(slug).story&&<div className="dd-reader-tags"><span>{storyTypes(locale)[metadataFor(slug).story!]}</span></div>}</div>
  <div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>
  {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</div></aside>
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
- <p>{p.body}</p><h2>{bio.heading}</h2><p>{bio.story}</p>
- <details><summary>{t("Hikâyenin devamı · Spoiler içerir","Later events · Spoilers","Spätere Ereignisse · Spoiler")}</summary><p>{bio.spoiler}</p></details>
+ <Spoiler locale={locale}><p>{p.body}</p><h2>{bio.heading}</h2><p>{bio.story}</p></Spoiler>
+ <Spoiler locale={locale} label={t("Hikâyenin devamı · Spoiler içerir","Later events · Spoilers","Spätere Ereignisse · Spoiler")}><p>{bio.spoiler}</p></Spoiler>
  <h2>{t("Seçili eserler","Selected works","Ausgewählte Werke")}</h2>
  <div className={s.bookLinks}>{p.books.map(i=><Link key={i} href={hub+"/"+all[i].slug}>{all[i].title} ↗</Link>)}</div>
  {!p.books.includes(p.i)&&<p><Link href={hub+"/"+all[p.i].slug}>{all[p.i].title} ↗</Link></p>}
@@ -199,6 +200,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  </div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={"dune-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
+ <Spoiler locale={locale} enabled={isSpoiler(hub+"/"+slug)}>
  <h2 id="intro">{[t("Caladan’dan Arrakis’e","From Caladan to Arrakis","Von Caladan nach Arrakis"),t("Duyuru","Announcement","Ankündigung"),t("Arka plan","Background","Hintergrund"),t("Okuma sırasında "+(a.pos+1)+". kitap","Book "+(a.pos+1)+" in reading order","Band "+(a.pos+1)+" der Reihe"),t("İzleme sırası","Viewing order","Reihenfolge"),t("Oynanış","Gameplay","Spielprinzip")][a.group]}</h2>
  <p>{a.body}</p>
  <DuneScreen slug={slug} locale={locale}/>
@@ -208,6 +210,6 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.href&&<p><a href={a.href}>{a.link} ↗</a></p>}
  {a.group===3&&<p>{all.filter(b=>b.group===3&&Math.abs(b.pos-a.pos)===1).map(b=><Link key={b.slug} href={hub+"/"+b.slug} className="block">{b.pos<a.pos?"← ":"→ "}{b.title}</Link>)}</p>}
- </article>{a.group===2&&!review?<LorePager locale={locale} items={all.filter(b=>b.group===2&&!metadataFor(b.slug).sources.includes(5)).map(b=>({slug:b.slug,title:b.title,href:hub+"/"+b.slug,body:b.body}))} slug={slug} back={hub+"#lore"}/>:<Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link>}</div></div>
+ </Spoiler></article>{a.group===2&&!review?<LorePager locale={locale} items={all.filter(b=>b.group===2&&!metadataFor(b.slug).sources.includes(5)).map(b=>({slug:b.slug,title:b.title,href:hub+"/"+b.slug,body:b.body}))} slug={slug} back={hub+"#lore"}/>:<Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link>}</div></div>
  {!(a.group===2&&!review)&&<section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><Cards locale={locale} items={related}/></section>}</div>
 }
