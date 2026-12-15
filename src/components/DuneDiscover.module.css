@@ -357,3 +357,9 @@
  .atlas :is(.route,.news a,.watchCollection):hover{transform:none;filter:none}
 }
 @media(prefers-reduced-motion:reduce){.atlas .editorialRow,.atlas :is(.houseCard,.planetCardNew,.factionTile){transition:none!important}}
+
+/* Responsive image layers: independent of pointer hit-testing and anchor geometry. */
+.houseCard>.cardArtLayer,.planetCardNew>.cardArtLayer{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;display:block;margin:0}
+.cardArtLayer:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080b0ded,transparent 75%);pointer-events:none}
+.cardArtLayer[data-shade="house"]:after{background:linear-gradient(0deg,#0b0c0ef2,#0b0c0e22 80%)}
+.cardArtLayer[data-shade="faction"]:after{background:linear-gradient(0deg,#070c14fa,#070c1466 65%,#070c1422)}
