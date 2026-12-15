@@ -3,3 +3,7 @@ Source changes: shared Dune/StarDiscover overlay hook; stable desktop card hover
 
 ## Batch 2
 Vercel commit status success for 6af6d3f1aa4c9b83c84d917c3660f236217c627c. Added 50 individually authored introductory TR/EN/DE character summaries covering the base cast. Extended anime characters still use conservative fallback pending review. No browser validation or production promotion.
+
+
+## Batch 3–4
+Anime safe summary dictionary expanded by 83 records; previous commit 24b8fa8719909edd54c1d87a3a810d3057c9ed45 has successful Vercel status. Batch 4: archive panels use neutral surfaces, no backdrop blur; consistent Outfit section headings; standard editorial rows and profile panels use semantic tokens. Preserve cinematic hero artwork and intentional Star Wars watch-route glass. Desktop hover anchor overrides strengthened; pointer transfer into panel, drag/window blur cleanup and universe-specific deep-link IDs corrected. Source inspection only; no browser timing or accessibility tests. Build for this batch not yet verified. No production promotion.

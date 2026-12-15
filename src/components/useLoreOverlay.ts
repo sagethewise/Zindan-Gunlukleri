@@ -29,9 +29,9 @@ export function useLoreOverlay(world:string){
   closeTimer.current=setTimeout(()=>{closeTimer.current=null;if(pinned.current)return;active.current=null;warmUntil.current=performance.now()+WARM;setTip(null)},CLOSE);
  },[cancelOpen,cancelClose]);
  const bind=(data:LorePreview)=>({
-  id:"dune-"+data.id,
+  id:world==="dune"?"dune-"+data.id:undefined,
   onPointerEnter:(e:PointerEvent<HTMLButtonElement>)=>{if(e.pointerType!=="mouse"||pinned.current||e.buttons)return;cancelOpen();cancelClose();const anchor=e.currentTarget;if(active.current||performance.now()<warmUntil.current)show(data,anchor);else openTimer.current=setTimeout(()=>show(data,anchor),COLD)},
-  onPointerLeave:scheduleClose,
+  onPointerLeave:(e:PointerEvent<HTMLButtonElement>)=>{if(e.relatedTarget instanceof Node&&panel.current?.contains(e.relatedTarget))return;scheduleClose()},
   onFocus:(e:FocusEvent<HTMLButtonElement>)=>{if(!pinned.current&&e.currentTarget.matches(":focus-visible"))show(data,e.currentTarget)},
   onBlur:(e:FocusEvent<HTMLButtonElement>)=>{if(e.relatedTarget instanceof Node&&panel.current?.contains(e.relatedTarget))return;scheduleClose()},
   onClick:(e:MouseEvent<HTMLButtonElement>)=>{if(pinned.current&&active.current?.id===data.id)dismiss();else show(data,e.currentTarget,true)},
@@ -56,10 +56,11 @@ export function useLoreOverlay(world:string){
   return()=>{cancelAnimationFrame(frame);observer?.disconnect();window.removeEventListener("resize",update);window.removeEventListener("scroll",scroll,true)};
  },[opened,place,dismiss]);
  useEffect(()=>{
-  const key=(e:KeyboardEvent)=>{if(e.key==="Escape"){const anchor=active.current?.anchor;const inside=panel.current?.contains(document.activeElement);dismiss();if(inside&&anchor){anchor.focus();dismiss()}}};
+  const key=(e:KeyboardEvent)=>{if(e.key==="Escape"&&active.current){const anchor=active.current.anchor;const inside=panel.current?.contains(document.activeElement);dismiss();if(inside&&anchor){anchor.focus();dismiss()}}};
   const outside=(e:globalThis.PointerEvent)=>{if(e.target instanceof Node&&!active.current?.anchor.contains(e.target)&&!panel.current?.contains(e.target))dismiss()};
-  document.addEventListener("keydown",key);document.addEventListener("pointerdown",outside);
-  return()=>{document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",outside);cancelOpen();cancelClose()};
+  const drag=()=>{if(!pinned.current)dismiss()};
+  document.addEventListener("keydown",key);document.addEventListener("pointerdown",outside);document.addEventListener("dragstart",drag);window.addEventListener("blur",drag);
+  return()=>{document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",outside);document.removeEventListener("dragstart",drag);window.removeEventListener("blur",drag);cancelOpen();cancelClose()};
  },[dismiss,cancelOpen,cancelClose]);
  return {atlasId,tip,position,panel,cancelClose,scheduleClose,dismiss,bind};
 }
