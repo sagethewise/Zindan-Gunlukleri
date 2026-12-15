@@ -1,3 +1,4 @@
+import {hogwartsArticleImages} from "./hogwarts-media";
 import {middleEarthPack} from "./middle-earth-pack";
 import {hogwartsArticles} from "./hogwarts-content";
 import {localizedBooks} from "@/lib/anime/books";
@@ -112,5 +113,8 @@ export function guide(world:string,locale:Locale){
  const source=data[i].find(r=>r.slug===p.read[0])??data[i][0];
  data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:source.image});
  }
+ // Apply only explicit article matches after individual character profiles have been created.
+ // The uploaded characters cover is an encyclopedia illustration, not an individual portrait.
+ if(i===0)for(const item of data[i])if(hogwartsArticleImages[item.slug])item.image=hogwartsArticleImages[item.slug];
  return {name,base,art,category,labels,keys,rows:data[i].map((r,id)=>({...r,id}))};
 }

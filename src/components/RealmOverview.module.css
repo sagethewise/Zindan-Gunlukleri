@@ -29,3 +29,9 @@
 @container(max-width:530px){.deck,.facts dl{grid-template-columns:1fr}.deck{gap:12px}.deck .card{padding:18px 18px 18px 68px;gap:6px}.symbol{position:absolute;left:14px;top:16px;width:32px;height:32px;border-radius:8px}.symbol svg{width:19px}.card strong{padding-right:24px}}
 
 .facts{margin:0;padding:0}.facts summary{margin:0;min-height:40px;gap:8px}.facts summary svg:last-child{margin-left:auto}.facts dl{margin:8px 0 0!important;padding:8px 0 12px!important;gap:12px 20px;grid-template-columns:repeat(3,minmax(0,1fr))}.facts dl>div{min-width:0}.facts dd{margin:4px 0 0;overflow-wrap:anywhere}.facts:not([open]) dl{display:none}@container(max-width:1000px){.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}@container(max-width:530px){.facts dl{grid-template-columns:1fr;gap:10px}}
+
+.deck .illustrated{overflow:hidden;padding-top:clamp(120px,14cqw,170px);isolation:isolate}
+.illustrated .cover{position:absolute;top:0;left:0;right:0;height:clamp(115px,13cqw,165px);overflow:hidden;z-index:-1}
+.illustrated .cover:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#151321 0%,#15132115 40%,transparent 75%)}
+.illustrated>svg{background:#14121e9c;border-radius:6px;padding:3px;width:25px;height:25px}
+@container(max-width:530px){.deck .illustrated{padding:128px 18px 18px}.illustrated .cover{height:125px}}

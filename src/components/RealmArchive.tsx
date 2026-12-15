@@ -1,3 +1,5 @@
+import Image from "next/image";
+import {hogwartsMedia} from "@/lib/hogwarts-media";
 import {ChevronDown, Feather, Leaf, ScrollText} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
 import {middleEarthPack} from "@/lib/middle-earth-pack";
@@ -16,6 +18,7 @@ export default function RealmArchive({world,locale}:{world:string;locale:Locale}
  return <section className={s.archive} data-theme={middle?"middle-earth":"hogwarts"} aria-labelledby="archive-heading">
  <div className={s.glass}>
  <header className={s.header}>
+ {!middle&&<div className={s.schoolCrest}><Image src={hogwartsMedia.crest} fill sizes="76px" alt="Hogwarts" className="object-contain"/></div>}
  <span className={s.eyebrow}>{middle?t("Kadim çağların kayıtları","Chronicles of the ancient ages","Chroniken der alten Zeitalter"):t("Büyücülük arşivleri","Wizarding archives","Archive der Zauberwelt")}</span>
  <h2 id="archive-heading">{data.heading}</h2>
  <div className={s.ornament} aria-hidden="true"><span/>{middle?<Leaf size={18} strokeWidth={1.5}/>:<Feather size={21} strokeWidth={1.35}/>}<span/></div>

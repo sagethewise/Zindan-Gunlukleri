@@ -208,3 +208,10 @@
 .screenCast span{font-size:14px;color:#c6d1dd}
 .screenBody>a{font-size:14px}
 @media(max-width:620px){.screenScores{grid-template-columns:1fr}.screenScores a{flex-direction:row;align-items:center}.screenScores strong{font-size:16px;white-space:nowrap}.screenCast>div{display:flex;justify-content:space-between;gap:10px;font-size:14px}.screenCast span{text-align:right}.screenBody{padding:0 12px 12px}}
+
+/* Hogwarts Storage emblems: contain, never crop a heraldic device. */
+.guideLoreGrid .hogwartsEmblemCard{min-height:184px;align-items:center;text-align:center;padding:12px;justify-content:flex-end}
+.hogwartsEmblem{position:relative;width:min(100%,156px);height:122px;margin:0 auto 8px;flex-shrink:0;filter:drop-shadow(0 3px 8px #0005)}
+.hogwartsLoreArt{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.hogwartsLoreArt:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090c0ff5,#090c0f22 85%)}
+@media(max-width:620px){.guideLoreGrid .hogwartsEmblemCard{min-height:156px;padding:10px}.hogwartsEmblem{width:min(100%,130px);height:98px}}

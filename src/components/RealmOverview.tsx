@@ -1,3 +1,5 @@
+import Image from "next/image";
+import {hogwartsArticleImages} from "@/lib/hogwarts-media";
 import type {Locale} from "@/lib/i18n";
 import {SpoilerAlert} from "./WorldTimeline";
 import Link from "next/link";
@@ -20,9 +22,9 @@ export default function RealmOverview({hub,intro,facts,topics,articles,clover,lo
  <div className={s.row}><h3 id="realm-topics">{t("Bu diyarda neleri keşfedeceksiniz?","Explore this world","Entdecke diese Welt")}</h3>
  <Link href={hub+(meshi||hogwarts?"/karakterler":"#characters")}><Users size={17}/>{t("Karakterler rehberi","Character guide","Figurenübersicht")} <ArrowUpRight size={16}/></Link></div>
  <div className={s.deck}>{topics.map(([title,body],i)=>{
- const Icon=icons[i];
- return <Link className={s.card} key={title} href={hub+"/"+articles[i].slug}>
- <span className={s.symbol}><Icon size={25} strokeWidth={1.5}/></span>
+ const Icon=icons[i],cover=hogwarts?hogwartsArticleImages[articles[i].slug]:undefined;
+ return <Link className={s.card+(cover?" "+s.illustrated:"")} key={title} href={hub+"/"+articles[i].slug}>
+ {cover?<div className={s.cover}><Image src={cover} fill sizes="(max-width:530px) 100vw,(max-width:1000px) 50vw,25vw" alt="" className="object-cover"/></div>:<span className={s.symbol}><Icon size={25} strokeWidth={1.5}/></span>}
  <ArrowUpRight size={20} aria-hidden/>
  <SpoilerAlert locale={locale}/><strong>{title}</strong><span>{body}</span></Link>
  })}</div>

@@ -34,3 +34,5 @@
 @container(max-width:950px){.archive .facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @container(max-width:620px){.glass{padding:16px;border-radius:14px}.header{padding:4px 4px 12px;margin-bottom:12px}.archive[data-theme=hogwarts] .header{padding:4px 4px 12px}.eyebrow{font-size:10px;letter-spacing:.09em}.archive .intro p:first-child::first-letter{font-size:3.25em;padding-right:7px}.archive .facts dl,.intro{grid-template-columns:1fr;gap:0}.intro{gap:12px;margin-top:16px}.archive .facts dl>div{padding:8px 0}.archive .facts dd{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.chevron{transition:none}}
+
+.schoolCrest{position:relative;width:76px;height:76px;margin:0 auto 1px;filter:drop-shadow(0 3px 9px #0005)}@container(max-width:620px){.schoolCrest{width:60px;height:60px}}
