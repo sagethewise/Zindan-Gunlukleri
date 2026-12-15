@@ -168,12 +168,12 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <div className={s.profile}><aside className={s.identity}>
  <div className={s.idTop}><div className={s.idPhoto}><Image fill priority src={["stilgar","chani","mapes","liet-kynes"].includes(slug)?"/images/dune/atlas-0.webp":cover(scene[slug]??p.i)} alt="" sizes="(max-width:960px) 140px, 170px" className="object-cover"/></div>
  <div className={s.idFacts}><h1>{p.title}</h1>
- <small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
- <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p>
+ <Spoiler locale={locale}><small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
+ <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p></Spoiler>
  </div></div>
  <div className={s.idBadges}><SpoilerAlert locale={locale}/><Tags locale={locale} ids={metadataFor(slug).sources.length?metadataFor(slug).sources:[0]}/>{metadataFor(slug).story&&<div className="dd-reader-tags"><span>{storyTypes(locale)[metadataFor(slug).story!]}</span></div>}</div>
- <div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>
- {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</div></aside>
+ <div className={s.idLinks}><Spoiler locale={locale} label={t("Bağlantılı karakterler · Spoiler içerir","Related characters · Spoilers","Verbundene Figuren · Spoiler")}>
+ {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</Spoiler></div></aside>
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
  <Spoiler locale={locale}><p>{p.body}</p><h2>{bio.heading}</h2><p>{bio.story}</p></Spoiler>
  <Spoiler locale={locale} label={t("Hikâyenin devamı · Spoiler içerir","Later events · Spoilers","Spätere Ereignisse · Spoiler")}><p>{bio.spoiler}</p></Spoiler>

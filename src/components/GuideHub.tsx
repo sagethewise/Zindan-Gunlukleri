@@ -63,11 +63,11 @@ function story(locale:Locale,world:string,slug:string){
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
  const middle=world==="lord-of-the-rings"?middleEarthArticle(locale,slug):undefined;
- if(middle)return {...pageMetadata({title:middle.seo,description:middle.description,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/fantastik/lord-of-the-rings/"+slug])),image:a.image}),title:{absolute:middle.seo}};
+ if(middle)return {...pageMetadata({title:middle.seo,description:isSpoiler(a.href)?({tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):middle.description,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/fantastik/lord-of-the-rings/"+slug])),image:a.image}),title:{absolute:middle.seo}};
  const hp=world==="harry-potter"&&locale==="tr"?hogwartsArticle(slug):undefined;
  if(hp){
   const available=hogwartsNewSlugs.includes(slug)?(["tr"] as const):(["tr","en","de"] as const);
-  return {...pageMetadata({title:hp.seo,description:hp.metaDescription,locale,path:a.href,languages:Object.fromEntries(available.map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image}),title:{absolute:hp.seo}};
+  return {...pageMetadata({title:hp.seo,description:isSpoiler(a.href)?({tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):hp.metaDescription,locale,path:a.href,languages:Object.fromEntries(available.map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image}),title:{absolute:hp.seo}};
  }
  if(isSpoiler(a.href))a.body={tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale];
  if((world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&slug.startsWith("character-"))a.body={tr:"Karakterin hikâyesi, yetenekleri ve bağlantıları. Spoiler içeren bilgileri kendin açabilirsin.",en:"Character story, abilities and connections. Reveal spoilers on demand.",de:"Geschichte, Fähigkeiten und Beziehungen. Du kannst Spoiler selbst einblenden."}[locale];

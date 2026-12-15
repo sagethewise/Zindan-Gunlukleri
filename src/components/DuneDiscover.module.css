@@ -300,3 +300,8 @@
 @media(max-width:1050px){.middleCommandDeck{grid-template-columns:1fr;gap:12px}}
 @media(max-width:900px){.sharedGuidePreview .sharedGuideGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.middlePeoplePanel .guideLoreGrid,.middlePowerPanel .guideLoreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.middleCommandDeck .guideLoreGrid .guideLoreCard{min-height:128px}}
+
+.sharedGuideGrid .sharedGuideCard>[data-spoiler-badge]{position:absolute;top:12px;left:12px;margin:0;z-index:2;max-width:calc(100% - 45px);white-space:normal!important}
+.middlePowerPanel .middlePowerCard>[data-spoiler-badge]{font-size:9px!important;white-space:normal!important;max-width:100%}
+.atlas .panelHeading>h2{min-width:0}
+@media(max-width:620px){.sharedGuideGrid .sharedGuideCard>[data-spoiler-badge]{top:8px;left:8px}.middleCommandDeck .middlePowerCard{min-height:136px}}
