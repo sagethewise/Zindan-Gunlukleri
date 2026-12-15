@@ -1,3 +1,4 @@
+import LorePager from "./LorePager";
 import RealmPerson from "./RealmPerson";
 import RealmScreen from "./DuneScreen";
 import {RealmLabels} from "./RealmLabels";
@@ -51,6 +52,6 @@ export function StarReader({locale,slug}:{locale:Locale;slug:string}){
  <h2 id="focus">{a.group===3?t("Okuma önerisi","Reading notes","Lesetipp"):a.group===7?t("Oyun önerisi","Playing tips","Spieltipps"):t("İzleme önerisi","Viewing notes","Sehtipp")}</h2><p>{a.more}</p>
  {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.source&&<p><a href={a.source}>StarWars.com ↗</a></p>}
- </article><Link className="dd-text-link" href={back}>← Star Wars · {a.label}</Link></div></div>
- <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section></div>
+ </article>{keys[a.group]==="lore"?<LorePager locale={locale} items={starCatalog(locale).rows.filter(b=>keys[b.group]==="lore")} slug={slug} back={back}/>:<Link className="dd-text-link" href={back}>← Star Wars · {a.label}</Link>}</div></div>
+ {keys[a.group]!=="lore"&&<section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section>}</div>
 }

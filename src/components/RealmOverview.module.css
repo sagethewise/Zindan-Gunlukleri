@@ -27,3 +27,5 @@
 @container(max-width:1000px){.deck,.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @container(max-width:720px){.story{grid-template-columns:1fr;gap:14px}.story:after{display:none}}
 @container(max-width:530px){.deck,.facts dl{grid-template-columns:1fr}.deck{gap:12px}.deck .card{padding:18px 18px 18px 68px;gap:6px}.symbol{position:absolute;left:14px;top:16px;width:32px;height:32px;border-radius:8px}.symbol svg{width:19px}.card strong{padding-right:24px}}
+
+.facts{margin:0;padding:0}.facts summary{margin:0;min-height:40px;gap:8px}.facts summary svg:last-child{margin-left:auto}.facts dl{margin:8px 0 0!important;padding:8px 0 12px!important;gap:12px 20px;grid-template-columns:repeat(3,minmax(0,1fr))}.facts dl>div{min-width:0}.facts dd{margin:4px 0 0;overflow-wrap:anywhere}.facts:not([open]) dl{display:none}@container(max-width:1000px){.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}@container(max-width:530px){.facts dl{grid-template-columns:1fr;gap:10px}}

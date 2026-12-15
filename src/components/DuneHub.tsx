@@ -1,3 +1,4 @@
+import LorePager from "./LorePager";
 import DuneScreen from "./DuneScreen";
 import s from "./DuneDiscover.module.css";
 import {pageMetadata} from "@/lib/seo";
@@ -207,6 +208,6 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.href&&<p><a href={a.href}>{a.link} ↗</a></p>}
  {a.group===3&&<p>{all.filter(b=>b.group===3&&Math.abs(b.pos-a.pos)===1).map(b=><Link key={b.slug} href={hub+"/"+b.slug} className="block">{b.pos<a.pos?"← ":"→ "}{b.title}</Link>)}</p>}
- </article><Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link></div></div>
- <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><Cards locale={locale} items={related}/></section></div>
+ </article>{a.group===2&&!review?<LorePager locale={locale} items={all.filter(b=>b.group===2&&!metadataFor(b.slug).sources.includes(5)).map(b=>({slug:b.slug,title:b.title,href:hub+"/"+b.slug,body:b.body}))} slug={slug} back={hub+"#lore"}/>:<Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link>}</div></div>
+ {!(a.group===2&&!review)&&<section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><Cards locale={locale} items={related}/></section>}</div>
 }

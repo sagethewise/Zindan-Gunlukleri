@@ -5,7 +5,6 @@ import html from "remark-html";
 import {meshiBooks} from "@/lib/meshiBooks";
 import {meshiSections} from "@/lib/meshiSections";
 import {meshiCast} from "@/lib/meshiCast";
-import {meshiHub} from "@/lib/meshiHub";
 import Spoiler from "./Spoiler";
 
 const parser=remark().use(gfm).use(html,{sanitize:true});
@@ -46,8 +45,6 @@ export default function MeshiArticle({hub,index}:{hub:string;index:number}){
  <strong>{p.role}</strong><p>{p.body} {p.more}</p>
  <Link href={hub+"/"+p.slug}>Karakter profili ↗</Link> · <Link href={hub+"/"+p.read[0]}>{meshiBooks.find(b=>b.slug===p.read[0])?.title} ↗</Link>
  </Spoiler>)}</section>)}
- <h2 id="meshi-guides">Diğer rehberler</h2>
- <ul>{meshiBooks.map((b,i)=>i===index?null:<li key={b.slug}><Link href={hub+"/"+b.slug}>{meshiHub.topics[i]?.[0]??"Karakterler ansiklopedisi"}</Link></li>)}</ul>
- <Link href={hub}>← Delicious in Dungeon Evreni Ana Sayfasına Dön</Link>
+
  </>
 }

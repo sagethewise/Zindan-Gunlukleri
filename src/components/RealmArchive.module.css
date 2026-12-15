@@ -1,0 +1,35 @@
+.archive{width:100%;min-width:0;container-type:inline-size;margin:6px 0 24px;--archive-ink:#44331c;--archive-line:#946e35;--archive-accent:#886226}
+.paper{position:relative;isolation:isolate;overflow:hidden;padding:clamp(24px,4cqw,52px) clamp(18px,5cqw,66px);color:var(--archive-ink);background:radial-gradient(ellipse at 50% 5%,#fff5d6 0%,transparent 65%),repeating-linear-gradient(115deg,#92702d06 0 1px,transparent 1px 7px),linear-gradient(110deg,#d4b680 0%,#f0dfb4 13%,#f8eccf 49%,#ead2a0 91%,#c9a66d 100%);border:1px solid #a78342;border-radius:6px 10px 8px 5px;box-shadow:0 18px 40px #0005,inset 0 0 46px #88602f38}
+.paper:before,.paper:after{content:"";position:absolute;z-index:-1;inset:10px;border:1px solid #b38c48a8;pointer-events:none;border-radius:2px}
+.paper:after{inset:14px;border-color:#b38c4845}
+.corner,.cornerBottom{position:absolute;color:#8a713c;opacity:.68;pointer-events:none;top:17px;right:19px;transform:rotate(-18deg)}
+.cornerBottom{top:auto;bottom:17px;left:19px;right:auto;transform:rotate(158deg)}
+.header{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;position:relative;padding:0 clamp(0px,3cqw,36px) 20px}
+.eyebrow{font-family:Georgia,serif;font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:#785423}
+.header h2{font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(25px,3.2cqw,43px)!important;font-weight:700!important;line-height:1.18!important;letter-spacing:-.025em;margin:0!important;color:#79511d!important;text-wrap:balance;text-shadow:0 1px #fff5d8,0 -1px #b68a47}
+.ornament{display:flex;align-items:center;justify-content:center;width:65%;gap:10px;color:#a27a32;font-size:22px;line-height:1}
+.ornament span{height:1px;flex:1;background:linear-gradient(90deg,transparent,#a98542)}
+.ornament span:last-child{transform:scaleX(-1)}
+.facts{margin:0!important;padding:0!important;border:0!important;background:transparent!important}
+.facts summary{display:flex;align-items:center;gap:9px;margin:0!important;padding:10px 13px!important;min-height:44px;cursor:pointer;list-style:none;border:1px solid #9a753764;border-radius:7px;background:#fff9e94a;color:var(--archive-ink)!important;font-size:15px;line-height:1.3}
+.facts summary::-webkit-details-marker{display:none}.facts summary::marker{content:""}
+.facts summary:hover{background:#fff9e988}.facts summary:focus-visible{outline:2px solid #765820;outline-offset:3px}
+.chevron{margin-left:auto;flex-shrink:0;transition:transform .2s}.facts[open] .chevron{transform:rotate(180deg)}
+.facts dl{margin:10px 0 0!important;padding:0!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;color:var(--archive-ink);align-items:start}
+.facts dl>div{min-width:0;padding:10px 0;border-bottom:1px solid #a07d3e45}
+.facts dt{font-size:13px;font-weight:700;line-height:1.3;color:#735121;margin:0!important}
+.facts dd{font-size:14px;line-height:1.55;color:#3e2e1b;margin:4px 0 0!important;padding:0!important;overflow-wrap:anywhere}
+.intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px;margin:22px 0 0}
+.intro p{font-size:clamp(15px,1.2cqw,17px);line-height:1.75;color:#e1ddd6;margin:0!important;text-wrap:pretty}
+.intro p:first-child:first-letter{float:left;font-family:Georgia,serif;font-size:3.1em;line-height:.88;margin:5px 8px 0 0;color:var(--hub-accent,#e2c68a)}
+.archive[data-theme=hogwarts]{--archive-ink:#3e2d27;--archive-line:#8b644b}
+.archive[data-theme=hogwarts] .paper{background:radial-gradient(ellipse at 46% 30%,#fbefd6,transparent 72%),linear-gradient(110deg,#dcc29a,#f3e4c6 18%,#f0dfbd 85%,#d7bc92);border-color:#987954;box-shadow:0 18px 40px #0005,inset 0 0 35px #75523121;border-radius:8px}
+.archive[data-theme=hogwarts] .paper:before{border-color:#ab8c6550}
+.archive[data-theme=hogwarts] .paper:after{display:none}
+.archive[data-theme=hogwarts] .header h2{font-family:"Segoe Print","Bradley Hand","Lucida Handwriting",Georgia,serif!important;font-style:italic;font-weight:500!important;color:#4a3026!important;text-shadow:none;letter-spacing:-.03em}
+.archive[data-theme=hogwarts] .eyebrow,.archive[data-theme=hogwarts] .facts dt{color:#72513a}
+.archive[data-theme=hogwarts] .corner{color:#5a3f34;transform:rotate(-16deg)}
+.archive[data-theme=hogwarts] .facts dd{color:#44332c}
+@container(max-width:950px){.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container(max-width:620px){.facts dl,.intro{grid-template-columns:1fr;gap:0}.intro{gap:14px}.facts dl>div{padding:9px 0}.corner,.cornerBottom{opacity:.25}.corner svg,.cornerBottom svg{width:36px;height:36px}.paper{padding:25px 20px}.header{padding:0 8px 15px}.eyebrow{font-size:10px}.facts dd{font-size:14px}.facts summary{padding:10px!important}}
+@media(prefers-reduced-motion:reduce){.chevron{transition:none}}

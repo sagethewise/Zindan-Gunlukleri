@@ -1,6 +1,5 @@
-import Link from "next/link";
 import {marked} from "marked";
-import {middleEarthArticle,middleEarthPack} from "@/lib/middle-earth-pack";
+import {middleEarthArticle} from "@/lib/middle-earth-pack";
 import type {Locale} from "@/lib/i18n";
 import Spoiler from "./Spoiler";
 
@@ -8,7 +7,6 @@ export default function MiddleEarthArticle({locale,slug,hub}:{locale:Locale;slug
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const a=middleEarthArticle(locale,slug);
  if(!a)return null;
- const pack=middleEarthPack(locale);
  const terms:Record<string,string[]>={ainulindale:["Eru Ilúvatar","Aulë","Yavanna","Oromë","Valar","Maiar","Melian","Melkor","Eönwë"],irklar:["Elfler","Cüceler","İnsanlar","Elves","Dwarves","Men","Elben","Zwerge","Menschen","Noldor","Sindar","Teleri","Edain"],silmarils:["Silmariller","Silmarils","Silmaril","Doriath","Glaurung","Ungoliant","Lúthien","Öfke Savaşı","War of Wrath","Krieg des Zorns"],numenor:["Númenor","Annatar","Celebrimbor","Eregion","Akallabêth","Elendil","Isildur","Narya","Nenya","Vilya","Son İttifak","Last Alliance","Letzte Bündnis"],"ucuncu-cag":["Gandalf","Saruman","Dol Guldur","Smaug","Shire","Auenland","Hobbit","Frodo","Yüzük Savaşı","War of the Ring","Ringkrieg","Angmar"],"cografya-buyu":["Palantír","Palantíri","palantíri","Mithril","mithril","Narsil","Andúril","Glamdring","Orcrist","Gurthang","Düz Yol","Straight Road","Gerade Weg","Mordor","Moria"],karakterler:["Galadriel","Aragorn","Arwen","Elrond","Elros","Fëanor","Glorfindel","Círdan","Legolas","Gimli","Boromir","Samwise","Samweis","Thorin","Melian","Thingol","Eärendil","Elwing","Théoden","Éowyn","Faramir","Tom Bombadil","Gollum","Sméagol"]};
  const links=new Map<string,string>();
  for(const [id,list] of Object.entries(terms))if(id!==slug)for(const word of list)if(!links.has(word))links.set(word,id);
@@ -100,8 +98,5 @@ export default function MiddleEarthArticle({locale,slug,hub}:{locale:Locale;slug
   }
   return <section key={i}>{heading&&<h2 id={"middle-earth-"+i}>{heading}</h2>}{sectionHtml(body)}</section>;
  })}
- <h2>{t("Rehber serisine devam et","Continue the guide series","Weiter in der Leitfadenreihe")}</h2>
- <ul>{pack.articles.map((item,i)=>item.slug!==slug?<li key={item.slug}><Link href={hub+"/"+item.slug}>{i+1}. {item.title}</Link></li>:null)}</ul>
- <Link href={hub}>← {t("Orta Dünya ana sayfası","Middle-earth home","Zur Mittelerde-Übersicht")}</Link>
  </>;
 }

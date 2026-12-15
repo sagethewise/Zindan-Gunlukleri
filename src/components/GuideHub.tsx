@@ -1,7 +1,8 @@
+import LorePager from "./LorePager";
 import MiddleEarthArticle from "./MiddleEarthArticle";
-import {middleEarthArticle} from "@/lib/middle-earth-pack";
+import {middleEarthArticle,middleEarthPack} from "@/lib/middle-earth-pack";
 import HogwartsArticle from "./HogwartsArticle";
-import {hogwartsArticle,hogwartsNewSlugs} from "@/lib/hogwarts-content";
+import {hogwartsArticle,hogwartsNewSlugs,hogwartsArticles} from "@/lib/hogwarts-content";
 import {localizedBooks} from "@/lib/anime/books";
 import {animeHub} from "@/lib/anime/hubs";
 import AnimeArticle from "./AnimeArticle";
@@ -91,6 +92,11 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  const serial=slug.startsWith("arc-")?"arcs":keys[a.group]==="films"&&slug!=="films"?"films":null;
  const sequence=rows.filter(r=>serial?keys[r.group]===serial&&r.slug!=="films":slug==="films"?["films","series"].includes(keys[r.group])&&r.slug!==slug:["anime","season-two"].includes(slug)?r.slug.startsWith("arc-"):false);
  const current=sequence.findIndex(r=>r.slug===slug);
+ const loreRows=rows.filter(r=>keys[r.group]==="lore");
+ const orderedSlugs=world==="lord-of-the-rings"?middleEarthPack(locale).articles.map(r=>r.slug):world==="harry-potter"&&locale==="tr"?hogwartsArticles.map(r=>r.slug):locale!=="tr"?localizedBooks(world,locale).map(r=>r.slug):world==="frieren"?books.map(r=>r.slug):world==="black-clover"?cloverBooks.map(r=>r.slug):world==="delicious-in-dungeon"?meshiBooks.map(r=>r.slug):[];
+ const ordered=orderedSlugs.flatMap(id=>loreRows.filter(r=>r.slug===id));
+ const loreSequence=ordered.some(r=>r.slug===slug)?ordered:loreRows;
+ const lorePager=keys[a.group]==="lore"&&loreSequence.some(r=>r.slug===slug);
  if(slug.startsWith("character-"))return <RealmPerson locale={locale} world={world} slug={slug} hub={hub} rows={rows}/>;
  const depth=world==="lord-of-the-rings"?middleEarthDepth(slug,locale):universeDepth(world,slug,locale);
  const related=rows.filter(r=>r.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
@@ -128,6 +134,6 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  {slug==="midnight"&&<a href="https://worldofwarcraft.blizzard.com/en-us/news/24264417">Blizzard · Midnight ↗</a>}
  
  </Spoiler>
- </article><Link className="dd-text-link" href={back}>← {name} · {a.label}</Link></div></div>
- <section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section></>}</div>
+ </article>{lorePager?<LorePager locale={locale} items={loreSequence} slug={slug} back={back}/>:<Link className="dd-text-link" href={back}>← {name} · {a.label}</Link>}</div></div>
+ {!lorePager&&<section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section>}</>}</div>
 }

@@ -49,9 +49,6 @@ export default function AnimeArticle({locale,world,slug,hub}:{locale:"en"|"de";w
  <Link href={hub+"/"+p.slug}>{p.title} ↗</Link>
  {books.filter(b=>b.slug===p.read[0]&&b.slug!==slug).map(b=><p key={b.slug}><Link href={hub+"/"+b.slug}>{b.title}</Link></p>)}
  </Spoiler>)}</section>)}
- <h2>{t("Explore further","Weiterlesen")}</h2>
- <ul>{books.filter(b=>b.slug!==slug).map(b=><li key={b.slug}><Link href={hub+"/"+b.slug}>{b.title}</Link></li>)}
- {books.length===4&&<li><Link href={hub+"#characters"}>{t("Character guide","Figurenübersicht")}</Link></li>}</ul>
- <Link href={hub}>← {t("Back to the world guide","Zurück zur Weltübersicht")}</Link>
+ {books.length===4&&<p><Link href={hub+"#characters"}>{t("Character guide","Figurenübersicht")}</Link></p>}
  </>;
 }
