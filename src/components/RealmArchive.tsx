@@ -14,15 +14,13 @@ export default function RealmArchive({world,locale}:{world:string;locale:Locale}
  const data=middle?middleEarthPack(locale).hub:hp[locale];
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  return <section className={s.archive} data-theme={middle?"middle-earth":"hogwarts"} aria-labelledby="archive-heading">
- <div className={s.paper}>
- <div className={s.corner} aria-hidden>{middle?<Leaf size={58} strokeWidth={.8}/>:<Feather size={64} strokeWidth={1}/>}</div>
- {middle&&<div className={s.cornerBottom} aria-hidden><Leaf size={58} strokeWidth={.8}/></div>}
- <header className={s.header}><span className={s.eyebrow}>{middle?t("Kadim çağların kayıtları","Chronicles of the ancient ages","Chroniken der alten Zeitalter"):t("Büyücülük arşivleri","Wizarding archives","Archive der Zauberwelt")}</span><h2 id="archive-heading">{data.heading}</h2><span className={s.ornament} aria-hidden><span/> {middle?"❧":"✧"} <span/></span></header>
+ <div className={s.glass}>
+ <header className={s.header}><span className={s.eyebrow}>{middle?<Leaf size={14} strokeWidth={1.5} aria-hidden/>:<Feather size={14} strokeWidth={1.5} aria-hidden/>}{middle?t("Kadim çağların kayıtları","Chronicles of the ancient ages","Chroniken der alten Zeitalter"):t("Büyücülük arşivleri","Wizarding archives","Archive der Zauberwelt")}</span><h2 id="archive-heading">{data.heading}</h2></header>
  <details className={s.facts} open>
  <summary><ScrollText size={19} aria-hidden/><strong>{t("Diyar künyesi","World at a glance","Die Welt im Überblick")}</strong><ChevronDown size={19} className={s.chevron} aria-hidden/></summary>
  <dl>{data.facts.map(([name,value])=><div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}</dl>
  </details>
- </div>
  <div className={s.intro}>{data.intro.map((p,i)=><p key={i}>{p.split("*").map((part,j)=>j%2?<em key={j}>{part}</em>:part)}</p>)}</div>
+ </div>
  </section>;
 }
