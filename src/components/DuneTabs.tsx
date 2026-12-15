@@ -165,7 +165,7 @@ function GuideDiscover({rows,labels,keysList,locale,view=""}:{guide:{name:string
  const order=guideOrder(world,locale);
  const rank=(r:Row)=>{const i=order.indexOf(r.href.split("/").pop()??"");return i<0?order.length:i};
  const guides=[...lore].sort((a,b)=>rank(a)-rank(b));
- return <div className={styles.atlas+" "+styles.guideAtlas}>
+ return <div className={styles.atlas+" "+styles.guideAtlas+(!view?" "+styles.exploreFlow:"")}>
  {!view&&<>
  {(world==="lord-of-the-rings"||world==="harry-potter")&&<RealmArchive world={world} locale={locale}/>}
  {localized&&<RealmOverview {...localized} locale={locale} clover={world==="black-clover"} introOnly articles={localizedBooks(world,locale)} hub={rows[0].href.split("/").slice(0,-1).join("/")}/>}
@@ -178,10 +178,9 @@ function GuideDiscover({rows,labels,keysList,locale,view=""}:{guide:{name:string
  {split?<><div className={styles.commandDeck+" "+styles.middleCommandDeck}>{factionPanels([0,2])}</div>{factionPanels([1])}</>:factionPanels(sections.map(s=>s.index))}
 
  {!view&&<>
- <RealmGuidePreview world={world} locale={locale} rows={guides} title={world==="harry-potter"?t("Büyücülük Dünyasını Keşfet","Explore the Wizarding World","Entdecke die Zauberwelt"):world==="lord-of-the-rings"?t("Orta Dünya rehber serisi","Middle-earth guide series","Mittelerde-Leitfaden"):undefined}/>
- {rows.some(r=>keysList[r.group]==="news")&&<><div className={styles.panelHeading}><h2><Newspaper size={23}/>{t("Son gelişmeler","More stories and latest news","Weitere Beiträge und Aktuelles")}</h2><a href="#news">{t("Tümünü gör","View all","Alle anzeigen")} <ArrowRight size={14}/></a></div><div className={styles.news}>{rows.filter(r=>keysList[r.group]==="news").map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}<ArrowUpRight size={16}/></Link>)}</div></>}
- <div className={styles.panelHeading}><h2><Route size={23}/>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2></div>
- <div className={styles.grid}>{[3,4,2].map(i=>{const r=rows.find(r=>r.group===i);return r?<button type="button" key={i} className={styles.route} style={{backgroundImage:"linear-gradient(0deg,#08111dfc,#08111d44),url("+r.image+")"}} onClick={()=>jump(i)}><strong>{labels[i]} ↗</strong>{isSpoiler(r.href)?<SpoilerAlert locale={locale}/>:r.title}</button>:null})}</div>
+ <RealmGuidePreview world={world} locale={locale} rows={guides} title={world==="harry-potter"?t("Büyücülük Dünyasını Keşfet","Explore the Wizarding World","Entdecke die Zauberwelt"):world==="lord-of-the-rings"?t("Orta Dünya rehber serisi","Middle-earth guide series","Mittelerde-Leitfaden"):undefined} newsRows={rows.filter(r=>keysList[r.group]==="news")}/>
+ <section className={styles.startSection}><div className={styles.panelHeading}><h2><Route size={23}/>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2></div>
+ <div className={styles.grid}>{[3,4,2].map(i=>{const r=rows.find(r=>r.group===i);return r?<button type="button" key={i} className={styles.route} style={{backgroundImage:"linear-gradient(0deg,#08111dfc,#08111d44),url("+r.image+")"}} onClick={()=>jump(i)}><strong>{labels[i]} ↗</strong>{isSpoiler(r.href)?<SpoilerAlert locale={locale}/>:r.title}</button>:null})}</div></section>
  </>}
  {tip&&typeof document!=="undefined"&&createPortal(<div ref={panel} id={atlasId} role="region" aria-label={tip.name} className={styles.floatingLore} style={position} onPointerEnter={cancelClose} onPointerLeave={scheduleClose} onFocus={cancelClose} onBlur={scheduleClose}><button type="button" className={styles.closeLore} aria-label={t("Kapat","Close","Schließen")} onClick={dismiss}>×</button><h3>{tip.name}</h3>{tip.summary&&<p>{tip.summary}</p>}{tip.fields&&<dl>{tip.fields.map(([label,value],i)=><div key={label+i}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}{tip.spoiler?<Spoiler key={tip.id} locale={locale}><p>{tip.body}</p></Spoiler>:<p>{tip.body}</p>}{tip.href&&<Link href={tip.href}>{t("İlgili lore içeriğini oku","Read related lore","Passenden Lore-Beitrag lesen")} <ArrowRight size={14}/></Link>}</div>,document.body)}
 

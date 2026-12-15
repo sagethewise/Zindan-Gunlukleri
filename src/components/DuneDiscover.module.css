@@ -40,7 +40,7 @@
 .eras summary:before{content:"";margin-left:-28px;width:11px;height:11px;border-radius:50%;background:#f2bd78;box-shadow:0 0 0 4px #352c27}
 .news{grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr))}
 .news a{display:flex;align-items:center;gap:16px;color:white;font-weight:600;padding-right:14px;height:100%}
-.news span{flex:0 0 30%;min-height:96px;height:100%;background:center/cover}
+.news a>span:not([data-spoiler-badge]){flex:0 0 30%;min-height:96px;height:100%;background:center/cover}
 .route:hover,.house:hover,.news a:hover,.head button:hover{border-color:#eebc70}
 @media(max-width:760px){.grid{grid-template-columns:1fr;gap:10px}.route{min-height:145px}.intro{background-image:linear-gradient(0deg,#090e19f7,#180c0477),url(/images/dune/atlas-5.webp)}.rail article{flex-basis:clamp(185px,62vw,240px)}.news a{font-size:14px;gap:10px}}
 /* Compact, in-card lore overlay: no layout shifts or clipped external tooltip. */
@@ -109,14 +109,14 @@
 @media (prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
  .atlas :is(.houseCard,.planetCardNew,.factionTile,.route,.news a,.watchCollection){transition:transform .32s cubic-bezier(.2,.75,.25,1),filter .32s ease,border-color .25s,box-shadow .32s;transform-origin:center;}
  .atlas :is(.houseCard,.planetCardNew,.factionTile,.route,.news a,.watchCollection):hover{transform:translateY(-3px) scale(1.025);filter:brightness(1.10);z-index:2;}
- .atlas .houseCard>svg,.atlas .factionIcon>svg,.atlas .news a>span{transition:scale .38s cubic-bezier(.2,.75,.25,1),filter .32s;}
- .atlas .houseCard:hover>svg,.atlas .factionTile:hover .factionIcon>svg,.atlas .news a:hover>span{scale:1.08;filter:drop-shadow(0 0 9px #e9ce9a55);}
+ .atlas .houseCard>svg,.atlas .factionIcon>svg,.atlas .news a>span:not([data-spoiler-badge]){transition:scale .38s cubic-bezier(.2,.75,.25,1),filter .32s;}
+ .atlas .houseCard:hover>svg,.atlas .factionTile:hover .factionIcon>svg,.atlas .news a:hover>span:not([data-spoiler-badge]){scale:1.08;filter:drop-shadow(0 0 9px #e9ce9a55);}
  .cinematicCatalog :global(.dd-warcraft-row) :global(.dd-warcraft-row-art) img{transition:transform .48s cubic-bezier(.2,.75,.25,1),filter .32s;}
  .cinematicCatalog :global(.dd-warcraft-row):hover :global(.dd-warcraft-row-art) img{transform:scale(1.045);filter:brightness(1.08);}
  .atlas :global(.dd-chronicle-art){transition:scale .42s ease,filter .32s;}
  .atlas :global(.dd-chronicle-story):hover :global(.dd-chronicle-art){scale:1.02;filter:brightness(1.08);}
 }
-@media(prefers-reduced-motion:reduce){.atlas :is(.houseCard,.planetCardNew,.factionTile,.route,.news a,.watchCollection),.atlas .houseCard>svg,.atlas .factionIcon>svg,.atlas .news a>span{transition:none!important;transform:none!important;scale:1!important;}}
+@media(prefers-reduced-motion:reduce){.atlas :is(.houseCard,.planetCardNew,.factionTile,.route,.news a,.watchCollection),.atlas .houseCard>svg,.atlas .factionIcon>svg,.atlas .news a>span:not([data-spoiler-badge]){transition:none!important;transform:none!important;scale:1!important;}}
 
 .planetGridNew.previewPlanets{grid-template-columns:repeat(8,minmax(0,1fr))}
 .editorialCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
@@ -305,3 +305,27 @@
 .middlePowerPanel .middlePowerCard>[data-spoiler-badge]{font-size:9px!important;white-space:normal!important;max-width:100%}
 .atlas .panelHeading>h2{min-width:0}
 @media(max-width:620px){.sharedGuideGrid .sharedGuideCard>[data-spoiler-badge]{top:8px;left:8px}.middleCommandDeck .middlePowerCard{min-height:136px}}
+
+/* Explore sections share a single vertical rhythm. Headings stay with their content. */
+.atlas.exploreFlow{display:flex;flex-direction:column;gap:40px}
+.atlas.exploreFlow>*{margin-block:0!important;min-width:0}
+.atlas.exploreFlow>.realmPanel,.atlas.exploreFlow>.planetPanel,.atlas.exploreFlow>.commandDeck>.realmPanel{padding-block:0}
+.atlas.exploreFlow .watchSection{margin:0}
+.atlas.exploreFlow>.commandDeck{align-items:start}
+.editorialSplit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;min-width:0}
+.editorialSplit[data-single=true]{grid-template-columns:minmax(0,1fr)}
+.editorialColumn,.startSection{min-width:0}
+.editorialColumn .panelHeading{align-items:center;gap:10px;margin-bottom:14px}
+.editorialColumn .panelHeading h2{min-width:0;display:flex;align-items:center;gap:9px}
+.editorialColumn .panelHeading h2>span{min-width:0}
+.editorialViewAll{flex-shrink:0;display:inline-flex;gap:5px;align-items:center;white-space:nowrap;font-size:12px}
+.editorialList{display:grid;gap:10px}
+.atlas .editorialRow{display:grid;grid-template-columns:clamp(100px,11vw,160px) minmax(0,1fr) 18px;align-items:center;gap:14px;min-height:92px;overflow:hidden;padding:0 14px 0 0;border:1px solid #ffffff25;border-radius:12px;background:linear-gradient(135deg,#ffffff08,#101925aa);box-shadow:inset 0 1px 0 #ffffff0b;text-decoration:none!important;color:inherit;transition:border-color .2s,background .2s}
+.atlas .editorialRow:hover,.atlas .editorialRow:focus-visible{border-color:var(--hub-accent,#e9ba83);background:linear-gradient(135deg,#ffffff12,#101925aa)}
+.editorialThumb{position:relative;align-self:stretch;min-height:92px;overflow:hidden;background:#131923}
+.editorialCopy{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:10px 0}
+.atlas .editorialCopy strong{display:block;font-size:15px;font-weight:650;line-height:1.45;color:#fff;overflow-wrap:anywhere}
+.atlas .editorialCopy>[data-spoiler-badge],.atlas .news a>[data-spoiler-badge]{display:inline-flex!important;flex:0 0 auto!important;width:fit-content!important;height:auto!important;min-height:0!important;align-self:flex-start!important;max-width:100%;white-space:normal!important;line-height:1.3!important;font-size:10px!important;margin:0!important}
+.editorialArrow{justify-self:end;color:var(--hub-accent,#e9ba83)}
+@media(max-width:900px){.editorialSplit{grid-template-columns:minmax(0,1fr);gap:40px}}
+@media(max-width:620px){.atlas .editorialRow{grid-template-columns:96px minmax(0,1fr) 15px;gap:10px;min-height:82px;padding-right:10px}.editorialThumb{min-height:82px}.atlas .editorialCopy strong{font-size:13px}.editorialColumn .panelHeading{flex-wrap:wrap}}

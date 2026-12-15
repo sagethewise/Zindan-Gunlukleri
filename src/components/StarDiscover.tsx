@@ -9,7 +9,7 @@ import {createPortal} from "react-dom";
 import {Info,Orbit} from "lucide-react";
 import {characters} from "@/lib/realm-characters";import {UserRound,Crown,Users} from "lucide-react";
 import Link from "next/link";
-import {ArrowRight,BookOpen,Film,Gamepad2,Tv,Clapperboard,Compass,Shield,Newspaper,Route,PlayCircle} from "lucide-react";
+import {ArrowRight,BookOpen,Film,Gamepad2,Tv,Clapperboard,Compass,Shield,Route,PlayCircle} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
 import s from "./DuneDiscover.module.css";
 const uploadedWorlds=new Set(["ahch-to","alderaan","batuu","bespin","cantonica","chandrila","christophsis","corellia","coruscant","crait","dagobah","dathomir","dromund-kaas","eadu","endor","exegol","felucia","geonosis","hoth","ilum","jakku","jedha","kamino","kashyyyk","kessel","korriban","lothal","mandalore","mon-cala","moraband","mortis","mustafar","naboo","nar-shaddaa","rakata-prime","rodia","ryloth","scarif","sullust","takodana","tatooine","tython","utapau","yavin-4"]);
@@ -66,7 +66,7 @@ export default function StarDiscover({locale,rows,jump,view="",world="star-wars"
  const row=rows.find(r=>r.href.endsWith("/"+slug));const spoiler=view==="characters"||!!row&&isSpoiler(row.href)||/^(Skywalker|Fett|Emir 66|Order 66|Yeni Cumhuriyet|New Republic|Neue Republik)/.test(name);
  return <button type="button" key={name} className={s.factionTile} data-tone={i%5} data-selected={tip?.id===name} style={{"--scene":"url("+row?.image+")"} as React.CSSProperties} {...bind({id:name,name,summary,body,href:row?.href,spoiler})}><span className={s.factionIcon}><Icon/></span><h3>{name}</h3>{spoiler&&<SpoilerAlert locale={locale}/>}{!spoiler&&summary&&<small>{summary}</small>}</button>})}</div></section>{tooltip}</div>
  }
- return <div className={s.atlas+" "+s.starAtlas}>
+ return <div className={s.atlas+" "+s.starAtlas+(!view?" "+s.exploreFlow:"")}>
  {!view&&<><RealmIntro world="star-wars" locale={locale} hub={rows[0].href.split("/").slice(0,-1).join("/")}/><WorldTimeline world="star-wars" locale={locale} rows={rows}/></>}
 {!view&&<> <section className={s.realmPanel}><div className={s.panelHeading}><h2><Shield size={23}/>{t("Galaksinin güçleri","Galactic factions","Mächte der Galaxis")}</h2><button type="button" onClick={()=>{location.hash="powers";document.getElementById("articles")?.scrollIntoView()}}>{t("Tüm organizasyonlar","All organizations","Alle Organisationen")} <ArrowRight size={14}/></button></div>
  <div className={s.houseDeck}>{factions.map(([label,id],i)=><button type="button" key={label} className={s.houseCard+" "+s.starFactionCard} data-selected={tip?.id==="faction"+i} style={{backgroundImage:"linear-gradient(0deg,#070c14fa,#070c1466 65%,#070c1422),url("+rows[id].image+")"}} {...bind({id:"faction"+i,name:label,summary:"",body:rows[id].body,href:rows[id].href})}><span className={s.starFactionMark}>{["✦","✧","✷"][i]}</span><strong>{label}</strong>{isSpoiler(rows[id].href)?<SpoilerAlert locale={locale}/>:<span>{rows[id].title}</span>}</button>)}</div></section></>}
@@ -74,10 +74,9 @@ export default function StarDiscover({locale,rows,jump,view="",world="star-wars"
  <p className={s.planetHint}><Info size={15} aria-hidden/>{t("Gezegenler ve uydular hakkında daha fazla bilgi için kartların üzerine gel veya dokun.","Hover over a card or tap it to learn more.","Fahre mit der Maus über eine Karte oder tippe darauf, um mehr zu erfahren.")}</p>
  <div className={s.planetGridNew+" "+(view?"":s.previewPlanets)}>{(view?places:places.slice(0,8)).map(([name,bio],i)=><button key={name} type="button" className={s.planetCardNew} data-selected={tip?.id==="planet"+i} style={{backgroundImage:worldBackground(name,i)}} {...bind({id:"planet"+i,name,summary:bio,body:planetDetails[i]})}><strong>{name}</strong>{!uploadedWorlds.has(worldSlug(name))&&i>=5&&<small>{t("Temsili şema","Illustrative diagram","Symbolische Darstellung")}</small>}</button>)}</div></section>
 {!view&&<>
- <RealmGuidePreview world="star-wars" locale={locale} rows={rows.filter(r=>r.group===2)}/>
- <div className={s.panelHeading}><h2><Newspaper size={23}/>{t("Son gelişmeler","Latest news","Aktuelles")}</h2><a href="#news">{t("Tümünü gör","View all","Alle anzeigen")} <ArrowRight size={14}/></a></div><div className={s.news}>{rows.filter(r=>r.group===1).slice(0,3).map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}<ArrowRight size={17}/></Link>)}</div>
- <div className={s.panelHeading}><h2><Route size={23}/>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2></div>
- <div className={s.grid}>{routes.map(([name,body],i)=>{const Icon=[Film,Tv,Clapperboard,BookOpen,Gamepad2,Compass][i];return <button key={name} className={s.route} style={{backgroundImage:"linear-gradient(0deg,#080f1aff,#09121d55),url(/images/sw/"+[3,1,7,10,11,5][i]+".webp)"}} onClick={()=>jump([4,5,6,3,7,2][i])}><Icon/><strong>{name} <ArrowRight size={17}/></strong>{body}</button>})}</div>
+ <RealmGuidePreview world="star-wars" locale={locale} rows={rows.filter(r=>r.group===2)} newsRows={rows.filter(r=>r.group===1)}/>
+ <section className={s.startSection}><div className={s.panelHeading}><h2><Route size={23}/>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2></div>
+ <div className={s.grid}>{routes.map(([name,body],i)=>{const Icon=[Film,Tv,Clapperboard,BookOpen,Gamepad2,Compass][i];return <button key={name} className={s.route} style={{backgroundImage:"linear-gradient(0deg,#080f1aff,#09121d55),url(/images/sw/"+[3,1,7,10,11,5][i]+".webp)"}} onClick={()=>jump([4,5,6,3,7,2][i])}><Icon/><strong>{name} <ArrowRight size={17}/></strong>{body}</button>})}</div></section>
 <section className={s.watchSection}><div className={s.panelHeading}><h2><PlayCircle size={23}/>{t("Animasyon izleme rotaları","Animation watch paths","Wege durch die Animation")}</h2></div>
 
  <div className={s.watchCompact}>{[
