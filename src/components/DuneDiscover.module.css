@@ -228,13 +228,13 @@
 .guideLoreGrid.hogwartsHouseStage .hogwartsEmblemCard{grid-row:1;position:relative;min-height:174px;padding:10px 6px;justify-content:center;background-color:transparent!important;background-image:radial-gradient(ellipse at 50% 35%,#ffffff07,transparent 72%)!important;border-color:transparent;border-radius:15px;box-shadow:none;z-index:1;--reveal-x:0%;--reveal-delay:0ms}
 .guideLoreGrid.hogwartsHouseStage .hogwartsEmblemCard:is(:hover,[data-selected="true"],:focus-visible){background-image:linear-gradient(145deg,#ffffff10,#ffffff03)!important;border-color:#ffffff26;box-shadow:inset 0 1px 0 #ffffff1a}
 .hogwartsHouseStage .hogwartsEmblem{height:clamp(88px,11vw,140px);width:min(100%,146px)}
-.hogwartsHouseStage [data-house="gryffindor"]{grid-column:1;--reveal-x:220%!important;--reveal-delay:145ms!important}
+.hogwartsHouseStage [data-house="gryffindor"]{grid-column:1;--reveal-x:220%!important;--reveal-delay:300ms!important}
 .hogwartsHouseStage [data-house="hufflepuff"]{grid-column:2;--reveal-x:110%!important}
 .hogwartsHouseStage [data-house="ravenclaw"]{grid-column:4;--reveal-x:-110%!important}
-.hogwartsHouseStage [data-house="slytherin"]{grid-column:5;--reveal-x:-220%!important;--reveal-delay:145ms!important}
+.hogwartsHouseStage [data-house="slytherin"]{grid-column:5;--reveal-x:-220%!important;--reveal-delay:300ms!important}
 @media(prefers-reduced-motion:no-preference){
  .hogwartsHouseStage[data-reveal="armed"]:not(:focus-within) [data-house]{opacity:0;translate:var(--reveal-x) 0;pointer-events:none}
- .hogwartsHouseStage[data-reveal="revealed"] [data-house]{animation:houseCrestReveal .78s cubic-bezier(.16,1,.3,1) var(--reveal-delay) both}
+ .hogwartsHouseStage[data-reveal="revealed"] [data-house]{animation:houseCrestReveal 1.55s cubic-bezier(.45,0,.22,1) var(--reveal-delay) both}
  @keyframes houseCrestReveal{from{opacity:0;translate:var(--reveal-x) 0;scale:.72}to{opacity:1;translate:0 0;scale:1}}
 }
 @media(max-width:620px){
@@ -247,5 +247,5 @@
  .hogwartsHouseStage [data-house="gryffindor"],.hogwartsHouseStage [data-house="hufflepuff"]{grid-column:1;--reveal-x:52%!important}
  .hogwartsHouseStage [data-house="ravenclaw"],.hogwartsHouseStage [data-house="slytherin"]{grid-column:2;--reveal-x:-52%!important}
  .hogwartsHouseStage [data-house="gryffindor"],.hogwartsHouseStage [data-house="ravenclaw"]{grid-row:2;--reveal-delay:0ms!important}
- .hogwartsHouseStage [data-house="hufflepuff"],.hogwartsHouseStage [data-house="slytherin"]{grid-row:3;--reveal-delay:130ms!important}
+ .hogwartsHouseStage [data-house="hufflepuff"],.hogwartsHouseStage [data-house="slytherin"]{grid-row:3;--reveal-delay:260ms!important}
 }
