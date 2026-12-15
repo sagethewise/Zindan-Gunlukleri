@@ -307,7 +307,7 @@
 @media(max-width:620px){.sharedGuideGrid .sharedGuideCard>[data-spoiler-badge]{top:8px;left:8px}.middleCommandDeck .middlePowerCard{min-height:136px}}
 
 /* Explore sections share a single vertical rhythm. Headings stay with their content. */
-.atlas.exploreFlow{display:flex;flex-direction:column;gap:40px}
+.atlas.exploreFlow{display:flex;flex-direction:column;gap:var(--ds-space-10,40px)}
 .atlas.exploreFlow>*{margin-block:0!important;min-width:0}
 .atlas.exploreFlow>.realmPanel,.atlas.exploreFlow>.planetPanel,.atlas.exploreFlow>.commandDeck>.realmPanel{padding-block:0}
 .atlas.exploreFlow .watchSection{margin:0}
@@ -329,3 +329,18 @@
 .editorialArrow{justify-self:end;color:var(--hub-accent,#e9ba83)}
 @media(max-width:900px){.editorialSplit{grid-template-columns:minmax(0,1fr);gap:40px}}
 @media(max-width:620px){.atlas .editorialRow{grid-template-columns:96px minmax(0,1fr) 15px;gap:10px;min-height:82px;padding-right:10px}.editorialThumb{min-height:82px}.atlas .editorialCopy strong{font-size:13px}.editorialColumn .panelHeading{flex-wrap:wrap}}
+
+/* DDDL: stable desktop rich-preview anchors; touch visuals remain unchanged. */
+@media (hover:hover) and (pointer:fine){
+ .atlas :is(.houseCard,.planetCardNew,.factionTile){transition:border-color var(--ds-motion-fast,150ms),background-color var(--ds-motion-fast,150ms);transform:none;filter:none}
+ .atlas :is(.houseCard,.planetCardNew,.factionTile):is(:hover,[data-selected="true"]){transform:none;filter:none;box-shadow:none}
+ .atlas .houseCard:hover>svg,.atlas .factionTile:hover .factionIcon>svg{scale:1;filter:none}
+ .floatingLore{width:min(320px,calc(100vw - 24px));padding:16px;border-radius:var(--ds-radius-md,12px);border:1px solid #454b54;background:#22262cf7;backdrop-filter:blur(var(--ds-tooltip-blur,10px));-webkit-backdrop-filter:blur(var(--ds-tooltip-blur,10px));box-shadow:0 6px 20px #0005;text-shadow:none;animation:ddLoreEnter 120ms ease-out}
+ .floatingLore h3{font:600 16px/1.35 var(--ds-font-heading,Outfit,sans-serif)}
+ .floatingLore p{color:#e1e2e6;font:400 14px/1.5 var(--ds-font-body,Arial,sans-serif)}
+ .floatingLore dt,.floatingLore a{color:#e0bc85}
+}
+@keyframes ddLoreEnter{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.floatingLore{animation:none}}
+@media(prefers-reduced-transparency:reduce),(forced-colors:active){.floatingLore{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--dd-surface,#22262c)}}
+@media(max-width:640px){.atlas.exploreFlow,.editorialSplit{gap:var(--ds-space-8,32px)}}

@@ -1,4 +1,5 @@
 import Spoiler from "./Spoiler";
+import {safeCharacterSummary} from "@/lib/safe-editorial-summary";
 import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import Link from "next/link";
@@ -25,12 +26,13 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/>{protect&&<SpoilerAlert locale={locale}/>}</div>
  {!protect&&<div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>}
  </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ {protect&&<p>{safeCharacterSummary(slug,locale)}</p>}
  <Spoiler key={slug} enabled={protect} locale={locale} label={world==="delicious-in-dungeon"&&slug==="character-marcille"?t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1"):undefined}>
  {protect&&<strong>{person.affiliation}</strong>}
  <p>{person.body}</p>{person.more&&<><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2>{slug==="character-guneyin-kahramani"?<details><summary>{t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1")}</summary><p>{person.more}</p></details>:<p>{person.more}</p>}</>}
  {protect&&linked.map(r=><p key={r.href}><Link href={r.href}>{r.title} ↗</Link></p>)}
  </Spoiler>
  <h2>{t("Hikâyeyi takip et","Follow the story","Der Geschichte folgen")}</h2>
- {reading.map(r=><details key={r.slug}><summary>{r.title} {isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</summary><p>{r.body}</p><Link className="dd-text-link" href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} ↗</Link></details>)}
+ {reading.map(r=><details key={r.slug}><summary>{r.title} {isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</summary><Spoiler enabled={isSpoiler(r.href)} locale={locale}><p>{r.body}</p></Spoiler><Link className="dd-text-link" href={r.href}>{t("Devamını oku","Read more","Weiterlesen")} ↗</Link></details>)}
  </article></div></div></div>
 }

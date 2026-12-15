@@ -45,3 +45,8 @@
 .introPanel .story:has(p:only-child){grid-template-columns:1fr}.introPanel .story:has(p:only-child):after{display:none}
 .introPanel .story p:first-child:first-letter{font-weight:800}
 .introPanel .facts summary{width:100%;box-sizing:border-box;border-radius:9px;min-height:40px}
+
+/* DDDL: editorial surfaces, no decorative glow on standard headings/cards. */
+.deck .card{border-radius:var(--ds-radius-lg,16px);background:var(--dd-surface,#191e26)}
+.wrap.introPanel{border-radius:var(--ds-radius-lg,16px);background:var(--dd-surface,#191e26);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+:global([data-world="harry-potter"]) .wrap .row h3{background-image:none;color:var(--hogwarts-gold,#e8c575)!important;-webkit-text-fill-color:currentColor;text-shadow:none;filter:none}
