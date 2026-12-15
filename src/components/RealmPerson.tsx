@@ -1,5 +1,5 @@
 import Spoiler from "./Spoiler";
-import {safeCharacterSummary} from "@/lib/safe-editorial-summary";
+import {safeCharacterSummary,safeCharacterTitle} from "@/lib/safe-editorial-summary";
 import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import Link from "next/link";
@@ -22,7 +22,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  <Link className="dd-text-link" href={hub+"#characters"}>← {t("Karakterler","Characters","Figuren")}</Link>
  <div className={s.profile}><aside className={s.identity}>
  <div className={s.idTop}><div className={s.idPhoto}>{image&&<Image src={image} fill priority sizes="170px" alt="" className="object-cover"/>}</div>
- <div className={s.idFacts}><h1>{person.title}</h1>{!protect&&<><small>{t("Bağlantı","Connection","Verbindung")}</small><p>{person.affiliation}</p></>}</div></div>
+ <div className={s.idFacts}><h1>{safeCharacterTitle(slug,person.title,locale)}</h1>{!protect&&<><small>{t("Bağlantı","Connection","Verbindung")}</small><p>{person.affiliation}</p></>}</div></div>
  <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/>{protect&&<SpoilerAlert locale={locale}/>}</div>
  {!protect&&<div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>}
  </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">
