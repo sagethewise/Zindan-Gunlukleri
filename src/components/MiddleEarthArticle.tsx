@@ -71,7 +71,23 @@ export default function MiddleEarthArticle({locale,slug,hub}:{locale:Locale;slug
     return <section key={j}><h3>{name}</h3><Spoiler locale={locale}>{sectionHtml(p)}</Spoiler></section>;
    })}</section>;
   }
-  const critical=(slug==="silmarils"&&i>0)||(slug==="ainulindale"&&(i===3||i===4))||(slug==="numenor"&&i>=2)||(slug==="ucuncu-cag"&&i>0)||(slug==="karakterler"&&(i===0||i===7));
+  if(i===0&&(slug==="numenor"||slug==="karakterler")){
+   return <section key={i}><p>{a.summary}</p><Spoiler locale={locale} label={t("Önceki çağlarla bağlantılar","Connections with earlier ages","Verbindungen zu früheren Zeitaltern")}>{sectionHtml(body)}</Spoiler></section>;
+  }
+  if(slug==="numenor"&&i===3){
+   const [founding,...later]=body.split(/(?=^### )/m);
+   const [lineage,...culture]=founding.split(/\n\s*\n/);
+   return <section key={i}><h2 id={"middle-earth-"+i}>{t("Númenor uygarlığı","Civilisation of Númenor","Die Kultur Númenors")}</h2>{sectionHtml(culture.join("\n\n"))}<Spoiler locale={locale} label={t("Kuruluş ve kraliyet soyu","Foundation and royal lineage","Gründung und Königsgeschlecht")}>{sectionHtml(lineage)}</Spoiler>{later.length>0&&<Spoiler locale={locale} label={t("Númenor'un kaderi","The fate of Númenor","Númenors Schicksal")}>{sectionHtml(later.join("\n\n"))}</Spoiler>}</section>;
+  }
+  if(slug==="ucuncu-cag"&&i>0){
+   const heads=[t("Istari ve Yüzük'ün tarihi","The Istari and the history of the Ring","Die Istari und die Geschichte des Rings"),t("Kuzey krallıkları ve Rohan","Northern realms and Rohan","Die nördlichen Reiche und Rohan"),t("Erebor Seferi","The Quest of Erebor","Die Fahrt zum Erebor"),t("Yüzük Savaşı","The War of the Ring","Der Ringkrieg"),t("Dördüncü Çağ","The Fourth Age","Das Vierte Zeitalter")];
+   return <section key={i}><h2 id={"middle-earth-"+i}>{heads[i-1]??t("Kronoloji","Chronology","Chronologie")}</h2>{i===1&&<p>{t("Beş Büyücü: Gandalf, Saruman, Radagast ve iki Mavi Büyücü.","The Five Wizards: Gandalf, Saruman, Radagast and the two Blue Wizards.","Die fünf Zauberer: Gandalf, Saruman, Radagast und die beiden Blauen Zauberer.")}</p>}<Spoiler locale={locale}>{sectionHtml(body)}</Spoiler></section>;
+  }
+  if(slug==="cografya-buyu"&&i===1){
+   const pieces=body.split(/\n(?=- \*\*)/);
+   return <section key={i}><h2 id={"middle-earth-"+i}>{heading}</h2>{sectionHtml(pieces.slice(0,2).join("\n"))}{pieces.slice(2).map((part,j)=><Spoiler key={j} locale={locale}>{sectionHtml(part)}</Spoiler>)}</section>;
+  }
+  const critical=(slug==="silmarils"&&i>0)||(slug==="ainulindale"&&(i===3||i===4))||(slug==="numenor"&&i>=2)||(slug==="karakterler"&&i===7);
   if(critical)return <Spoiler key={i} locale={locale} label={label(i)}>{heading&&<h2 id={"middle-earth-"+i}>{heading}</h2>}{sectionHtml(body)}</Spoiler>;
   if(slug==="numenor"&&i===1){const pieces=body.split(/\n(?=- \*\*Rivendell|- \*\*Bruchtal|- \*\*Ayrıkvadi)/);return <section key={i}><h2 id={"middle-earth-"+i}>{heading}</h2>{sectionHtml(pieces[0])}{pieces[1]&&<Spoiler locale={locale}>{sectionHtml(pieces[1])}</Spoiler>}</section>}
   // Isolate later-story revelations embedded in otherwise introductory race lore.
