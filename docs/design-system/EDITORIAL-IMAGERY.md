@@ -1,0 +1,2 @@
+# Editorial imagery
+Use distinct, accurate subject-specific illustrations; no repetitive stock-like compositions or text baked into images. Official covers, posters, screenshots and cast photos retain original appearance; check reuse rights, source and attribution. Avoid misleading depictions. Use safe thumbnails and alt text; spoiler imagery must be gated. Localize alt text TR/EN/DE; decorative assets use empty alt. Record provenance, focal point and usage.

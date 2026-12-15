@@ -1,0 +1,2 @@
+# Overlay architecture
+Reuse portal-based floating panel; shared manager with active ID, anchor, modality, warm state and timer cleanup. Use stable event handlers and listeners, requestAnimationFrame coalescing for geometry when needed, ResizeObserver for content changes, viewport collision and disconnected-anchor handling. Only one active overlay; no stale placement or state on switching. Avoid new dependencies unless necessary. Interactive popover focus/escape/outside behavior differs from text tooltip. Preserve mobile pinned interaction and test hybrid input devices.

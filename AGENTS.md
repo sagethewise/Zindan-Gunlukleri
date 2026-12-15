@@ -1,0 +1,2 @@
+# Repository UI governance
+For all UI, imagery, editorial spoiler and interaction work, read docs/design-system/UI-RULESET.md and relevant sibling standards. Reuse existing tokens/components; preserve working mobile behavior; document exceptions and run UI-REVIEW-CHECKLIST.md before preview approval. Never deploy production without explicit approval. Do not claim tests were run when they were not.

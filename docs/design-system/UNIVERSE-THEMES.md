@@ -1,0 +1,2 @@
+# Universe themes
+Accent candidates (not approved replacements): Dune #C39A62/#826044; Star Wars #7E9EBD/#B64D4D; Middle-earth #B5A16B/#657C58; Hogwarts #A48CB9/#B59A62; Warcraft #C3A15B/#617F9C; Frieren #91B5A5/#A6A9C6; Black Clover #B54F59/#96959C; Delicious in Dungeon #C2AA72/#859267; Diablo #AD4545/#9C8061. Use accent on selection, meaningful icon, links and exceptional details, not every surface. Semantic warning/error colors remain independent. Preserve Dune reference quality and Hogwarts watercolor work; migration per universe with preview.

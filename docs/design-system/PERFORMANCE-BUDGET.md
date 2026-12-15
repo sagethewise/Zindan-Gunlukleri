@@ -1,0 +1,2 @@
+# Performance
+Field targets at 75th percentile: LCP <=2.5s, CLS <=0.1, INP <=200ms. Suggested WebP budgets hero250–450KB, content80–150KB, thumbnail30–80KB, SVG <10KB; quality exceptions documented. No hover-triggered content fetch; tooltip frame target ~16.7ms on 60Hz, measure long tasks and rendering with browser trace, not assumed from source. Use responsive assets, CDN cache, font optimization and reserved dimensions. Desktop test rapid card traversal and compare blur enabled/disabled. No claim of passing without measurements.

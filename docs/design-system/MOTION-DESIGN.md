@@ -1,0 +1,2 @@
+# Motion
+Default hover/button 150ms, tooltip initial 120ms, content swap <=80ms, spoiler 220ms, accordion/modal 250ms, drawer300ms, exceptional hero 400–600ms. Prefer opacity/transform, no transition:all, animated blur, width/height transitions, perpetual gradients or mouse-following decoration. Rich-tooltip anchor cards stay geometrically stable. Reduced motion disables nonessential animation. Animate only where informative; preserve layout.
