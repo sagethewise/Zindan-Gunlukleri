@@ -10,7 +10,7 @@
 .archive[data-theme=middle-earth] .header{border-bottom:1px solid #d8c7901a}
 .archive[data-theme=hogwarts] .header{margin:0 0 14px;padding:8px 18px 20px;gap:8px;border:0;border-bottom:1px solid #f1cda51a;border-radius:0;background:transparent!important;box-shadow:none!important}
 .archive[data-theme=hogwarts] .header .eyebrow{color:#e0bd91!important;letter-spacing:.13em}
-.archive[data-theme=hogwarts] .header h2{font-family:"Segoe Script","Apple Chancery","Bradley Hand","Lucida Handwriting","URW Chancery L",Georgia,serif!important;font-size:clamp(24px,3cqw,40px)!important;font-weight:500!important;font-style:italic;letter-spacing:-.035em;color:#43332a!important;text-shadow:none}
+.archive[data-theme=hogwarts] .header h2{font-family:"Segoe Script","Apple Chancery","Bradley Hand","Lucida Handwriting","URW Chancery L",Georgia,serif!important;font-size:clamp(24px,3cqw,40px)!important;font-weight:500!important;font-style:italic;letter-spacing:-.035em;color:#f1dbc0!important;text-shadow:0 1px 2px #0005}
 .archive[data-theme=hogwarts] .ornament{color:#d3af84}
 .archive[data-theme=hogwarts] .intro p:first-child::first-letter{font-style:italic;color:#efc996!important}
 .archive .facts{margin:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
