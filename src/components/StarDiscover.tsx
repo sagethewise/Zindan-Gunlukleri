@@ -1,5 +1,6 @@
 import {trackEditorial} from "@/lib/editorial-analytics";
 import RealmIntro from "./RealmIntro";
+import RealmGuidePreview from "./RealmGuidePreview";
 import WorldTimeline,{SpoilerAlert} from "./WorldTimeline";
 import {useRef,useState,useId,useEffect,useLayoutEffect,useCallback} from "react";
 import {createPortal} from "react-dom";
@@ -80,6 +81,7 @@ export default function StarDiscover({locale,rows,jump,view="",world="star-wars"
  {label:t("Klasik çizgi filmler","Vintage cartoons","Klassische Zeichentrickserien"),stops:[["droids-ewoks","Droids & Ewoks"],["clone-wars-2003","Clone Wars (2003)"]],sequence:false}
  ].map(route=><article className={s.watchCollection} key={route.label}><h3>{route.label}</h3><div className={s.watchInline}>{route.stops.map(([slug,label],i)=>{const r=rows.find(x=>x.href.endsWith("/"+slug));return <span className={s.watchInlineStep} key={slug}>{i>0&&(route.sequence?<ArrowRight className={s.watchSeparator} size={12} aria-hidden/>:<span className={s.watchSeparator} aria-hidden>·</span>)}{r?<Link href={r.href} title={r.title}>{label}</Link>:<span className={s.watchUnlinked}>{label}</span>}</span>})}</div></article>)}</div>
 
+ <RealmGuidePreview locale={locale} rows={rows.filter(r=>r.group===2)} characterLink/>
  <h2><a href="#news">{t("Son gelişmeler","Latest news","Aktuelles")} ↗</a></h2><div className={s.news}>{rows.filter(r=>r.group===1).slice(0,3).map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>
  <h2>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2>
  <div className={s.grid}>{routes.map(([name,body],i)=>{const Icon=[Film,Tv,Clapperboard,BookOpen,Gamepad2,Compass][i];return <button key={name} className={s.route} style={{backgroundImage:"linear-gradient(0deg,#080f1aff,#09121d55),url(/images/sw/"+[3,1,7,10,11,5][i]+".webp)"}} onClick={()=>jump([4,5,6,3,7,2][i])}><Icon/><strong>{name} <ArrowRight size={17}/></strong>{body}</button>})}</div></>}{tooltip}</div>

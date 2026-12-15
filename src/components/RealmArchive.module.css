@@ -41,3 +41,5 @@
 @supports ((background-clip:text) or (-webkit-background-clip:text)){
  .archive[data-theme="hogwarts"] .header h2{background-image:var(--hogwarts-gilding,linear-gradient(180deg,#fff1c6,#d9ad55 65%,#f5d995));background-clip:text;-webkit-background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 0 6px #d7ae4729)}
 }
+
+.archive[data-theme=generic] .header h2{color:var(--archive-accent)!important}.archive[data-theme=generic] .ornament{color:var(--archive-accent)}.archive[data-theme=generic] .header{border-bottom:1px solid #ffffff12}.intro:has(p:only-child){grid-template-columns:1fr}

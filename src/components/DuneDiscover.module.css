@@ -264,3 +264,14 @@
 .hogwartsGuideGrid .hogwartsGuideLink strong{font-size:16px;color:#fff7e8}
 @media(min-width:1100px){.hogwartsGuideLibrary .hogwartsGuideGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.hogwartsGuideGrid .hogwartsGuideLink{min-height:205px}}
 @media(max-width:620px){.hogwartsGuideLibrary .hogwartsGuideGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hogwartsGuideGrid .hogwartsGuideLink{min-height:160px;padding:10px}.hogwartsGuideGrid .hogwartsGuideLink strong{font-size:13px}.hogwartsGuideLibrary .panelHeading{align-items:flex-start;flex-wrap:wrap}}
+
+/* Shared compact explore previews and full lore directories. */
+.atlas .sharedGuidePreview,.atlas .sharedFactionPanel{padding:10px 0 16px;border:0;background:none;box-shadow:none}
+.sharedGuidePreview .panelHeading h2,.sharedFactionPanel .panelHeading h2{display:flex;align-items:center;gap:9px;color:var(--hub-accent,#edbd83)}
+.previewActions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.sharedGuidePreview .sharedGuideGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.sharedGuideGrid .sharedGuideCard{position:relative;min-height:150px;background:#14141c;padding:12px;text-decoration:none!important;gap:4px}
+.sharedGuideGrid .sharedGuideCard strong{font-size:15px;color:#fff7eb}
+.sharedFactionPanel .guideLoreCard:not(.hogwartsEmblemCard){min-height:136px}
+@media(max-width:900px){.sharedGuidePreview .sharedGuideGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sharedGuidePreview .panelHeading,.sharedFactionPanel .panelHeading{flex-wrap:wrap;align-items:flex-start}.sharedGuidePreview .sharedGuideGrid{gap:8px}.sharedGuideGrid .sharedGuideCard{min-height:120px;padding:10px}.sharedGuideGrid .sharedGuideCard strong{font-size:13px}.previewActions{gap:10px}}

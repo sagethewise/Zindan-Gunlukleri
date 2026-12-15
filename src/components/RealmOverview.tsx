@@ -1,4 +1,5 @@
 import Image from "next/image";
+import RealmArchive from "./RealmArchive";
 import {hogwartsArticleImages} from "@/lib/hogwarts-media";
 import type {Locale} from "@/lib/i18n";
 import {SpoilerAlert} from "./WorldTimeline";
@@ -14,6 +15,8 @@ export default function RealmOverview({hub,intro,facts,topics,articles,clover,lo
  const hogwarts=hub.endsWith("/harry-potter");
  const icons=meshi?[Mountain,Sparkles,CookingPot,Users]:clover?[Castle,BookOpen,Swords,TreeDeciduous]:[Sparkles,Map,Scale,GraduationCap];
  const Crest=hogwarts?Castle:meshi?CookingPot:clover?Compass:Flower2;
+ const world=hub.split("/").pop()??"";
+ if(introOnly)return <RealmArchive world={world} locale={locale} content={{heading:heading??(meshi?"Altın Krallık’ın derinliklerinde":clover?"Yonca Krallığı’nın ötesinde":"Himmel’in izinde"),intro,facts}}/>;
  return <section className={s.wrap+(introOnly?" "+s.introPanel:"")} aria-labelledby={compact?"realm-topics":"realm-intro"}>
  {!compact&&<><header className={s.title}><Crest aria-hidden size={28}/><h2 id="realm-intro">{heading??(meshi?"Altın Krallık’ın derinliklerinde":clover?"Yonca Krallığı’nın ötesinde":"Himmel’in izinde")}</h2></header>
  <div className={s.story}>{intro.map(p=><p key={p}>{p}</p>)}</div>
