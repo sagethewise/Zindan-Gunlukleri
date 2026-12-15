@@ -1,7 +1,6 @@
 import Link from "next/link";
 import {ArrowLeft,ArrowRight,BookOpen} from "lucide-react";
 import {isSpoiler} from "@/lib/spoilers";
-import {SpoilerAlert} from "./WorldTimeline";
 import type {Locale} from "@/lib/i18n";
 import s from "./LorePager.module.css";
 type Item={slug:string;title:string;href:string;body?:string};
@@ -14,7 +13,7 @@ export default function LorePager({locale,items,slug,back}:{locale:Locale;items:
  const Arrow=forward?ArrowRight:ArrowLeft;
  return <Link className={s.card} data-direction={forward?"next":"previous"} href={item.href} rel={forward?"next":"prev"}>
  <span className={s.arrow}><Arrow size={20} strokeWidth={1.65}/></span>
- <span className={s.copy}><small>{forward?t("Sonraki yazı","Next article","Nächster Beitrag"):t("Önceki yazı","Previous article","Vorheriger Beitrag")}</small><strong>{item.title}</strong>{isSpoiler(item.href)&&<SpoilerAlert locale={locale}/>}</span></Link>
+ <span className={s.copy}><span className={s.meta}><small>{forward?t("Sonraki yazı","Next article","Nächster Beitrag"):t("Önceki yazı","Previous article","Vorheriger Beitrag")}</small>{isSpoiler(item.href)&&<span className={s.badge}>{t("Spoiler içerir","Spoiler alert","Spoilerwarnung")}</span>}</span><strong title={item.title}>{item.title}</strong></span></Link>
  };
  return <nav aria-label={t("Lore okuma sırası","Lore reading order","Lore-Lesereihenfolge")} className={s.pager}>
  <div className={s.header}><span><BookOpen size={17}/>{t("Okuma yolculuğu","Reading journey","Lesereise")}</span><span className={s.count}>{String(index+1).padStart(2,"0")} / {String(items.length).padStart(2,"0")}</span></div>
