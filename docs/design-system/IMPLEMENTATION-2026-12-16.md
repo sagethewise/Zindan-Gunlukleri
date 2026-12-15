@@ -1,2 +1,5 @@
 # First implementation batch
 Source changes: shared Dune/StarDiscover overlay hook; stable desktop card hover, reduced overlay blur and radius, cold/warm timing and coalesced positioning; existing click pin retained. Native spoiler disclosure defers rendering protected children; safe summary outside disclosure with four curated character examples and conservative localized fallback. Related flagged article bodies gated. Existing palette and 1600px container preserved; 20/40 spacing tokens added; neutral overview surfaces. No new imagery generated or migrated. Generic safe summaries are interim and must be replaced by individually reviewed editorial copy; titles, thumbnails, metadata and all other spoiler surfaces still need review. No browser/build validation at commit time. No production deployment.
+
+## Batch 2
+Vercel commit status success for 6af6d3f1aa4c9b83c84d917c3660f236217c627c. Added 50 individually authored introductory TR/EN/DE character summaries covering the base cast. Extended anime characters still use conservative fallback pending review. No browser validation or production promotion.
