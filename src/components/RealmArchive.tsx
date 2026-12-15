@@ -15,7 +15,11 @@ export default function RealmArchive({world,locale}:{world:string;locale:Locale}
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  return <section className={s.archive} data-theme={middle?"middle-earth":"hogwarts"} aria-labelledby="archive-heading">
  <div className={s.glass}>
- <header className={s.header}><span className={s.eyebrow}>{middle?<Leaf size={14} strokeWidth={1.5} aria-hidden/>:<Feather size={14} strokeWidth={1.5} aria-hidden/>}{middle?t("Kadim çağların kayıtları","Chronicles of the ancient ages","Chroniken der alten Zeitalter"):t("Büyücülük arşivleri","Wizarding archives","Archive der Zauberwelt")}</span><h2 id="archive-heading">{data.heading}</h2></header>
+ <header className={s.header}>
+ <span className={s.eyebrow}>{middle?t("Kadim çağların kayıtları","Chronicles of the ancient ages","Chroniken der alten Zeitalter"):t("Büyücülük arşivleri","Wizarding archives","Archive der Zauberwelt")}</span>
+ <h2 id="archive-heading">{data.heading}</h2>
+ <div className={s.ornament} aria-hidden="true"><span/>{middle?<Leaf size={18} strokeWidth={1.5}/>:<Feather size={21} strokeWidth={1.35}/>}<span/></div>
+ </header>
  <details className={s.facts} open>
  <summary><ScrollText size={19} aria-hidden/><strong>{t("Diyar künyesi","World at a glance","Die Welt im Überblick")}</strong><ChevronDown size={19} className={s.chevron} aria-hidden/></summary>
  <dl>{data.facts.map(([name,value])=><div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}</dl>
