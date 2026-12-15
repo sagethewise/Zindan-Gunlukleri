@@ -1,3 +1,4 @@
+import {middleEarthPack} from "@/lib/middle-earth-pack";
 import {hogwartsHub} from "@/lib/hogwarts-content";
 import {meshiHub} from "@/lib/meshiHub";
 import {cloverHub} from "@/lib/cloverHub";
@@ -10,7 +11,11 @@ export function generateStaticParams(){return worldParams()}
 type Props={params:Promise<{id:string;world:string}>};
 export async function generateMetadata({params}:Props){
  const {id,world}=await params;
- if(id==="fantastik"&&world==="harry-potter"){
+ if(id==="fantastik"&&world==="lord-of-the-rings"){
+  const info=middleEarthPack("tr").hub,suffix="/hub/fantastik/lord-of-the-rings";
+  return {...pageMetadata({title:info.seo,description:info.description,locale:"tr",path:universePaths.tr+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),image:"/images/universes/lord-of-the-rings.webp"}),title:{absolute:info.seo}};
+ }
+  if(id==="fantastik"&&world==="harry-potter"){
  const suffix="/hub/fantastik/harry-potter";
  return {...pageMetadata({title:hogwartsHub.seo,description:hogwartsHub.description,locale:"tr",path:universePaths.tr+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),image:"/images/universes/harry-potter.webp"}),title:{absolute:hogwartsHub.seo}};
  }

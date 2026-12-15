@@ -1,3 +1,4 @@
+import {middleEarthPack} from "./middle-earth-pack";
 import {hogwartsArticles} from "./hogwarts-content";
 import {localizedBooks} from "@/lib/anime/books";
 import {meshiBooks} from "./meshiBooks";
@@ -91,6 +92,14 @@ export function guide(world:string,locale:Locale){
  data[i].push(item);
  });
  if(world==="frieren"&&locale==="tr")for(const b of books)data[i].push(row(b.slug,1,0,b.title,b.description,b.lines[0]));
+ if(i===1){
+  const pack=middleEarthPack(locale);
+  pack.articles.forEach((a,k)=>{
+   const existing=data[i].findIndex(r=>r.slug===a.slug);
+   const item=row(a.slug,1,[3,0,1][k],a.title,a.summary,a.summary);
+   if(existing>=0){item.image=data[i][existing].image;data[i][existing]=item;}else data[i].push(item);
+  });
+ }
  if(i===0&&locale==="tr"){
   for(const a of hogwartsArticles){
    const item=row(a.slug,1,0,a.title,a.description,a.description);
