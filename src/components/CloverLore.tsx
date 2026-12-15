@@ -6,8 +6,8 @@ import {cloverHub} from "@/lib/cloverHub";
 import {cloverCast} from "@/lib/cloverCast";
 import {Comparison} from "./FrierenLore";
 
-export function CloverOverview({hub}:{hub:string}){
- return <RealmOverview clover hub={hub} intro={cloverHub.intro} facts={cloverHub.facts.slice(1)} topics={cloverHub.topics} articles={cloverBooks}/>
+export function CloverOverview({hub,compact=false,introOnly=false}:{hub:string;compact?:boolean;introOnly?:boolean}){
+ return <RealmOverview compact={compact} introOnly={introOnly} clover hub={hub} intro={cloverHub.intro} facts={cloverHub.facts.slice(1)} topics={cloverHub.topics} articles={cloverBooks}/>
 }
 
 const terms=[

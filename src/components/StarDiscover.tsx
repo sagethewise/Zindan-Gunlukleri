@@ -1,4 +1,5 @@
 import {trackEditorial} from "@/lib/editorial-analytics";
+import RealmIntro from "./RealmIntro";
 import WorldTimeline,{SpoilerAlert} from "./WorldTimeline";
 import {useRef,useState,useId,useEffect,useLayoutEffect,useCallback} from "react";
 import {createPortal} from "react-dom";
@@ -63,6 +64,7 @@ export default function StarDiscover({locale,rows,jump,view="",world="star-wars"
  return <button type="button" key={name} className={s.factionTile} data-tone={i%5} data-selected={tip?.id===name} style={{"--scene":"url("+row?.image+")"} as React.CSSProperties} {...bind({id:name,name,summary,body,href:row?.href})}><span className={s.factionIcon}><Icon/></span><h3>{name}</h3>{(world==="lord-of-the-rings"||world==="harry-potter"||world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&<SpoilerAlert locale={locale}/>}{summary&&<small>{summary}</small>}</button>})}</div></section>{tooltip}</div>
  }
  return <div className={s.atlas+" "+s.starAtlas}>
+ {!view&&<><RealmIntro world="star-wars" locale={locale} hub={rows[0].href.split("/").slice(0,-1).join("/")}/><WorldTimeline world="star-wars" locale={locale} rows={rows}/></>}
 {!view&&<> <section className={s.realmPanel}><div className={s.panelHeading}><h2><Compass size={23}/>{t("Galaksinin güçleri","Galactic factions","Mächte der Galaxis")}</h2><button type="button" onClick={()=>{location.hash="powers";document.getElementById("articles")?.scrollIntoView()}}>{t("Tüm organizasyonlar","All organizations","Alle Organisationen")} <ArrowRight size={14}/></button></div>
  <div className={s.houseDeck}>{factions.map(([label,id],i)=><button type="button" key={label} className={s.houseCard+" "+s.starFactionCard} data-selected={tip?.id==="faction"+i} style={{backgroundImage:"linear-gradient(0deg,#070c14fa,#070c1466 65%,#070c1422),url("+rows[id].image+")"}} {...bind({id:"faction"+i,name:label,summary:"",body:rows[id].body,href:rows[id].href})}><span className={s.starFactionMark}>{["✦","✧","✷"][i]}</span><strong>{label}</strong><span>{rows[id].title}</span></button>)}</div></section></>}
  <section className={s.planetPanel} style={{background:"none"}}><div className={s.panelHeading}><h2><Orbit size={24}/>{t("Gezegenler ve uydular","Planets and moons","Planeten und Monde")}</h2>{view?<span className={s.planetCount}>{places.length} {t("dünya","worlds","Welten")}</span>:<button type="button" onClick={()=>{location.hash="atlas";document.getElementById("articles")?.scrollIntoView()}}>{t("Tümünü gör","View all","Alle anzeigen")} <ArrowRight size={14}/></button>}</div>
@@ -78,7 +80,6 @@ export default function StarDiscover({locale,rows,jump,view="",world="star-wars"
  {label:t("Klasik çizgi filmler","Vintage cartoons","Klassische Zeichentrickserien"),stops:[["droids-ewoks","Droids & Ewoks"],["clone-wars-2003","Clone Wars (2003)"]],sequence:false}
  ].map(route=><article className={s.watchCollection} key={route.label}><h3>{route.label}</h3><div className={s.watchInline}>{route.stops.map(([slug,label],i)=>{const r=rows.find(x=>x.href.endsWith("/"+slug));return <span className={s.watchInlineStep} key={slug}>{i>0&&(route.sequence?<ArrowRight className={s.watchSeparator} size={12} aria-hidden/>:<span className={s.watchSeparator} aria-hidden>·</span>)}{r?<Link href={r.href} title={r.title}>{label}</Link>:<span className={s.watchUnlinked}>{label}</span>}</span>})}</div></article>)}</div>
 
- <WorldTimeline world="star-wars" locale={locale} rows={rows}/>
  <h2><a href="#news">{t("Son gelişmeler","Latest news","Aktuelles")} ↗</a></h2><div className={s.news}>{rows.filter(r=>r.group===1).slice(0,3).map(r=><Link href={r.href} key={r.href}><span style={{backgroundImage:"url("+r.image+")"}}/>{r.title}<ArrowRight size={17}/></Link>)}</div>
  <h2>{t("Nereden başlamalıyım?","Where to start","Wo anfangen?")}</h2>
  <div className={s.grid}>{routes.map(([name,body],i)=>{const Icon=[Film,Tv,Clapperboard,BookOpen,Gamepad2,Compass][i];return <button key={name} className={s.route} style={{backgroundImage:"linear-gradient(0deg,#080f1aff,#09121d55),url(/images/sw/"+[3,1,7,10,11,5][i]+".webp)"}} onClick={()=>jump([4,5,6,3,7,2][i])}><Icon/><strong>{name} <ArrowRight size={17}/></strong>{body}</button>})}</div></>}{tooltip}</div>

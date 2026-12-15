@@ -1,5 +1,13 @@
 import type {Locale} from "./i18n";
 export const timelineData:Record<string,[string,string,string,string,string,string,string,string,string,boolean][]>={
+ "warcraft":[
+ ["Birinci Savaş / First War / Erster Krieg","Kara Geçit’in açılması","Opening of the Dark Portal","Öffnung des Dunklen Portals","Orklar Kara Geçit üzerinden Azeroth’a ulaşır; Stormwind ile çatışma Birinci Savaş’ın temelini oluşturur.","Orcs reach Azeroth through the Dark Portal; conflict with Stormwind forms the basis of the First War.","Orcs erreichen Azeroth durch das Dunkle Portal; der Konflikt mit Sturmwind bildet die Grundlage des Ersten Krieges.","","Warcraft: Orcs & Humans",false],
+ ["İkinci Savaş / Second War / Zweiter Krieg","İttifak ve Horde","Alliance and Horde","Allianz und Horde","Savaş Azeroth’un kuzeyindeki krallıklara yayılır; Lordaeron İttifakı Horde ile karşı karşıya gelir.","War spreads to the northern kingdoms; the Alliance of Lordaeron faces the Horde.","Der Krieg breitet sich in die nördlichen Königreiche aus; die Allianz von Lordaeron steht der Horde gegenüber.","","Warcraft II: Tides of Darkness",false],
+ ["Üçüncü Savaş / Third War / Dritter Krieg","Lordaeron ve Stratholme","Lordaeron and Stratholme","Lordaeron und Stratholme","Ölümsüz vebası Lordaeron’u tehdit eder. Arthas’ın Stratholme’daki kararı hikâyenin dönüm noktalarından biridir.","The undead plague threatens Lordaeron. Arthas’s decision at Stratholme is a turning point in the story.","Die Seuche der Untoten bedroht Lordaeron. Arthas’ Entscheidung in Stratholme ist ein Wendepunkt der Geschichte.","stratholme","Warcraft III: Reign of Chaos",true],
+ ["Üçüncü Savaş / Third War / Dritter Krieg","Quel’Thalas","Quel’Thalas","Quel’Thalas","Arthas’ın Quel’Thalas’a ilerleyişi ve Sylvanas’ın direnişi, bölgenin tarihini değiştirir.","Arthas’s advance into Quel’Thalas and Sylvanas’s resistance change the region’s history.","Arthas’ Vormarsch nach Quel’Thalas und Sylvanas’ Widerstand verändern die Geschichte der Region.","sylvanas","Warcraft III: Reign of Chaos",true],
+ ["Sonraki dönem / Later era / Spätere Epoche","World of Warcraft","World of Warcraft","World of Warcraft","Azeroth’un hikâyesi farklı bölgeler ve genişleme paketleri boyunca devam eder.","Azeroth’s story continues across regions and expansions.","Azeroths Geschichte setzt sich in verschiedenen Regionen und Erweiterungen fort.","","World of Warcraft",false]
+ ],
+
   "harry-potter": [
     [
       "yaklaşık 990 / c. 990 / um 990",

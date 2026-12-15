@@ -1,6 +1,7 @@
 "use client";
 import {trackEditorial} from "@/lib/editorial-analytics";
 import {timelineEvents} from "@/lib/universe-timeline";
+import {hogwartsMedia} from "@/lib/hogwarts-media";
 import type {Locale} from "@/lib/i18n";
 import Link from "next/link";
 import {useState,useRef,useEffect} from "react";
@@ -8,8 +9,8 @@ import {Clock,Eye,BookOpen} from "lucide-react";
 import type {CSSProperties} from "react";
 
 export function SpoilerAlert({locale}:{locale:Locale}){return <span title={{tr:"Hikâyenin önemli ayrıntılarını içerir",en:"Contains plot details",de:"Enthält Handlungsdetails"}[locale]} style={{display:"inline-block",fontSize:10,fontWeight:600,lineHeight:1.3,padding:"2px 5px",borderRadius:4,alignSelf:"center",flexShrink:0,width:"fit-content",color:"#ffce9b",background:"#42271e",border:"1px solid #ba7849",whiteSpace:"nowrap"}}>{{tr:"Spoiler içerir",en:"Spoiler alert",de:"Spoilerwarnung"}[locale]}</span>}
-const themes:Record<string,string[]>={"lord-of-the-rings":["#d9bd83","#26382e","#111d19"],"harry-potter":["#dec0ff","#3a2b54","#1c162c"],dune:["#edbd83","#553724","#211a16"],"star-wars":["#91c9ff","#233c59","#101c2d"],frieren:["#b5e0d7","#294a49","#142a30"],"black-clover":["#f0a8a5","#512e3b","#281b29"],"delicious-in-dungeon":["#f2ca91","#51432c","#25251b"]};
-const fallbackArt:Record<string,string>={dune:"/images/dune/20.webp","star-wars":"/images/universes/star-wars.webp","lord-of-the-rings":"/images/universes/lord-of-the-rings.webp","harry-potter":"/images/universes/harry-potter.webp",frieren:"/images/universes/frieren.svg","black-clover":"/images/universes/black-clover.webp","delicious-in-dungeon":"/images/universes/delicious-in-dungeon.webp"};
+const themes:Record<string,string[]>={warcraft:["#e0c17c","#25354b","#141f30"],"lord-of-the-rings":["#d9bd83","#26382e","#111d19"],"harry-potter":["#dec0ff","#3a2b54","#1c162c"],dune:["#edbd83","#553724","#211a16"],"star-wars":["#91c9ff","#233c59","#101c2d"],frieren:["#b5e0d7","#294a49","#142a30"],"black-clover":["#f0a8a5","#512e3b","#281b29"],"delicious-in-dungeon":["#f2ca91","#51432c","#25251b"]};
+const fallbackArt:Record<string,string>={warcraft:"/images/wow1.jpeg",dune:"/images/dune/20.webp","star-wars":"/images/universes/star-wars.webp","lord-of-the-rings":"/images/universes/lord-of-the-rings.webp","harry-potter":"/images/universes/harry-potter.webp",frieren:"/images/universes/frieren.svg","black-clover":"/images/universes/black-clover.webp","delicious-in-dungeon":"/images/universes/delicious-in-dungeon.webp"};
 export function useDragRail(ref:{current:HTMLElement|null},selection:string|number){
  useEffect(()=>{
   const el=ref.current;if(!el)return;
@@ -55,7 +56,7 @@ export default function WorldTimeline({world,locale,rows=[]}:{world:string;local
  const [ink,panel,dark]=themes[world]??themes.dune;
  const fallback=fallbackArt[world]??fallbackArt.dune;
  const heading=world==="lord-of-the-rings"?t("Orta Dünya Kronolojisi","Middle-earth chronology","Chronologie Mittelerdes"):t("Evrenin kronolojisi","Chronology of the universe","Chronologie des Universums");
- const image=world==="harry-potter"&&event.slug==="hogwarts"?"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/great-hall.webp":!event.spoiler&&row?.image?row.image:fallback;
+ const image=world==="harry-potter"&&event.slug==="hogwarts"?hogwartsMedia.greatHall:!event.spoiler&&row?.image?row.image:fallback;
  return <section className="dd-chronicle" style={{"--chronicle-ink":ink,"--chronicle-panel":panel,"--chronicle-dark":dark} as CSSProperties} aria-label={t("Kronoloji","Timeline","Chronologie")}>
  <div className="dd-chronicle-heading"><div><h2><Clock size={30} aria-hidden/> {heading}</h2><p>{world==="lord-of-the-rings"?t("Yaratılıştan Yüzük Savaşı'na uzanan Orta Dünya'nın başlıca dönemleri.","From creation to the War of the Ring, explore the ages of Middle-earth.","Von der Schöpfung bis zum Ringkrieg: die Zeitalter Mittelerdes."):t("Bir dönemi seç, hikâyenin nasıl şekillendiğini keşfet.","Choose an era and discover how the story unfolded.","Wähle eine Epoche und entdecke ihre Geschichte.")}</p></div></div>
  <div className="dd-chronicle-navigation" style={{display:"block",minWidth:0}}>

@@ -1,0 +1,19 @@
+import RealmOverview from "./RealmOverview";
+import type {Locale} from "@/lib/i18n";
+export default function RealmIntro({world,locale,hub}:{world:string;locale:Locale;hub:string}){
+ const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
+ const info=world==="dune"?{
+ heading:t("İmparatorluk ve Arrakis","The Imperium and Arrakis","Das Imperium und Arrakis"),
+ intro:[t("Baharatın kontrolü, hanedanlar arasındaki güç mücadelesinin merkezindedir. Arrakis, İmparatorluğun siyasi ve ekonomik dengesinde belirleyici bir yere sahiptir.","Control of spice lies at the heart of the struggle between the great houses. Arrakis plays a decisive role in the political and economic balance of the Imperium.","Die Kontrolle über das Gewürz steht im Zentrum des Machtkampfs der Großen Häuser. Arrakis spielt eine entscheidende Rolle im politischen und wirtschaftlichen Gleichgewicht des Imperiums.")],
+ facts:[[t("Tür","Genre","Genre"),t("Bilim kurgu","Science fiction","Science-Fiction")],[t("Ana çatışma","Central conflict","Zentraler Konflikt"),t("Baharat, iktidar ve hanedan rekabeti","Spice, power and rival houses","Gewürz, Macht und rivalisierende Häuser")],[t("Öne çıkan dünyalar","Key worlds","Schauplätze"),"Arrakis, Caladan, Giedi Prime"],[t("Hanedanlar","Great houses","Große Häuser"),"Atreides · Harkonnen · Corrino"],[t("Kurumlar","Institutions","Institutionen"),"Bene Gesserit · Spacing Guild · CHOAM"]]
+ }:world==="star-wars"?{
+ heading:t("Uzak, çok uzak bir galaksi","A galaxy far, far away","Eine weit, weit entfernte Galaxis"),
+ intro:[t("Güç, Jedi ve Sith gelenekleri ile galaksinin siyasi mücadeleleri, farklı çağlarda anlatılan hikâyeleri birbirine bağlar. Bu rehber galaktik toplulukları, dünyaları ve anlatıların tarihsel sırasını keşfetmeye yardımcı olur.","The Force, the Jedi and Sith traditions, and political conflict across the galaxy connect stories set in different eras. Explore galactic factions, worlds and the order of their stories.","Die Macht, die Traditionen der Jedi und Sith sowie politische Konflikte verbinden Geschichten aus unterschiedlichen Epochen. Entdecke galaktische Gruppierungen, Welten und die Reihenfolge ihrer Geschichten.")],
+ facts:[[t("Tür","Genre","Genre"),t("Uzay operası, bilim kurgu","Space opera, science fiction","Space Opera, Science-Fiction")],[t("Ana temalar","Core themes","Zentrale Themen"),t("Güç, özgürlük ve galaktik iktidar","The Force, freedom and galactic power","Die Macht, Freiheit und galaktische Herrschaft")],[t("Topluluklar","Orders and factions","Orden und Gruppierungen"),t("Jedi, Sith, Cumhuriyet, İmparatorluk","Jedi, Sith, Republic, Empire","Jedi, Sith, Republik, Imperium")],[t("Öne çıkan dünyalar","Key worlds","Schauplätze"),"Tatooine · Coruscant · Naboo"]]
+ }:{
+ heading:t("Azeroth’un tarihi ve halkları","The history and peoples of Azeroth","Die Geschichte und Völker Azeroths"),
+ intro:[t("Azeroth’un tarihi, halkların, krallıkların ve büyülü güçlerin çatışmalarıyla şekillenir. Warcraft oyunları ve romanları farklı dönemlerin hikâyelerini anlatır.","Azeroth’s history is shaped by conflicts among peoples, kingdoms and magical powers. Warcraft games and novels tell stories from different eras.","Die Geschichte Azeroths wird durch Konflikte zwischen Völkern, Königreichen und magischen Mächten geprägt. Warcraft-Spiele und Romane erzählen Geschichten aus verschiedenen Epochen.")],
+ facts:[[t("Tür","Genre","Genre"),t("Yüksek fantezi","High fantasy","High Fantasy")],[t("Ana dünya","Principal world","Hauptwelt"),"Azeroth"],[t("Topluluklar","Factions","Fraktionen"),t("Alliance ve Horde","Alliance and Horde","Allianz und Horde")],[t("Öne çıkan bölgeler","Key regions","Schauplätze"),"Kalimdor · Eastern Kingdoms · Northrend"]]
+ };
+ return <RealmOverview {...info} hub={hub} locale={locale} topics={[]} articles={[]} introOnly/>;
+}

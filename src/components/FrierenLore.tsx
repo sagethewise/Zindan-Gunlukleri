@@ -3,8 +3,8 @@ import RealmOverview from "./RealmOverview";
 import Link from "next/link";
 import {books,overview,landscape} from "@/lib/frieren-tr";
 
-export function FrierenOverview({hub}:{hub:string}){
- return <RealmOverview hub={hub} intro={[overview,landscape]} articles={books} facts={[
+export function FrierenOverview({hub,compact=false,introOnly=false}:{hub:string;compact?:boolean;introOnly?:boolean}){
+ return <RealmOverview compact={compact} introOnly={introOnly} hub={hub} intro={[overview,landscape]} articles={books} facts={[
  ["Alt tür","Melankolik yüksek fantezi, yolculuk ve gündelik yaşam"],
  ["Ana çatışma","Elflerin uzun ömrü, insan hayatının geçiciliği ve süren iblis tehdidi"],
  ["Büyü sistemi","Görselleştirme, mana kapasitesi ve öğrenilen teknikler"],
