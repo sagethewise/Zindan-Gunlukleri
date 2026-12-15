@@ -96,7 +96,7 @@ export function guide(world:string,locale:Locale){
   const pack=middleEarthPack(locale);
   pack.articles.forEach((a,k)=>{
    const existing=data[i].findIndex(r=>r.slug===a.slug);
-   const item=row(a.slug,1,[3,0,1][k],a.title,a.summary,a.summary);
+   const item=row(a.slug,1,[3,0,1,3,2,0,1][k],a.title,a.summary,a.summary);
    if(existing>=0){item.image=data[i][existing].image;data[i][existing]=item;}else data[i].push(item);
   });
  }

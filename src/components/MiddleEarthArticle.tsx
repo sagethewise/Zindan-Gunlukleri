@@ -9,9 +9,9 @@ export default function MiddleEarthArticle({locale,slug,hub}:{locale:Locale;slug
  const a=middleEarthArticle(locale,slug);
  if(!a)return null;
  const pack=middleEarthPack(locale);
- const terms:Record<string,string[]>={ainulindale:["Eru Ilúvatar","Aulë","Yavanna","Oromë","Valar","Maiar","Melian","Melkor","Eönwë"],irklar:["Elfler","Cüceler","İnsanlar","Elves","Dwarves","Men","Elben","Zwerge","Menschen","Noldor","Sindar","Teleri","Edain"],silmarils:["Silmariller","Silmarils","Silmaril","Doriath","Glaurung","Ungoliant","Lúthien","Öfke Savaşı","War of Wrath","Krieg des Zorns"]};
+ const terms:Record<string,string[]>={ainulindale:["Eru Ilúvatar","Aulë","Yavanna","Oromë","Valar","Maiar","Melian","Melkor","Eönwë"],irklar:["Elfler","Cüceler","İnsanlar","Elves","Dwarves","Men","Elben","Zwerge","Menschen","Noldor","Sindar","Teleri","Edain"],silmarils:["Silmariller","Silmarils","Silmaril","Doriath","Glaurung","Ungoliant","Lúthien","Öfke Savaşı","War of Wrath","Krieg des Zorns"],numenor:["Númenor","Annatar","Celebrimbor","Eregion","Akallabêth","Elendil","Isildur","Narya","Nenya","Vilya","Son İttifak","Last Alliance","Letzte Bündnis"],"ucuncu-cag":["Gandalf","Saruman","Dol Guldur","Smaug","Shire","Auenland","Hobbit","Frodo","Yüzük Savaşı","War of the Ring","Ringkrieg","Angmar"],"cografya-buyu":["Palantír","Palantíri","palantíri","Mithril","mithril","Narsil","Andúril","Glamdring","Orcrist","Gurthang","Düz Yol","Straight Road","Gerade Weg","Mordor","Moria"],karakterler:["Galadriel","Aragorn","Arwen","Elrond","Elros","Fëanor","Glorfindel","Círdan","Legolas","Gimli","Boromir","Samwise","Samweis","Thorin","Melian","Thingol","Eärendil","Elwing","Théoden","Éowyn","Faramir","Tom Bombadil","Gollum","Sméagol"]};
  const links=new Map<string,string>();
- for(const [id,list] of Object.entries(terms))if(id!==slug)for(const word of list)links.set(word,id);
+ for(const [id,list] of Object.entries(terms))if(id!==slug)for(const word of list)if(!links.has(word))links.set(word,id);
  const pattern=new RegExp("(?<![\\p{L}])("+Array.from(links.keys()).sort((x,y)=>y.length-x.length).join("|")+")(?![\\p{L}])","gu");
  function html(markdown:string){
   const seen=new Set<string>();
@@ -41,8 +41,39 @@ export default function MiddleEarthArticle({locale,slug,hub}:{locale:Locale;slug
    const fate=table.map(l=>{const cells=l.split("|");return "|"+cells[1]+"|"+cells[cells.length-2]+"|"}).join("\n");
    return <section key={i}><h2 id={"middle-earth-"+i}>{heading}</h2>{sectionHtml(lines.filter(l=>!l.startsWith("|")).join("\n")+"\n\n"+safe)}<Spoiler locale={locale} label={t("Elf yurtlarının kaderi · Spoiler","Fate of the Elven realms · Spoilers","Schicksal der Elbenreiche · Spoiler")}>{sectionHtml(fate)}</Spoiler></section>;
   }
-  const critical=(slug==="silmarils"&&i>0)||(slug==="ainulindale"&&(i===3||i===4));
+  // Encyclopedia: keep the basic names visible and put late-story identities and outcomes behind disclosures.
+  if(slug==="karakterler"&&(i===1||i===4)){
+   const lines=body.split("\n").filter(l=>l.startsWith("|"));
+   const cells=lines.map(l=>l.split("|").slice(1,-1).map(x=>x.trim()));
+   const names=cells.slice(2).map((row,j)=>{
+    const name=row[0].split(" (")[0].split(" /")[0];
+    const identity=i===1&&j>=4;
+    const safeName=identity&&j===4?"Melkor":name;
+    return {name:safeName,kind:identity?"":row[1],full:lines[j+2]};
+   });
+   return <section key={i}><h2 id={"middle-earth-"+i}>{i===1?t("Kozmik güçler ve ilahi varlıklar","Cosmic powers and divine beings","Kosmische Mächte und göttliche Wesen"):t("Yüzük Kardeşliği ve Hobbit","The Fellowship and The Hobbit","Die Gefährten und der Hobbit")}</h2>{names.map((row,j)=><section key={j}><h3>{row.name}{row.kind&&" · "+row.kind}</h3><Spoiler locale={locale}>{sectionHtml([lines[0],lines[1],row.full].join("\n"))}</Spoiler></section>)}</section>;
+  }
+  if(slug==="karakterler"&&i>=2&&i<=6){
+   const pieces=body.split(/\n(?=- \*\*)/).filter(Boolean);
+   return <section key={i}><h2 id={"middle-earth-"+i}>{heading}</h2>{pieces.map((p,j)=>{
+    const name=p.match(/^- \*\*([^*]+)\*\*/)?.[1]?.split(" (")[0]?.split(" /")[0]??t("Karakter","Character","Figur");
+    return <section key={j}><h3>{name}</h3><Spoiler locale={locale}>{sectionHtml(p)}</Spoiler></section>;
+   })}</section>;
+  }
+  if(slug==="cografya-buyu"&&i===2){
+   const [story,regions]=body.split(/(?=^### )/m);
+   return <section key={i}><h2 id={"middle-earth-"+i}>{heading}</h2><Spoiler locale={locale}>{sectionHtml(story)}</Spoiler>{regions&&sectionHtml(regions)}</section>;
+  }
+  if(slug==="cografya-buyu"&&i===3){
+   const pieces=body.split(/\n(?=- \*\*)/).filter(Boolean);
+   return <section key={i}><h2 id={"middle-earth-"+i}>{heading}</h2>{pieces.map((p,j)=>{
+    const name=p.match(/^- \*\*([^*]+)\*\*/)?.[1]??t("Eser","Artefact","Artefakt");
+    return <section key={j}><h3>{name}</h3><Spoiler locale={locale}>{sectionHtml(p)}</Spoiler></section>;
+   })}</section>;
+  }
+  const critical=(slug==="silmarils"&&i>0)||(slug==="ainulindale"&&(i===3||i===4))||(slug==="numenor"&&i>=2)||(slug==="ucuncu-cag"&&i>0)||(slug==="karakterler"&&(i===0||i===7));
   if(critical)return <Spoiler key={i} locale={locale} label={label(i)}>{heading&&<h2 id={"middle-earth-"+i}>{heading}</h2>}{sectionHtml(body)}</Spoiler>;
+  if(slug==="numenor"&&i===1){const pieces=body.split(/\n(?=- \*\*Rivendell|- \*\*Bruchtal|- \*\*Ayrıkvadi)/);return <section key={i}><h2 id={"middle-earth-"+i}>{heading}</h2>{sectionHtml(pieces[0])}{pieces[1]&&<Spoiler locale={locale}>{sectionHtml(pieces[1])}</Spoiler>}</section>}
   // Isolate later-story revelations embedded in otherwise introductory race lore.
   if(slug==="irklar"&&(i===1||i===5||i===6)){
    const pieces=body.split(/\n\s*\n/);

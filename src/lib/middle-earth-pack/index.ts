@@ -1,6 +1,10 @@
 import tr from "./tr.json";
 import en from "./en.json";
 import de from "./de.json";
+import tr2 from "./pack2-tr.json";
+import en2 from "./pack2-en.json";
+import de2 from "./pack2-de.json";
 import type {Locale} from "../i18n";
-export const middleEarthPack=(locale:Locale)=>({tr,en,de}[locale]);
+const packs={tr:{...tr,articles:[...tr.articles,...tr2]},en:{...en,articles:[...en.articles,...en2]},de:{...de,articles:[...de.articles,...de2]}};
+export const middleEarthPack=(locale:Locale)=>packs[locale];
 export const middleEarthArticle=(locale:Locale,slug:string)=>middleEarthPack(locale).articles.find(a=>a.slug===slug);
