@@ -35,3 +35,8 @@
 .illustrated .cover:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#151321 0%,#15132115 40%,transparent 75%)}
 .illustrated>svg{background:#14121e9c;border-radius:6px;padding:3px;width:25px;height:25px}
 @container(max-width:530px){.deck .illustrated{padding:128px 18px 18px}.illustrated .cover{height:125px}}
+
+:global([data-world="harry-potter"]) .wrap .row h3{color:var(--hogwarts-gold,#e8c575)!important;text-shadow:0 0 12px #dfaf4d26}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ :global([data-world="harry-potter"]) .wrap .row h3{background-image:var(--hogwarts-gilding,linear-gradient(180deg,#fff1c6,#d9ad55 65%,#f5d995));background-clip:text;-webkit-background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 0 6px #d7ae4729)}
+}

@@ -249,3 +249,11 @@
  .hogwartsHouseStage [data-house="gryffindor"],.hogwartsHouseStage [data-house="ravenclaw"]{grid-row:2;--reveal-delay:0ms!important}
  .hogwartsHouseStage [data-house="hufflepuff"],.hogwartsHouseStage [data-house="slytherin"]{grid-row:3;--reveal-delay:260ms!important}
 }
+
+/* Hogwarts gilded heading treatment, shared by the explore sections. */
+.cinematicGuide[data-world="harry-potter"]{--hogwarts-gold:#e8c575;--hogwarts-gilding:linear-gradient(180deg,#fff1c6 0%,#f2d58e 32%,#d9ad55 62%,#f5d995 88%,#cba356 100%);--hogwarts-gold-glow:0 0 13px #dfaf4d26}
+.cinematicGuide[data-world="harry-potter"] :is(.guideHero h1,.guideAtlas .panelHeading h2,.guideAtlas>h2,.guideAtlas :global(.dd-chronicle-heading) h2,.schoolStageCenter strong,:global(.dd-section-head) h2){color:var(--hogwarts-gold)!important;text-shadow:var(--hogwarts-gold-glow)}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .panelHeading h2>svg,.cinematicGuide[data-world="harry-potter"] .guideAtlas :global(.dd-chronicle-heading) h2>svg{color:var(--hogwarts-gold);flex-shrink:0;filter:drop-shadow(0 0 5px #eac47730)}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ .cinematicGuide[data-world="harry-potter"] :is(.guideHero h1,.guideAtlas .panelHeading h2>span,.guideAtlas>h2,.schoolStageCenter strong,:global(.dd-section-head) h2){background-image:var(--hogwarts-gilding);background-clip:text;-webkit-background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 6px #d7ae4729);text-shadow:none}
+}
