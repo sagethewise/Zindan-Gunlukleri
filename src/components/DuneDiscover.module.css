@@ -275,3 +275,7 @@
 .sharedFactionPanel .guideLoreCard:not(.hogwartsEmblemCard){min-height:136px}
 @media(max-width:900px){.sharedGuidePreview .sharedGuideGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.sharedGuidePreview .panelHeading,.sharedFactionPanel .panelHeading{flex-wrap:wrap;align-items:flex-start}.sharedGuidePreview .sharedGuideGrid{gap:8px}.sharedGuideGrid .sharedGuideCard{min-height:120px;padding:10px}.sharedGuideGrid .sharedGuideCard strong{font-size:13px}.previewActions{gap:10px}}
+
+/* Smaller directory previews, with complete cards on the Lore sub-view. */
+.sharedFactionPanel .guideLoreGrid:not(.hogwartsHouseStage){grid-template-columns:repeat(auto-fit,minmax(min(100%,176px),1fr))}
+@media(max-width:620px){.sharedFactionPanel .guideLoreGrid:not(.hogwartsHouseStage){grid-template-columns:repeat(2,minmax(0,1fr))}}
