@@ -410,3 +410,27 @@
  .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage .hogwartsEmblem{height:90px;width:min(100%,110px);margin-bottom:0}
  .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage .hogwartsEmblemCard strong{display:block;font-size:15px;line-height:1.3;max-width:100%;overflow-wrap:anywhere}
 }
+
+
+/* Hogwarts explicit mobile placement */
+@media(max-width:767px){
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto;grid-auto-flow:row;
+  align-items:center;gap:12px;padding:12px 0;overflow:clip
+ }
+ .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage:after{display:none}
+ .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage>.schoolStageCenter{
+  grid-area:1/1/2/3;justify-self:center;width:min(100%,180px);margin:0 0 8px;align-self:center
+ }
+ .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage .schoolStageCrest{width:125px;height:125px}
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage>[data-house]{
+  width:100%;min-width:0;min-height:132px;align-self:stretch;justify-self:stretch;
+  padding:8px 5px;justify-content:center;align-items:center;gap:6px;text-align:center
+ }
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage>[data-house="gryffindor"]{grid-area:2/1/3/2;--reveal-x:52%!important;--reveal-delay:0ms!important}
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage>[data-house="ravenclaw"]{grid-area:2/2/3/3;--reveal-x:-52%!important;--reveal-delay:0ms!important}
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage>[data-house="hufflepuff"]{grid-area:3/1/4/2;--reveal-x:52%!important;--reveal-delay:260ms!important}
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage>[data-house="slytherin"]{grid-area:3/2/4/3;--reveal-x:-52%!important;--reveal-delay:260ms!important}
+ .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage .hogwartsEmblem{width:min(100%,110px);height:90px;margin:0}
+ .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage .hogwartsEmblemCard strong{color:var(--hogwarts-gold);font-size:15px;line-height:1.3;overflow-wrap:anywhere}
+}
