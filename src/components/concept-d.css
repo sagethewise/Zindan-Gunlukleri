@@ -138,3 +138,87 @@ body .dd-home-concept-d .dd-home-guides .dd-guide-image{height:clamp(220px,22vw,
 @media(max-width:640px){body:has(.dd-home-concept-d) .dd-header .dd-header-inner{border-radius:19px;min-height:56px}body .dd-home-concept-d .dd-home-jump{padding:8px;min-height:0}body .dd-home-concept-d .dd-home-jump a{gap:6px;padding:8px 3px}body .dd-home-concept-d .dd-home-jump a .dd-d-jump-label{font-size:12px;gap:4px;text-align:center}.dd-d-jump-label svg{width:12px;height:12px}body .dd-home-concept-d .dd-d-raid-wrap>.dd-dungeon-timer{padding:18px;gap:16px;min-height:0}body .dd-home-concept-d .dd-timer-digits{gap:6px}body .dd-home-concept-d .dd-d-raid-wrap .dd-timer-digits>div{min-height:70px}body .dd-home-concept-d .dd-timer-digits strong{font-size:28px}body .dd-home-concept-d .dd-timer-digits small{font-size:11px}body .dd-home-concept-d .dd-home-guides .dd-guide-image{height:210px}}
 @media(prefers-reduced-transparency:reduce),(forced-colors:active){body:has(.dd-home-concept-d) .dd-header .dd-header-inner,body .dd-home-concept-d :is(.dd-home-jump,.dd-dungeon-timer,.dd-d-carousel-arrow,.dd-d-outline){backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--dd-surface)}}
 @media(prefers-reduced-motion:reduce){.dd-d-jump-label svg{transition:none}}
+
+/* Desktop composition is authored on a 1440 CSS-pixel canvas.
+   Keep the same composition on wider displays instead of switching to the
+   legacy 1728px editorial rail. The ambient page background stays full bleed. */
+body:has(.dd-home-concept-d){
+ --dd-d-canvas:1440px;
+ --dd-d-safe:calc(var(--dd-d-canvas) - 64px);
+ --dd-d-rail:min(var(--dd-d-safe),calc(100% - 2 * var(--ds-gutter)));
+ --dd-content-max:var(--dd-d-safe);
+ --dd-content-gutter:var(--ds-gutter);
+ --dd-content-width:var(--dd-d-rail);
+ --dd-layout-max:var(--dd-d-canvas);
+ --dd-layout-gutter:var(--ds-gutter);
+}
+body:has(.dd-home-concept-d) .dd-header .dd-header-inner,
+body:has(.dd-home-concept-d) .dd-language-suggestion-inner{
+ width:var(--dd-d-rail);
+ max-width:var(--dd-d-safe);
+ margin-inline:auto;
+ box-sizing:border-box;
+}
+body .dd-shell.dd-home.dd-home-concept-d > :is(.dd-home-jump,.dd-section){
+ width:var(--dd-d-rail);
+ max-width:var(--dd-d-safe);
+ margin-inline:auto;
+ box-sizing:border-box;
+ flex-shrink:0;
+}
+body .dd-shell.dd-home.dd-home-concept-d > .dd-d-raid-wrap{
+ width:100%;
+ max-width:none;
+}
+body .dd-shell.dd-home.dd-home-concept-d .dd-d-raid-wrap>.dd-dungeon-timer{
+ width:var(--dd-d-rail);
+ max-width:var(--dd-d-safe);
+ margin-inline:auto;
+ box-sizing:border-box;
+}
+body:has(.dd-home-concept-d) .dd-footer.dd-footer-compact{
+ width:100%;
+ max-width:none;
+ padding-inline:0;
+ box-sizing:border-box;
+}
+body:has(.dd-home-concept-d) .dd-footer.dd-footer-compact :is(.dd-footer-grid,.dd-footer-legal,.legal-footer-links){
+ width:var(--dd-d-rail);
+ max-width:var(--dd-d-safe);
+ margin-inline:auto;
+ padding-inline:0;
+ box-sizing:border-box;
+}
+body:has(.dd-home-concept-d) .dd-footer.dd-footer-compact .dd-footer-brand-column{
+ margin:0;
+ padding:0;
+ min-width:0;
+ text-align:left;
+ justify-self:stretch;
+}
+body:has(.dd-home-concept-d) .dd-footer.dd-footer-compact .dd-footer-brand-column :is(.dd-brand,.dd-footer-tagline,.dd-footer-creator){
+ margin-inline:0;
+ padding-inline:0;
+ text-align:left;
+}
+body:has(.dd-home-concept-d) .dd-footer.dd-footer-compact .dd-footer-brand-column .dd-brand{
+ justify-content:flex-start;
+}
+body .dd-shell.dd-home.dd-home-concept-d > .dd-d-carousel{
+ width:100%;
+ max-width:var(--dd-d-canvas);
+ margin-inline:auto;
+ --dd-slide-w:min(1264px,calc(100vw - 176px));
+}
+@media(min-width:1440px){
+ body .dd-home-concept-d .dd-home-guides .dd-guide-image{height:316px}
+ body .dd-home-concept-d .dd-home-jump a .dd-d-jump-label{font-size:19px}
+ body .dd-home-concept-d .dd-home-forever-copy h2{font-size:36px}
+ body .dd-home-concept-d .dd-everpath-copy h2{font-size:40px}
+}
+@media(max-width:1000px){
+ body .dd-shell.dd-home.dd-home-concept-d > .dd-d-carousel{--dd-slide-w:calc(100vw - 144px)}
+}
+@media(max-width:640px){
+ body .dd-shell.dd-home.dd-home-concept-d > .dd-d-carousel{--dd-slide-w:calc(100vw - 48px)}
+}
