@@ -28,7 +28,7 @@ export default function GamesDiscovery({locale,analytics}:{locale:Locale;analyti
  const link=(h:Hub)=>localizedPath(locale,"games","hub/"+h.id);
  const hero=featured[active],future=pick("diablo-v"),forever=link(worlds[0]);
  const visible=worlds.filter(h=>(!filter||genre(h)===filter)&&(title(h)+" "+h.name).toLocaleLowerCase(locale).includes(q.trim().toLocaleLowerCase(locale)));
- const art=(h:Hub,sizes:string,priority=false)=><Image alt="" src={h.image} sizes={sizes} fill priority={priority} className={["world-of-warcraft-retail","world-of-warcraft-classic"].includes(h.id)?"gd-logo":""}/>;
+ const art=(h:Hub,sizes:string,priority=false)=><Image alt="" src={h.image} sizes={sizes} fill priority={priority} className={["world-of-warcraft-retail","world-of-warcraft-classic","magic-the-gathering"].includes(h.id)?"gd-logo":""}/>;
  const enter=t("Keşfet","Explore","Entdecken");
  const shortcuts=[
  [t("Dungeon & Raid","Dungeons & raids","Dungeons & Raids"),t("Taktikler ve ganimetler","Tactics and loot","Taktiken und Beute"),forever+"?view=dungeon-guides#articles"],
@@ -53,7 +53,7 @@ export default function GamesDiscovery({locale,analytics}:{locale:Locale;analyti
  <div ref={rail} className="gd-rail">{visible.map(h=><Link key={h.id} href={link(h)}><span style={{background:h.accent+"33"}}>{art(h,"240px")}</span><b>{title(h)}<small>{genre(h)}</small></b></Link>)}</div>
  <div className="gd-count"><span role="status">{visible.length} / {worlds.length} {t("oyun","games","Spiele")}</span>{[-1,1].map(dir=><button key={dir} aria-label={dir<0?t("Önceki","Previous","Zurück"):t("Sonraki","Next","Weiter")} onClick={()=>{const el=rail.current;if(el)el.scrollBy({left:dir*(el.clientWidth+18),behavior:"smooth"})}}>{dir<0?<ChevronLeft/>:<ChevronRight/>}</button>)}</div></section>
  <section><h2>{t("Şu anda gündemde","In the spotlight","Im Fokus")}</h2><div className="gd-grid">{[worlds[0],featured[1],featured[3]].map(h=><Link key={h.id} href={link(h)} style={{background:"linear-gradient(115deg,"+h.accent+"55,#141921)"}}><small>{t("Editörün seçimi","Editor’s pick","Unsere Empfehlung")}</small><h3>{title(h)}</h3><p>{h.text[locale]}</p><em>{enter} →</em></Link>)}</div></section>
- <section><h2>{t("Macerana hazırlan","Prepare for adventure","Bereite dich vor")}</h2><div className="gd-grid gd-links">{shortcuts.map(([name,desc,url],i)=><Link key={name} href={url}><em>0{i+1}</em><b>{name}<small>{desc}</small></b><ArrowRight size={15}/></Link>)}</div></section>
+ <section><h2>{t("Macerana hazırlan","Prepare for adventure","Bereite dich vor")}</h2><div className="gd-grid gd-links">{shortcuts.map(([name,desc,url],i)=>i===0?<div className="gd-instance" key={name}><em>01</em><b><Link href={url}>Dungeon</Link> &amp; <Link href={forever+"?view=raid-guides#articles"}>Raid</Link><small>{desc}</small></b></div>:<Link key={name} href={url}><em>0{i+1}</em><b>{name}<small>{desc}</small></b><ArrowRight size={15}/></Link>)}</div></section>
  <section><h2>{t("Yaklaşan oyunlar","Upcoming games","Kommende Spiele")}</h2><Link className="gd-future" href={link(future)}><span>{art(future,"230px")}</span><b>{future.name}<small>{future.text[locale]}</small></b><em>{t("Gelişmeleri takip et","Follow updates","Neuigkeiten ansehen")} →</em></Link></section>
  </div>
 }

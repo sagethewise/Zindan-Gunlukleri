@@ -2,7 +2,7 @@ import Image from "next/image";
 import {type CSSProperties} from "react";
 import Link from "next/link";
 import {ArrowRight,ArrowUpRight,BarChart3,Compass,Map,Route,Pickaxe} from "lucide-react";
-import {hubs,designText,wowEditions,wowEditionForHub,type Hub} from "@/lib/game-hubs";
+import {designText,wowEditions,wowEditionForHub,type Hub} from "@/lib/game-hubs";
 import {localizedPath,messages,universePaths,type Locale} from "@/lib/i18n";
 import {categories,categoryTitle,worldTitle} from "@/lib/universe-catalog";
 import realmStyles from "./Universe.module.css";
@@ -28,13 +28,6 @@ function EditionLogo({edition,scope}:{edition:"retail"|"forever"|"classic";scope
  if(edition==="retail")return <Image src="/images/wow-midnight-logo.webp" alt="" fill sizes="(max-width:520px) 36vw, (max-width:1840px) 33vw, 590px" className="object-contain"/>;
  if(edition==="forever")return <svg className="dd-edition-logo-cutout" viewBox="215 49 590 465" aria-hidden="true" focusable="false"><defs><clipPath id={id}><path d="M500 55 L549 100 Q602 111 632 139 L663 139 L663 179 Q688 225 692 296 L748 296 L749 287 L787 288 L796 303 L790 315 L766 318 L766 350 L792 354 L801 371 L791 385 L737 384 L692 377 Q676 405 662 421 L661 439 L626 440 Q572 476 549 480 L503 506 L461 470 Q405 457 375 432 L335 435 L335 405 L307 375 L230 375 L222 361 L238 349 L238 316 L224 310 L228 296 L309 296 Q310 229 334 186 L334 138 L375 139 Q414 112 456 101 Z"/></clipPath></defs><image href="/images/wow-forever-cover.webp" width="1000" height="563" clipPath={"url(#"+id+")"}/></svg>;
  return <svg className="dd-edition-logo-cutout" viewBox="112 95 670 300" aria-hidden="true" focusable="false"><defs><clipPath id={id}><path d="M121 250 L143 236 L153 207 L183 190 L200 163 L235 145 L259 139 L266 113 L363 113 Q449 86 523 112 L638 113 L628 139 L664 150 L692 169 L713 171 L735 191 L751 221 L759 245 L779 250 L757 260 L750 295 L732 319 L705 343 L676 357 L644 336 L533 336 L504 350 L449 343 L414 355 L383 338 L254 340 L224 357 L200 347 L170 326 L148 300 L139 267 Z"/></clipPath><clipPath id={id+"-word"}><rect x="239" y="353" width="430" height="34"/></clipPath><filter id={id+"-gold"} colorInterpolationFilters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.99  0 0 0 0 0.88  0 0 0 0 0.59  1.2 1.2 1.2 0 -1.25"/></filter></defs><image href="/images/wow-classic-logo.webp" width="900" height="506" clipPath={"url(#"+id+")"}/><g clipPath={"url(#"+id+"-word)"}><image href="/images/wow-classic-logo.webp" width="900" height="506" filter={"url(#"+id+"-gold)"}/></g></svg>;
-}
-function WowCollage(){
- const editions=[{name:"Midnight",image:"/images/wow-midnight-logo.webp"},{name:"Forever",image:"/images/wow-forever-cover.webp"},{name:"Classic",image:"/images/wow-classic-logo.webp"}];
- return <div className="dd-wow-collage" role="img" aria-label="World of Warcraft: Midnight, Forever and Classic">{editions.map(e=><div key={e.name} className={"dd-wow-edition dd-wow-"+e.name.toLowerCase()}><EditionLogo edition={e.name==="Midnight"?"retail":e.name==="Forever"?"forever":"classic"} scope="collage"/></div>)}</div>;
-}
-function HubCards({locale}:{locale:Locale}){
- return <div className="dd-hub-grid">{hubs.map(h=><Link key={h.id} href={localizedPath(locale,"games","hub/"+h.id)} style={{"--hub-accent":h.accent} as CSSProperties} className={"dd-hub-card group"+(h.id==="world-of-warcraft"?" dd-wow-hub":"")}>{h.id==="world-of-warcraft"?<WowCollage/>:<Image src={h.image} alt={h.name} fill sizes="(max-width:767px) 50vw, (max-width:1840px) 33vw, 590px" className="object-cover group-hover:scale-105 transition-transform duration-500"/>}<div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:h.accent}}>{h.slugs.length?String(h.slugs.length).padStart(2,"0")+" / "+({tr:"İÇERİK",en:"ARTICLES",de:"BEITRÄGE"}[locale]):designText[locale].gameLabel}</span><h3>{h.name}</h3><p>{h.text[locale]}</p><ArrowUpRight size={18}/></div></Link>)}</div>
 }
 const homeCopy={
  tr:{news:"Oyun Günlükleri",newsIntro:"Oyun dünyalarından en yeni gelişmeler, duyurular ve sezon haberleri.",guides:"Oyuncu Rehberleri",guideIntro:"Build’ler, başlangıç rehberleri ve maceralarını kolaylaştıracak ipuçları.",videos:"YouTube'da İzle",videoIntro:"Kanalımıza yüklenen son videolar. Birlikte keşfetmeye devam ediyoruz.",newsLabel:"HABERLER",guideLabel:"REHBERLER",videoLabel:"VİDEOLAR"},
