@@ -40,7 +40,7 @@ body .dd-home-concept-d .dd-home-jump a{background:none;box-shadow:none;border:0
 body .dd-home-concept-d .dd-home-jump a span{font-size:12px;color:var(--dd-gold)}
 .dd-d-heading{text-align:center;display:grid;justify-items:center;gap:9px;margin-bottom:30px}.dd-d-heading h2{font:400 clamp(30px,4vw,44px)/1.16 var(--ds-font-heading);margin:0;color:var(--dd-ink)}.dd-d-heading h2 span{color:var(--dd-gold)}.dd-d-heading .dd-kicker{color:var(--dd-gold);font-size:11px}.dd-d-heading p:not(.dd-kicker){color:var(--dd-muted);font-size:15px;margin:0}
 body .dd-home-concept-d .dd-d-raid-wrap{padding:70px 0 50px;position:relative;isolation:isolate;max-width:none;width:100%}
-.dd-d-raid-wrap:before{content:"";position:absolute;z-index:-1;bottom:0;height:52%;left:0;right:0;background:linear-gradient(105deg,#242c33,#382d20);border-radius:160px}
+.dd-d-raid-wrap::before{content:"";position:absolute;z-index:-1;bottom:0;height:52%;left:50%;right:auto;transform:translateX(-50%);width:min(calc(var(--dd-d-safe,1376px) - 48px),calc(100% - 2 * var(--ds-gutter) - 24px));background:linear-gradient(105deg,#242c33,#382d20);border-radius:160px}
 body .dd-home-concept-d .dd-d-raid-wrap>.dd-dungeon-timer{width:min(1440px,calc(100% - 2 * var(--ds-gutter)));margin:0 auto;background:var(--dd-surface);border:1px solid var(--dd-border);border-radius:24px;padding:34px 36px;box-shadow:none;gap:24px 36px}
 body .dd-home-concept-d .dd-d-raid-wrap .dd-timer-guide-cta{border-radius:999px;background:var(--dd-gold);border-color:var(--dd-gold);color:var(--dd-on-active)}
 body .dd-home-concept-d .dd-d-raid-wrap .dd-timer-digits>div{background:#101c27;border:1px solid #40576a;border-radius:12px;min-height:72px}
@@ -222,3 +222,16 @@ body .dd-shell.dd-home.dd-home-concept-d > .dd-d-carousel{
 @media(max-width:640px){
  body .dd-shell.dd-home.dd-home-concept-d > .dd-d-carousel{--dd-slide-w:calc(100vw - 48px)}
 }
+
+/* Production orbit artwork, without duplicated wordmark. Edge fade applies
+   only to the moving slide layer; arrows and pagination remain fully opaque. */
+.dd-d-carousel-fade{position:absolute;inset:0;overflow:hidden;--dd-d-edge-fade:44px;mask-image:linear-gradient(to right,transparent 0,#000 var(--dd-d-edge-fade),#000 calc(100% - var(--dd-d-edge-fade)),transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--dd-d-edge-fade),#000 calc(100% - var(--dd-d-edge-fade)),transparent 100%)}
+body .dd-home-concept-d .dd-d-brand-art.dd-hero-art{position:relative;display:grid;place-items:center;justify-items:center;isolation:isolate;flex:0 0 300px;width:300px;height:260px;margin-left:auto;gap:0;color:var(--dd-gold);pointer-events:none}
+body .dd-home-concept-d .dd-d-brand-art .dd-hero-mark{width:180px;height:180px;color:#e3c58e;z-index:2;filter:drop-shadow(0 0 24px #b0874e66)}
+body .dd-home-concept-d .dd-d-brand-art .dd-orbit{width:234px;height:234px}
+body .dd-home-concept-d .dd-d-brand-art .orbit-two{width:278px;height:168px}
+body .dd-home-concept-d .dd-d-brand-art .orbit-three{width:220px;height:250px}
+body .dd-home-concept-d .dd-d-slide:not(.selected) .dd-d-brand-art .dd-orbit{animation-play-state:paused}
+@media(max-width:1000px){.dd-d-carousel-fade{--dd-d-edge-fade:32px}body .dd-home-concept-d .dd-d-brand-art.dd-hero-art{flex-basis:174px;width:174px;height:190px}body .dd-home-concept-d .dd-d-brand-art .dd-hero-mark{width:120px;height:120px}body .dd-home-concept-d .dd-d-brand-art .dd-orbit{width:148px;height:148px}body .dd-home-concept-d .dd-d-brand-art .orbit-two{width:168px;height:102px}body .dd-home-concept-d .dd-d-brand-art .orbit-three{width:136px;height:164px}}
+@media(max-width:640px){.dd-d-carousel-fade{--dd-d-edge-fade:12px}body .dd-home-concept-d .dd-d-brand-art.dd-hero-art{position:absolute;top:16px;right:16px;width:112px;height:112px;opacity:.35}body .dd-home-concept-d .dd-d-brand-art .dd-hero-mark{width:72px;height:72px}body .dd-home-concept-d .dd-d-brand-art .dd-orbit{width:92px;height:92px}body .dd-home-concept-d .dd-d-brand-art .orbit-two{width:106px;height:64px}body .dd-home-concept-d .dd-d-brand-art .orbit-three{width:84px;height:104px}.dd-d-raid-wrap::before{width:calc(100% - 2 * var(--ds-gutter) - 12px);border-radius:64px}}
+@media(prefers-reduced-motion:reduce){body .dd-home-concept-d .dd-d-brand-art .dd-orbit,body .dd-home-concept-d .dd-d-brand-art .dd-hero-mark{animation:none!important}}

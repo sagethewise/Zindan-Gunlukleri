@@ -23,12 +23,12 @@ export default function ConceptDCarousel({locale,title,eyebrow,intro,browse}:{lo
  function pointerUp(e:PointerEvent<HTMLDivElement>){const p=start.current;start.current=null;if(!p)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3){dragged.current=true;go(position+(dx<0?1:-1));setTimeout(()=>{dragged.current=false},300)}}
  return <section className="dd-d-carousel" aria-roledescription="carousel" aria-label={t.region} onKeyDown={e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();go(position+(e.key==="ArrowRight"?1:-1))}}}>
  <div className="dd-d-carousel-viewport" onPointerDown={pointerDown} onPointerUp={pointerUp} onPointerCancel={()=>{start.current=null}} onClickCapture={e=>{if(dragged.current){e.preventDefault();e.stopPropagation()}}}>
- <div className={"dd-d-track"+(instant?" instant":"")} style={{"--dd-slide-position":position} as React.CSSProperties}>
+ <div className="dd-d-carousel-fade"><div className={"dd-d-track"+(instant?" instant":"")} style={{"--dd-slide-position":position} as React.CSSProperties}>
  {order.map((id,i)=>{const s=slides[id],selected=i===position;return <article key={i} className={"dd-d-slide "+s.key+(selected?" selected":"")} aria-hidden={!selected} inert={!selected}>
  {s.image&&<div className="dd-d-slide-art"><Image src={s.image} alt="" fill sizes="(max-width:640px) 90vw, 45vw" className="object-cover" draggable={false}/></div>}
  <div className="dd-d-slide-copy"><p className="dd-kicker">{s.kicker}</p>{i===3?<h1>{s.title}</h1>:<h2>{s.title}</h2>}<p className="dd-d-slide-description">{s.body}</p><Link className="dd-button primary" href={s.href}>{s.cta}<ArrowRight size={17}/></Link></div>
- {s.key==="brand"&&<div className="dd-d-brand-art" aria-hidden="true"><BrandMark/><span>DUNGEON / DIARIES</span></div>}
- </article>})}</div>
+ {s.key==="brand"&&<div className="dd-d-brand-art dd-hero-art" aria-hidden="true"><div className="dd-orbit orbit-one"/><div className="dd-orbit orbit-two"/><div className="dd-orbit orbit-three"/><BrandMark className="dd-hero-mark"/></div>}
+ </article>})}</div></div>
  <button type="button" className="dd-d-carousel-arrow prev" aria-label={t.previous} disabled={moving} onClick={()=>go(position-1)}><ChevronLeft size={23}/></button>
  <button type="button" className="dd-d-carousel-arrow next" aria-label={t.next} disabled={moving} onClick={()=>go(position+1)}><ChevronRight size={23}/></button>
  </div><div className="dd-d-dots" aria-label={t.region}>{slides.map((s,i)=><button type="button" key={s.key} aria-label={t.go+" "+(i+1)+": "+s.title} aria-current={i===active?"true":undefined} disabled={moving} onClick={()=>pick(i)}><span/></button>)}</div></section>
