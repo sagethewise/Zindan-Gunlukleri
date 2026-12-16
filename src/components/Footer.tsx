@@ -24,7 +24,8 @@ export default function Footer(){
   const wow=localizedPath(locale,"games","hub/world-of-warcraft-forever");
   const trademark={tr:"World of Warcraft, Blizzard Entertainment, Inc. şirketinin ticari markası veya tescilli ticari markasıdır. Dungeon Diaries bağımsız bir hayran sitesidir; Blizzard ile bağlantılı değildir ve Blizzard tarafından onaylanmamıştır.",en:"World of Warcraft is a trademark or registered trademark of Blizzard Entertainment, Inc. Dungeon Diaries is an independent fan site and is not affiliated with or endorsed by Blizzard.",de:"World of Warcraft ist eine Marke oder eingetragene Marke von Blizzard Entertainment, Inc. Dungeon Diaries ist eine unabhängige Fanseite und steht weder mit Blizzard in Verbindung noch wird sie von Blizzard unterstützt."}[locale];
   return <footer className="dd-footer dd-footer-compact">
-    <div className="max-w-6xl mx-auto dd-footer-grid">
+    <div className="dd-footer-shell">
+    <div className="dd-footer-grid">
       <div className="dd-footer-brand-column">
         <p className="dd-brand"><BrandMark className="dd-brand-icon"/>Dungeon Diaries</p>
         <p className="dd-footer-tagline">{m.tagline}</p>
@@ -47,6 +48,13 @@ export default function Footer(){
           <a href="https://everpath.zindangunlukleri.com/" target="_blank" rel="noopener noreferrer">Everpath</a>
         </div>
       </nav>
+      <nav className="dd-footer-column dd-footer-legal-column" aria-label={{tr:"Yasal Bilgiler",en:"Legal",de:"Rechtliches"}[locale]}>
+        <p className="dd-footer-heading">{{tr:"Yasal Bilgiler",en:"Legal",de:"Rechtliches"}[locale]}</p>
+        <div className="dd-footer-links">
+          {legalSlugs.map(s=><Link key={s} href={(locale==="tr"?"":"/"+locale)+"/legal/"+s}>{legalDocuments[locale][s][0]}</Link>)}
+          <button type="button" className="dd-footer-cookie-preferences" onClick={()=>window.dispatchEvent(new Event("dd-cookie-preferences"))}>{{tr:"Çerez tercihleri",en:"Cookie preferences",de:"Cookie-Einstellungen"}[locale]}</button>
+        </div>
+      </nav>
       <div className="dd-footer-column dd-footer-contact">
         <p className="dd-footer-heading">{m.contact}</p>
         <a className="dd-footer-email" href={"mailto:"+CONTACT_EMAIL}>{CONTACT_EMAIL}</a>
@@ -57,10 +65,11 @@ export default function Footer(){
         </div>
       </div>
     </div>
-    <nav className="legal-footer-links" aria-label={{tr:"Yasal bilgiler",en:"Legal",de:"Rechtliches"}[locale]}>{legalSlugs.map(s=><Link key={s} href={(locale==="tr"?"":"/"+locale)+"/legal/"+s}>{legalDocuments[locale][s][0]}</Link>)}<button type="button" className="dd-text-link" onClick={()=>window.dispatchEvent(new Event("dd-cookie-preferences"))}>{{tr:"Çerez tercihleri",en:"Cookie preferences",de:"Cookie-Einstellungen"}[locale]}</button></nav>
-    <div className="max-w-6xl mx-auto dd-footer-legal">
+    
+    <div className="dd-footer-legal">
       <p>© {new Date().getFullYear()} Dungeon Diaries. {m.rights}</p>
       <p>{trademark}</p>
+    </div>
     </div>
   </footer>;
 }
