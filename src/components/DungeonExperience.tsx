@@ -7,6 +7,7 @@ import {localizedPath,messages,universePaths,type Locale} from "@/lib/i18n";
 import {categories,categoryTitle,worldTitle} from "@/lib/universe-catalog";
 import realmStyles from "./Universe.module.css";
 import {getAllPostsByType} from "@/lib/posts";
+import HybridHub from "./HybridHub";
 import GamesDiscovery from "./GamesDiscovery";
 import GuideCatalog from "./GuideCatalog";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
@@ -109,6 +110,10 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  const posts=getAllPostsByType("oyun").filter(p=>(hub.slugs as readonly string[]).includes(p.slug));
  const warcraft=hub.id==="world-of-warcraft",edition=wowEditionForHub(hub.id),t=editionCopy[locale];
  const legacyView=typeof query.view==="string"&&["guides","news","lore","class-insights","class-analytics","raid-guides","dungeon-guides"].includes(query.view);
+ const advanced=edition?.edition==="forever"&&legacyView&&query.scope!=="catalog";
+ if(!advanced&&["world-of-warcraft-forever","diablo-iv","baldurs-gate-3"].includes(hub.id)){
+  return <HybridHub hub={hub} locale={locale} query={query} posts={posts.map(({slug,metadata})=>({slug,metadata}))}/>;
+ }
  if(warcraft&&!legacyView)return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-wow-picker" style={{"--hub-accent":hub.accent} as CSSProperties}><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/><header className="dd-page-head dd-wow-picker-head"><h1>{hub.name}</h1><p>{hub.text[locale]}</p></header><WowEditionCards locale={locale}/><EditionSharedLinks locale={locale}/></div>;
  return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal"+(edition?" dd-edition-page dd-edition-"+edition.edition:"")} style={{"--hub-accent":hub.accent,"--edition-accent":hub.accent} as CSSProperties}>
   <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
