@@ -329,3 +329,84 @@
 .editorialArrow{justify-self:end;color:var(--hub-accent,#e9ba83)}
 @media(max-width:900px){.editorialSplit{grid-template-columns:minmax(0,1fr);gap:40px}}
 @media(max-width:620px){.atlas .editorialRow{grid-template-columns:96px minmax(0,1fr) 15px;gap:10px;min-height:82px;padding-right:10px}.editorialThumb{min-height:82px}.atlas .editorialCopy strong{font-size:13px}.editorialColumn .panelHeading{flex-wrap:wrap}}
+
+
+/* Hogwarts signature responsive preview — scoped to this world. */
+.cinematicGuide[data-world="harry-potter"] {
+ --hp-surface:#1c1923;--hp-raised:#292330;--hp-edge:#e8c57524;
+ --hp-copy:#f5eee1;--hp-muted:#c4bbc9;
+}
+.cinematicGuide[data-world="harry-potter"] .guideHero{
+ border:1px solid var(--hp-edge);border-radius:24px;min-height:clamp(220px,22vw,340px);
+ padding:clamp(24px,3vw,44px);overflow:hidden;
+}
+.cinematicGuide[data-world="harry-potter"] .guideHero p{color:var(--hp-copy);line-height:1.6;max-width:54ch}
+.cinematicGuide[data-world="harry-potter"] .cinematicCatalog :global(.dd-tabrail){
+ margin:20px 0 24px;padding:4px;border:1px solid var(--hp-edge)!important;border-radius:16px!important;
+ background:linear-gradient(145deg,#ffffff0c,#ffffff03)!important;
+}
+.cinematicGuide[data-world="harry-potter"] .cinematicCatalog :global(.dd-wow-scrollnav){padding:4px;gap:8px;scrollbar-width:thin}
+.cinematicGuide[data-world="harry-potter"] .cinematicCatalog :global(.dd-wow-scrollnav) a{min-height:44px;border-radius:12px}
+.cinematicGuide[data-world="harry-potter"] .cinematicCatalog :global(.dd-wow-scrollnav) a[aria-current="page"]{
+ color:var(--hogwarts-gold);background:#ffffff0e;border-color:var(--hp-edge)
+}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .panelHeading{margin-bottom:16px;gap:12px}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .panelHeading h2{margin:0;line-height:1.24;text-wrap:balance}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .editorialRow{
+ border-radius:16px;border-color:var(--hp-edge);background:linear-gradient(135deg,#292330bb,#1c1923);
+}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .editorialRow:is(:hover,:focus-visible){border-color:var(--hogwarts-gold)}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .editorialCopy strong{color:var(--hp-copy)}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .sharedFactionPanel .guideLoreGrid:not(.hogwartsHouseStage){
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px
+}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .guideLoreGrid:not(.hogwartsHouseStage) .hogwartsEmblemCard{
+ border-radius:16px;justify-content:center;gap:6px;min-width:0;
+}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .guideLoreGrid:not(.hogwartsHouseStage) .hogwartsEmblemCard strong{
+ display:block;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.35;
+}
+.cinematicGuide[data-world="harry-potter"] .guideAtlas .guideLoreGrid:not(.hogwartsHouseStage) [data-spoiler-badge]{
+ max-width:100%;white-space:normal!important;line-height:1.3!important;
+}
+.cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle){border-radius:20px;min-width:0}
+.cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-story){border-radius:14px}
+.cinematicGuide[data-world="harry-potter"] .startSection .route{border-radius:16px;min-height:140px}
+@media(max-width:767px){
+ .cinematicGuide[data-world="harry-potter"] .guideHero{
+  min-height:0;justify-content:flex-end;padding:clamp(136px,42vw,210px) 18px 20px;
+  border-radius:20px;background-position:center top;background-size:cover;
+ }
+ .cinematicGuide[data-world="harry-potter"] .guideHero h1{font-size:clamp(30px,8vw,40px);line-height:1.12;margin-bottom:10px;overflow-wrap:anywhere}
+ .cinematicGuide[data-world="harry-potter"] .guideHero p{font-size:14px;line-height:1.55;max-width:100%}
+ .cinematicGuide[data-world="harry-potter"] .cinematicCatalog :global(.dd-tabrail){margin:14px 0 22px}
+ .cinematicGuide[data-world="harry-potter"] .cinematicCatalog :global(.dd-wow-scrollnav) a{flex:0 0 auto;min-height:44px;padding:10px 12px}
+ .cinematicGuide[data-world="harry-potter"] .atlas.exploreFlow{gap:32px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .panelHeading{flex-wrap:wrap;align-items:center;margin-bottom:12px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .panelHeading h2{font-size:clamp(21px,5.7vw,26px);max-width:100%;overflow-wrap:anywhere}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .panelHeading>a{min-height:44px;white-space:normal}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle){padding:14px}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-navigation){grid-template-columns:44px minmax(0,1fr) 44px;gap:4px}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-arrow){width:44px;height:44px}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-story){grid-template-columns:minmax(0,1fr);padding:10px;gap:12px}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-art){width:100%;max-width:none;max-height:none;aspect-ratio:16/9;background-size:contain}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-copy){grid-column:1;min-width:0;padding:2px}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-copy) h3{font-size:22px;overflow-wrap:anywhere}
+ .cinematicGuide[data-world="harry-potter"] :global(.dd-chronicle-reveal){min-height:44px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .sharedFactionPanel .guideLoreGrid:not(.hogwartsHouseStage){grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .guideLoreGrid:not(.hogwartsHouseStage) .hogwartsEmblemCard{min-height:160px;padding:12px 8px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .guideLoreGrid:not(.hogwartsHouseStage) .hogwartsEmblemCard strong{font-size:14px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .editorialSplit{grid-template-columns:minmax(0,1fr);gap:32px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .editorialRow{grid-template-columns:80px minmax(0,1fr) 18px;gap:12px;min-height:88px;padding-right:12px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .editorialThumb{min-height:88px}
+ .cinematicGuide[data-world="harry-potter"] .guideAtlas .editorialCopy strong{font-size:15px;line-height:1.4}
+ .cinematicGuide[data-world="harry-potter"] .startSection .grid{grid-template-columns:minmax(0,1fr);gap:12px}
+ .cinematicGuide[data-world="harry-potter"] .startSection .route{min-height:112px;padding:16px}
+}
+@media(max-width:620px){
+ /* Only sizing changes; keep the original grid positions, reveal offsets, durations and delays. */
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage{gap:12px}
+ .cinematicGuide[data-world="harry-potter"] .guideLoreGrid.hogwartsHouseStage .hogwartsEmblemCard{min-height:144px;gap:6px;padding:8px 5px}
+ .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage .hogwartsEmblem{height:90px;width:min(100%,110px);margin-bottom:0}
+ .cinematicGuide[data-world="harry-potter"] .hogwartsHouseStage .hogwartsEmblemCard strong{display:block;font-size:15px;line-height:1.3;max-width:100%;overflow-wrap:anywhere}
+}
