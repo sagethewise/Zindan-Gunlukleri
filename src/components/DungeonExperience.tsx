@@ -10,7 +10,7 @@ import {getAllPostsByType} from "@/lib/posts";
 import GuideCatalog from "./GuideCatalog";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
-import {HOME_CARD_SIZES,CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
+import {CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
 import {isGuide,isNews,foreverNewsPriority,type CatalogQuery} from "@/lib/content-kind";
 import {dungeons} from "@/lib/forever-dungeons";
 import HomeMotion from "./HomeMotion";
