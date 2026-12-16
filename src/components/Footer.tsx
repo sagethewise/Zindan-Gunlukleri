@@ -52,7 +52,6 @@ export default function Footer(){
         <p className="dd-footer-heading">{{tr:"Yasal Bilgiler",en:"Legal",de:"Rechtliches"}[locale]}</p>
         <div className="dd-footer-links">
           {legalSlugs.map(s=><Link key={s} href={(locale==="tr"?"":"/"+locale)+"/legal/"+s}>{legalDocuments[locale][s][0]}</Link>)}
-          <button type="button" className="dd-footer-cookie-preferences" onClick={()=>window.dispatchEvent(new Event("dd-cookie-preferences"))}>{{tr:"Çerez tercihleri",en:"Cookie preferences",de:"Cookie-Einstellungen"}[locale]}</button>
         </div>
       </nav>
       <div className="dd-footer-column dd-footer-contact">
