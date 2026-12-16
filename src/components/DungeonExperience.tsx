@@ -7,6 +7,7 @@ import {localizedPath,messages,universePaths,type Locale} from "@/lib/i18n";
 import {categories,categoryTitle,worldTitle} from "@/lib/universe-catalog";
 import realmStyles from "./Universe.module.css";
 import {getAllPostsByType} from "@/lib/posts";
+import GamesDiscovery from "./GamesDiscovery";
 import GuideCatalog from "./GuideCatalog";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
@@ -91,7 +92,7 @@ export async function DungeonHome({locale}:{locale:Locale}){
   <EverpathFeature locale={locale}/>
  </div>
 }
-export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){const d=designText[locale];return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><section className="dd-page-head"><p className="dd-kicker">{d.gameLabel} / {hubs.length}</p><h1>{d.hubTitle}</h1><p>{d.hubIntro}</p></section><HubCards locale={locale}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
+export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><GamesDiscovery locale={locale} analytics={foreverAnalyticsPath(locale)}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
 
 const editionCopy={
  tr:{choose:"Azeroth deneyimini seç",back:"World of Warcraft merkezine dön",explore:"Keşfet",news:"Haberler",guides:"Rehberler",dungeons:"Dungeon rehberleri",raids:"Raid rehberleri",analytics:"Forever analizleri",insights:"Forever incelemeleri",lore:"Ortak Warcraft Lore",classicTitle:"Classic dungeon referansları",classicNote:"Aşağıdaki liste klasik zindanların ortak referansıdır. Rehberlerdeki Forever'a özgü değişiklikler, loot verileri ve önerilen seviyeler Classic için doğrulanmış sayılmaz.",openReference:"Ortak rehbere git",level:"Referans seviye",retailNote:"Midnight haberleri ve güncellemeleri. Housing, koleksiyonlar ve diğer rehberler hazır oldukça bu alana eklenecek.",common:"Ortak Warcraft içerikleri"},
