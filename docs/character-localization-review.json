@@ -215,5 +215,93 @@
   ],
   "deliciousSet2Notes": [
     "Remaining 23 profiles translated. Qualified unsupported details concerning the Canaries, elf queen, kelpie, Kensuke and minor adventurers; corrected kelpie encounter attribution and avoided treating the elf queen's unverified name as established fact. Turkish reconciliation and independent canon QA pending."
-  ]
+  ],
+  "qaPass1": {
+    "scope": "Static code inspection, targeted TR alignment with existing EN/DE editorial decisions, German typo cleanup",
+    "structuralCoverage": "474 main profiles and 6 variants, EN/DE nonempty required fields and metadata validated",
+    "changes": [
+      {
+        "world": "black-clover",
+        "slug": "character-asta",
+        "field": "note"
+      },
+      {
+        "world": "black-clover",
+        "slug": "character-yuno",
+        "field": "note"
+      },
+      {
+        "world": "black-clover",
+        "slug": "character-noelle",
+        "field": "note"
+      },
+      {
+        "world": "black-clover",
+        "slug": "character-henry",
+        "field": "note"
+      },
+      {
+        "world": "black-clover",
+        "slug": "character-charlotte",
+        "field": "note"
+      },
+      {
+        "world": "black-clover",
+        "slug": "character-mars",
+        "field": "nuances"
+      },
+      {
+        "world": "black-clover",
+        "slug": "character-tetia",
+        "field": "note"
+      },
+      {
+        "world": "frieren",
+        "slug": "character-land",
+        "field": "nuances"
+      },
+      {
+        "world": "frieren",
+        "slug": "character-serie",
+        "field": "note"
+      },
+      {
+        "world": "frieren",
+        "slug": "character-divine-revolte",
+        "field": "note"
+      },
+      {
+        "world": "delicious-in-dungeon",
+        "slug": "character-winged-lion",
+        "field": "note"
+      },
+      {
+        "world": "delicious-in-dungeon",
+        "slug": "character-mithrun",
+        "field": "note"
+      },
+      {
+        "world": "delicious-in-dungeon",
+        "slug": "character-kelpie",
+        "field": "nuances"
+      },
+      {
+        "world": "delicious-in-dungeon",
+        "slug": "character-thistle",
+        "field": "note"
+      },
+      {
+        "world": "delicious-in-dungeon",
+        "slug": "character-kuro",
+        "field": "nuances"
+      }
+    ],
+    "germanTypoFields": 3,
+    "pending": [
+      "Independent canon source verification across all worlds",
+      "Remaining TR/EN/DE semantic reconciliation",
+      "Build and browser tests",
+      "Figma and performance QA"
+    ]
+  }
 }
