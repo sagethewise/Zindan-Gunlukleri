@@ -1,3 +1,4 @@
+import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
 import LorePager from "./LorePager";
 import DuneScreen from "./DuneScreen";
@@ -154,7 +155,7 @@ export function DuneHub({locale}:{locale:Locale}){
 export function storyInfo(locale:Locale,slug:string){
  const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
- return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?({tr:"Hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:cover(a.i)});
+ return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?({tr:"Hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale);
@@ -166,7 +167,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>
  <Link className="dd-text-link" href={hub+"#characters"}>← Dune · {t("Karakterler","Characters","Figuren")}</Link>
  <div className={s.profile}><aside className={s.identity}>
- <div className={s.idTop}><div className={s.idPhoto}><Image fill priority src={["stilgar","chani","mapes","liet-kynes"].includes(slug)?"/images/dune/atlas-0.webp":cover(scene[slug]??p.i)} alt="" sizes="(max-width:960px) 140px, 170px" className="object-cover"/></div>
+ <div className={s.idTop}><div className={s.idPhoto}><Image fill priority src={portraitFor("dune",slug)??(["stilgar","chani","mapes","liet-kynes"].includes(slug)?"/images/dune/atlas-0.webp":cover(scene[slug]??p.i))} alt="" sizes="(max-width:960px) 140px, 170px" className="object-cover"/></div>
  <div className={s.idFacts}><h1>{p.title}</h1>
  <Spoiler locale={locale}><small>{t("Hanedan veya topluluk","House or community","Haus oder Gemeinschaft")}</small><p>{p.house}</p>
  <small>{t("Bağlantılı yer veya kurum","Place or affiliation","Ort oder Zugehörigkeit")}</small><p>{p.place}</p></Spoiler>
@@ -175,6 +176,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  <div className={s.idLinks}><Spoiler locale={locale} label={t("Bağlantılı karakterler · Spoiler içerir","Related characters · Spoilers","Verbundene Figuren · Spoiler")}>
  {p.links.map(id=><Link key={id} href={hub+"/"+id}>{members.find(m=>m.slug===id)?.title} ↗</Link>)}</Spoiler></div></aside>
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ {protectedPortraitFor("dune",slug)&&<Spoiler locale={locale} label={t("Spoiler içeren portreyi göster","Reveal spoiler portrait","Spoilerporträt anzeigen")}><div className={s.protectedPortrait}><Image src={protectedPortraitFor("dune",slug)!} fill sizes="280px" alt="" className="object-contain"/></div></Spoiler>}
  <Spoiler locale={locale}><p>{p.body}</p><h2>{bio.heading}</h2><p>{bio.story}</p></Spoiler>
  <Spoiler locale={locale} label={t("Hikâyenin devamı · Spoiler içerir","Later events · Spoilers","Spätere Ereignisse · Spoiler")}><p>{bio.spoiler}</p></Spoiler>
  <h2>{t("Seçili eserler","Selected works","Ausgewählte Werke")}</h2>

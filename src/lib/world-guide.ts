@@ -1,3 +1,4 @@
+import {portraitFor} from "./universe-media";
 import {hogwartsArticleImages} from "./hogwarts-media";
 import {middleEarthPack} from "./middle-earth-pack";
 import {hogwartsArticles} from "./hogwarts-content";
@@ -110,7 +111,7 @@ export function guide(world:string,locale:Locale){
  }
  for(const p of characters(world,locale)){
  const source=data[i].find(r=>r.slug===p.read[0])??data[i][0];
- data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:i===0&&source.image==="/images/universes/great-hall.webp"?hogwartsArticleImages.hogwarts:source.image});
+ data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:portraitFor(world,p.slug)??(i===0&&source.image==="/images/universes/great-hall.webp"?hogwartsArticleImages.hogwarts:source.image)});
  }
  // Apply only explicit article matches after individual character profiles have been created.
  // The uploaded characters cover is an encyclopedia illustration, not an individual portrait.

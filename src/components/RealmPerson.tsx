@@ -1,3 +1,4 @@
+import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
 import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
@@ -16,7 +17,8 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
  const protect=isSpoiler(hub+"/"+slug);
  const linked=find(person.links),reading=find(person.read);
- const image=rows.find(r=>r.slug===slug)?.image;
+ const image=portraitFor(world,slug)??rows.find(r=>r.slug===slug)?.image;
+ const protectedPortrait=protectedPortraitFor(world,slug);
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>
  <Link className="dd-text-link" href={hub+"#characters"}>← {t("Karakterler","Characters","Figuren")}</Link>
  <div className={s.profile}><aside className={s.identity}>
@@ -25,6 +27,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/>{protect&&<SpoilerAlert locale={locale}/>}</div>
  {!protect&&<div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>}
  </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ {protectedPortrait&&<Spoiler key={slug+"-portrait"} locale={locale} label={t("Spoiler içeren portreyi göster","Reveal spoiler portrait","Spoilerporträt anzeigen")}><div className={s.protectedPortrait}><Image src={protectedPortrait} fill sizes="280px" alt="" className="object-contain"/></div></Spoiler>}
  <Spoiler key={slug} enabled={protect} locale={locale} label={world==="delicious-in-dungeon"&&slug==="character-marcille"?t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1"):undefined}>
  {protect&&<strong>{person.affiliation}</strong>}
  <p>{person.body}</p>{person.more&&<><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2>{slug==="character-guneyin-kahramani"?<details><summary>{t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1")}</summary><p>{person.more}</p></details>:<p>{person.more}</p>}</>}

@@ -1,0 +1,395 @@
+{
+  "harry-potter": {
+    "character-harry": {
+      "path": "harry-potter/characters/Harry Potter.webp"
+    },
+    "character-ron": {
+      "path": "harry-potter/characters/Ron Weasley.webp"
+    },
+    "character-hermione": {
+      "path": "harry-potter/characters/Hermione Granger.webp"
+    },
+    "character-draco": {
+      "path": "harry-potter/characters/Draco Malfoy.webp"
+    },
+    "character-ginny": {
+      "path": "harry-potter/characters/Ginny Weasley.webp"
+    },
+    "character-luna": {
+      "path": "harry-potter/characters/Luna Lovegood.webp"
+    },
+    "character-neville": {
+      "path": "harry-potter/characters/Neville Longbottom.webp"
+    },
+    "character-snape": {
+      "path": "harry-potter/characters/Severus Snape.webp"
+    },
+    "character-dumbledore": {
+      "path": "harry-potter/characters/Albus Dumbledore.webp"
+    }
+  },
+  "lord-of-the-rings": {
+    "character-merry": {
+      "path": "lord-of-the-rings/characters/merry-brandybuck.webp"
+    },
+    "character-pippin": {
+      "path": "lord-of-the-rings/characters/pippin-took.webp"
+    },
+    "character-gandalf": {
+      "path": "lord-of-the-rings/characters/gandalf-the-white.webp",
+      "protected": true
+    }
+  },
+  "black-clover": {
+    "character-asta": {
+      "path": "anime/black-clover/asta.webp",
+      "protected": true
+    },
+    "character-yami": {
+      "path": "anime/black-clover/yami-sukehiro.webp"
+    },
+    "character-nacht": {
+      "path": "anime/black-clover/nacht-faust.webp",
+      "protected": true
+    },
+    "character-noelle": {
+      "path": "anime/black-clover/noelle-silva.webp"
+    },
+    "character-magna": {
+      "path": "anime/black-clover/magna-swing.webp"
+    },
+    "character-luck": {
+      "path": "anime/black-clover/luck-voltia.webp"
+    },
+    "character-vanessa": {
+      "path": "anime/black-clover/vanessa-enoteca.webp"
+    },
+    "character-finral": {
+      "path": "anime/black-clover/finral-roulacase.webp"
+    },
+    "character-gauche": {
+      "path": "anime/black-clover/gauche-adlai.webp"
+    },
+    "character-charmy": {
+      "path": "anime/black-clover/charmy-pappitson.webp"
+    },
+    "character-grey": {
+      "path": "anime/black-clover/grey.webp"
+    },
+    "character-gordon": {
+      "path": "anime/black-clover/gordon-agrippa.webp"
+    },
+    "character-henry": {
+      "path": "anime/black-clover/henry-legolant.webp"
+    },
+    "character-zora": {
+      "path": "anime/black-clover/zora-ideale.webp"
+    },
+    "character-secre": {
+      "path": "anime/black-clover/secre-swallowtail.webp",
+      "protected": true
+    },
+    "character-julius": {
+      "path": "anime/black-clover/julius-novachrono.webp"
+    },
+    "character-yuno": {
+      "path": "anime/black-clover/yuno.webp",
+      "protected": true
+    },
+    "character-william": {
+      "path": "anime/black-clover/william-vangeance.webp"
+    },
+    "character-mimosa": {
+      "path": "anime/black-clover/mimosa-vermillion.webp"
+    },
+    "character-klaus": {
+      "path": "anime/black-clover/klaus-lunettes.webp"
+    },
+    "character-langris": {
+      "path": "anime/black-clover/langris-vaude.webp"
+    },
+    "character-nozel": {
+      "path": "anime/black-clover/nozel-silva.webp"
+    },
+    "character-fuegoleon": {
+      "path": "anime/black-clover/fuegoleon-vermillion.webp"
+    },
+    "character-mereoleona": {
+      "path": "anime/black-clover/mereoleona-vermillion.webp"
+    },
+    "character-leopold": {
+      "path": "anime/black-clover/leopold-vermillion.webp"
+    },
+    "character-charlotte": {
+      "path": "anime/black-clover/charlotte-roselei.webp"
+    },
+    "character-jack": {
+      "path": "anime/black-clover/jack-the-ripper.webp"
+    },
+    "character-dorothy": {
+      "path": "anime/black-clover/dorothy-unsworth.webp"
+    },
+    "character-rill": {
+      "path": "anime/black-clover/rill-boismortier.webp"
+    },
+    "character-kaiser": {
+      "path": "anime/black-clover/kaiser-granvorka.webp"
+    },
+    "character-dante": {
+      "path": "anime/black-clover/dante-zogratis.webp"
+    },
+    "character-vanica": {
+      "path": "anime/black-clover/vanica-zogratis.webp"
+    },
+    "character-zenon": {
+      "path": "anime/black-clover/zenon-zogratis.webp"
+    },
+    "character-lolopechka": {
+      "path": "anime/black-clover/lolopechka.webp"
+    },
+    "character-gaja": {
+      "path": "anime/black-clover/gadjah.webp"
+    },
+    "character-mars": {
+      "path": "anime/black-clover/mars.webp"
+    },
+    "character-cadi-kralicesi": {
+      "path": "anime/black-clover/witch-queen.webp"
+    },
+    "character-lumiere": {
+      "path": "anime/black-clover/lumiere.webp"
+    },
+    "character-licht": {
+      "path": "anime/black-clover/licht.webp"
+    },
+    "character-patry": {
+      "path": "anime/black-clover/patolli.webp",
+      "protected": true
+    },
+    "character-liebe": {
+      "path": "anime/black-clover/liebe.webp"
+    },
+    "character-zagred": {
+      "path": "anime/black-clover/zagred.webp"
+    },
+    "character-lucifero": {
+      "path": "anime/black-clover/lucifero.webp"
+    },
+    "character-megicula": {
+      "path": "anime/black-clover/megicula.webp"
+    }
+  },
+  "delicious-in-dungeon": {
+    "character-laios": {
+      "path": "anime/delicious-in-dungeon/laios-touden.webp"
+    },
+    "character-marcille": {
+      "path": "anime/delicious-in-dungeon/marcille-donato.webp"
+    },
+    "character-chilchuck": {
+      "path": "anime/delicious-in-dungeon/chilchuck-tims.webp"
+    },
+    "character-senshi": {
+      "path": "anime/delicious-in-dungeon/senshi.webp"
+    },
+    "character-falin": {
+      "path": "anime/delicious-in-dungeon/falin-touden.webp",
+      "protected": true
+    },
+    "character-izutsumi": {
+      "path": "anime/delicious-in-dungeon/izutsumi.webp"
+    },
+    "character-shuro": {
+      "path": "anime/delicious-in-dungeon/shuro.webp"
+    },
+    "character-namari": {
+      "path": "anime/delicious-in-dungeon/namari.webp"
+    },
+    "character-maizuru": {
+      "path": "anime/delicious-in-dungeon/maizuru.webp"
+    },
+    "character-inutade": {
+      "path": "anime/delicious-in-dungeon/inutade.webp"
+    },
+    "character-kabru": {
+      "path": "anime/delicious-in-dungeon/kabru.webp"
+    },
+    "character-rinsha": {
+      "path": "anime/delicious-in-dungeon/rinsha.webp"
+    },
+    "character-mickbell": {
+      "path": "anime/delicious-in-dungeon/mickbell.webp"
+    },
+    "character-kuro": {
+      "path": "anime/delicious-in-dungeon/kuro.webp"
+    },
+    "character-holm": {
+      "path": "anime/delicious-in-dungeon/holm.webp"
+    },
+    "character-daya": {
+      "path": "anime/delicious-in-dungeon/daya.webp"
+    },
+    "character-mithrun": {
+      "path": "anime/delicious-in-dungeon/captain-mithrun.webp"
+    },
+    "character-pattadol": {
+      "path": "anime/delicious-in-dungeon/pattadol.webp"
+    },
+    "character-thistle": {
+      "path": "anime/delicious-in-dungeon/thistle.webp",
+      "protected": true
+    },
+    "character-delgal": {
+      "path": "anime/delicious-in-dungeon/king-delgal.webp"
+    },
+    "character-yaad": {
+      "path": "anime/delicious-in-dungeon/yaad.webp"
+    },
+    "character-tansu": {
+      "path": "anime/delicious-in-dungeon/tansu.webp"
+    }
+  },
+  "frieren": {
+    "character-frieren": {
+      "path": "anime/frieren/characters/frieren.webp"
+    },
+    "character-fern": {
+      "path": "anime/frieren/characters/fern.webp"
+    },
+    "character-stark": {
+      "path": "anime/frieren/characters/stark.webp"
+    },
+    "character-sein": {
+      "path": "anime/frieren/characters/sein.webp"
+    },
+    "character-himmel": {
+      "path": "anime/frieren/characters/himmel.webp"
+    },
+    "character-heiter": {
+      "path": "anime/frieren/characters/heiter.webp"
+    },
+    "character-eisen": {
+      "path": "anime/frieren/characters/eisen.webp"
+    },
+    "character-flamme": {
+      "path": "anime/frieren/characters/flamme.webp"
+    },
+    "character-serie": {
+      "path": "anime/frieren/characters/serie.webp"
+    },
+    "character-kraft": {
+      "path": "anime/frieren/characters/kraft.webp"
+    },
+    "character-guneyin-kahramani": {
+      "path": "anime/frieren/characters/hero-of-the-south.webp"
+    },
+    "character-sense": {
+      "path": "anime/frieren/characters/sense.webp"
+    },
+    "character-genau": {
+      "path": "anime/frieren/characters/genau.webp"
+    },
+    "character-lernen": {
+      "path": "anime/frieren/characters/lernen.webp"
+    },
+    "character-denken": {
+      "path": "anime/frieren/characters/denken.webp"
+    },
+    "character-ubel": {
+      "path": "anime/frieren/characters/ubel.webp"
+    },
+    "character-land": {
+      "path": "anime/frieren/characters/land.webp"
+    },
+    "character-wirbel": {
+      "path": "anime/frieren/characters/wirbel.webp"
+    },
+    "character-kanne": {
+      "path": "anime/frieren/characters/kanne.webp"
+    },
+    "character-lawine": {
+      "path": "anime/frieren/characters/lawine.webp"
+    },
+    "character-richter": {
+      "path": "anime/frieren/characters/richter.webp"
+    },
+    "character-laufen": {
+      "path": "anime/frieren/characters/laufen.webp"
+    },
+    "character-methode": {
+      "path": "anime/frieren/characters/methode.webp"
+    },
+    "character-edel": {
+      "path": "anime/frieren/characters/edel.webp"
+    },
+    "character-ehre": {
+      "path": "anime/frieren/characters/ehre.webp"
+    },
+    "character-scharf": {
+      "path": "anime/frieren/characters/scharf.webp"
+    },
+    "character-aura": {
+      "path": "anime/frieren/characters/aura-the-guillotine.webp"
+    },
+    "character-qual": {
+      "path": "anime/frieren/characters/qual.webp"
+    },
+    "character-lugner": {
+      "path": "anime/frieren/characters/lugner.webp"
+    },
+    "character-linie": {
+      "path": "anime/frieren/characters/linie.webp"
+    },
+    "character-draht": {
+      "path": "anime/frieren/characters/draht.webp"
+    }
+  },
+  "dune": {
+    "paul-atreides": {
+      "path": "dune/characters/paul-atreides.webp"
+    },
+    "jessica": {
+      "path": "dune/characters/lady-jessica.webp"
+    },
+    "leto-atreides": {
+      "path": "dune/characters/duke-leto-atreides.webp"
+    },
+    "duncan-idaho": {
+      "path": "dune/characters/duncan-idaho.webp"
+    },
+    "gurney-halleck": {
+      "path": "dune/characters/gurney-halleck.webp"
+    },
+    "thufir-hawat": {
+      "path": "dune/characters/thufir-hawat.webp"
+    },
+    "chani": {
+      "path": "dune/characters/chani.webp"
+    },
+    "stilgar": {
+      "path": "dune/characters/stilgar.webp"
+    },
+    "liet-kynes": {
+      "path": "dune/characters/liet-kynes.webp"
+    },
+    "mapes": {
+      "path": "dune/characters/shadout-mapes.webp"
+    },
+    "vladimir-harkonnen": {
+      "path": "dune/characters/baron-harkonnen.webp"
+    },
+    "feyd-rautha": {
+      "path": "dune/characters/feyd-rautha.webp"
+    },
+    "shaddam-iv": {
+      "path": "dune/characters/emperor-shaddam-iv.webp"
+    },
+    "irulan": {
+      "path": "dune/characters/princess-irulan.webp"
+    },
+    "leto-ii": {
+      "path": "dune/characters/leto-ii-atreides.webp",
+      "protected": true
+    }
+  }
+}
