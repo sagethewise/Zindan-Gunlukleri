@@ -581,6 +581,54 @@
     },
     "character-ancalagon-the-black": {
       "path": "lord-of-the-rings/characters/ancalagon-the-black.webp"
+    },
+    "character-frodo": {
+      "path": "lord-of-the-rings/characters/frodo-baggins.webp"
+    },
+    "character-sam": {
+      "path": "lord-of-the-rings/characters/samwise-gamgee.webp"
+    },
+    "character-gandalf": {
+      "path": "lord-of-the-rings/characters/gandalf-the-grey.webp"
+    },
+    "character-aragorn": {
+      "path": "lord-of-the-rings/characters/aragorn.webp"
+    },
+    "character-legolas": {
+      "path": "lord-of-the-rings/characters/legolas.webp"
+    },
+    "character-gimli": {
+      "path": "lord-of-the-rings/characters/gimli.webp"
+    },
+    "character-boromir": {
+      "path": "lord-of-the-rings/characters/boromir.webp"
+    },
+    "character-galadriel": {
+      "path": "lord-of-the-rings/characters/galadriel.webp"
+    },
+    "character-elrond": {
+      "path": "lord-of-the-rings/characters/elrond.webp"
+    },
+    "character-arwen": {
+      "path": "lord-of-the-rings/characters/arwen.webp"
+    },
+    "character-theoden": {
+      "path": "lord-of-the-rings/characters/theoden.webp"
+    },
+    "character-eowyn": {
+      "path": "lord-of-the-rings/characters/eowyn.webp"
+    },
+    "character-bilbo": {
+      "path": "lord-of-the-rings/characters/bilbo-baggins.webp"
+    },
+    "character-gollum": {
+      "path": "lord-of-the-rings/characters/gollum.webp"
+    },
+    "character-saruman": {
+      "path": "lord-of-the-rings/characters/saruman.webp"
+    },
+    "character-sauron": {
+      "path": "lord-of-the-rings/characters/sauron.webp"
     }
   },
   "black-clover": {
@@ -1398,6 +1446,12 @@
     },
     "character-helena-atreides": {
       "path": "dune/characters/helena-atreides.webp"
+    },
+    "character-farad-n-corrino": {
+      "path": "dune/characters/faradn-corrino.webp"
+    },
+    "character-muad-dib-mouse": {
+      "path": "dune/characters/muaddib-mouse.webp"
     }
   }
 }
