@@ -28,8 +28,8 @@
     "keen-slider": "^6.8.6",
     "lucide-react": "^0.498.0",
     "marked": "^15.0.8",
-    "next": "15.5.9",
-    "nodemailer": "^7.0.10",
+    "next": "15.5.31",
+    "nodemailer": "10.6.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-icons": "^5.5.0",
@@ -46,7 +46,7 @@
     "remark-rehype": "^11.1.2",
     "remark-slug": "^8.0.0",
     "remark-toc": "^9.0.0",
-    "swiper": "^11.2.6",
+    "swiper": "14.5.0",
     "unified": "^11.0.5"
   },
   "devDependencies": {

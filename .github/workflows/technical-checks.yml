@@ -18,7 +18,8 @@ jobs:
       - name: Verify patched npm dependency set
         run: |
           cp package-lock.json original.json
-          npm install --package-lock-only --ignore-scripts --save-exact next@15.5.31 swiper@14.5.0 nodemailer@10.6.7
+          npm pkg set 'overrides.next.postcss=8.5.35' 'overrides.@tailwindcss/typography.postcss-selector-parser=6.1.5'
+          npm install --package-lock-only --ignore-scripts
           npm audit fix --omit=dev --package-lock-only --ignore-scripts || echo "Review remaining findings"
           node <<'NODE'
           const before=require('./original.json').packages, after=require('./package-lock.json').packages
