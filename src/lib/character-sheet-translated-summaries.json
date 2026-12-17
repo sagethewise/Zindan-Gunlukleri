@@ -577,6 +577,66 @@
     "character-tauriel": {
       "en": "A brave woodland Elf from the film adaptation.",
       "de": "Eine mutige Waldelbin aus der Verfilmung."
+    },
+    "character-radagast-the-brown": {
+      "en": "A wandering wizard devoted to animals and nature.",
+      "de": "Ein wandernder Zauberer, der Tieren und der Natur verbunden ist."
+    },
+    "character-beorn": {
+      "en": "A mysterious warrior living close to nature.",
+      "de": "Ein geheimnisvoller Krieger, der im Einklang mit der Natur lebt."
+    },
+    "character-dain-ironfoot": {
+      "en": "The powerful Dwarf lord of the Iron Hills.",
+      "de": "Der mächtige Zwergenfürst der Eisenberge."
+    },
+    "character-master-of-lake-town": {
+      "en": "The political ruler of Lake-town.",
+      "de": "Der politische Herrscher der Seestadt."
+    },
+    "character-azog-the-defiler": {
+      "en": "A feared and powerful Orc warrior.",
+      "de": "Ein gefürchteter und mächtiger Orkkrieger."
+    },
+    "character-bolg": {
+      "en": "A ruthless warrior of the Orc armies.",
+      "de": "Ein erbarmungsloser Krieger der Orkheere."
+    },
+    "character-great-goblin": {
+      "en": "The ruler of the Goblins in the Misty Mountains.",
+      "de": "Der Herrscher der Goblins im Nebelgebirge."
+    },
+    "character-smaug": {
+      "en": "A mighty dragon associated with the treasures of Erebor.",
+      "de": "Ein mächtiger Drache, verbunden mit den Schätzen Erebors."
+    },
+    "character-thror": {
+      "en": "An ancient Dwarf king of Durin's line.",
+      "de": "Ein alter Zwergenkönig aus Durins Geschlecht."
+    },
+    "character-thrain": {
+      "en": "Thorin's father and a member of Durin's line.",
+      "de": "Thorins Vater und Angehöriger von Durins Geschlecht."
+    },
+    "character-alfrid-lickspittle": {
+      "en": "An official of Lake-town from the film adaptation.",
+      "de": "Ein Beamter der Seestadt aus der Verfilmung."
+    },
+    "character-bain": {
+      "en": "A young inhabitant of Lake-town.",
+      "de": "Ein junger Bewohner der Seestadt."
+    },
+    "character-balrog": {
+      "en": "An ancient and terrifying being dwelling in the depths.",
+      "de": "Ein uraltes, furchterregendes Wesen, das in der Tiefe lebt."
+    },
+    "character-shelob": {
+      "en": "The giant spider of the dark mountain passages.",
+      "de": "Die Riesenspinne der dunklen Gebirgspässe."
+    },
+    "character-gwaihir": {
+      "en": "A noble leader of the Great Eagles.",
+      "de": "Ein edler Anführer der Großen Adler."
     }
   }
 }

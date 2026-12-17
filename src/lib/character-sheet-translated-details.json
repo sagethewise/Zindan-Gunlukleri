@@ -3481,6 +3481,366 @@
         "nuances": "Wichtige Unterscheidung: Tauriel kommt in Tolkiens Büchern nicht vor. Sie wurde für Peter Jacksons Hobbit-Trilogie geschaffen, um die Geschichte des Waldreichs zu erweitern und eine Kriegerin einzuführen.",
         "note": "In den Filmen widersetzt sie sich Thranduil aus Liebe zu Kíli und weil sie ihm helfen will. Am Ende der Schlacht der Fünf Heere erlebt sie Kílis Tod und wird von tiefer Trauer überwältigt."
       }
+    },
+    "character-radagast-the-brown": {
+      "en": {
+        "n": 49,
+        "title": "Radagast the Brown",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Maia (Istar) · Wizard of nature",
+        "general": "Originally called Aiwendil, he is one of the five Wizards, selected at Yavanna's request. He lives at Rhosgobel near southern Mirkwood and has a close affinity with birds, beasts and plants.",
+        "nuances": "Saruman despises his withdrawal from the politics of Men and Elves into the natural world. Gandalf respects him, however, and makes use of his connections with the Great Eagles.",
+        "note": "The books do not establish his fate after the War of the Ring. He may have remained in Middle-earth, but this is uncertain."
+      },
+      "de": {
+        "n": 49,
+        "title": "Radagast the Brown",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Maia (Istar) · Zauberer der Natur",
+        "general": "Ursprünglich Aiwendil genannt, gehört er zu den fünf Zauberern, die auf Yavannas Wunsch ausgewählt werden. Er lebt in Rhosgobel am südlichen Düsterwald und hat eine enge Verbindung zu Vögeln, Tieren und Pflanzen.",
+        "nuances": "Saruman verachtet seinen Rückzug aus der Politik der Menschen und Elben in die Natur. Gandalf achtet ihn dagegen und nutzt seine Verbindungen zu den Großen Adlern.",
+        "note": "Die Bücher legen sein Schicksal nach dem Ringkrieg nicht fest. Möglicherweise bleibt er in Mittelerde, doch das ist nicht sicher."
+      }
+    },
+    "character-beorn": {
+      "en": {
+        "n": 50,
+        "title": "Beorn",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Skin-changer · Guardian of the wild",
+        "general": "A towering man living east of the Misty Mountains who can change into a huge black bear. He hates Orcs, avoids eating meat and lives peacefully among his bees and animals.",
+        "nuances": "Initially gruff and suspicious of guests, he is gradually won over when Gandalf introduces Bilbo and the thirteen Dwarves in small groups.",
+        "note": "In bear form he joins the Battle of Five Armies, rescues the wounded Thorin and kills Bolg. His descendants, the Beornings, guard the Anduin valley."
+      },
+      "de": {
+        "n": 50,
+        "title": "Beorn",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gestaltwandler · Hüter der Wildnis",
+        "general": "Ein riesenhafter Mann östlich des Nebelgebirges, der sich in einen gewaltigen schwarzen Bären verwandeln kann. Er hasst Orks, isst kein Fleisch und lebt friedlich mit seinen Bienen und Tieren.",
+        "nuances": "Gästen gegenüber ist er zunächst mürrisch und misstrauisch. Gandalf gewinnt ihn allmählich für sich, indem er Bilbo und die dreizehn Zwerge in kleinen Gruppen vorstellt.",
+        "note": "In Bärengestalt nimmt er an der Schlacht der Fünf Heere teil, rettet den verwundeten Thorin und tötet Bolg. Seine Nachkommen, die Beorninger, bewachen das Anduintal."
+      }
+    },
+    "character-dain-ironfoot": {
+      "en": {
+        "n": 51,
+        "title": "Dáin Ironfoot",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Lord of the Iron Hills and King of Erebor",
+        "general": "Thorin's cousin and the stern but fair and courageous lord of the Iron Hills. Still very young at Azanulbizar, he becomes renowned for killing the Orc chief Azog.",
+        "nuances": "He does not ride a war boar in Tolkien's books; the film adaptation depicts him mounted on a giant boar.",
+        "note": "He comes to Thorin's aid at the Battle of Five Armies and succeeds him as King under the Mountain, Dáin II. During the War of the Ring, aged over 250, he dies defending King Brand's body before the gates of Dale."
+      },
+      "de": {
+        "n": 51,
+        "title": "Dáin Ironfoot",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Herr der Eisenberge und König von Erebor",
+        "general": "Thorins Vetter und der strenge, aber gerechte und mutige Herr der Eisenberge. Noch sehr jung, erlangt er bei Azanulbizar Ruhm, indem er den Orkhäuptling Azog tötet.",
+        "nuances": "In Tolkiens Büchern reitet er keinen Kriegseber; die Verfilmung zeigt ihn auf einem gewaltigen Wildschwein.",
+        "note": "Er eilt Thorin in der Schlacht der Fünf Heere zu Hilfe und folgt ihm als Dáin II. auf den Thron unter dem Berg. Im Ringkrieg fällt er mit über 250 Jahren vor den Toren Thals bei der Verteidigung von König Brands Leichnam."
+      }
+    },
+    "character-master-of-lake-town": {
+      "en": {
+        "n": 52,
+        "title": "Master of Lake-town",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Master of Lake-town",
+        "general": "The elected but greedy, cowardly and self-serving ruler of Esgaroth, or Lake-town. He values his gold and position more than the welfare of the townspeople.",
+        "nuances": "He has no personal name in the book. Stephen Fry portrays him in the film adaptation as an exaggerated, comically cruel figure.",
+        "note": "While Bard defends the town against Smaug, the Master seeks safety. He later steals much of the gold intended for rebuilding and dies of starvation in the wilderness."
+      },
+      "de": {
+        "n": 52,
+        "title": "Master of Lake-town",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Meister der Seestadt",
+        "general": "Der gewählte, aber habgierige, feige und eigennützige Herrscher von Esgaroth, der Seestadt. Sein Gold und sein Amt sind ihm wichtiger als das Wohl der Bevölkerung.",
+        "nuances": "Im Buch hat er keinen Eigennamen. In der Verfilmung verkörpert Stephen Fry ihn als überzeichnete, komisch-grausame Figur.",
+        "note": "Während Bard die Stadt gegen Smaug verteidigt, bringt der Meister sich in Sicherheit. Später stiehlt er einen großen Teil des für den Wiederaufbau bestimmten Goldes und verhungert in der Wildnis."
+      }
+    },
+    "character-azog-the-defiler": {
+      "en": {
+        "n": 53,
+        "title": "Azog the Defiler",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Orc · Chieftain of Moria",
+        "general": "A huge, ruthless Orc chief ruling the Orcs of Moria. His killing of King Thrór and marking of his head with his name triggers the great War of the Dwarves and Orcs.",
+        "nuances": "Crucial book-film distinction: in Tolkien's writings, Dáin Ironfoot kills Azog at Azanulbizar long before The Hobbit. Peter Jackson's films keep him alive as Thorin's personal enemy.",
+        "note": "In the film trilogy he fights Thorin in a fatal duel on a frozen waterfall at the Battle of Five Armies. He mortally wounds Thorin but is killed by him."
+      },
+      "de": {
+        "n": 53,
+        "title": "Azog the Defiler",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ork · Häuptling von Moria",
+        "general": "Ein riesiger, erbarmungsloser Orkhäuptling, der über die Orks Morias herrscht. Die Tötung König Thrórs und das Einritzen seines Namens in dessen Kopf lösen den großen Krieg der Zwerge und Orks aus.",
+        "nuances": "Entscheidender Unterschied zwischen Buch und Film: In Tolkiens Schriften tötet Dáin Eisenfuß Azog bei Azanulbizar lange vor Der Hobbit. Peter Jackson lässt ihn als Thorins persönlichen Feind weiterleben.",
+        "note": "In der Filmtrilogie kämpft er bei der Schlacht der Fünf Heere in einem tödlichen Duell auf einem gefrorenen Wasserfall gegen Thorin. Er verwundet Thorin tödlich, wird aber von ihm getötet."
+      }
+    },
+    "character-bolg": {
+      "en": {
+        "n": 54,
+        "title": "Bolg",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Orc · Commander of the northern Orc armies",
+        "general": "Azog's son, a towering Orc commander leading the Orcs of the Misty Mountains at the Battle of Five Armies.",
+        "nuances": "In the books Bolg is the principal Orc leader fighting the Dwarves in vengeance for his father. The films portray him as Azog's merciless lieutenant.",
+        "note": "Beorn kills him during the Battle of Five Armies in the book; in the film adaptation Legolas defeats him at Ravenhill."
+      },
+      "de": {
+        "n": 54,
+        "title": "Bolg",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ork · Befehlshaber der nördlichen Orkheere",
+        "general": "Azogs Sohn, ein riesenhafter Orkheerführer, der die Orks des Nebelgebirges in der Schlacht der Fünf Heere anführt.",
+        "nuances": "In den Büchern ist Bolg der wichtigste Orkanführer, der aus Rache für seinen Vater gegen die Zwerge kämpft. Die Filme zeigen ihn als Azogs erbarmungslosen Untergebenen.",
+        "note": "Im Buch tötet Beorn ihn in der Schlacht der Fünf Heere; in der Verfilmung besiegt Legolas ihn auf dem Rabenberg."
+      }
+    },
+    "character-great-goblin": {
+      "en": {
+        "n": 55,
+        "title": "Great Goblin",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Goblin · King of the Misty Mountains Goblins",
+        "general": "The enormous, cumbersome but cunning leader of the Goblins dwelling in the tunnels of the Misty Mountains. He captures and interrogates Thorin and his company.",
+        "nuances": "He is terrified and furious when he recognises the ancient Elven sword Orcrist, known as Goblin-cleaver, among the Dwarves' possessions.",
+        "note": "Gandalf appears suddenly in the darkness and kills him. His death contributes to the Goblins' desire for vengeance in the Battle of Five Armies."
+      },
+      "de": {
+        "n": 55,
+        "title": "Great Goblin",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Goblin · König der Goblins des Nebelgebirges",
+        "general": "Der gewaltige, schwerfällige, aber listige Anführer der Goblins in den Tunneln des Nebelgebirges. Er nimmt Thorin und seine Gefährten gefangen und verhört sie.",
+        "nuances": "Als er das alte Elbenschwert Orcrist unter den Besitztümern der Zwerge erkennt, gerät er in Furcht und Wut.",
+        "note": "Gandalf erscheint unvermittelt in der Dunkelheit und tötet ihn. Sein Tod trägt zum Rachedurst der Goblins in der Schlacht der Fünf Heere bei."
+      }
+    },
+    "character-smaug": {
+      "en": {
+        "n": 56,
+        "title": "Smaug",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dragon · Usurper of Erebor",
+        "general": "One of Middle-earth's last great fire-drakes, a terrifying creature known for red-gold scales, enormous pride and a hypnotic voice. He seizes Erebor and rests upon its treasure for nearly 170 years.",
+        "nuances": "His underside is armoured with gemstones and gold, except for a bare patch on his left breast. His riddling conversation with Bilbo makes him suspicious of the burglar, who tries to conceal his identity.",
+        "note": "Enraged, he flies to burn Lake-town. A thrush tells Bard of the weakness Bilbo has discovered, and Bard shoots him with the Black Arrow. Smaug falls into the lake and dies."
+      },
+      "de": {
+        "n": 56,
+        "title": "Smaug",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Drache · Usurpator von Erebor",
+        "general": "Einer der letzten großen Feuerdrachen Mittelerdes, ein furchterregendes Wesen mit rotgoldenen Schuppen, gewaltigem Hochmut und hypnotischer Stimme. Er erobert Erebor und ruht fast 170 Jahre auf dessen Schatz.",
+        "nuances": "Seine Unterseite ist mit Edelsteinen und Gold gepanzert, bis auf eine ungeschützte Stelle an seiner linken Brust. Im Rätselgespräch mit Bilbo wird er gegenüber dem Meisterdieb misstrauisch, der seine Identität zu verbergen versucht.",
+        "note": "Wütend fliegt er zur Seestadt, um sie niederzubrennen. Eine Drossel verrät Bard die von Bilbo entdeckte Schwachstelle, und Bard trifft ihn mit dem Schwarzen Pfeil. Smaug stürzt in den See und stirbt."
+      }
+    },
+    "character-thror": {
+      "en": {
+        "n": 57,
+        "title": "Thrór",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Former King of Erebor",
+        "general": "Thorin Oakenshield's grandfather and ruler during Erebor's golden age, holder of the title King under the Mountain and of the Arkenstone before Smaug's attack.",
+        "nuances": "After losing his kingdom to Smaug, he remains affected by the greed associated with the greatest of the Seven Dwarf-rings, which he eventually passes to his son.",
+        "note": "Driven by poverty and desperation, Thrór enters abandoned Moria and is killed by Azog. The outrage ignites the War of the Dwarves and Orcs."
+      },
+      "de": {
+        "n": 57,
+        "title": "Thrór",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Ehemaliger König von Erebor",
+        "general": "Thorin Eichenschilds Großvater und Herrscher während Erebors Blütezeit, Träger des Titels König unter dem Berg und Besitzer des Arkensteins vor Smaugs Angriff.",
+        "nuances": "Nach dem Verlust seines Reiches an Smaug bleibt er von der Habgier geprägt, die mit dem größten der Sieben Zwergenringe verbunden ist. Diesen gibt er schließlich seinem Sohn weiter.",
+        "note": "Von Armut und Verzweiflung getrieben, betritt Thrór das verlassene Moria und wird von Azog getötet. Die Empörung darüber entfacht den Krieg der Zwerge und Orks."
+      }
+    },
+    "character-thrain": {
+      "en": {
+        "n": 58,
+        "title": "Thráin",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Thorin's father",
+        "general": "Thrór's son and Thorin Oakenshield's father, bearer of the last of the Seven Dwarf-rings. After his father's death he leads his people in the War of the Dwarves and Orcs, culminating at Azanulbizar.",
+        "nuances": "Through Gandalf, the map of Erebor and key to its secret door eventually reach his son.",
+        "note": "While attempting to return to Erebor, he is captured by Sauron's servants and imprisoned in Dol Guldur. His Ring is taken from him. When Gandalf finds him, he has lost his memory but entrusts the key and map to Gandalf before dying."
+      },
+      "de": {
+        "n": 58,
+        "title": "Thráin",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Thorins Vater",
+        "general": "Thrórs Sohn und Vater Thorin Eichenschilds, Träger des letzten der Sieben Zwergenringe. Nach dem Tod seines Vaters führt er sein Volk im Krieg der Zwerge und Orks, der bei Azanulbizar seinen Höhepunkt erreicht.",
+        "nuances": "Über Gandalf gelangen die Karte Erebors und der Schlüssel zu dessen Geheimtür schließlich an seinen Sohn.",
+        "note": "Bei seinem Versuch, nach Erebor zurückzukehren, nehmen Saurons Diener ihn gefangen und sperren ihn in Dol Guldur ein. Sein Ring wird ihm genommen. Als Gandalf ihn findet, hat er sein Gedächtnis verloren, vertraut Gandalf aber vor seinem Tod Schlüssel und Karte an."
+      }
+    },
+    "character-alfrid-lickspittle": {
+      "en": {
+        "n": 59,
+        "title": "Alfrid Lickspittle",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Lackey of the Master of Lake-town",
+        "general": "The Master's sycophantic, selfish and cowardly assistant. In a crisis he thinks only of saving himself and his gold.",
+        "nuances": "He does not appear in Tolkien's book. Peter Jackson introduces him in the Hobbit films as a satirical, comic villain.",
+        "note": "During the Battle of Five Armies he attempts to flee disguised as a woman. In the extended edition, his greed leads to a farcical death involving a catapult and a troll."
+      },
+      "de": {
+        "n": 59,
+        "title": "Alfrid Lickspittle",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Handlanger des Meisters der Seestadt",
+        "general": "Der kriecherische, selbstsüchtige und feige Gehilfe des Meisters. In Krisen denkt er nur daran, sich selbst und sein Gold zu retten.",
+        "nuances": "Er kommt in Tolkiens Buch nicht vor. Peter Jackson führt ihn in den Hobbit-Filmen als satirischen, komischen Bösewicht ein.",
+        "note": "Während der Schlacht der Fünf Heere versucht er, als Frau verkleidet zu fliehen. In der erweiterten Fassung führt seine Gier zu einem grotesken Tod mit einem Katapult und einem Troll."
+      }
+    },
+    "character-bain": {
+      "en": {
+        "n": 60,
+        "title": "Bain",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Son of Bard",
+        "general": "The brave and intelligent young son of Bard the Bowman. In the films he shows courage by staying with his father during Smaug's attack.",
+        "nuances": "In the book he is mentioned principally as a later king of Dale, while the Hobbit films give him an active role in helping his father.",
+        "note": "After Bard's death he becomes King of Dale. His son Brand later falls alongside Dáin Ironfoot during the War of the Ring."
+      },
+      "de": {
+        "n": 60,
+        "title": "Bain",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Sohn Bards",
+        "general": "Der mutige und kluge junge Sohn des Bogenschützen Bard. In den Filmen beweist er Mut, indem er bei Smaugs Angriff an der Seite seines Vaters bleibt.",
+        "nuances": "Im Buch wird er vor allem als späterer König von Thal erwähnt; die Hobbit-Filme geben ihm eine aktive Rolle an der Seite seines Vaters.",
+        "note": "Nach Bards Tod wird er König von Thal. Sein Sohn Brand fällt später im Ringkrieg an der Seite Dáin Eisenfuß'."
+      }
+    },
+    "character-balrog": {
+      "en": {
+        "n": 62,
+        "title": "Balrog",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Durin's Bane (Moria)",
+        "general": "A corrupted Maia of fire and shadow who served Morgoth in the First Age. After hiding for ages deep beneath Moria, he is awakened by the Dwarves' mining and devastates Khazad-dûm.",
+        "nuances": "Whether Tolkien's descriptions imply physical wings or wings of shadow is a longstanding debate among readers.",
+        "note": "He confronts Gandalf on the Bridge of Khazad-dûm. Both fall into the abyss, and after days of fighting Gandalf slays him on the peak of Zirakzigil."
+      },
+      "de": {
+        "n": 62,
+        "title": "Balrog",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Durins Fluch (Moria)",
+        "general": "Ein verderbter Maia aus Feuer und Schatten, der Morgoth im Ersten Zeitalter diente. Nachdem er sich Zeitalter lang tief unter Moria verborgen hat, wird er durch den Bergbau der Zwerge geweckt und verwüstet Khazad-dûm.",
+        "nuances": "Ob Tolkiens Beschreibungen körperliche Flügel oder Schattenflügel meinen, ist eine langjährige Debatte unter Lesern.",
+        "note": "Auf der Brücke von Khazad-dûm tritt er Gandalf entgegen. Beide stürzen in den Abgrund, und nach tagelangem Kampf erschlägt Gandalf ihn auf dem Gipfel des Zirakzigil."
+      }
+    },
+    "character-shelob": {
+      "en": {
+        "n": 63,
+        "title": "Shelob",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ancient monster · Last child of Ungoliant",
+        "general": "A gigantic, malevolent female spider dwelling in dark tunnels near Mordor's Cirith Ungol pass, descended from the primordial spider Ungoliant.",
+        "nuances": "Sauron does not directly control her, but tolerates her as a guardian of the pass, likening her to his cat and allowing her to prey on Orcs.",
+        "note": "Through Gollum's trap she stings Frodo and wraps him in webbing. Sam uses Galadriel's Phial and Sting to wound her severely and drive her away. Her final fate is left uncertain in the book."
+      },
+      "de": {
+        "n": 63,
+        "title": "Shelob",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Uraltes Ungeheuer · Letztes Kind Ungoliants",
+        "general": "Eine gewaltige, bösartige weibliche Spinne, die in dunklen Tunneln nahe dem Pass Cirith Ungol an Mordors Grenze lebt und von der urzeitlichen Spinne Ungoliant abstammt.",
+        "nuances": "Sauron beherrscht sie nicht unmittelbar, duldet sie aber als Wächterin des Passes, betrachtet sie als seine Katze und lässt sie Orks erbeuten.",
+        "note": "Durch Gollums Falle sticht sie Frodo und wickelt ihn in ihr Netz. Sam verwundet sie mit Galadriels Phiole und Stich schwer und vertreibt sie. Ihr endgültiges Schicksal bleibt im Buch offen."
+      }
+    },
+    "character-gwaihir": {
+      "en": {
+        "n": 64,
+        "title": "Gwaihir",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Great Eagle · Windlord",
+        "general": "One of Middle-earth's swiftest and mightiest Great Eagles, descended from Thorondor. He is Gandalf's longtime friend and often arrives from the skies at moments of great need.",
+        "nuances": "He is an independent ally rather than a means of transport at Gandalf's disposal. When he carries Gandalf a third time, their exchange expresses mutual respect.",
+        "note": "He rescues Gandalf from Orthanc and the peak of Zirakzigil. As Mount Doom erupts, he and other Eagles rescue Frodo and Sam from the flames."
+      },
+      "de": {
+        "n": 64,
+        "title": "Gwaihir",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Großer Adler · Windfürst",
+        "general": "Einer der schnellsten und mächtigsten Großen Adler Mittelerdes, ein Nachkomme Thorondors. Er ist Gandalfs langjähriger Freund und kommt in großer Not häufig aus dem Himmel zu Hilfe.",
+        "nuances": "Er ist ein unabhängiger Verbündeter und kein Transportmittel zu Gandalfs Verfügung. Als er Gandalf zum dritten Mal trägt, drückt ihr Gespräch gegenseitigen Respekt aus.",
+        "note": "Er rettet Gandalf vom Orthanc und vom Gipfel des Zirakzigil. Beim Ausbruch des Schicksalsbergs retten er und weitere Adler Frodo und Sam aus den Flammen."
+      }
     }
   }
 }
