@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96, Middle-earth 111/111 and Dune 76/92 complete in EN/DE; five alternative forms translated. Remaining profiles pending. Editorial qualifications and unresolved canon discrepancies need review.",
+  "scope": "Hogwarts 96/96, Middle-earth 111/111 and Dune 92/92 complete in EN/DE; five alternative forms translated. Three anime worlds pending. Editorial qualifications and unresolved canon discrepancies need review.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -142,12 +142,13 @@
   ],
   "completedWorlds": [
     "harry-potter",
-    "lord-of-the-rings"
+    "lord-of-the-rings",
+    "dune"
   ],
   "progress": {
     "harry-potter": 96,
     "lord-of-the-rings": 111,
-    "dune": 76
+    "dune": 92
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -181,5 +182,8 @@
   ],
   "duneSet5Notes": [
     "Distinguished television and novel material for Tula; qualified succession claims for Raquella, chronology of Salvador, and Abulurd's ancestry. Turkish source requires reconciliation."
+  ],
+  "duneSet6Notes": [
+    "Qualified uncertain Malky, Tyekanik and Holtzman details; retained original vs screen distinctions; Turkish source requires reconciliation."
   ]
 }

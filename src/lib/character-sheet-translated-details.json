@@ -6915,6 +6915,390 @@
         "nuances": "Er entwickelt das Reiten riesiger Sandwürmer mithilfe von Schöpferhaken und wird zu einer legendären Gestalt der frühen Fremen-Kultur.",
         "note": "Indem er sein Leben der Freiheit der Wüste und dem Wissen über das Gewürz widmet, legt er einen legendären Grundstein für das spätere Volk der Fremen."
       }
+    },
+    "character-paulus-atreides": {
+      "en": {
+        "n": 81,
+        "title": "Paulus Atreides",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Atreides · Old Duke",
+        "general": "Duke Leto's father and Caladan's beloved, honourable former ruler in Prelude to Dune, known for bullfighting and his closeness to his people.",
+        "nuances": "Leto inherits his sense of justice and honour from Paulus, who teaches him never to abandon his people.",
+        "note": "A conspiracy involving his wife leads to his death during a bullfight on Caladan, when a drugged Salusan bull attacks him."
+      },
+      "de": {
+        "n": 81,
+        "title": "Paulus Atreides",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Atreides · Alter Herzog",
+        "general": "Herzog Letos Vater und der beliebte, ehrenhafte ehemalige Herrscher Caladans in Prelude to Dune, bekannt für Stierkämpfe und seine Volksnähe.",
+        "nuances": "Leto übernimmt von Paulus seinen Gerechtigkeitssinn und Ehrenkodex sowie den Grundsatz, sein Volk niemals im Stich zu lassen.",
+        "note": "Eine Verschwörung unter Beteiligung seiner Frau führt zu seinem Tod bei einem Stierkampf auf Caladan, als ihn ein unter Drogen gesetzter Salusa-Stier angreift."
+      }
+    },
+    "character-emperor-elrood-ix": {
+      "en": {
+        "n": 82,
+        "title": "Emperor Elrood IX",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Corrino · Father of Shaddam IV",
+        "general": "The elderly, corrupt Padishah Emperor preceding Shaddam IV in Prelude to Dune. Late in his reign he pursues the synthetic spice project amal with the Tleilaxu.",
+        "nuances": "His overthrow of House Vernius and surrender of Ix to the Tleilaxu disrupt the balance among the Great Houses.",
+        "note": "His son Shaddam and Count Fenring poison him with slow-acting chaumurky, allowing Shaddam to ascend the throne."
+      },
+      "de": {
+        "n": 82,
+        "title": "Emperor Elrood IX",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Corrino · Vater Shaddams IV.",
+        "general": "Der alte, korrupte Padischah-Imperator vor Shaddam IV. in Prelude to Dune. Gegen Ende seiner Herrschaft betreibt er mit den Tleilaxu das Projekt Amal zur Herstellung synthetischen Gewürzes.",
+        "nuances": "Der Sturz des Hauses Vernius und die Übergabe von Ix an die Tleilaxu erschüttern das Gleichgewicht der Großen Häuser.",
+        "note": "Sein Sohn Shaddam und Graf Fenring vergiften ihn mit dem langsam wirkenden Chaumurky, sodass Shaddam den Thron besteigen kann."
+      }
+    },
+    "character-dominic-vernius": {
+      "en": {
+        "n": 83,
+        "title": "Dominic Vernius",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "House of Ix · Exiled count",
+        "general": "The former ruler of Ix, father of Rhombur and Kailea and former comrade of Paulus Atreides. After Elrood IX's betrayal costs him his throne, he is declared a renegade and turns to smuggling.",
+        "nuances": "His transformation from honourable nobleman to vengeful guerrilla leader is tragic; he risks everything to protect his family.",
+        "note": "In his final confrontation with Sardaukar on Arrakis, he refuses surrender and destroys himself and his enemies in an atomic explosion."
+      },
+      "de": {
+        "n": 83,
+        "title": "Dominic Vernius",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Haus von Ix · Graf im Exil",
+        "general": "Der frühere Herrscher von Ix, Vater Rhomburs und Kaileas und ehemaliger Waffenbruder Paulus Atreides'. Nach Elroods Verrat verliert er seinen Thron, wird zum Abtrünnigen erklärt und wendet sich dem Schmuggel zu.",
+        "nuances": "Seine Wandlung vom ehrenhaften Adligen zum rachsüchtigen Guerillaführer ist tragisch. Zum Schutz seiner Familie riskiert er alles.",
+        "note": "Bei seiner letzten Auseinandersetzung mit den Sardaukar auf Arrakis verweigert er die Kapitulation und vernichtet sich und seine Feinde in einer atomaren Explosion."
+      }
+    },
+    "character-kailea-vernius": {
+      "en": {
+        "n": 84,
+        "title": "Kailea Vernius",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House of Ix · Princess and Leto's first love",
+        "general": "Dominic Vernius's daughter and Rhombur's sister, Duke Leto's first great love before Jessica and mother of his first son Victor.",
+        "nuances": "She feels insecure and excluded at Caladan's court; Leto's growing affection for Jessica intensifies her jealousy.",
+        "note": "Manipulated by Helena Atreides, she arranges an assassination attempt against Leto involving an aircraft. The explosion instead kills Victor and gravely injures Rhombur, who becomes a cyborg. Overwhelmed by remorse, Kailea takes her own life."
+      },
+      "de": {
+        "n": 84,
+        "title": "Kailea Vernius",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus von Ix · Prinzessin und Letos erste Liebe",
+        "general": "Dominic Vernius' Tochter und Rhomburs Schwester, Herzog Letos erste große Liebe vor Jessica und Mutter seines ersten Sohnes Victor.",
+        "nuances": "Am Hof auf Caladan fühlt sie sich unsicher und ausgeschlossen. Letos wachsende Zuneigung zu Jessica steigert ihre Eifersucht.",
+        "note": "Von Helena Atreides manipuliert, plant sie einen Anschlag auf Leto mithilfe eines Fluggeräts. Die Explosion tötet jedoch Victor und verletzt Rhombur schwer, der zum Cyborg wird. Von Reue überwältigt, nimmt Kailea sich das Leben."
+      }
+    },
+    "character-great-honored-matre": {
+      "en": {
+        "n": 85,
+        "title": "Great Honored Matre",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Honored Matres · Great Honored Matre (Dama)",
+        "general": "A ruthless leader of the militant women's order returning from the Scattering and devastating the Old Empire in Chapterhouse: Dune.",
+        "nuances": "She regards the Bene Gesserit as their greatest rival. The order subjugates worlds through violence, chemical dependency and sexual domination.",
+        "note": "Her subordinate Logno poisons her and takes her place during the conflict with the Bene Gesserit."
+      },
+      "de": {
+        "n": 85,
+        "title": "Great Honored Matre",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Geehrte Matres · Große Geehrte Matre (Dama)",
+        "general": "Eine rücksichtslose Anführerin des kämpferischen Frauenordens, der aus der Diaspora zurückkehrt und in Die Ordensburg des Wüstenplaneten das Alte Imperium verwüstet.",
+        "nuances": "Sie betrachtet die Bene Gesserit als größte Rivalinnen. Der Orden unterwirft Welten durch Gewalt, chemische Abhängigkeit und sexuelle Beherrschung.",
+        "note": "Ihre Untergebene Logno vergiftet sie während des Konflikts mit den Bene Gesserit und übernimmt ihre Stellung."
+      }
+    },
+    "character-malky": {
+      "en": {
+        "n": 86,
+        "title": "Malky",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ixian · Ambassador and provocateur",
+        "general": "A brilliant, insolent and mocking ambassador from Ix during Leto II's millennia-long reign. He challenges the God Emperor intellectually.",
+        "nuances": "Hwi Noree is genetically linked to him, conceived as a contrasting embodiment of gentleness and innocence.",
+        "note": "Associated with Ix's attempts to exploit Leto's vulnerabilities, he eventually dies at Moneo's hands."
+      },
+      "de": {
+        "n": 86,
+        "title": "Malky",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ixianer · Botschafter und Provokateur",
+        "general": "Ein brillanter, unverschämter und spöttischer Botschafter von Ix während Letos II. jahrtausendelanger Herrschaft. Er fordert den Gottkaiser geistig heraus.",
+        "nuances": "Hwi Noree ist genetisch mit ihm verbunden und als gegensätzliche Verkörperung von Sanftmut und Unschuld konzipiert.",
+        "note": "Er steht mit den Versuchen von Ix in Verbindung, Letos Schwächen auszunutzen, und stirbt schließlich durch Moneos Hand."
+      }
+    },
+    "character-tamalane": {
+      "en": {
+        "n": 87,
+        "title": "Tamalane",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Senior Reverend Mother",
+        "general": "A senior Reverend Mother and adviser in the era of Taraza and Darwi Odrade, contributing to the order's diplomatic balance.",
+        "nuances": "Rather than a frontline warrior, she is an experienced sister whose counsel sustains the decision-making process.",
+        "note": "In Chapterhouse: Dune she accompanies Odrade in the confrontation with the Honored Matres and remains committed to her duties despite her age."
+      },
+      "de": {
+        "n": 87,
+        "title": "Tamalane",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Ältere Ehrwürdige Mutter",
+        "general": "Eine ranghohe Ehrwürdige Mutter und Beraterin in der Zeit Tarazas und Darwi Odrades, die zum diplomatischen Gleichgewicht des Ordens beiträgt.",
+        "nuances": "Statt an vorderster Front zu kämpfen, unterstützt die erfahrene Schwester die Entscheidungsfindung mit ihrem Rat.",
+        "note": "In Die Ordensburg des Wüstenplaneten begleitet sie Odrade bei der Auseinandersetzung mit den Geehrten Matres und bleibt trotz ihres Alters ihren Aufgaben treu."
+      }
+    },
+    "character-tyekanik": {
+      "en": {
+        "n": 88,
+        "title": "Tyekanik",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Corrino · Loyal commander",
+        "general": "A capable, loyal officer of the exiled Corrino dynasty in Children of Dune, serving Wensicia Corrino.",
+        "nuances": "He trains Prince Farad'n in combat and preserves the old Sardaukar discipline in exile.",
+        "note": "His involvement in Wensicia's plot using Laza tigers places him at the centre of the struggle over the twins and Farad'n's future."
+      },
+      "de": {
+        "n": 88,
+        "title": "Tyekanik",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Corrino · Treuer Befehlshaber",
+        "general": "Ein fähiger, loyaler Offizier der verbannten Corrino-Dynastie in Die Kinder des Wüstenplaneten, im Dienst Wensicia Corrinos.",
+        "nuances": "Er bildet Prinz Farad'n im Kampf aus und bewahrt die alte Sardaukar-Disziplin im Exil.",
+        "note": "Seine Beteiligung an Wensicias Plan mit den Laza-Tigern bringt ihn in den Mittelpunkt des Machtkampfes um die Zwillinge und Farad'ns Zukunft."
+      }
+    },
+    "character-agamemnon": {
+      "en": {
+        "n": 89,
+        "title": "Agamemnon",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Cymek Titan · Vorian Atreides' father",
+        "general": "A powerful leader of the Titans, who transferred their brains into enduring cymek bodies and ruled humanity before the Butlerian Jihad in Legends of Dune.",
+        "nuances": "His tyranny inadvertently creates the conditions for Omnius and the thinking machines to seize control.",
+        "note": "Enraged by Vorian's decision to join humanity, he pursues his son and ultimately falls amid their struggle."
+      },
+      "de": {
+        "n": 89,
+        "title": "Agamemnon",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Cymek-Titan · Vater Vorian Atreides'",
+        "general": "Ein mächtiger Anführer der Titanen, die ihre Gehirne in langlebige Cymek-Körper übertrugen und vor dem Butlerianischen Dschihad über die Menschheit herrschten, in Legends of Dune.",
+        "nuances": "Seine Tyrannei schafft unbeabsichtigt die Voraussetzungen für die Machtübernahme durch Omnius und die Denkmaschinen.",
+        "note": "Wütend über Vorians Entscheidung, sich den Menschen anzuschließen, verfolgt er seinen Sohn und geht schließlich in ihrem Konflikt unter."
+      }
+    },
+    "character-iblis-ginjo": {
+      "en": {
+        "n": 90,
+        "title": "Iblis Ginjo",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Butlerian Jihad · Grand Patriarch",
+        "general": "A charismatic but deeply corrupt leader who turns the uprising of Serena Butler's era into political power in Legends of Dune.",
+        "nuances": "Though celebrated as a liberator from machine rule, he secretly engages in slavery and horrific organ-related experiments.",
+        "note": "Xavier Harkonnen discovers his treachery and kills him by taking their spacecraft into a sun, sacrificing himself as well."
+      },
+      "de": {
+        "n": 90,
+        "title": "Iblis Ginjo",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Butlerianischer Dschihad · Großpatriarch",
+        "general": "Ein charismatischer, aber zutiefst korrupter Anführer, der den Aufstand zur Zeit Serena Butlers in politische Macht verwandelt, in Legends of Dune.",
+        "nuances": "Öffentlich als Befreier von der Maschinenherrschaft gefeiert, betreibt er heimlich Sklaverei und entsetzliche Experimente mit Organen.",
+        "note": "Xavier Harkonnen entdeckt seinen Verrat und tötet ihn, indem er mit ihrem Raumschiff in eine Sonne fliegt und sich dabei selbst opfert."
+      }
+    },
+    "character-tio-holtzman": {
+      "en": {
+        "n": 91,
+        "title": "Tio Holtzman",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Inventor · Discoverer of the Holtzman effect",
+        "general": "The scientist in Legends of Dune whose name is associated with personal shields, suspensors, glowglobes and the theory of folding space.",
+        "nuances": "The physics of these devices and the destructive interaction between shields and lasguns bear his name. Some advances owe much to his assistant Norma Cenva.",
+        "note": "His research and personal fortunes end amid the slave uprising on Poritrin."
+      },
+      "de": {
+        "n": 91,
+        "title": "Tio Holtzman",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Erfinder · Entdecker des Holtzman-Effekts",
+        "general": "Der Wissenschaftler aus Legends of Dune, dessen Name mit persönlichen Schutzschilden, Suspensoren, Leuchtkugeln und der Theorie der Raumfaltung verbunden ist.",
+        "nuances": "Die Physik dieser Geräte und die zerstörerische Wechselwirkung zwischen Schilden und Lasergewehren tragen seinen Namen. Manche Fortschritte verdankt er seiner Assistentin Norma Cenva.",
+        "note": "Seine Forschung und sein persönliches Schicksal enden während des Sklavenaufstands auf Poritrin."
+      }
+    },
+    "character-lichna": {
+      "en": {
+        "n": 92,
+        "title": "Lichna",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Otheym's daughter",
+        "general": "Daughter of the former Fedaykin Otheym in Dune Messiah, she becomes a tragic instrument of the conspiracy against Paul.",
+        "nuances": "Her appearance and voice are familiar to Paul's circle, making her identity valuable to an impersonator.",
+        "note": "Scytale kills her and assumes her identity to gain access to Paul. The Lichna seen in the relevant scene is Scytale in disguise."
+      },
+      "de": {
+        "n": 92,
+        "title": "Lichna",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Otheyms Tochter",
+        "general": "Die Tochter des ehemaligen Fedaykin Otheym in Der Herr des Wüstenplaneten wird zum tragischen Werkzeug der Verschwörung gegen Paul.",
+        "nuances": "Ihr Aussehen und ihre Stimme sind Pauls Umfeld vertraut, weshalb ihre Identität für einen Nachahmer wertvoll ist.",
+        "note": "Scytale tötet sie und nimmt ihre Identität an, um zu Paul zu gelangen. Die Lichna in der betreffenden Szene ist der verkleidete Scytale."
+      }
+    },
+    "character-emperor-javicco-corrino": {
+      "en": {
+        "n": 93,
+        "title": "Emperor Javicco Corrino",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dune: Prophecy · Padishah Emperor",
+        "general": "The weak-willed but dynasty-conscious Emperor in HBO's Dune: Prophecy during Valya Harkonnen's era, caught between his wife and competing religious and political pressures.",
+        "nuances": "This television-specific portrayal illustrates the fragility of Corrino power.",
+        "note": "His excessive trust in Desmond Hart and estrangement from the Sisterhood create a palace crisis and a chain of betrayals."
+      },
+      "de": {
+        "n": 93,
+        "title": "Emperor Javicco Corrino",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dune: Prophecy · Padischah-Imperator",
+        "general": "Der willensschwache, aber um seine Dynastie besorgte Imperator in HBOs Dune: Prophecy zur Zeit Valya Harkonnens, gefangen zwischen seiner Frau und rivalisierenden religiösen und politischen Kräften.",
+        "nuances": "Diese eigens für die Serie gestaltete Darstellung veranschaulicht die Zerbrechlichkeit der Corrino-Macht.",
+        "note": "Sein übermäßiges Vertrauen in Desmond Hart und seine Entfremdung von der Schwesternschaft lösen eine Palastkrise und eine Kette von Verrat aus."
+      }
+    },
+    "character-princess-ynez-corrino": {
+      "en": {
+        "n": 94,
+        "title": "Princess Ynez Corrino",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dune: Prophecy · Corrino princess",
+        "general": "Emperor Javicco's daughter and young heir. The future shaped by her mother and Sisterhood training conflicts with her own feelings.",
+        "nuances": "Despite plans for a political marriage to House Richese, she longs for independence and forbidden love.",
+        "note": "Her growing closeness to the secretly rebellious Swordmaster Keiran Atreides endangers her family's interests and the Sisterhood's plans."
+      },
+      "de": {
+        "n": 94,
+        "title": "Princess Ynez Corrino",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dune: Prophecy · Corrino-Prinzessin",
+        "general": "Kaiser Javiccos Tochter und junge Thronerbin. Die von ihrer Mutter und ihrer Ausbildung in der Schwesternschaft geprägte Zukunft steht im Konflikt mit ihren eigenen Gefühlen.",
+        "nuances": "Trotz der geplanten politischen Heirat mit dem Haus Richese sehnt sie sich nach Unabhängigkeit und einer verbotenen Liebe.",
+        "note": "Ihre wachsende Nähe zu dem heimlich rebellischen Schwertmeister Keiran Atreides gefährdet die Interessen ihrer Familie und die Pläne der Schwesternschaft."
+      }
+    },
+    "character-keiran-atreides": {
+      "en": {
+        "n": 95,
+        "title": "Keiran Atreides",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Dune: Prophecy · Swordmaster and rebel",
+        "general": "An Atreides warrior serving as Swordmaster at the Corrino court while secretly organising resistance against its oppressive order.",
+        "nuances": "He is torn between his love for Ynez, the Atreides sense of duty and his rebellious cause.",
+        "note": "Facing Valya Harkonnen's manipulation and Desmond Hart's manoeuvres, he finds himself at the forefront of the fractures within imperial rule."
+      },
+      "de": {
+        "n": 95,
+        "title": "Keiran Atreides",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Dune: Prophecy · Schwertmeister und Rebell",
+        "general": "Ein Atreides-Krieger, der als Schwertmeister am Corrino-Hof dient und heimlich Widerstand gegen die repressive Ordnung organisiert.",
+        "nuances": "Er gerät zwischen seine Liebe zu Ynez, das Pflichtbewusstsein der Atreides und seine rebellische Sache.",
+        "note": "Angesichts von Valya Harkonnens Manipulationen und Desmond Harts Manövern steht er im Zentrum der Zerwürfnisse innerhalb der imperialen Herrschaft."
+      }
+    },
+    "character-helena-atreides": {
+      "en": {
+        "n": 96,
+        "title": "Helena Atreides",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides / Richese · Duke Leto's mother",
+        "general": "The noble wife of Paulus and mother of Duke Leto in Prelude to Dune. Born into House Richese, she is religious, aloof and proud, despising her husband's popular leadership and love of bullfighting.",
+        "nuances": "Leto's decision to follow his father's warmth and fairness rather than his mother's coldness shapes his character.",
+        "note": "When her role in the conspiracy surrounding her husband's death is revealed, Leto banishes her to a convent for life rather than executing her."
+      },
+      "de": {
+        "n": 96,
+        "title": "Helena Atreides",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides / Richese · Herzog Letos Mutter",
+        "general": "Die adlige Frau von Paulus und Mutter Herzog Letos in Prelude to Dune. Geboren im Hause Richese, ist sie religiös, distanziert und stolz; sie verachtet die Volksnähe ihres Mannes und seine Liebe zu Stierkämpfen.",
+        "nuances": "Letos Entscheidung, der Herzlichkeit und Gerechtigkeit seines Vaters statt der Kälte seiner Mutter zu folgen, prägt seinen Charakter.",
+        "note": "Als ihre Rolle in der Verschwörung um den Tod ihres Mannes ans Licht kommt, verbannt Leto sie lebenslang in ein Kloster, statt sie hinrichten zu lassen."
+      }
     }
   }
 }

@@ -1135,6 +1135,70 @@
     "character-selim-wormrider": {
       "en": "A wanderer from Arrakis's early desert culture.",
       "de": "Ein Wanderer aus der frühen Wüstenkultur von Arrakis."
+    },
+    "character-paulus-atreides": {
+      "en": "A duke of an earlier Atreides generation.",
+      "de": "Ein Herzog einer früheren Atreides-Generation."
+    },
+    "character-emperor-elrood-ix": {
+      "en": "An emperor of an earlier Corrino generation.",
+      "de": "Ein Kaiser einer früheren Corrino-Generation."
+    },
+    "character-dominic-vernius": {
+      "en": "A leader of House Vernius of Ix.",
+      "de": "Ein Anführer des Hauses Vernius von Ix."
+    },
+    "character-kailea-vernius": {
+      "en": "A young member of House Vernius of Ix.",
+      "de": "Ein junges Mitglied des Hauses Vernius von Ix."
+    },
+    "character-great-honored-matre": {
+      "en": "An influential leader of the Honored Matres.",
+      "de": "Eine einflussreiche Anführerin der Geehrten Matres."
+    },
+    "character-malky": {
+      "en": "A figure in the political circles of Ix.",
+      "de": "Eine Gestalt aus den politischen Kreisen von Ix."
+    },
+    "character-tamalane": {
+      "en": "An experienced member of the Bene Gesserit.",
+      "de": "Ein erfahrenes Mitglied der Bene Gesserit."
+    },
+    "character-tyekanik": {
+      "en": "A military adviser of House Corrino.",
+      "de": "Ein militärischer Berater des Hauses Corrino."
+    },
+    "character-agamemnon": {
+      "en": "A cymek figure from before the Butlerian Jihad.",
+      "de": "Eine Cymek-Gestalt aus der Zeit vor dem Butlerianischen Dschihad."
+    },
+    "character-iblis-ginjo": {
+      "en": "A political figure of the Butlerian Jihad era.",
+      "de": "Eine politische Gestalt aus der Zeit des Butlerianischen Dschihad."
+    },
+    "character-tio-holtzman": {
+      "en": "A renowned inventor in imperial history.",
+      "de": "Ein bekannter Erfinder der Geschichte des Imperiums."
+    },
+    "character-lichna": {
+      "en": "A mysterious member of the Fremen community.",
+      "de": "Ein geheimnisvolles Mitglied der Fremen-Gemeinschaft."
+    },
+    "character-emperor-javicco-corrino": {
+      "en": "The Corrino ruler in Dune: Prophecy.",
+      "de": "Der Corrino-Herrscher in Dune: Prophecy."
+    },
+    "character-princess-ynez-corrino": {
+      "en": "A Corrino princess in Dune: Prophecy.",
+      "de": "Eine Corrino-Prinzessin in Dune: Prophecy."
+    },
+    "character-keiran-atreides": {
+      "en": "A swordmaster in Dune: Prophecy.",
+      "de": "Ein Schwertmeister in Dune: Prophecy."
+    },
+    "character-helena-atreides": {
+      "en": "A noblewoman associated with the Atreides and Richese dynasties.",
+      "de": "Eine Adlige mit Verbindung zu den Dynastien Atreides und Richese."
     }
   }
 }
