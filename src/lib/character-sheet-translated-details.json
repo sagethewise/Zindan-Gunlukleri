@@ -767,6 +767,390 @@
         "nuances": "Sie tritt Dumbledores Armee bei und glaubt Harry, obwohl ihre Mutter im Ministerium arbeitet. Nach Cedrics Tod erlebt sie tiefe Trauer und widersprüchliche Gefühle.",
         "note": "Im Film scheint sie die Gruppe unter dem Einfluss von Veritaserum zu verraten. In den Büchern ist ihre Freundin Marietta Edgecombe die Informantin; Chos Verteidigung Mariettas führt zum Zerwürfnis mit Harry."
       }
+    },
+    "character-dolores-umbridge": {
+      "en": {
+        "n": 33,
+        "title": "Dolores Umbridge",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ministry of Magic · High Inquisitor",
+        "general": "Sent to Hogwarts by the Ministry in Harry's fifth year, Umbridge becomes one of the school's most hated authority figures. Her pink cardigans, false polite smile and decorative cat plates contrast with her cruelty.",
+        "nuances": "Her Patronus is a cat and she is deeply prejudiced against those who are not pure-blood. She physically punishes pupils with a Blood Quill that makes them write that they must not tell lies, and bans practical Defence Against the Dark Arts lessons.",
+        "note": "Hermione leads her into the Forbidden Forest, where centaurs seize her. In the seventh year she terrorises Muggle-borns as head of their Registration Commission and wears Slytherin's locket Horcrux. She is imprisoned in Azkaban after the war."
+      },
+      "de": {
+        "n": 33,
+        "title": "Dolores Umbridge",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zaubereiministerium · Großinquisitorin",
+        "general": "Vom Ministerium in Harrys fünftem Schuljahr nach Hogwarts entsandt, wird Umbridge zu einer der verhasstesten Autoritätsfiguren der Schule. Ihre rosa Strickjacken, ihr geheuchelt höfliches Lächeln und ihre dekorativen Katzenteller stehen im Kontrast zu ihrer Grausamkeit.",
+        "nuances": "Ihr Patronus ist eine Katze, und sie hegt tiefe Vorurteile gegen nicht reinblütige Zauberer. Mit einer Blutfeder bestraft sie Schüler körperlich, indem sie sie schreiben lässt, dass sie nicht lügen dürfen. Praktischen Unterricht in Verteidigung gegen die dunklen Künste verbietet sie.",
+        "note": "Hermine führt sie in den Verbotenen Wald, wo Zentauren sie ergreifen. Im siebten Jahr terrorisiert sie als Leiterin der Registrierungskommission die Muggelstämmigen und trägt Slytherins Medaillon-Horkrux. Nach dem Krieg kommt sie nach Askaban."
+      }
+    },
+    "character-sybill-trelawney": {
+      "en": {
+        "n": 34,
+        "title": "Sybill Trelawney",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Divination professor",
+        "general": "Teaching in an incense-filled North Tower classroom, Trelawney cultivates a mystical appearance with large glasses and shawls. Although many pupils and colleagues consider her a fraud, she descends from a genuine Seer.",
+        "nuances": "She predicts at least one pupil's death in many of her classes, including when she sees the Grim in Harry's teacup. Dumbledore keeps her at Hogwarts for her own safety, though she does not understand why.",
+        "note": "The books depict two genuine prophecies: one concerning Harry and Voldemort's fates, the other predicting Peter Pettigrew's return to his master. She delivers both in a trance and remembers neither."
+      },
+      "de": {
+        "n": 34,
+        "title": "Sybill Trelawney",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Professorin für Wahrsagen",
+        "general": "In einem von Weihrauch erfüllten Klassenraum im Nordturm unterrichtet Trelawney und pflegt mit großen Brillen und Schals ein mystisches Erscheinungsbild. Viele Schüler und Kollegen halten sie für eine Scharlatanin, doch sie stammt von einer echten Seherin ab.",
+        "nuances": "In vielen Unterrichtsstunden sagt sie mindestens einem Schüler den Tod voraus, etwa als sie den Grimm in Harrys Teetasse erkennt. Dumbledore behält sie zu ihrem eigenen Schutz in Hogwarts, ohne dass sie den Grund kennt.",
+        "note": "Die Bücher zeigen zwei echte Prophezeiungen: eine über das Schicksal Harrys und Voldemorts, die andere über Peter Pettigrews Rückkehr zu seinem Herrn. Beide spricht sie in Trance aus und erinnert sich an keine."
+      }
+    },
+    "character-horace-slughorn": {
+      "en": {
+        "n": 35,
+        "title": "Horace Slughorn",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Head of Slytherin · Potions professor",
+        "general": "A jovial, comfort-loving former Potions master who gathers talented and influential pupils around him. Through his Slug Club he builds a network of famous and successful former students.",
+        "nuances": "Unlike stereotypical Slytherins, he does not despise Muggle-borns and greatly admires Lily Potter. Talent, fame and connections matter to him. He enjoys crystallised pineapple and luxurious surroundings.",
+        "note": "He explains Horcruxes to the young Tom Riddle, who asks about dividing the soul into seven parts. Ashamed of the conversation, Slughorn tampers with his memory. With Felix Felicis, Harry obtains the genuine memory; Slughorn later fights Voldemort in the final battle."
+      },
+      "de": {
+        "n": 35,
+        "title": "Horace Slughorn",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hauslehrer von Slytherin · Professor für Zaubertränke",
+        "general": "Ein jovialer, bequemer ehemaliger Zaubertrankmeister, der begabte und einflussreiche Schüler um sich schart. Mit seinem Slug-Club baut er ein Netzwerk berühmter und erfolgreicher ehemaliger Schüler auf.",
+        "nuances": "Anders als das Klischee über Slytherin verachtet er Muggelstämmige nicht und bewundert Lily Potter sehr. Für ihn zählen Talent, Ruhm und Beziehungen. Er liebt kandierte Ananas und ein komfortables Leben.",
+        "note": "Er erklärt dem jungen Tom Riddle Horkruxe; dieser fragt nach der Teilung der Seele in sieben Teile. Aus Scham manipuliert Slughorn seine Erinnerung an das Gespräch. Mithilfe von Felix Felicis erhält Harry die unverfälschte Erinnerung. Später kämpft Slughorn in der letzten Schlacht gegen Voldemort."
+      }
+    },
+    "character-gilderoy-lockhart": {
+      "en": {
+        "n": 36,
+        "title": "Gilderoy Lockhart",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · Former Defence Against the Dark Arts professor",
+        "general": "Arriving in Harry's second year, this author has won considerable fame, particularly among witches, through his dazzling smile and lavishly marketed books. He boasts incessantly but is an extremely inept wizard.",
+        "nuances": "He never personally confronted the monsters described in his adventure books. He stole the stories of the real heroes and silenced them with Memory Charms. The Memory Charm is the one spell he has genuinely mastered.",
+        "note": "When he tries to erase Harry and Ron's memories at the entrance to the Chamber of Secrets using Ron's broken wand, the spell backfires and destroys his own memory. Later books show him as a cheerful but bewildered patient at St Mungo's, handing out autographs."
+      },
+      "de": {
+        "n": 36,
+        "title": "Gilderoy Lockhart",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · Ehemaliger Lehrer für Verteidigung gegen die dunklen Künste",
+        "general": "Der in Harrys zweitem Schuljahr eingestellte Autor hat durch sein strahlendes Lächeln und seine aufwendig vermarkteten Bücher vor allem unter Hexen großen Ruhm erlangt. Er prahlt unablässig, ist aber ein ausgesprochen unfähiger Zauberer.",
+        "nuances": "Den Ungeheuern seiner Abenteuerbücher ist er nie selbst entgegengetreten. Er stahl die Geschichten der wahren Helden und brachte sie mit Gedächtniszaubern zum Schweigen. Der Gedächtniszauber ist der einzige Zauber, den er wirklich beherrscht.",
+        "note": "Als er am Eingang zur Kammer des Schreckens mit Rons zerbrochenem Zauberstab Harrys und Rons Erinnerungen löschen will, schlägt der Zauber zurück und vernichtet sein eigenes Gedächtnis. Später erscheint er im St.-Mungo-Hospital als fröhlicher, verwirrter Patient, der Autogramme verteilt."
+      }
+    },
+    "character-argus-filch": {
+      "en": {
+        "n": 37,
+        "title": "Argus Filch",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Caretaker",
+        "general": "The grumpy, irritable caretaker is obsessed with preventing pupils from breaking school rules. He patrols the corridors with his inseparable cat, Mrs Norris.",
+        "nuances": "A Squib born into a magical family but unable to perform magic, he resents the pupils' abilities. He keeps letters from the Kwikspell correspondence course hidden in his office.",
+        "note": "His cat's petrification in Harry's second year devastates him. In the fifth year he becomes one of the few adults who openly support Dolores Umbridge's oppressive regime at the school."
+      },
+      "de": {
+        "n": 37,
+        "title": "Argus Filch",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Hausmeister",
+        "general": "Der mürrische, reizbare Hausmeister ist besessen davon, Regelverstöße der Schüler zu verhindern. Mit seiner unzertrennlichen Katze Mrs Norris patrouilliert er durch die Flure.",
+        "nuances": "Als Squib stammt er aus einer magischen Familie, kann aber nicht zaubern. Deshalb neidet er den Schülern ihre Fähigkeiten. In seinem Büro versteckt er Briefe des Fernlehrgangs Kwikzaubern.",
+        "note": "Die Versteinerung seiner Katze in Harrys zweitem Schuljahr erschüttert ihn zutiefst. Im fünften Jahr gehört er zu den wenigen Erwachsenen, die Dolores Umbridges repressives Regime an der Schule offen unterstützen."
+      }
+    },
+    "character-garrick-ollivander": {
+      "en": {
+        "n": 38,
+        "title": "Garrick Ollivander",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Diagon Alley · Wandmaker",
+        "general": "The owner of a legendary family business established in 382 BC and one of the wizarding world's most respected wandmakers. He champions the principle that the wand chooses the wizard.",
+        "nuances": "He remembers the wood, core and length of every wand he has sold. His pale silver eyes seem to look into people. For his own wands he uses three superior cores: phoenix feather, dragon heartstring and unicorn hair.",
+        "note": "Voldemort abducts and tortures him in the cellar of Malfoy Manor to learn the secrets of the Elder Wand and twin wand cores. After Dobby rescues him, his knowledge of wandlore helps guide Harry."
+      },
+      "de": {
+        "n": 38,
+        "title": "Garrick Ollivander",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Winkelgasse · Zauberstabmacher",
+        "general": "Der Inhaber eines legendären Familiengeschäfts, das seit 382 v. Chr. besteht, zählt zu den angesehensten Zauberstabmachern der Zaubererwelt. Er vertritt den Grundsatz, dass der Zauberstab den Zauberer auswählt.",
+        "nuances": "Er erinnert sich an Holz, Kern und Länge jedes verkauften Zauberstabs. Seine blassen silbernen Augen scheinen Menschen zu durchschauen. Für seine eigenen Stäbe verwendet er drei herausragende Kerne: Phönixfeder, Drachenherzfaser und Einhornhaar.",
+        "note": "Voldemort entführt ihn und foltert ihn im Keller des Malfoy-Anwesens, um die Geheimnisse des Elderstabs und der verwandten Zauberstabkerne zu erfahren. Nach Dobbys Rettungsaktion hilft er Harry mit seinem Wissen über Zauberstabkunde."
+      }
+    },
+    "character-aberforth-dumbledore": {
+      "en": {
+        "n": 39,
+        "title": "Aberforth Dumbledore",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hog's Head proprietor · Order of the Phoenix",
+        "general": "Albus Dumbledore's gruff, unpretentious but loyal younger brother. He runs the Hog's Head inn in Hogsmeade and, unlike Albus, avoids grand politics.",
+        "nuances": "He is famously fond of goats, and his Patronus is a goat. Unlike Albus, he has little enthusiasm for scholarly pursuits. He secretly watches over Harry through a two-way mirror.",
+        "note": "He resents Albus for years, blaming him for the circumstances of their sister Ariana's death. In the seventh book he helps the resistance access the secret passage to Hogwarts and sends Dobby to rescue the prisoners at Malfoy Manor, making him crucial to the final struggle."
+      },
+      "de": {
+        "n": 39,
+        "title": "Aberforth Dumbledore",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Wirt des Eberkopfs · Orden des Phönix",
+        "general": "Albus Dumbledores mürrischer, anspruchsloser, aber loyaler jüngerer Bruder. Er betreibt den Eberkopf in Hogsmeade und hält sich anders als Albus von der großen Politik fern.",
+        "nuances": "Er ist für seine Vorliebe für Ziegen bekannt, und sein Patronus ist eine Ziege. Anders als Albus begeistert er sich wenig für Gelehrsamkeit. Über einen Zweiwegespiegel wacht er heimlich über Harry.",
+        "note": "Jahrelang hegt er Groll gegen Albus, den er für die Umstände des Todes ihrer Schwester Ariana verantwortlich macht. Im siebten Buch hilft er dem Widerstand, den Geheimgang nach Hogwarts zu nutzen, und schickt Dobby zur Rettung der Gefangenen im Malfoy-Anwesen. Dadurch wird er für den letzten Kampf entscheidend."
+      }
+    },
+    "character-quirinus-quirrell": {
+      "en": {
+        "n": 40,
+        "title": "Quirinus Quirrell",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · Harry's first Defence Against the Dark Arts professor",
+        "general": "Harry's first-year Defence Against the Dark Arts teacher is a nervous, stammering professor whose purple turban and smell of garlic make him distinctive at school.",
+        "nuances": "Initially perceived as a cowardly intellectual, he has in fact travelled to the forests of Albania in search of knowledge and power, encountered Voldemort and fallen under his influence.",
+        "note": "Voldemort's face is concealed beneath the turban on the back of Quirrell's head. When he attempts to steal the Philosopher's Stone, touching Harry causes him terrible burns because of Lily's sacrificial protection. He dies when Voldemort abandons him; the film depicts his body crumbling to dust."
+      },
+      "de": {
+        "n": 40,
+        "title": "Quirinus Quirrell",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · Harrys erster Lehrer für Verteidigung gegen die dunklen Künste",
+        "general": "Harrys Lehrer für Verteidigung gegen die dunklen Künste im ersten Schuljahr ist ein nervöser, stotternder Professor, dessen violetter Turban und Knoblauchgeruch ihn an der Schule unverwechselbar machen.",
+        "nuances": "Zunächst hält man ihn für einen ängstlichen Intellektuellen. Tatsächlich ist er auf der Suche nach Wissen und Macht in die Wälder Albaniens gereist, Voldemort begegnet und unter dessen Einfluss geraten.",
+        "note": "Unter dem Turban verbirgt sich Voldemorts Gesicht an Quirrells Hinterkopf. Beim Versuch, den Stein der Weisen zu stehlen, erleidet er durch die Berührung von Harry wegen Lilys Opferschutz schwere Verbrennungen. Er stirbt, als Voldemort ihn verlässt; im Film zerfällt sein Körper zu Staub."
+      }
+    },
+    "character-viktor-krum": {
+      "en": {
+        "n": 41,
+        "title": "Viktor Krum",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Durmstrang champion · Professional Quidditch Seeker",
+        "general": "A gifted wizard who becomes the star Seeker of Bulgaria's national Quidditch team while still a school pupil and represents Durmstrang in the Triwizard Tournament.",
+        "nuances": "Graceful and precise in flight, he is somewhat stooped and reserved on the ground. Tired of his demonstrative admirers, he falls for Hermione Granger, who quietly spends her time in the library.",
+        "note": "He accompanies Hermione to the Yule Ball in Harry's fourth year, making Ron extremely jealous. In the seventh year he attends Bill and Fleur's wedding, where he reacts angrily to the Deathly Hallows symbol worn by Xenophilius Lovegood because he associates it with Grindelwald."
+      },
+      "de": {
+        "n": 41,
+        "title": "Viktor Krum",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Champion von Durmstrang · Professioneller Quidditch-Sucher",
+        "general": "Ein begabter Zauberer, der noch als Schüler zum Star-Sucher der bulgarischen Quidditch-Nationalmannschaft wird und Durmstrang beim Trimagischen Turnier vertritt.",
+        "nuances": "Im Flug ist er anmutig und präzise, am Boden wirkt er etwas gebeugt und zurückhaltend. Seiner aufdringlichen Bewunderer überdrüssig, verliebt er sich in Hermine Granger, die ruhig ihre Zeit in der Bibliothek verbringt.",
+        "note": "In Harrys viertem Schuljahr begleitet er Hermine zum Weihnachtsball und macht Ron sehr eifersüchtig. Im siebten Jahr besucht er Bills und Fleurs Hochzeit. Dort reagiert er wütend auf das Zeichen der Heiligtümer des Todes, das Xenophilius Lovegood trägt, weil er es mit Grindelwald verbindet."
+      }
+    },
+    "character-bill-weasley": {
+      "en": {
+        "n": 42,
+        "title": "Bill Weasley",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gringotts curse-breaker · Order of the Phoenix",
+        "general": "The eldest Weasley son, a former Head Boy and a cool curse-breaker working for Gringotts in Egyptian tombs. With his long ponytail and earring, he is a role model for his younger siblings.",
+        "nuances": "He earns twelve O.W.L.s, an outstanding academic record. He later transfers to Gringotts in Britain and actively contributes to the Order.",
+        "note": "During the fighting at the Astronomy Tower, Fenrir Greyback attacks him in human form and leaves deep scars on his face. Bill does not become a full werewolf but develops a taste for very rare steak."
+      },
+      "de": {
+        "n": 42,
+        "title": "Bill Weasley",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Fluchbrecher bei Gringotts · Orden des Phönix",
+        "general": "Der älteste Sohn der Weasleys, ehemaliger Schulsprecher und ein lässiger Fluchbrecher, der für Gringotts in ägyptischen Gräbern arbeitet. Mit langem Pferdeschwanz und Ohrring ist er ein Vorbild für seine jüngeren Geschwister.",
+        "nuances": "Er erwirbt zwölf ZAGs, ein herausragendes schulisches Ergebnis. Später wechselt er zu Gringotts in Großbritannien und unterstützt aktiv den Orden.",
+        "note": "Bei den Kämpfen am Astronomieturm greift Fenrir Greyback ihn in menschlicher Gestalt an und hinterlässt tiefe Narben im Gesicht. Bill wird kein vollständiger Werwolf, entwickelt aber eine Vorliebe für sehr blutiges Steak."
+      }
+    },
+    "character-percy-weasley": {
+      "en": {
+        "n": 43,
+        "title": "Percy Weasley",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Ministry civil servant",
+        "general": "The third Weasley son is a hardworking, ambitious stickler for rules who takes pride in being a prefect and Head Boy. He dreams of attaining high office in the Ministry of Magic.",
+        "nuances": "Working first as Barty Crouch Sr's assistant, he is so career-minded that he tolerates Crouch repeatedly calling him Weatherby. His report on cauldron-bottom thickness becomes a family joke.",
+        "note": "Refusing to believe Voldemort has returned, he breaks with his family and Harry and sides with Cornelius Fudge. At the height of the Second Wizarding War he recognises his mistake, joins the Battle of Hogwarts and reconciles with his family."
+      },
+      "de": {
+        "n": 43,
+        "title": "Percy Weasley",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Beamter im Zaubereiministerium",
+        "general": "Der dritte Sohn der Weasleys ist ein fleißiger, ehrgeiziger Pedant, der stolz auf seine Ämter als Vertrauensschüler und Schulsprecher ist. Er träumt von hohen Positionen im Zaubereiministerium.",
+        "nuances": "Zunächst arbeitet er als Assistent von Barty Crouch senior. Er ist so karriereorientiert, dass er es hinnimmt, wenn Crouch ihn wiederholt Weatherby nennt. Sein Bericht über die Dicke von Kesselböden wird zum Familienwitz.",
+        "note": "Weil er Voldemorts Rückkehr nicht glauben will, bricht er mit seiner Familie und Harry und stellt sich auf Cornelius Fudges Seite. Auf dem Höhepunkt des Zweiten Zaubererkriegs erkennt er seinen Fehler, nimmt an der Schlacht von Hogwarts teil und versöhnt sich mit seiner Familie."
+      }
+    },
+    "character-oliver-wood": {
+      "en": {
+        "n": 44,
+        "title": "Oliver Wood",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditch captain and Keeper",
+        "general": "Gryffindor's Quidditch captain and Keeper during Harry's first three years. His determination to win the Quidditch Cup borders on obsession.",
+        "nuances": "He is known for refusing to let rain, storms or even the threat of Dementors deter his team from training. After graduation, he joins Puddlemere United's reserve team, fulfilling his dream of professional sport.",
+        "note": "In the seventh book he answers the call to defend Hogwarts, returning with former teammates including Angelina, Katie and Alicia and taking part in the battle."
+      },
+      "de": {
+        "n": 44,
+        "title": "Oliver Wood",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditchkapitän und Hüter",
+        "general": "In Harrys ersten drei Schuljahren ist er Kapitän und Hüter der Gryffindor-Mannschaft. Sein Ehrgeiz, den Quidditchpokal zu gewinnen, grenzt an Besessenheit.",
+        "nuances": "Er ist dafür bekannt, dass weder Regen und Sturm noch die Bedrohung durch Dementoren seine Mannschaft vom Training abhalten sollen. Nach dem Schulabschluss kommt er in die Reservemannschaft von Puddlemere United und erfüllt sich seinen Traum vom Profisport.",
+        "note": "Im siebten Buch folgt er dem Aufruf zur Verteidigung von Hogwarts, kehrt mit früheren Mannschaftskameradinnen wie Angelina, Katie und Alicia zurück und nimmt an der Schlacht teil."
+      }
+    },
+    "character-rita-skeeter": {
+      "en": {
+        "n": 45,
+        "title": "Rita Skeeter",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Daily Prophet · Sensationalist reporter",
+        "general": "A wizarding journalist who exaggerates, slanders and hunts for scandals. Her striking green clothes, gold teeth and curly blond hair immediately draw attention.",
+        "nuances": "She uses a self-writing Quick-Quotes Quill to turn ordinary interviews into sensational gossip. As an unregistered Animagus, she can transform into a small beetle and eavesdrop on private conversations.",
+        "note": "Hermione discovers her secret, traps her in an unbreakable jar and demands that she refrain from writing for a year. In the seventh book Rita causes controversy with her biography The Life and Lies of Albus Dumbledore."
+      },
+      "de": {
+        "n": 45,
+        "title": "Rita Skeeter",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tagesprophet · Sensationsreporterin",
+        "general": "Eine Journalistin der Zaubererwelt, die übertreibt, verleumdet und nach Skandalen jagt. Ihre auffällige grüne Kleidung, goldenen Zähne und lockigen blonden Haare ziehen sofort die Aufmerksamkeit auf sich.",
+        "nuances": "Mit ihrer selbstschreibenden Flotte-Schreibe-Feder verwandelt sie gewöhnliche Interviews in sensationellen Klatsch. Als nicht registrierter Animagus kann sie sich in einen kleinen Käfer verwandeln und private Gespräche belauschen.",
+        "note": "Hermine entdeckt ihr Geheimnis, sperrt sie in ein unzerbrechliches Glas und verlangt, dass sie ein Jahr lang nichts schreibt. Im siebten Buch sorgt Rita mit ihrer Biografie über das Leben und die Lügen Albus Dumbledores für Aufruhr."
+      }
+    },
+    "character-moaning-myrtle": {
+      "en": {
+        "n": 46,
+        "title": "Moaning Myrtle",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ravenclaw · Girls' bathroom ghost",
+        "general": "Born Myrtle Elizabeth Warren, she is a tearful, touchy ghost inhabiting a disused girls' bathroom at Hogwarts. She appears as a bespectacled, constantly complaining schoolgirl with pigtails.",
+        "nuances": "Before her death she took refuge in the bathroom after being mocked by a pupil named Olive Hornby. A small snake is engraved on one of the taps.",
+        "note": "In 1943 she dies instantly after looking into the yellow eyes of the Basilisk released from the Chamber of Secrets by Tom Riddle. She later helps Harry locate the chamber and solve the golden egg's riddle in his fourth year."
+      },
+      "de": {
+        "n": 46,
+        "title": "Moaning Myrtle",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ravenclaw · Geist der Mädchentoilette",
+        "general": "Die als Myrtle Elizabeth Warren geborene Figur ist ein weinerlicher, empfindlicher Geist, der eine unbenutzte Mädchentoilette in Hogwarts bewohnt. Sie erscheint als ständig klagendes Schulmädchen mit Brille und Zöpfen.",
+        "nuances": "Vor ihrem Tod flüchtete sie sich vor dem Spott der Schülerin Olive Hornby auf die Toilette. Auf einem der Wasserhähne ist eine kleine Schlange eingraviert.",
+        "note": "1943 stirbt sie augenblicklich, als sie in die gelben Augen des Basilisken blickt, den Tom Riddle aus der Kammer des Schreckens freigelassen hat. Später hilft sie Harry, die Kammer zu finden und im vierten Schuljahr das Rätsel des goldenen Eis zu lösen."
+      }
+    },
+    "character-nearly-headless-nick": {
+      "en": {
+        "n": 47,
+        "title": "Nearly Headless Nick",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · House ghost",
+        "general": "Sir Nicholas de Mimsy-Porpington, a polite and flamboyant Gryffindor ghost from the fifteenth century. His lace ruff and feathered hat give him the appearance of a nobleman.",
+        "nuances": "He longs to join the Headless Hunt but is repeatedly rejected because his head remains attached by a small strip of skin. In Harry's second year he celebrates his five-hundredth Deathday.",
+        "note": "He was executed in 1492 with a blunt axe, requiring forty-five blows. In Harry's second year he is petrified by the Basilisk rather than killed, since he is already dead. After Sirius's death he explains to Harry how fear of death may lead a wizard to remain behind as a ghost."
+      },
+      "de": {
+        "n": 47,
+        "title": "Nearly Headless Nick",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Hausgeist",
+        "general": "Sir Nicholas de Mimsy-Porpington ist ein höflicher, vornehmer Gryffindor-Geist aus dem fünfzehnten Jahrhundert. Mit Spitzenkrause und Federhut wirkt er wie ein Adliger.",
+        "nuances": "Er möchte unbedingt an der Kopflosen Jagd teilnehmen, wird aber wiederholt abgelehnt, weil sein Kopf noch durch einen kleinen Hautstreifen mit dem Körper verbunden ist. In Harrys zweitem Schuljahr feiert er seinen fünfhundertsten Todestag.",
+        "note": "1492 wurde er mit einer stumpfen Axt hingerichtet, wofür fünfundvierzig Hiebe nötig waren. In Harrys zweitem Schuljahr wird er vom Basilisken versteinert, statt getötet zu werden, da er bereits tot ist. Nach Sirius' Tod erklärt er Harry, wie die Angst vor dem Tod einen Zauberer dazu bewegen kann, als Geist zurückzubleiben."
+      }
+    },
+    "character-kreacher": {
+      "en": {
+        "n": 48,
+        "title": "Kreacher",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black family house-elf",
+        "general": "An elderly, stooped house-elf living at number twelve, Grimmauld Place, devoted to the Black family's pure-blood ideology. He mutters resentfully about his master Sirius and Muggle-born visitors.",
+        "nuances": "Years of isolation leave him distressed and eccentric. He secretly hoards family heirlooms and possessions. Following Sirius's death, ownership of the elf passes to Harry under magical inheritance rules.",
+        "note": "In Harry's fifth year he exploits Sirius's words to pass information to Narcissa and Bellatrix, contributing to the trap that ensnares Sirius. In the seventh year Harry learns Regulus's locket story and gives Kreacher the imitation locket. Kreacher's attitude changes, and he leads the kitchen elves into the Battle of Hogwarts."
+      },
+      "de": {
+        "n": 48,
+        "title": "Kreacher",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hauself der Familie Black",
+        "general": "Ein alter, gebeugter Hauself am Grimmauldplatz Nummer zwölf, der der Reinblutideologie der Familie Black anhängt. Er murmelt voller Groll über seinen Herrn Sirius und muggelstämmige Besucher.",
+        "nuances": "Die jahrelange Einsamkeit hat ihn verstört und eigenwillig gemacht. Heimlich sammelt er Erbstücke und Gegenstände der Familie. Nach Sirius' Tod geht der Hauself gemäß den magischen Erbregeln in Harrys Besitz über.",
+        "note": "In Harrys fünftem Schuljahr nutzt er Sirius' Worte aus, um Narcissa und Bellatrix Informationen zu geben, und trägt so zu der Falle bei, in die Sirius gerät. Im siebten Jahr erfährt Harry die Geschichte von Regulus' Medaillon und schenkt Kreacher das nachgemachte Medaillon. Kreachers Haltung ändert sich, und er führt die Küchenelfen in die Schlacht von Hogwarts."
+      }
     }
   }
 }

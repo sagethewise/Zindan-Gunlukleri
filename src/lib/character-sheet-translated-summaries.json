@@ -127,6 +127,70 @@
     "character-cho-chang": {
       "en": "Ravenclaw's talented Quidditch Seeker.",
       "de": "Ravenclaws begabte Quidditch-Sucherin."
+    },
+    "character-dolores-umbridge": {
+      "en": "An authoritarian Ministry official known for her pink clothing.",
+      "de": "Eine autoritäre Ministeriumsbeamtin, bekannt für ihre rosa Kleidung."
+    },
+    "character-sybill-trelawney": {
+      "en": "Hogwarts' unconventional Divination professor.",
+      "de": "Hogwarts' ungewöhnliche Professorin für Wahrsagen."
+    },
+    "character-horace-slughorn": {
+      "en": "A Potions master who cultivates gifted pupils.",
+      "de": "Ein Zaubertrankmeister, der begabte Schüler um sich versammelt."
+    },
+    "character-gilderoy-lockhart": {
+      "en": "A wizarding author known for his flamboyant personality.",
+      "de": "Ein Zaubererschriftsteller, bekannt für sein prunkvolles Auftreten."
+    },
+    "character-argus-filch": {
+      "en": "Hogwarts' rule-obsessed caretaker.",
+      "de": "Der regelbesessene Hausmeister von Hogwarts."
+    },
+    "character-garrick-ollivander": {
+      "en": "Diagon Alley's renowned wandmaker.",
+      "de": "Der berühmte Zauberstabmacher der Winkelgasse."
+    },
+    "character-aberforth-dumbledore": {
+      "en": "The proprietor of the Hog's Head inn.",
+      "de": "Der Wirt des Eberkopfs."
+    },
+    "character-quirinus-quirrell": {
+      "en": "A timid Hogwarts professor.",
+      "de": "Ein schüchterner Professor in Hogwarts."
+    },
+    "character-viktor-krum": {
+      "en": "Bulgaria's star Quidditch Seeker.",
+      "de": "Bulgariens Star-Sucher im Quidditch."
+    },
+    "character-bill-weasley": {
+      "en": "The eldest Weasley sibling, employed by Gringotts.",
+      "de": "Der älteste Weasley-Bruder, der für Gringotts arbeitet."
+    },
+    "character-percy-weasley": {
+      "en": "A diligent Weasley sibling devoted to rules.",
+      "de": "Ein fleißiger, regeltreuer Weasley-Bruder."
+    },
+    "character-oliver-wood": {
+      "en": "The passionate captain of Gryffindor's Quidditch team.",
+      "de": "Der leidenschaftliche Kapitän der Gryffindor-Quidditchmannschaft."
+    },
+    "character-rita-skeeter": {
+      "en": "A journalist known for sensational reporting.",
+      "de": "Eine Journalistin, bekannt für sensationsheischende Berichte."
+    },
+    "character-moaning-myrtle": {
+      "en": "A ghost haunting a Hogwarts bathroom.",
+      "de": "Ein Geist, der in einer Hogwarts-Toilette spukt."
+    },
+    "character-nearly-headless-nick": {
+      "en": "Gryffindor's courteous and flamboyant ghost.",
+      "de": "Gryffindors höflicher und vornehmer Hausgeist."
+    },
+    "character-kreacher": {
+      "en": "The elderly house-elf of the Black family.",
+      "de": "Der alte Hauself der Familie Black."
     }
   }
 }

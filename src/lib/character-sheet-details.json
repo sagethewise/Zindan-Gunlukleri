@@ -358,7 +358,7 @@
       "set": 3,
       "role": "Sihir Bakanlığı • Yüksek Müfettiş",
       "general": "Beşinci yılda Sihir Bakanlığı tarafından Hogwarts'a gönderilen ve okul tarihinin en nefret edilen otorite figürü. Pembe hırkaları, sahte kibar gülümsemesi ve kedi tabaklarıyla keskin bir tezat oluşturur.",
-      "nuances": "Patronus'u gümüş bir İran kedisidir ve safkan olmayanlara karşı derin bir önyargı taşır. 'Yalan söylemeyeceğim' yazdıran Kan Tüy'üyle öğrencilere fiziksel işkence eder ve bizzat Karanlık Sanatlara Karşı Savunma'da uygulama yapmayı yasaklar.",
+      "nuances": "Patronus'u bir kedidir ve safkan olmayanlara karşı derin bir önyargı taşır. 'Yalan söylemeyeceğim' yazdıran Kan Tüy'üyle öğrencilere fiziksel işkence eder ve bizzat Karanlık Sanatlara Karşı Savunma'da uygulama yapmayı yasaklar.",
       "note": "Hermione'nin zekâsı sayesinde Yasak Orman'da atadamlar (sentorlar) tarafından yakalanıp götürülür. Yedinci yılda Muggle Doğumlu Kayıt Komisyonu'nun başında terör estirirken Slytherin'in madalyon Hortkuluk'unu boynunda takarken yakalanır; savaş sonrası Azkaban'a atılır.",
       "sourceSpoiler": true,
       "variants": []
@@ -370,7 +370,7 @@
       "role": "Hogwarts • Kehanet Profesörü",
       "general": "Kuzey Kulesi'nin tütsülü sınıfında ders veren, büyük gözlükleri ve şallarıyla mistik bir hava çizen Kehanet profesörü. Çoğu öğrencinin ve profesörün gözünde şarlatan olarak görülse de gerçek bir Kâhin soyundandır.",
       "nuances": "Derslerinde neredeyse her yıl en az bir öğrencinin ölümünü öngörür (Harry'nin çay bardağındaki 'Ecel' şekli gibi). Dumbledore, kendisi farkında olmasa da güvenli kalması için onu okulda tutmaya özen göstermiştir.",
-      "note": "Hayatı boyunca yalnızca iki (ancak serinin tüm kaderini belirleyen) gerçek kehanet yapmıştır: biri Voldemort ile Harry arasındaki bağı, diğeri ise Peter Pettigrew'nun dönüşünü öngörür; ikisini de trans hâlinde söylediği için hiç hatırlamaz.",
+      "note": "Kitaplarda iki gerçek kehaneti görülür: biri Harry ile Voldemort'un kaderini, diğeri Peter Pettigrew'nun efendisine dönüşünü öngörür. İkisini de trans hâlinde söylediği için hatırlamaz.",
       "sourceSpoiler": false,
       "variants": []
     },
@@ -379,7 +379,7 @@
       "title": "Horace Slughorn",
       "set": 3,
       "role": "Slytherin Bina Başkanı • İksir Profesörü",
-      "general": "Şişman, neşeli, konforuna düşkün ve nüfuzlu öğrencileri etrafında toplamayı seven eski İksir ustası. 'Sslug Club' (Sümüklüböcek Kulübü) ile ünlü ve başarılı mezunlardan oluşan bir çevre kurmuştur.",
+      "general": "Şişman, neşeli, konforuna düşkün ve nüfuzlu öğrencileri etrafında toplamayı seven eski İksir ustası. 'Slug Club' (Sümüklüböcek Kulübü) ile ünlü ve başarılı mezunlardan oluşan bir çevre kurmuştur.",
       "nuances": "Klasik Slytherin profilinin aksine safkan nefreti gütmez; Lily Potter'a hayranlık duymuştur ve sadece yeteneğe, şöhrete ya da bağlantılara önem verir. Ananaslı şekerleme ve konforlu yaşam tutkusuyla bilinir.",
       "note": "Genç Tom Riddle'a Hortkuluk'ların ruhu yedi parçaya bölüp bölemeyeceğini anlatan kişidir ve bu pişmanlığını saklamak için anısını sahteleştirmiştir. Harry şans iksiri Felix Felicis yardımıyla gerçek anıyı almayı başarır; Slughorn final savaşında Voldemort ile bizzat çarpışır.",
       "sourceSpoiler": true,
@@ -434,9 +434,9 @@
       "title": "Quirinus Quirrell",
       "set": 3,
       "role": "Ravenclaw • İlk KSSKS Profesörü",
-      "general": "Harry'nin birinci yılında Karanlık Sanatlara Karşı Savunma dersini veren, kekeme, çekingen ve sarımsak kokulu profesör. Zümrüt yeşili/mor sarığıyla okulda farklı bir görünüm sergiler.",
+      "general": "Harry'nin birinci yılında Karanlık Sanatlara Karşı Savunma dersini veren, kekeme, çekingen ve sarımsak kokulu profesör. Mor sarığıyla okulda farklı bir görünüm sergiler.",
       "nuances": "Başlangıçta korkak ve entelektüel bir öğretmen sanılsa da aslında Arnavutluk ormanlarına bilgi ve güç aramak için gittiğinde Voldemort ile karşılaşmış ve onun etkisine girmiştir.",
-      "note": "Türbanının altında kafasının arka kısmında Voldemort'un parazitik yüzünü taşır. Felsefe Taşı'nı çalmaya çalışırken Lily'nin sevgisiyle korunan Harry'ye dokunamadığı için kül gibi yanarak parçalanır ve Voldemort'un ruhu kaçarak onu ölüme terk eder.",
+      "note": "Sarığının altında kafasının arka kısmında Voldemort'un yüzü gizlidir. Felsefe Taşı'nı çalmaya çalışırken Lily'nin fedakârlığıyla korunan Harry'ye dokunması ağır yanıklara yol açar. Voldemort onu terk ettiğinde ölür; film uyarlamasında bedeni toza dönüşür.",
       "sourceSpoiler": true,
       "variants": []
     },
