@@ -50,3 +50,30 @@ body .hp-reader .dd-reader-nav{top:calc(var(--ds-game-header) + 16px)}
 .dd-ui-hint{position:fixed;z-index:100;inset:auto;max-width:min(340px,calc(100vw - 24px));padding:9px 13px;border-radius:var(--ds-radius-md);background:#111923;color:#f4eee3;border:1px solid #ffffff38;box-shadow:0 8px 24px #0005;font:500 14px/1.45 var(--ds-font-body);pointer-events:none;overflow-wrap:anywhere}
 .dd-ui-hint[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){.dd-shell:is(.hp,.hp-reader,.dd-games-index) :is(a,button,img,.dd-guide-card){transition:none;animation:none;scroll-behavior:auto}}
+
+/* Preserve validated realm discovery styles independently of game layouts. */
+:root{
+ --dd-preview-safe:min(1376px,calc(100% - 2 * var(--ds-gutter)));
+ --dd-preview-surface:var(--dd-surface);--dd-preview-raised:var(--dd-raised);
+ --dd-preview-ink:var(--dd-ink);--dd-preview-muted:var(--dd-muted);
+ --dd-preview-edge:var(--dd-border);--dd-preview-accent:var(--dd-gold);
+}
+body .dd-realms-discovery>.dd-hub-grid{gap:20px}
+.dd-realm-library{margin-top:48px}
+.dd-realm-poster-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.dd-realm-poster{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid var(--dd-preview-edge);border-radius:18px;background:var(--dd-preview-surface);color:var(--dd-preview-ink);text-decoration:none!important}
+.dd-realm-poster-art{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:3/2}
+.dd-realm-poster-copy{padding:16px;display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+.dd-realm-poster-copy .dd-kicker{grid-column:1/-1;color:var(--dd-preview-muted)}
+.dd-realm-poster-copy h3{font-size:21px;line-height:1.25;overflow-wrap:anywhere;margin:0}
+.dd-realm-poster-copy svg{color:var(--dd-preview-accent)}
+.dd-realm-poster:hover,.dd-realm-poster:focus-visible{border-color:var(--dd-preview-accent)}
+body .dd-realms-discovery{width:min(1440px,100%);max-width:1440px;padding-inline:var(--ds-gutter);box-sizing:border-box}
+body .dd-realms-discovery > :is(.dd-breadcrumbs,.dd-hub-grid,.dd-page-head,.dd-realm-library){width:100%;max-width:none;margin-inline:0;min-width:0}
+body .dd-realms-discovery .dd-page-head{padding:32px 0 24px}
+body .dd-realms-discovery .dd-page-head h1{font-size:clamp(32px,4vw,54px);line-height:1.15}
+@media(max-width:1024px){.dd-realm-poster-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:767px){body .dd-realms-discovery{width:calc(100% - 32px);padding-inline:0}body .dd-realms-discovery .dd-page-head{padding:20px 0} .dd-realm-poster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .dd-realm-poster-copy{padding:12px}
+ .dd-realm-poster-copy h3{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.dd-realm-poster *{transition:none!important}}
