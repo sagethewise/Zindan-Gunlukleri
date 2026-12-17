@@ -149,7 +149,7 @@
     "harry-potter": 96,
     "lord-of-the-rings": 111,
     "dune": 92,
-    "black-clover": 8
+    "black-clover": 32
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -189,5 +189,8 @@
   ],
   "blackCloverSet1Notes": [
     "Qualified Asta's role in defeating Lucifero, clarified Yuno's two grimoires, Noelle's allies, and Charmy's elf-possessed opponent. Turkish source reconciliation and canon verification pending."
+  ],
+  "blackCloverSet2Notes": [
+    "Profiles 9–32 translated. Qualified several source claims, especially Licht, Charlotte, Henry and Gordon; Turkish reconciliation and independent canon QA pending."
   ]
 }
