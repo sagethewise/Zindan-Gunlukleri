@@ -9799,6 +9799,582 @@
         "nuances": "Obwohl ihm der Tod von Kandidaten gleichgültig zu sein scheint, trägt er die Verantwortung, fähige Magier für die Menschheit auszuwählen.",
         "note": "Im Manga stellt er sich gemeinsam mit Methode und Frierens Gruppe dem Dämonengeneral Divine Revolte in seinem verwüsteten Heimatdorf."
       }
+    },
+    "character-falsch": {
+      "en": {
+        "n": 25,
+        "title": "Falsch",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · First-class mage and examiner",
+        "general": "A serious, strict and rule-conscious first-class mage, one of Serie's trusted associates, who helps organise the examinations.",
+        "nuances": "Unassuming and focused on his duties, he employs magic associated with shadows and darkness.",
+        "note": "He reappears in the manga's Empire arc as part of Serie's security detail."
+      },
+      "de": {
+        "n": 25,
+        "title": "Falsch",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Magier erster Klasse und Prüfer",
+        "general": "Ein ernster, strenger und regeltreuer Magier erster Klasse, der zu Series Vertrauten gehört und bei der Organisation der Prüfungen mitwirkt.",
+        "nuances": "Er ist unauffällig und pflichtbewusst und setzt Magie ein, die mit Schatten und Dunkelheit verbunden ist.",
+        "note": "Im Kaiserreich-Handlungsbogen des Manga erscheint er erneut als Mitglied von Series Personenschutz."
+      }
+    },
+    "character-scharf": {
+      "en": {
+        "n": 26,
+        "title": "Scharf",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Flower magic candidate",
+        "general": "A proud but courteous young mage who uses Jubelhoch to turn petals into dangerous steel-like blades.",
+        "nuances": "He underestimates Übel, whose abilities make her a much more dangerous opponent than he expects.",
+        "note": "He passes the first stage with Wirbel's team but is eliminated in a subsequent stage."
+      },
+      "de": {
+        "n": 26,
+        "title": "Scharf",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Kandidat mit Blumenmagie",
+        "general": "Ein stolzer, aber höflicher junger Magier, der mit Jubelhoch Blütenblätter in gefährliche stählerne Klingen verwandelt.",
+        "nuances": "Er unterschätzt Übel, deren Fähigkeiten sie zu einer wesentlich gefährlicheren Gegnerin machen als erwartet.",
+        "note": "Mit Wirbels Team besteht er die erste Etappe, scheidet jedoch in einer späteren Runde aus."
+      }
+    },
+    "character-ehre": {
+      "en": {
+        "n": 27,
+        "title": "Ehre",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Mage candidate and Lernen's granddaughter",
+        "general": "Lernen's diligent and honourable granddaughter specialises in Doragate, a spell that launches stone projectiles.",
+        "nuances": "Despite her rigorous training, Fern overwhelms her with a barrage of extraordinarily fast Zoltraak spells.",
+        "note": "She survives the first stage with Wirbel's team but does not achieve first-class status."
+      },
+      "de": {
+        "n": 27,
+        "title": "Ehre",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Prüfungskandidatin und Lernens Enkelin",
+        "general": "Lernens fleißige und ehrenhafte Enkelin ist auf Doragate spezialisiert, einen Zauber, der Steingeschosse abfeuert.",
+        "nuances": "Trotz ihrer intensiven Ausbildung wird sie von Ferns außergewöhnlich schnellen Zoltraak-Zaubern überwältigt.",
+        "note": "Mit Wirbels Team übersteht sie die erste Etappe, erreicht jedoch nicht den Rang erster Klasse."
+      }
+    },
+    "character-burg": {
+      "en": {
+        "n": 28,
+        "title": "Burg",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · First-class mage and former examiner",
+        "general": "A former examiner whose legendary defensive cloak resists almost every attack. He supervises a second-class examination.",
+        "nuances": "Confident in his cloak's enchantment, he challenges applicants to make him move from his position.",
+        "note": "Übel intuitively treats the cloak as something that can be cut. Her spell cuts through it and kills Burg during the examination."
+      },
+      "de": {
+        "n": 28,
+        "title": "Burg",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Magier erster Klasse und ehemaliger Prüfer",
+        "general": "Ein ehemaliger Prüfer, dessen legendärer Schutzmantel beinahe jedem Angriff widersteht. Er beaufsichtigt eine Prüfung zweiter Klasse.",
+        "nuances": "Im Vertrauen auf die Verzauberung seines Mantels verlangt er von den Kandidaten, ihn von seinem Platz zu bewegen.",
+        "note": "Übel betrachtet den Mantel intuitiv als etwas, das sich schneiden lässt. Ihr Zauber durchtrennt ihn und tötet Burg während der Prüfung."
+      }
+    },
+    "character-stolz": {
+      "en": {
+        "n": 29,
+        "title": "Stolz",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Stark's older brother",
+        "general": "A gifted warrior from Stark's home village and a source of pride to its inhabitants. Unlike those who dismiss Stark as a coward, he treats his younger brother with warmth.",
+        "nuances": "He prepares a hamburger for Stark's birthday, encouraging him and recognising his potential.",
+        "note": "During the demon attack on their village, he fights to protect Stark and loses his life."
+      },
+      "de": {
+        "n": 29,
+        "title": "Stolz",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Starks älterer Bruder",
+        "general": "Ein begabter Krieger aus Starks Heimatdorf, auf den dessen Bewohner stolz sind. Anders als jene, die Stark als Feigling abtun, begegnet er seinem jüngeren Bruder mit Wärme.",
+        "nuances": "Zu Starks Geburtstag bereitet er ihm einen Hamburger zu, ermutigt ihn und erkennt sein Potenzial.",
+        "note": "Beim Dämonenangriff auf ihr Dorf kämpft er zu Starks Schutz und verliert sein Leben."
+      }
+    },
+    "character-count-granat": {
+      "en": {
+        "n": 30,
+        "title": "Count Granat",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Count Granat, border lord",
+        "general": "An honourable and experienced noble ruling a fortified frontier town. Though he lost his son fighting demons, he receives Lügner's purported peace delegation for his people's safety.",
+        "nuances": "He remains composed despite knowing that demons can use language to deceive their prey.",
+        "note": "Lügner takes him hostage to force the barrier down. With help from Frieren's party, he is rescued and the town is secured."
+      },
+      "de": {
+        "n": 30,
+        "title": "Count Granat",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Graf Granat, Grenzherr",
+        "general": "Ein ehrenhafter, erfahrener Adliger, der eine befestigte Grenzstadt regiert. Obwohl er seinen Sohn im Dämonenkampf verlor, empfängt er zum Schutz seiner Bevölkerung Lügners angebliche Friedensdelegation.",
+        "nuances": "Er bewahrt die Fassung, obwohl er weiß, dass Dämonen Sprache zur Täuschung ihrer Beute einsetzen können.",
+        "note": "Lügner nimmt ihn als Geisel, um die Barriere zu beseitigen. Mit Hilfe von Frierens Gruppe wird er gerettet und die Stadt gesichert."
+      }
+    },
+    "character-voll": {
+      "en": {
+        "n": 31,
+        "title": "Voll",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Dwarf · Veteran village guardian",
+        "general": "An extremely old dwarf warrior who has defended a village for centuries and whose memory is gradually fading.",
+        "nuances": "Although the name and face of his deceased human wife are slipping from memory, he continues guarding the village because of his promise to her.",
+        "note": "His encounter with Frieren and Stark reflects the importance of shared time and keeping loved ones' memories alive."
+      },
+      "de": {
+        "n": 31,
+        "title": "Voll",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zwerg · Erfahrener Dorfwächter",
+        "general": "Ein sehr alter Zwergenkrieger, der seit Jahrhunderten ein Dorf verteidigt und dessen Gedächtnis allmählich nachlässt.",
+        "nuances": "Obwohl Name und Gesicht seiner verstorbenen menschlichen Frau verblassen, bewacht er das Dorf weiterhin wegen seines Versprechens an sie.",
+        "note": "Seine Begegnung mit Frieren und Stark verdeutlicht den Wert gemeinsamer Zeit und der Erinnerungen an geliebte Menschen."
+      }
+    },
+    "character-gorilla-warrior": {
+      "en": {
+        "n": 32,
+        "title": "Gorilla Warrior",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Sein's childhood friend",
+        "general": "Sein's closest childhood friend is a cheerful, imposing warrior who leaves their village to pursue his dream of becoming a hero.",
+        "nuances": "His deliberately unusual nickname is a joke intended to surprise people when he becomes famous.",
+        "note": "Having travelled north years earlier, he becomes the reason Sein temporarily leaves Frieren's party to search for him."
+      },
+      "de": {
+        "n": 32,
+        "title": "Gorilla Warrior",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Seins Kindheitsfreund",
+        "general": "Seins engster Kindheitsfreund ist ein fröhlicher, imposanter Krieger, der sein Dorf verlässt, um seinen Traum vom Heldendasein zu verfolgen.",
+        "nuances": "Sein absichtlich ungewöhnlicher Spitzname ist ein Scherz, mit dem er die Menschen bei seiner späteren Berühmtheit überraschen möchte.",
+        "note": "Weil er Jahre zuvor nach Norden aufbrach, verlässt Sein Frierens Gruppe vorübergehend, um ihn zu suchen."
+      }
+    },
+    "character-lugner": {
+      "en": {
+        "n": 33,
+        "title": "Lügner",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Aura's envoy",
+        "general": "Aura's composed, seemingly courteous servant imitates human language and etiquette. His blood magic, Balterie, produces threads and piercing weapons.",
+        "nuances": "Words such as father and peace serve him as tools of deception rather than expressions of genuine human feeling.",
+        "note": "While attempting to bring down Count Granat's barrier, he confronts Fern. Her rapid Zoltraak spells ultimately defeat him."
+      },
+      "de": {
+        "n": 33,
+        "title": "Lügner",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämon · Auras Gesandter",
+        "general": "Auras gefasster, scheinbar höflicher Diener ahmt menschliche Sprache und Umgangsformen nach. Seine Blutmagie Balterie erzeugt Fäden und durchdringende Waffen.",
+        "nuances": "Wörter wie Vater und Frieden dienen ihm als Täuschungsmittel statt als Ausdruck echter menschlicher Gefühle.",
+        "note": "Beim Versuch, Graf Granats Barriere zu beseitigen, stellt er sich Fern. Ihre schnellen Zoltraak-Zauber besiegen ihn schließlich."
+      }
+    },
+    "character-linie": {
+      "en": {
+        "n": 34,
+        "title": "Linie",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Aura's envoy",
+        "general": "A young-looking, impassive demon accompanying Lügner. Her spell Erfassen reproduces combat movements by reading their mana patterns.",
+        "nuances": "She once observed Eisen and can imitate his axe techniques.",
+        "note": "Despite initially overpowering Stark with copied techniques, she is defeated when his resilience and strength allow him to strike back."
+      },
+      "de": {
+        "n": 34,
+        "title": "Linie",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämonin · Auras Gesandte",
+        "general": "Eine jung wirkende, regungslose Dämonin in Lügners Begleitung. Ihr Zauber Erfassen reproduziert Kampfbewegungen anhand ihrer Manamuster.",
+        "nuances": "Sie hat einst Eisen beobachtet und kann dessen Axttechniken nachahmen.",
+        "note": "Obwohl sie Stark mit kopierten Techniken zunächst überlegen ist, wird sie besiegt, als seine Widerstandskraft und Stärke einen Gegenschlag ermöglichen."
+      }
+    },
+    "character-draht": {
+      "en": {
+        "n": 35,
+        "title": "Draht",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Aura's envoy",
+        "general": "An arrogant, impatient young demon who attacks with nearly invisible mana threads and assumes the imprisoned Frieren is defenceless.",
+        "nuances": "His confidence illustrates the importance demons attach to outward displays of mana.",
+        "note": "He attempts to kill Frieren in prison but badly underestimates her abilities and is swiftly defeated."
+      },
+      "de": {
+        "n": 35,
+        "title": "Draht",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämon · Auras Gesandter",
+        "general": "Ein arroganter, ungeduldiger junger Dämon, der mit nahezu unsichtbaren Manafäden angreift und die gefangene Frieren für wehrlos hält.",
+        "nuances": "Sein Selbstvertrauen verdeutlicht, welchen Stellenwert Dämonen der sichtbaren Zurschaustellung von Mana beimessen.",
+        "note": "Im Gefängnis versucht er, Frieren zu töten, unterschätzt ihre Fähigkeiten jedoch völlig und wird rasch besiegt."
+      }
+    },
+    "character-qual": {
+      "en": {
+        "n": 36,
+        "title": "Qual",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Elder Sage of Corruption",
+        "general": "A legendary demon who creates Zoltraak, a devastating killing spell capable of penetrating the defensive magic of his era. The Hero Party can only seal him away.",
+        "nuances": "Over eighty years, humanity studies his spell, develops effective defences and incorporates it into ordinary offensive magic.",
+        "note": "When Frieren releases his seal, Fern's modern defensive techniques and Frieren's offensive magic overturn his former advantage. He is defeated by Zoltraak itself."
+      },
+      "de": {
+        "n": 36,
+        "title": "Qual",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämon · Weiser der Verderbnis",
+        "general": "Ein legendärer Dämon, der Zoltraak erschafft, einen verheerenden Tötungszauber, der die Schutzmagie seiner Zeit durchdringt. Die Heldengruppe kann ihn lediglich versiegeln.",
+        "nuances": "Innerhalb von achtzig Jahren erforscht die Menschheit seinen Zauber, entwickelt wirksame Abwehr und integriert ihn in gewöhnliche Angriffsmagie.",
+        "note": "Als Frieren seine Versiegelung aufhebt, machen Ferns moderne Schutztechniken und Frierens Angriffsmagie seinen einstigen Vorteil zunichte. Er wird durch Zoltraak selbst besiegt."
+      }
+    },
+    "character-macht": {
+      "en": {
+        "n": 37,
+        "title": "Macht",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Macht of the Golden Land",
+        "general": "One of the strongest Seven Sages of Destruction. His spell Diagoldze turns objects, terrain and living beings into gold.",
+        "nuances": "Unlike most demons, he is fascinated by human concepts such as malice and guilt and seeks to experience them himself.",
+        "note": "He befriends Lord Glück but turns Weise into gold. After Frieren analyses his memories with Edel's assistance and unravels the spell, Denken confronts and defeats his former mentor."
+      },
+      "de": {
+        "n": 37,
+        "title": "Macht",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämon · Macht aus dem Goldland",
+        "general": "Einer der stärksten Sieben Weisen der Zerstörung. Sein Zauber Diagoldze verwandelt Gegenstände, Gelände und Lebewesen in Gold.",
+        "nuances": "Anders als die meisten Dämonen faszinieren ihn menschliche Begriffe wie Böswilligkeit und Schuld, die er selbst erfahren möchte.",
+        "note": "Er freundet sich mit Lord Glück an, verwandelt Weise jedoch in Gold. Nachdem Frieren mit Edels Hilfe seine Erinnerungen analysiert und den Zauber entschlüsselt, stellt Denken sich seinem ehemaligen Lehrmeister und besiegt ihn."
+      }
+    },
+    "character-solitar": {
+      "en": {
+        "n": 38,
+        "title": "Solitär",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Nameless great demon",
+        "general": "An exceptionally intelligent, inquisitive and dangerous great demon whose obscurity in human records helps her survive.",
+        "nuances": "She studies humanity and evolution with scientific detachment and possesses remarkable magical power and mana control.",
+        "note": "During El Dorado she confronts Frieren and Fern. A surprise long-range attack from Fern proves decisive in the battle."
+      },
+      "de": {
+        "n": 38,
+        "title": "Solitär",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämonin · Namenlose Großdämonin",
+        "general": "Eine außergewöhnlich intelligente, neugierige und gefährliche Großdämonin, deren Unbekanntheit in menschlichen Aufzeichnungen ihr beim Überleben hilft.",
+        "nuances": "Sie untersucht Menschheit und Evolution mit wissenschaftlicher Distanz und besitzt bemerkenswerte magische Kraft und Manakontrolle.",
+        "note": "Im El-Dorado-Handlungsbogen stellt sie sich Frieren und Fern. Ein überraschender Fernangriff Ferns erweist sich im Kampf als entscheidend."
+      }
+    },
+    "character-schlacht": {
+      "en": {
+        "n": 39,
+        "title": "Schlacht",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Foresighted general",
+        "general": "Known as Schlacht the Omniscient, the Demon King's right-hand man possesses the ability to foresee distant futures.",
+        "nuances": "His cold strategic planning extends to the long-term survival of the demon race.",
+        "note": "He faces the Hero of the South, who also sees the future, in a battle both have foreseen. He entrusts Grausam with a special task before his death."
+      },
+      "de": {
+        "n": 39,
+        "title": "Schlacht",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämon · General mit Zukunftsschau",
+        "general": "Als der allwissende Schlacht bekannt, besitzt die rechte Hand des Dämonenkönigs die Fähigkeit, weit in die Zukunft zu sehen.",
+        "nuances": "Seine kühle strategische Planung erstreckt sich auf das langfristige Überleben der Dämonen.",
+        "note": "Er stellt sich dem Helden des Südens, der ebenfalls die Zukunft sieht, in einem von beiden vorhergesehenen Kampf. Vor seinem Tod betraut er Grausam mit einer besonderen Aufgabe."
+      }
+    },
+    "character-grausam": {
+      "en": {
+        "n": 40,
+        "title": "Grausam",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Grausam the Miraculous",
+        "general": "One of the Seven Sages of Destruction and a master of illusions that trap victims in comforting dreams or memories.",
+        "nuances": "His exploitation of psychological and emotional vulnerabilities makes him dangerous even to Frieren.",
+        "note": "During the Goddess Monument time-travel arc, he traps Frieren and Himmel in an illusion of their wedding. They overcome the dream and resist his magic."
+      },
+      "de": {
+        "n": 40,
+        "title": "Grausam",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämon · Der wundersame Grausam",
+        "general": "Einer der Sieben Weisen der Zerstörung und Meister der Illusionen, die Opfer in tröstlichen Träumen oder Erinnerungen gefangen halten.",
+        "nuances": "Weil er psychische und emotionale Schwachstellen ausnutzt, ist er selbst für Frieren gefährlich.",
+        "note": "Im Zeitreise-Handlungsbogen um das Göttinnenmonument bannt er Frieren und Himmel in die Illusion ihrer Hochzeit. Sie überwinden den Traum und widerstehen seiner Magie."
+      }
+    },
+    "character-divine-revolte": {
+      "en": {
+        "n": 41,
+        "title": "Divine Revolte",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Four-armed general",
+        "general": "A powerful demon commander who fights ruthlessly with four arms and swords.",
+        "nuances": "His unusual combat style combines magic with swordsmanship, making him particularly dangerous in close combat.",
+        "note": "In the Northern Plateau, he confronts Genau, Methode and Frieren's party after a village massacre. Genau and Stark play decisive roles in defeating him."
+      },
+      "de": {
+        "n": 41,
+        "title": "Divine Revolte",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämon · Vierarmiger General",
+        "general": "Ein mächtiger Dämonenkommandant, der erbarmungslos mit vier Armen und Schwertern kämpft.",
+        "nuances": "Sein ungewöhnlicher Kampfstil verbindet Magie mit Schwertkunst und macht ihn im Nahkampf besonders gefährlich.",
+        "note": "Auf dem nördlichen Hochplateau stellt er sich nach einem Dorfmassaker Genau, Methode und Frierens Gruppe. Genau und Stark spielen bei seiner Niederlage entscheidende Rollen."
+      }
+    },
+    "character-tot": {
+      "en": {
+        "n": 42,
+        "title": "Tot",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Curse specialist",
+        "general": "A lethargic, young-looking great demon associated with an ominous curse of immense potential scale.",
+        "nuances": "She patiently develops an incomplete curse intended to spread across the world, allowing time to pass without haste.",
+        "note": "Her ambitions position her as a possible future threat in the manga; the ultimate outcome remains unresolved in the source profile."
+      },
+      "de": {
+        "n": 42,
+        "title": "Tot",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämonin · Fluchspezialistin",
+        "general": "Eine träge, jung wirkende Großdämonin, die mit einem bedrohlichen Fluch von gewaltiger potenzieller Reichweite verbunden ist.",
+        "nuances": "Geduldig entwickelt sie einen unvollendeten Fluch, der sich über die Welt ausbreiten soll, und lässt die Zeit ohne Eile verstreichen.",
+        "note": "Ihre Absichten machen sie zu einer möglichen künftigen Bedrohung im Manga; der endgültige Ausgang bleibt im Quellprofil offen."
+      }
+    },
+    "character-gluck": {
+      "en": {
+        "n": 43,
+        "title": "Glück",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Lord of Weise",
+        "general": "Denken's father-in-law and the former noble ruler of Weise, the town transformed by a golden curse.",
+        "nuances": "A pragmatic ruler prepared to make harsh decisions for his city, he offers Macht trust and friendship in an attempt to understand him.",
+        "note": "Despite their unusual friendship, Macht turns Weise into gold. When the curse is lifted, Glück and Macht meet once more."
+      },
+      "de": {
+        "n": 43,
+        "title": "Glück",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Herr von Weise",
+        "general": "Denkens Schwiegervater und ehemaliger adliger Herrscher von Weise, der Stadt, die durch einen Goldfluch verwandelt wird.",
+        "nuances": "Als pragmatischer Herrscher ist er zu harten Entscheidungen für seine Stadt bereit und begegnet Macht mit Vertrauen und Freundschaft, um ihn zu verstehen.",
+        "note": "Trotz ihrer ungewöhnlichen Freundschaft verwandelt Macht Weise in Gold. Nach Aufhebung des Fluchs begegnen Glück und Macht einander erneut."
+      }
+    },
+    "character-guneyin-kahramani": {
+      "en": {
+        "n": 44,
+        "title": "Hero of the South",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Hero of the South",
+        "general": "A legendary human hero active before Himmel, renowned for extraordinary strength and the ability to see the future, like Schlacht.",
+        "nuances": "Before travelling north alone, he invites Frieren to join him. He foresees that his sacrifice will clear the way for Himmel.",
+        "note": "He confronts Schlacht and the Seven Sages of Destruction alone, killing Schlacht and three of the sages before losing his life."
+      },
+      "de": {
+        "n": 44,
+        "title": "Hero of the South",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Held des Südens",
+        "general": "Ein legendärer menschlicher Held aus der Zeit vor Himmel, bekannt für außergewöhnliche Stärke und die Fähigkeit, wie Schlacht in die Zukunft zu sehen.",
+        "nuances": "Vor seiner alleinigen Reise nach Norden lädt er Frieren ein, ihn zu begleiten. Er sieht voraus, dass sein Opfer Himmel den Weg ebnen wird.",
+        "note": "Allein stellt er sich Schlacht und den Sieben Weisen der Zerstörung, tötet Schlacht und drei der Weisen und verliert dabei sein Leben."
+      }
+    },
+    "character-sword-village-chief": {
+      "en": {
+        "n": 45,
+        "title": "Sword Village Chief",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Sword Village chief",
+        "general": "The cheerful chief of the mountain village that safeguards the legendary Hero's Sword and its associated traditions.",
+        "nuances": "She continues the duty handed down through her family and admires Himmel for saving the world even though he could not draw the sword.",
+        "note": "Frieren's party helps protect the village, and the encounter recalls Himmel's true greatness."
+      },
+      "de": {
+        "n": 45,
+        "title": "Sword Village Chief",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Vorsteherin des Schwertdorfs",
+        "general": "Die fröhliche Vorsteherin des Bergdorfs, das das legendäre Heldenschwert und die damit verbundenen Traditionen bewahrt.",
+        "nuances": "Sie führt die in ihrer Familie überlieferte Aufgabe fort und bewundert Himmel dafür, dass er die Welt rettete, obwohl er das Schwert nicht ziehen konnte.",
+        "note": "Frierens Gruppe hilft beim Schutz des Dorfes, und die Begegnung erinnert an Himmels wahre Größe."
+      }
+    },
+    "character-fass": {
+      "en": {
+        "n": 46,
+        "title": "Fass",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Dwarf · Former miner and wine seeker",
+        "general": "A stubborn, gruff old dwarf and former acquaintance of Frieren who searches for a legendary drink associated with Emperor Boser.",
+        "nuances": "His search is motivated less by flavour than by the memories and promises associated with old friends.",
+        "note": "The discovery of the wine with Frieren's party becomes a shared experience despite its disappointing taste."
+      },
+      "de": {
+        "n": 46,
+        "title": "Fass",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zwerg · Ehemaliger Bergmann und Weinsucher",
+        "general": "Ein eigensinniger, mürrischer alter Zwerg und früherer Bekannter Frierens, der nach einem legendären Getränk sucht, das mit Kaiser Boser verbunden ist.",
+        "nuances": "Seine Suche gilt weniger dem Geschmack als den Erinnerungen und Versprechen, die ihn mit alten Freunden verbinden.",
+        "note": "Die Entdeckung des Weins mit Frierens Gruppe wird trotz seines enttäuschenden Geschmacks zu einem gemeinsamen Erlebnis."
+      }
+    },
+    "character-lord-orden": {
+      "en": {
+        "n": 47,
+        "title": "Lord Orden",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Head of a noble house",
+        "general": "A proud but grieving nobleman who asks Stark to impersonate his deceased son Wirt at a formal gathering because of their striking resemblance.",
+        "nuances": "His stern paternal manner conceals a deep longing for the son he has lost.",
+        "note": "Stark fulfils the role with sincerity. Orden rewards him generously and sends him on his way with goodwill."
+      },
+      "de": {
+        "n": 47,
+        "title": "Lord Orden",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Oberhaupt eines Adelshauses",
+        "general": "Ein stolzer, aber trauernder Adliger, der Stark wegen seiner verblüffenden Ähnlichkeit bittet, bei einem festlichen Anlass seinen verstorbenen Sohn Wirt zu spielen.",
+        "nuances": "Hinter seiner strengen väterlichen Art verbirgt sich tiefe Sehnsucht nach dem verlorenen Sohn.",
+        "note": "Stark erfüllt seine Rolle aufrichtig. Orden belohnt ihn großzügig und verabschiedet ihn wohlwollend."
+      }
+    },
+    "character-mimic": {
+      "en": {
+        "n": 48,
+        "title": "Mimic",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Treasure chest trap",
+        "general": "A classic dungeon monster that resembles a treasure chest and catches unsuspecting adventurers with its teeth. It is a recurring comic obstacle for Frieren.",
+        "nuances": "Even when detection magic strongly indicates a mimic, Frieren cannot resist the small possibility of finding a genuine grimoire inside.",
+        "note": "Her reluctance to damage possible treasures makes escape awkward, and Fern repeatedly has to help pull her free."
+      },
+      "de": {
+        "n": 48,
+        "title": "Mimic",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Schatztruhenfalle",
+        "general": "Ein klassisches Dungeon-Monster, das einer Schatztruhe ähnelt und unvorsichtige Abenteurer mit seinen Zähnen fängt. Für Frieren ist es ein wiederkehrendes komisches Hindernis.",
+        "nuances": "Selbst wenn Erkennungsmagie deutlich auf einen Mimic hinweist, kann Frieren der geringen Möglichkeit eines echten Grimoires im Inneren nicht widerstehen.",
+        "note": "Weil sie mögliche Schätze nicht beschädigen möchte, fällt ihr die Befreiung schwer, und Fern muss ihr immer wieder heraushelfen."
+      }
     }
   }
 }
