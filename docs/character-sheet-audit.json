@@ -30,93 +30,12 @@
       "variants": 1,
       "existing": 11,
       "newProfiles": 100,
-      "missingPortraits": [
-        "Frodo Baggins",
-        "Samwise Gamgee",
-        "Gandalf",
-        "Aragorn",
-        "Legolas",
-        "Gimli",
-        "Boromir",
-        "Galadriel",
-        "Elrond",
-        "Arwen",
-        "Théoden",
-        "Éowyn",
-        "Bilbo Baggins",
-        "Gollum",
-        "Saruman",
-        "Sauron"
-      ],
+      "missingPortraits": [],
       "heldPortraits": [],
       "unusedAssets": [],
       "retainedLegacy": [],
-      "pendingStorageUpload": [
-        {
-          "slug": "character-frodo",
-          "path": "lord-of-the-rings/characters/frodo-baggins.webp"
-        },
-        {
-          "slug": "character-sam",
-          "path": "lord-of-the-rings/characters/samwise-gamgee.webp"
-        },
-        {
-          "slug": "character-gandalf",
-          "path": "lord-of-the-rings/characters/gandalf-the-grey.webp"
-        },
-        {
-          "slug": "character-aragorn",
-          "path": "lord-of-the-rings/characters/aragorn.webp"
-        },
-        {
-          "slug": "character-legolas",
-          "path": "lord-of-the-rings/characters/legolas.webp"
-        },
-        {
-          "slug": "character-gimli",
-          "path": "lord-of-the-rings/characters/gimli.webp"
-        },
-        {
-          "slug": "character-boromir",
-          "path": "lord-of-the-rings/characters/boromir.webp"
-        },
-        {
-          "slug": "character-galadriel",
-          "path": "lord-of-the-rings/characters/galadriel.webp"
-        },
-        {
-          "slug": "character-elrond",
-          "path": "lord-of-the-rings/characters/elrond.webp"
-        },
-        {
-          "slug": "character-arwen",
-          "path": "lord-of-the-rings/characters/arwen.webp"
-        },
-        {
-          "slug": "character-theoden",
-          "path": "lord-of-the-rings/characters/theoden.webp"
-        },
-        {
-          "slug": "character-eowyn",
-          "path": "lord-of-the-rings/characters/eowyn.webp"
-        },
-        {
-          "slug": "character-bilbo",
-          "path": "lord-of-the-rings/characters/bilbo-baggins.webp"
-        },
-        {
-          "slug": "character-gollum",
-          "path": "lord-of-the-rings/characters/gollum.webp"
-        },
-        {
-          "slug": "character-saruman",
-          "path": "lord-of-the-rings/characters/saruman.webp"
-        },
-        {
-          "slug": "character-sauron",
-          "path": "lord-of-the-rings/characters/sauron.webp"
-        }
-      ]
+      "verifiedStorageObjects": 16,
+      "storageVerifiedDate": "2026-12-17"
     },
     "dune": {
       "sourceRecords": 96,
