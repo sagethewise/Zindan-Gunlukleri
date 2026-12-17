@@ -3450,7 +3450,7 @@
       "role": "Elf • Kıta Büyücülük Birliği Kurucusu",
       "general": "Flamme'nin de ustası olan, binlerce yıllık kadim Elf büyücü. Kıta'daki neredeyse tüm büyüleri bilen 'yaşayan bir büyü kitabı' (grimoire) gibidir ve savaşmayı seven sert, kibirli bir doğaya sahiptir.",
       "nuances": "Çırağı Flamme'nin aksine büyünün sadece seçkinlere ait olması gerektiğini savunur; buna rağmen her çırağının sevdiği çiçekleri ve anılarını derinden hatırlar.",
-      "note": "Birinci Sınıf Büyücü sınavının son mülakatını bizzat yapar; Fern'in mana dalgalanmasını fark edince onu kendi öğrencisi yapmak ister ancak Fern reddeder. Frieren'i ise bin yıl sınavdan men eder.",
+      "note": "Birinci Sınıf Büyücü sınavının son mülakatlarını yürütür. Fern'in gizlediği manadaki dalgalanmaları fark etmesi üzerine ona öğrencisi olmasını teklif eder; Fern reddeder. Frieren'i birliğin tesislerinden bin yıl süreyle men eder.",
       "sourceSpoiler": false,
       "variants": []
     },
@@ -3482,7 +3482,7 @@
       "set": 1,
       "role": "İnsan • Klon Ustası Büyücü",
       "general": "Gözlüklü, mesafeli ve duygularını asla belli etmeyen pragmatik genç büyücü. Başka insanlarla fiziksel olarak aynı odada bulunmaktan kaçınır ve uzak mesafeden kusursuz klonlar üretir.",
-      "nuances": "Birinci Sınıf Büyücü sınavının neredeyse tamamını gerçek köyünde çay içerek bir klon üzerinden geçirmiştir; buna rağmen Serie'yi bile kandırmaya çok yaklaşarak onun saygısını kazanmıştır.",
+      "nuances": "Birinci Sınıf Büyücü sınavına kendi köyünden klonları aracılığıyla katılır. Serie bu durumu fark eder ancak olağanüstü yeteneğini takdir eder.",
       "note": "Büyükannesini kaybetmiş olmasının verdiği yalnızlığı saklar; sınavdan sonra Übel ile İmparatorluk görevinde birlikte hareket eder.",
       "sourceSpoiler": true,
       "variants": []
@@ -3802,7 +3802,7 @@
       "role": "İblis • Dört Kollu Savaş Generalı",
       "general": "Dört kolu ve kılıçlarıyla acımasızca savaşan üst düzey iblis komutanı.",
       "nuances": "Büyüyü tamamen kılıç sanatlarına aktaran nadir bir savaş stilini benimser; insan rahiplerden ve büyücülerden nefret eder.",
-      "note": "Kuzey Yaylaları'ndaki köy saldırısında Genau, Methode, Frieren, Fern ve Stark ile ölümcül bir çatışmaya girer ve sonunda Frieren ile Genau'nun işbirliğiyle öldürülür.",
+      "note": "Kuzey Yaylaları'ndaki köy katliamının ardından Genau, Methode ve Frieren'in ekibiyle karşılaşır. Yenilgisinde Genau ve Stark belirleyici rol oynar.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -3892,7 +3892,7 @@
       "role": "Kara Boğalar • Anti-Büyü Şövalyesi",
       "general": "Hage köyünde büyümüş, hiç manası ve büyüsü olmadan doğan tek insan. Pes etmeyen azmiyle beş yapraklı kara büyü kitabına (grimoire) ve Anti-Büyü kılıçlarına sahip olarak Büyücü Kral (Wizard King) olmayı hedefler.",
       "nuances": "Büyü gücünün olmaması onu zayıf değil, tam tersine büyüyü kesip yok eden Anti-Büyü için tek uygun taşıyıcı hâline getirmiştir. Şeytan damgası nedeniyle sık sık önyargıyla karşılaşır; Rahibe Lily'ye olan çocuksu aşkı serinin mizahi sabitlerindendir.",
-      "note": "Grimoire'ındaki şeytan Liebe aslında annesi Licita'nın büyüttüğü ve Asta'nın 'kardeşi' sayılan varlıktır. İkisi Şeytan Birliği (Devil Union) kurarak Lucifero'yu yener; manga ilerleyen bölümlerde Lucius Zogratis'e karşı en büyük umuttur.",
+      "note": "Grimoire'ındaki şeytan Liebe, annesi Licita'nın büyüttüğü ve Asta'nın manevi kardeşi sayılan varlıktır. İkisinin Şeytan Birliği, müttefiklerinin desteğiyle Lucifero'nun yenilmesinde belirleyici olur; ilerleyen manga bölümlerinde Asta, Lucius Zogratis'e karşı önemli bir rakiptir.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -3903,7 +3903,7 @@
       "role": "Altın Şafak • Rüzgâr Büyücüsü & Asta'nın Rakibi",
       "general": "Asta ile aynı gün Hage kilisesinin kapısına bırakılan yetim çocuk. Soğukkanlı, olağanüstü yetenekli ve efsanevi dört yapraklı yonca büyü kitabının sahibidir; Asta'nın hem en yakın dostu hem ezeli rakibidir.",
       "nuances": "Rüzgâr Ruhu Sylph (Bell) tarafından seçilmiştir ve diğer soyluların aksine köylülere ve Asta'ya her zaman derin saygı duyar.",
-      "note": "Gerçekte Maça Krallığı'nın (Spade Kingdom) kayıp prensidir (Yuno Grinberryall). Vücudunda reenkarnasyon geçiren Licht'in doğmamış elf ruhunu da taşıdığı için hem Rüzgâr hem de Yıldız büyüsüne sahip ikinci bir büyü kitabı uyandırır.",
+      "note": "Gerçekte Maça Krallığı'nın kayıp prensi Yuno Grinberryall'dır. Rüzgâr Büyüsü, Licht'in doğmamış çocuğunun yeniden doğan ruhuyla bağlantılıdır. Kendi Yıldız Büyüsü ikinci bir grimoire ile uyanır.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -3914,7 +3914,7 @@
       "role": "Kara Boğalar • Kraliyet Silva Ailesi",
       "general": "Yonca Krallığı'nın en nüfuzlu kraliyet ailelerinden Silva'nın en küçük kızı. Devasa bir su manasına sahip olmasına rağmen başta büyüsünü kontrol edemediği için kardeşleri tarafından dışlanmıştır.",
       "nuances": "Kibirli görünen tsundere tavırlarının altında derin bir sevgi ve kabul görme arzusu yatar; Kara Boğalar'ı gerçek ailesi olarak benimser ve Asta'ya karşı duygularını zamanla fark eder.",
-      "note": "Kardeşleri ve özellikle Nozel'in onu aslında annesi Acier gibi ölmemesi için soğuk davranarak korumaya çalıştığı ortaya çıkar. Su ruhu Undine ile sözleşme yaparak Aziz Aşama'ya ulaşır ve Megicula'ya karşı annesinin intikamını alır.",
+      "note": "Nozel'in soğuk tutumu kısmen Noelle'i annesinin kaderinden koruma arzusundan kaynaklanır. Noelle, Undine ile geçici bir sözleşme yaparak Aziz Aşama'ya ulaşır ve müttefikleriyle birlikte Megicula'ya karşı savaşır.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -4123,7 +4123,7 @@
       "role": "Kara Boğalar • Yeniden Düzenleme Büyücüsü",
       "general": "Kara Boğalar'ın hareketli karargâhının içinde gizlice yaşayan, çok yavaş konuşan ve etrafındakilerin manasını emen lanetli hastalığa sahip eski soylu genç.",
       "nuances": "Yıllarca yalnız kalmamak için üssün duvarlarını ve odalarını sürekli yeniden şekillendirerek takıma gizlice yardım etmiştir.",
-      "note": "Asta'nın Anti-Büyü'sü sayesinde yanında zarar görmeden durabildiği ortaya çıkar; Kara Boğalar üssünü dev bir robot gibi birleştirip elflere ve Lucifero'ya karşı savaş meydanına sürer.",
+      "note": "Asta'nın emilecek manası olmadığı için Henry'nin yanında zarar görmeden kalabildiği anlaşılır. Henry, Kara Boğalar üssünü elfler ve şeytanlarla savaşta dev hareketli yapılara dönüştürür.",
       "sourceSpoiler": false,
       "variants": []
     },
@@ -4134,7 +4134,7 @@
       "role": "Mavi Güller • Kaptan (Dikenli Gül Büyücüsü)",
       "general": "Tüm erkekleri aşağıladığı düşünülen Mavi Güller birliğinin asil ve ciddi kaptanı. Gerçekte aile lanetinden kurtulmak için sert görünmeye çalışan ama Yami Sukehiro'ya derinden âşık bir kadındır.",
       "nuances": "Yami'nin yakınında olduğunda kırmızılaşıp çılgınca kaçması veya garip davranması serinin en komik yan hikâyelerindendir.",
-      "note": "Aile laneti yüzünden kırmızı olan gülleri Yami'nin kendisini kurtarmasının ardından maviye dönüşmüştür. Elf dirilişinden sonra kendi lanetini tersine çevirip Vanica'nın lanetlerine karşı savaşabilen nadir büyücülerden olur.",
+      "note": "Aile laneti, başlangıçta kırmızı olan dikenli güllerini maviye dönüştürür; Yami lanetin yarattığı acil tehlikeyi atlatmasına yardım eder. Elf dirilişinden sonra Vanica'nınkiler de dahil olmak üzere lanetlere karşı teknikler geliştirir.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -4364,7 +4364,7 @@
       "set": 3,
       "role": "Elmas Krallığı • Kristal & Ateş Büyücüsü",
       "general": "Elmas Krallığı'nın sekiz Parlayan Generalinden biri; çocukluğunda Morris'in deneyleri nedeniyle en yakın arkadaşı Fana ile ölümüne dövüşmeye zorlanmış trajik bir savaşçıdır.",
-      "nuances": "Vücuduna ekilen iki farklı grimoire (Kristal ve Ateş) ile olağanüstü bir iyileşme ve saldırı gücü taşır.",
+      "nuances": "Yapay olarak birleştirilmiş büyü özellikleri sayesinde kristal saldırıları ve ateşe dayalı iyileştirme büyüleri kullanabilir.",
       "note": "Asta tarafından Zindan'da yenildikten sonra insanlığını ve Fana anılarını geri kazanır; Cadılar Ormanı'nda Fana ile yeniden bir araya gelip kendi ülkesini Morris'in zulmünden kurtarmaya ant içer.",
       "sourceSpoiler": false,
       "variants": []
@@ -4431,7 +4431,7 @@
       "role": "Clover Kraliyet Ailesi • Lumiere'in Kız Kardeşi",
       "general": "İlk Büyücü Kral Lumiere'in iyi kalpli, rüzgâr büyülü kız kardeşi ve gerçek elf lideri Licht'in eşi. İnsanlar ile elfler arasındaki barış köprüsünün sembolüdür.",
       "nuances": "Soyluların elflere duyduğu kıskançlık nedeniyle düzenlenen düğün katliamının hedefi olmuştur.",
-      "note": "Uzun yıllar ölü sanılsa da Secre'nin büyüsüyle ikiz bebeklerinden biri kurtarılmıştır; bu bebek ilerideki elf soyunun ve Yuno ile bağlantılı gizemin temelini oluşturur.",
+      "note": "Uzun süre öldüğü sanılan Tetia, Secre'nin mühürleme büyüsü sayesinde doğmamış ikizlerinden biriyle birlikte hayatta kalır. Bu çocuğun torunları elf soyunu sürdürür; diğer ikizin ruhu Yuno ile bağlantılıdır.",
       "sourceSpoiler": false,
       "variants": []
     },
@@ -4896,7 +4896,7 @@
       "role": "Elf • Kanaryalar Kaptanı",
       "general": "Elf adalet birliği 'Kanaryalar'ın (Canaries) tek gözlü, solgun ve duygusuz görünen lideri. Eskiden kibirli ve hırslı bir soyluyken şimdilerde yemek yemeyi ve uyumayı bile unutan boş bir kabuk gibidir.",
       "nuances": "Işınlanma ve uzamsal kesme büyüsünde olağanüstü güçlüdür; sürekli Kabru'nun onu yönlendirmesine ve yemek yedirmesine ihtiyaç duyar.",
-      "note": "Geçmişte bir zindanın Efendisi olmuş ve Kanatlı Aslan'a duyduğu açgözlülük sonucu 'tüm arzuları' (acı, neşe, sevgi, açlık) iblis tarafından tamamen yenilmiştir. Manga sonunda yeni yaşamına uyum sağlamaya ve Kabru'yla sıcak bir bağ kurmaya başlar.",
+      "note": "Geçmişte bir zindan efendisi olan Mithrun'un arzularının neredeyse tamamı bir iblis tarafından tüketilmiştir. Geriye kalan temel dürtüsü intikamdır. Son çatışmanın ardından bu amacın ötesinde yeni yaşama nedenleri keşfetmeye başlar.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -4907,7 +4907,7 @@
       "role": "Elf • Çılgın Büyücü (Sissel)",
       "general": "Altın Krallık'ın zindanını yaratan ve yüzyıllardır kontrol altında tutan 'Deli Büyücü' (Mad Mage). Kraliyet ailesine ve özellikle Kral Delgal'e aşırı bağlıdır.",
       "nuances": "Görünümünün aksine sadece zalim bir kötü adam değil; sevdiklerini kaybetme ve ölüm korkusundan dolayı zamanı dondurup halkını zindanda 'ebediyen koruduğunu' sanan trajik bir karakterdir.",
-      "note": "Aslen Kral Delgal'in genç bir saray soytarısıydı; bir zamanlar yanlışlıkla Kanatlı Aslan'la anlaşma yapıp krallığı zindana hapsetmiştir. Laios'un grubu tarafından durdurulunca arzuları iblis tarafından tüketilir ve zindan çöküşüyle birlikte huzurlu bir sonla kaybolur.",
+      "note": "Kraliyet ailesinin eski saray soytarısı olan Thistle, Kanatlı Aslan aracılığıyla güç kazanır ve krallığı yer altında hapseder. Laios'un ekibiyle yüzleşmesinin ardından iblis arzularını tüketir ve zindanın kaderi belirlenirken güçsüz kalır.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -4951,7 +4951,7 @@
       "role": "Zindan İblisi • Sonsuz Arzunun Efendisi",
       "general": "Altın Krallık zindanının derinliklerinde hapsedilmiş, altın yeleli ve kanatlı devasa aslan figürü. Başlangıçta bilge bir koruyucu ve Thistle'dan kurtarıcı gibi konuşur.",
       "nuances": "İnsanların en derin hayallerini ve arzularını gerçekleştirmekle övünür; bu yüzden tarih boyunca birçok Zindan Efendisi'ni kolayca ayartmıştır.",
-      "note": "Gerçekte tüm canlıların arzularını tüketerek dünyaya yayılmayı ve sonsuz açlıkla herkesi ruhsuz kabuklara çevirmeyi amaçlayan serinin asıl baş düşmanıdır. Manga finalinde Laios'un kendi canavar fantezisi üzerinden yemeyi denediği arzuyu geri kusarak alt edilir.",
+      "note": "Gerçekte canlıların arzularını tüketip zindanın dışına yayılmayı amaçlayan iblistir. Manga finalinde Laios, iblisin kendi yeme arzusunu tüketerek onun doymak bilmeyen açlığını sona erdirir.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -4961,7 +4961,7 @@
       "set": 2,
       "role": "Kobold • Kabru'nun Ekibi (Ön Cephe)",
       "general": "Kabru'nun ekibinde yer alan, sadık, neşeli ve iyi koku alma yeteneğine sahip köpek-adam (kobold) savaşçı. Ekip arkadaşlarının ruh hâlini ve tehlikeyi anında sezer.",
-      "nuances": "Eski dilde az konuşur ama Kabru ile aralarında mükemmel bir anlayış vardır; bazen etrafındaki tartışmalardan bunalıp sadece yemek ister.",
+      "nuances": "Ortak dili sınırlı düzeyde konuşur ve özellikle Mickbell ile yakın bir bağ paylaşır.",
       "note": "Kabru ile birlikte zindanın derinliklerine inerek tüm tehlikelere göğüs gerer ve finalde sağ kalan kadroda yer alır.",
       "sourceSpoiler": false,
       "variants": []
@@ -5247,7 +5247,7 @@
       "set": 3,
       "role": "Canavar • Su Canavarı (Yosun Atı)",
       "general": "Islak yosunlardan oluşan yelesiyle göl kıyılarında gezinen ve sırtına binen kurbanları suya çekip boğan tehlikeli su atı.",
-      "nuances": "Laios ona duyduğu şefkat ve merhametle yaklaşmaya çalışırken aslında neredeyse boğuluyordu; Senshi onu 'süt/at eti' değil deniz mahsulü hassasiyetiyle ele almıştır.",
+      "nuances": "Senshi'nin bir kelpie ile kurduğu yakınlık, dost canlısı görünen bir canavarın bile tehlikeli içgüdülerini koruyabileceğini gösterir. Karşılaşma, doğaya ilişkin varsayımlarını sorgulamasına yol açar.",
       "note": "Zindanın su altındaki doğal dengesini ve Senshi'nin 'büyüye değil doğaya güven' prensibini vurgulayan bölüm canavarlarındandır.",
       "sourceSpoiler": false,
       "variants": []
