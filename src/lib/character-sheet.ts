@@ -73,11 +73,118 @@ const localized:Record<string,[string,string]>={
 };
 const fallback:Record<Locale,string>={tr:"Karakterin dünyadaki yeri ve hikâyesine dair profil.",en:"Explore the character's background and place in the story.",de:"Entdecke den Hintergrund und die Rolle der Figur in der Geschichte."};
 export function shortCharacterSummary(world:string,slug:string,locale:Locale){const p=sheetProfile(world,slug);return locale==="tr"?p?.summary??fallback.tr:translatedSummaries[world]?.[slug]?.[locale]??localized[slug]?.[locale==="en"?0:1]??fallback[locale]}
+
+// Editorial display titles only; canonical slugs and source metadata remain unchanged.
+const localizedDisplayTitles:Record<string,Record<string,[string,string,string]>>={
+  "black-clover": {
+    "character-sister-lily": [
+      "Rahibe Lily",
+      "Sister Lily",
+      "Schwester Lily"
+    ],
+    "character-cadi-kralicesi": [
+      "Cadı Kraliçesi",
+      "Witch Queen",
+      "Hexenkönigin"
+    ],
+    "character-father-orsi": [
+      "Peder Orsi",
+      "Father Orsi",
+      "Pater Orsi"
+    ]
+  },
+  "frieren": {
+    "character-aura": [
+      "Giyotin Aura",
+      "Aura the Guillotine",
+      "Aura die Guillotine"
+    ],
+    "character-count-granat": [
+      "Kont Granat",
+      "Count Granat",
+      "Graf Granat"
+    ],
+    "character-gorilla-warrior": [
+      "Goril Savaşçı",
+      "Gorilla Warrior",
+      "Gorilla-Krieger"
+    ],
+    "character-guneyin-kahramani": [
+      "Güney'in Kahramanı",
+      "Hero of the South",
+      "Held des Südens"
+    ],
+    "character-sword-village-chief": [
+      "Kılıç Köyü Muhtarı",
+      "Sword Village Chief",
+      "Vorsteherin des Schwertdorfs"
+    ],
+    "character-lord-orden": [
+      "Lord Orden",
+      "Lord Orden",
+      "Lord Orden"
+    ],
+    "character-mimic": [
+      "Mimik",
+      "Mimic",
+      "Mimic"
+    ]
+  },
+  "delicious-in-dungeon": {
+    "character-mithrun": [
+      "Kaptan Mithrun",
+      "Captain Mithrun",
+      "Hauptmann Mithrun"
+    ],
+    "character-winged-lion": [
+      "Kanatlı Aslan",
+      "Winged Lion",
+      "Geflügelter Löwe"
+    ],
+    "character-delgal": [
+      "Kral Delgal",
+      "King Delgal",
+      "König Delgal"
+    ],
+    "character-queen-of-the-elves": [
+      "Elf Kraliçesi",
+      "Queen of the Elves",
+      "Elfenkönigin"
+    ],
+    "character-red-dragon": [
+      "Kızıl Ejderha",
+      "Red Dragon",
+      "Roter Drache"
+    ],
+    "character-walking-mushroom": [
+      "Yürüyen Mantar",
+      "Walking Mushroom",
+      "Laufender Pilz"
+    ],
+    "character-living-armor": [
+      "Canlı Zırh",
+      "Living Armor",
+      "Lebende Rüstung"
+    ],
+    "character-dryad": [
+      "Dryad",
+      "Dryad",
+      "Dryade"
+    ],
+    "character-siren": [
+      "Siren",
+      "Siren",
+      "Sirene"
+    ]
+  }
+};
+export function characterDisplayTitle(world:string,slug:string,locale:Locale){return localizedDisplayTitles[world]?.[slug]?.[locale==="tr"?0:locale==="en"?1:2]??sheetProfile(world,slug)?.title;}
+
 export function characterCardsFor(world:string,locale:Locale,hub:string,legacy:{slug:string;title:string}[]):CharacterCardData[]{
  const sheets=sheetProfilesForLocale(world,locale);
  const source=sheets.length?[...sheets,...legacy.filter(p=>!sheets.some(s=>s.slug===p.slug)&&!legacyGroups.has(p.slug))]:legacy;
  return source.map(p=>{
  const sheet=sheetProfile(world,p.slug);const href=hub+"/"+p.slug;
- return {slug:p.slug,title:sheet?.title??p.title,summary:shortCharacterSummary(world,p.slug,locale),href,image:portraitFor(world,p.slug),spoiler:sheet?.spoiler??isSpoiler(href)};
+ return {slug:p.slug,title:characterDisplayTitle(world,p.slug,locale)??p.title,summary:shortCharacterSummary(world,p.slug,locale),href,image:portraitFor(world,p.slug),spoiler:sheet?.spoiler??isSpoiler(href)};
  });
 }
