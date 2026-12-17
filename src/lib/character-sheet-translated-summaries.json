@@ -1200,5 +1200,39 @@
       "en": "A noblewoman associated with the Atreides and Richese dynasties.",
       "de": "Eine Adlige mit Verbindung zu den Dynastien Atreides und Richese."
     }
+  },
+  "black-clover": {
+    "character-asta": {
+      "en": "A young warrior who dreams of becoming the Wizard King despite lacking magic.",
+      "de": "Ein junger Kämpfer, der trotz fehlender Magie König der Magier werden möchte."
+    },
+    "character-yuno": {
+      "en": "A gifted and determined mage from Hage.",
+      "de": "Ein begabter und entschlossener Magier aus Hage."
+    },
+    "character-noelle": {
+      "en": "A determined young mage of House Silva.",
+      "de": "Eine entschlossene junge Magierin aus dem Haus Silva."
+    },
+    "character-yami": {
+      "en": "The experienced captain of the Black Bulls.",
+      "de": "Der erfahrene Hauptmann der Schwarzen Stiere."
+    },
+    "character-luck": {
+      "en": "An energetic Black Bull who loves a good fight.",
+      "de": "Ein energiegeladener Schwarzer Stier mit einer Vorliebe für Kämpfe."
+    },
+    "character-magna": {
+      "en": "A passionate and courageous knight of the Black Bulls.",
+      "de": "Ein leidenschaftlicher und mutiger Ritter der Schwarzen Stiere."
+    },
+    "character-charmy": {
+      "en": "A cheerful knight renowned for her love of food.",
+      "de": "Eine fröhliche Ritterin, die für ihre Liebe zum Essen bekannt ist."
+    },
+    "character-finral": {
+      "en": "A Black Bull with a talent for Spatial Magic.",
+      "de": "Ein Mitglied der Schwarzen Stiere mit einem Talent für Raummagie."
+    }
   }
 }
