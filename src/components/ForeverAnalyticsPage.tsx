@@ -9,6 +9,7 @@ import {foreverSeo,foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 import {readForeverHistory} from "@/lib/everloot-db";
 import archive from "@/lib/everloot-history.json";
 import type {Snapshot} from "@/lib/everloot-trends";
+import HubDock from "./HubDock";
 import ClassAnalytics from "./ClassAnalytics";
 import styles from "./ClassAnalytics.module.css";
 export default async function ForeverAnalyticsPage({locale,initialModule}:{locale:Locale;initialModule?:string}){
@@ -20,7 +21,7 @@ export default async function ForeverAnalyticsPage({locale,initialModule}:{local
  const l=(tr:string,en:string,de:string)=>({tr,en,de}[locale]);
  const tabs=[[l("Genel Bakış","Overview","Überblick"),hub],[l("Haberler","News","Neuigkeiten"),hub+"?view=news#articles"],[l("Rehberler","Guides","Guides"),hub+"?view=guides#articles"],["Dungeon",hub+"?view=dungeon-guides#articles"],["Raid",hub+"?view=raid-guides#articles"],[l("İncelemeler","Insights","Einblicke"),hub+"?view=class-insights#articles"],["Analytics","#analytics"]];
  return <main className="dd-shell hp hp-analytics"><Breadcrumbs locale={locale} items={[...gameBreadcrumbs(locale,findHub("world-of-warcraft-forever")),{name:t.heading,path:foreverAnalyticsPath(locale)}]}/><header className="hp-hero"><Image src="/images/games/wow1.webp" alt="" priority fill sizes="(max-width:1440px) 100vw,1376px"/><div><small>WORLD OF WARCRAFT / FOREVER</small><h1>{t.heading}</h1><p>{t.intro}</p><div className="hp-actions"><Link href="#analytics">{l("Verileri incele","Explore data","Daten ansehen")} →</Link><Link href={hub+"?view=class-insights#articles"}>{t.insights} →</Link></div></div></header>
- <nav className="hp-nav" aria-label="WoW Forever">{tabs.map(([label,url])=><Link key={url} href={url} aria-current={url==="#analytics"?"page":undefined}>{label}</Link>)}</nav>
+ <HubDock tabs={tabs} active={6} locale={locale}/>
  <div className="hp-meta"><b><small>{t.date}</small>{latest?new Intl.DateTimeFormat(locale,{dateStyle:"medium",timeZone:"UTC"}).format(new Date(latest.dataAsOf)):"—"}</b><b><small>{t.sample}</small>{latest?fmt.format(latest.characters):"—"}</b><span>Everloot · CC BY-SA 4.0 / Talents Forever · CC BY 4.0</span></div>
  <div id="analytics"><ClassAnalytics initialModule={initialModule} standalone locale={locale} initialSnapshots={snapshots} initialArchiveConnected={!fallback}/></div>
  {latest&&<section className={styles.chart}><h2 className={styles.archiveTitle}>{t.table}</h2><p className={styles.description}>{t.sample}: {fmt.format(latest.characters)} {t.characters} · {t.date}: <time dateTime={latest.dataAsOf}>{new Intl.DateTimeFormat(locale,{dateStyle:"medium",timeZone:"UTC"}).format(new Date(latest.dataAsOf))}</time>{fallback?" · "+t.fallback:""} · Everloot</p><div className={styles.archiveScroll} role="region" tabIndex={0} aria-label={t.table}> <table className={styles.archiveTable}><thead><tr><th scope="col">{t.class}</th><th scope="col">{t.count}</th><th scope="col">{t.share}</th></tr></thead><tbody>{[...latest.classes].sort((a,b)=>b.count-a.count).map(c=><tr key={c.label}><th scope="row">{tagLabel(c.label,locale)}</th><td>{fmt.format(c.count)}</td><td>{pct.format(c.share)}</td></tr>)}</tbody></table></div></section>}
