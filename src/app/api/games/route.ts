@@ -8,13 +8,13 @@ export async function GET() {
   const supabase = createRouteHandlerClient({ cookies });
   const { data, error } = await supabase
     .from('games')
-    .select('*')
+    .select('id,created_at,name,imageUrl')
     .order('created_at', { ascending: false });
 
   if (error) {
-    return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ error: 'İşlem tamamlanamadı.' }, { status: 500, headers: {'Cache-Control':'private, no-store'} });
   }
-  return NextResponse.json(data);
+  return NextResponse.json(data,{headers:{'Cache-Control':'private, no-store'}});
 }
 
 // Veritabanına yeni bir oyun ekleyen POST fonksiyonu
@@ -22,8 +22,8 @@ export async function POST(request: Request) {
   // GÜNCELLEME: Supabase client'ı Route Handler için doğru şekilde oluşturuldu.
   const supabase = createRouteHandlerClient({ cookies });
   
-  const { data: { session } } = await supabase.auth.getSession();
-  if (!session) {
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) {
     // Bu kontrol artık doğru çalışacak
     return NextResponse.json({ error: 'Oyun eklemek için giriş yapmalısınız.' }, { status: 401 });
   }
@@ -40,16 +40,15 @@ export async function POST(request: Request) {
         name: name, 
         // DÜZELTME: Veritabanındaki sütun adıyla aynı olmalı
         imageUrl: imageUrl, 
-        added_by: session.user.id, 
+        added_by: user.id, 
       }
     ])
-    .select()
+    .select('id,created_at,name,imageUrl')
     .single();
 
   if (error) {
-    console.error("Supabase Ekleme Hatası:", error);
-    return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ error: 'İşlem tamamlanamadı.' }, { status: 500, headers: {'Cache-Control':'private, no-store'} });
   }
 
-  return NextResponse.json(data);
+  return NextResponse.json(data,{headers:{'Cache-Control':'private, no-store'}});
 }
