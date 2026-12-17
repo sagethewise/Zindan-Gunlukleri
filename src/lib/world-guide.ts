@@ -10,6 +10,8 @@ import {universePaths,type Locale} from "./i18n";
 import {worldTitle} from "./universe-catalog";
 import {screenPages,arcPages} from "./realm-episodes";
 export const worlds=["harry-potter","lord-of-the-rings","black-clover","delicious-in-dungeon","warcraft","frieren"];
+
+const hogwartsPortraits:Record<string,string>={"character-harry":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Harry%20Potter.webp","character-ron":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Ron%20Weasley.webp","character-hermione":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Hermione%20Granger.webp","character-draco":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Draco%20Malfoy.webp","character-ginny":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Ginny%20Weasley.webp","character-luna":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Luna%20Lovegood.webp","character-neville":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Neville%20Longbottom.webp","character-snape":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Severus%20Snape.webp","character-dumbledore":"https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/harry-potter/Albus%20Dumbledore.webp"};
 export function guide(world:string,locale:Locale){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const i=worlds.indexOf(world),anime=i>=2&&i!==4,category=anime?"anime":"fantastik";
@@ -114,6 +116,6 @@ export function guide(world:string,locale:Locale){
  }
  // Apply only explicit article matches after individual character profiles have been created.
  // The uploaded characters cover is an encyclopedia illustration, not an individual portrait.
- if(i===0)for(const item of data[i])if(hogwartsArticleImages[item.slug])item.image=hogwartsArticleImages[item.slug];
+ if(i===0)for(const item of data[i]){const image=hogwartsPortraits[item.slug]??hogwartsArticleImages[item.slug];if(image)item.image=image;}
  return {name,base,art,category,labels,keys,rows:data[i].map((r,id)=>({...r,id}))};
 }
