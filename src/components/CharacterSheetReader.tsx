@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import {UserRound} from "lucide-react";
-import {sheetProfile,shortCharacterSummary} from "@/lib/character-sheet";
+import {sheetProfile,shortCharacterSummary,characterDisplayTitle} from "@/lib/character-sheet";
 import {sheetDetails} from "@/lib/character-sheet-details";
 import {portraitFor,protectedPortraitFor,storageImageUrl} from "@/lib/universe-media";
 import type {Locale} from "@/lib/i18n";
@@ -15,7 +15,7 @@ export default function CharacterSheetReader({world,slug,hub,locale="tr",related
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const image=portraitFor(world,slug),protectedImage=protectedPortraitFor(world,slug),summary=shortCharacterSummary(world,slug,locale);
  return <div className={"dd-shell dd-editorial-reader "+s.reader}><Link className="dd-text-link" href={hub+"#characters"}>← {t("Karakterler","Characters","Figuren")}</Link>
- <div className={s.profile}><aside className={s.identity}><div className={s.idTop}><div className={s.idPhoto}>{image?<Image src={image} fill priority sizes="170px" alt="" style={{objectFit:"contain"}}/>:<div style={{display:"grid",placeItems:"center",height:"100%",color:"#c4b6a1"}}><UserRound size={48} aria-hidden/></div>}</div><div className={s.idFacts}><h1>{profile.title}</h1><p>{summary}</p></div></div>
+ <div className={s.profile}><aside className={s.identity}><div className={s.idTop}><div className={s.idPhoto}>{image?<Image src={image} fill priority sizes="170px" alt="" style={{objectFit:"contain"}}/>:<div style={{display:"grid",placeItems:"center",height:"100%",color:"#c4b6a1"}}><UserRound size={48} aria-hidden/></div>}</div><div className={s.idFacts}><h1>{characterDisplayTitle(world,slug,locale)??profile.title}</h1><p>{summary}</p></div></div>
  <div className={s.idBadges}><SpoilerAlert locale={locale}/></div></aside>
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
  <h2>{t("Genel bakış","Overview","Überblick")}</h2><p>{summary}</p>
