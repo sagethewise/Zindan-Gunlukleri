@@ -8069,6 +8069,582 @@
         "nuances": "Obwohl sie wie eine einfache Dorfnonnne wirkt, stammt sie aus der Adelsfamilie Aquaria.",
         "note": "Im späteren Manga verwandelt Lucius Zogratis sie in einen Paladin. Asta stellt sich ihr und hebt die Verwandlung mithilfe von Zetten auf."
       }
+    },
+    "character-liebe": {
+      "en": {
+        "n": 33,
+        "title": "Liebe",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Anti-Magic devil · Asta's partner",
+        "general": "Born without magic in the underworld, this small devil was bullied by his peers and thrown through the gate into the human world. He inhabits Asta's five-leaf grimoire.",
+        "nuances": "His hatred of humans and especially powerful devils gradually gives way to a brotherly bond with Asta, rooted in their shared past and Asta's kindness.",
+        "note": "Asta's mother Licita adopts him and names him Liebe. After Lucifero kills Licita, he vows revenge and eventually develops Anti-Magic."
+      },
+      "de": {
+        "n": 33,
+        "title": "Liebe",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Antimagie-Teufel · Astas Partner",
+        "general": "Dieser kleine Teufel wird ohne Magie in der Unterwelt geboren, von anderen Teufeln gequält und durch das Tor in die Menschenwelt geworfen. Er lebt in Astas fünfblättrigem Grimoire.",
+        "nuances": "Sein Hass auf Menschen und insbesondere mächtige Teufel weicht allmählich einer brüderlichen Bindung an Asta, die auf ihrer gemeinsamen Vergangenheit und Astas Güte beruht.",
+        "note": "Astas Mutter Licita nimmt ihn auf und nennt ihn Liebe. Nachdem Lucifero Licita tötet, schwört er Rache und entwickelt schließlich Antimagie."
+      }
+    },
+    "character-lucifero": {
+      "en": {
+        "n": 34,
+        "title": "Lucifero",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Underworld · King of Devils and Gravity mage",
+        "general": "One of the three supreme devils at the lowest level of Qliphoth, the arrogant King of Devils wields devastating Gravity Magic and seeks to subjugate the magical world.",
+        "nuances": "He regards inferior beings as insects; even his incomplete manifestation overwhelms the captains.",
+        "note": "Asta and Liebe defeat him with crucial help from Yami, Nacht and Yuno. Adrammelech takes his heart, which subsequently reaches Lucius Zogratis."
+      },
+      "de": {
+        "n": 34,
+        "title": "Lucifero",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Unterwelt · König der Teufel und Gravitationsmagier",
+        "general": "Als einer der drei höchsten Teufel auf der untersten Ebene von Qliphoth beherrscht der arrogante König der Teufel verheerende Gravitationsmagie und will die magische Welt unterwerfen.",
+        "nuances": "Er betrachtet unterlegene Wesen als Insekten; selbst seine unvollständige Manifestation überwältigt die Hauptleute.",
+        "note": "Asta und Liebe besiegen ihn mit entscheidender Hilfe von Yami, Nacht und Yuno. Adrammelech nimmt sein Herz an sich, das anschließend zu Lucius Zogratis gelangt."
+      }
+    },
+    "character-zagred": {
+      "en": {
+        "n": 35,
+        "title": "Zagred",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "High-ranking devil · Word Soul Magic",
+        "general": "A cunning, cruel devil whose spoken words can produce magical and physical phenomena. He secretly orchestrated the elf massacre and Licht's downfall five centuries ago.",
+        "nuances": "The hidden architect of the story's first major conflict delights in setting humans and elves against one another.",
+        "note": "During the combined battle involving Asta, Yuno, Licht, Lumiere, Secre and Yami, Asta destroys his heart."
+      },
+      "de": {
+        "n": 35,
+        "title": "Zagred",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hochrangiger Teufel · Wortseelenmagie",
+        "general": "Ein listiger, grausamer Teufel, dessen gesprochene Worte magische und physische Phänomene erzeugen können. Vor fünf Jahrhunderten inszenierte er heimlich das Elfenmassaker und Lichts Sturz.",
+        "nuances": "Der heimliche Drahtzieher des ersten großen Konflikts erfreut sich daran, Menschen und Elfen gegeneinander aufzuhetzen.",
+        "note": "Im gemeinsamen Kampf von Asta, Yuno, Licht, Lumiere, Secre und Yami zerstört Asta sein Herz."
+      }
+    },
+    "character-megicula": {
+      "en": {
+        "n": 36,
+        "title": "Megicula",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Supreme devil · Curse-Warding Magic",
+        "general": "A terrifying devil associated with curses and forbidden afflictions, contracted to Vanica Zogratis. Megicula observes human emotions and resistance as if conducting experiments.",
+        "nuances": "Unlike Vanica, Megicula is calm, analytical and curious. Even a partial manifestation can raise seemingly immortal soldiers.",
+        "note": "Megicula curses Acier Silva and Queen Lolopechka. Noelle, Gadjah, Nozel, Charlotte, Rill and their allies overcome the manifestation and destroy its heart."
+      },
+      "de": {
+        "n": 36,
+        "title": "Megicula",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Höchstrangiger Teufel · Fluchmagie",
+        "general": "Ein furchterregender, mit Flüchen und verbotenen Leiden verbundener Teufel, der einen Vertrag mit Vanica Zogratis hat. Megicula beobachtet menschliche Gefühle und Widerstand wie in einem Experiment.",
+        "nuances": "Anders als Vanica ist Megicula ruhig, analytisch und neugierig. Bereits eine teilweise Manifestation kann scheinbar unsterbliche Soldaten erheben.",
+        "note": "Megicula verflucht Acier Silva und Königin Lolopechka. Noelle, Gadjah, Nozel, Charlotte, Rill und ihre Verbündeten überwinden die Manifestation und zerstören ihr Herz."
+      }
+    },
+    "character-dante": {
+      "en": {
+        "n": 37,
+        "title": "Dante Zogratis",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dark Triad · Body and Gravity Magic",
+        "general": "One of the Zogratis siblings who seize the Spade Kingdom and host to Lucifero. An arrogant tyrant with extraordinary regenerative abilities, he believes evil is humanity's true nature.",
+        "nuances": "He maintains his mocking composure even when confronted by Asta and Yami's combined attacks.",
+        "note": "In their rematch, Magna's Soul Chain Deathmatch forces him to share his mana equally. Once his mana is depleted, Magna knocks him out in a fistfight."
+      },
+      "de": {
+        "n": 37,
+        "title": "Dante Zogratis",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dunkle Triade · Körper- und Gravitationsmagie",
+        "general": "Einer der Zogratis-Geschwister, die das Königreich Spade an sich reißen, und Wirt Lucifero. Der arrogante Tyrann mit außergewöhnlicher Regeneration hält das Böse für die wahre Natur des Menschen.",
+        "nuances": "Selbst gegen die gemeinsamen Angriffe Astas und Yamis bewahrt er seine spöttische Gelassenheit.",
+        "note": "Im erneuten Kampf zwingt Magnas Seelenkettenzauber ihn, sein Mana gleichmäßig zu teilen. Als sein Mana erschöpft ist, schlägt Magna ihn im Faustkampf k. o."
+      }
+    },
+    "character-zenon": {
+      "en": {
+        "n": 38,
+        "title": "Zenon Zogratis",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dark Triad · Bone and Spatial Magic",
+        "general": "The youngest and most composed of the Zogratis siblings, contracted to the supreme devil Beelzebub, is an efficient and merciless soldier.",
+        "nuances": "As a young idealistic mage he resembled Yuno. Forced to kill his closest friend to stop a devil, he abandons his former ideals.",
+        "note": "He devastates the Golden Dawn headquarters. Yuno awakens Star Magic through his second grimoire and ultimately defeats him."
+      },
+      "de": {
+        "n": 38,
+        "title": "Zenon Zogratis",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dunkle Triade · Knochen- und Raummagie",
+        "general": "Der jüngste und gefassteste der Zogratis-Geschwister hat einen Vertrag mit dem höchstrangigen Teufel Beelzebub und ist ein effizienter, erbarmungsloser Soldat.",
+        "nuances": "Als junger idealistischer Magier ähnelte er Yuno. Um einen Teufel aufzuhalten, tötet er seinen engsten Freund und gibt seine früheren Ideale auf.",
+        "note": "Er verwüstet das Hauptquartier der Goldenen Morgendämmerung. Yuno erweckt durch sein zweites Grimoire Sternenmagie und besiegt ihn schließlich."
+      }
+    },
+    "character-vanica": {
+      "en": {
+        "n": 39,
+        "title": "Vanica Zogratis",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dark Triad · Blood and Curse-Warding Magic",
+        "general": "Dante and Zenon's battle-obsessed sister is contracted to Megicula. She enjoys keeping powerful enemies alive so that she can fight them again.",
+        "nuances": "Her past confrontation with Acier Silva fuels her fascination with strong opponents, particularly powerful women.",
+        "note": "Noelle overwhelms her with Saint Stage Valkyrie Dress. Megicula uses her as a vessel for manifestation, leaving Vanica incapacitated after the battle."
+      },
+      "de": {
+        "n": 39,
+        "title": "Vanica Zogratis",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dunkle Triade · Blut- und Fluchmagie",
+        "general": "Dantes und Zenons kampfbesessene Schwester hat einen Vertrag mit Megicula. Sie lässt mächtige Gegner gern am Leben, um erneut gegen sie antreten zu können.",
+        "nuances": "Ihre frühere Begegnung mit Acier Silva verstärkt ihre Faszination für starke Gegner, insbesondere mächtige Frauen.",
+        "note": "Noelle überwältigt sie mit ihrer Valkürenrüstung auf der heiligen Stufe. Megicula benutzt sie als Gefäß für die Manifestation; nach dem Kampf ist Vanica kampfunfähig."
+      }
+    },
+    "character-morris": {
+      "en": {
+        "n": 40,
+        "title": "Morris",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Diamond Kingdom · Scientist and Modification mage",
+        "general": "A brilliant, formerly blind scientist who influences the Diamond Kingdom from behind the scenes and subjects children such as Mars, Fana and Ladros to cruel experiments.",
+        "nuances": "His research into devil power and Modification Magic enables him to accelerate the Qliphoth ritual.",
+        "note": "He defects to the Spade Kingdom, extracts Lolopechka's knowledge and is defeated through the Black Bulls' combined efforts. Lucius later brings him back as a Paladin."
+      },
+      "de": {
+        "n": 40,
+        "title": "Morris",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Königreich Diamond · Wissenschaftler und Modifikationsmagier",
+        "general": "Ein brillanter, zunächst blinder Wissenschaftler, der das Königreich Diamond aus dem Hintergrund beeinflusst und Kinder wie Mars, Fana und Ladros grausamen Experimenten unterzieht.",
+        "nuances": "Seine Forschung an Teufelskräften und seine Modifikationsmagie ermöglichen es ihm, das Qliphoth-Ritual zu beschleunigen.",
+        "note": "Er läuft zum Königreich Spade über, entzieht Lolopechka ihr Wissen und wird durch die vereinten Kräfte der Schwarzen Stiere besiegt. Lucius bringt ihn später als Paladin zurück."
+      }
+    },
+    "character-lolopechka": {
+      "en": {
+        "n": 41,
+        "title": "Lolopechka",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Heart Kingdom · Queen and Water mage",
+        "general": "A clumsy but devoted queen who inherits the millennia of knowledge and memories of her predecessors and has a contract with Undine.",
+        "nuances": "She trains Asta and his allies while facing a lethal curse inflicted by Megicula that severely limits her remaining lifespan.",
+        "note": "Vanica abducts her and Megicula turns her into a demonic puppet. The efforts of Noelle, Gadjah and their allies free her when Megicula's manifestation is defeated."
+      },
+      "de": {
+        "n": 41,
+        "title": "Lolopechka",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Königreich Heart · Königin und Wassermagierin",
+        "general": "Eine ungeschickte, aber ihrem Volk zutiefst ergebene Königin, die das jahrtausendealte Wissen und die Erinnerungen ihrer Vorgängerinnen erbt und einen Vertrag mit Undine hat.",
+        "nuances": "Sie trainiert Asta und seine Verbündeten, während ein tödlicher Fluch Megiculas ihre verbleibende Lebenszeit erheblich verkürzt.",
+        "note": "Vanica entführt sie, und Megicula macht sie zu einer dämonischen Marionette. Noelle, Gadjah und ihre Verbündeten befreien sie, als Megiculas Manifestation besiegt wird."
+      }
+    },
+    "character-gaja": {
+      "en": {
+        "n": 42,
+        "title": "Gadjah",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Heart Kingdom · Spirit Guardian and Lightning mage",
+        "general": "One of the Heart Kingdom's strongest warriors, he is the loyal, honourable protector of Queen Lolopechka, for whom he quietly harbours feelings.",
+        "nuances": "He is a master of natural mana, rune arrays and advanced lightning spells.",
+        "note": "He expends his life force in a final lightning attack against Megicula. Mimosa's Ultimate Magic saves him from death, and he later confesses his feelings to Lolopechka."
+      },
+      "de": {
+        "n": 42,
+        "title": "Gadjah",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Königreich Heart · Geisterwächter und Blitzmagier",
+        "general": "Einer der stärksten Kämpfer des Königreichs Heart ist der treue, ehrenhafte Beschützer Königin Lolopechkas, für die er heimlich Gefühle hegt.",
+        "nuances": "Er beherrscht natürliches Mana, Runenanordnungen und fortgeschrittene Blitzzauber meisterhaft.",
+        "note": "In einem letzten Blitzangriff gegen Megicula verbraucht er seine Lebenskraft. Mimosas Ultimative Magie rettet ihn vor dem Tod; später gesteht er Lolopechka seine Gefühle."
+      }
+    },
+    "character-undine": {
+      "en": {
+        "n": 43,
+        "title": "Undine",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Four Great Spirits · Water spirit",
+        "general": "A wise, elegant and protective great spirit who has served the queens of the Heart Kingdom for centuries. Her bond with Lolopechka resembles that of a mother.",
+        "nuances": "She keeps the secret of Saint Stage from Lolopechka, who is not suited to offensive combat.",
+        "note": "After Lolopechka's abduction, Undine temporarily contracts with Noelle, enabling her to achieve Saint Stage and fight Megicula."
+      },
+      "de": {
+        "n": 43,
+        "title": "Undine",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Vier große Geister · Wassergeist",
+        "general": "Ein weiser, eleganter und fürsorglicher großer Geist, der den Königinnen des Königreichs Heart seit Jahrhunderten dient. Ihre Bindung zu Lolopechka ähnelt der einer Mutter.",
+        "nuances": "Sie verschweigt Lolopechka, die nicht für offensive Kämpfe geeignet ist, das Geheimnis der heiligen Stufe.",
+        "note": "Nach Lolopechkas Entführung schließt Undine vorübergehend einen Vertrag mit Noelle, wodurch diese die heilige Stufe erreicht und gegen Megicula kämpfen kann."
+      }
+    },
+    "character-mars": {
+      "en": {
+        "n": 44,
+        "title": "Mars",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Diamond Kingdom · Crystal and Fire mage",
+        "general": "One of the Eight Shining Generals, a tragic warrior forced by Morris's childhood experiments to fight his closest friend Fana to the death.",
+        "nuances": "His artificially combined magical attributes allow him to use crystal attacks and fire-based healing.",
+        "note": "After losing to Asta in the dungeon, he recovers his humanity and memories of Fana. Reunited with her in the Witches' Forest, he resolves to reform his homeland."
+      },
+      "de": {
+        "n": 44,
+        "title": "Mars",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Königreich Diamond · Kristall- und Feuermagier",
+        "general": "Einer der acht strahlenden Generäle ist ein tragischer Kämpfer, den Morris' Experimente als Kind zum Kampf auf Leben und Tod gegen seine engste Freundin Fana zwingen.",
+        "nuances": "Seine künstlich kombinierten magischen Attribute ermöglichen Kristallangriffe und Heilung durch Feuer.",
+        "note": "Nach der Niederlage gegen Asta im Dungeon gewinnt er seine Menschlichkeit und Erinnerungen an Fana zurück. Im Hexenwald findet er sie wieder und beschließt, seine Heimat zu reformieren."
+      }
+    },
+    "character-fana": {
+      "en": {
+        "n": 45,
+        "title": "Fana",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Eye of the Midnight Sun · Fire mage",
+        "general": "A member of the Third Eye whose rage unleashes devastating flames and who uses Salamander, the fire spirit.",
+        "nuances": "Two distinct individuals share this name: the human Fana, Mars's childhood friend, and the elf Fana who lived five centuries earlier. The elf's possession of the human creates a tragic entanglement.",
+        "note": "Mars and Asta help free the human Fana. The elf Fana later returns in an artificial body and fights alongside Vetto and Rhya."
+      },
+      "de": {
+        "n": 45,
+        "title": "Fana",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Auge der Mitternachtssonne · Feuermagierin",
+        "general": "Ein Mitglied des Dritten Auges, dessen Zorn verheerende Flammen entfesselt und das den Feuergeist Salamander einsetzt.",
+        "nuances": "Zwei verschiedene Personen tragen diesen Namen: die menschliche Fana, Mars' Kindheitsfreundin, und die Elfe Fana, die vor fünf Jahrhunderten lebte. Die Besessenheit der Menschenfrau durch die Elfe schafft eine tragische Verstrickung.",
+        "note": "Mars und Asta helfen, die menschliche Fana zu befreien. Die Elfe Fana kehrt später in einem künstlichen Körper zurück und kämpft mit Vetto und Rhya."
+      }
+    },
+    "character-vetto": {
+      "en": {
+        "n": 46,
+        "title": "Vetto",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Eye of the Midnight Sun · Beast mage",
+        "general": "A massive, ferocious Third Eye warrior who roars about despair. His brute strength and Beast Magic nearly overwhelm the Black Bulls in the Underwater Temple.",
+        "nuances": "Originally an elf without hatred for humanity, he becomes consumed by the trauma of the massacre.",
+        "note": "Asta, Vanessa and Finral defeat him through extraordinary teamwork, and Yami delivers the finishing blow. He is later reincarnated in a younger artificial body."
+      },
+      "de": {
+        "n": 46,
+        "title": "Vetto",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Auge der Mitternachtssonne · Bestienmagier",
+        "general": "Ein gewaltiger, wilder Kämpfer des Dritten Auges, der von Verzweiflung brüllt. Seine rohe Kraft und Bestienmagie überwältigen beinahe die Schwarzen Stiere im Unterwassertempel.",
+        "nuances": "Ursprünglich ein Elf ohne Menschenhass, wird er vom Trauma des Massakers aufgezehrt.",
+        "note": "Asta, Vanessa und Finral besiegen ihn durch außergewöhnliche Zusammenarbeit; Yami versetzt ihm den letzten Schlag. Später wird er in einem jüngeren künstlichen Körper wiedergeboren."
+      }
+    },
+    "character-rhya": {
+      "en": {
+        "n": 47,
+        "title": "Rhya",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Eye of the Midnight Sun · Imitation mage",
+        "general": "A sleepy, easygoing but exceptionally dangerous member of the Third Eye who can imitate the magic of others he touches.",
+        "nuances": "He senses when someone is lying. Although aware of Patolli's deception, he remains silent out of affection and loyalty.",
+        "note": "His actions reflect his trust in Licht and his hopes for coexistence with humans. Recognising Zagred as the real enemy, he helps the elves return to peace."
+      },
+      "de": {
+        "n": 47,
+        "title": "Rhya",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Auge der Mitternachtssonne · Imitationsmagier",
+        "general": "Ein schläfriges, gelassenes, aber außergewöhnlich gefährliches Mitglied des Dritten Auges, das die Magie anderer durch Berührung nachahmen kann.",
+        "nuances": "Er spürt, wenn jemand lügt. Obwohl er Patollis Täuschung erkennt, schweigt er aus Zuneigung und Loyalität.",
+        "note": "Sein Handeln spiegelt sein Vertrauen in Licht und seine Hoffnung auf ein Zusammenleben mit Menschen wider. Als er Zagred als wahren Feind erkennt, hilft er den Elfen, zum Frieden zurückzukehren."
+      }
+    },
+    "character-patry": {
+      "en": {
+        "n": 48,
+        "title": "Patolli",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Leader of the Eye of the Midnight Sun",
+        "general": "An elf who admired Licht in his youth and died in the wedding massacre. Reincarnated in William Vangeance's body five centuries later, he adopts Licht's identity.",
+        "nuances": "Although he vows to destroy humanity in revenge for his people, he is himself a tragic victim of manipulation. He wields Light Magic.",
+        "note": "He strikes down Julius and falls into despair upon discovering Zagred's responsibility for the massacre, becoming a dark elf. After Asta frees him, he seeks atonement and reconciliation."
+      },
+      "de": {
+        "n": 48,
+        "title": "Patolli",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Anführer des Auges der Mitternachtssonne",
+        "general": "Ein Elf, der Licht in seiner Jugend bewunderte und beim Hochzeitsmassaker starb. Fünf Jahrhunderte später wird er in William Vangeances Körper wiedergeboren und nimmt Lichts Identität an.",
+        "nuances": "Obwohl er schwört, die Menschheit aus Rache für sein Volk zu vernichten, ist er selbst ein tragisches Opfer der Manipulation. Er beherrscht Lichtmagie.",
+        "note": "Er streckt Julius nieder und verfällt der Verzweiflung, als er Zagreds Verantwortung für das Massaker erkennt. Er wird zum Dunkelelfen. Nach seiner Befreiung durch Asta sucht er Sühne und Versöhnung."
+      }
+    },
+    "character-lumiere": {
+      "en": {
+        "n": 49,
+        "title": "Lumiere",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "First Wizard King · Silvamillion Clover",
+        "general": "The legendary first Wizard King, a Light mage who lived five centuries ago, was an inventor and hero who sought equality and peace between humans and elves.",
+        "nuances": "Together with Secre he pioneered magical tools. His statue stands above the giant demon skull in Hage.",
+        "note": "After the wedding massacre he is forced to stop his friend Licht in demon form and is sealed in stone by Secre. He awakens centuries later to fight Zagred and crumbles away peacefully once his task is complete."
+      },
+      "de": {
+        "n": 49,
+        "title": "Lumiere",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Erster König der Magier · Silvamillion Clover",
+        "general": "Der legendäre erste König der Magier, ein Lichtmagier vor fünf Jahrhunderten, war Erfinder und Held und strebte nach Gleichheit und Frieden zwischen Menschen und Elfen.",
+        "nuances": "Gemeinsam mit Secre legte er die Grundlagen magischer Werkzeuge. Seine Statue steht über dem riesigen Dämonenschädel in Hage.",
+        "note": "Nach dem Hochzeitsmassaker muss er seinen Freund Licht in Dämonengestalt aufhalten und wird von Secre in Stein versiegelt. Jahrhunderte später erwacht er zum Kampf gegen Zagred und zerfällt nach getaner Aufgabe friedlich zu Staub."
+      }
+    },
+    "character-tetia": {
+      "en": {
+        "n": 50,
+        "title": "Tetia",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Clover royal family · Lumiere's sister",
+        "general": "Lumiere's kind-hearted sister, a Wind mage and wife of the true elf leader Licht, symbolises the possibility of peace between humans and elves.",
+        "nuances": "She becomes a target of the wedding massacre driven by nobles' envy of the elves.",
+        "note": "Long presumed dead, she survives thanks to Secre's sealing magic, as does one of her unborn twins. That child's descendants continue the elf lineage; the other twin's soul is linked to Yuno."
+      },
+      "de": {
+        "n": 50,
+        "title": "Tetia",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Königsfamilie Clover · Lumieres Schwester",
+        "general": "Lumieres gutherzige Schwester, eine Windmagierin und Ehefrau des wahren Elfenanführers Licht, verkörpert die Möglichkeit des Friedens zwischen Menschen und Elfen.",
+        "nuances": "Sie wird zum Ziel des Hochzeitsmassakers, das vom Neid der Adligen auf die Elfen getrieben ist.",
+        "note": "Lange für tot gehalten, überlebt sie dank Secres Versiegelungsmagie ebenso wie eines ihrer ungeborenen Zwillingskinder. Dessen Nachkommen führen die Elfenlinie fort; die Seele des anderen Kindes ist mit Yuno verbunden."
+      }
+    },
+    "character-acier-silva": {
+      "en": {
+        "n": 51,
+        "title": "Acier Silva",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silver Eagles · Former captain and Steel mage",
+        "general": "Mother of Nozel, Nebra, Solid and Noelle, this legendary warrior is known as the Steel Valkyrie and was an opponent even Mereoleona could not overcome.",
+        "nuances": "Beneath her composed aristocratic appearance was a fair leader who deeply loved her children.",
+        "note": "Around the time of Noelle's birth, Megicula curses her through Vanica. She dies young from the curse, whose truth is kept secret. In the later manga she returns as a Paladin."
+      },
+      "de": {
+        "n": 51,
+        "title": "Acier Silva",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silberne Adler · Ehemalige Hauptfrau und Stahlmagierin",
+        "general": "Die Mutter von Nozel, Nebra, Solid und Noelle ist als legendäre Stahlvalkyrie bekannt und war eine Gegnerin, die selbst Mereoleona nicht überwinden konnte.",
+        "nuances": "Hinter ihrem gefassten aristokratischen Auftreten stand eine gerechte Anführerin, die ihre Kinder zutiefst liebte.",
+        "note": "Um die Zeit von Noelles Geburt verflucht Megicula sie durch Vanica. Sie stirbt jung an diesem Fluch, dessen Wahrheit geheim gehalten wird. Im späteren Manga kehrt sie als Paladin zurück."
+      }
+    },
+    "character-damnatio-kira": {
+      "en": {
+        "n": 52,
+        "title": "Damnatio Kira",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Magic Parliament · Chairman and Scale mage",
+        "general": "A cold, uncompromising judge of House Kira who puts the kingdom's order and stability above everything and seeks to scapegoat Asta's devil power.",
+        "nuances": "His Scale Magic can reduce and balance the magical power of opponents.",
+        "note": "He presides over Asta's trial. Later he investigates the secret behind Julius and Lucius and is subsequently transformed into a Paladin."
+      },
+      "de": {
+        "n": 52,
+        "title": "Damnatio Kira",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Magieparlament · Vorsitzender und Waagenmagier",
+        "general": "Ein kalter, kompromissloser Richter aus dem Haus Kira, der Ordnung und Stabilität des Königreichs über alles stellt und Astas Teufelskraft zum Sündenbock machen will.",
+        "nuances": "Seine Waagenmagie kann die magische Kraft von Gegnern vermindern und ausgleichen.",
+        "note": "Er leitet Astas Prozess. Später untersucht er das Geheimnis um Julius und Lucius und wird anschließend in einen Paladin verwandelt."
+      }
+    },
+    "character-cadi-kralicesi": {
+      "en": {
+        "n": 53,
+        "title": "Witch Queen",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Witches' Forest · Witch Queen and Blood mage",
+        "general": "The centuries-old ruler regarded as mother by the witches, including Vanessa, is extremely proud and powerful. She considers anything short of perfection defective.",
+        "nuances": "Her abilities include limited foresight, control over others through blood and remarkable healing.",
+        "note": "She heals Asta's damaged arms in an attempt to use him as a puppet. Vanessa's awakening of Rouge thwarts her plans, and she relinquishes her magic stone to the group."
+      },
+      "de": {
+        "n": 53,
+        "title": "Witch Queen",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hexenwald · Hexenkönigin und Blutmagierin",
+        "general": "Die jahrhundertealte Herrscherin, die von den Hexen einschließlich Vanessa als Mutter angesehen wird, ist äußerst stolz und mächtig. Alles, was nicht vollkommen ist, betrachtet sie als fehlerhaft.",
+        "nuances": "Ihre Fähigkeiten umfassen begrenzte Zukunftsschau, Kontrolle anderer durch Blut und bemerkenswerte Heilkunst.",
+        "note": "Sie heilt Astas verletzte Arme, um ihn als Marionette zu benutzen. Vanessas Erweckung von Rouge durchkreuzt ihre Pläne; schließlich überlässt sie der Gruppe ihren magischen Stein."
+      }
+    },
+    "character-sally": {
+      "en": {
+        "n": 54,
+        "title": "Sally",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Scientist · Gel mage and former extremist",
+        "general": "An exuberant, unsettling scientist fascinated by Asta's magicless body and unusual abilities, initially working for the Eye of the Midnight Sun.",
+        "nuances": "Her curiosity and experiments frequently override ethical considerations.",
+        "note": "After Patolli betrays her, she joins Rades and Valtos in assisting Asta. Later her magical research and inventions prove useful to the kingdom and its knights."
+      },
+      "de": {
+        "n": 54,
+        "title": "Sally",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Wissenschaftlerin · Gelmagierin und ehemalige Extremistin",
+        "general": "Eine ausgelassene, unheimliche Wissenschaftlerin, die von Astas Körper ohne Magie und seinen ungewöhnlichen Fähigkeiten fasziniert ist und zunächst für das Auge der Mitternachtssonne arbeitet.",
+        "nuances": "Ihre Neugier und ihre Experimente verdrängen häufig ethische Überlegungen.",
+        "note": "Nach Patollis Verrat unterstützt sie gemeinsam mit Rades und Valtos Asta. Später erweisen sich ihre Magieforschung und Erfindungen als nützlich für das Königreich und seine Ritter."
+      }
+    },
+    "character-rades-spirito": {
+      "en": {
+        "n": 55,
+        "title": "Rades Spirito",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former Purple Orca · Wraith Magic",
+        "general": "A resentful mage expelled from the knights and embittered towards the Clover Kingdom. His grimoire has a single page, and his magic animates and controls corpses.",
+        "nuances": "His desire for revenge stems from the isolation and contempt he experiences.",
+        "note": "When Patolli sacrifices him and his companions for the elf reincarnation, his awakened True Wraith Magic restores himself, Valtos and Sally. They form a temporary alliance with Asta."
+      },
+      "de": {
+        "n": 55,
+        "title": "Rades Spirito",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemaliger Purpurner Orca · Leichenmagie",
+        "general": "Ein verbitterter Magier, der aus dem Ritterorden ausgeschlossen wurde und das Königreich Clover hasst. Sein Grimoire besitzt nur eine Seite; mit seiner Magie belebt und kontrolliert er Leichen.",
+        "nuances": "Sein Rachewunsch entspringt der Isolation und Verachtung, die er erfahren hat.",
+        "note": "Als Patolli ihn und seine Gefährten für die Wiedergeburt der Elfen opfert, erweckt seine wahre Leichenmagie ihn selbst, Valtos und Sally wieder zum Leben. Sie verbünden sich vorübergehend mit Asta."
+      }
+    },
+    "character-valtos": {
+      "en": {
+        "n": 56,
+        "title": "Valtos",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former Eye of the Midnight Sun · Spatial mage",
+        "general": "A calm, courteous-looking Spatial mage blindly loyal to Patolli, whom he knows as Licht. He often arranges his leader's transport and tactical movements.",
+        "nuances": "Having been rescued from a difficult past, he feels indebted to Patolli.",
+        "note": "Devastated when he learns that Patolli used him, he joins Rades and Sally in helping oppose Zagred and begins a path towards atonement."
+      },
+      "de": {
+        "n": 56,
+        "title": "Valtos",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemaliges Auge der Mitternachtssonne · Raummagier",
+        "general": "Ein ruhig und höflich wirkender Raummagier, der Patolli, den er als Licht kennt, blind ergeben ist. Häufig organisiert er dessen Transport und taktische Bewegungen.",
+        "nuances": "Weil er aus einer schwierigen Vergangenheit gerettet wurde, fühlt er sich Patolli verpflichtet.",
+        "note": "Als er erfährt, dass Patolli ihn ausgenutzt hat, ist er am Boden zerstört. Gemeinsam mit Rades und Sally hilft er im Kampf gegen Zagred und beginnt einen Weg der Sühne."
+      }
     }
   }
 }
