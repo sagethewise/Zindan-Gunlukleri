@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts sets 1–4, 64 complete EN/DE profiles. Remaining profiles pending. Targeted editorial adjustments; no comprehensive external canon verification.",
+  "scope": "Hogwarts sets 1–5, 80 complete EN/DE profiles. Remaining profiles pending. Targeted editorial adjustments; no comprehensive external canon verification.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -66,7 +66,23 @@
     "character-vernon-dursley",
     "character-petunia-dursley",
     "character-dudley-dursley",
-    "character-griphook"
+    "character-griphook",
+    "character-cornelius-fudge",
+    "character-rufus-scrimgeour",
+    "character-barty-crouch-sr",
+    "character-madame-maxime",
+    "character-igor-karkaroff",
+    "character-ludo-bagman",
+    "character-madam-rosmerta",
+    "character-stan-shunpike",
+    "character-pansy-parkinson",
+    "character-vincent-crabbe",
+    "character-gregory-goyle",
+    "character-angelina-johnson",
+    "character-peeves",
+    "character-the-fat-lady",
+    "character-the-grey-lady",
+    "character-winky"
   ],
   "corrections": [
     "character-harry",
@@ -101,5 +117,8 @@
   ],
   "batch4EditorialNotes": [
     "Clarified Flitwick's film-specific choir and preserved swamp; attributed Firebolt confiscation to the school; corrected Grindelwald's expulsion and omitted unconfirmed Barty Crouch Jr house."
+  ],
+  "batch5EditorialNotes": [
+    "Clarified Crouch imprisonment timeline, Stan's identity reveal, and Helena's contribution to Harry's search; removed inaccurate specificity about Karkaroff's testimony."
   ]
 }

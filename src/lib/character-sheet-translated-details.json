@@ -1535,6 +1535,390 @@
         "nuances": "Nach den Eigentumsvorstellungen der Kobolde ist der Hersteller eines Gegenstands dessen rechtmäßiger Eigentümer. Daher betrachtet er den Besitz des Schwerts von Gryffindor durch Zauberer als historischen Diebstahl.",
         "note": "Nach seiner Rettung aus dem Malfoy-Anwesen im siebten Jahr verlangt er das Schwert von Gryffindor als Gegenleistung für seine Hilfe beim Zugang zu Hufflepuffs Kelch in Bellatrix' Verlies. Beim Einbruch nimmt er das Schwert und flieht. Später gelangt es durch den Sprechenden Hut wieder zu Neville."
       }
+    },
+    "character-cornelius-fudge": {
+      "en": {
+        "n": 65,
+        "title": "Cornelius Fudge",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Minister for Magic · Politician",
+        "general": "Britain's hesitant Minister for Magic during Harry's first five school years, recognisable by his lime-green bowler hat. A bureaucratic leader, he prefers reassuring the public to confronting crises.",
+        "nuances": "Initially paternal and protective towards Harry, he begins to deny the truth for fear of losing office. He becomes particularly suspicious that Dumbledore wants his position.",
+        "note": "Having denied Voldemort's return for a year and discredited Harry and Dumbledore, he finally sees Voldemort himself at the Ministry at the end of the fifth book. He loses office and is succeeded by Rufus Scrimgeour."
+      },
+      "de": {
+        "n": 65,
+        "title": "Cornelius Fudge",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zaubereiminister · Politiker",
+        "general": "Der zögerliche britische Zaubereiminister während Harrys erster fünf Schuljahre ist an seiner hellgrünen Melone zu erkennen. Als bürokratischer Leiter beruhigt er lieber die Öffentlichkeit, als sich Krisen zu stellen.",
+        "nuances": "Anfangs verhält er sich Harry gegenüber väterlich und beschützend. Aus Angst um sein Amt beginnt er jedoch, die Wahrheit zu leugnen. Besonders misstrauisch ist er gegenüber Dumbledore, dem er unterstellt, selbst Minister werden zu wollen.",
+        "note": "Ein Jahr lang leugnet er Voldemorts Rückkehr und bringt Harry und Dumbledore in Verruf. Am Ende des fünften Buches sieht er Voldemort selbst im Ministerium. Er verliert sein Amt; Rufus Scrimgeour folgt ihm nach."
+      }
+    },
+    "character-rufus-scrimgeour": {
+      "en": {
+        "n": 66,
+        "title": "Rufus Scrimgeour",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Minister for Magic · Former Head of the Auror Office",
+        "general": "The determined Minister for Magic who succeeds Cornelius Fudge, with lion-like hair and a stern face. He attempts to restore confidence in the Ministry.",
+        "nuances": "He wants Dumbledore and Harry to appear alongside the Ministry as symbols of hope and morale. Harry refuses to become its representative while it continues to imprison innocent people.",
+        "note": "At the beginning of the seventh book he is captured and tortured during Voldemort's takeover of the Ministry. He refuses to reveal Harry Potter's whereabouts and is killed."
+      },
+      "de": {
+        "n": 66,
+        "title": "Rufus Scrimgeour",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zaubereiminister · Ehemaliger Leiter des Aurorenbüros",
+        "general": "Der entschlossene Zaubereiminister mit löwenartigem Haar und strengem Gesicht tritt Cornelius Fudges Nachfolge an. Er versucht, das Vertrauen in das Ministerium wiederherzustellen.",
+        "nuances": "Dumbledore und Harry sollen öffentlich an der Seite des Ministeriums als Zeichen der Hoffnung und Ermutigung auftreten. Harry weigert sich, das Ministerium zu vertreten, solange es weiterhin Unschuldige inhaftiert.",
+        "note": "Zu Beginn des siebten Buches wird er bei Voldemorts Machtübernahme im Ministerium gefangen genommen und gefoltert. Er weigert sich, Harry Potters Aufenthaltsort zu verraten, und wird getötet."
+      }
+    },
+    "character-barty-crouch-sr": {
+      "en": {
+        "n": 67,
+        "title": "Barty Crouch Sr.",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ministry of Magic · Department of International Magical Cooperation",
+        "general": "The strict, rule-bound and ruthless former head of the Department of Magical Law Enforcement, who later leads International Magical Cooperation. He is renowned for speaking many foreign languages fluently.",
+        "nuances": "During the first war he authorises Aurors to use Unforgivable Curses against Death Eaters and sends his own son to Azkaban without hesitation.",
+        "note": "At his dying wife's request he secretly removes his son from Azkaban and keeps him at home under the Imperius Curse. By the fourth book the son has broken free and regained control; he murders his father, transfigures the body into a bone and buries it near Hagrid's cabin."
+      },
+      "de": {
+        "n": 67,
+        "title": "Barty Crouch Sr.",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zaubereiministerium · Abteilung für internationale magische Zusammenarbeit",
+        "general": "Der strenge, regeltreue und rücksichtslose ehemalige Leiter der Abteilung für magische Strafverfolgung übernimmt später die internationale magische Zusammenarbeit. Er ist dafür bekannt, zahlreiche Fremdsprachen fließend zu sprechen.",
+        "nuances": "Im ersten Krieg gestattet er Auroren den Einsatz Unverzeihlicher Flüche gegen Todesser und schickt ohne Zögern seinen eigenen Sohn nach Askaban.",
+        "note": "Auf Wunsch seiner sterbenden Frau holt er seinen Sohn heimlich aus Askaban und hält ihn zu Hause unter dem Imperius-Fluch. Im vierten Buch hat sich der Sohn befreit und die Kontrolle übernommen. Er ermordet seinen Vater, verwandelt dessen Leiche in einen Knochen und vergräbt ihn nahe Hagrids Hütte."
+      }
+    },
+    "character-madame-maxime": {
+      "en": {
+        "n": 68,
+        "title": "Madame Maxime",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Headmistress of Beauxbatons · Half-giant",
+        "general": "Olympe Maxime is the exceptionally tall headmistress of Beauxbatons Academy, dressed in elegant silk robes. Hagrid quickly becomes fond of her.",
+        "nuances": "Although clearly of giant ancestry, she strongly denies it because of social prejudice and insists that she is merely big-boned.",
+        "note": "During the fifth book she and Hagrid undertake a difficult and dangerous diplomatic mission on Dumbledore's behalf to negotiate with the giants in the mountains. She also attends Dumbledore's funeral."
+      },
+      "de": {
+        "n": 68,
+        "title": "Madame Maxime",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Schulleiterin von Beauxbatons · Halbriesin",
+        "general": "Olympe Maxime ist die außergewöhnlich große, in elegante Seidengewänder gekleidete Schulleiterin der Akademie Beauxbatons. Hagrid findet schnell Gefallen an ihr.",
+        "nuances": "Obwohl ihre Riesenabstammung offensichtlich ist, bestreitet sie diese wegen gesellschaftlicher Vorurteile entschieden und behauptet, lediglich kräftige Knochen zu haben.",
+        "note": "Im fünften Buch unternimmt sie mit Hagrid im Auftrag Dumbledores eine schwierige und gefährliche diplomatische Reise, um mit den Riesen in den Bergen zu verhandeln. Sie nimmt auch an Dumbledores Beerdigung teil."
+      }
+    },
+    "character-igor-karkaroff": {
+      "en": {
+        "n": 69,
+        "title": "Igor Karkaroff",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Headmaster of Durmstrang · Former Death Eater",
+        "general": "The cunning, distant headmaster of Durmstrang, a northern school associated with the Dark Arts. After his capture in the first war, he avoids Azkaban by naming other Death Eaters.",
+        "nuances": "His favourite pupil is Viktor Krum, whose reputation he repeatedly exploits to enhance the school's prestige. In Harry's fourth year he panics as the Dark Mark on his arm grows more pronounced.",
+        "note": "When Voldemort returns he flees and goes into hiding. His betrayal is not forgiven: in the sixth book he is found murdered in a shack in the north."
+      },
+      "de": {
+        "n": 69,
+        "title": "Igor Karkaroff",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schulleiter von Durmstrang · Ehemaliger Todesser",
+        "general": "Der listige, distanzierte Leiter von Durmstrang, einer nördlichen Schule mit Verbindung zu den dunklen Künsten. Nach seiner Gefangennahme im ersten Krieg entgeht er Askaban, indem er andere Todesser nennt.",
+        "nuances": "Sein Lieblingsschüler ist Viktor Krum, dessen Ansehen er immer wieder zur Steigerung des Schulprestiges nutzt. In Harrys viertem Schuljahr gerät er in Panik, als das Dunkle Mal auf seinem Arm deutlicher hervortritt.",
+        "note": "Nach Voldemorts Rückkehr flieht er und versteckt sich. Sein Verrat wird ihm nicht verziehen: Im sechsten Buch findet man ihn ermordet in einer Hütte im Norden."
+      }
+    },
+    "character-ludo-bagman": {
+      "en": {
+        "n": 70,
+        "title": "Ludo Bagman",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ministry of Magic · Department of Magical Games and Sports",
+        "general": "A former Wimbourne Wasps Beater and Ministry official, cheerful and childlike but an irresponsible gambler. In the fourth book he helps organise the Quidditch World Cup and the Triwizard Tournament.",
+        "nuances": "He was previously tried for inadvertently passing information to Voldemort's agents and acquitted, aided by his sporting fame. He is absent from the film adaptation.",
+        "note": "Burdened by enormous gambling debts to goblins, he cheats Fred and George by paying them with leprechaun gold. He bets on Harry winning the tournament and tries to influence the outcome; when his scheme fails, he flees."
+      },
+      "de": {
+        "n": 70,
+        "title": "Ludo Bagman",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zaubereiministerium · Abteilung für magische Spiele und Sportarten",
+        "general": "Ein ehemaliger Treiber der Wimbourner Wespen und Ministeriumsbeamter, fröhlich und kindlich, aber ein verantwortungsloser Glücksspieler. Im vierten Buch organisiert er die Quidditch-Weltmeisterschaft und das Trimagische Turnier mit.",
+        "nuances": "Früher wurde er angeklagt, ohne sein Wissen Informationen an Voldemorts Leute weitergegeben zu haben. Auch dank seines sportlichen Ruhms wurde er freigesprochen. In der Verfilmung fehlt er.",
+        "note": "Wegen seiner gewaltigen Spielschulden bei Kobolden betrügt er Fred und George mit Koboldgold, das sich auflöst. Er wettet auf Harrys Turniersieg und versucht, das Ergebnis zu beeinflussen. Als sein Plan scheitert, flieht er."
+      }
+    },
+    "character-madam-rosmerta": {
+      "en": {
+        "n": 71,
+        "title": "Madam Rosmerta",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Three Broomsticks proprietor · Hogsmeade",
+        "general": "The warm, cheerful owner of Hogsmeade's popular Three Broomsticks inn, much loved by pupils and professors and renowned for serving Butterbeer.",
+        "nuances": "As Ministry officials and Hogwarts teachers often gather at her inn, she is among the first to hear village rumours. Ron Weasley has an adolescent crush on her.",
+        "note": "In Harry's sixth year Draco Malfoy places her under the Imperius Curse and uses her as an intermediary to send the cursed necklace to Katie Bell and the poisoned mead intended for Dumbledore via Slughorn."
+      },
+      "de": {
+        "n": 71,
+        "title": "Madam Rosmerta",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Wirtin der Drei Besen · Hogsmeade",
+        "general": "Die herzliche, fröhliche Wirtin des beliebten Gasthauses Drei Besen in Hogsmeade ist bei Schülern und Lehrkräften sehr beliebt und für ihr Butterbier bekannt.",
+        "nuances": "Da sich Ministeriumsbeamte und Hogwarts-Lehrer häufig in ihrem Gasthaus treffen, erfährt sie Dorfgerüchte besonders früh. Ron Weasley schwärmt als Jugendlicher für sie.",
+        "note": "In Harrys sechstem Schuljahr belegt Draco Malfoy sie mit dem Imperius-Fluch und benutzt sie als Mittlerin für die verfluchte Halskette, die Katie Bell erhält, sowie für den vergifteten Met, der über Slughorn für Dumbledore bestimmt ist."
+      }
+    },
+    "character-stan-shunpike": {
+      "en": {
+        "n": 72,
+        "title": "Stan Shunpike",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Knight Bus conductor",
+        "general": "The curious, talkative, spotty young conductor of the triple-decker purple Knight Bus, driven by Ernie Prang. Harry meets him after running away in his third year.",
+        "nuances": "He is a boastful young man who enjoys telling exaggerated stories about Quidditch and Sirius Black.",
+        "note": "In the sixth year the Ministry unjustly imprisons him in Azkaban after he boasts of being a Death Eater. In the seventh year he participates in the pursuit of the Seven Potters while apparently under the Imperius Curse. Harry recognises him and uses a Disarming Charm rather than a more harmful spell, revealing Harry's own identity to his pursuers."
+      },
+      "de": {
+        "n": 72,
+        "title": "Stan Shunpike",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schaffner des Fahrenden Ritters",
+        "general": "Der neugierige, redselige, pickelige junge Schaffner des dreistöckigen violetten Fahrenden Ritters, den Ernie Prang fährt. Harry begegnet ihm nach seiner Flucht im dritten Schuljahr.",
+        "nuances": "Er ist ein angeberischer junger Mann, der gern übertriebene Geschichten über Quidditch und Sirius Black erzählt.",
+        "note": "Im sechsten Jahr sperrt ihn das Ministerium zu Unrecht in Askaban ein, nachdem er damit geprahlt hat, Todesser zu sein. Im siebten Jahr nimmt er offenbar unter dem Imperius-Fluch an der Verfolgung der Sieben Potter teil. Harry erkennt ihn und benutzt einen Entwaffnungszauber statt eines gefährlicheren Spruchs, wodurch die Verfolger Harrys Identität erkennen."
+      }
+    },
+    "character-pansy-parkinson": {
+      "en": {
+        "n": 73,
+        "title": "Pansy Parkinson",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Slytherin · Draco Malfoy's associate",
+        "general": "A Slytherin prefect known for her sharp tongue and cruel behaviour. She frequently directs insulting remarks at Hermione Granger.",
+        "nuances": "In the fifth year she joins Umbridge's Inquisitorial Squad and enjoys punishing other pupils.",
+        "note": "Before the Battle of Hogwarts, Voldemort demands that Harry be handed over. Pansy calls for him to be seized in the Great Hall, but the Gryffindor, Hufflepuff and Ravenclaw pupils stand up in his defence."
+      },
+      "de": {
+        "n": 73,
+        "title": "Pansy Parkinson",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Slytherin · Vertraute Draco Malfoys",
+        "general": "Eine Slytherin-Vertrauensschülerin, die für ihre scharfe Zunge und ihr grausames Verhalten bekannt ist. Besonders Hermine Granger wird häufig Ziel ihrer Beleidigungen.",
+        "nuances": "Im fünften Schuljahr tritt sie Umbridges Inquisitionskommando bei und genießt es, andere Schüler zu bestrafen.",
+        "note": "Vor der Schlacht von Hogwarts verlangt Voldemort Harrys Auslieferung. Pansy fordert in der Großen Halle dazu auf, ihn zu ergreifen, doch die Schüler aus Gryffindor, Hufflepuff und Ravenclaw erheben sich zu seiner Verteidigung."
+      }
+    },
+    "character-vincent-crabbe": {
+      "en": {
+        "n": 74,
+        "title": "Vincent Crabbe",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Draco Malfoy's henchman",
+        "general": "A heavily built, taciturn Slytherin pupil who acts as Draco Malfoy's right-hand man. His father is one of Voldemort's former Death Eaters.",
+        "nuances": "At school he is usually seen eating with Goyle or accompanying Malfoy's bullying with brute force. He readily adopts the Dark Arts taught by the Carrow siblings.",
+        "note": "In the seventh book he defies Malfoy in the Room of Requirement and conjures Fiendfyre, which he cannot control. Unable to escape the flames, he dies. In the film adaptation Goyle takes over his fatal role and Blaise Zabini is also present."
+      },
+      "de": {
+        "n": 74,
+        "title": "Vincent Crabbe",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Handlanger Draco Malfoys",
+        "general": "Ein kräftig gebauter, schweigsamer Slytherin-Schüler, der als Draco Malfoys rechte Hand auftritt. Sein Vater gehört zu Voldemorts ehemaligen Todessern.",
+        "nuances": "In der Schule sieht man ihn meist beim Essen mit Goyle oder dabei, wie er Malfoys Schikanen mit roher Gewalt unterstützt. Die von den Carrow-Geschwistern gelehrten dunklen Künste übernimmt er bereitwillig.",
+        "note": "Im siebten Buch widersetzt er sich Malfoy im Raum der Wünsche und beschwört das Dämonsfeuer, das er nicht kontrollieren kann. Er kann den Flammen nicht entkommen und stirbt. In der Verfilmung übernimmt Goyle seine tödliche Rolle; auch Blaise Zabini ist anwesend."
+      }
+    },
+    "character-gregory-goyle": {
+      "en": {
+        "n": 75,
+        "title": "Gregory Goyle",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Draco Malfoy's henchman",
+        "general": "A heavily built Slytherin pupil with poor grades who behaves almost like Crabbe's twin. For years he follows Draco's orders without question.",
+        "nuances": "In the second year Harry and Ron use Polyjuice Potion to impersonate Goyle and Crabbe and enter the Slytherin common room. Later he becomes increasingly isolated as Malfoy's influence weakens.",
+        "note": "In the seventh book he is rescued from the fire in the Room of Requirement by Harry, Ron and Hermione's group on broomsticks. In the film adaptation, however, he is the one who dies in the Fiendfyre."
+      },
+      "de": {
+        "n": 75,
+        "title": "Gregory Goyle",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Handlanger Draco Malfoys",
+        "general": "Ein kräftig gebauter Slytherin-Schüler mit schlechten Noten, der sich beinahe wie Crabbes Zwilling verhält. Jahrelang befolgt er Dracos Anweisungen ohne Widerspruch.",
+        "nuances": "Im zweiten Schuljahr nehmen Harry und Ron mithilfe von Vielsafttrank Goyles und Crabbes Gestalt an und gelangen in den Slytherin-Gemeinschaftsraum. Später gerät er zunehmend in Isolation, als Malfoys Einfluss schwindet.",
+        "note": "Im siebten Buch wird er von Harrys, Rons und Hermines Gruppe auf Besen aus dem brennenden Raum der Wünsche gerettet. In der Verfilmung ist jedoch er derjenige, der im Dämonsfeuer stirbt."
+      }
+    },
+    "character-angelina-johnson": {
+      "en": {
+        "n": 76,
+        "title": "Angelina Johnson",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditch captain and Chaser",
+        "general": "One of Gryffindor's most disciplined Chasers and the successful captain who succeeds Oliver Wood. She is among Harry's most trusted teammates.",
+        "nuances": "In the fourth year she attends the Yule Ball with Fred Weasley and later becomes an early member of Dumbledore's Army. Though less severe than Oliver Wood, she is just as determined to win the Cup.",
+        "note": "After the war she marries George Weasley. They have two children, Fred and Roxanne."
+      },
+      "de": {
+        "n": 76,
+        "title": "Angelina Johnson",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditchkapitänin und Jägerin",
+        "general": "Eine der diszipliniertesten Jägerinnen Gryffindors und die erfolgreiche Kapitänin, die Oliver Wood ablöst. Sie gehört zu Harrys verlässlichsten Mannschaftskameradinnen.",
+        "nuances": "Im vierten Schuljahr besucht sie mit Fred Weasley den Weihnachtsball und gehört später zu den frühen Mitgliedern von Dumbledores Armee. Obwohl sie weniger streng als Oliver Wood ist, will sie den Pokal ebenso entschlossen gewinnen.",
+        "note": "Nach dem Krieg heiratet sie George Weasley. Ihre beiden Kinder heißen Fred und Roxanne."
+      }
+    },
+    "character-peeves": {
+      "en": {
+        "n": 77,
+        "title": "Peeves",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hogwarts · Poltergeist",
+        "general": "Not a true ghost but an enduring poltergeist associated with the accumulated mischief and chaos of Hogwarts pupils. He is notorious for dropping chandeliers, throwing ink and singing rude songs.",
+        "nuances": "Absent from the film adaptations, he is among the books' most colourful figures. He fears the Bloody Baron and shows unusual respect for Fred and George Weasley.",
+        "note": "When the twins leave Hogwarts in the fifth year, they ask him to make Umbridge's life miserable. He salutes them and causes her endless trouble. During the Battle of Hogwarts he defends the school, throwing objects and dangerous plants at the invaders."
+      },
+      "de": {
+        "n": 77,
+        "title": "Peeves",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hogwarts · Poltergeist",
+        "general": "Kein gewöhnlicher Geist, sondern ein dauerhafter Poltergeist, der mit dem angesammelten Chaos und den Streichen der Hogwarts-Schüler verbunden ist. Er ist berüchtigt dafür, Kronleuchter fallen zu lassen, Tinte zu werfen und unverschämte Lieder zu singen.",
+        "nuances": "In den Verfilmungen fehlt er, in den Büchern gehört er zu den schillerndsten Figuren. Er fürchtet den Blutigen Baron und zeigt ungewöhnlichen Respekt vor Fred und George Weasley.",
+        "note": "Als die Zwillinge Hogwarts im fünften Schuljahr verlassen, bitten sie ihn, Umbridge das Leben schwer zu machen. Er salutiert und bereitet ihr endlose Schwierigkeiten. In der Schlacht von Hogwarts verteidigt er die Schule, indem er Gegenstände und gefährliche Pflanzen auf die Angreifer wirft."
+      }
+    },
+    "character-the-fat-lady": {
+      "en": {
+        "n": 78,
+        "title": "The Fat Lady",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Gryffindor portrait guardian",
+        "general": "The cheerful and somewhat theatrical portrait figure in a pink silk dress who guards the entrance to Gryffindor's common room. Nobody may enter without the correct password.",
+        "nuances": "At Christmas she enjoys drinking wine and singing with her friend Violet in the portrait frames. She tries, with little success, to shatter glasses with her singing.",
+        "note": "In the third year Sirius Black slashes her portrait when he tries to enter without the password. Terrified, she hides in another painting and Sir Cadogan temporarily replaces her."
+      },
+      "de": {
+        "n": 78,
+        "title": "The Fat Lady",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Hüterin des Gryffindor-Eingangs",
+        "general": "Die fröhliche und etwas theatralische Porträtfigur in einem rosa Seidenkleid bewacht den Eingang zum Gryffindor-Gemeinschaftsraum. Ohne das richtige Passwort lässt sie niemanden hinein.",
+        "nuances": "Zu Weihnachten trinkt und singt sie gern mit ihrer Freundin Violet in den Bilderrahmen. Sie versucht mit wenig Erfolg, Gläser durch ihren Gesang zu zerspringen.",
+        "note": "Im dritten Schuljahr zerschlitzt Sirius Black ihr Porträt, als er ohne Passwort eintreten will. Entsetzt versteckt sie sich in einem anderen Bild; Sir Cadogan übernimmt vorübergehend ihre Aufgabe."
+      }
+    },
+    "character-the-grey-lady": {
+      "en": {
+        "n": 79,
+        "title": "The Grey Lady",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · House ghost (Helena Ravenclaw)",
+        "general": "A quiet Ravenclaw ghost who glides through Hogwarts' corridors with a striking but sorrowful appearance. Most pupils remain unaware of her true identity and story.",
+        "nuances": "For centuries she remains aloof and reluctant to speak, making her one of the school's most mysterious ghosts. She once confided in Tom Riddle.",
+        "note": "She is Helena Ravenclaw, daughter of founder Rowena Ravenclaw. Envious of her mother's diadem, she steals it and is later murdered by the Bloody Baron. She tells Tom Riddle where she hid the diadem in Albania; years later she helps Harry understand its history."
+      },
+      "de": {
+        "n": 79,
+        "title": "The Grey Lady",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · Hausgeist (Helena Ravenclaw)",
+        "general": "Ein stiller Ravenclaw-Geist, der mit eindrucksvoller, aber trauriger Erscheinung durch Hogwarts' Flure gleitet. Die meisten Schüler kennen ihre wahre Identität und Geschichte lange nicht.",
+        "nuances": "Seit Jahrhunderten bleibt sie distanziert und spricht nur ungern mit anderen, weshalb sie zu den geheimnisvollsten Geistern der Schule zählt. Einst vertraute sie Tom Riddle.",
+        "note": "Sie ist Helena Ravenclaw, die Tochter der Schulgründerin Rowena Ravenclaw. Aus Neid stiehlt sie das Diadem ihrer Mutter und wird später vom Blutigen Baron ermordet. Tom Riddle verrät sie, wo sie das Diadem in Albanien versteckt hat; Jahre später hilft sie Harry, dessen Geschichte zu verstehen."
+      }
+    },
+    "character-winky": {
+      "en": {
+        "n": 80,
+        "title": "Winky",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former Crouch family house-elf",
+        "general": "A loud and loyal female house-elf whose family has served the Crouches for generations. Unlike Dobby, she regards freedom as a profound disgrace.",
+        "nuances": "At the Quidditch World Cup in the fourth book she saves a seat for her master despite her fear of heights. She plays a major part in the book but is omitted from the film adaptation.",
+        "note": "While she is secretly watching Barty Crouch Jr, he casts the Dark Mark with Harry's wand and she is blamed. Crouch Sr dismisses her by giving her clothes. In the Hogwarts kitchens she struggles with Butterbeer dependency and tries to recover with Dobby's help."
+      },
+      "de": {
+        "n": 80,
+        "title": "Winky",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemalige Hauselfin der Familie Crouch",
+        "general": "Eine lautstarke, loyale Hauselfin, deren Familie den Crouchs seit Generationen dient. Anders als Dobby empfindet sie Freiheit als tiefe Schande.",
+        "nuances": "Bei der Quidditch-Weltmeisterschaft im vierten Buch hält sie trotz ihrer Höhenangst einen Sitzplatz für ihren Herrn frei. Im Buch spielt sie eine bedeutende Rolle, in der Verfilmung fehlt sie.",
+        "note": "Während sie heimlich Barty Crouch junior beaufsichtigt, beschwört er mit Harrys Zauberstab das Dunkle Mal, und sie wird dafür verantwortlich gemacht. Crouch senior entlässt sie, indem er ihr Kleidung gibt. In der Hogwarts-Küche kämpft sie mit ihrer Butterbierabhängigkeit und versucht, sich mit Dobbys Hilfe zu erholen."
+      }
     }
   }
 }

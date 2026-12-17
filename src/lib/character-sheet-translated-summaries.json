@@ -255,6 +255,70 @@
     "character-griphook": {
       "en": "A goblin employed by Gringotts.",
       "de": "Ein Kobold, der bei Gringotts arbeitet."
+    },
+    "character-cornelius-fudge": {
+      "en": "The bureaucratic leader of Britain's magical community.",
+      "de": "Der bürokratische Leiter der britischen Zaubererwelt."
+    },
+    "character-rufus-scrimgeour": {
+      "en": "A Ministry official known for his stern demeanour.",
+      "de": "Ein Ministeriumsbeamter, bekannt für sein strenges Auftreten."
+    },
+    "character-barty-crouch-sr": {
+      "en": "A strict Ministry official devoted to rules.",
+      "de": "Ein strenger, regeltreuer Beamter des Zaubereiministeriums."
+    },
+    "character-madame-maxime": {
+      "en": "The elegant headmistress of Beauxbatons Academy.",
+      "de": "Die elegante Schulleiterin der Akademie Beauxbatons."
+    },
+    "character-igor-karkaroff": {
+      "en": "The aloof headmaster of Durmstrang.",
+      "de": "Der distanzierte Schulleiter von Durmstrang."
+    },
+    "character-ludo-bagman": {
+      "en": "A sports administrator with a Quidditch background.",
+      "de": "Ein Sportfunktionär mit Quidditch-Vergangenheit."
+    },
+    "character-madam-rosmerta": {
+      "en": "The proprietor of the Three Broomsticks.",
+      "de": "Die Wirtin der Drei Besen."
+    },
+    "character-stan-shunpike": {
+      "en": "The chatty young conductor of the Knight Bus.",
+      "de": "Der redselige junge Schaffner des Fahrenden Ritters."
+    },
+    "character-pansy-parkinson": {
+      "en": "A sharp-tongued Slytherin pupil.",
+      "de": "Eine scharfzüngige Slytherin-Schülerin."
+    },
+    "character-vincent-crabbe": {
+      "en": "Draco Malfoy's heavily built schoolmate.",
+      "de": "Draco Malfoys kräftig gebauter Mitschüler."
+    },
+    "character-gregory-goyle": {
+      "en": "A close school companion of Crabbe and Draco.",
+      "de": "Ein enger Schulgefährte von Crabbe und Draco."
+    },
+    "character-angelina-johnson": {
+      "en": "A disciplined Gryffindor Quidditch player.",
+      "de": "Eine disziplinierte Gryffindor-Quidditchspielerin."
+    },
+    "character-peeves": {
+      "en": "Hogwarts' mischievous poltergeist.",
+      "de": "Der schelmische Poltergeist von Hogwarts."
+    },
+    "character-the-fat-lady": {
+      "en": "The portrait guarding Gryffindor's common room.",
+      "de": "Das Porträt, das Gryffindors Gemeinschaftsraum bewacht."
+    },
+    "character-the-grey-lady": {
+      "en": "Ravenclaw's quiet and mysterious ghost.",
+      "de": "Ravenclaws stiller, geheimnisvoller Hausgeist."
+    },
+    "character-winky": {
+      "en": "A house-elf serving the Crouch family.",
+      "de": "Ein Hauself im Dienst der Familie Crouch."
     }
   }
 }
