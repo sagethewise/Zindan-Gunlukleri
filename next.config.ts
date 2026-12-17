@@ -2,6 +2,7 @@ import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  poweredByHeader: false,
   // Resolve metadata before emitting HTML for every user agent, so canonical,
   // hreflang and robots directives are present in the initial document head.
   htmlLimitedBots: /.*/,

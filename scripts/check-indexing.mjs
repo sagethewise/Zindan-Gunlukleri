@@ -21,10 +21,12 @@ for(const path of sample){
  const url=new URL(path,origin)
  const r=await get(url)
  assert.equal(r.status,200,url.href)
+ assert.equal(r.headers.get('x-content-type-options'),'nosniff',url.href)
  assert(!/noindex/i.test(r.headers.get('x-robots-tag')||''),url.href)
  const html=await r.text()
  const canonical=html.match(/<link[^>]*rel="canonical"[^>]*>/i)?.[0].match(/href="([^"]+)"/)?.[1]
- assert.equal(canonical,url.href,url.href)
+ assert(canonical,url.href)
+ assert.equal(new URL(canonical).href,url.href,url.href)
  assert(!/<meta[^>]*name="robots"[^>]*noindex/i.test(html),url.href)
  assert.equal(html.match(/<html[^>]*lang="([^"-]+)/)?.[1],url.pathname.match(/^\/(en|de)(?:\/|$)/)?.[1]||'tr',url.href)
  for(const m of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs))JSON.parse(m[1])
