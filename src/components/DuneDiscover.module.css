@@ -445,3 +445,12 @@
 .floatingLore:after{content:"";display:block;clear:both}
 .protectedPortrait{position:relative;width:min(100%,280px);aspect-ratio:4/5;margin:12px auto;overflow:hidden;border-radius:10px}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.portraitTile:hover .portraitThumb img{transform:scale(1.035)}}
+
+/* Character sheet only: preserve the shared guide and Hogwarts layouts. */
+.characterReader:global(.dd-shell.dd-editorial-reader){width:min(1440px,calc(100% - 32px));padding-inline:clamp(12px,1.6vw,23px)}
+.characterReader .profile{grid-template-columns:minmax(260px,340px) minmax(0,1fr)}
+.characterReader .profile .bio{min-width:0;overflow-wrap:anywhere}
+.characterReader .bio details{padding:0;border-left-width:1px;border-radius:12px;margin:14px 0}
+.characterReader .bio details>summary{min-height:44px;box-sizing:border-box;overflow-wrap:anywhere}
+.characterReader .bio details>div{overflow-wrap:anywhere}
+@media(max-width:767px){.characterReader:global(.dd-shell.dd-editorial-reader){width:100%;padding-inline:12px}.characterReader .profile{gap:12px}.characterReader .profile .bio{padding:12px}.characterReader .idFacts p{font-size:13px}.characterReader .idFacts h1{font-size:21px;margin-bottom:8px}.characterReader .bio details>summary{padding:10px;gap:7px}.characterReader .bio details>div{padding-inline:10px}}
