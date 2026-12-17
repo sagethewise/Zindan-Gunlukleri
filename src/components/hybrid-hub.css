@@ -165,3 +165,37 @@ body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)){--ds-page-max:1376px}
 .hp-detail #articles .raid-list .raid-art svg{display:none}
 .hp-detail #articles .raid-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+.hp-reader .dd-reader-nav{scrollbar-width:thin;max-height:calc(100dvh - 130px);align-self:start}
+.hp-reader .dd-reader-nav-title{gap:12px;align-items:center}
+.hp-reader .dd-reader-nav-title>span{font-variant-numeric:tabular-nums;color:#e8c78e}
+.hp-toc-toggle{display:none}
+.hp-reader #hp-toc a{display:block;border-inline-start:2px solid transparent;padding:10px 12px;line-height:1.4;overflow-wrap:anywhere;font-size:14px;color:#c4cfdb;border-radius:0 9px 9px 0}
+.hp-reader #hp-toc .dd-toc-sub{padding-inline-start:24px;font-size:13px}
+.hp-reader #hp-toc a:hover{background:#ffffff08;color:white}
+.hp-reader #hp-toc a[aria-current=location]{background:#ddb77114;color:#efd39f;border-color:#dbb879}
+.hp-reader .dd-reader-body .markdown-body :is(h2,h3,h4){scroll-margin-top:115px;overflow-wrap:anywhere}
+.hp-reader .hp-table{border:1px solid #ffffff26;border-radius:15px;overflow:auto;max-width:100%;max-height:65vh;background:#121b24;margin:24px 0;scrollbar-width:thin}
+.hp-reader .hp-table:focus-visible{outline:2px solid #ebc584;outline-offset:3px}
+.hp-reader .markdown-body .hp-table table{display:table;width:100%;margin:0;overflow:visible;border:0;border-collapse:separate;border-spacing:0;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}
+.hp-reader .hp-table table :is(th,td){min-width:120px;border:0;border-bottom:1px solid #ffffff18;padding:12px 16px;color:#dce5ec;background:transparent;overflow-wrap:anywhere}
+.hp-reader .hp-table table tr>:first-child{position:sticky;left:0;background:#1a2631;max-width:clamp(130px,26vw,340px)}
+.hp-reader .hp-table table thead th{position:sticky;top:0;background:#283744;color:#f3ddb7;z-index:1}
+.hp-reader .hp-table table thead tr>th:first-child{z-index:2}
+.hp-reader .hp-table table tbody tr:hover{background:#ffffff08}
+.hp-reader .hp-related .dd-guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.hp-reader .hp-related .dd-guide-card{padding:10px}
+.hp-reader .hp-related .dd-guide-image{aspect-ratio:2/1;border-radius:12px;height:auto;overflow:hidden}
+.hp-reader .hp-related .dd-guide-info{padding:12px 10px;gap:9px}
+.hp-reader .hp-related .dd-guide-info h3{font:600 21px/1.24 Outfit,sans-serif}
+.hp-reader .hp-related .dd-guide-card:hover{border-color:#d9bb83}
+@media(max-width:960px){
+.hp-reader .dd-reader-layout{grid-template-columns:minmax(0,1fr)}
+.hp-reader .dd-reader-nav{position:static;max-height:none;overflow:visible;padding:10px 16px}
+.hp-reader .dd-reader-nav-title>p{display:none}
+.hp-reader .hp-toc-toggle{display:flex;align-items:center;justify-content:space-between;flex:1;min-height:44px;font-weight:600;color:#f0e9dc}
+.hp-reader #hp-toc[data-open=false]{display:none}
+.hp-reader #hp-toc[data-open=true]{max-height:45vh;overflow-y:auto}
+.hp-reader .hp-related .dd-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){.hp-reader .hp-related .dd-guide-grid{grid-template-columns:minmax(0,1fr)}.hp-reader .hp-table table :is(th,td){padding:10px;font-size:13px}}
