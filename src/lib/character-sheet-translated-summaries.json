@@ -1716,5 +1716,103 @@
       "en": "An unusual monster resembling a treasure chest.",
       "de": "Ein ungewöhnliches Monster, das einer Schatztruhe ähnelt."
     }
+  },
+  "delicious-in-dungeon": {
+    "character-laios": {
+      "en": "An adventuring leader fascinated by monsters and dungeon ecology.",
+      "de": "Ein Abenteurer und Gruppenführer, den Monster und die Ökologie des Dungeons faszinieren."
+    },
+    "character-marcille": {
+      "en": "A talented mage known for her knowledge and determination.",
+      "de": "Eine begabte Magierin, bekannt für ihr Wissen und ihre Entschlossenheit."
+    },
+    "character-chilchuck": {
+      "en": "An experienced specialist in locks and traps.",
+      "de": "Ein erfahrener Spezialist für Schlösser und Fallen."
+    },
+    "character-senshi": {
+      "en": "An experienced dwarf who has mastered dungeon cuisine.",
+      "de": "Ein erfahrener Zwerg, der die Dungeon-Küche meisterhaft beherrscht."
+    },
+    "character-falin": {
+      "en": "A compassionate and gifted young mage.",
+      "de": "Eine mitfühlende, begabte junge Magierin."
+    },
+    "character-izutsumi": {
+      "en": "An agile, independent-minded young warrior.",
+      "de": "Eine flinke, freiheitsliebende junge Kämpferin."
+    },
+    "character-shuro": {
+      "en": "A disciplined warrior from the East.",
+      "de": "Ein disziplinierter Kämpfer aus dem Osten."
+    },
+    "character-namari": {
+      "en": "An experienced dwarf specialising in weapons and armour.",
+      "de": "Eine erfahrene Zwergin mit Fachwissen über Waffen und Rüstungen."
+    },
+    "character-kabru": {
+      "en": "An adventuring leader gifted at observing people.",
+      "de": "Ein Abenteurer und Gruppenführer mit ausgeprägter Menschenkenntnis."
+    },
+    "character-rinsha": {
+      "en": "The human mage of Kabru's party.",
+      "de": "Die menschliche Magierin in Kabrus Gruppe."
+    },
+    "character-mithrun": {
+      "en": "An experienced captain of the elven community.",
+      "de": "Ein erfahrener Hauptmann der Elfengemeinschaft."
+    },
+    "character-thistle": {
+      "en": "A mysterious mage associated with the Golden Kingdom.",
+      "de": "Ein geheimnisvoller Magier, der mit dem Goldenen Königreich verbunden ist."
+    },
+    "character-maizuru": {
+      "en": "An experienced member of the eastern entourage.",
+      "de": "Ein erfahrenes Mitglied des östlichen Gefolges."
+    },
+    "character-yaad": {
+      "en": "A young member of the Golden Kingdom.",
+      "de": "Ein junges Mitglied des Goldenen Königreichs."
+    },
+    "character-pattadol": {
+      "en": "A disciplined elven officer.",
+      "de": "Eine disziplinierte elfische Offizierin."
+    },
+    "character-winged-lion": {
+      "en": "A mysterious being from dungeon legends.",
+      "de": "Ein geheimnisvolles Wesen aus den Legenden des Dungeons."
+    },
+    "character-kuro": {
+      "en": "A loyal and agile kobold adventurer.",
+      "de": "Ein treuer, flinker Kobold-Abenteurer."
+    },
+    "character-mickbell": {
+      "en": "A practical-minded half-foot adventurer.",
+      "de": "Ein praktisch denkender Halbfuß-Abenteurer."
+    },
+    "character-daya": {
+      "en": "An experienced dwarf in Kabru's party.",
+      "de": "Eine erfahrene Zwergin in Kabrus Gruppe."
+    },
+    "character-holm": {
+      "en": "The gnome mage of Kabru's party.",
+      "de": "Der Gnomenmagier in Kabrus Gruppe."
+    },
+    "character-tansu": {
+      "en": "A gnome devoted to dungeon research.",
+      "de": "Ein Gnom, der sich der Dungeon-Forschung widmet."
+    },
+    "character-yarn": {
+      "en": "A gnome accompanying Tansu's research.",
+      "de": "Eine Gnomin, die Tansus Forschung begleitet."
+    },
+    "character-kaka": {
+      "en": "A young adventurer loyal to his party.",
+      "de": "Ein junger Abenteurer, der seiner Gruppe treu ist."
+    },
+    "character-kiki": {
+      "en": "A young adventurer devoted to her party.",
+      "de": "Eine junge Abenteurerin, die ihrer Gruppe verbunden ist."
+    }
   }
 }
