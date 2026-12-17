@@ -4064,11 +4064,11 @@ export const dungeonDetails:DungeonDetail[]=[
         "level": null,
         "minLevel": 38,
         "npc": "Sergeant Riftan",
-        "where": "Riverglades · 30.5, 48.9",
+        "where": "Riverglades · 30.7, 49.1",
         "goal": [
-          "Saving Sunnyglade sonrası 8 Cultist Bangle topla.",
-          "After Saving Sunnyglade, collect eight Cultist Bangles.",
-          "Nach Saving Sunnyglade acht Cultist Bangles sammeln."
+          "Bring Me His Head sonrası 8 Twilight Bangle topla.",
+          "After Bring Me His Head, collect eight Twilight Bangles.",
+          "Nach Bring Me His Head acht Twilight Bangles sammeln."
         ],
         "rewards": []
       },
