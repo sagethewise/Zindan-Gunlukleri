@@ -3841,6 +3841,390 @@
         "nuances": "Er ist ein unabhängiger Verbündeter und kein Transportmittel zu Gandalfs Verfügung. Als er Gandalf zum dritten Mal trägt, drückt ihr Gespräch gegenseitigen Respekt aus.",
         "note": "Er rettet Gandalf vom Orthanc und vom Gipfel des Zirakzigil. Beim Ausbruch des Schicksalsbergs retten er und weitere Adler Frodo und Sam aus den Flammen."
       }
+    },
+    "character-morgoth": {
+      "en": {
+        "n": 65,
+        "title": "Morgoth",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fallen Vala · First Dark Lord (Melkor)",
+        "general": "Originally named Melkor, the mightiest of the Valar introduces discord into the Music of the Ainur and becomes the first Dark Lord. The corruption of Orcs, dragons and Balrogs is associated with his rule; Sauron is his chief servant.",
+        "nuances": "After he destroys the Two Trees of Valinor with Ungoliant and steals the Silmarils, Fëanor names him Morgoth, the Black Foe of the World. As he disperses his power into Arda, he becomes bound to his physical form and vulnerable to injury.",
+        "note": "Fingolfin permanently wounds his foot in single combat, and Lúthien's song puts him to sleep so that a Silmaril can be taken from his crown. At the end of the War of Wrath he is chained and cast into the Void beyond the world."
+      },
+      "de": {
+        "n": 65,
+        "title": "Morgoth",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gefallener Vala · Erster Dunkler Herrscher (Melkor)",
+        "general": "Ursprünglich Melkor genannt, bringt der mächtigste der Valar Zwietracht in die Musik der Ainur und wird zum ersten Dunklen Herrscher. Mit seiner Herrschaft ist die Verderbnis von Orks, Drachen und Balrogs verbunden; Sauron ist sein oberster Diener.",
+        "nuances": "Nachdem er mit Ungoliant die Zwei Bäume Valinors vernichtet und die Silmaril gestohlen hat, nennt Fëanor ihn Morgoth, den Schwarzen Feind der Welt. Indem er seine Macht über Arda verteilt, wird er an seine körperliche Gestalt gebunden und verwundbar.",
+        "note": "Fingolfin verwundet seinen Fuß im Zweikampf dauerhaft. Lúthiens Gesang versetzt ihn in Schlaf, sodass ein Silmaril aus seiner Krone genommen werden kann. Am Ende des Krieges des Zorns wird er in Ketten gelegt und in die Leere außerhalb der Welt verbannt."
+      }
+    },
+    "character-feanor": {
+      "en": {
+        "n": 66,
+        "title": "Fëanor",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldorin Elf · Maker of the Silmarils",
+        "general": "Finwë's eldest son and one of Arda's greatest craftsmen, scholars and poets. He captures the light of the Two Trees within three incomparable jewels, the Silmarils.",
+        "nuances": "His name means Spirit of Fire. He invents the Tengwar script and is credited with making the palantíri, but his excessive pride and anger lead the Noldor into tragedy.",
+        "note": "When Morgoth steals the jewels, Fëanor and his sons swear their oath and commit the Kinslaying at Alqualondë. Shortly after reaching Middle-earth he is mortally wounded by Balrogs, notably Gothmog; at his death the fire of his spirit consumes his body."
+      },
+      "de": {
+        "n": 66,
+        "title": "Fëanor",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldor-Elb · Schöpfer der Silmaril",
+        "general": "Finwës ältester Sohn und einer der größten Handwerker, Gelehrten und Dichter Ardas. Er schließt das Licht der Zwei Bäume in drei unvergleichliche Edelsteine ein, die Silmaril.",
+        "nuances": "Sein Name bedeutet Feuergeist. Er erfindet die Tengwar-Schrift und gilt als Schöpfer der Palantíri, doch sein übermäßiger Stolz und Zorn führen die Noldor in eine Tragödie.",
+        "note": "Als Morgoth die Edelsteine stiehlt, leisten Fëanor und seine Söhne ihren Eid und begehen den Sippenmord in Alqualondë. Kurz nach seiner Ankunft in Mittelerde wird er von Balrogs, insbesondere Gothmog, tödlich verwundet; bei seinem Tod verzehrt das Feuer seines Geistes seinen Körper."
+      }
+    },
+    "character-fingolfin": {
+      "en": {
+        "n": 67,
+        "title": "Fingolfin",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "High King of the Noldor · Fëanor's half-brother",
+        "general": "A courageous, wise and just High King of the Noldor. After Fëanor betrays his followers and burns the ships, Fingolfin leads his people across the icy Helcaraxë into Middle-earth.",
+        "nuances": "His shining sword is Ringil. His formidable appearance causes Orcs who see him to flee in terror, mistaking him for the Vala Oromë.",
+        "note": "Following the defeat of the Dagor Bragollach, despair and anger drive him alone to Angband to challenge Morgoth. He wounds the Dark Lord seven times and permanently injures his foot before being crushed. Thorondor rescues his body."
+      },
+      "de": {
+        "n": 67,
+        "title": "Fingolfin",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hoher König der Noldor · Fëanors Halbbruder",
+        "general": "Ein mutiger, weiser und gerechter Hoher König der Noldor. Nachdem Fëanor seine Gefolgsleute verrät und die Schiffe verbrennt, führt Fingolfin sein Volk über die eisige Helcaraxë nach Mittelerde.",
+        "nuances": "Sein leuchtendes Schwert heißt Ringil. Seine furchtgebietende Erscheinung lässt Orks vor ihm fliehen, weil sie ihn für den Vala Oromë halten.",
+        "note": "Nach der Niederlage in der Dagor Bragollach treibt ihn Verzweiflung und Zorn allein vor Angbands Tore, um Morgoth herauszufordern. Er verwundet den Dunklen Herrscher siebenmal und verletzt dessen Fuß dauerhaft, bevor er erschlagen wird. Thorondor rettet seinen Leichnam."
+      }
+    },
+    "character-luthien": {
+      "en": {
+        "n": 68,
+        "title": "Lúthien",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf and Maia heritage · Tinúviel (Nightingale)",
+        "general": "Daughter of King Thingol of Doriath and the Maia Melian, described as the fairest of the Children of Ilúvatar. Her magical song and courage place her at the centre of the First Age's great tale of love and deliverance.",
+        "nuances": "Her beauty is matched by her courage and magic: with Huan's aid she overcomes Sauron and later puts Morgoth himself to sleep.",
+        "note": "For her mortal beloved Beren she sings before Mandos in his halls, moving him to pity. They return to life together, but Lúthien chooses mortality and becomes an ancestor of Elrond and Arwen."
+      },
+      "de": {
+        "n": 68,
+        "title": "Lúthien",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elben- und Maia-Abstammung · Tinúviel (Nachtigall)",
+        "general": "Tochter König Thingols von Doriath und der Maia Melian, beschrieben als die schönste unter Ilúvatars Kindern. Ihr magischer Gesang und ihr Mut stehen im Mittelpunkt der großen Liebes- und Erlösungsgeschichte des Ersten Zeitalters.",
+        "nuances": "Neben ihrer Schönheit zeichnen sie Mut und Magie aus: Mit Huans Hilfe überwindet sie Sauron und versetzt später Morgoth selbst in Schlaf.",
+        "note": "Für ihren sterblichen Geliebten Beren singt sie in Mandos' Hallen vor ihm und bewegt ihn zum Mitleid. Beide kehren ins Leben zurück, doch Lúthien wählt die Sterblichkeit und wird eine Vorfahrin Elronds und Arwens."
+      }
+    },
+    "character-beren": {
+      "en": {
+        "n": 69,
+        "title": "Beren",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Erchamion (One-handed)",
+        "general": "A legendary mortal hero of the House of Bëor who undertakes the seemingly impossible task of taking a Silmaril from Morgoth's Iron Crown for his love of Lúthien.",
+        "nuances": "King Thingol demands the Silmaril as an impossible bride-price, hoping to prevent their union, but Beren and Lúthien accomplish the quest together.",
+        "note": "At Angband's gate the monstrous wolf Carcharoth swallows his hand along with the Silmaril. Beren eventually presents the recovered jewel to Thingol and dies; Lúthien's song before Mandos wins them a single return to mortal life together."
+      },
+      "de": {
+        "n": 69,
+        "title": "Beren",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Erchamion (Einhändig)",
+        "general": "Ein legendärer sterblicher Held aus dem Hause Bëor, der aus Liebe zu Lúthien die scheinbar unmögliche Aufgabe übernimmt, einen Silmaril aus Morgoths Eiserner Krone zu holen.",
+        "nuances": "König Thingol verlangt den Silmaril als unmöglichen Brautpreis, um ihre Verbindung zu verhindern. Beren und Lúthien erfüllen die Aufgabe jedoch gemeinsam.",
+        "note": "Vor Angbands Tor verschlingt der gewaltige Wolf Carcharoth seine Hand mitsamt dem Silmaril. Beren übergibt Thingol schließlich den zurückgewonnenen Edelstein und stirbt; Lúthiens Gesang vor Mandos ermöglicht ihnen die einmalige gemeinsame Rückkehr ins sterbliche Leben."
+      }
+    },
+    "character-turin-turambar": {
+      "en": {
+        "n": 70,
+        "title": "Túrin Turambar",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Master of Doom",
+        "general": "Son of Húrin and one of the First Age's most tragic heroes. Because of his father's defiance of Morgoth, he and his family live under a terrible curse.",
+        "nuances": "He is known for his black sword Gurthang and the Dragon-helm of Dor-lómin. Taking successive names such as Neithan, Agarwaen and Mormegil, he tries to escape his fate.",
+        "note": "He slays the dragon Glaurung, but the dying dragon's revelation exposes Níniel, Túrin's wife, as his own sister Nienor, whose memories had been erased. Overwhelmed by the tragedy, Túrin takes his own life with Gurthang."
+      },
+      "de": {
+        "n": 70,
+        "title": "Túrin Turambar",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Meister des Schicksals",
+        "general": "Húrins Sohn und einer der tragischsten Helden des Ersten Zeitalters. Weil sein Vater Morgoth trotzt, stehen er und seine Familie unter einem furchtbaren Fluch.",
+        "nuances": "Bekannt ist er für sein schwarzes Schwert Gurthang und den Drachenhelm von Dor-lómin. Unter wechselnden Namen wie Neithan, Agarwaen und Mormegil versucht er, seinem Schicksal zu entkommen.",
+        "note": "Er erschlägt den Drachen Glaurung. Dessen letzte Enthüllung offenbart jedoch, dass Túrins Ehefrau Níniel seine eigene Schwester Nienor ist, deren Erinnerungen ausgelöscht worden waren. Von der Tragödie überwältigt, nimmt Túrin sich mit Gurthang das Leben."
+      }
+    },
+    "character-earendil": {
+      "en": {
+        "n": 71,
+        "title": "Eärendil",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Half-elf · Mariner and Morning Star",
+        "general": "Son of Tuor and Idril of Gondolin, father of Elrond and Elros. Carrying the hopes of both peoples, the legendary envoy reaches Valinor aboard Vingilot and asks the Valar for help.",
+        "nuances": "In Tolkien's mythology the Morning and Evening Star is Eärendil sailing the heavens with a Silmaril upon his brow. Galadriel's Phial, carried by Frodo, contains the light of that star.",
+        "note": "During the War of Wrath he descends from the heavens and, aided by the Eagles, slays Ancalagon the Black, destroying Morgoth's last great weapon."
+      },
+      "de": {
+        "n": 71,
+        "title": "Eärendil",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Halbelb · Seefahrer und Morgenstern",
+        "general": "Sohn Tuors und Idrils von Gondolin, Vater Elronds und Elros'. Als legendärer Gesandter trägt er die Hoffnung beider Völker, erreicht auf der Vingilot Valinor und bittet die Valar um Hilfe.",
+        "nuances": "In Tolkiens Mythologie ist der Morgen- und Abendstern Eärendil, der mit einem Silmaril auf der Stirn über den Himmel segelt. Galadriels Phiole, die Frodo trägt, enthält das Licht dieses Sterns.",
+        "note": "Im Krieg des Zorns steigt er vom Himmel herab und erschlägt mit Unterstützung der Adler Ancalagon den Schwarzen, womit Morgoths letzte große Waffe vernichtet wird."
+      }
+    },
+    "character-gil-galad": {
+      "en": {
+        "n": 72,
+        "title": "Gil-galad",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Last High King of the Noldor",
+        "general": "The last High King of the Noldor in Middle-earth, ruling Lindon throughout the Second Age and leading resistance against Sauron.",
+        "nuances": "His legendary spear is Aiglos. He distrusts Sauron when the latter appears as Annatar and refuses him entry into Lindon.",
+        "note": "During the War of the Last Alliance he confronts Sauron with Elendil. Both die in overthrowing Sauron, Gil-galad perishing from the burning heat of Sauron's hand."
+      },
+      "de": {
+        "n": 72,
+        "title": "Gil-galad",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Letzter Hoher König der Noldor",
+        "general": "Der letzte Hohe König der Noldor in Mittelerde herrscht im Zweiten Zeitalter über Lindon und führt den Widerstand gegen Sauron an.",
+        "nuances": "Sein legendärer Speer heißt Aiglos. Als Sauron in der Gestalt Annatars erscheint, misstraut er ihm und verweigert ihm den Zutritt nach Lindon.",
+        "note": "Im Krieg des Letzten Bündnisses stellt er sich mit Elendil Sauron entgegen. Beide sterben bei dessen Sturz; Gil-galad kommt durch die brennende Hitze von Saurons Hand ums Leben."
+      }
+    },
+    "character-celebrimbor": {
+      "en": {
+        "n": 73,
+        "title": "Celebrimbor",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldorin Elf · Master smith of the Rings of Power",
+        "general": "Grandson of Fëanor through Curufin and leader of the Gwaith-i-Mírdain smiths of Eregion. A great craftsman who forges the Three Elven Rings and participates in creating the Rings of Power.",
+        "nuances": "Although he seeks to avoid his grandfather's destructive ambition, his desire to create great works makes him vulnerable to Annatar's deception. With the Dwarf Narvi he makes the celebrated inscription on the West-gate of Moria.",
+        "note": "When Sauron wears the One Ring, Celebrimbor recognises the betrayal and conceals Vilya, Nenya and Narya. Captured and tortured after Sauron's destruction of Eregion, he refuses to reveal their locations and is killed; his body is displayed as a banner."
+      },
+      "de": {
+        "n": 73,
+        "title": "Celebrimbor",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldor-Elb · Meisterschmied der Ringe der Macht",
+        "general": "Fëanors Enkel über Curufin und Anführer der Schmiede Gwaith-i-Mírdain von Eregion. Ein großer Handwerker, der die Drei Elbenringe schmiedet und an der Erschaffung der Ringe der Macht beteiligt ist.",
+        "nuances": "Obwohl er die zerstörerischen Ambitionen seines Großvaters vermeiden will, macht ihn sein Streben nach großen Werken für Annatars Täuschung empfänglich. Mit dem Zwerg Narvi fertigt er die berühmte Inschrift am Westtor Morias an.",
+        "note": "Als Sauron den Einen Ring trägt, erkennt Celebrimbor den Verrat und verbirgt Vilya, Nenya und Narya. Nach Saurons Zerstörung Eregions wird er gefangen genommen und gefoltert. Weil er ihre Verstecke nicht verrät, wird er getötet; sein Leichnam dient als Banner."
+      }
+    },
+    "character-elendil": {
+      "en": {
+        "n": 74,
+        "title": "Elendil",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · High King of Arnor and Gondor",
+        "general": "Leader of the Faithful who survive Númenor's downfall, father of Isildur and Anárion. Known as Elendil the Tall, he establishes the Realms in Exile, Arnor and Gondor, in Middle-earth.",
+        "nuances": "His sword is Narsil. At the end of the Second Age he forms the Last Alliance with Gil-galad and besieges Mordor.",
+        "note": "He dies alongside Gil-galad in the struggle against Sauron near Mount Doom. Narsil breaks beneath his body, but Isildur cuts the One Ring from Sauron's hand with a fragment of its blade."
+      },
+      "de": {
+        "n": 74,
+        "title": "Elendil",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Hoher König von Arnor und Gondor",
+        "general": "Anführer der Getreuen, die Númenors Untergang überleben, und Vater Isildurs und Anárions. Bekannt als Elendil der Lange, gründet er in Mittelerde die Reiche im Exil, Arnor und Gondor.",
+        "nuances": "Sein Schwert heißt Narsil. Am Ende des Zweiten Zeitalters bildet er mit Gil-galad das Letzte Bündnis und belagert Mordor.",
+        "note": "Nahe dem Schicksalsberg stirbt er an Gil-galads Seite im Kampf gegen Sauron. Narsil zerbricht unter seinem Körper, doch Isildur schneidet mit einem Bruchstück der Klinge den Einen Ring von Saurons Hand."
+      }
+    },
+    "character-isildur": {
+      "en": {
+        "n": 75,
+        "title": "Isildur",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · King of Gondor and Arnor",
+        "general": "Elendil's eldest son and a direct ancestor of Aragorn. His courage is demonstrated when he saves a fruit of the White Tree before Númenor's destruction.",
+        "nuances": "The films emphasise his failure to relinquish the Ring, but the books give a more nuanced portrait of a noble leader. He claims the Ring as weregild for his father and brother, and eventually sets out for Rivendell seeking Elrond's counsel.",
+        "note": "Ambushed by Orcs at the Gladden Fields, he loses the Ring when it slips from his finger into the Anduin. He is killed by arrows."
+      },
+      "de": {
+        "n": 75,
+        "title": "Isildur",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · König von Gondor und Arnor",
+        "general": "Elendils ältester Sohn und direkter Vorfahr Aragorns. Seinen Mut beweist er, als er vor Númenors Untergang eine Frucht des Weißen Baumes rettet.",
+        "nuances": "Die Filme betonen sein Versagen, den Ring aufzugeben; die Bücher zeichnen ein vielschichtigeres Bild eines edlen Anführers. Er beansprucht den Ring als Wergeld für seinen Vater und Bruder und bricht schließlich nach Bruchtal auf, um Elronds Rat einzuholen.",
+        "note": "Bei einem Orküberfall auf den Schwertelfeldern verliert er den Ring, als dieser von seinem Finger in den Anduin gleitet. Er wird von Pfeilen getötet."
+      }
+    },
+    "character-anarion": {
+      "en": {
+        "n": 76,
+        "title": "Anárion",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · King of Gondor",
+        "general": "Elendil's younger son and brother of Isildur. Together with his brother he establishes Gondor and rules Minas Anor, later Minas Tirith.",
+        "nuances": "He courageously resists Sauron's forces during the defence of Osgiliath, though popular culture often overlooks him in favour of Isildur.",
+        "note": "During the siege of Barad-dûr a stone hurled from the fortress crushes his helmet, killing him. Gondor's subsequent line of kings descends directly from him."
+      },
+      "de": {
+        "n": 76,
+        "title": "Anárion",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · König von Gondor",
+        "general": "Elendils jüngerer Sohn und Bruder Isildurs. Gemeinsam mit seinem Bruder gründet er Gondor und regiert Minas Anor, das spätere Minas Tirith.",
+        "nuances": "Bei der Verteidigung Osgiliaths leistet er Saurons Truppen mutig Widerstand, obwohl er in der Populärkultur häufig im Schatten Isildurs steht.",
+        "note": "Während der Belagerung von Barad-dûr zerschmettert ein von der Festung geschleuderter Stein seinen Helm und tötet ihn. Gondors spätere Königslinie stammt unmittelbar von ihm ab."
+      }
+    },
+    "character-cirdan": {
+      "en": {
+        "n": 77,
+        "title": "Círdan",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Telerin Elf · Shipwright",
+        "general": "One of the oldest Elves in Middle-earth, with a beard unusual among his people. Throughout the Second and Third Ages he builds ships bound West from the Grey Havens, Mithlond.",
+        "nuances": "He repeatedly postpones his own departure for Valinor to guide his people. The original keeper of Narya, the Ring of Fire, he recognises Gandalf's greatness upon his arrival and gives him the Ring.",
+        "note": "After the War of the Ring he prepares the ship carrying Frodo, Bilbo, Gandalf, Elrond and Galadriel. Tradition says that he remains until the last ship sails West; the date of his departure is not known."
+      },
+      "de": {
+        "n": 77,
+        "title": "Círdan",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Teleri-Elb · Schiffbauer",
+        "general": "Einer der ältesten Elben Mittelerdes, mit einem unter seinem Volk ungewöhnlichen Bart. Im Zweiten und Dritten Zeitalter baut er in den Grauen Anfurten, Mithlond, Schiffe für die Fahrt in den Westen.",
+        "nuances": "Er verschiebt seine eigene Abreise nach Valinor immer wieder, um sein Volk zu führen. Als ursprünglicher Hüter Naryas, des Feuerrings, erkennt er Gandalfs Größe bei dessen Ankunft und übergibt ihm den Ring.",
+        "note": "Nach dem Ringkrieg bereitet er das Schiff vor, das Frodo, Bilbo, Gandalf, Elrond und Galadriel befördert. Der Überlieferung nach bleibt er bis zur Fahrt des letzten Schiffes in den Westen; sein Abreisedatum ist unbekannt."
+      }
+    },
+    "character-ecthelion": {
+      "en": {
+        "n": 78,
+        "title": "Ecthelion",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldorin Elf · Lord of the House of the Fountain",
+        "general": "A celebrated warrior and musician of the hidden Elven city of Gondolin, remembered for his silver helm and clear voice.",
+        "nuances": "He protects the city's gates and calmly repels Orcs and other enemies, serving as one of Gondolin's great defenders.",
+        "note": "During Gondolin's fall he fights Gothmog, Lord of Balrogs. In the early account, unable to wield his sword because of his wounds, he drives the spike of his helmet into Gothmog and both perish in the King's Fountain."
+      },
+      "de": {
+        "n": 78,
+        "title": "Ecthelion",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldor-Elb · Herr des Hauses der Quelle",
+        "general": "Ein berühmter Krieger und Musiker der verborgenen Elbenstadt Gondolin, in Erinnerung geblieben wegen seines silbernen Helms und seiner klaren Stimme.",
+        "nuances": "Er bewacht die Stadttore und weist Orks und andere Feinde mit großer Ruhe zurück. Er gehört zu Gondolins bedeutendsten Verteidigern.",
+        "note": "Beim Fall Gondolins kämpft er gegen Gothmog, den Herrn der Balrogs. In der frühen Fassung kann er wegen seiner Wunden sein Schwert nicht mehr führen, stößt die Spitze seines Helms in Gothmog, und beide sterben im Königsbrunnen."
+      }
+    },
+    "character-hurin": {
+      "en": {
+        "n": 79,
+        "title": "Húrin",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Lord of Dor-lómin",
+        "general": "Father of Túrin Turambar and one of the greatest warriors of the Edain. During the Nirnaeth Arnoediad, the Battle of Unnumbered Tears, he holds back the enemy to allow the Elves to retreat, slaying scores of foes with his axe.",
+        "nuances": "Despite Morgoth's promises and torment he never reveals Gondolin's location.",
+        "note": "Morgoth binds him to a stone seat on Thangorodrim for twenty-eight years, forcing him to witness the ruin of his children. Upon release he finds his family devastated; tradition says that, broken by grief, he eventually dies in the sea."
+      },
+      "de": {
+        "n": 79,
+        "title": "Húrin",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Herr von Dor-lómin",
+        "general": "Vater Túrin Turambars und einer der größten Krieger der Edain. Während der Nirnaeth Arnoediad, der Schlacht der Ungezählten Tränen, hält er den Feind auf, damit sich die Elben zurückziehen können, und erschlägt zahlreiche Gegner mit seiner Axt.",
+        "nuances": "Trotz Morgoths Versprechungen und Qualen verrät er niemals Gondolins Lage.",
+        "note": "Morgoth bindet ihn achtundzwanzig Jahre lang an einen Steinsitz auf dem Thangorodrim und zwingt ihn, den Untergang seiner Kinder mitanzusehen. Nach seiner Freilassung findet er seine Familie zerstört; der Überlieferung nach stirbt er schließlich, vom Kummer gebrochen, im Meer."
+      }
+    },
+    "character-ungoliant": {
+      "en": {
+        "n": 80,
+        "title": "Ungoliant",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Primordial light-devouring spider",
+        "general": "A terrifying spider-like spirit of mysterious origin that devours light and brings forth darkness. She helps drain the light of the Two Trees of Valinor, plunging the Blessed Realm into darkness.",
+        "nuances": "She grows enormous as she consumes light, though she does not obtain the Silmarils. Shelob is among her last and much smaller descendants.",
+        "note": "When Morgoth refuses to surrender the Silmarils, she ensnares him in her webs and makes him cry out. Balrogs rescue him and drive her away. Tradition says that her insatiable hunger eventually causes her to consume herself."
+      },
+      "de": {
+        "n": 80,
+        "title": "Ungoliant",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Urzeitliche lichtverschlingende Spinne",
+        "general": "Ein furchterregender spinnenartiger Geist rätselhafter Herkunft, der Licht verschlingt und Dunkelheit hervorbringt. Sie hilft, das Licht der Zwei Bäume Valinors auszusaugen und das Segensreich in Dunkelheit zu stürzen.",
+        "nuances": "Während sie Licht verzehrt, wächst sie ins Gewaltige, erhält aber die Silmaril nicht. Kankra gehört zu ihren letzten und wesentlich kleineren Nachkommen.",
+        "note": "Als Morgoth ihr die Silmaril verweigert, fängt sie ihn in ihren Netzen und entlockt ihm einen Schrei. Balrogs retten ihn und vertreiben sie. Der Überlieferung nach führt ihr unstillbarer Hunger schließlich dazu, dass sie sich selbst verschlingt."
+      }
     }
   }
 }

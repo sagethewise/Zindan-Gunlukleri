@@ -637,6 +637,70 @@
     "character-gwaihir": {
       "en": "A noble leader of the Great Eagles.",
       "de": "Ein edler Anführer der Großen Adler."
+    },
+    "character-morgoth": {
+      "en": "The primordial dark power of Tolkien's mythology.",
+      "de": "Die urzeitliche dunkle Macht in Tolkiens Mythologie."
+    },
+    "character-feanor": {
+      "en": "A gifted craftsman of the Noldor.",
+      "de": "Ein begabter Handwerker der Noldor."
+    },
+    "character-fingolfin": {
+      "en": "A respected ruler of the Noldorin Elves.",
+      "de": "Ein angesehener Herrscher der Noldor."
+    },
+    "character-luthien": {
+      "en": "An Elven lady of Doriath renowned for her songs.",
+      "de": "Eine Elbenherrin aus Doriath, berühmt für ihre Lieder."
+    },
+    "character-beren": {
+      "en": "A courageous human hero of the First Age.",
+      "de": "Ein mutiger menschlicher Held des Ersten Zeitalters."
+    },
+    "character-turin-turambar": {
+      "en": "A proud warrior of the First Age.",
+      "de": "Ein stolzer Krieger des Ersten Zeitalters."
+    },
+    "character-earendil": {
+      "en": "An ancient hero associated with seafaring.",
+      "de": "Ein alter Held, der mit der Seefahrt verbunden ist."
+    },
+    "character-gil-galad": {
+      "en": "A respected Elven king of the Second Age.",
+      "de": "Ein angesehener Elbenkönig des Zweiten Zeitalters."
+    },
+    "character-celebrimbor": {
+      "en": "A master Elven craftsman of Eregion.",
+      "de": "Ein meisterhafter Elbenschmied aus Eregion."
+    },
+    "character-elendil": {
+      "en": "A noble human leader of Númenórean origin.",
+      "de": "Ein edler menschlicher Anführer númenórischer Herkunft."
+    },
+    "character-isildur": {
+      "en": "Elendil's son and an ancient warrior.",
+      "de": "Elendils Sohn und ein Krieger aus alter Zeit."
+    },
+    "character-anarion": {
+      "en": "Elendil's son and a founding figure of Gondor.",
+      "de": "Elendils Sohn und eine Gründergestalt Gondors."
+    },
+    "character-cirdan": {
+      "en": "The ancient shipwright of the Grey Havens.",
+      "de": "Der uralte Schiffbauer der Grauen Anfurten."
+    },
+    "character-ecthelion": {
+      "en": "A respected Elven warrior of Gondolin.",
+      "de": "Ein angesehener Elbenkrieger Gondolins."
+    },
+    "character-hurin": {
+      "en": "A courageous human warrior of the First Age.",
+      "de": "Ein mutiger menschlicher Krieger des Ersten Zeitalters."
+    },
+    "character-ungoliant": {
+      "en": "An ancient and mysterious spider.",
+      "de": "Eine uralte, geheimnisvolle Spinne."
     }
   }
 }
