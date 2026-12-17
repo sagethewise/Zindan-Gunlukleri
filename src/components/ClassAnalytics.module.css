@@ -22,3 +22,64 @@
   background:linear-gradient(145deg,#3e5267,#26394b);
 }
 .trendControls select{background-color:#111b28;border-color:#8baac945}
+
+.panel,.chart{--edge:1px solid #ffffff26;--surface:linear-gradient(125deg,#25323eeb,#141b25f5);--gold:#e6c489;min-width:0;color:#edece7}
+.moduleGrid,.resultPanel{scroll-margin-top:184px}
+.moduleGrid{gap:16px;margin:0}
+.moduleGrid button,.stats>div,.trendStats>div,.chart{background:var(--surface);border:var(--edge);border-radius:18px;box-shadow:inset 0 1px #ffffff08,0 8px 22px #0002;min-width:0}
+.moduleGrid button{padding:20px 38px 20px 18px;min-height:116px;transition:border-color .15s ease}
+.moduleGrid button:hover{border-color:#c4cfda85}
+.moduleGrid button[aria-pressed=true]{background:linear-gradient(120deg,#213d40,#17232f);border-color:#86d9b9}
+.moduleGrid button strong{font:600 18px/1.25 Outfit,sans-serif;color:#f3eee6;overflow-wrap:anywhere}
+.moduleGrid button span{color:#becbd6;font-size:13px;line-height:1.45}
+.resultPanel{margin-top:40px}
+.resultHeader{border:0;gap:14px;flex-wrap:wrap;padding:0 0 6px}
+.resultHeader h3,.chart .archiveTitle{font:600 clamp(22px,2.1vw,30px)/1.18 Outfit,sans-serif;color:#f4eee6;letter-spacing:-.02em}
+.backModules,.trendControls select{min-height:44px;font-size:14px;background-color:#101923;border:var(--edge);border-radius:12px;padding:10px 16px}
+.trendControls select{padding-right:36px}
+.stats,.trendStats{gap:14px;margin:18px 0}
+.stats>div,.trendStats>div{padding:18px;gap:10px}
+.stats span,.trendStats span{font-size:12px;letter-spacing:.035em;color:#c2ccda;line-height:1.4}
+.stats strong,.trendStats strong{font:600 clamp(22px,2vw,30px)/1.2 Outfit,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.trendStats strong{font-size:20px}
+.chart{padding:clamp(14px,2vw,28px);margin-top:20px}
+.description,.source{color:#bbc8d6;line-height:1.6;overflow-wrap:anywhere}
+.description{font-size:14px}
+.source{font-size:12px}
+.tabs{border-radius:16px;padding:5px;background:#0d141d;border:var(--edge);flex-wrap:wrap}
+.tabs button{min-height:42px;border-radius:11px;font-size:14px}
+.tabs button[aria-pressed=true]{background:linear-gradient(110deg,#efd39e,#d5b074);color:#171920;box-shadow:none}
+.rows{gap:4px;margin:18px 0}
+.row{grid-template-columns:26px 140px minmax(0,1fr) minmax(90px,max-content);min-height:42px;border-radius:10px;padding:6px 10px}
+.row:hover,.archiveTable tbody tr:hover{background:#ffffff08}
+.name,.value{font-size:15px}
+.track,.bar{border-radius:6px;height:14px}
+.track{background:#0d141e}
+.archiveScroll,.plotScroll{max-width:100%;overflow:auto;scrollbar-width:thin;border:var(--edge);border-radius:14px;background:#0e1720b3}
+.archiveScroll{max-height:510px}
+.archiveTable{border-collapse:separate;border-spacing:0;font-size:14px}
+.archiveTable :is(td,th){padding:14px;border-color:#ffffff18;text-align:end}
+.archiveTable tr>:first-child{position:sticky;left:0;text-align:start;background:#19242f;color:#edece7;font-size:14px}
+.archiveTable thead th{position:sticky;top:0;z-index:1;background:#253342;color:#d7e2ec;font-size:13px}
+.archiveTable thead tr>:first-child{z-index:2;background:#253342}
+.trendDetails summary{padding:14px 0;color:var(--gold)}
+.pointReadout{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;min-height:50px;font-size:14px;font-variant-numeric:tabular-nums}
+.pointReadout output{color:var(--gold);font-size:20px;font-weight:700}
+.pointReadout span{margin-left:auto;color:#beccda}
+.trendSvg{min-width:580px;margin:0}
+.trendSvg circle{cursor:pointer}
+.scrub{display:block;accent-color:#86d9b9;width:100%;height:42px;cursor:pointer}
+.panel :focus-visible,.chart :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:880px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.moduleGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+.moduleGrid,.stats,.trendStats{gap:10px}
+.moduleGrid button{padding:14px 12px;min-height:100px}
+.moduleGrid button strong{font-size:16px}.moduleArrow{display:none}
+.stats>div,.trendStats>div{padding:13px}
+.stats strong{font-size:21px}
+.row{grid-template-columns:22px minmax(0,1fr) auto;gap:5px 8px;padding:8px 0}
+.name,.value{font-size:14px}.value{grid-row:1;grid-column:3}.track{grid-row:2;grid-column:2/-1;height:10px}.bar{height:100%}
+.pointReadout{padding:10px 0}.pointReadout span{width:100%}
+.moduleGrid,.resultPanel{scroll-margin-top:150px}
+}
+@media(max-width:370px){.moduleGrid{grid-template-columns:1fr}}
