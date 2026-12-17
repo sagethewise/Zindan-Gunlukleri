@@ -23,7 +23,7 @@ const copy={
  en:{title:"WoW Forever · Class Analytics",intro:"Nine classes, level and faction distribution, historical trends and talent catalog.",navigation:"Analytics modules",back:"Back to analytics modules",loading:"Loading archive…",fallback:"Database unavailable · Showing bundled archive.",sample:"Everloot · Weekly sample"},
  de:{title:"WoW Forever · Klassenstatistik",intro:"Neun Klassen, Stufen- und Fraktionsverteilung, historische Trends und Talentkatalog.",navigation:"Statistikbereiche",back:"Zurück zu den Statistikbereichen",loading:"Archiv wird geladen…",fallback:"Datenbank nicht verfügbar · Lokales Archiv wird angezeigt.",sample:"Everloot · Wöchentliche Stichprobe"}
 } as const;
-export default function ClassAnalytics({locale,initialSnapshots=history,initialArchiveConnected=false}:{locale:Locale;initialSnapshots?:Snapshot[];initialArchiveConnected?:boolean}){
+export default function ClassAnalytics({locale,standalone=false,initialSnapshots=history,initialArchiveConnected=false}:{locale:Locale;standalone?:boolean;initialSnapshots?:Snapshot[];initialArchiveConnected?:boolean}){
  const [snapshots,setSnapshots]=useState<Snapshot[]>(initialSnapshots);
  const [archiveStatus,setArchiveStatus]=useState<"loading"|"connected"|"fallback">(initialArchiveConnected?"connected":"loading");
  const [active,setActive]=useState<ModuleId>("population");
@@ -36,7 +36,7 @@ export default function ClassAnalytics({locale,initialSnapshots=history,initialA
  useEffect(()=>{if(navigationRequest>0)reveal(resultRef.current)},[navigationRequest]);
  function choose(id:ModuleId){setActive(id);setNavigationRequest(n=>n+1);}
  return <section className={styles.panel} aria-label={t.title}>
-  <div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker} lang="en">DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>Everloot · CC BY-SA 4.0 / Talents Forever · CC BY 4.0</span></div></div>
+  {!standalone&&<div className={styles.hero}><div className={styles.heroCopy}><span className={styles.kicker} lang="en">DUNGEON DIARIES / WORLD OF WARCRAFT FOREVER</span><h2>{t.title}</h2><p>{t.intro}</p><span className={styles.snapshot}>Everloot · CC BY-SA 4.0 / Talents Forever · CC BY 4.0</span></div></div>}
   <div ref={navRef} tabIndex={-1} className={styles.moduleGrid} role="group" aria-label={t.navigation}>{modules.map(m=>{const Icon=m.icon;return <button key={m.id} type="button" aria-pressed={active===m.id} aria-controls={panelId} onClick={()=>choose(m.id)}><Icon size={22} aria-hidden="true"/><strong>{m.title[locale]}</strong><span>{m.desc[locale]}</span><ArrowDown className={styles.moduleArrow} size={16} aria-hidden="true"/></button>})}</div>
   <section id={panelId} ref={resultRef} tabIndex={-1} aria-labelledby={headingId} className={styles.resultPanel}>
    <div className={styles.resultHeader}><div><p className={styles.kicker}>{active==="talents"?"Talents Forever · CC BY 4.0":t.sample}</p><h3 id={headingId}>{selected.title[locale]}</h3></div><button type="button" className={styles.backModules} onClick={()=>reveal(navRef.current)}><ArrowUp size={15} aria-hidden="true"/>{t.back}</button></div>
