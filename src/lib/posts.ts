@@ -4,54 +4,11 @@ import matter from 'gray-matter';
 import { Post } from './types';
 import { isoContentDate } from './seo';
 
+// Editorial files are read-only for the lifetime of a deployed function.
+// Keep development reads live and isolate caller mutations from cached data.
+const catalog = new Map<"oyun" | "gundem", Post[]>();
 export function getAllPosts(): Post[] {
-  const contentDirs = ['oyun'];
-  const allPosts: Post[] = [];
-
-
-  for (const dir of contentDirs) {
-    const fullPath = path.join(process.cwd(), 'content', dir);
-    if (!fs.existsSync(fullPath)) continue;
-
-    const files = fs.readdirSync(fullPath).filter(f => f.endsWith('.md'));
-
-    for (const filename of files) {
-      const slug = filename.replace(/\.md$/, '');
-      const filePath = path.join(fullPath, filename);
-      const fileContent = fs.readFileSync(filePath, 'utf8');
-      const { data, content } = matter(fileContent);
-
-
-      allPosts.push({
-        slug,
-        content,
-        metadata: {
-          title: data.title,
-          date: isoContentDate(data.publishedAt) ?? isoContentDate(data.date) ?? '',
-          publishedAt: isoContentDate(data.publishedAt),
-          updatedAt: isoContentDate(data.updatedAt),
-          patchHistory: Array.isArray(data.patchHistory) ? data.patchHistory : undefined,
-          eventDate: isoContentDate(data.eventDate),
-          tags: data.tags || [],
-          category: data.category || '',
-          coverImage: data.coverImage || '',
-          readingTime: data.readingTime || '',
-          type: dir === 'gundem' ? 'gundem' : 'oyun',
-          summary: typeof data.summary === "string" ? data.summary : "",
-            featured: data.featured || false,
-        },
-      });
-    }
-  }
-
-  return allPosts.sort((a, b) => {
-    const dateA = Date.parse(a.metadata.date || '');
-    const dateB = Date.parse(b.metadata.date || '');
-    if (isNaN(dateA)) return 1;
-    if (isNaN(dateB)) return -1;
-    return dateB - dateA;
-  });
-  
+  return getAllPostsByType("oyun");
 }
 
 export function getPostBySlug(slug: string): Post | null {
@@ -90,7 +47,17 @@ export function getPostBySlug(slug: string): Post | null {
 
 /** Sadece tek bir klasörden (oyun | gundem) okur ve tarihine göre sıralar */
 export function getAllPostsByType(type: 'oyun' | 'gundem'): Post[] {
-  const dir = type; // klasör adıyla birebir
+  if (process.env.NODE_ENV !== "production") return readCatalog(type);
+  let posts = catalog.get(type);
+  if (!posts) {
+    posts = readCatalog(type);
+    catalog.set(type, posts);
+  }
+  return structuredClone(posts);
+}
+
+function readCatalog(type: "oyun" | "gundem"): Post[] {
+  const dir = type;
   const all: Post[] = [];
 
   const fullPath = path.join(process.cwd(), 'content', dir);

@@ -161,3 +161,13 @@ export function articleSchema({ post, title, description, locale, path, breadcru
 export function serializeJsonLd(value: unknown): string {
   return JSON.stringify(value).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
 }
+
+export function gamesIndexMetadata(locale:Locale): Metadata {
+  const paths={tr:"/oyun",en:"/en/games",de:"/de/spiele"};
+  const [title,description]={
+    tr:["Oyunlar ve RPG rehberleri","WoW Forever, Diablo IV ve Baldur’s Gate 3 için oyun haberlerini, sınıf analizlerini, dungeon ve raid rehberlerini keşfet."],
+    en:["Games and RPG guides","Explore WoW Forever, Diablo IV and Baldur’s Gate 3 news, class analysis, dungeon guides and raid strategies."],
+    de:["Spiele und RPG-Guides","Entdecke News, Klassenanalysen, Dungeon-Guides und Raidstrategien zu WoW Forever, Diablo IV und Baldur’s Gate 3."]
+  }[locale];
+  return pageMetadata({locale,title,description,path:paths[locale],languages:paths});
+}

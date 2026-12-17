@@ -30,22 +30,34 @@ body .dd-warcraft-catalog .dd-content-switch.dd-wow-scrollnav{background:transpa
 /* Desktop menu spacing, with a tighter fit near the mobile breakpoint. */
 @media (min-width:1280px) and (max-width:1399px){body .dd-header .dd-liquid-nav{gap:16px}}
 
+body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)){
+ --ds-page-max:1376px;
+ --ds-game-width:min(var(--ds-page-max),calc(100% - 2 * var(--ds-gutter)));
+ --ds-game-gap:40px;
+ --ds-game-header:80px;
+ --ds-game-card:18px;
+ --ds-game-edge:1px solid #ffffff26;
+ --ds-game-panel:linear-gradient(125deg,#28343ee8,#151b24ed);
+ --ds-game-gold:linear-gradient(110deg,#efd39e,#d5b074);
+}
+body .dd-shell:is(.hp,.hp-reader,.dd-games-index){width:var(--ds-game-width);max-width:var(--ds-page-max);padding-inline:0}
+body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)) .dd-footer.dd-footer-compact{padding-inline:0}
+body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)) .dd-footer .dd-footer-shell{box-sizing:border-box;width:var(--ds-game-width);max-width:var(--ds-page-max);margin-inline:auto}
+body .dd-shell.hp .hp-nav{top:calc(var(--ds-game-header) + 4px)}
+body .dd-shell.hp :is(#articles,#analytics,#builds,#explore,#season,#editions,#analysis-result){scroll-margin-top:calc(var(--ds-game-header) + 98px)}
+body .hp-reader .dd-reader-nav{top:calc(var(--ds-game-header) + 16px)}
+@media(max-width:640px){body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)){--ds-game-header:76px}}
+.dd-ui-hint{position:fixed;z-index:100;inset:auto;max-width:min(340px,calc(100vw - 24px));padding:9px 13px;border-radius:var(--ds-radius-md);background:#111923;color:#f4eee3;border:1px solid #ffffff38;box-shadow:0 8px 24px #0005;font:500 14px/1.45 var(--ds-font-body);pointer-events:none;overflow-wrap:anywhere}
+.dd-ui-hint[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.dd-shell:is(.hp,.hp-reader,.dd-games-index) :is(a,button,img,.dd-guide-card){transition:none;animation:none;scroll-behavior:auto}}
 
-/* Integrated Hybrid Portal preview — preserve existing artwork, spoiler and signature interactions. */
+/* Preserve validated realm discovery styles independently of game layouts. */
 :root{
  --dd-preview-safe:min(1376px,calc(100% - 2 * var(--ds-gutter)));
  --dd-preview-surface:var(--dd-surface);--dd-preview-raised:var(--dd-raised);
  --dd-preview-ink:var(--dd-ink);--dd-preview-muted:var(--dd-muted);
  --dd-preview-edge:var(--dd-border);--dd-preview-accent:var(--dd-gold);
 }
-body :is(.dd-games-discovery,.dd-realms-discovery,.dd-game-portal){width:min(1440px,100%);max-width:1440px;padding-inline:var(--ds-gutter);box-sizing:border-box}
-body :is(.dd-games-discovery,.dd-realms-discovery,.dd-hybrid-portal) > :is(.dd-breadcrumbs,.dd-hub-grid,.dd-content-catalog,.dd-page-head,.dd-realm-library){width:100%;max-width:none;margin-inline:0;min-width:0}
-body :is(.dd-games-discovery,.dd-realms-discovery) .dd-page-head{padding:32px 0 24px}
-body :is(.dd-games-discovery,.dd-realms-discovery) .dd-page-head h1{font-size:clamp(32px,4vw,54px);line-height:1.15}
-body .dd-games-discovery>.dd-hub-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-body .dd-games-discovery>.dd-hub-grid>.dd-hub-card:nth-child(n){grid-column:span 2;min-height:175px;height:auto;aspect-ratio:2/1;border-radius:18px}
-body .dd-games-discovery>.dd-hub-grid>.dd-hub-card:first-child{grid-column:span 4;aspect-ratio:2.6/1}
-body .dd-games-discovery>.dd-hub-grid>.dd-hub-card:nth-child(2){grid-column:span 2;aspect-ratio:auto}
 body .dd-realms-discovery>.dd-hub-grid{gap:20px}
 .dd-realm-library{margin-top:48px}
 .dd-realm-poster-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
@@ -56,78 +68,12 @@ body .dd-realms-discovery>.dd-hub-grid{gap:20px}
 .dd-realm-poster-copy h3{font-size:21px;line-height:1.25;overflow-wrap:anywhere;margin:0}
 .dd-realm-poster-copy svg{color:var(--dd-preview-accent)}
 .dd-realm-poster:hover,.dd-realm-poster:focus-visible{border-color:var(--dd-preview-accent)}
-body .dd-hybrid-portal .dd-warcraft-hero{width:100%;margin-inline:auto;border-radius:24px;min-height:280px}
-body .dd-hybrid-portal:has(.dd-hybrid-catalog:not([data-catalog-view="overview"])) .dd-warcraft-hero{min-height:172px;max-height:230px}
-body .dd-hybrid-catalog{padding:24px 0;background:transparent;box-shadow:none;border:0}
-body .dd-hybrid-catalog>.dd-section-head{margin-bottom:16px}
-body .dd-hybrid-catalog .dd-content-switch{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;min-width:0;scrollbar-width:thin;overscroll-behavior-inline:contain}
-body .dd-hybrid-catalog :is(.dd-tabrail,.dd-standard-tabs){border:1px solid var(--dd-preview-edge);border-radius:16px;padding:5px;background:var(--dd-preview-surface)}
-body .dd-hybrid-catalog .dd-content-switch a{flex:0 0 auto;min-height:44px;border-radius:12px;padding:10px 16px}
-body .dd-hybrid-catalog .dd-content-switch a[aria-current=page]{color:var(--hub-accent,var(--dd-gold));border-color:color-mix(in srgb,var(--hub-accent,var(--dd-gold)) 50%,transparent)}
-.dd-hybrid-overview{display:grid;gap:40px;margin-top:32px;min-width:0}
-.dd-hybrid-block{display:grid;gap:16px;min-width:0}
-.dd-hybrid-block .dd-section-head{margin:0;gap:12px;flex-wrap:wrap}
-.dd-hybrid-block .dd-section-head h2{font-size:clamp(24px,2.6vw,34px)}
-.dd-hybrid-spotlight{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px;align-items:stretch;margin:16px 0 24px}
-.dd-hybrid-spotlight>.dd-guide-grid{grid-template-columns:minmax(0,1fr)!important}
-.dd-hybrid-spotlight>.dd-warcraft-rows{display:grid;grid-template-columns:1fr;gap:12px;margin:0}
-.dd-hybrid-spotlight .dd-guide-card{height:100%;min-width:0}
-.dd-hybrid-spotlight .dd-warcraft-row{min-height:120px}
-.dd-hybrid-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.dd-hybrid-tile{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;min-width:0;padding:14px;border:1px solid var(--dd-preview-edge);background:var(--dd-preview-surface);border-radius:18px;color:var(--dd-preview-ink);text-decoration:none!important}
-.dd-hybrid-tile-art{grid-column:1/-1;height:100px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--hub-accent,var(--dd-gold)) 25%,var(--dd-preview-surface)),var(--dd-preview-raised));color:var(--hub-accent,var(--dd-gold))}
-.dd-hybrid-tile strong{display:block;font-size:18px;overflow-wrap:anywhere}
-.dd-hybrid-tile span{display:block;font-size:13px;color:var(--dd-preview-muted);margin-top:5px}
-.dd-hybrid-tile>svg{color:var(--dd-gold)}
-.dd-hybrid-tile:hover,.dd-hybrid-tile:focus-visible{border-color:var(--hub-accent,var(--dd-gold))}
-.dd-hybrid-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
-.dd-hybrid-overview .dd-dungeon-timer{width:100%;margin:0;box-shadow:0 12px 36px #0003,0 8px 30px -12px #d7b67b55}
-.dd-hybrid-catalog:not([data-catalog-view="overview"])>.dd-guide-grid,.dd-hybrid-block>.dd-guide-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-body :is(.dd-hybrid-catalog,.dd-games-discovery,.dd-universe-editorial) .dd-filter{border:1px solid var(--dd-preview-edge);border-radius:16px;padding:12px;gap:10px;background:var(--dd-preview-surface)}
-body :is(.dd-hybrid-catalog,.dd-games-discovery,.dd-universe-editorial) .dd-filter :is(select,.dd-search){min-height:44px;border-radius:12px;min-width:0}
-body :is(.dd-hybrid-catalog,.dd-games-discovery,.dd-universe-editorial) .dd-filter input{min-width:0;max-width:100%}
-body .dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(0,1fr) minmax(240px,320px);max-width:1180px;gap:28px;align-items:start}
-body .dd-editorial-reader .dd-reader-nav{grid-column:2;grid-row:1;border-radius:18px}
-body .dd-editorial-reader .dd-reader-body{grid-column:1;grid-row:1;min-width:0;border-radius:18px;overflow-wrap:anywhere}
-body .dd-editorial-reader .dd-reader-cover{border-radius:20px}
-body .dd-editorial-reader .dd-reader-body :is(img,video){max-width:100%;height:auto}
-body .dd-editorial-reader .dd-reader-body pre{max-width:100%;overflow-x:auto}
-body .dd-hybrid-catalog .dd-dungeon-layout{min-width:0}
-body .dd-hybrid-catalog .dd-dungeon-card{border-radius:16px}
-@media(max-width:1024px){
- body .dd-games-discovery>.dd-hub-grid>.dd-hub-card:nth-child(n){grid-column:span 3;aspect-ratio:2/1}
- body .dd-games-discovery>.dd-hub-grid>.dd-hub-card:first-child{grid-column:1/-1}
- .dd-realm-poster-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
- .dd-hybrid-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- body .dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(0,1fr) minmax(200px,260px)}
-}
-@media(max-width:767px){
- body :is(.dd-games-discovery,.dd-realms-discovery,.dd-game-portal){width:calc(100% - 32px);padding-inline:0}
- body :is(.dd-games-discovery,.dd-realms-discovery) .dd-page-head{padding:20px 0}
- body .dd-games-discovery>.dd-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
- body .dd-games-discovery>.dd-hub-grid>.dd-hub-card:nth-child(n){grid-column:span 1;min-height:148px;aspect-ratio:auto}
- body .dd-games-discovery>.dd-hub-grid>.dd-hub-card:first-child{grid-column:1/-1;min-height:200px}
- body .dd-games-discovery .dd-hub-info{padding:12px}
- body .dd-games-discovery .dd-hub-info h3{font-size:18px;overflow-wrap:anywhere}
- body .dd-games-discovery .dd-hub-info p{display:none}
- .dd-realm-poster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+body .dd-realms-discovery{width:min(1440px,100%);max-width:1440px;padding-inline:var(--ds-gutter);box-sizing:border-box}
+body .dd-realms-discovery > :is(.dd-breadcrumbs,.dd-hub-grid,.dd-page-head,.dd-realm-library){width:100%;max-width:none;margin-inline:0;min-width:0}
+body .dd-realms-discovery .dd-page-head{padding:32px 0 24px}
+body .dd-realms-discovery .dd-page-head h1{font-size:clamp(32px,4vw,54px);line-height:1.15}
+@media(max-width:1024px){.dd-realm-poster-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:767px){body .dd-realms-discovery{width:calc(100% - 32px);padding-inline:0}body .dd-realms-discovery .dd-page-head{padding:20px 0} .dd-realm-poster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
  .dd-realm-poster-copy{padding:12px}
- .dd-realm-poster-copy h3{font-size:17px}
- .dd-hybrid-overview{gap:32px}
- .dd-hybrid-spotlight{grid-template-columns:1fr;gap:12px}
- .dd-hybrid-feature-grid{gap:12px}
- .dd-hybrid-tile{padding:10px}
- .dd-hybrid-tile-art{height:84px}
- .dd-hybrid-tile strong{font-size:16px}
- .dd-hybrid-tile span{font-size:12px}
- .dd-hybrid-tools,.dd-hybrid-catalog:not([data-catalog-view="overview"])>.dd-guide-grid,.dd-hybrid-block>.dd-guide-grid{grid-template-columns:1fr}
- body .dd-hybrid-portal .dd-warcraft-hero{min-height:220px;border-radius:20px}
- body .dd-hybrid-portal:has(.dd-hybrid-catalog:not([data-catalog-view="overview"])) .dd-warcraft-hero{min-height:150px;max-height:none}
- body .dd-hybrid-catalog{padding-inline:0!important}
- body .dd-hybrid-catalog .dd-content-switch a{padding-inline:12px}
- body .dd-editorial-reader .dd-reader-layout{grid-template-columns:minmax(0,1fr);gap:16px}
- body .dd-editorial-reader .dd-reader-nav,body .dd-editorial-reader .dd-reader-body{grid-column:1;grid-row:auto}
- body .dd-editorial-reader .dd-reader-nav{position:relative;top:auto;max-height:220px}
- body .dd-editorial-reader .dd-reader-body{padding-inline:12px}
-}
-@media(prefers-reduced-motion:reduce){.dd-realm-poster *,.dd-hybrid-tile *{transition:none!important}}
+ .dd-realm-poster-copy h3{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.dd-realm-poster *{transition:none!important}}
