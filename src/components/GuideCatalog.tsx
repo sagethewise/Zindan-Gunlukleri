@@ -1,16 +1,14 @@
 "use client";
-import {BuildPatchBadge} from "./BuildPatchStatus";
 import {useEffect,useMemo,useRef,useState,useSyncExternalStore} from "react";
 import {usePathname} from "next/navigation";
-import {Search,BookOpen,Newspaper,ScrollText,Swords,BarChart3,Scale,PawPrint,Compass,ArrowUpRight,ChevronLeft,ChevronRight,Castle} from "lucide-react";
+import {Search,BookOpen,Newspaper,ScrollText,Swords,BarChart3,ArrowUpRight,ChevronLeft,ChevronRight,Castle} from "lucide-react";
 import Link from "next/link";
-import Image from "next/image";
-import {localizedPath,messages,type Locale} from "@/lib/i18n";
+import {messages,type Locale} from "@/lib/i18n";
 import {designText,hubs,findHub,wowEditions} from "@/lib/game-hubs";
 import type {PostSummary} from "@/lib/types";
 import {tagSearchText} from "@/lib/tag-translations";
 import {guideTranslation} from "@/lib/guide-translations";
-import {catalogQueryString,contentInView,contentLabel,contentText,contentViews,isGossip,foreverNewsPriority,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
+import {catalogQueryString,contentInView,contentText,contentViews,isGossip,foreverNewsPriority,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
 import GuideCards from "./GuideCards";
 import {CATALOG_CARD_SIZES} from "@/lib/image-sizes";
 import dynamic from "next/dynamic";
@@ -28,8 +26,6 @@ function subscribe(listener:()=>void) {
 }
 const currentSearch=()=>window.location.search.slice(1);
 const tabIcons={guides:BookOpen,news:Newspaper,lore:ScrollText,"class-insights":Swords};
-const analysisSlugs=["wow-forever-class-population-december-2026","wow-forever-rogue-mage-warlock-analysis","wow-forever-hunter-level-60-paradox","wow-forever-leveling-class-analysis","wow-forever-casual-class-analysis","wow-forever-hybrid-class-comparison","wow-forever-endgame-class-outlook"];
-const analysisIcons=[BarChart3,Scale,PawPrint,BarChart3,Compass,Scale,Swords];
 const guideTopics=["all","legacy","reputation","professions","class","camping","dungeons"] as const;
 type GuideTopic=typeof guideTopics[number];
 const topicLabels={
@@ -39,7 +35,6 @@ const topicLabels={
 } as const;
 const topicTags:Record<Exclude<GuideTopic,"all">,string[]>={legacy:["legacy","legacy system"],reputation:["reputation"],professions:["professions","profession","crafting"],class:["class","classes","class insights","class analysis","build","builds","leveling","druid","hunter","mage","paladin","priest","rogue","shaman","warlock","warrior"],camping:["camping","camp"],dungeons:["dungeon","dungeons"]};
 function inGuideTopic(p:PostSummary,topic:GuideTopic){return topic==="all"||(p.metadata.tags??[]).some(tag=>topicTags[topic].includes(tag.toLowerCase()))}
-function PortalRows({posts,locale}:{posts:PostSummary[];locale:Locale}){return <div className="dd-warcraft-rows">{posts.map(p=>{const t=guideTranslation(p,locale),index=analysisSlugs.indexOf(p.slug),Icon=index<0?ArrowUpRight:analysisIcons[index];return <Link key={p.slug} href={localizedPath(locale,"games",p.slug)} className="dd-warcraft-row group"><div className="dd-warcraft-row-art">{p.metadata.coverImage?<Image src={p.metadata.coverImage} alt="" fill sizes="(max-width:400px) calc(100vw - 48px), (max-width:700px) 34vw, (max-width:767px) 32vw, (max-width:1285px) 28vw, 360px" className="object-cover"/>:<div className="dd-image-fallback">DD</div>}</div><div className="dd-warcraft-row-copy"><span className="dd-warcraft-row-kind"><Icon size={17} aria-hidden="true"/>{contentLabel(p,locale)}</span><h3>{t.title}</h3><BuildPatchBadge post={p} locale={locale}/><p>{t.summary.replace(/\*\*/g,"")}</p><time dateTime={p.metadata.date}>{new Date(p.metadata.date).toLocaleDateString(locale,{day:"numeric",month:"short",year:"numeric"})}</time></div><Icon className="dd-warcraft-watermark" size={100} aria-hidden="true"/></Link>})}</div>}
 
 export default function GuideCatalog({posts,locale,hubId,query={},compactHub=false,embedded=false}:{embedded?:boolean;compactHub?:boolean;posts:PostSummary[];locale:Locale;hubId?:string;query?:CatalogQuery}){
  const pathname=usePathname(),initialSearch=catalogQueryString(query);
@@ -84,7 +79,7 @@ export default function GuideCatalog({posts,locale,hubId,query={},compactHub=fal
  function update(values:Record<string,string|null>,replace=false){
   const url=new URL(window.location.href);
   if(compactHub&&!hubId)url.searchParams.set("scope","catalog");
-  if((!portal||embedded)&&!("page" in values))url.searchParams.delete("page");
+  if(!("page" in values))url.searchParams.delete("page");
   for(const [key,value] of Object.entries(values)){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key)}
   window.history[replace?"replaceState":"pushState"](window.history.state,"",url.pathname+url.search+url.hash);
   window.dispatchEvent(new Event("dd-catalog-change"));
@@ -100,7 +95,7 @@ export default function GuideCatalog({posts,locale,hubId,query={},compactHub=fal
   {showTopics&&<div className="dd-forever-quick-topics" role="group" aria-label={topics.label}>{guideTopics.map(topic=><button type="button" key={topic} aria-pressed={guideTopic===topic} onClick={()=>update({view:"guides",guideKind:null,guideTopic:topic==="all"?null:topic})}>{topics[topic]}<span>{topicPool.filter(p=>inGuideTopic(p,topic)).length}</span></button>)}</div>}
   <div className="dd-filter">{showLoreTopics&&<select aria-label={loreLabels.label} value={loreTopic} onChange={e=>update({loreTopic:e.target.value==="all"?null:e.target.value})}><option value="all">{loreLabels.all}</option>{availableLoreTopics.map(topic=><option key={topic} value={topic}>{loreLabels[topic]}</option>)}</select>}{parentWow&&!wow&&<select aria-label={d.filter} value={editionFilter?.edition??""} onChange={e=>update({edition:e.target.value||null,view:"news",q:null,gossip:null})}><option value="">{m.all}</option>{wowEditions.map(e=><option key={e.id} value={e.edition}>{e.name}</option>)}</select>}{wow&&view==="guides"&&!(embedded&&activeView==="class-insights")&&<select aria-label={guideCopy.all} value={guideKind} onChange={e=>update({view:"guides",guideKind:e.target.value==="all"?null:e.target.value,guideTopic:null})}><option value="all">{guideCopy.all}</option><option value="guides">{guideCopy.guides}</option><option value="insights">{guideCopy.insights}</option></select>}<label className="dd-search"><Search size={18}/><input aria-label={copy.search} placeholder={copy.search} value={search} onChange={e=>update({q:e.target.value||null},true)}/></label>{!hubId&&!compactHub&&<select aria-label={d.filter} value={filter} onChange={e=>update({game:e.target.value||null,view:allGames?null:view,gossip:gossipOnly?"1":null})}><option value="">{m.all}</option>{hubs.filter(h=>h.slugs.length).map(h=><option key={h.id} value={h.id}>{h.name}</option>)}</select>}<select aria-label={d.latest} value={sort} onChange={e=>update({sort:e.target.value==="newest"?null:e.target.value})}><option value="newest">{d.latest}</option><option value="oldest">{d.oldest}</option></select>{view==="news"&&hasGossip&&<label className="dd-gossip-filter"><input type="checkbox" checked={gossipOnly} onChange={e=>update({view:"news",gossip:e.target.checked?"1":null})}/>{copy.onlyGossip}</label>}</div>
   {showTopics&&(guideTopic!=="all"||search||guideKind!=="all"||sort==="oldest")&&<button type="button" className="dd-text-link dd-topic-reset" onClick={()=>update({q:null,sort:null,guideKind:null,guideTopic:null,view:"guides"})}>{copy.reset}</button>}
-  {filtered.length?(portal&&!embedded?<PortalRows posts={filtered} locale={locale}/>:<><GuideCards spoilerMode={compactHub} posts={filtered.slice((page-1)*perPage,page*perPage)} locale={locale} imageSizes={CATALOG_CARD_SIZES}/>
+  {filtered.length?(<><GuideCards spoilerMode={compactHub} posts={filtered.slice((page-1)*perPage,page*perPage)} locale={locale} imageSizes={CATALOG_CARD_SIZES}/>
  {pages>1&&<nav className="gd-pages" aria-label={copy.all}>
  <button disabled={page<=1} aria-label={{tr:"Önceki sayfa",en:"Previous page",de:"Vorherige Seite"}[locale]} onClick={()=>go(page-1)}><ChevronLeft size={16}/></button>
  {Array.from({length:pages},(_,i)=>i+1).filter(n=>n===1||n===pages||Math.abs(n-page)<=1).map((n,i,ns)=><span key={n} style={{display:"flex",alignItems:"center",gap:5}}>{i>0&&ns[i-1]+1<n&&"…"}<button aria-current={n===page?"page":undefined} onClick={()=>go(n)}>{n}</button></span>)}

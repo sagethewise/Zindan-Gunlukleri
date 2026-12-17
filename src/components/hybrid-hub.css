@@ -139,7 +139,7 @@
 .hp-detail #articles .raid-primary{position:static;display:flex;align-items:center;justify-content:space-between;background:#ffffff08;border:var(--ig-edge);border-radius:12px;margin-top:auto;color:var(--ig-gold);padding:12px 16px}
 .hp-detail #articles .raid-primary:after{position:absolute;inset:0;content:"";z-index:2;border-radius:var(--ds-game-card,18px)}
 .hp-detail #articles .raid-primary:focus-visible:after{box-shadow:inset 0 0 0 3px var(--ig-gold)}
-.hp-detail #articles :is(.raid-hero,.dd-dungeon-hero){padding:clamp(18px,3vw,38px);border-radius:22px;border:var(--ig-edge);background:linear-gradient(105deg,#102028fa,#102128dd 52%,#10141a99),url('/images/wow1.jpeg') center/cover}
+.hp-detail #articles :is(.raid-hero,.dd-dungeon-hero){padding:clamp(18px,3vw,38px);border-radius:22px;border:var(--ig-edge);background:linear-gradient(105deg,#102028fa,#102128dd 52%,#10141a99),url('/images/games/wow1.webp') center/cover}
 .hp-detail #articles :is(.dd-dungeon-status,.ig-faction){display:inline-flex;align-items:center;padding:6px 12px;margin:12px 8px 0 0;font-size:13px;color:var(--tone);border:var(--ig-edge);border-radius:24px;background:#101921bd}
 .hp-detail #articles :is(.raid-tabs,.dd-dungeon-detail-tabs){display:flex;flex-wrap:nowrap;overflow-x:auto;padding:7px;gap:6px;border:var(--ig-edge);border-radius:var(--ds-game-card,18px);background:#18212bec;margin:22px 0;scrollbar-width:thin;max-width:100%}
 .hp-detail #articles :is(.raid-tabs,.dd-dungeon-detail-tabs) button{flex:1 0 auto;white-space:nowrap;font-size:14px}

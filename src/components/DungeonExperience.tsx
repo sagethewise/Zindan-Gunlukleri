@@ -125,7 +125,7 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  const action=parent?t.choose:classic?t.dungeons:copy.all;
  return <div id="overview" className="dd-shell hp hp-library" style={{"--tone":hub.accent} as CSSProperties}>
  <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
- <header className="hp-hero"><Image src={edition?"/images/wow1.jpeg":hub.image} fill priority alt="" sizes="(max-width:1440px) 100vw,1376px" className={hub.id==="magic-the-gathering"?"hp-emblem":""}/>
+ <header className="hp-hero"><Image src={edition?"/images/games/wow1.webp":hub.image} fill priority alt="" sizes="(max-width:1440px) 100vw,1376px" className={hub.id==="magic-the-gathering"?"hp-emblem":""}/>
  <div><small>{gameType[hub.id]||"MMORPG"} / {world[hub.id]||"Azeroth"}</small><h1>{title}</h1><p>{hub.text[locale]}</p>
  <div className="hp-actions"><Link href={jump}>{action} →</Link>
  {edition?<Link href={localizedPath(locale,"games","hub/world-of-warcraft")}>{t.choose} →</Link>:parent?<Link href="https://everpath.zindangunlukleri.com/">Everpath ↗</Link>:<Link href={localizedPath(locale,"games")}>{messages[locale].games} →</Link>}</div></div></header>
