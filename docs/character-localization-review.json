@@ -387,5 +387,23 @@
       "Browser and build tests"
     ],
     "routeMetadataIntegrated": true
+  },
+  "qaPass4": {
+    "scope": "Static responsive and accessibility audit of character-specific components",
+    "changes": [
+      "1440px character reader safe area; isolated from existing Hogwarts animation and other reader layouts",
+      "Auto-fill grid avoids stretched last-page cards",
+      "Compact mobile card sizing with adaptive content height and 360px breakpoint",
+      "Pager focus and mobile target improvements",
+      "Responsive portrait size hints",
+      "Scoped spoiler container spacing and wrapping"
+    ],
+    "pending": [
+      "Figma comparison",
+      "Browser screenshot and responsive verification",
+      "Dark/light mode computed contrast",
+      "Build verification",
+      "Tooltip behaviour and Hogwarts animation regression tests"
+    ]
   }
 }
