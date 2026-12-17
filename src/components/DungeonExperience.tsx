@@ -12,7 +12,7 @@ import GamesDiscovery from "./GamesDiscovery";
 import GuideCatalog from "./GuideCatalog";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
-import {CONTENT_IMAGE_SIZES} from "@/lib/image-sizes";
+import {contentKind,contentText,contentViews} from "@/lib/content-kind";
 import {isGuide,isNews,foreverNewsPriority,type CatalogQuery} from "@/lib/content-kind";
 import {dungeons} from "@/lib/forever-dungeons";
 import HomeMotion from "./HomeMotion";
@@ -95,7 +95,7 @@ const editionCopy={
 } as const;
 function WowEditionCards({locale}:{locale:Locale}){
  const t=editionCopy[locale];
- return <section className="dd-section dd-edition-section" aria-labelledby="dd-edition-heading"><div className="dd-section-head"><h2 id="dd-edition-heading">{t.choose}</h2></div><div className="dd-edition-grid">{wowEditions.map(e=><Link key={e.id} href={localizedPath(locale,"games","hub/"+e.id)} className={"dd-edition-card dd-edition-"+e.edition} style={{"--edition-accent":e.accent} as CSSProperties}><div className="dd-edition-art"><EditionLogo edition={e.edition} scope="picker"/></div><div className="dd-edition-card-body"><span className="dd-kicker">{e.subtitle}</span><h3>{e.name}</h3><p>{e.text[locale]}</p><span className="dd-edition-cta">{t.explore}<ArrowRight size={16}/></span></div></Link>)}</div></section>;
+ return <section id="editions" className="dd-section dd-edition-section" aria-labelledby="dd-edition-heading"><div className="dd-section-head"><h2 id="dd-edition-heading">{t.choose}</h2></div><div className="dd-edition-grid">{wowEditions.map(e=><Link key={e.id} href={localizedPath(locale,"games","hub/"+e.id)} className={"dd-edition-card dd-edition-"+e.edition} style={{"--edition-accent":e.accent} as CSSProperties}><div className="dd-edition-art"><EditionLogo edition={e.edition} scope="picker"/></div><div className="dd-edition-card-body"><span className="dd-kicker">{e.subtitle}</span><h3>{e.name}</h3><p>{e.text[locale]}</p><span className="dd-edition-cta">{t.explore}<ArrowRight size={16}/></span></div></Link>)}</div></section>;
 }
 function EditionSharedLinks({locale}:{locale:Locale}){
  const t=editionCopy[locale],parent=localizedPath(locale,"games","hub/world-of-warcraft");
@@ -108,26 +108,39 @@ function ClassicReferences({locale}:{locale:Locale}){
 
 export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query?:CatalogQuery}){
  const posts=getAllPostsByType("oyun").filter(p=>(hub.slugs as readonly string[]).includes(p.slug));
- const warcraft=hub.id==="world-of-warcraft",edition=wowEditionForHub(hub.id),t=editionCopy[locale];
- const legacyView=typeof query.view==="string"&&["guides","news","lore","class-insights","class-analytics","raid-guides","dungeon-guides"].includes(query.view);
- if(["world-of-warcraft-forever","diablo-iv","baldurs-gate-3"].includes(hub.id)){
-  return <HybridHub hub={hub} locale={locale} query={query} posts={posts.map(({slug,metadata})=>({slug,metadata}))}/>;
- }
- if(warcraft&&!legacyView)return <div className="dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-wow-picker" style={{"--hub-accent":hub.accent} as CSSProperties}><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/><header className="dd-page-head dd-wow-picker-head"><h1>{hub.name}</h1><p>{hub.text[locale]}</p></header><WowEditionCards locale={locale}/><EditionSharedLinks locale={locale}/></div>;
- return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal"+(edition?" dd-edition-page dd-edition-"+edition.edition:"")} style={{"--hub-accent":hub.accent,"--edition-accent":hub.accent} as CSSProperties}>
-  <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
-  <section className={"dd-warcraft-hero"+(edition?" dd-edition-hero":"")} aria-labelledby="game-hub-title">
-   {edition?<div className="dd-edition-hero-art" aria-hidden="true"><EditionLogo edition={edition.edition} scope="hero"/></div>:warcraft?<div className="dd-warcraft-hero-scene" aria-hidden="true"><div className="dd-warcraft-faction alliance"/><div className="dd-warcraft-faction horde"/></div>:<div className="dd-portal-art" aria-hidden="true"><Image priority src={hub.image} alt="" fill sizes={CONTENT_IMAGE_SIZES} className="object-cover"/></div>}
-   <div className="dd-warcraft-hero-center">
-    {warcraft&&<div className="dd-warcraft-logo" aria-hidden="true"/>}
-    <h1 id="game-hub-title" className={warcraft?"sr-only":"dd-portal-title"}>{hub.name}</h1>
-    <p className="dd-warcraft-brand" lang="en">DUNGEON DIARIES</p><p className="dd-warcraft-subtitle">{hub.text[locale]}</p>
-    {(warcraft||edition?.edition==="forever")&&<a className="dd-warcraft-everpath" href="https://everpath.zindangunlukleri.com/" target="_blank" rel="noopener noreferrer">{({tr:"Everpath’i aç",en:"Open Everpath",de:"Everpath öffnen"}[locale])}<ArrowUpRight size={15}/></a>}
-   </div>
-  </section>
-  {warcraft&&<Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>← {t.choose}</Link>}
-  {edition?.edition==="retail"&&<p className="dd-edition-note">{t.retailNote}</p>}
-  {edition?.edition==="classic"&&!posts.length?<ClassicReferences locale={locale}/>:<GuideCatalog posts={posts.map(({slug,metadata})=>({slug,metadata}))} locale={locale} hubId={hub.id} query={query}/>}
-  {edition&&<EditionSharedLinks locale={locale}/>}
+ const summaries=posts.map(({slug,metadata})=>({slug,metadata}));
+ if(["world-of-warcraft-forever","diablo-iv","baldurs-gate-3"].includes(hub.id))return <HybridHub hub={hub} locale={locale} query={query} posts={summaries}/>;
+ const parent=hub.id==="world-of-warcraft",edition=wowEditionForHub(hub.id),classic=edition?.edition==="classic";
+ const t=editionCopy[locale],copy=contentText[locale];
+ const label=(tr:string,en:string,de:string)=>({tr,en,de}[locale]);
+ const root=localizedPath(locale,"games","hub/"+hub.id);
+ const view=typeof query.view==="string"?query.view:"";
+ const special=parent&&["class-analytics","raid-guides","dungeon-guides","class-insights"].includes(view);
+ const sections=contentViews.filter(v=>summaries.some(p=>contentKind(p)===v));
+ const gameType:Record<string,string>={"diablo-v":"ARPG","path-of-exile":"ARPG","magic-the-gathering":"TCG",divinity:"CRPG","dungeons-dragons":"TTRPG","world-of-darkness":"TTRPG","elder-scrolls":"RPG"};
+ const world:Record<string,string>={"diablo-v":"Sanctuary","path-of-exile":"Wraeclast","magic-the-gathering":label("Çoklu Evren","Multiverse","Multiversum"),divinity:"Rivellon","dungeons-dragons":"Forgotten Realms","world-of-darkness":"World of Darkness","elder-scrolls":"Tamriel"};
+ const title=edition?.edition==="retail"?"WoW Midnight":hub.name;
+ const latest=summaries.length>=4&&!parent&&!view?summaries.slice(0,3):[];
+ const jump=parent?"#editions":"#articles";
+ const action=parent?t.choose:classic?t.dungeons:copy.all;
+ return <div id="overview" className="dd-shell hp hp-library" style={{"--tone":hub.accent} as CSSProperties}>
+ <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
+ <header className="hp-hero"><Image src={edition?"/images/wow1.jpeg":hub.image} fill priority alt="" sizes="(max-width:1440px) 100vw,1376px" className={hub.id==="magic-the-gathering"?"hp-emblem":""}/>
+ <div><small>{gameType[hub.id]||"MMORPG"} / {world[hub.id]||"Azeroth"}</small><h1>{title}</h1><p>{hub.text[locale]}</p>
+ <div className="hp-actions"><Link href={jump}>{action} →</Link>
+ {edition?<Link href={localizedPath(locale,"games","hub/world-of-warcraft")}>{t.choose} →</Link>:parent?<Link href="https://everpath.zindangunlukleri.com/">Everpath ↗</Link>:<Link href={localizedPath(locale,"games")}>{messages[locale].games} →</Link>}</div></div></header>
+ <nav className="hp-nav" aria-label={title}><Link href={root+"#overview"} aria-current={!view?"page":undefined}>{label("Genel Bakış","Overview","Überblick")}</Link>
+ {parent&&<Link href="#editions">{label("Sürümler","Editions","Versionen")}</Link>}
+ {classic&&<Link href="#articles">{t.dungeons}</Link>}
+ {sections.map(v=><Link key={v} aria-current={view===v?"page":undefined} href={root+"?view="+v+"#articles"}>{copy[v]}</Link>)}
+ </nav>
+ <div className="hp-meta"><b><small>{label("Tür","Genre","Genre")}</small>{gameType[hub.id]||"MMORPG"}</b><b><small>{label("Dünya","World","Welt")}</small>{world[hub.id]||"Azeroth"}</b>
+ {parent?<b><small>{label("Sürümler","Editions","Versionen")}</small>Forever · Midnight · Classic</b>:classic?<b><small>{label("Seviye","Level","Stufe")}</small>1–60</b>:<b><small>{copy.all}</small>{posts.length}</b>}
+ <Link href={localizedPath(locale,"games")}>{messages[locale].games} →</Link></div>
+ {parent&&<WowEditionCards locale={locale}/>}
+ {latest.length>0&&<section><header><h2>{label("Öne çıkanlar","Highlights","Im Fokus")}</h2></header><div className="hp-news">{latest.map((p,i)=><Link key={p.slug} href={localizedPath(locale,"games",p.slug)}><span><Image src={p.metadata.coverImage||hub.image} alt="" fill sizes={i?"180px":"840px"}/></span><div><small>{copy[contentKind(p)]}</small><h3>{guideTranslation(p,locale).title}</h3><em>{t.explore} →</em></div></Link>)}</div></section>}
+ {classic&&!posts.length?<ClassicReferences locale={locale}/>:posts.length>0&&<div className={special?"hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever":"dd-games-index hp-list"}>
+ <GuideCatalog key={view} posts={summaries} locale={locale} hubId={hub.id} embedded={special} compactHub={!special} query={query}/></div>}
+ {edition&&<EditionSharedLinks locale={locale}/>}
  </div>
 }
