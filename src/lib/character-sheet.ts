@@ -75,7 +75,7 @@ const fallback:Record<Locale,string>={tr:"Karakterin dünyadaki yeri ve hikâyes
 export function shortCharacterSummary(world:string,slug:string,locale:Locale){const p=sheetProfile(world,slug);return locale==="tr"?p?.summary??fallback.tr:translatedSummaries[world]?.[slug]?.[locale]??localized[slug]?.[locale==="en"?0:1]??fallback[locale]}
 export function characterCardsFor(world:string,locale:Locale,hub:string,legacy:{slug:string;title:string}[]):CharacterCardData[]{
  const sheets=sheetProfilesForLocale(world,locale);
- const source=sheets.length?[...sheets,...legacy.filter(p=>!sheets.some(s=>s.slug===p.slug)&&(locale!=="tr"||!legacyGroups.has(p.slug)))]:legacy;
+ const source=sheets.length?[...sheets,...legacy.filter(p=>!sheets.some(s=>s.slug===p.slug)&&!legacyGroups.has(p.slug))]:legacy;
  return source.map(p=>{
  const sheet=sheetProfile(world,p.slug);const href=hub+"/"+p.slug;
  return {slug:p.slug,title:sheet?.title??p.title,summary:shortCharacterSummary(world,p.slug,locale),href,image:portraitFor(world,p.slug),spoiler:sheet?.spoiler??isSpoiler(href)};
