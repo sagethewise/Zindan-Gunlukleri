@@ -45,8 +45,8 @@ export function getAllPosts(): Post[] {
   }
 
   return allPosts.sort((a, b) => {
-    const dateA = Date.parse(a.metadata.date || '');
-    const dateB = Date.parse(b.metadata.date || '');
+    const dateA = Math.max(Date.parse(a.metadata.date || '') || 0, Date.parse(a.metadata.updatedAt || '') || 0);
+    const dateB = Math.max(Date.parse(b.metadata.date || '') || 0, Date.parse(b.metadata.updatedAt || '') || 0);
     if (isNaN(dateA)) return 1;
     if (isNaN(dateB)) return -1;
     return dateB - dateA;
@@ -126,8 +126,8 @@ export function getAllPostsByType(type: 'oyun' | 'gundem'): Post[] {
   }
 
   return all.sort((a, b) => {
-    const dateA = Date.parse(a.metadata.date || '');
-    const dateB = Date.parse(b.metadata.date || '');
+    const dateA = Math.max(Date.parse(a.metadata.date || '') || 0, Date.parse(a.metadata.updatedAt || '') || 0);
+    const dateB = Math.max(Date.parse(b.metadata.date || '') || 0, Date.parse(b.metadata.updatedAt || '') || 0);
     if (isNaN(dateA)) return 1;
     if (isNaN(dateB)) return -1;
     return dateB - dateA;
