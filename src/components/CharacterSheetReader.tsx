@@ -18,12 +18,13 @@ export default function CharacterSheetReader({world,slug,hub,locale="tr",related
  <div className={s.profile}><aside className={s.identity}><div className={s.idTop}><div className={s.idPhoto}>{image?<Image src={image} fill priority sizes="(max-width: 767px) 140px, 180px" alt="" style={{objectFit:"contain"}}/>:<div style={{display:"grid",placeItems:"center",height:"100%",color:"#c4b6a1"}}><UserRound size={48} aria-hidden/></div>}</div><div className={s.idFacts}><h1>{characterDisplayTitle(world,slug,locale)??profile.title}</h1><p>{summary}</p></div></div>
  <div className={s.idBadges}><SpoilerAlert locale={locale}/></div></aside>
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ {legacy.some(Boolean)&&<section><h2>{t("Önceki editoryal notlar","Previous editorial notes","Frühere redaktionelle Notizen")}</h2>{legacy.filter(Boolean).map((p,i)=><p key={i}>{p}</p>)}</section>}
  <h2>{t("Genel bakış","Overview","Überblick")}</h2><p>{summary}</p>
  {protectedImage&&<Spoiler locale={locale} label={t("Spoiler içeren portre","Portrait contains spoilers","Porträt enthält Spoiler")}><div className={s.protectedPortrait}><Image src={protectedImage} fill sizes="280px" alt="" className="object-contain"/></div></Spoiler>}
  <Spoiler locale={locale} label={t("Karakterin konumu ve hikâye ayrıntıları","Character background and story details","Hintergrund und Handlungsdetails")}><p>{detail.role}</p><p>{detail.general}</p><h2>{t("Öne çıkan nüanslar","Key details","Wichtige Einzelheiten")}</h2><p>{detail.nuances}</p></Spoiler>
  <Spoiler locale={locale} label={detail.sourceSpoiler?t("İleri safha bilgileri","Later story details","Spätere Handlungsdetails"):t("Ek kanonik not · Spoiler içerir","Additional canon note · Spoilers","Ergänzende Kanonnotiz · Spoiler")}><p>{detail.note}</p></Spoiler>
  {detail.variants.length>0&&<Spoiler locale={locale} label={t("Alternatif kimlikler ve portreler","Alternative identities and portraits","Alternative Identitäten und Porträts")}>{detail.variants.map(v=><section key={v.n}><h2>{v.title}</h2>{v.portrait&&<div className={s.protectedPortrait}><Image src={storageImageUrl(v.portrait)} fill sizes="280px" alt="" className="object-contain"/></div>}<p>{v.role}</p><p>{v.general}</p><p>{v.nuances}</p><p>{v.note}</p></section>)}</Spoiler>}
- {legacy.some(Boolean)&&<Spoiler locale={locale} label={t("Önceki editoryal notlar","Previous editorial notes","Frühere redaktionelle Notizen")}>{legacy.filter(Boolean).map((p,i)=><p key={i}>{p}</p>)}</Spoiler>}
+ 
  {related.length>0&&<Spoiler locale={locale} label={t("Bağlantılı karakterler ve okumalar","Related characters and reading","Verwandte Figuren und Lektüre")}>{related.map(r=><p key={r.href}><Link href={r.href}>{r.title} ↗</Link></p>)}</Spoiler>}
  </article></div></div></div>
 }
