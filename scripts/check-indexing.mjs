@@ -16,6 +16,18 @@ for(const url of index){
  assert(!u.search&&!u.hash&&!/\/(admin|login|api|build-firini|build-forge|build-schmiede)(\/|$)/.test(u.pathname),url)
 }
 for(const m of xml.matchAll(/<xhtml:link\b[^>]*href="([^"]+)"/g))assert(index.has(m[1]),m[1])
+const groups=new Map()
+for(const [,entry] of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)){
+ const loc=entry.match(/<loc>(.*?)<\/loc>/)?.[1]
+ const links=new Map([...entry.matchAll(/<xhtml:link\b[^>]+>/g)].map(([line])=>[line.match(/hreflang="([^"]+)"/)?.[1],line.match(/href="([^"]+)"/)?.[1]]))
+ if(!links.size) continue
+ const lang=new URL(loc).pathname.match(/^\/(en|de)(?:\/|$)/)?.[1]||'tr'
+ assert.equal(links.get(lang),loc,loc)
+ assert.equal(links.get('x-default'),links.get('tr'),loc)
+ groups.set(loc,links)
+}
+assert(groups.size>=100)
+for(const [url,links] of groups)for(const target of links.values())assert.deepEqual(groups.get(target),links,url)
 const sample=new Set(['/', '/en','/de','/oyun','/en/games','/de/spiele',...urls.filter((_,i)=>i%Math.ceil(urls.length/12)===0)])
 for(const path of sample){
  const url=new URL(path,origin)
