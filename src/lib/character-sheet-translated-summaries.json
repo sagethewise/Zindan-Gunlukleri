@@ -1813,6 +1813,98 @@
     "character-kiki": {
       "en": "A young adventurer devoted to her party.",
       "de": "Eine junge Abenteurerin, die ihrer Gruppe verbunden ist."
+    },
+    "character-inutade": {
+      "en": "A powerful and cheerful warrior from the East.",
+      "de": "Eine starke, fröhliche Kämpferin aus dem Osten."
+    },
+    "character-hien": {
+      "en": "An agile member of the eastern entourage.",
+      "de": "Ein flinkes Mitglied des östlichen Gefolges."
+    },
+    "character-benichidori": {
+      "en": "A skilled member of the eastern entourage.",
+      "de": "Ein geschicktes Mitglied des östlichen Gefolges."
+    },
+    "character-cithis": {
+      "en": "A confident and experienced member of the elves.",
+      "de": "Ein selbstbewusstes, erfahrenes Mitglied der Elfen."
+    },
+    "character-fleki": {
+      "en": "An energetic and unconventional elven mage.",
+      "de": "Eine energiegeladene, unkonventionelle Elfenmagierin."
+    },
+    "character-lycion": {
+      "en": "A mysterious and powerful member of the elven community.",
+      "de": "Ein geheimnisvolles, mächtiges Mitglied der Elfengemeinschaft."
+    },
+    "character-otta": {
+      "en": "An independent-minded member of the elven community.",
+      "de": "Ein freiheitsliebendes Mitglied der Elfengemeinschaft."
+    },
+    "character-milsiril": {
+      "en": "An experienced elf distinguished by her past.",
+      "de": "Eine erfahrene Elfe, die durch ihre Vergangenheit geprägt ist."
+    },
+    "character-delgal": {
+      "en": "The legendary ruler of the Golden Kingdom.",
+      "de": "Der legendäre Herrscher des Goldenen Königreichs."
+    },
+    "character-queen-of-the-elves": {
+      "en": "The respected ruler of the elven kingdom.",
+      "de": "Die angesehene Herrscherin des Elfenreichs."
+    },
+    "character-zon": {
+      "en": "The leader of the dungeon's orc community.",
+      "de": "Der Anführer der Orkgemeinschaft im Dungeon."
+    },
+    "character-leed": {
+      "en": "A courageous young member of the orc community.",
+      "de": "Ein mutiges junges Mitglied der Orkgemeinschaft."
+    },
+    "character-doni": {
+      "en": "A young warrior seeking adventure in the dungeon.",
+      "de": "Ein junger Kämpfer auf der Suche nach Abenteuern im Dungeon."
+    },
+    "character-fionil": {
+      "en": "A young elf mage exploring the dungeon.",
+      "de": "Eine junge Elfenmagierin, die den Dungeon erkundet."
+    },
+    "character-kensuke": {
+      "en": "A sword associated with the dungeon's Living Armour.",
+      "de": "Ein Schwert, das mit den Lebenden Rüstungen des Dungeons verbunden ist."
+    },
+    "character-red-dragon": {
+      "en": "A mighty and dangerous dragon of the dungeon.",
+      "de": "Ein mächtiger, gefährlicher Drache des Dungeons."
+    },
+    "character-walking-mushroom": {
+      "en": "A mushroom-shaped creature roaming the dungeon.",
+      "de": "Ein pilzförmiges Wesen, das durch den Dungeon streift."
+    },
+    "character-living-armor": {
+      "en": "A mysterious armoured creature encountered in the dungeon.",
+      "de": "Ein geheimnisvolles Rüstungswesen aus dem Dungeon."
+    },
+    "character-kelpie": {
+      "en": "A dangerous creature living near water.",
+      "de": "Ein gefährliches Wesen, das in Gewässernähe lebt."
+    },
+    "character-dryad": {
+      "en": "One of the dungeon's plant-like beings.",
+      "de": "Eines der pflanzenartigen Wesen des Dungeons."
+    },
+    "character-undine": {
+      "en": "A magical elemental associated with water.",
+      "de": "Ein magisches Elementarwesen, das mit Wasser verbunden ist."
+    },
+    "character-golem": {
+      "en": "An artificial creature encountered in the dungeon.",
+      "de": "Ein künstliches Wesen, dem man im Dungeon begegnet."
+    },
+    "character-siren": {
+      "en": "A mysterious aquatic creature known for its song.",
+      "de": "Ein geheimnisvolles Wasserwesen, bekannt für seinen Gesang."
     }
   }
 }
