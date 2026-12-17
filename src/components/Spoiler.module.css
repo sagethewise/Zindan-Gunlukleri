@@ -6,3 +6,6 @@ details.box>summary{display:flex;align-items:center;gap:10px;list-style:none;pad
 .box summary>span{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
 .box[open] .show,.box:not([open]) .hide{display:none}
 .box>div{padding:0 16px 10px;min-width:0}
+
+/* Keep revealed spoiler prose consistent, including editorial first-paragraph overrides. */
+.box[open]>div :is(p,li,blockquote,td,dd){font-size:14px!important;line-height:1.6!important}
