@@ -72,7 +72,7 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  <section className={styles.hero}><Art slug={item.world}/><span className="dd-kicker">{heading}</span><h1>{item.name}</h1></section>
  <WorldTabs key={item.world} entries={sections(locale,item.world,item.name)}/>
  </>:<>
- <section className="dd-page-head"><p className="dd-kicker">{category?title:messages[locale].explore} / {cards.length}</p><h1>{heading}</h1>{!category&&<p>{{tr:"Her dünyanın anlatılmayı bekleyen bir hikâyesi var.",en:"Every world has a story waiting to be told.",de:"Jede Welt hat eine Geschichte, die darauf wartet, erzählt zu werden."}[locale]}</p>}</section>
+ <section className="dd-realms-hero"><div className="dd-realms-hero-art" aria-hidden="true">{(category?[category.id]:categories.map(c=>c.id)).map(slug=><Art key={slug} slug={slug}/>)}</div><div className="dd-realms-hero-copy"><p className="dd-kicker">{category?title:messages[locale].explore} / {cards.length}</p><h1>{heading}</h1>{!category&&<p>{{tr:"Her dünyanın anlatılmayı bekleyen bir hikâyesi var.",en:"Every world has a story waiting to be told.",de:"Jede Welt hat eine Geschichte, die darauf wartet, erzählt zu werden."}[locale]}</p>}</div></section>
  <div className={"dd-hub-grid "+styles.cards}>{cards.map(([slug,name],i)=>{
  const accent=["#ffc481","#82c2ff","#e7beff"][i];
  return <Link key={slug} className="dd-hub-card group" style={{"--hub-accent":accent} as CSSProperties} href={base+"/hub/"+(category?category.id+"/":"")+slug}>
