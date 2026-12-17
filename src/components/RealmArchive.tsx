@@ -1,3 +1,5 @@
+"use client";
+import {useEffect,useRef} from "react";
 import {ChevronDown, Feather, Leaf, ScrollText, Orbit, Sun, Swords, Clover, CookingPot, Sparkles} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
 import {middleEarthPack} from "@/lib/middle-earth-pack";
@@ -13,6 +15,8 @@ export default function RealmArchive({world,locale,content}:{world:string;locale
  const middle=world==="lord-of-the-rings";
  const data=content??(middle?middleEarthPack(locale).hub:hp[locale]);
  const hogwarts=world==="harry-potter";
+ const factsRef=useRef<HTMLDetailsElement>(null);
+ useEffect(()=>{if(hogwarts&&factsRef.current)factsRef.current.open=!window.matchMedia("(max-width:767px)").matches},[hogwarts]);
  const Icon=world==="dune"?Sun:world==="star-wars"?Orbit:world==="warcraft"?Swords:world==="black-clover"?Clover:world==="delicious-in-dungeon"?CookingPot:world==="frieren"?Sparkles:ScrollText;
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  return <section className={s.archive} data-theme={middle?"middle-earth":hogwarts?"hogwarts":"generic"} aria-labelledby="archive-heading">
@@ -22,7 +26,7 @@ export default function RealmArchive({world,locale,content}:{world:string;locale
  <h2 id="archive-heading">{data.heading}</h2>
  <div className={s.ornament} aria-hidden="true"><span/>{middle?<Leaf size={18} strokeWidth={1.5}/>:hogwarts?<Feather size={21} strokeWidth={1.35}/>:<Icon size={18} strokeWidth={1.35}/>}<span/></div>
  </header>
- <details className={s.facts} open>
+ <details ref={factsRef} className={s.facts} open>
  <summary><ScrollText size={19} aria-hidden/><strong>{t("Diyar künyesi","World at a glance","Die Welt im Überblick")}</strong><ChevronDown size={19} className={s.chevron} aria-hidden/></summary>
  <dl>{data.facts.map(([name,value])=><div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}</dl>
  </details>
