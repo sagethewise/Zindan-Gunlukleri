@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96 and Middle-earth 79/111 profiles complete in EN/DE, including Gandalf alternate form. Remaining profiles pending. Targeted editorial adjustments; no comprehensive canon review.",
+  "scope": "Hogwarts 96/96 and Middle-earth 95/111 profiles complete in EN/DE, including Gandalf alternate form. Remaining profiles pending. Targeted editorial adjustments; no comprehensive canon review.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -145,7 +145,7 @@
   ],
   "progress": {
     "harry-potter": 96,
-    "lord-of-the-rings": 79
+    "lord-of-the-rings": 95
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -161,5 +161,8 @@
   ],
   "middleEarthSet5Notes": [
     "Qualified uncertain origins and narrative traditions; clarified Narsil blade fragment, Mandos' role, Eärendil's mythology and Ecthelion's early account."
+  ],
+  "middleEarthSet6Notes": [
+    "Corrected Beregond's company; distinguished Shadowfax's uncertain book fate from film depiction."
   ]
 }

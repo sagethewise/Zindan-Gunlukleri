@@ -701,6 +701,70 @@
     "character-ungoliant": {
       "en": "An ancient and mysterious spider.",
       "de": "Eine uralte, geheimnisvolle Spinne."
+    },
+    "character-barliman-butterbur": {
+      "en": "The proprietor of the Prancing Pony inn in Bree.",
+      "de": "Der Wirt des Tänzelnden Ponys in Bree."
+    },
+    "character-farmer-maggot": {
+      "en": "A brave, experienced farmer of the Shire.",
+      "de": "Ein mutiger, erfahrener Bauer aus dem Auenland."
+    },
+    "character-lobelia-sackville-baggins": {
+      "en": "A stubborn member of the Baggins family in the Shire.",
+      "de": "Eine eigensinnige Angehörige der Familie Beutlin im Auenland."
+    },
+    "character-goldberry": {
+      "en": "A mysterious lady associated with rivers and nature.",
+      "de": "Eine geheimnisvolle Herrin, verbunden mit Flüssen und Natur."
+    },
+    "character-beregond": {
+      "en": "One of Gondor's loyal guards.",
+      "de": "Einer der treuen Wächter Gondors."
+    },
+    "character-prince-imrahil": {
+      "en": "The respected Prince of Dol Amroth.",
+      "de": "Der angesehene Fürst von Dol Amroth."
+    },
+    "character-gamling": {
+      "en": "An experienced warrior of Rohan.",
+      "de": "Ein erfahrener Krieger Rohans."
+    },
+    "character-hama": {
+      "en": "A loyal guard at Rohan's court.",
+      "de": "Ein treuer Wächter am Hof Rohans."
+    },
+    "character-king-of-the-dead": {
+      "en": "A king associated with the mysterious spirits of the mountains.",
+      "de": "Ein König, verbunden mit den geheimnisvollen Geistern der Berge."
+    },
+    "character-elladan": {
+      "en": "One of Elrond's adventurous sons.",
+      "de": "Einer von Elronds abenteuerlustigen Söhnen."
+    },
+    "character-elrohir": {
+      "en": "One of Elrond's courageous sons.",
+      "de": "Einer von Elronds mutigen Söhnen."
+    },
+    "character-halbarad": {
+      "en": "A loyal Dúnedain Ranger of the North.",
+      "de": "Ein treuer Waldläufer der nördlichen Dúnedain."
+    },
+    "character-shadowfax": {
+      "en": "The legendary swift horse of Rohan.",
+      "de": "Das legendäre schnelle Pferd Rohans."
+    },
+    "character-bill-the-pony": {
+      "en": "A hardy pony from Bree.",
+      "de": "Ein widerstandsfähiges Pony aus Bree."
+    },
+    "character-ghan-buri-ghan": {
+      "en": "An experienced leader of the Drúedain.",
+      "de": "Ein erfahrener Anführer der Drúedain."
+    },
+    "character-shagrat": {
+      "en": "One of Mordor's Orc guards.",
+      "de": "Einer der Orkwächter Mordors."
     }
   }
 }

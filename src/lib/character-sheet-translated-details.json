@@ -4225,6 +4225,390 @@
         "nuances": "Während sie Licht verzehrt, wächst sie ins Gewaltige, erhält aber die Silmaril nicht. Kankra gehört zu ihren letzten und wesentlich kleineren Nachkommen.",
         "note": "Als Morgoth ihr die Silmaril verweigert, fängt sie ihn in ihren Netzen und entlockt ihm einen Schrei. Balrogs retten ihn und vertreiben sie. Der Überlieferung nach führt ihr unstillbarer Hunger schließlich dazu, dass sie sich selbst verschlingt."
       }
+    },
+    "character-barliman-butterbur": {
+      "en": {
+        "n": 81,
+        "title": "Barliman Butterbur",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Man · Innkeeper of the Prancing Pony",
+        "general": "The stout, well-meaning but extremely forgetful owner of Bree's famous Prancing Pony, a meeting place for travellers from the wider world.",
+        "nuances": "When he forgets something he apologises, explaining that one thing leads to another. His failure to send Gandalf's urgent letter to Frodo nearly jeopardises the entire quest.",
+        "note": "After the War of the Ring Gandalf blesses his beer, wishing it to be especially good for seven years. His inn prospers again following the troubles in the Shire."
+      },
+      "de": {
+        "n": 81,
+        "title": "Barliman Butterbur",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Wirt des Tänzelnden Ponys",
+        "general": "Der rundliche, gutmütige, aber äußerst vergessliche Wirt des berühmten Tänzelnden Ponys in Bree, eines Treffpunkts für Reisende aus der weiten Welt.",
+        "nuances": "Wenn er etwas vergisst, entschuldigt er sich damit, dass eines zum anderen führt. Weil er Gandalfs dringenden Brief an Frodo nicht weiterleitet, gefährdet er beinahe die gesamte Unternehmung.",
+        "note": "Nach dem Ringkrieg segnet Gandalf sein Bier, das sieben Jahre lang besonders gut sein soll. Nach den Unruhen im Auenland erlebt sein Gasthaus erneut eine Blütezeit."
+      }
+    },
+    "character-farmer-maggot": {
+      "en": {
+        "n": 82,
+        "title": "Farmer Maggot",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hobbit · Farmer of Bamfurlong",
+        "general": "A stern but warm-hearted hobbit farmer in the Eastfarthing, famous for his mushrooms and three fierce dogs. Though he frightened Frodo as a child for stealing mushrooms, he is deeply hospitable.",
+        "nuances": "Even Tom Bombadil speaks highly of him. When a Nazgûl comes to his door asking for Baggins, he fearlessly orders the Black Rider off his land.",
+        "note": "In the book he gives the hobbits a basket of mushrooms and safely drives them to the Bucklebury Ferry. The film adaptation abbreviates this episode."
+      },
+      "de": {
+        "n": 82,
+        "title": "Farmer Maggot",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hobbit · Bauer von Bamfurlong",
+        "general": "Ein strenger, aber warmherziger Hobbitbauer im Ostviertel, bekannt für seine Pilze und drei wilden Hunde. Obwohl er Frodo als Kind wegen des Pilzdiebstahls erschreckt hat, ist er ausgesprochen gastfreundlich.",
+        "nuances": "Selbst Tom Bombadil spricht mit großem Respekt von ihm. Als ein Nazgûl an seiner Tür nach Beutlin fragt, weist er den Schwarzen Reiter furchtlos von seinem Land.",
+        "note": "Im Buch gibt er den Hobbits einen Korb Pilze und bringt sie sicher zur Bocklandfähre. In der Verfilmung ist diese Episode verkürzt."
+      }
+    },
+    "character-lobelia-sackville-baggins": {
+      "en": {
+        "n": 83,
+        "title": "Lobelia Sackville-Baggins",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Aspiring owner of Bag End",
+        "general": "Bilbo's sharp-tongued, ambitious relative, who covets his silver spoons and home at Bag End for years. She is one of the Shire's classic comic figures.",
+        "nuances": "Although largely omitted from the films, she undergoes a satisfying transformation in the book.",
+        "note": "When Saruman's men occupy the Shire, she fearlessly attacks them with her umbrella and is imprisoned. After her release she abandons her old grudges, returns Bag End to Frodo and leaves her wealth to help homeless hobbits."
+      },
+      "de": {
+        "n": 83,
+        "title": "Lobelia Sackville-Baggins",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Begehrliche Verwandte Bilbos",
+        "general": "Bilbos scharfzüngige, ehrgeizige Verwandte, die jahrelang seine Silberlöffel und sein Haus Beutelsend begehrt. Sie zählt zu den klassischen komischen Figuren des Auenlandes.",
+        "nuances": "Obwohl sie in den Filmen weitgehend fehlt, durchläuft sie im Buch eine bemerkenswerte Wandlung.",
+        "note": "Als Sarumans Männer das Auenland besetzen, greift sie sie furchtlos mit ihrem Regenschirm an und wird eingesperrt. Nach ihrer Freilassung lässt sie ihren alten Groll hinter sich, gibt Frodo Beutelsend zurück und hinterlässt ihr Vermögen zur Unterstützung obdachloser Hobbits."
+      }
+    },
+    "character-goldberry": {
+      "en": {
+        "n": 84,
+        "title": "Goldberry",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "River-daughter · Tom Bombadil's wife",
+        "general": "Tom Bombadil's graceful, cheerful wife, whose presence evokes spring. Known as the River-daughter, she is associated with the Withywindle and imagery of water lilies and clear rain.",
+        "nuances": "She welcomes the hobbits warmly and, together with Tom, represents the enchanted yet peaceful world beyond the Shire.",
+        "note": "Like Tom's, her precise origin is deliberately left mysterious by Tolkien. She is absent from Peter Jackson's films."
+      },
+      "de": {
+        "n": 84,
+        "title": "Goldberry",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Flusstochter · Tom Bombadils Frau",
+        "general": "Tom Bombadils anmutige, fröhliche Frau, deren Erscheinung an den Frühling erinnert. Als Flusstochter ist sie mit der Weidenwinde sowie mit Seerosen und klarem Regen verbunden.",
+        "nuances": "Sie nimmt die Hobbits herzlich auf und verkörpert mit Tom die verzauberte, aber friedliche Welt jenseits des Auenlandes.",
+        "note": "Wie Toms lässt Tolkien auch ihre genaue Herkunft bewusst im Unklaren. In Peter Jacksons Filmen fehlt sie."
+      }
+    },
+    "character-beregond": {
+      "en": {
+        "n": 85,
+        "title": "Beregond",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Man · Guard of the Citadel of Gondor",
+        "general": "A brave, disciplined and loyal guard of the Third Company of the Citadel in Minas Tirith. He befriends Pippin on his arrival and shows him the city.",
+        "nuances": "His son Bergil also admires Pippin. Omitted from the films, Beregond is one of the books' most conscientious supporting characters.",
+        "note": "When Denethor attempts to burn Faramir alive, he breaks his guard's oath and fights fellow soldiers to save him. After the war King Elessar remits his punishment and appoints him captain of Faramir's White Company."
+      },
+      "de": {
+        "n": 85,
+        "title": "Beregond",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Wache der Zitadelle Gondors",
+        "general": "Ein mutiger, disziplinierter und loyaler Wächter der Dritten Kompanie der Zitadelle von Minas Tirith. Bei Pippins Ankunft freundet er sich mit ihm an und zeigt ihm die Stadt.",
+        "nuances": "Auch sein Sohn Bergil bewundert Pippin. In den Filmen fehlt Beregond; in den Büchern gehört er zu den gewissenhaftesten Nebenfiguren.",
+        "note": "Als Denethor Faramir lebendig verbrennen will, bricht er seinen Wacheid und kämpft gegen eigene Kameraden, um ihn zu retten. Nach dem Krieg erlässt König Elessar ihm die Strafe und ernennt ihn zum Hauptmann von Faramirs Weißer Kompanie."
+      }
+    },
+    "character-prince-imrahil": {
+      "en": {
+        "n": 86,
+        "title": "Prince Imrahil",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man of Elven ancestry · Prince of Dol Amroth",
+        "general": "The noble and handsome prince of Dol Amroth in southern Gondor, Denethor's brother-in-law and uncle of Boromir and Faramir. He arrives at the Pelennor Fields with his Swan-knights.",
+        "nuances": "His distant Elven ancestry through Mithrellas is reflected in his graceful, beardless appearance. Legolas recognises the Elven heritage upon meeting him.",
+        "note": "He notices that Éowyn is still alive on the battlefield and ensures that she is rescued. He loyally supports Aragorn on his return and plays a key role in Gondor's leadership."
+      },
+      "de": {
+        "n": 86,
+        "title": "Prince Imrahil",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch elbischer Abstammung · Fürst von Dol Amroth",
+        "general": "Der edle, stattliche Fürst von Dol Amroth im Süden Gondors, Denethors Schwager und Onkel Boromirs und Faramirs. Mit seinen Schwanenrittern erreicht er die Pelennor-Felder.",
+        "nuances": "Seine entfernte elbische Abstammung über Mithrellas zeigt sich in seiner anmutigen, bartlosen Erscheinung. Legolas erkennt bei der Begegnung sein elbisches Erbe.",
+        "note": "Auf dem Schlachtfeld bemerkt er, dass Éowyn noch lebt, und veranlasst ihre Rettung. Nach Aragorns Rückkehr steht er ihm treu zur Seite und spielt eine bedeutende Rolle bei der Führung Gondors."
+      }
+    },
+    "character-gamling": {
+      "en": {
+        "n": 87,
+        "title": "Gamling",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Man · Veteran captain of Rohan",
+        "general": "An elderly but steadfast Rohirrim commander of the Westfold, among the dependable defenders fighting at Helm's Deep.",
+        "nuances": "In the book he is an experienced older man commanding defenders on the walls; the film portrays him as a younger royal adviser and guard.",
+        "note": "During the darkest moments at Helm's Deep, he remains courageous and helps keep Rohan's defenders together."
+      },
+      "de": {
+        "n": 87,
+        "title": "Gamling",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Erfahrener Hauptmann Rohans",
+        "general": "Ein älterer, aber standhafter Befehlshaber der Rohirrim aus der Westfold, einer der verlässlichen Verteidiger in Helms Klamm.",
+        "nuances": "Im Buch ist er ein erfahrener alter Mann, der die Verteidiger auf den Mauern anführt. Im Film wird er als jüngerer königlicher Berater und Wächter dargestellt.",
+        "note": "In den dunkelsten Stunden von Helms Klamm bewahrt er seinen Mut und trägt zum Zusammenhalt der Verteidiger Rohans bei."
+      }
+    },
+    "character-hama": {
+      "en": {
+        "n": 88,
+        "title": "Háma",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Doorward of Rohan",
+        "general": "Captain of the doorwardens at the Golden Hall of Meduseld. He allows Gandalf to keep his staff when entering the hall, enabling the wizard to help Théoden.",
+        "nuances": "An honourable servant of Rohan who exercises conscience and good judgement even when the king's orders leave little room for discretion.",
+        "note": "He dies defending the gate during the Battle of the Hornburg. The Orcs' desecration of his body deeply angers Théoden."
+      },
+      "de": {
+        "n": 88,
+        "title": "Háma",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Torwächter von Rohan",
+        "general": "Der Hauptmann der Torwächter der Goldenen Halle Meduseld. Beim Eintritt gestattet er Gandalf, seinen Stab zu behalten, sodass der Zauberer Théoden helfen kann.",
+        "nuances": "Ein ehrenhafter Diener Rohans, der selbst dann Gewissen und Urteilskraft beweist, wenn die Befehle des Königs wenig Spielraum lassen.",
+        "note": "Bei der Schlacht um die Hornburg fällt er bei der Verteidigung des Tores. Die Schändung seines Leichnams durch die Orks erzürnt Théoden zutiefst."
+      }
+    },
+    "character-king-of-the-dead": {
+      "en": {
+        "n": 89,
+        "title": "King of the Dead",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Spirit · King of the Dead of Dunharrow",
+        "general": "Leader of the Men of the Mountains who swore an oath to Isildur to fight Sauron but failed to fulfil it. Cursed for breaking their oath, they cannot find peace even in death.",
+        "nuances": "In the books the Dead defeat the Corsairs of Umbar largely through the terror they inspire; in the film they sweep across the Pelennor Fields like a green tide.",
+        "note": "When Isildur's heir Aragorn passes through the Paths of the Dead and summons them, they overcome the Corsairs. Having fulfilled their oath, they are released to rest by Aragorn."
+      },
+      "de": {
+        "n": 89,
+        "title": "King of the Dead",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Geist · König der Toten von Dunharg",
+        "general": "Anführer der Menschen der Berge, die Isildur gelobten, gegen Sauron zu kämpfen, ihren Eid aber nicht erfüllten. Wegen ihres Eidbruchs verflucht, finden sie selbst im Tod keinen Frieden.",
+        "nuances": "In den Büchern besiegen die Toten die Korsaren von Umbar vor allem durch den Schrecken, den sie verbreiten. Im Film überrollen sie die Pelennor-Felder wie eine grüne Flut.",
+        "note": "Als Isildurs Erbe Aragorn die Pfade der Toten betritt und sie zu sich ruft, überwinden sie die Korsaren. Nachdem ihr Eid erfüllt ist, entlässt Aragorn sie in die Ruhe."
+      }
+    },
+    "character-elladan": {
+      "en": {
+        "n": 90,
+        "title": "Elladan",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Half-elf · Elrond's twin son",
+        "general": "One of Elrond's elder children, twin brother of Elrohir and older brother of Arwen. A tireless Elven warrior who protects Rivendell and assists the Dúnedain Rangers.",
+        "nuances": "After their mother Celebrían is captured and tormented by Orcs and departs West, the brothers devote themselves to fighting Orcs. They do not appear in the films.",
+        "note": "They accompany Aragorn along the Paths of the Dead and at the Pelennor Fields. After their father sails West, the twins remain in Middle-earth for a time."
+      },
+      "de": {
+        "n": 90,
+        "title": "Elladan",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Halbelb · Elronds Zwillingssohn",
+        "general": "Eines von Elronds älteren Kindern, Zwillingsbruder Elrohirs und älterer Bruder Arwens. Ein unermüdlicher Elbenkrieger, der Bruchtal schützt und die Waldläufer der Dúnedain unterstützt.",
+        "nuances": "Nachdem ihre Mutter Celebrían von Orks gefangen und gequält wird und in den Westen reist, widmen sich die Brüder dem Kampf gegen Orks. In den Filmen treten sie nicht auf.",
+        "note": "Sie begleiten Aragorn auf den Pfaden der Toten und auf den Pelennor-Feldern. Nach der Abreise ihres Vaters in den Westen bleiben die Zwillinge noch eine Zeit lang in Mittelerde."
+      }
+    },
+    "character-elrohir": {
+      "en": {
+        "n": 91,
+        "title": "Elrohir",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Half-elf · Elrond's twin son",
+        "general": "Elladan's twin brother, almost indistinguishable from him in appearance, skill and courage. Like the Rangers, he fights Sauron's forces in the northern wilderness.",
+        "nuances": "Together with Elladan he joins the Grey Company and reaches Aragorn in Rohan. They bring the banner made by their sister Arwen.",
+        "note": "Tolkien does not definitively reveal whether Elrond's twin sons ultimately choose Elven immortality or mortal life."
+      },
+      "de": {
+        "n": 91,
+        "title": "Elrohir",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Halbelb · Elronds Zwillingssohn",
+        "general": "Elladans Zwillingsbruder, ihm in Aussehen, Fähigkeiten und Mut nahezu gleich. Wie die Waldläufer kämpft er in der Wildnis des Nordens gegen Saurons Streitkräfte.",
+        "nuances": "Gemeinsam mit Elladan schließt er sich der Grauen Schar an und erreicht Aragorn in Rohan. Sie bringen das von ihrer Schwester Arwen gefertigte Banner mit.",
+        "note": "Tolkien legt nicht endgültig fest, ob Elronds Zwillingssöhne die Unsterblichkeit der Elben oder ein sterbliches Leben wählen."
+      }
+    },
+    "character-halbarad": {
+      "en": {
+        "n": 92,
+        "title": "Halbarad",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man (Dúnedain) · Northern Ranger",
+        "general": "Aragorn's kinsman and trusted commander of the northern Dúnedain Rangers. He leads the Grey Company south, carrying the royal banner made by Arwen.",
+        "nuances": "One of thirty loyal Rangers, he courageously travels the Paths of the Dead. His sacrifice is significant in the books, but he is omitted from the films.",
+        "note": "He falls on the battlefield of the Pelennor Fields while carrying Gondor's royal standard."
+      },
+      "de": {
+        "n": 92,
+        "title": "Halbarad",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch (Dúnedain) · Waldläufer des Nordens",
+        "general": "Aragorns Verwandter und vertrauter Befehlshaber der nördlichen Dúnedain-Waldläufer. Er führt die Graue Schar nach Süden und trägt das von Arwen gefertigte Königsbanner.",
+        "nuances": "Als einer von dreißig treuen Waldläufern durchschreitet er mutig die Pfade der Toten. Sein Opfer ist in den Büchern bedeutsam; in den Filmen fehlt er.",
+        "note": "Auf den Pelennor-Feldern fällt er auf dem Schlachtfeld, während er Gondors Königsbanner trägt."
+      }
+    },
+    "character-shadowfax": {
+      "en": {
+        "n": 93,
+        "title": "Shadowfax",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mearas · Lord of all horses",
+        "general": "A magnificent, swift silver-white stallion of Rohan's legendary Mearas line. Far more intelligent than an ordinary horse, he understands human speech and accepts neither saddle nor bridle.",
+        "nuances": "Originally a horse of Théoden's royal herd, he allows Gandalf to ride him. During the war he becomes Gandalf's swift and faithful companion.",
+        "note": "His ultimate fate is not definitively established in the books. Some interpretations suggest he sails West with Gandalf, as depicted in the film."
+      },
+      "de": {
+        "n": 93,
+        "title": "Shadowfax",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mearas · Herr aller Pferde",
+        "general": "Ein prächtiger, schneller silberweißer Hengst aus Rohans legendärem Geschlecht der Mearas. Weit klüger als ein gewöhnliches Pferd, versteht er die Sprache der Menschen und duldet weder Sattel noch Zaumzeug.",
+        "nuances": "Ursprünglich gehört er zu Théodens königlicher Herde und lässt Gandalf auf sich reiten. Im Krieg wird er zu dessen schnellem und treuem Gefährten.",
+        "note": "Sein endgültiges Schicksal wird in den Büchern nicht eindeutig festgelegt. Manche Deutungen gehen davon aus, dass er wie im Film mit Gandalf in den Westen segelt."
+      }
+    },
+    "character-bill-the-pony": {
+      "en": {
+        "n": 94,
+        "title": "Bill the Pony",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Pony · Faithful companion of the Fellowship",
+        "general": "A scrawny pony acquired from the cruel Bill Ferny in Bree. Under Samwise Gamgee's loving care he quickly becomes a strong, healthy and courageous animal.",
+        "nuances": "He carries heavy loads from the journey through Eriador to the gates of Moria. Sam is heartbroken when they must leave him outside the dark mines.",
+        "note": "He escapes wolves and other dangers and returns to Bree. After the War of the Ring, Sam finds him again and takes him home to the Shire."
+      },
+      "de": {
+        "n": 94,
+        "title": "Bill the Pony",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Pony · Treuer Begleiter der Ringgemeinschaft",
+        "general": "Ein mageres Pony, das in Bree dem grausamen Bill Farnich abgekauft wird. Durch Samweis Gamdschies liebevolle Pflege entwickelt es sich rasch zu einem kräftigen, gesunden und mutigen Tier.",
+        "nuances": "Auf der Reise durch Eriador bis zu den Toren Morias trägt es schwere Lasten. Sam ist verzweifelt, als sie es vor den dunklen Minen zurücklassen müssen.",
+        "note": "Es entkommt Wölfen und anderen Gefahren und kehrt nach Bree zurück. Nach dem Ringkrieg findet Sam es wieder und nimmt es mit ins Auenland."
+      }
+    },
+    "character-ghan-buri-ghan": {
+      "en": {
+        "n": 95,
+        "title": "Ghân-buri-Ghân",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Drúedain · Chieftain of the Wild Men",
+        "general": "The wise chieftain of the ancient Wild Men, the Drúedain or Woses, dwelling in the Drúadan Forest of Anórien. Short and sturdy, he lives in close harmony with nature.",
+        "nuances": "Although other Men underestimate them, his people are highly intelligent scouts against Orcs. Their principal wish is to be left in peace.",
+        "note": "Before the battle on the Pelennor, he guides Rohan's army along a secret route to Gondor, avoiding the Orc blockade. After the war King Elessar grants the forest to his people in perpetuity."
+      },
+      "de": {
+        "n": 95,
+        "title": "Ghân-buri-Ghân",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Drúedain · Häuptling der Waldmenschen",
+        "general": "Der weise Häuptling der uralten Waldmenschen, der Drúedain oder Wasa, im Drúadan-Wald von Anórien. Klein und kräftig gebaut, lebt er in engem Einklang mit der Natur.",
+        "nuances": "Obwohl andere Menschen sie unterschätzen, sind seine Leute äußerst kluge Kundschafter im Kampf gegen Orks. Ihr wichtigster Wunsch ist es, in Frieden gelassen zu werden.",
+        "note": "Vor der Schlacht auf dem Pelennor führt er Rohans Heer auf einem geheimen Weg nach Gondor und umgeht die Orkblockade. Nach dem Krieg überlässt König Elessar seinem Volk den Wald auf Dauer."
+      }
+    },
+    "character-shagrat": {
+      "en": {
+        "n": 96,
+        "title": "Shagrat",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Orc · Captain of the Tower of Cirith Ungol",
+        "general": "A large, disciplined Orc captain commanding the Tower of Cirith Ungol on Mordor's border. His group and Gorbag's soldiers find Frodo near Shelob's lair.",
+        "nuances": "Although accustomed to obeying orders, he becomes greedy when he discovers Frodo's valuable mithril shirt.",
+        "note": "He and Gorbag quarrel over the shirt, provoking fighting that destroys almost the entire garrison and allows Sam to rescue Frodo. Shagrat succeeds in delivering the mithril shirt to Sauron."
+      },
+      "de": {
+        "n": 96,
+        "title": "Shagrat",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ork · Hauptmann des Turms von Cirith Ungol",
+        "general": "Ein großer, disziplinierter Orkhauptmann, der den Turm von Cirith Ungol an Mordors Grenze befehligt. Seine Gruppe und Gorbags Soldaten finden Frodo nahe Kankras Unterschlupf.",
+        "nuances": "Obwohl er gewohnt ist, Befehle zu befolgen, wird er beim Anblick von Frodos wertvollem Mithrilhemd von Habgier erfasst.",
+        "note": "Er streitet mit Gorbag um das Hemd, wodurch Kämpfe ausbrechen, die fast die ganze Besatzung vernichten und Sam die Rettung Frodos ermöglichen. Schagrat gelingt es, das Mithrilhemd zu Sauron zu bringen."
+      }
     }
   }
 }
