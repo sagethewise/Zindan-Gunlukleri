@@ -7,11 +7,42 @@ const nextConfig: NextConfig = {
   htmlLimitedBots: /.*/,
   outputFileTracingIncludes: { "/*": ["./content/oyun/**/*", "./content/translations/**/*"] },
   async headers() {
-    return [{source:"/fonts/:file*",headers:[{key:"Cache-Control",value:"public, max-age=604800, stale-while-revalidate=86400"}]}];
+    const security = [
+  {
+    "key": "X-Content-Type-Options",
+    "value": "nosniff"
+  },
+  {
+    "key": "X-Frame-Options",
+    "value": "SAMEORIGIN"
+  },
+  {
+    "key": "Referrer-Policy",
+    "value": "strict-origin-when-cross-origin"
+  },
+  {
+    "key": "Permissions-Policy",
+    "value": "camera=(), microphone=(), geolocation=()"
+  },
+  {
+    "key": "Strict-Transport-Security",
+    "value": "max-age=31536000"
+  },
+  {
+    "key": "Content-Security-Policy-Report-Only",
+    "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline' https:; font-src 'self' data: https:; img-src 'self' blob: data: https:; connect-src 'self' https:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob:"
+  }
+];
+    if(process.env.VERCEL_ENV==="preview") security.push({key:"X-Robots-Tag",value:"noindex, nofollow"});
+    return [
+      {source:"/:path*",headers:security},
+      {source:"/api/:path*",headers:[{key:"X-Robots-Tag",value:"noindex"}]},
+      {source:"/fonts/:file*",headers:[{key:"Cache-Control",value:"public, max-age=604800, stale-while-revalidate=86400"}]}];
   },
   images: {
-    domains: ["img.youtube.com"],
+    
     remotePatterns: [
+      {protocol:"https",hostname:"img.youtube.com"},
       {protocol:"https",hostname:"sabqnocmojsvqchufplj.supabase.co",pathname:"/storage/v1/object/public/universes/harry-potter/great-hall.webp",search:"?v=20261215-125231"},
       {protocol:"https", hostname:"sabqnocmojsvqchufplj.supabase.co", pathname:"/storage/v1/object/public/universes/**",search:""},
       {protocol: "https", hostname: "sabqnocmojsvqchufplj.supabase.co", pathname: "/storage/v1/object/public/dungeon-diaries-media/**", search: ""},

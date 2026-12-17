@@ -16,6 +16,7 @@ function alternateUrls(available: readonly (typeof locales)[number][], section: 
  return {...languages, "x-default": origin + localizedPath("tr", section, suffix)};
 }
 const sections:Section[]=["home","games","about","contact"];
+export const revalidate = 3600;
 export default function sitemap():MetadataRoute.Sitemap{
  const pages:MetadataRoute.Sitemap=sections.flatMap(section=>locales.map(locale=>({url:origin+localizedPath(locale,section),alternates:{languages:alternateUrls(locales,section)}})));
  for(const l of locales)pages.push({url:origin+foreverAnalyticsPath(l),alternates:{languages:{...Object.fromEntries(locales.map(lang=>[lang,origin+foreverAnalyticsPath(lang)])),"x-default":origin+foreverAnalyticsPath("tr")}}});
@@ -38,5 +39,5 @@ export default function sitemap():MetadataRoute.Sitemap{
   const languages={...Object.fromEntries(available.map(l=>[l,origin+universePaths[l]+suffix])),"x-default":origin+universePaths.tr+suffix};
   for(const l of available)pages.push({url:origin+universePaths[l]+suffix,alternates:{languages}});
  }
- return pages;
+ return Array.from(new Map(pages.map(page=>[page.url,page] as const)).values());
 }

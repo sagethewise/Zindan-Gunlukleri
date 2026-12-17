@@ -99,7 +99,7 @@ export function pageMetadata({ title, description, locale, path, languages = {},
     description,
     metadataBase: new URL(SITE_URL),
     alternates: { canonical: path, languages: alternateLanguages(languages, path) },
-    robots: { index: true, follow: true, googleBot: { "max-image-preview": "large" } },
+    robots: { index: process.env.VERCEL_ENV !== "preview", follow: process.env.VERCEL_ENV !== "preview", googleBot: { "max-image-preview": "large" } },
     openGraph: { type: "website", siteName: SITE_NAME, title, description, url: absoluteUrl(path), locale: ogLocales[locale], alternateLocale: Object.keys(languages).filter(l => l !== locale && l in ogLocales).map(l => ogLocales[l as Locale]), images },
     twitter: { card: "summary_large_image", title, description, images },
   };
