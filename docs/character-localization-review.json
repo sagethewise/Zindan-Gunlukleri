@@ -375,5 +375,17 @@
       "https://www.vulture.com/article/dune-prophecy-recap-season-1-episode-6-the-high-handed-enemy-finale.html"
     ],
     "qualification": "External references support Lucilla, Tula and succession distinction; other edits reconcile prior EN/DE decisions and are not independently canon-verified."
+  },
+  "qaPass3": {
+    "scope": "Anime editorial terminology and display title consistency",
+    "localizedDisplayTitles": 19,
+    "normalizedTextFields": 5,
+    "policy": "Keep proper names and slugs unchanged; translate descriptive titles only. Retain existing project terminology, not a claim of licensed German terminology. Black Clover EN: Crimson Lion Kings; Delicious in Dungeon EN: Living Armor (proper monster name).",
+    "pending": [
+      "Route metadata title integration",
+      "Independent licensed terminology verification",
+      "Remaining canon review",
+      "Browser and build tests"
+    ]
   }
 }
