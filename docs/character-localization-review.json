@@ -382,10 +382,10 @@
     "normalizedTextFields": 5,
     "policy": "Keep proper names and slugs unchanged; translate descriptive titles only. Retain existing project terminology, not a claim of licensed German terminology. Black Clover EN: Crimson Lion Kings; Delicious in Dungeon EN: Living Armor (proper monster name).",
     "pending": [
-      "Route metadata title integration",
       "Independent licensed terminology verification",
       "Remaining canon review",
       "Browser and build tests"
-    ]
+    ],
+    "routeMetadataIntegrated": true
   }
 }
