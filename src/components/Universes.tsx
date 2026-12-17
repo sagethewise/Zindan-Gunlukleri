@@ -66,7 +66,7 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  if(item&&worlds.includes(item.world))return <GuideHub locale={locale} world={item.world} crumbs={crumbs}/>;
  const star=item?.world==="star-wars";
  const dune=item?.world==="dune";
- return <div className={star?"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-star "+cinematic.cinematicStar:dune?"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-dune "+cinematic.cinematicDune:"dd-shell dd-games-index"} style={star?{"--hub-accent":"#ffd663","--edition-accent":"#ffd663","--edition-dark":"#090d14","--edition-panel":"#151d2b","--edition-glow":"#284a7c","--edition-line":"#536e95"} as CSSProperties:dune?{"--hub-accent":"#efbc78","--edition-accent":"#efbc78","--edition-dark":"#10100f","--edition-panel":"#201d19","--edition-glow":"#825330","--edition-line":"#876442"} as CSSProperties:undefined}>
+ return <div className={star?"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-star "+cinematic.cinematicStar:dune?"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-dune "+cinematic.cinematicDune:"dd-shell dd-games-index dd-realms-discovery"} style={star?{"--hub-accent":"#ffd663","--edition-accent":"#ffd663","--edition-dark":"#090d14","--edition-panel":"#151d2b","--edition-glow":"#284a7c","--edition-line":"#536e95"} as CSSProperties:dune?{"--hub-accent":"#efbc78","--edition-accent":"#efbc78","--edition-dark":"#10100f","--edition-panel":"#201d19","--edition-glow":"#825330","--edition-line":"#876442"} as CSSProperties:undefined}>
  <Breadcrumbs locale={locale} items={crumbs}/>
  {star?<StarHub locale={locale}/>:item?.world==="dune"?<DuneHub locale={locale}/>:item?<>
  <section className={styles.hero}><Art slug={item.world}/><span className="dd-kicker">{heading}</span><h1>{item.name}</h1></section>
@@ -77,6 +77,6 @@ export default function Universes({locale,id,world}:{locale:Locale;id?:string;wo
  const accent=["#ffc481","#82c2ff","#e7beff"][i];
  return <Link key={slug} className="dd-hub-card group" style={{"--hub-accent":accent} as CSSProperties} href={base+"/hub/"+(category?category.id+"/":"")+slug}>
  <Art slug={slug}/><div className="dd-hub-fade"/><div className="dd-hub-info"><span className="dd-kicker" style={{color:accent}}>{heading}</span><h3>{worldTitle(locale,slug,name)}</h3><ArrowUpRight size={18}/></div>
- </Link>})}</div></>}
+ </Link>})}</div>{!category&&<section className="dd-section dd-realm-library"><div className="dd-section-head"><h2>{{tr:"Evrenleri keşfet",en:"Discover the worlds",de:"Entdecke die Welten"}[locale]}</h2></div><div className="dd-realm-poster-grid">{pairs.map(w=><Link key={w.world} className="dd-realm-poster" href={base+"/hub/"+w.id+"/"+w.world}><div className="dd-realm-poster-art"><Art slug={w.world}/><div className="dd-hub-fade"/></div><div className="dd-realm-poster-copy"><span className="dd-kicker">{categoryTitle(locale,w.id)}</span><h3>{worldTitle(locale,w.world,w.name)}</h3><ArrowUpRight size={18} aria-hidden/></div></Link>)}</div></section>}</>}
  </div>
 }
