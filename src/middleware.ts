@@ -34,6 +34,11 @@ export function middleware(req: NextRequest) {
   const headers = new Headers(req.headers);
   headers.set("x-dd-locale", localeFromPath(path));
   headers.set("x-dd-path",path);
-  return NextResponse.next({request:{headers}});
+  const response=NextResponse.next({request:{headers}});
+  if(/^\/(?:en\/|de\/)?(?:login|admin|auth|giris)(?:\/|$)/i.test(path)){
+    response.headers.set("X-Robots-Tag","noindex, nofollow");
+    response.headers.set("Cache-Control","private, no-store");
+  }
+  return response;
 }
 export const config = { matcher: ["/build-firini/:path*", "/en/build-forge/:path*", "/de/build-schmiede/:path*", "/((?!api|_next/static|_next/image|favicon.ico|images/|.*\\..*).*)"] };

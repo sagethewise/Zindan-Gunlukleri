@@ -5,13 +5,13 @@ import {CONTACT_EMAIL} from "@/lib/contact";
 export const runtime="nodejs";
 export const maxDuration=30;
 const windows=new Map<string,{count:number;until:number}>();
-const reply=(status:number,message:string)=>NextResponse.json({success:status===200,message},{status,headers:{"Cache-Control":"no-store"}});
+const reply=(status:number,message:string)=>NextResponse.json({success:status===200,message},{status,headers:{"Cache-Control":"no-store",...(status===429?{"Retry-After":"600"}:{})}});
 export async function POST(req:NextRequest){
  const origin=req.headers.get("origin");
  const allowed=new Set(["https://zindangunlukleri.com","https://www.zindangunlukleri.com",...(process.env.VERCEL_URL?["https://"+process.env.VERCEL_URL]:[]),...(process.env.VERCEL_BRANCH_URL?["https://"+process.env.VERCEL_BRANCH_URL]:[])]);
  if(process.env.NODE_ENV==="development")allowed.add(req.nextUrl.origin);
  if(!origin||!allowed.has(origin))return reply(403,"Forbidden");
- if(!req.headers.get("content-type")?.startsWith("application/json"))return reply(415,"Unsupported content type");
+ if(!/^application\/json(?:\s*;|$)/i.test(req.headers.get("content-type")||""))return reply(415,"Unsupported content type");
  if(Number(req.headers.get("content-length")||0)>24000)return reply(413,"Too large");
  let data:Record<string,unknown>;
  try{const reader=req.body?.getReader();if(!reader)return reply(400,"Invalid request");let size=0;const chunks:Uint8Array[]=[];for(;;){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>24000){await reader.cancel();return reply(413,"Too large")}chunks.push(value)}const parsed=JSON.parse(Buffer.concat(chunks).toString("utf8"));if(!parsed||typeof parsed!=="object"||Array.isArray(parsed))return reply(400,"Invalid request");data=parsed}catch{return reply(400,"Invalid request")}

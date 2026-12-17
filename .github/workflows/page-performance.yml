@@ -1,0 +1,52 @@
+name: Public page performance
+on:
+  schedule:
+    - cron: '40 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        device: [mobile, desktop]
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Measure public pages
+        env:
+          DEVICE: ${{ matrix.device }}
+        run: |
+          npm install --no-save --ignore-scripts lighthouse@12.8.2
+          options=()
+          if [[ "$DEVICE" == desktop ]]; then options+=(--preset=desktop); fi
+          for slug in home oyun evrenler/hub/anime/frieren; do
+            target="$slug"
+            [[ "$slug" != home ]] || target=""
+            ./node_modules/.bin/lighthouse "https://zindangunlukleri.com/$target" "${options[@]}" --quiet --chrome-flags="--headless" --output=json --output-path="./report-${slug//\//-}.json"
+          done
+      - name: Summarize Lighthouse scores and lab metrics
+        run: |
+          node <<'NODE' >> "$GITHUB_STEP_SUMMARY"
+          const fs=require('node:fs')
+          console.log('| Page | Performance | Accessibility | SEO | LCP (ms) | CLS | TBT (ms) |')
+          console.log('|---|---:|---:|---:|---:|---:|---:|')
+          for(const file of fs.readdirSync('.').filter(x=>x.startsWith('report-'))){
+            const {finalDisplayedUrl:url,categories:c,audits:a}=require('./'+file)
+            const scores=['performance','accessibility','seo'].map(k=>Math.round(100*c[k].score))
+            const [lcp,cls,tbt]=['largest-contentful-paint','cumulative-layout-shift','total-blocking-time'].map(k=>a[k].numericValue)
+            console.log('| '+[url,...scores,Math.round(lcp),cls.toFixed(3),Math.round(tbt)].join(' | ')+' |')
+            if(lcp>2500||cls>0.1||scores[0]<90||scores[1]<95||scores[2]<95)process.exitCode=1
+          }
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-${{ matrix.device }}
+          path: report-*.json
+          retention-days: 14
