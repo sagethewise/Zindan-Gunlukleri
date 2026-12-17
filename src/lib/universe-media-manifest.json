@@ -58,8 +58,7 @@
       "path": "harry-potter/characters/Fred Weasley.webp"
     },
     "character-george-weasley": {
-      "path": "harry-potter/characters/George Weasley.webp",
-      "protected": true
+      "path": "harry-potter/characters/George Weasley.webp"
     },
     "character-cedric-diggory": {
       "path": "harry-potter/characters/Cedric Diggory.webp"
@@ -68,8 +67,7 @@
       "path": "harry-potter/characters/Nymphadora Tonks.webp"
     },
     "character-alastor-moody": {
-      "path": "harry-potter/characters/Alastor Moody.webp",
-      "protected": true
+      "path": "harry-potter/characters/Alastor Moody.webp"
     },
     "character-colin-creevey": {
       "path": "harry-potter/characters/Colin Creevey.webp"
@@ -93,8 +91,7 @@
       "path": "harry-potter/characters/Narcissa Malfoy.webp"
     },
     "character-peter-pettigrew": {
-      "path": "harry-potter/characters/Peter Pettigrew.webp",
-      "protected": true
+      "path": "harry-potter/characters/Peter Pettigrew.webp"
     },
     "character-cho-chang": {
       "path": "harry-potter/characters/Cho Chang.webp"
@@ -121,15 +118,13 @@
       "path": "harry-potter/characters/Aberforth Dumbledore.webp"
     },
     "character-quirinus-quirrell": {
-      "path": "harry-potter/characters/Quirinus Quirrell.webp",
-      "protected": true
+      "path": "harry-potter/characters/Quirinus Quirrell.webp"
     },
     "character-viktor-krum": {
       "path": "harry-potter/characters/Viktor Krum.webp"
     },
     "character-bill-weasley": {
-      "path": "harry-potter/characters/Bill Weasley.webp",
-      "protected": true
+      "path": "harry-potter/characters/Bill Weasley.webp"
     },
     "character-percy-weasley": {
       "path": "harry-potter/characters/Percy Weasley.webp"
@@ -165,15 +160,13 @@
       "path": "harry-potter/characters/Gellert Grindelwald.webp"
     },
     "character-barty-crouch-jr": {
-      "path": "harry-potter/characters/Barty Crouch Jr..webp",
-      "protected": true
+      "path": "harry-potter/characters/Barty Crouch Jr..webp"
     },
     "character-fenrir-greyback": {
       "path": "harry-potter/characters/Fenrir Greyback.webp"
     },
     "character-regulus-black": {
-      "path": "harry-potter/characters/Regulus Black.webp",
-      "protected": true
+      "path": "harry-potter/characters/Regulus Black.webp"
     },
     "character-seamus-finnigan": {
       "path": "harry-potter/characters/Seamus Finnigan.webp"
@@ -634,14 +627,16 @@
   "black-clover": {
     "character-asta": {
       "path": "anime/black-clover/asta.webp",
-      "protected": true
+      "protected": true,
+      "before": "anime/black-clover/asta-before.webp"
     },
     "character-yami": {
       "path": "anime/black-clover/yami-sukehiro.webp"
     },
     "character-nacht": {
       "path": "anime/black-clover/nacht-faust.webp",
-      "protected": true
+      "protected": true,
+      "before": "anime/black-clover/nacht-faust-before.webp"
     },
     "character-noelle": {
       "path": "anime/black-clover/noelle-silva.webp"
@@ -677,15 +672,15 @@
       "path": "anime/black-clover/zora-ideale.webp"
     },
     "character-secre": {
-      "path": "anime/black-clover/secre-swallowtail.webp",
-      "protected": true
+      "path": "anime/black-clover/secre-swallowtail.webp"
     },
     "character-julius": {
       "path": "anime/black-clover/julius-novachrono.webp"
     },
     "character-yuno": {
       "path": "anime/black-clover/yuno.webp",
-      "protected": true
+      "protected": true,
+      "before": "anime/black-clover/yuno-before.webp"
     },
     "character-william": {
       "path": "anime/black-clover/william-vangeance.webp"
@@ -751,16 +746,13 @@
       "path": "anime/black-clover/lumiere.webp"
     },
     "character-licht": {
-      "path": "anime/black-clover/licht.webp",
-      "protected": true
+      "path": "anime/black-clover/licht.webp"
     },
     "character-patry": {
-      "path": "anime/black-clover/patolli.webp",
-      "protected": true
+      "path": "anime/black-clover/patolli.webp"
     },
     "character-liebe": {
-      "path": "anime/black-clover/liebe.webp",
-      "protected": true
+      "path": "anime/black-clover/liebe.webp"
     },
     "character-zagred": {
       "path": "anime/black-clover/zagred.webp"
@@ -885,8 +877,7 @@
       "path": "anime/delicious-in-dungeon/laios-touden.webp"
     },
     "character-marcille": {
-      "path": "anime/delicious-in-dungeon/marcille-donato.webp",
-      "protected": true
+      "path": "anime/delicious-in-dungeon/marcille-donato.webp"
     },
     "character-chilchuck": {
       "path": "anime/delicious-in-dungeon/chilchuck-tims.webp"
@@ -895,8 +886,7 @@
       "path": "anime/delicious-in-dungeon/senshi.webp"
     },
     "character-falin": {
-      "path": "anime/delicious-in-dungeon/falin-touden.webp",
-      "protected": true
+      "path": "anime/delicious-in-dungeon/falin-touden.webp"
     },
     "character-izutsumi": {
       "path": "anime/delicious-in-dungeon/izutsumi.webp"
@@ -938,8 +928,7 @@
       "path": "anime/delicious-in-dungeon/pattadol.webp"
     },
     "character-thistle": {
-      "path": "anime/delicious-in-dungeon/thistle.webp",
-      "protected": true
+      "path": "anime/delicious-in-dungeon/thistle.webp"
     },
     "character-delgal": {
       "path": "anime/delicious-in-dungeon/king-delgal.webp"
@@ -951,8 +940,7 @@
       "path": "anime/delicious-in-dungeon/tansu.webp"
     },
     "character-winged-lion": {
-      "path": "anime/delicious-in-dungeon/winged-lion.webp",
-      "protected": true
+      "path": "anime/delicious-in-dungeon/winged-lion.webp"
     },
     "character-yarn": {
       "path": "anime/delicious-in-dungeon/yarn.webp"
@@ -1176,7 +1164,8 @@
   "dune": {
     "paul-atreides": {
       "path": "dune/characters/paul-atreides.webp",
-      "protected": true
+      "protected": true,
+      "before": "dune/characters/paul-atreides-before.webp"
     },
     "jessica": {
       "path": "dune/characters/lady-jessica.webp"
@@ -1185,8 +1174,7 @@
       "path": "dune/characters/duke-leto-atreides.webp"
     },
     "duncan-idaho": {
-      "path": "dune/characters/duncan-idaho.webp",
-      "protected": true
+      "path": "dune/characters/duncan-idaho.webp"
     },
     "gurney-halleck": {
       "path": "dune/characters/gurney-halleck.webp"
@@ -1219,8 +1207,7 @@
       "path": "dune/characters/princess-irulan.webp"
     },
     "leto-ii": {
-      "path": "dune/characters/leto-ii-atreides.webp",
-      "protected": true
+      "path": "dune/characters/leto-ii-atreides.webp"
     },
     "character-glossu-rabban": {
       "path": "dune/characters/glossu-rabban.webp"
