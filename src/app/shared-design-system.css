@@ -29,3 +29,24 @@ body .dd-warcraft-catalog .dd-content-switch.dd-wow-scrollnav{background:transpa
 
 /* Desktop menu spacing, with a tighter fit near the mobile breakpoint. */
 @media (min-width:1280px) and (max-width:1399px){body .dd-header .dd-liquid-nav{gap:16px}}
+
+body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)){
+ --ds-page-max:1376px;
+ --ds-game-width:min(var(--ds-page-max),calc(100% - 2 * var(--ds-gutter)));
+ --ds-game-gap:40px;
+ --ds-game-header:80px;
+ --ds-game-card:18px;
+ --ds-game-edge:1px solid #ffffff26;
+ --ds-game-panel:linear-gradient(125deg,#28343ee8,#151b24ed);
+ --ds-game-gold:linear-gradient(110deg,#efd39e,#d5b074);
+}
+body .dd-shell:is(.hp,.hp-reader,.dd-games-index){width:var(--ds-game-width);max-width:var(--ds-page-max);padding-inline:0}
+body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)) .dd-footer.dd-footer-compact{padding-inline:0}
+body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)) .dd-footer .dd-footer-shell{box-sizing:border-box;width:var(--ds-game-width);max-width:var(--ds-page-max);margin-inline:auto}
+body .dd-shell.hp .hp-nav{top:calc(var(--ds-game-header) + 4px)}
+body .dd-shell.hp :is(#articles,#analytics,#builds,#explore,#season,#editions,#analysis-result){scroll-margin-top:calc(var(--ds-game-header) + 98px)}
+body .hp-reader .dd-reader-nav{top:calc(var(--ds-game-header) + 16px)}
+@media(max-width:640px){body:has(.dd-shell:is(.hp,.hp-reader,.dd-games-index)){--ds-game-header:76px}}
+.dd-ui-hint{position:fixed;z-index:100;inset:auto;max-width:min(340px,calc(100vw - 24px));padding:9px 13px;border-radius:var(--ds-radius-md);background:#111923;color:#f4eee3;border:1px solid #ffffff38;box-shadow:0 8px 24px #0005;font:500 14px/1.45 var(--ds-font-body);pointer-events:none;overflow-wrap:anywhere}
+.dd-ui-hint[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.dd-shell:is(.hp,.hp-reader,.dd-games-index) :is(a,button,img,.dd-guide-card){transition:none;animation:none;scroll-behavior:auto}}
