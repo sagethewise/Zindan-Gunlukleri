@@ -1425,6 +1425,102 @@
     "character-valtos": {
       "en": "A mysterious Spatial mage.",
       "de": "Ein geheimnisvoller Raummagier."
+    },
+    "character-ladros": {
+      "en": "An unusual warrior of the Diamond Kingdom.",
+      "de": "Ein ungewöhnlicher Kämpfer des Königreichs Diamond."
+    },
+    "character-fanzell-kruger": {
+      "en": "An experienced instructor from the Diamond Kingdom.",
+      "de": "Ein erfahrener Ausbilder aus dem Königreich Diamond."
+    },
+    "character-kahono": {
+      "en": "A music-loving mage of the Underwater Temple.",
+      "de": "Eine musikbegeisterte Magierin des Unterwassertempels."
+    },
+    "character-kiato": {
+      "en": "A dance-loving warrior of the Underwater Temple.",
+      "de": "Ein tanzbegeisterter Kämpfer des Unterwassertempels."
+    },
+    "character-ichika-yami": {
+      "en": "A determined young warrior of Hino.",
+      "de": "Eine entschlossene junge Kämpferin aus Hino."
+    },
+    "character-ryuya-ryudo": {
+      "en": "The respected leader of Hino.",
+      "de": "Der angesehene Anführer Hinos."
+    },
+    "character-lilith": {
+      "en": "A powerful devil of the underworld.",
+      "de": "Ein mächtiger Teufel der Unterwelt."
+    },
+    "character-naamah": {
+      "en": "A feared devil of the underworld.",
+      "de": "Ein gefürchteter Teufel der Unterwelt."
+    },
+    "character-sekke-bronzazza": {
+      "en": "A self-confident Green Praying Mantis.",
+      "de": "Ein selbstbewusstes Mitglied der Grünen Gottesanbeterinnen."
+    },
+    "character-father-orsi": {
+      "en": "The compassionate priest of Hage.",
+      "de": "Der mitfühlende Priester von Hage."
+    },
+    "character-sol-marron": {
+      "en": "A strong and loyal knight of the Blue Roses.",
+      "de": "Eine starke, loyale Ritterin der Blauen Rosen."
+    },
+    "character-kaiser": {
+      "en": "The experienced captain of the Purple Orcas.",
+      "de": "Der erfahrene Hauptmann der Purpurnen Orcas."
+    },
+    "character-solid-silva": {
+      "en": "A proud young mage of House Silva.",
+      "de": "Ein stolzer junger Magier aus dem Haus Silva."
+    },
+    "character-nebra-silva": {
+      "en": "A reserved young member of House Silva.",
+      "de": "Ein distanziertes junges Mitglied des Hauses Silva."
+    },
+    "character-augustus-kira-clover-xiii": {
+      "en": "The ostentatious king of Clover.",
+      "de": "Der prunkliebende König von Clover."
+    },
+    "character-gueldre-poizot": {
+      "en": "An experienced knight associated with the Purple Orcas.",
+      "de": "Ein erfahrener Ritter mit Verbindung zu den Purpurnen Orcas."
+    },
+    "character-conrad-leto": {
+      "en": "An important figure in Sword of the Wizard King.",
+      "de": "Eine wichtige Figur in Sword of the Wizard King."
+    },
+    "character-adrammelech": {
+      "en": "A mysterious devil of the underworld.",
+      "de": "Ein geheimnisvoller Teufel der Unterwelt."
+    },
+    "character-gifso": {
+      "en": "The experienced spiritual leader of the Underwater Temple.",
+      "de": "Der erfahrene geistliche Leiter des Unterwassertempels."
+    },
+    "character-en-ringard": {
+      "en": "A talented Green Praying Mantis knight.",
+      "de": "Ein begabter Ritter der Grünen Gottesanbeterinnen."
+    },
+    "character-rebecca-scarlet": {
+      "en": "A helpful young woman from Kikka.",
+      "de": "Eine hilfsbereite junge Frau aus Kikka."
+    },
+    "character-puli-angel": {
+      "en": "An experienced knight of the Blue Roses.",
+      "de": "Eine erfahrene Ritterin der Blauen Rosen."
+    },
+    "character-fragil-tormenta": {
+      "en": "A young mage of the Azure Deer.",
+      "de": "Eine junge Magierin der Blauen Hirsche."
+    },
+    "character-heath-grice": {
+      "en": "A coldly composed mage known for his past.",
+      "de": "Ein kaltblütiger Magier, dessen Vergangenheit bekannt ist."
     }
   }
 }
