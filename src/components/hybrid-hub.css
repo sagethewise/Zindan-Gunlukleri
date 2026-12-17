@@ -1,4 +1,4 @@
-.dd-shell.hp{max-width:1440px;width:100%;padding:24px clamp(16px,2.23vw,32px) 64px;margin:auto;box-sizing:border-box;color:#eeeae3;background:radial-gradient(ellipse at 0 12%,color-mix(in srgb,var(--tone) 9%,transparent),transparent 55%)}
+.dd-shell.hp{max-width:1440px;width:100%;padding:24px clamp(16px,2.23vw,32px) 64px;margin:auto;box-sizing:border-box;color:#eeeae3;background:transparent}
 .hp :is(h1,h2,h3){font-family:Outfit,sans-serif;line-height:1.15;font-weight:600;margin:6px 0;letter-spacing:-.02em}
 .hp h1{font-size:clamp(40px,4.6vw,66px);font-weight:500;margin:16px 0}.hp h2{font-size:clamp(26px,2.4vw,34px)}.hp h3{font-size:20px}
 .hp>section,.hp>.dd-games-index{margin:var(--ds-game-gap,40px) 0 0;scroll-margin-top:170px}
@@ -199,3 +199,6 @@
 .hp-reader .hp-related .dd-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:620px){.hp-reader .hp-related .dd-guide-grid{grid-template-columns:minmax(0,1fr)}.hp-reader .hp-table table :is(th,td){padding:10px;font-size:13px}}
+
+/* Page canvas stays transparent; only individual cards retain surfaces. */
+.dd-shell.hp,.hp .hp-feed,.hp .hp-detail.dd-warcraft-hub,.hp #articles.dd-content-catalog,.hp #articles.dd-warcraft-catalog,.hp #articles>.dd-section-head{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}.hp #articles.dd-content-catalog,.hp #articles.dd-warcraft-catalog{padding:0!important}.hp #articles>.dd-section-head{padding:0!important}.hp #articles>.dd-section-head:before,.hp #articles>.dd-section-head:after{content:none!important}
