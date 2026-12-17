@@ -1522,5 +1522,103 @@
       "en": "A coldly composed mage known for his past.",
       "de": "Ein kaltblütiger Magier, dessen Vergangenheit bekannt ist."
     }
+  },
+  "frieren": {
+    "character-frieren": {
+      "en": "A long-lived elf mage who loves collecting spells.",
+      "de": "Eine langlebige Elfenmagierin, die leidenschaftlich Zauber sammelt."
+    },
+    "character-himmel": {
+      "en": "A human hero renowned for courage and kindness.",
+      "de": "Ein menschlicher Held, bekannt für Mut und Güte."
+    },
+    "character-heiter": {
+      "en": "The cheerful priest of the Hero Party.",
+      "de": "Der fröhliche Priester der Heldengruppe."
+    },
+    "character-eisen": {
+      "en": "The experienced dwarf warrior of the Hero Party.",
+      "de": "Der erfahrene Zwergenkrieger der Heldengruppe."
+    },
+    "character-fern": {
+      "en": "A disciplined and talented young mage.",
+      "de": "Eine disziplinierte, begabte junge Magierin."
+    },
+    "character-stark": {
+      "en": "A young axe warrior learning to be courageous.",
+      "de": "Ein junger Axtkämpfer, der lernt, mutig zu sein."
+    },
+    "character-sein": {
+      "en": "A travelling priest who values his friends.",
+      "de": "Ein reisender Priester, dem seine Freunde wichtig sind."
+    },
+    "character-flamme": {
+      "en": "A revered master of the human magical tradition.",
+      "de": "Eine verehrte Meisterin der menschlichen Magietradition."
+    },
+    "character-serie": {
+      "en": "An ancient and powerful elf mage.",
+      "de": "Eine uralte, mächtige Elfenmagierin."
+    },
+    "character-denken": {
+      "en": "An experienced and level-headed human mage.",
+      "de": "Ein erfahrener, besonnener menschlicher Magier."
+    },
+    "character-ubel": {
+      "en": "A mage distinguished by her unconventional approach.",
+      "de": "Eine Magierin mit einem eigenwilligen Ansatz."
+    },
+    "character-land": {
+      "en": "A reserved and analytical young mage.",
+      "de": "Ein distanzierter, analytischer junger Magier."
+    },
+    "character-kraft": {
+      "en": "An experienced, long-lived elf warrior.",
+      "de": "Ein erfahrener, langlebiger Elfenkrieger."
+    },
+    "character-wirbel": {
+      "en": "An experienced and determined human mage.",
+      "de": "Ein erfahrener, entschlossener menschlicher Magier."
+    },
+    "character-sense": {
+      "en": "A respected mage with a calm demeanour.",
+      "de": "Eine angesehene Magierin mit ruhigem Auftreten."
+    },
+    "character-aura": {
+      "en": "One of the powerful and feared demons.",
+      "de": "Eine der mächtigen und gefürchteten Dämoninnen."
+    },
+    "character-kanne": {
+      "en": "A young mage distinguished by Water Magic.",
+      "de": "Eine junge Magierin, die sich durch Wassermagie auszeichnet."
+    },
+    "character-lawine": {
+      "en": "A young mage gifted in Ice Magic.",
+      "de": "Eine junge Magierin mit Talent für Eismagie."
+    },
+    "character-laufen": {
+      "en": "A young mage known for her agility.",
+      "de": "Eine junge Magierin, bekannt für ihre Beweglichkeit."
+    },
+    "character-richter": {
+      "en": "An experienced and practical-minded mage.",
+      "de": "Ein erfahrener, praktisch denkender Magier."
+    },
+    "character-edel": {
+      "en": "A mage who studies the human mind.",
+      "de": "Eine Magierin, die den menschlichen Geist erforscht."
+    },
+    "character-methode": {
+      "en": "A calm and versatile mage.",
+      "de": "Eine ruhige, vielseitige Magierin."
+    },
+    "character-lernen": {
+      "en": "An experienced representative of the magical tradition.",
+      "de": "Ein erfahrener Vertreter der Magietradition."
+    },
+    "character-genau": {
+      "en": "A strict and experienced mage.",
+      "de": "Ein strenger, erfahrener Magier."
+    }
   }
 }
