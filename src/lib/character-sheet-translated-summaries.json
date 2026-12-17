@@ -1233,6 +1233,102 @@
     "character-finral": {
       "en": "A Black Bull with a talent for Spatial Magic.",
       "de": "Ein Mitglied der Schwarzen Stiere mit einem Talent für Raummagie."
+    },
+    "character-secre": {
+      "en": "A mysterious and quiet young mage.",
+      "de": "Eine geheimnisvolle, stille junge Magierin."
+    },
+    "character-nacht": {
+      "en": "A mage with a mysterious demeanour.",
+      "de": "Ein Magier mit geheimnisvollem Auftreten."
+    },
+    "character-julius": {
+      "en": "Clover's ruler with a fascination for magic.",
+      "de": "Clovers von Magie faszinierter Herrscher."
+    },
+    "character-william": {
+      "en": "The respected captain of the Golden Dawn.",
+      "de": "Der angesehene Hauptmann der Goldenen Morgendämmerung."
+    },
+    "character-nozel": {
+      "en": "The disciplined captain of the Silver Eagles.",
+      "de": "Der disziplinierte Hauptmann der Silbernen Adler."
+    },
+    "character-mereoleona": {
+      "en": "An independent member of House Vermillion.",
+      "de": "Ein unabhängiges Mitglied des Hauses Vermillion."
+    },
+    "character-fuegoleon": {
+      "en": "The respected captain of the Crimson Lions.",
+      "de": "Der angesehene Hauptmann der Purpurnen Löwen."
+    },
+    "character-licht": {
+      "en": "A mysterious elf figure from the past.",
+      "de": "Eine geheimnisvolle Elfengestalt aus der Vergangenheit."
+    },
+    "character-vanessa": {
+      "en": "A creative Black Bull who values freedom.",
+      "de": "Ein kreatives Mitglied der Schwarzen Stiere, das Freiheit schätzt."
+    },
+    "character-gauche": {
+      "en": "A family-oriented Black Bull knight.",
+      "de": "Ein familienverbundener Ritter der Schwarzen Stiere."
+    },
+    "character-grey": {
+      "en": "A shy and unusual Black Bull.",
+      "de": "Ein schüchternes, ungewöhnliches Mitglied der Schwarzen Stiere."
+    },
+    "character-gordon": {
+      "en": "A quiet but friendly knight.",
+      "de": "Ein stiller, aber freundlicher Ritter."
+    },
+    "character-zora": {
+      "en": "A knight distinguished by his sense of justice.",
+      "de": "Ein Ritter mit ausgeprägtem Gerechtigkeitssinn."
+    },
+    "character-henry": {
+      "en": "A mysterious young man connected to the Black Bulls.",
+      "de": "Ein geheimnisvoller junger Mann mit Verbindung zu den Schwarzen Stieren."
+    },
+    "character-charlotte": {
+      "en": "The disciplined captain of the Blue Roses.",
+      "de": "Die disziplinierte Hauptfrau der Blauen Rosen."
+    },
+    "character-rill": {
+      "en": "An Azure Deer captain with a passion for art.",
+      "de": "Ein kunstbegeisterter Hauptmann der Blauen Hirsche."
+    },
+    "character-jack": {
+      "en": "The combative captain of the Green Praying Mantises.",
+      "de": "Der kampflustige Hauptmann der Grünen Gottesanbeterinnen."
+    },
+    "character-dorothy": {
+      "en": "The unconventional captain of the Coral Peacocks.",
+      "de": "Die ungewöhnliche Hauptfrau der Korallenpfauen."
+    },
+    "character-mimosa": {
+      "en": "A kind and gifted mage of House Vermillion.",
+      "de": "Eine freundliche, begabte Magierin aus dem Haus Vermillion."
+    },
+    "character-leopold": {
+      "en": "An energetic knight of House Vermillion.",
+      "de": "Ein energiegeladener Ritter aus dem Haus Vermillion."
+    },
+    "character-kirsch-vermillion": {
+      "en": "A gifted mage who values beauty.",
+      "de": "Ein begabter Magier, dem Schönheit wichtig ist."
+    },
+    "character-langris": {
+      "en": "An ambitious member of the Golden Dawn.",
+      "de": "Ein ehrgeiziges Mitglied der Goldenen Morgendämmerung."
+    },
+    "character-klaus": {
+      "en": "A diligent knight of the Golden Dawn.",
+      "de": "Ein fleißiger Ritter der Goldenen Morgendämmerung."
+    },
+    "character-sister-lily": {
+      "en": "A compassionate member of Hage's church.",
+      "de": "Eine mitfühlende Angehörige der Kirche von Hage."
     }
   }
 }
