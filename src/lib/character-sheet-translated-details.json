@@ -5427,6 +5427,414 @@
         "nuances": "Die Überwindung seiner Konditionierung macht ihn zu einer tragischen Figur. Um seine Schuld zu lindern, bereitet er Pauls und Jessicas Flucht vor.",
         "note": "Weil die Harkonnen seine Frau Wanna gefangen halten und foltern, senkt er die Schutzschilde der Atreides und verrät Herzog Leto. Er gibt Leto einen Giftzahn zur Tötung des Barons, der Yueh nach Erfüllung seiner Aufgabe töten lässt."
       }
+    },
+    "leto-ii": {
+      "en": {
+        "n": 17,
+        "title": "Leto II Atreides",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 33,
+            "title": "Leto II (God Emperor)",
+            "set": 3,
+            "role": "God Emperor · Human-sandworm hybrid",
+            "general": "Leto II's human-sandworm form rules Arrakis, now transformed into a greener world, for 3,500 years. To force humanity onto the Golden Path, he imposes an extraordinarily long period of tyrannical peace known as Leto's Peace.",
+            "nuances": "Only his human face within a worm-like hood and his reduced arms remain visibly human. He governs through his fanatically loyal, all-female army, the Fish Speakers.",
+            "note": "His long-planned death comes when Siona Atreides and the Duncan ghola bring him down into water at the bridge over the Idaho River. His body separates into sandtrout, leaving a pearl of his awareness in the future worms.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/leto-ii-god-emperor.webp"
+          }
+        ],
+        "role": "Atreides · Paul's son (young form)",
+        "general": "The son of Paul and Chani and twin brother of Ghanima, named after his grandfather Duke Leto. Like Alia, he is pre-born, with millennia of ancestral memories and prescient abilities.",
+        "nuances": "He shares an extraordinary mental bond with Ghanima. Unlike Alia, he avoids possession by establishing a balance among his ancestral personalities.",
+        "note": "In Children of Dune, seeing the Golden Path that can save humanity from extinction, a future his father refused to pursue, he covers himself with living sandtrout and begins his transformation into a human-sandworm God Emperor."
+      },
+      "de": {
+        "n": 17,
+        "title": "Leto II Atreides",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 33,
+            "title": "Leto II. (Gottkaiser)",
+            "set": 3,
+            "role": "Gottkaiser · Mensch-Sandwurm-Hybrid",
+            "general": "Letos II. Mensch-Sandwurm-Gestalt herrscht 3.500 Jahre über Arrakis, das inzwischen zu einer grüneren Welt geworden ist. Um die Menschheit auf den Goldenen Pfad zu zwingen, errichtet er eine außergewöhnlich lange tyrannische Friedensperiode, Letos Frieden.",
+            "nuances": "Nur sein menschliches Gesicht in einer wurmartigen Kapuze und die verkleinerten Arme bleiben sichtbar menschlich. Er herrscht mithilfe seiner fanatisch loyalen, ausschließlich weiblichen Armee, der Fischsprecherinnen.",
+            "note": "Sein lange geplanter Tod tritt ein, als Siona Atreides und der Duncan-Ghola ihn an der Brücke über den Idaho-Fluss ins Wasser stürzen. Sein Körper zerfällt in Sandforellen, die in zukünftigen Würmern einen Rest seines Bewusstseins hinterlassen.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/leto-ii-god-emperor.webp"
+          }
+        ],
+        "role": "Atreides · Pauls Sohn (junge Gestalt)",
+        "general": "Der Sohn von Paul und Chani, Ghanimas Zwillingsbruder, benannt nach seinem Großvater Herzog Leto. Wie Alia ist er vorgeboren, mit jahrtausendealten Ahnenerinnerungen und hellseherischen Fähigkeiten.",
+        "nuances": "Mit Ghanima verbindet ihn eine außergewöhnliche geistige Nähe. Anders als Alia entgeht er der Besessenheit, indem er unter seinen Ahnenpersönlichkeiten ein Gleichgewicht herstellt.",
+        "note": "In Die Kinder des Wüstenplaneten erkennt er den Goldenen Pfad, der die Menschheit vor dem Aussterben retten kann und den sein Vater nicht gehen wollte. Er bedeckt seinen Körper mit lebenden Sandforellen und beginnt seine Verwandlung zum Gottkaiser, einem Mischwesen aus Mensch und Sandwurm."
+      }
+    },
+    "character-ghanima-atreides": {
+      "en": {
+        "n": 18,
+        "title": "Ghanima Atreides",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Atreides · Paul's daughter",
+        "general": "Leto II's twin sister, a perceptive Atreides princess who carries Chani's memories within her. Her Fremen name means spoils of war.",
+        "nuances": "She bears much of the twins' emotional burden and responsibility for their dynasty's continuity, retaining a human connection as her brother begins to move beyond humanity.",
+        "note": "After Leto II becomes God Emperor, she has children with Corrino prince Farad'n to preserve the Atreides bloodline. The later Atreides, including Siona, descend from her."
+      },
+      "de": {
+        "n": 18,
+        "title": "Ghanima Atreides",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Atreides · Pauls Tochter",
+        "general": "Letos II. Zwillingsschwester, eine scharfsinnige Atreides-Prinzessin, die Chanis Erinnerungen in sich trägt. Ihr Fremen-Name bedeutet Kriegsbeute.",
+        "nuances": "Sie trägt einen großen Teil der emotionalen Last der Zwillinge und der Verantwortung für den Fortbestand ihrer Dynastie. Als ihr Bruder sich von der Menschheit entfernt, bewahrt sie ihre menschliche Verbundenheit.",
+        "note": "Nachdem Leto II. Gottkaiser wird, bekommt sie mit dem Corrino-Prinzen Farad'n Kinder, um die Atreides-Blutlinie zu erhalten. Die späteren Atreides, darunter Siona, stammen von ihr ab."
+      }
+    },
+    "character-piter-de-vries": {
+      "en": {
+        "n": 20,
+        "title": "Piter De Vries",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Twisted Mentat · Harkonnen adviser",
+        "general": "A ruthless, sadistic and amoral Twisted Mentat produced by the Tleilaxu. He architects Baron Vladimir Harkonnen's bloody schemes against the Atreides.",
+        "nuances": "His heavy melange consumption gives him blue eyes, and he obsessively desires Lady Jessica as a reward from the Baron.",
+        "note": "He is present when Duke Leto releases poison gas from his false tooth. The Baron escapes, but Piter dies."
+      },
+      "de": {
+        "n": 20,
+        "title": "Piter De Vries",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Verdorbener Mentat · Berater der Harkonnen",
+        "general": "Ein von den Tleilaxu hervorgebrachter skrupelloser, sadistischer und amoralischer Mentat. Er entwirft Baron Wladimir Harkonnens blutige Pläne gegen die Atreides.",
+        "nuances": "Sein hoher Melange-Konsum färbt seine Augen blau. Besessen wünscht er sich Lady Jessica als Belohnung vom Baron.",
+        "note": "Er befindet sich im Raum, als Herzog Leto das Giftgas aus seinem falschen Zahn freisetzt. Der Baron entkommt, doch Piter stirbt."
+      }
+    },
+    "character-jamis": {
+      "en": {
+        "n": 21,
+        "title": "Jamis",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Warrior of Sietch Tabr",
+        "general": "A proud, impulsive and stubborn warrior of Stilgar's tribe who encounters Paul and Jessica in the desert. Distrustful of outsiders, he fiercely opposes Paul's presence.",
+        "nuances": "In Denis Villeneuve's Dune: Part One, Paul's visions show Jamis as a friend and teacher, suggesting the variability of possible futures.",
+        "note": "Under Fremen custom he challenges Paul to a ritual duel, becoming the first person Paul kills. Paul assumes responsibility for Jamis's water and family, Harah and her sons."
+      },
+      "de": {
+        "n": 21,
+        "title": "Jamis",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Krieger von Sietch Tabr",
+        "general": "Ein stolzer, impulsiver und eigensinniger Krieger aus Stilgars Stamm, der Paul und Jessica in der Wüste begegnet. Aus Misstrauen gegenüber Fremden lehnt er Pauls Anwesenheit entschieden ab.",
+        "nuances": "In Denis Villeneuves Dune: Part One erscheint Jamis in Pauls Visionen als Freund und Lehrer, was auf die Wandelbarkeit möglicher Zukünfte hinweist.",
+        "note": "Nach Fremen-Brauch fordert er Paul zu einem rituellen Zweikampf heraus und wird der erste Mensch, den Paul tötet. Paul übernimmt die Verantwortung für Jamis' Wasser und seine Familie, Harah und ihre Söhne."
+      }
+    },
+    "character-harah": {
+      "en": {
+        "n": 22,
+        "title": "Harah",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Fremen · Jamis's wife",
+        "general": "Jamis's widow and mother of his two sons. After Paul kills Jamis, Fremen custom places her in Paul's household as a potential wife or servant.",
+        "nuances": "Paul accepts her as a household helper rather than a wife. She becomes a loyal member of Paul and Chani's household and later cares for the twins.",
+        "note": "She is one of the traditional Fremen figures Paul can trust in Sietch Tabr, and over the years develops a close relationship with Stilgar."
+      },
+      "de": {
+        "n": 22,
+        "title": "Harah",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Fremen · Jamis' Frau",
+        "general": "Jamis' Witwe und Mutter seiner beiden Söhne. Nachdem Paul Jamis getötet hat, gehört sie nach Fremen-Brauch zu Pauls Haushalt, als mögliche Ehefrau oder Dienerin.",
+        "nuances": "Paul nimmt sie als Haushaltshilfe statt als Ehefrau auf. Sie wird ein treues Mitglied von Pauls und Chanis Haushalt und kümmert sich später um die Zwillinge.",
+        "note": "Sie gehört zu den traditionellen Fremen in Sietch Tabr, denen Paul vertrauen kann, und entwickelt im Laufe der Jahre eine enge Beziehung zu Stilgar."
+      }
+    },
+    "character-otheym": {
+      "en": {
+        "n": 23,
+        "title": "Otheym",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fedaykin · Paul's former commander",
+        "general": "A veteran of Paul Atreides' elite Fedaykin commandos, now severely weakened by illness. He becomes prominent in Dune Messiah amid growing dissatisfaction with Paul.",
+        "nuances": "Although troubled by the jihad and increasingly authoritarian government, he retains his old loyalty to Paul deep down.",
+        "note": "He possesses the Tleilaxu dwarf Bijaz and warns Paul of the conspiracy. The subsequent stone burner attack near his home blinds Paul; Otheym is among those lost in the events."
+      },
+      "de": {
+        "n": 23,
+        "title": "Otheym",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fedaykin · Pauls ehemaliger Kommandant",
+        "general": "Ein Veteran von Paul Atreides' Fedaykin-Elitekommando, inzwischen durch Krankheit schwer geschwächt. In Der Herr des Wüstenplaneten tritt er angesichts der zunehmenden Unzufriedenheit mit Paul hervor.",
+        "nuances": "Obwohl ihn der Dschihad und die zunehmend autoritäre Regierung beunruhigen, bewahrt er im Innersten seine alte Treue zu Paul.",
+        "note": "Er hat den Tleilaxu-Zwerg Bijaz bei sich und warnt Paul vor der Verschwörung. Der anschließende Steinbrenner-Angriff nahe seinem Haus lässt Paul erblinden; Otheym kommt im Verlauf der Ereignisse ums Leben."
+      }
+    },
+    "character-korba": {
+      "en": {
+        "n": 24,
+        "title": "Korba",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Qizarate priest",
+        "general": "A former Fedaykin warrior who becomes a powerful, fanatical panegyrist in the Qizarate religious bureaucracy established after Paul's jihad. He helps turn Paul into an object of worship.",
+        "nuances": "He embodies the tension between faith and ambition. Even as Paul despises the corruption of his religion, Korba continues to transform him into a symbol.",
+        "note": "In Dune Messiah his involvement in the conspiracy against Paul leads to his arrest and trial for treason."
+      },
+      "de": {
+        "n": 24,
+        "title": "Korba",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Priester des Qizarats",
+        "general": "Ein ehemaliger Fedaykin-Krieger, der nach Pauls Dschihad zu einem mächtigen, fanatischen Lobredner der religiösen Bürokratie des Qizarats aufsteigt. Er trägt zur Vergöttlichung Pauls bei.",
+        "nuances": "Er verkörpert den Konflikt zwischen Glauben und Machtstreben. Obwohl Paul die Verderbnis seiner Religion verabscheut, macht Korba ihn weiterhin zu einem Symbol.",
+        "note": "In Der Herr des Wüstenplaneten führen seine Verwicklungen in die Verschwörung gegen Paul zu seiner Festnahme und einem Prozess wegen Verrats."
+      }
+    },
+    "character-farad-n-corrino": {
+      "en": {
+        "n": 25,
+        "title": "Farad'n Corrino",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 59,
+            "title": "Harq al-Ada",
+            "set": 4,
+            "role": "Corrino / Atreides · Historian (pen name)",
+            "general": "A mysterious historian known for writings on imperial history, especially the period following Children of Dune.",
+            "nuances": "The name means breaker of the habit. His writings interpret Leto II's Golden Path and the legend of Muad'Dib.",
+            "note": "This is the pen name of Prince Farad'n Corrino, Ghanima's partner and Leto II's royal scribe.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/harq-al-ada.webp"
+          }
+        ],
+        "role": "House Corrino · Prince and writer",
+        "general": "Grandson of Emperor Shaddam IV and son of Princess Wensicia, raised on Salusa Secundus amid his mother's desire for revenge and the restoration of the deposed Corrino dynasty.",
+        "nuances": "Trained by Lady Jessica in Bene Gesserit disciplines, he undergoes a profound philosophical transformation and becomes a historian under the pen name Harq al-Ada.",
+        "note": "Rejecting his mother's plot against the twins, he aligns himself with the Atreides. Under an arrangement with Leto II, he becomes Ghanima's partner and royal scribe, witnessing the Golden Path."
+      },
+      "de": {
+        "n": 25,
+        "title": "Farad'n Corrino",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 59,
+            "title": "Harq al-Ada",
+            "set": 4,
+            "role": "Corrino / Atreides · Historiker (Pseudonym)",
+            "general": "Ein geheimnisvoller Historiker, bekannt für Schriften zur Geschichte des Imperiums, insbesondere zur Zeit nach Die Kinder des Wüstenplaneten.",
+            "nuances": "Der Name bedeutet Brecher der Gewohnheit. Seine Schriften deuten Letos II. Goldenen Pfad und die Legende Muad'Dibs.",
+            "note": "Es ist das Pseudonym Prinz Farad'n Corrinos, Ghanimas Partner und königlicher Schreiber Letos II.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/harq-al-ada.webp"
+          }
+        ],
+        "role": "Haus Corrino · Prinz und Schriftsteller",
+        "general": "Enkel Kaiser Shaddams IV. und Sohn Prinzessin Wensicias, auf Salusa Secundus im Zeichen der Rachegelüste seiner Mutter und der Hoffnung auf Wiederherstellung der gestürzten Corrino-Dynastie aufgewachsen.",
+        "nuances": "Durch Lady Jessicas Bene-Gesserit-Ausbildung erlebt er eine tiefgreifende philosophische Wandlung und wird unter dem Pseudonym Harq al-Ada Historiker.",
+        "note": "Er lehnt den Anschlag seiner Mutter auf die Zwillinge ab und schließt sich den Atreides an. Aufgrund einer Vereinbarung mit Leto II. wird er Ghanimas Partner und königlicher Schreiber, ein Zeuge des Goldenen Pfades."
+      }
+    },
+    "character-wensicia-corrino": {
+      "en": {
+        "n": 26,
+        "title": "Wensicia Corrino",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Corrino · Princess",
+        "general": "An ambitious younger daughter of Emperor Shaddam IV and mother of Farad'n. Unlike Irulan, she is driven by revenge against the Atreides and a desire to regain the throne.",
+        "nuances": "Her obsession with the Corrino dynasty's former power contrasts sharply with her son's growing maturity.",
+        "note": "In Children of Dune she sends two trained Laza tigers to kill Leto II and Ghanima. When the plan fails, her son removes her from political power."
+      },
+      "de": {
+        "n": 26,
+        "title": "Wensicia Corrino",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Corrino · Prinzessin",
+        "general": "Eine ehrgeizige jüngere Tochter Kaiser Shaddams IV. und Mutter Farad'ns. Anders als Irulan wird sie von Rache an den Atreides und dem Wunsch nach Rückeroberung des Throns getrieben.",
+        "nuances": "Ihre Besessenheit von der früheren Macht der Corrino-Dynastie steht in starkem Gegensatz zur wachsenden Reife ihres Sohnes.",
+        "note": "In Die Kinder des Wüstenplaneten entsendet sie zwei abgerichtete Laza-Tiger, um Leto II. und Ghanima zu töten. Als der Plan scheitert, entzieht ihr Sohn ihr die politische Macht."
+      }
+    },
+    "character-count-hasimir-fenring": {
+      "en": {
+        "n": 27,
+        "title": "Count Hasimir Fenring",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Corrino · Emperor's friend and assassin",
+        "general": "Emperor Shaddam IV's closest childhood friend, confidant and covert assassin. Short and unassuming, he misleads opponents with his peculiar humming manner of speech.",
+        "nuances": "The Bene Gesserit breeding programme brings him close to becoming a Kwisatz Haderach, but a genetic defect makes him a genetic eunuch and a dead end for the programme.",
+        "note": "At the end of Dune the Emperor orders him to kill Paul after his duel with Feyd-Rautha. Recognising a kindred figure in Paul, Fenring refuses and spares his life."
+      },
+      "de": {
+        "n": 27,
+        "title": "Count Hasimir Fenring",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Corrino · Freund des Kaisers und Attentäter",
+        "general": "Kaiser Shaddams IV. engster Jugendfreund, Vertrauter und geheimer Attentäter. Klein und unscheinbar, täuscht er Gegner mit seiner eigentümlichen summenden Sprechweise.",
+        "nuances": "Das Zuchtprogramm der Bene Gesserit bringt ihn dem Kwisatz Haderach nahe, doch ein genetischer Defekt macht ihn zu einem genetischen Eunuchen und einer Sackgasse des Programms.",
+        "note": "Am Ende von Der Wüstenplanet befiehlt ihm der Kaiser, Paul nach dessen Duell mit Feyd-Rautha zu töten. Fenring erkennt in Paul eine verwandte Gestalt, verweigert den Befehl und verschont ihn."
+      }
+    },
+    "character-lady-margot-fenring": {
+      "en": {
+        "n": 28,
+        "title": "Lady Margot Fenring",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Count Fenring's wife",
+        "general": "The elegant, intelligent and loyal Bene Gesserit wife of Count Hasimir Fenring. She leaves a secret warning for Lady Jessica on Arrakis.",
+        "nuances": "She is among the agents who carry out the Bene Gesserit mission to preserve valuable genetic lines regardless of circumstances.",
+        "note": "She travels to Giedi Prime and seduces Feyd-Rautha to conceive his daughter, thereby preserving the Harkonnen genetic line."
+      },
+      "de": {
+        "n": 28,
+        "title": "Lady Margot Fenring",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Gemahlin Graf Fenrings",
+        "general": "Die elegante, intelligente und loyale Bene-Gesserit-Gemahlin Graf Hasimir Fenrings. Auf Arrakis hinterlässt sie Lady Jessica eine geheime Warnung.",
+        "nuances": "Sie gehört zu den Agentinnen, die den Auftrag der Bene Gesserit zur Erhaltung wertvoller genetischer Linien unter allen Umständen erfüllen.",
+        "note": "Sie reist nach Giedi Prime und verführt Feyd-Rautha, um seine Tochter zu empfangen und damit die Harkonnen-Blutlinie zu erhalten."
+      }
+    },
+    "character-reverend-mother-ramallo": {
+      "en": {
+        "n": 29,
+        "title": "Reverend Mother Ramallo",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Reverend Mother of Sietch Tabr",
+        "general": "The ancient, blind spiritual leader of Sietch Tabr. She preserves the Fremen's history, suffering and memories of migration, their Zensunni heritage, across generations.",
+        "nuances": "Her position reflects religious traditions shaped in part by the Bene Gesserit's Missionaria Protectiva and adapted into Fremen culture.",
+        "note": "She oversees the Water of Life ceremony to make Jessica the new Reverend Mother. After transferring her memories to Jessica, and consequently to the unborn Alia, she dies."
+      },
+      "de": {
+        "n": 29,
+        "title": "Reverend Mother Ramallo",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Ehrwürdige Mutter von Sietch Tabr",
+        "general": "Die uralte, blinde geistliche Führerin von Sietch Tabr. Sie bewahrt über Generationen die Geschichte, das Leid und die Wanderungserinnerungen der Fremen, ihr Zensunni-Erbe.",
+        "nuances": "Ihre Stellung spiegelt religiöse Traditionen wider, die teilweise von der Missionaria Protectiva der Bene Gesserit geprägt und in die Fremen-Kultur übernommen wurden.",
+        "note": "Sie leitet die Zeremonie mit dem Wasser des Lebens, um Jessica zur neuen Ehrwürdigen Mutter zu machen. Nachdem sie ihre Erinnerungen an Jessica und damit an die ungeborene Alia weitergegeben hat, stirbt sie."
+      }
+    },
+    "character-scytale": {
+      "en": {
+        "n": 30,
+        "title": "Scytale",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Tleilax · Face Dancer",
+        "general": "An accomplished Tleilaxu Face Dancer who can imitate other people's appearance, voice and physical identity. In Dune Messiah he is a cunning architect of the conspiracy to destroy Paul.",
+        "nuances": "Although Face Dancers are normally obedient to their masters, Scytale displays unusual artistic curiosity and psychological subtlety.",
+        "note": "After Paul is blinded, Scytale threatens the newborn twins to force his submission. Paul uses the sight of his newborn son Leto II to perceive him and kills him with a knife. A later incarnation appears in Chapterhouse: Dune."
+      },
+      "de": {
+        "n": 30,
+        "title": "Scytale",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Tleilax · Gesichtstänzer",
+        "general": "Ein meisterhafter Gesichtstänzer der Tleilaxu, der Aussehen, Stimme und körperliche Identität anderer Menschen nachahmen kann. In Der Herr des Wüstenplaneten ist er ein listiger Architekt der Verschwörung gegen Paul.",
+        "nuances": "Obwohl Gesichtstänzer ihren Herren gewöhnlich gehorchen, zeigt Scytale ungewöhnliche künstlerische Neugier und psychologisches Feingefühl.",
+        "note": "Nach Pauls Erblindung bedroht Scytale die neugeborenen Zwillinge, um ihn zur Unterwerfung zu zwingen. Paul nimmt ihn durch die Augen seines neugeborenen Sohnes Leto II. wahr und tötet ihn mit einem Messer. In Die Ordensburg des Wüstenplaneten erscheint eine spätere Inkarnation."
+      }
+    },
+    "mapes": {
+      "en": {
+        "n": 31,
+        "title": "Shadout Mapes",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Atreides housekeeper",
+        "general": "An elderly Fremen woman who serves as head housekeeper when Jessica arrives on Arrakis. She presents Jessica with a sacred crysknife to test whether she is the mother of the prophesied Lisan al-Gaib.",
+        "nuances": "Shadout is an honourable Fremen title meaning well-dipper. Jessica's recognition of the Maker fulfils part of the expectations created by Fremen legends.",
+        "note": "On the night of the Harkonnen attack, Mapes discovers Yueh's betrayal and is stabbed by him while attempting to warn the household."
+      },
+      "de": {
+        "n": 31,
+        "title": "Shadout Mapes",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Haushälterin der Atreides",
+        "general": "Eine ältere Fremen-Frau, die bei Jessicas Ankunft auf Arrakis als leitende Haushälterin dient. Sie überreicht ihr ein heiliges Kristallmesser, um zu prüfen, ob Jessica die Mutter des prophezeiten Lisan al-Gaib ist.",
+        "nuances": "Shadout ist ein ehrenvoller Fremen-Titel für eine Brunnenkundige. Jessicas Erkennen des Schöpfers erfüllt einen Teil der durch die Legenden der Fremen geweckten Erwartungen.",
+        "note": "In der Nacht des Harkonnen-Angriffs entdeckt Mapes Yuehs Verrat und wird von ihm erstochen, als sie den Haushalt warnen will."
+      }
+    },
+    "character-esmar-tuek": {
+      "en": {
+        "n": 32,
+        "title": "Esmar Tuek",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Smuggler leader · Arrakis",
+        "general": "The respected leader of Arrakis's smuggling network and father of Staban Tuek. A shrewd trader, he can smuggle spice even under Harkonnen rule by bribing the Guild.",
+        "nuances": "He has a brief but memorable diplomatic exchange with Duke Leto at the banquet involving water and security in the novel, a scene absent from the 2021 film.",
+        "note": "He is killed during the Harkonnen assault. His son Staban succeeds him as smuggler leader and provides shelter to Gurney Halleck."
+      },
+      "de": {
+        "n": 32,
+        "title": "Esmar Tuek",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schmugglerführer · Arrakis",
+        "general": "Der angesehene Anführer des Schmugglernetzwerks auf Arrakis und Vater Staban Tueks. Als listiger Händler kann er selbst unter Harkonnen-Herrschaft durch Bestechung der Gilde Gewürz schmuggeln.",
+        "nuances": "Im Roman führt er bei dem Bankett, bei dem Wasser und Sicherheit eine Rolle spielen, einen kurzen, einprägsamen diplomatischen Austausch mit Herzog Leto. Die Szene fehlt im Film von 2021.",
+        "note": "Er kommt während des Harkonnen-Angriffs ums Leben. Sein Sohn Staban übernimmt die Führung der Schmuggler und gewährt Gurney Halleck Zuflucht."
+      }
     }
   }
 }

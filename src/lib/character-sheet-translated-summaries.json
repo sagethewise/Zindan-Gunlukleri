@@ -895,6 +895,66 @@
     "character-dr-wellington-yueh": {
       "en": "The Atreides physician trained at the Suk School.",
       "de": "Der an der Suk-Schule ausgebildete Arzt der Atreides."
+    },
+    "leto-ii": {
+      "en": "A young member of the Atreides lineage.",
+      "de": "Ein junges Mitglied der Atreides-Linie."
+    },
+    "character-ghanima-atreides": {
+      "en": "A young member of House Atreides.",
+      "de": "Ein junges Mitglied des Hauses Atreides."
+    },
+    "character-piter-de-vries": {
+      "en": "A gifted Mentat adviser of House Harkonnen.",
+      "de": "Ein begabter Mentat-Berater des Hauses Harkonnen."
+    },
+    "character-jamis": {
+      "en": "An experienced Fremen warrior of Arrakis.",
+      "de": "Ein erfahrener Fremen-Krieger von Arrakis."
+    },
+    "character-harah": {
+      "en": "A member of the Fremen community associated with family life.",
+      "de": "Ein Mitglied der Fremen-Gemeinschaft, eng mit dem Familienleben verbunden."
+    },
+    "character-otheym": {
+      "en": "A veteran Fremen warrior.",
+      "de": "Ein erfahrener Fremen-Krieger."
+    },
+    "character-korba": {
+      "en": "A prominent figure of the Fremen community.",
+      "de": "Eine bedeutende Gestalt der Fremen-Gemeinschaft."
+    },
+    "character-farad-n-corrino": {
+      "en": "A young heir of House Corrino.",
+      "de": "Ein junger Erbe des Hauses Corrino."
+    },
+    "character-wensicia-corrino": {
+      "en": "An influential member of House Corrino.",
+      "de": "Ein einflussreiches Mitglied des Hauses Corrino."
+    },
+    "character-count-hasimir-fenring": {
+      "en": "An experienced political figure in imperial circles.",
+      "de": "Ein erfahrener Politiker aus dem Umfeld des Kaisers."
+    },
+    "character-lady-margot-fenring": {
+      "en": "A trained member of the Bene Gesserit sisterhood.",
+      "de": "Ein ausgebildetes Mitglied des Ordens der Bene Gesserit."
+    },
+    "character-reverend-mother-ramallo": {
+      "en": "A respected spiritual leader of the Fremen.",
+      "de": "Eine angesehene geistliche Führerin der Fremen."
+    },
+    "character-scytale": {
+      "en": "A mysterious figure associated with the Bene Tleilax.",
+      "de": "Eine geheimnisvolle Gestalt der Bene Tleilax."
+    },
+    "mapes": {
+      "en": "A Fremen servant of House Atreides on Arrakis.",
+      "de": "Eine Fremen-Dienerin des Hauses Atreides auf Arrakis."
+    },
+    "character-esmar-tuek": {
+      "en": "An experienced smuggler leader on Arrakis.",
+      "de": "Ein erfahrener Schmugglerführer auf Arrakis."
     }
   }
 }
