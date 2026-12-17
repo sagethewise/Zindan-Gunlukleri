@@ -15,6 +15,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Verify patched npm dependency set
+        run: |
+          cp package-lock.json original.json
+          npm install --package-lock-only --ignore-scripts --save-exact next@15.5.31 swiper@14.5.0 nodemailer@10.6.7
+          npm audit fix --omit=dev --package-lock-only --ignore-scripts || echo "Review remaining findings"
+          node <<'NODE'
+          const before=require('./original.json').packages, after=require('./package-lock.json').packages
+          const delta={}
+          for(const k of new Set([...Object.keys(before),...Object.keys(after)])){
+            if(JSON.stringify(before[k])===JSON.stringify(after[k]))continue
+            if(after[k]?.resolved&&!after[k].resolved.startsWith('https://registry.npmjs.org/'))throw Error('Non registry package')
+            delta[k]=after[k]??null
+          }
+          console.log('Registry changes',Object.keys(delta).length)
+          const lines=require('node:zlib').gzipSync(JSON.stringify(delta)).toString('base64').match(/.{1,3000}/g)
+          for(const line of lines)console.log('NPM_LOCK_DELTA '+line)
+          NODE
       - run: npm ci
       - run: npm audit --omit=dev --audit-level=high
         continue-on-error: true
