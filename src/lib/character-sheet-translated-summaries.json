@@ -191,6 +191,70 @@
     "character-kreacher": {
       "en": "The elderly house-elf of the Black family.",
       "de": "Der alte Hauself der Familie Black."
+    },
+    "character-pomona-sprout": {
+      "en": "A cheerful and hardworking Herbology professor.",
+      "de": "Eine fröhliche und fleißige Kräuterkundelehrerin."
+    },
+    "character-filius-flitwick": {
+      "en": "Hogwarts' talented Charms professor.",
+      "de": "Hogwarts' begabter Zauberkunstlehrer."
+    },
+    "character-madam-pomfrey": {
+      "en": "The conscientious nurse of Hogwarts.",
+      "de": "Die gewissenhafte Krankenschwester von Hogwarts."
+    },
+    "character-madam-hooch": {
+      "en": "Hogwarts' flying instructor and Quidditch referee.",
+      "de": "Hogwarts' Fluglehrerin und Quidditch-Schiedsrichterin."
+    },
+    "character-gellert-grindelwald": {
+      "en": "An influential dark wizard from an earlier era.",
+      "de": "Ein einflussreicher dunkler Zauberer aus einer früheren Epoche."
+    },
+    "character-barty-crouch-jr": {
+      "en": "The son of Ministry official Barty Crouch.",
+      "de": "Der Sohn des Ministeriumsbeamten Barty Crouch."
+    },
+    "character-fenrir-greyback": {
+      "en": "A feared werewolf of the wizarding world.",
+      "de": "Ein gefürchteter Werwolf der Zaubererwelt."
+    },
+    "character-regulus-black": {
+      "en": "A young member of the Black family devoted to its traditions.",
+      "de": "Ein junges Mitglied der Familie Black, das ihren Traditionen verbunden ist."
+    },
+    "character-seamus-finnigan": {
+      "en": "An energetic Irish Gryffindor pupil.",
+      "de": "Ein energiegeladener irischer Gryffindor-Schüler."
+    },
+    "character-dean-thomas": {
+      "en": "A Gryffindor pupil who enjoys drawing and football.",
+      "de": "Ein Gryffindor-Schüler mit einer Vorliebe für Zeichnen und Fußball."
+    },
+    "character-lavender-brown": {
+      "en": "A pupil with a keen interest in Divination.",
+      "de": "Eine Schülerin mit großem Interesse am Wahrsagen."
+    },
+    "character-charlie-weasley": {
+      "en": "A Weasley sibling who works with dragons.",
+      "de": "Ein Weasley-Bruder, der mit Drachen arbeitet."
+    },
+    "character-vernon-dursley": {
+      "en": "The Dursley family father, devoted to normality.",
+      "de": "Der Vater der Familie Dursley, dem Normalität über alles geht."
+    },
+    "character-petunia-dursley": {
+      "en": "Harry's aunt, who lives in the Muggle world.",
+      "de": "Harrys Tante, die in der Muggelwelt lebt."
+    },
+    "character-dudley-dursley": {
+      "en": "Harry's pampered cousin.",
+      "de": "Harrys verwöhnter Cousin."
+    },
+    "character-griphook": {
+      "en": "A goblin employed by Gringotts.",
+      "de": "Ein Kobold, der bei Gringotts arbeitet."
     }
   }
 }

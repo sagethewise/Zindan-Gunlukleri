@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts sets 1–3, 48 complete EN/DE profiles. Remaining profiles pending. Targeted editorial adjustments; no comprehensive external canon verification.",
+  "scope": "Hogwarts sets 1–4, 64 complete EN/DE profiles. Remaining profiles pending. Targeted editorial adjustments; no comprehensive external canon verification.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -50,7 +50,23 @@
     "character-rita-skeeter",
     "character-moaning-myrtle",
     "character-nearly-headless-nick",
-    "character-kreacher"
+    "character-kreacher",
+    "character-pomona-sprout",
+    "character-filius-flitwick",
+    "character-madam-pomfrey",
+    "character-madam-hooch",
+    "character-gellert-grindelwald",
+    "character-barty-crouch-jr",
+    "character-fenrir-greyback",
+    "character-regulus-black",
+    "character-seamus-finnigan",
+    "character-dean-thomas",
+    "character-lavender-brown",
+    "character-charlie-weasley",
+    "character-vernon-dursley",
+    "character-petunia-dursley",
+    "character-dudley-dursley",
+    "character-griphook"
   ],
   "corrections": [
     "character-harry",
@@ -82,5 +98,8 @@
   ],
   "batch3EditorialNotes": [
     "Corrected Slug Club spelling; distinguished Quirrell's film depiction from book; phrased Trelawney's two prophecies as those depicted in the books; removed overly specific Patronus breed."
+  ],
+  "batch4EditorialNotes": [
+    "Clarified Flitwick's film-specific choir and preserved swamp; attributed Firebolt confiscation to the school; corrected Grindelwald's expulsion and omitted unconfirmed Barty Crouch Jr house."
   ]
 }

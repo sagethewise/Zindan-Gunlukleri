@@ -1151,6 +1151,390 @@
         "nuances": "Die jahrelange Einsamkeit hat ihn verstört und eigenwillig gemacht. Heimlich sammelt er Erbstücke und Gegenstände der Familie. Nach Sirius' Tod geht der Hauself gemäß den magischen Erbregeln in Harrys Besitz über.",
         "note": "In Harrys fünftem Schuljahr nutzt er Sirius' Worte aus, um Narcissa und Bellatrix Informationen zu geben, und trägt so zu der Falle bei, in die Sirius gerät. Im siebten Jahr erfährt Harry die Geschichte von Regulus' Medaillon und schenkt Kreacher das nachgemachte Medaillon. Kreachers Haltung ändert sich, und er führt die Küchenelfen in die Schlacht von Hogwarts."
       }
+    },
+    "character-pomona-sprout": {
+      "en": {
+        "n": 49,
+        "title": "Pomona Sprout",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Head of Hufflepuff · Herbology professor",
+        "general": "A cheerful, hardworking Hogwarts Herbology professor known for her soil-covered hat and robes. She embodies Hufflepuff's inclusive, fair and unassuming spirit.",
+        "nuances": "She cultivates dangerous but valuable plants in the greenhouses, including Mandrakes, Devil's Snare and Bouncing Bulbs. She is among the first teachers to recognise and encourage Neville Longbottom's talent.",
+        "note": "In Harry's second year she grows the Mandrakes needed for the restorative potion that cures the Basilisk's victims. During the Battle of Hogwarts she helps defend the castle with dangerous plants. Neville eventually succeeds her as Herbology professor."
+      },
+      "de": {
+        "n": 49,
+        "title": "Pomona Sprout",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hauslehrerin von Hufflepuff · Professorin für Kräuterkunde",
+        "general": "Eine fröhliche, fleißige Kräuterkundelehrerin in Hogwarts, bekannt für ihren erdverschmierten Hut und Umhang. Sie verkörpert den offenen, gerechten und bescheidenen Geist Hufflepuffs.",
+        "nuances": "In den Gewächshäusern züchtet sie gefährliche, aber wertvolle Pflanzen wie Alraunen, Teufelsschlingen und Hüpfzwiebeln. Sie gehört zu den ersten Lehrkräften, die Neville Longbottoms Talent erkennen und fördern.",
+        "note": "In Harrys zweitem Schuljahr züchtet sie die Alraunen für den Heiltrank, der die Opfer des Basilisken wiederherstellt. In der Schlacht von Hogwarts verteidigt sie das Schloss mithilfe gefährlicher Pflanzen. Neville folgt ihr schließlich als Kräuterkundeprofessor."
+      }
+    },
+    "character-filius-flitwick": {
+      "en": {
+        "n": 50,
+        "title": "Filius Flitwick",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Head of Ravenclaw · Charms professor",
+        "general": "An exceptionally short, cheerful wizard with a high-pitched voice and remarkable magical power. He teaches Charms at Hogwarts, often standing on a pile of books to address the class.",
+        "nuances": "His stature is associated with distant goblin ancestry, and he is reputed to have been a champion duellist in his youth. He teaches the subtleties of spells such as Wingardium Leviosa and conducts the school choir in the films.",
+        "note": "Under Umbridge he removes most of Fred and George's magical swamp, deliberately preserving a small section as a tribute. During the Battle of Hogwarts he protects the castle with powerful enchantments and defeats Death Eater Antonin Dolohov in single combat."
+      },
+      "de": {
+        "n": 50,
+        "title": "Filius Flitwick",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hauslehrer von Ravenclaw · Professor für Zauberkunst",
+        "general": "Ein ausgesprochen kleiner, fröhlicher Zauberer mit hoher Stimme und bemerkenswerter magischer Kraft. Er unterrichtet Zauberkunst in Hogwarts und steht oft auf einem Bücherstapel, um zur Klasse zu sprechen.",
+        "nuances": "Seine Körpergröße wird mit entfernter Koboldabstammung in Verbindung gebracht; in seiner Jugend soll er ein herausragender Duellant gewesen sein. Er lehrt die Feinheiten von Zaubern wie Wingardium Leviosa und leitet in den Filmen den Schulchor.",
+        "note": "Unter Umbridge beseitigt er den größten Teil von Freds und Georges magischem Sumpf, lässt aber bewusst ein kleines Stück als Erinnerung zurück. In der Schlacht von Hogwarts schützt er das Schloss mit mächtigen Zaubern und besiegt den Todesser Antonin Dolohow im Einzelduell."
+      }
+    },
+    "character-madam-pomfrey": {
+      "en": {
+        "n": 51,
+        "title": "Madam Pomfrey",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hogwarts · Matron of the hospital wing",
+        "general": "Poppy Pomfrey is the authoritative but exceptionally skilled nurse of Hogwarts' hospital wing. She treats magical accidents and injuries suffered by pupils and teachers with remarkable efficiency.",
+        "nuances": "From Skele-Gro to restorative chocolate, she insists on strict rules for treatment. Although she frequently laments Harry's Quidditch injuries and the school's hazardous environment, she remains devoted to her work.",
+        "note": "When McGonagall is struck by multiple Stunning Spells in Harry's fifth year, Pomfrey angrily condemns the Ministry officials responsible. She consistently puts pupils' health before her own objections to the school's leadership."
+      },
+      "de": {
+        "n": 51,
+        "title": "Madam Pomfrey",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hogwarts · Leiterin des Krankenflügels",
+        "general": "Poppy Pomfrey ist die resolute, aber außerordentlich geschickte Krankenschwester des Hogwarts-Krankenflügels. Sie behandelt magische Unfälle und Verletzungen von Schülern und Lehrkräften mit bemerkenswerter Effizienz.",
+        "nuances": "Von Skele-Wachs bis zu stärkender Schokolade besteht sie auf strengen Behandlungsregeln. Obwohl sie Harrys Quidditchverletzungen und die gefährlichen Zustände an der Schule häufig beklagt, bleibt sie ihrer Arbeit verpflichtet.",
+        "note": "Als McGonagall in Harrys fünftem Schuljahr von mehreren Schockzaubern getroffen wird, verurteilt Pomfrey empört das Vorgehen der Ministeriumsbeamten. Die Gesundheit ihrer Schüler stellt sie stets über ihre eigenen Einwände gegen die Schulleitung."
+      }
+    },
+    "character-madam-hooch": {
+      "en": {
+        "n": 52,
+        "title": "Madam Hooch",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Flying instructor and Quidditch referee",
+        "general": "Rolanda Hooch is the short-grey-haired flying instructor with sharp, hawk-like yellow eyes. She teaches first-years to ride broomsticks and referees school Quidditch matches.",
+        "nuances": "A strict but fair sporting authority, she recalls flying experience dating back to the First World War era. She is known for impartiality and adherence to the rules.",
+        "note": "When Harry receives an anonymous Firebolt in his third year, the school confiscates it temporarily to check for dangerous enchantments. It is returned once deemed safe."
+      },
+      "de": {
+        "n": 52,
+        "title": "Madam Hooch",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Fluglehrerin und Quidditch-Schiedsrichterin",
+        "general": "Rolanda Hooch ist die Fluglehrerin mit kurzen grauen Haaren und scharfen, falkenartigen gelben Augen. Sie bringt Erstklässlern das Besenfliegen bei und leitet die Quidditchspiele der Schule.",
+        "nuances": "Als strenge, aber gerechte Sportautorität erinnert sie sich an Flugerfahrungen aus der Zeit des Ersten Weltkriegs. Sie ist für Unparteilichkeit und ihre Regeltreue bekannt.",
+        "note": "Als Harry im dritten Schuljahr anonym einen Feuerblitz erhält, zieht die Schule ihn vorübergehend ein, um ihn auf gefährliche Zauber zu prüfen. Nach der Sicherheitsprüfung erhält Harry ihn zurück."
+      }
+    },
+    "character-gellert-grindelwald": {
+      "en": {
+        "n": 53,
+        "title": "Gellert Grindelwald",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former dark wizard · Expelled from Durmstrang",
+        "general": "One of the most dangerous and charismatic dark wizards of the era before Voldemort. Under the banner of the greater good, he advocates wizarding domination over Muggles.",
+        "nuances": "Expelled from Durmstrang for dangerous experiments, he travels to Godric's Hollow and forms a close bond with the young Albus Dumbledore. He adopts the Deathly Hallows symbol as his emblem, giving it a sinister reputation.",
+        "note": "Dumbledore defeats him in their legendary 1945 duel, and he is imprisoned in Nurmengard, the prison he built. In the final book Voldemort enters his cell to ask about the Elder Wand; Grindelwald withholds the truth and is killed."
+      },
+      "de": {
+        "n": 53,
+        "title": "Gellert Grindelwald",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemaliger dunkler Zauberer · Von Durmstrang verwiesen",
+        "general": "Einer der gefährlichsten und charismatischsten dunklen Zauberer der Zeit vor Voldemort. Unter dem Schlagwort des größeren Wohls vertritt er die Herrschaft der Zauberer über die Muggelwelt.",
+        "nuances": "Wegen gefährlicher Experimente von Durmstrang verwiesen, reist er nach Godric's Hollow und knüpft eine enge Verbindung zum jungen Albus Dumbledore. Er macht das Zeichen der Heiligtümer des Todes zu seinem Emblem und verleiht ihm einen düsteren Ruf.",
+        "note": "Dumbledore besiegt ihn 1945 im legendären Duell, woraufhin er in seinem selbst errichteten Gefängnis Nurmengard inhaftiert wird. Im letzten Buch sucht Voldemort ihn auf, um nach dem Elderstab zu fragen. Grindelwald verschweigt die Wahrheit und wird getötet."
+      }
+    },
+    "character-barty-crouch-jr": {
+      "en": {
+        "n": 54,
+        "title": "Barty Crouch Jr.",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fanatical Death Eater",
+        "general": "The intelligent and unstable son of Barty Crouch Sr. An exceptionally gifted pupil who reportedly earns twelve O.W.L.s, he joins Voldemort's followers amid his troubled relationship with his father.",
+        "nuances": "Throughout the fourth book he impersonates Mad-Eye Moody with Polyjuice Potion, teaching convincingly enough that pupils actually learn a great deal from him.",
+        "note": "His mother enables his escape from Azkaban by taking his place and dying there. He later places his father under the Imperius Curse. Revealed as the person who put Harry's name in the Goblet of Fire, he loses his soul to a Dementor's Kiss from the creature Fudge brings."
+      },
+      "de": {
+        "n": 54,
+        "title": "Barty Crouch Jr.",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fanatischer Todesser",
+        "general": "Der intelligente und instabile Sohn von Barty Crouch senior. Als außergewöhnlich begabter Schüler erwirbt er Berichten zufolge zwölf ZAGs. Inmitten des schwierigen Verhältnisses zu seinem Vater schließt er sich Voldemort an.",
+        "nuances": "Im vierten Buch nimmt er mithilfe von Vielsafttrank Mad-Eye Moodys Gestalt an und unterrichtet so überzeugend, dass die Schüler tatsächlich viel von ihm lernen.",
+        "note": "Seine Mutter ermöglicht ihm die Flucht aus Askaban, indem sie seinen Platz einnimmt und dort stirbt. Später belegt er seinen Vater mit dem Imperius-Fluch. Als sich herausstellt, dass er Harrys Namen in den Feuerkelch geworfen hat, verliert er seine Seele durch den Kuss des Dementors, den Fudge mitbringt."
+      }
+    },
+    "character-fenrir-greyback": {
+      "en": {
+        "n": 55,
+        "title": "Fenrir Greyback",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Feral werewolf · Death Eater collaborator",
+        "general": "An exceptionally cruel and ferocious werewolf who treats lycanthropy not merely as a curse, but as a way of life and a means of revenge against wizards.",
+        "nuances": "He deliberately targets children, intending to turn them against their parents, and retains a disturbing appetite for blood and human flesh even outside the full moon. He is the werewolf who bites Remus Lupin.",
+        "note": "He disfigures Bill Weasley's face and later captures Harry's group, delivering them to Malfoy Manor. During the Battle of Hogwarts he attacks Lavender Brown; in the book Ron and Neville eventually bring him down."
+      },
+      "de": {
+        "n": 55,
+        "title": "Fenrir Greyback",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Wilder Werwolf · Verbündeter der Todesser",
+        "general": "Ein besonders grausamer und wilder Werwolf, der sein Werwolfdasein nicht nur als Fluch, sondern als Lebensweise und Mittel zur Rache an Zauberern versteht.",
+        "nuances": "Er greift gezielt Kinder an, um sie gegen ihre Eltern aufzubringen, und verspürt selbst außerhalb des Vollmonds einen verstörenden Hunger nach Blut und Menschenfleisch. Er ist der Werwolf, der Remus Lupin beißt.",
+        "note": "Er entstellt Bill Weasleys Gesicht und nimmt später Harrys Gruppe gefangen, die er zum Malfoy-Anwesen bringt. In der Schlacht von Hogwarts greift er Lavender Brown an; im Buch überwältigen ihn schließlich Ron und Neville."
+      }
+    },
+    "character-regulus-black": {
+      "en": {
+        "n": 56,
+        "title": "Regulus Black",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Former Death Eater",
+        "general": "Sirius Black's younger brother, the obedient son who initially fulfils his family's pure-blood expectations. At Hogwarts he plays Seeker for Slytherin.",
+        "nuances": "Unlike Sirius, he treats the family's house-elf Kreacher with considerable affection. He proudly becomes a Death Eater at sixteen but is shaken when he discovers Voldemort's true cruelty.",
+        "note": "Voldemort abandons Kreacher to die in the cave where he hides his locket Horcrux. This proves decisive for Regulus: in 1979 he replaces the locket with a fake containing a note signed R.A.B. and gives the real one to Kreacher. The Inferi drag him into the water and he dies."
+      },
+      "de": {
+        "n": 56,
+        "title": "Regulus Black",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Ehemaliger Todesser",
+        "general": "Sirius Blacks jüngerer Bruder ist zunächst der gehorsame Sohn, der die reinblütigen Erwartungen seiner Familie erfüllt. In Hogwarts spielt er als Sucher für Slytherin.",
+        "nuances": "Anders als Sirius behandelt er den Hauselfen Kreacher mit großer Zuneigung. Mit sechzehn wird er stolz zum Todesser, ist jedoch erschüttert, als er Voldemorts wahre Grausamkeit erkennt.",
+        "note": "Voldemort überlässt Kreacher in der Höhle, in der er seinen Medaillon-Horkrux versteckt, dem Tod. Für Regulus ist das entscheidend: 1979 ersetzt er das Medaillon durch eine Fälschung mit einem von R.A.B. unterzeichneten Zettel und gibt Kreacher das Original. Die Inferi ziehen ihn ins Wasser, wo er stirbt."
+      }
+    },
+    "character-seamus-finnigan": {
+      "en": {
+        "n": 57,
+        "title": "Seamus Finnigan",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Irish pupil",
+        "general": "An Irish Gryffindor who shares Harry's dormitory and is Dean Thomas's closest friend. His mother is a witch and his father a Muggle, who learns of her magical background after their marriage.",
+        "nuances": "In the films his spells frequently explode, especially his levitation and water-to-rum attempts, becoming a recurring comic trait. He passionately supports Ireland at the Quidditch World Cup.",
+        "note": "Influenced by his mother in the fifth year, he doubts Harry and Dumbledore and argues with Harry. He later recognises his mistake, joins Dumbledore's Army and fights courageously at Hogwarts."
+      },
+      "de": {
+        "n": 57,
+        "title": "Seamus Finnigan",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Irischer Schüler",
+        "general": "Ein irischer Gryffindor, der Harrys Schlafsaal teilt und Dean Thomas' engster Freund ist. Seine Mutter ist eine Hexe, sein Vater ein Muggel, der erst nach der Heirat von ihrer magischen Herkunft erfährt.",
+        "nuances": "In den Filmen führen seine Zauberversuche häufig zu Explosionen, besonders beim Schwebezauber und beim Versuch, Wasser in Rum zu verwandeln. Bei der Quidditch-Weltmeisterschaft unterstützt er leidenschaftlich Irland.",
+        "note": "Unter dem Einfluss seiner Mutter zweifelt er im fünften Schuljahr an Harry und Dumbledore und streitet mit Harry. Später erkennt er seinen Fehler, tritt Dumbledores Armee bei und kämpft mutig in Hogwarts."
+      }
+    },
+    "character-dean-thomas": {
+      "en": {
+        "n": 58,
+        "title": "Dean Thomas",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Pupil raised in a Muggle family",
+        "general": "Seamus's closest friend, a talented artist and Harry's dormitory companion. Coming from London, he brings his passion for West Ham United into the wizarding world.",
+        "nuances": "He believes he is Muggle-born, unaware that his biological father was a wizard killed for refusing to join the Death Eaters. He briefly dates Ginny Weasley.",
+        "note": "Unable to prove his blood status in the seventh year, he becomes a fugitive from the Ministry. Captured alongside Griphook and taken to Malfoy Manor, he is rescued by Dobby and later fights at Hogwarts."
+      },
+      "de": {
+        "n": 58,
+        "title": "Dean Thomas",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · In einer Muggelfamilie aufgewachsener Schüler",
+        "general": "Seamus' engster Freund, ein begabter Zeichner und Harrys Schlafsaalgefährte. Der Londoner bringt seine Leidenschaft für West Ham United in die Zaubererwelt ein.",
+        "nuances": "Er hält sich für muggelstämmig, ohne zu wissen, dass sein leiblicher Vater ein Zauberer war, der getötet wurde, weil er sich den Todessern nicht anschließen wollte. Kurzzeitig ist er mit Ginny Weasley zusammen.",
+        "note": "Da er im siebten Jahr seinen Blutstatus nicht nachweisen kann, wird er vom Ministerium verfolgt. Zusammen mit Griphook wird er gefangen und zum Malfoy-Anwesen gebracht. Dobby rettet ihn, und später kämpft er in Hogwarts."
+      }
+    },
+    "character-lavender-brown": {
+      "en": {
+        "n": 59,
+        "title": "Lavender Brown",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Divination enthusiast",
+        "general": "Parvati Patil's closest friend, an emotional, fashion-conscious Gryffindor pupil who takes Divination seriously. She is known for her faith in Trelawney's predictions and attachment to her pet rabbit.",
+        "nuances": "In the sixth year she has an intense, demonstrative relationship with Ron Weasley, whom she affectionately calls Won-Won. This makes Hermione deeply jealous.",
+        "note": "During the Battle of Hogwarts she falls from a balcony and is attacked by Fenrir Greyback. The books leave her ultimate fate uncertain, whereas the film depicts her death."
+      },
+      "de": {
+        "n": 59,
+        "title": "Lavender Brown",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Begeisterte Wahrsageschülerin",
+        "general": "Parvati Patils engste Freundin, eine gefühlvolle, modebewusste Gryffindor-Schülerin, die das Wahrsagen ernst nimmt. Sie ist für ihren Glauben an Trelawneys Vorhersagen und ihre Zuneigung zu ihrem Kaninchen bekannt.",
+        "nuances": "Im sechsten Schuljahr führt sie eine intensive, demonstrative Beziehung mit Ron Weasley, den sie liebevoll Won-Won nennt. Das macht Hermine sehr eifersüchtig.",
+        "note": "Während der Schlacht von Hogwarts stürzt sie von einem Balkon und wird von Fenrir Greyback angegriffen. Die Bücher lassen ihr endgültiges Schicksal offen, während der Film ihren Tod zeigt."
+      }
+    },
+    "character-charlie-weasley": {
+      "en": {
+        "n": 60,
+        "title": "Charlie Weasley",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Dragon keeper",
+        "general": "The second Weasley son, younger than Bill and older than Percy. He was an exceptionally talented Gryffindor Quidditch captain and Seeker.",
+        "nuances": "He works with dragons in Romania. His broad shoulders and burn-scarred hands reflect his love of nature and animals. He helps bring the Triwizard Tournament's dragons to Hogwarts in Harry's fourth year.",
+        "note": "During the Second Wizarding War he works abroad on behalf of the Order of the Phoenix, recruiting foreign wizards. He returns during the Battle of Hogwarts with reinforcements from Hogsmeade."
+      },
+      "de": {
+        "n": 60,
+        "title": "Charlie Weasley",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Drachenpfleger",
+        "general": "Der zweite Sohn der Weasleys, jünger als Bill und älter als Percy. Er war ein außergewöhnlich begabter Kapitän und Sucher der Gryffindor-Quidditchmannschaft.",
+        "nuances": "Er arbeitet mit Drachen in Rumänien. Seine breiten Schultern und Brandnarben an den Händen zeugen von seiner Leidenschaft für Natur und Tiere. In Harrys viertem Jahr hilft er, die Drachen für das Trimagische Turnier nach Hogwarts zu bringen.",
+        "note": "Im Zweiten Zaubererkrieg arbeitet er im Ausland für den Orden des Phönix und gewinnt ausländische Zauberer als Verbündete. Während der Schlacht von Hogwarts kehrt er mit Verstärkung aus Hogsmeade zurück."
+      }
+    },
+    "character-vernon-dursley": {
+      "en": {
+        "n": 61,
+        "title": "Vernon Dursley",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Muggle · Grunnings drill company executive",
+        "general": "The husband of Harry's aunt Petunia and father of Dudley. A large, moustached, middle-class Muggle executive who worships normality and detests anything he considers abnormal.",
+        "nuances": "He works as an executive for the drill manufacturer Grunnings and fears appearing strange to his neighbours. He makes Harry live in the cupboard under the stairs for years.",
+        "note": "At the beginning of the seventh book, warned by members of the Order, he reluctantly leaves his home and goes into hiding for his family's safety, parting ways with Harry."
+      },
+      "de": {
+        "n": 61,
+        "title": "Vernon Dursley",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Muggel · Leiter beim Bohrmaschinenhersteller Grunnings",
+        "general": "Der Ehemann von Harrys Tante Petunia und Vater von Dudley. Ein stämmiger, schnurrbärtiger Muggel aus der Mittelschicht, der Normalität verehrt und alles hasst, was ihm ungewöhnlich erscheint.",
+        "nuances": "Er arbeitet in leitender Position beim Bohrmaschinenhersteller Grunnings und fürchtet, vor den Nachbarn seltsam zu wirken. Jahrelang lässt er Harry im Schrank unter der Treppe wohnen.",
+        "note": "Zu Beginn des siebten Buches verlässt er auf Warnung von Ordensmitgliedern widerwillig sein Haus und versteckt sich zum Schutz seiner Familie. Damit trennen sich seine und Harrys Wege."
+      }
+    },
+    "character-petunia-dursley": {
+      "en": {
+        "n": 62,
+        "title": "Petunia Dursley",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Muggle · Harry's aunt",
+        "general": "Lily Potter's older sister, a thin, long-necked homemaker who loves gossiping about her neighbours. She displays deep aversion and hostility towards the magical world.",
+        "nuances": "Jealous of Lily's Hogwarts letter, she secretly writes to Dumbledore as a child, begging to attend the school herself. After being refused, she channels her resentment into opposition to magic.",
+        "note": "Dumbledore's Howler reminding her of his last message recalls the blood protection tied to her home, the reason Harry can remain protected there until his seventeenth birthday. On parting she seems about to say something to Harry, but falls silent, hinting at suppressed grief."
+      },
+      "de": {
+        "n": 62,
+        "title": "Petunia Dursley",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Muggel · Harrys Tante",
+        "general": "Lily Potters ältere Schwester, eine schlanke, langhalsige Hausfrau, die gern über ihre Nachbarn klatscht. Gegenüber der magischen Welt zeigt sie tiefe Abneigung und Feindseligkeit.",
+        "nuances": "Aus Neid auf Lilys Hogwarts-Brief schreibt sie als Kind heimlich an Dumbledore und bittet darum, selbst die Schule besuchen zu dürfen. Nach der Ablehnung verwandelt sich ihr Groll in Ablehnung der Magie.",
+        "note": "Dumbledores Heuler, der sie an seine letzte Nachricht erinnert, verweist auf den Blutschutz, der an ihr Zuhause gebunden ist und Harry dort bis zu seinem siebzehnten Geburtstag schützt. Beim Abschied scheint sie Harry etwas sagen zu wollen, schweigt jedoch und deutet so ihren verdrängten Schmerz an."
+      }
+    },
+    "character-dudley-dursley": {
+      "en": {
+        "n": 63,
+        "title": "Dudley Dursley",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Muggle · Harry's cousin",
+        "general": "Vernon and Petunia's excessively spoiled only child, a bully in his childhood. He torments Harry for years and meticulously counts the presents he receives on each birthday.",
+        "nuances": "As a teenager he develops his boxing skills, but continues to intimidate younger children with his gang.",
+        "note": "After Harry saves him from two Dementors in the fifth year, his attitude gradually changes. When the family leaves home at the beginning of the seventh book, he acknowledges Harry's worth and shows him unexpected gratitude and respect."
+      },
+      "de": {
+        "n": 63,
+        "title": "Dudley Dursley",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Muggel · Harrys Cousin",
+        "general": "Vernons und Petunias maßlos verwöhntes einziges Kind, das andere in seiner Kindheit schikaniert. Jahrelang quält er Harry und zählt an jedem Geburtstag penibel seine Geschenke.",
+        "nuances": "Als Jugendlicher entwickelt er seine Fähigkeiten im Boxen, schüchtert aber weiterhin mit seiner Clique jüngere Kinder ein.",
+        "note": "Nachdem Harry ihn im fünften Jahr vor zwei Dementoren rettet, verändert sich seine Haltung allmählich. Als die Familie zu Beginn des siebten Buches das Haus verlässt, erkennt er Harrys Wert an und zeigt ihm unerwartete Dankbarkeit und Respekt."
+      }
+    },
+    "character-griphook": {
+      "en": {
+        "n": 64,
+        "title": "Griphook",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gringotts goblin · Bank employee",
+        "general": "A shrewd, reserved goblin employed by Gringotts Wizarding Bank in Diagon Alley. He escorts eleven-year-old Harry on his first visit to his vault.",
+        "nuances": "According to goblin ideas of ownership, the maker of an object is its rightful owner. He therefore regards wizard ownership of the Sword of Gryffindor as a historic theft.",
+        "note": "After being rescued from Malfoy Manor in the seventh year, he demands the Sword of Gryffindor in exchange for helping Harry reach Hufflepuff's Cup in Bellatrix's vault. He takes the sword and flees during the break-in. The sword later returns to Neville through the Sorting Hat."
+      },
+      "de": {
+        "n": 64,
+        "title": "Griphook",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gringotts-Kobold · Bankangestellter",
+        "general": "Ein gewitzter, distanzierter Kobold, der bei der Zaubererbank Gringotts in der Winkelgasse arbeitet. Er begleitet den elfjährigen Harry bei dessen erstem Besuch in seinem Verlies.",
+        "nuances": "Nach den Eigentumsvorstellungen der Kobolde ist der Hersteller eines Gegenstands dessen rechtmäßiger Eigentümer. Daher betrachtet er den Besitz des Schwerts von Gryffindor durch Zauberer als historischen Diebstahl.",
+        "note": "Nach seiner Rettung aus dem Malfoy-Anwesen im siebten Jahr verlangt er das Schwert von Gryffindor als Gegenleistung für seine Hilfe beim Zugang zu Hufflepuffs Kelch in Bellatrix' Verlies. Beim Einbruch nimmt er das Schwert und flieht. Später gelangt es durch den Sprechenden Hut wieder zu Neville."
+      }
     }
   }
 }
