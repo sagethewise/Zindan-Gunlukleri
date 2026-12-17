@@ -10376,5 +10376,607 @@
         "note": "Weil sie mögliche Schätze nicht beschädigen möchte, fällt ihr die Befreiung schwer, und Fern muss ihr immer wieder heraushelfen."
       }
     }
+  },
+  "delicious-in-dungeon": {
+    "character-laios": {
+      "en": {
+        "n": 1,
+        "title": "Laios Touden",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tall-man · Party leader and warrior",
+        "general": "After the Red Dragon swallows his sister Falin, the penniless adventurer decides to sustain his party by eating dungeon monsters. Socially awkward and sometimes naive, he possesses an encyclopaedic fascination with monsters.",
+        "nuances": "His tactical intelligence and understanding of monster behaviour are remarkable. He carries Kensuke, a sword inhabited by a Living Armour creature, but his difficulty reading social cues frustrates Shuro.",
+        "note": "In the manga finale, he turns the Winged Lion's appetite for desires against it, defeats the demon and becomes king of the restored realm."
+      },
+      "de": {
+        "n": 1,
+        "title": "Laios Touden",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tallman · Gruppenführer und Krieger",
+        "general": "Nachdem der Rote Drache seine Schwester Falin verschlungen hat, beschließt der mittellose Abenteurer, seine Gruppe mit Monstern aus dem Dungeon zu ernähren. Im Umgang mit Menschen ist er unbeholfen und naiv, doch sein Wissen über Monster ist nahezu enzyklopädisch.",
+        "nuances": "Sein taktisches Geschick und sein Verständnis für das Verhalten von Monstern sind bemerkenswert. Er trägt Kensuke, ein von einem Lebende-Rüstung-Wesen bewohntes Schwert; seine Schwierigkeiten mit sozialen Signalen bringen Shuro jedoch zur Verzweiflung.",
+        "note": "Im Manga-Finale wendet er den Hunger des Geflügelten Löwen nach Wünschen gegen ihn, besiegt den Dämon und wird König des wiederhergestellten Reiches."
+      }
+    },
+    "character-marcille": {
+      "en": {
+        "n": 2,
+        "title": "Marcille Donato",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Half-elf · Mage and researcher",
+        "general": "An intelligent, anxious and proud mage in Laios's party, and Falin's closest friend from magic school. Initially horrified by eating monsters, she gradually becomes accustomed to Senshi's cooking.",
+        "nuances": "Her expertise lies in ancient dungeon magic and resurrection. Her intense emotions and comic reactions to unexpected dangers provide much of the party's humour.",
+        "note": "As the child of an elf and a tall-man, she has an unusually long lifespan. Her fear of outliving loved ones leads her to forbidden magic and temporarily to the position of dungeon lord; Laios and the others help free her."
+      },
+      "de": {
+        "n": 2,
+        "title": "Marcille Donato",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Halbelfe · Magierin und Forscherin",
+        "general": "Eine kluge, nervöse und stolze Magierin in Laios' Gruppe sowie Falins engste Freundin aus der Magieschule. Anfangs entsetzt über das Essen von Monstern, gewöhnt sie sich allmählich an Senshis Küche.",
+        "nuances": "Ihr Fachgebiet umfasst uralte Dungeon-Magie und Wiederbelebung. Ihre intensiven Gefühle und komischen Reaktionen auf unerwartete Gefahren sorgen für viel Humor in der Gruppe.",
+        "note": "Als Kind eines Elfen und eines Tallmans hat sie eine außergewöhnlich lange Lebensspanne. Die Angst, ihre Lieben zu überleben, führt sie zu verbotener Magie und vorübergehend zur Herrschaft über den Dungeon; Laios und die anderen helfen ihr, sich daraus zu befreien."
+      }
+    },
+    "character-chilchuck": {
+      "en": {
+        "n": 3,
+        "title": "Chilchuck Tims",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Half-foot · Locks and traps specialist",
+        "general": "Though childlike in appearance, he is a twenty-nine-year-old professional locksmith and scout, a father of three grown daughters. He places great importance on union rules and fair compensation.",
+        "nuances": "Despite his grumbling exterior, he cares deeply for his companions. He enjoys alcohol and is indispensable for detecting dangerous traps.",
+        "note": "He repeatedly tempers Laios's and Senshi's risky monster ideas with practical advice, yet stays throughout the difficult unpaid rescue mission and helps keep the party together."
+      },
+      "de": {
+        "n": 3,
+        "title": "Chilchuck Tims",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Halbfuß · Spezialist für Schlösser und Fallen",
+        "general": "Trotz seines kindlichen Aussehens ist er ein neunundzwanzigjähriger professioneller Schlosser und Späher sowie Vater dreier erwachsener Töchter. Gewerkschaftsregeln und faire Bezahlung sind ihm wichtig.",
+        "nuances": "Hinter seiner mürrischen Fassade liegt tiefe Verbundenheit mit seinen Gefährten. Er trinkt gern Alkohol und ist beim Aufspüren gefährlicher Fallen unverzichtbar.",
+        "note": "Immer wieder bremst er Laios' und Senshis riskante Monsterideen mit praktischen Einwänden, bleibt aber während der schwierigen unbezahlten Rettungsmission bei ihnen und hält die Gruppe zusammen."
+      }
+    },
+    "character-senshi": {
+      "en": {
+        "n": 4,
+        "title": "Senshi",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Dungeon cook and warrior",
+        "general": "A wise dwarf who has lived in the dungeon for over a decade, developing expertise in its ecology and monster cuisine. He joins Laios's party to ensure they eat balanced, nourishing meals.",
+        "nuances": "His cooking tools and heavy pot help him treat the dungeon as a home. He distrusts magic and believes in cooking with fire, effort and practical knowledge.",
+        "note": "As a young miner trapped underground with his companions, he suffered starvation. He long fears that meat prepared by their leader Gillin might have come from a companion. With Laios's help, he confronts the truth and finds relief."
+      },
+      "de": {
+        "n": 4,
+        "title": "Senshi",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Dungeon-Koch und Krieger",
+        "general": "Ein weiser Zwerg, der seit über einem Jahrzehnt im Dungeon lebt und sich umfassendes Wissen über dessen Ökologie und Monsterküche angeeignet hat. Er schließt sich Laios an, damit die Gruppe ausgewogene, nahrhafte Mahlzeiten erhält.",
+        "nuances": "Mit seinen Kochutensilien und dem schweren Topf macht er den Dungeon zu seinem Zuhause. Er misstraut Magie und setzt auf Feuer, Handarbeit und praktisches Wissen beim Kochen.",
+        "note": "Als junger Bergmann war er mit seinen Gefährten unter Tage eingeschlossen und litt Hunger. Lange fürchtet er, das von ihrem Anführer Gillin zubereitete Fleisch könne von einem Gefährten stammen. Mit Laios' Hilfe stellt er sich der Wahrheit und findet Erleichterung."
+      }
+    },
+    "character-falin": {
+      "en": {
+        "n": 5,
+        "title": "Falin Touden",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 39,
+            "title": "Falin (Chimera)",
+            "set": 3,
+            "role": "Hybrid monster · Dragon-human form",
+            "general": "A huge, white-feathered and red-scaled dragon-human chimera created when Thistle transforms Falin after her resurrection with the Red Dragon's flesh and blood.",
+            "nuances": "Her feathers, claws and enormous size make her a formidable and tragic adversary within the dungeon.",
+            "note": "Under Thistle's influence she attacks the parties of Shuro and Laios. In the finale, Laios and his allies consume the dragon portion and separate the souls, allowing Falin to return to human form.",
+            "sourceSpoiler": true,
+            "portrait": "anime/delicious-in-dungeon/falin-chimera.webp"
+          }
+        ],
+        "role": "Tall-man · Healer and Laios's sister",
+        "general": "Laios's gentle, somewhat absent-minded sister possesses powerful healing and spirit-banishing magic. Her compassionate nature extends even to small animals and insects.",
+        "nuances": "Having felt excluded during childhood, she finds a true friend in Marcille and eventually leaves her northern home to adventure with Laios.",
+        "note": "After the Red Dragon devours her, Marcille resurrects her using ancient magic and the dragon's flesh. Thistle transforms her into a dragon-human chimera. The party ultimately restores her human form by consuming the dragon portion and separating their souls."
+      },
+      "de": {
+        "n": 5,
+        "title": "Falin Touden",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 39,
+            "title": "Falin (Chimäre)",
+            "set": 3,
+            "role": "Hybridmonster · Drachen-Mensch-Gestalt",
+            "general": "Eine riesige, weiß gefiederte und rot geschuppte Drachen-Mensch-Chimäre, die entsteht, als Thistle Falin nach ihrer Wiederbelebung mit Fleisch und Blut des Roten Drachen verwandelt.",
+            "nuances": "Federn, Klauen und gewaltige Größe machen sie zu einer furchterregenden und zugleich tragischen Gegnerin im Dungeon.",
+            "note": "Unter Thistles Einfluss greift sie Shuros und Laios' Gruppen an. Im Finale verzehren Laios und seine Verbündeten den Drachenanteil und trennen die Seelen, sodass Falin ihre menschliche Gestalt zurückerlangt.",
+            "sourceSpoiler": true,
+            "portrait": "anime/delicious-in-dungeon/falin-chimera.webp"
+          }
+        ],
+        "role": "Tallman · Heilerin und Laios' Schwester",
+        "general": "Laios' sanfte, etwas verträumte Schwester besitzt mächtige Heilmagie und kann Geister bannen. Ihr Mitgefühl gilt selbst kleinen Tieren und Insekten.",
+        "nuances": "Nachdem sie sich in ihrer Kindheit ausgegrenzt fühlte, findet sie in Marcille eine wahre Freundin und verlässt schließlich ihre nördliche Heimat, um mit Laios Abenteuer zu erleben.",
+        "note": "Nachdem der Rote Drache sie verschlungen hat, belebt Marcille sie mit uralter Magie und Drachenfleisch wieder. Thistle verwandelt sie in eine Drachen-Mensch-Chimäre. Schließlich stellt die Gruppe ihre menschliche Gestalt wieder her, indem sie den Drachenanteil verzehrt und die Seelen trennt."
+      }
+    },
+    "character-izutsumi": {
+      "en": {
+        "n": 6,
+        "title": "Izutsumi",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Beastkin · Ninja",
+        "general": "Formerly called Asebi, this cat-like assassin serves in Shuro's entourage under coercive conditions. She values freedom, is selective about food and moves with feline reflexes.",
+        "nuances": "Bound to the soul of a large feline through forbidden magic, she joins Laios's party while seeking a way to undo her condition. Her sleeping and eating habits reveal her feline nature despite her protests.",
+        "note": "Her search for a way to separate the souls becomes an exploration of identity and self-acceptance. She continues living alongside her companions without a simple magical cure."
+      },
+      "de": {
+        "n": 6,
+        "title": "Izutsumi",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tiermensch · Ninja",
+        "general": "Diese katzenartige Assassinin, früher Asebi genannt, dient unter Zwang in Shuros Gefolge. Sie liebt ihre Freiheit, ist beim Essen wählerisch und bewegt sich mit katzenhaften Reflexen.",
+        "nuances": "Durch verbotene Magie an die Seele einer Großkatze gebunden, schließt sie sich Laios an, um einen Ausweg aus ihrem Zustand zu finden. Trotz ihrer Proteste verraten Schlaf- und Essgewohnheiten ihre Katzennatur.",
+        "note": "Ihre Suche nach einer Trennung der Seelen wird zur Auseinandersetzung mit Identität und Selbstakzeptanz. Sie lebt ohne einfache magische Heilung bei ihren Gefährten weiter."
+      }
+    },
+    "character-shuro": {
+      "en": {
+        "n": 7,
+        "title": "Shuro",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Eastern tall-man · Samurai (Toshiro Nakamoto)",
+        "general": "A noble samurai from the East and former member of Laios's party. His reserved, polite communication style clashes with Laios's directness.",
+        "nuances": "Deeply in love with Falin, he returns to the dungeon with his family's retainers Maizuru, Hien, Benichidori and Inutade to rescue her.",
+        "note": "His accumulated frustrations with Laios erupt into a fistfight. Their confrontation helps them understand one another, and he later contributes to Falin's rescue."
+      },
+      "de": {
+        "n": 7,
+        "title": "Shuro",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Östlicher Tallman · Samurai (Toshiro Nakamoto)",
+        "general": "Ein adliger Samurai aus dem Osten und ehemaliges Mitglied von Laios' Gruppe. Seine zurückhaltende, höfliche Art der Kommunikation steht im Gegensatz zu Laios' Direktheit.",
+        "nuances": "Tief in Falin verliebt, kehrt er mit den Gefolgsleuten seiner Familie Maizuru, Hien, Benichidori und Inutade in den Dungeon zurück, um sie zu retten.",
+        "note": "Sein angestauter Frust über Laios entlädt sich in einem Faustkampf. Dadurch lernen beide, einander besser zu verstehen, und er trägt später zu Falins Rettung bei."
+      }
+    },
+    "character-namari": {
+      "en": {
+        "n": 8,
+        "title": "Namari",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Former party member and weapons specialist",
+        "general": "A pragmatic, tough dwarf warrior with extensive knowledge of weapons, armour and metals. After Falin is swallowed, financial pressures lead her to leave Laios's party and work as Tansu's guard.",
+        "nuances": "Her father's history of financial misconduct makes her especially concerned with money and professional security.",
+        "note": "She encounters Laios's group again and reconciles with them, becoming a reliable ally during the dungeon crisis."
+      },
+      "de": {
+        "n": 8,
+        "title": "Namari",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwergin · Ehemaliges Gruppenmitglied und Waffenspezialistin",
+        "general": "Eine pragmatische, robuste Zwergenkriegerin mit umfassendem Wissen über Waffen, Rüstungen und Metalle. Nachdem Falin verschlungen wurde, verlässt sie aus finanziellen Gründen Laios' Gruppe und arbeitet als Tansus Leibwächterin.",
+        "nuances": "Die Vorgeschichte ihres Vaters mit finanziellen Verfehlungen macht Geld und berufliche Sicherheit für sie besonders wichtig.",
+        "note": "Sie begegnet Laios' Gruppe erneut, versöhnt sich mit ihr und wird während der Dungeon-Krise zu einer verlässlichen Verbündeten."
+      }
+    },
+    "character-kabru": {
+      "en": {
+        "n": 9,
+        "title": "Kabru",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tall-man · Strategist and party leader",
+        "general": "A smiling, dark-haired young adventurer with deep blue eyes and an exceptional ability to interpret human psychology and politics. He understands people's motivations better than monster behaviour.",
+        "nuances": "Having lost his family in a dungeon disaster during childhood, he fears uncontrolled dungeons and the spread of monsters. Initially suspicious of Laios, he gradually recognises his unusual strengths and good intentions.",
+        "note": "Recognising the danger of the dungeon demon, he cooperates with Mithrun and the Canaries and becomes an important diplomat in the establishment of Laios's kingdom."
+      },
+      "de": {
+        "n": 9,
+        "title": "Kabru",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tallman · Stratege und Gruppenführer",
+        "general": "Ein lächelnder, dunkelhaariger junger Abenteurer mit tiefblauen Augen und außergewöhnlichem Gespür für menschliche Psychologie und Politik. Die Motive von Menschen versteht er besser als das Verhalten von Monstern.",
+        "nuances": "Weil er als Kind seine Familie bei einer Dungeon-Katastrophe verlor, fürchtet er unkontrollierte Dungeons und die Ausbreitung von Monstern. Zunächst misstraut er Laios, erkennt aber allmählich dessen ungewöhnliche Stärken und gute Absichten.",
+        "note": "Er erkennt die Gefahr des Dungeon-Dämons, arbeitet mit Mithrun und den Kanarienvögeln zusammen und wird zu einem wichtigen Diplomaten bei der Gründung von Laios' Königreich."
+      }
+    },
+    "character-rinsha": {
+      "en": {
+        "n": 10,
+        "title": "Rinsha",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tall-man · Mage (Rin)",
+        "general": "A cool, intelligent and quick-tempered mage in Kabru's party. Her affection for Kabru sometimes makes her jealous of his closeness to others.",
+        "nuances": "She is skilled in offensive magic, although her party experiences repeated deaths and resurrections in the dungeon.",
+        "note": "She remains committed to her companions through the dungeon's dangers and contributes to the wider struggle in the final conflict."
+      },
+      "de": {
+        "n": 10,
+        "title": "Rinsha",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Tallman · Magierin (Rin)",
+        "general": "Eine kühle, intelligente und leicht reizbare Magierin in Kabrus Gruppe. Ihre Zuneigung zu Kabru macht sie gelegentlich eifersüchtig auf dessen Nähe zu anderen.",
+        "nuances": "Sie beherrscht Angriffszauber, obwohl ihre Gruppe im Dungeon wiederholt stirbt und wiederbelebt werden muss.",
+        "note": "Sie bleibt ihren Gefährten angesichts der Gefahren des Dungeons verbunden und trägt im letzten Konflikt zum gemeinsamen Kampf bei."
+      }
+    },
+    "character-mithrun": {
+      "en": {
+        "n": 11,
+        "title": "Captain Mithrun",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Captain of the Canaries",
+        "general": "The one-eyed, pale and seemingly emotionless leader of the elven Canaries. Once an ambitious nobleman, he now neglects even basic needs such as eating and sleeping.",
+        "nuances": "His teleportation magic is exceptionally powerful. Kabru must regularly remind him to eat, rest and care for himself.",
+        "note": "Formerly a dungeon lord, he had nearly all his desires consumed by a demon. His remaining drive is revenge. After the final conflict, he begins to discover reasons to live beyond that purpose."
+      },
+      "de": {
+        "n": 11,
+        "title": "Captain Mithrun",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Hauptmann der Kanarienvögel",
+        "general": "Der einäugige, blasse und scheinbar gefühllose Anführer der elfischen Kanarienvögel. Einst ein ehrgeiziger Adliger, vernachlässigt er inzwischen selbst Grundbedürfnisse wie Essen und Schlafen.",
+        "nuances": "Seine Teleportationsmagie ist außergewöhnlich mächtig. Kabru muss ihn regelmäßig an Essen, Ruhe und Selbstfürsorge erinnern.",
+        "note": "Als ehemaliger Dungeon-Herrscher verlor er fast alle seine Wünsche an einen Dämon. Sein verbleibender Antrieb ist Rache. Nach dem letzten Konflikt beginnt er, neue Lebensziele zu entdecken."
+      }
+    },
+    "character-thistle": {
+      "en": {
+        "n": 12,
+        "title": "Thistle",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Mad Mage (Sissel)",
+        "general": "The Mad Mage controls the Golden Kingdom's dungeon and has preserved it for centuries. He is devoted to the royal family, especially King Delgal.",
+        "nuances": "His actions are driven by fear of death and losing those he loves. He believes suspending time and trapping the inhabitants will protect them forever.",
+        "note": "A former court jester of the royal family, he gains power through the Winged Lion and confines the kingdom underground. After Laios's party confronts him, the demon consumes his desires, leaving him weakened as the dungeon's fate is decided."
+      },
+      "de": {
+        "n": 12,
+        "title": "Thistle",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Wahnsinniger Magier (Sissel)",
+        "general": "Der Wahnsinnige Magier beherrscht den Dungeon des Goldenen Königreichs und bewahrt ihn seit Jahrhunderten. Er ist der Königsfamilie, besonders König Delgal, tief ergeben.",
+        "nuances": "Sein Handeln wird von Todesangst und der Furcht vor dem Verlust geliebter Menschen bestimmt. Er glaubt, die Bewohner durch angehaltene Zeit und Gefangenschaft für immer zu schützen.",
+        "note": "Als ehemaliger Hofnarr der Königsfamilie gewinnt er durch den Geflügelten Löwen Macht und schließt das Königreich unter der Erde ein. Nach der Konfrontation mit Laios' Gruppe verzehrt der Dämon seine Wünsche, sodass er geschwächt bleibt, während sich das Schicksal des Dungeons entscheidet."
+      }
+    },
+    "character-maizuru": {
+      "en": {
+        "n": 13,
+        "title": "Maizuru",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Eastern tall-man · Shuro's caretaker and talisman mage",
+        "general": "An elegant, highly disciplined retainer and protector who has served Shuro since childhood. She uses paper talismans for magic and support.",
+        "nuances": "She is a protective maternal figure towards Shuro and was involved in controlling Izutsumi through a magical restraint.",
+        "note": "She supports Shuro's party with practical judgement and talisman magic during the rescue mission and its conflicts."
+      },
+      "de": {
+        "n": 13,
+        "title": "Maizuru",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Östlicher Tallman · Shuros Betreuerin und Talismanmagierin",
+        "general": "Eine elegante, äußerst disziplinierte Gefolgsfrau und Beschützerin, die Shuro seit seiner Kindheit dient. Sie verwendet Papiertalismane für Magie und Unterstützung.",
+        "nuances": "Für Shuro ist sie eine beschützende Mutterfigur und war an Izutsumis Kontrolle durch eine magische Fessel beteiligt.",
+        "note": "Während der Rettungsmission und ihrer Konflikte unterstützt sie Shuros Gruppe mit praktischem Urteilsvermögen und Talismanmagie."
+      }
+    },
+    "character-yaad": {
+      "en": {
+        "n": 14,
+        "title": "Yaad",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Golden Kingdom · Royal heir",
+        "general": "A courteous, responsible young prince of the Golden Kingdom and grandson of King Delgal.",
+        "nuances": "Thistle's magic has kept him and the inhabitants alive for centuries but unable to lead ordinary lives outside the dungeon.",
+        "note": "Seeking to free his people, he entrusts Laios's group with their hopes and urges them to release the Winged Lion. After the dungeon's collapse, the people regain freedom and Laios becomes their king."
+      },
+      "de": {
+        "n": 14,
+        "title": "Yaad",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Goldenes Königreich · Thronerbe",
+        "general": "Ein höflicher, verantwortungsbewusster junger Prinz des Goldenen Königreichs und Enkel König Delgals.",
+        "nuances": "Thistles Magie hält ihn und die Bewohner seit Jahrhunderten am Leben, verhindert jedoch ein gewöhnliches Leben außerhalb des Dungeons.",
+        "note": "Um sein Volk zu befreien, vertraut er Laios' Gruppe die Hoffnungen der Bewohner an und bittet sie, den Geflügelten Löwen freizulassen. Nach dem Zusammenbruch des Dungeons erlangt das Volk seine Freiheit zurück, und Laios wird sein König."
+      }
+    },
+    "character-pattadol": {
+      "en": {
+        "n": 15,
+        "title": "Pattadol",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Canaries officer",
+        "general": "One of the Canaries' non-convict officers, she assists Captain Mithrun and helps administer the team.",
+        "nuances": "A conscientious official, she is frequently stressed by the unpredictable behaviour of convict members Cithis, Fleki, Lycion and Otta.",
+        "note": "Her sense of duty and careful observations help the Canaries navigate the crisis involving elves, other peoples and the dungeon."
+      },
+      "de": {
+        "n": 15,
+        "title": "Pattadol",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Offizierin der Kanarienvögel",
+        "general": "Als eine der nicht vorbestraften Offizierinnen der Kanarienvögel unterstützt sie Hauptmann Mithrun und hilft bei der Organisation der Einheit.",
+        "nuances": "Die gewissenhafte Beamtin gerät durch das unberechenbare Verhalten der verurteilten Mitglieder Cithis, Fleki, Lycion und Otta häufig unter Stress.",
+        "note": "Ihr Pflichtbewusstsein und ihre sorgfältigen Beobachtungen helfen den Kanarienvögeln, die Krise um Elfen, andere Völker und den Dungeon zu bewältigen."
+      }
+    },
+    "character-winged-lion": {
+      "en": {
+        "n": 16,
+        "title": "Winged Lion",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dungeon demon · Embodiment of endless desire",
+        "general": "An enormous golden-maned, winged lion imprisoned in the depths of the Golden Kingdom's dungeon. Initially it presents itself as a wise protector and liberator from Thistle.",
+        "nuances": "It promises to fulfil people's deepest wishes, allowing it to entice generations of dungeon lords.",
+        "note": "The demon seeks to consume the desires of living beings and spread beyond the dungeon. Laios ultimately defeats it by consuming its own desire to eat, ending its insatiable appetite."
+      },
+      "de": {
+        "n": 16,
+        "title": "Winged Lion",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dungeon-Dämon · Verkörperung endloser Begierde",
+        "general": "Ein gewaltiger geflügelter Löwe mit goldener Mähne, der tief im Dungeon des Goldenen Königreichs gefangen ist. Zunächst gibt er sich als weiser Beschützer und Befreier von Thistle aus.",
+        "nuances": "Er verspricht, die tiefsten Wünsche der Menschen zu erfüllen, und verführt so seit Generationen Dungeon-Herrscher.",
+        "note": "Der Dämon will die Wünsche lebender Wesen verzehren und sich über den Dungeon hinaus ausbreiten. Laios besiegt ihn schließlich, indem er dessen eigenen Wunsch zu essen verzehrt und so seinen unstillbaren Hunger beendet."
+      }
+    },
+    "character-kuro": {
+      "en": {
+        "n": 17,
+        "title": "Kuro",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Kobold · Front-line warrior in Kabru's party",
+        "general": "A loyal, cheerful canine humanoid with a keen sense of smell, serving as a warrior in Kabru's party. He readily senses danger and his companions' moods.",
+        "nuances": "He speaks the common language imperfectly and shares an especially close bond with Mickbell.",
+        "note": "He faces the dungeon's dangers with Kabru's party and survives the final crisis."
+      },
+      "de": {
+        "n": 17,
+        "title": "Kuro",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Kobold · Frontkämpfer in Kabrus Gruppe",
+        "general": "Ein treuer, fröhlicher hundeartiger Humanoider mit feinem Geruchssinn, der als Krieger in Kabrus Gruppe dient. Gefahren und die Stimmung seiner Gefährten nimmt er schnell wahr.",
+        "nuances": "Er spricht die gemeinsame Sprache nur unvollkommen und hat eine besonders enge Bindung zu Mickbell.",
+        "note": "Mit Kabrus Gruppe stellt er sich den Gefahren des Dungeons und überlebt die letzte Krise."
+      }
+    },
+    "character-mickbell": {
+      "en": {
+        "n": 18,
+        "title": "Mickbell",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Half-foot · Locksmith in Kabru's party",
+        "general": "A cunning, money-conscious and youthful-looking half-foot adventurer in Kabru's party. He treats Kuro as a close companion and frequently praises him.",
+        "nuances": "Unlike Chilchuck, he takes a more flexible and self-interested approach to professional ethics, although he remains attached to his friends.",
+        "note": "His strong attachment to Kuro reflects a fear of abandonment and a desire for security."
+      },
+      "de": {
+        "n": 18,
+        "title": "Mickbell",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Halbfuß · Schlosser in Kabrus Gruppe",
+        "general": "Ein listiger, geldbewusster und jugendlich wirkender Halbfuß-Abenteurer in Kabrus Gruppe. Kuro behandelt er als engen Gefährten und lobt ihn häufig.",
+        "nuances": "Anders als Chilchuck nimmt er es mit der Berufsethik flexibler und eigennütziger, bleibt seinen Freunden jedoch verbunden.",
+        "note": "Seine starke Bindung an Kuro spiegelt Verlustangst und den Wunsch nach Sicherheit wider."
+      }
+    },
+    "character-daya": {
+      "en": {
+        "n": 19,
+        "title": "Daya",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Dwarf · Warrior in Kabru's party",
+        "general": "A short, braided-haired and serious dwarf warrior with considerable resilience. She provides Kabru's party with reliable front-line protection.",
+        "nuances": "She dislikes unnecessary conversation but is steadfast when defending her companions.",
+        "note": "Even after the party repeatedly suffers defeat and resurrection in the dungeon, she remains at Kabru's side."
+      },
+      "de": {
+        "n": 19,
+        "title": "Daya",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zwergin · Kriegerin in Kabrus Gruppe",
+        "general": "Eine kleine, ernste Zwergenkriegerin mit geflochtenem Haar und großer Widerstandskraft. Sie bietet Kabrus Gruppe zuverlässigen Schutz an vorderster Front.",
+        "nuances": "Unnötige Gespräche mag sie nicht, doch bei der Verteidigung ihrer Gefährten ist sie unbeirrbar.",
+        "note": "Selbst nachdem die Gruppe im Dungeon wiederholt Niederlagen und Wiederbelebungen erlebt, bleibt sie an Kabrus Seite."
+      }
+    },
+    "character-holm": {
+      "en": {
+        "n": 20,
+        "title": "Holm",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gnome · Spirit mage in Kabru's party",
+        "general": "A shy, warm-hearted young gnome mage who communicates with spirits and provides magical support alongside Rinsha.",
+        "nuances": "His relationship with spirits gives him a particular perspective on the dungeon's inhabitants and environment.",
+        "note": "His knowledge of elemental spirits, including undines, is useful to Kabru's party during its explorations."
+      },
+      "de": {
+        "n": 20,
+        "title": "Holm",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gnom · Geistermagier in Kabrus Gruppe",
+        "general": "Ein schüchterner, warmherziger junger Gnomenmagier, der mit Geistern kommuniziert und gemeinsam mit Rinsha magische Unterstützung bietet.",
+        "nuances": "Seine Beziehung zu Geistern verleiht ihm eine besondere Sicht auf die Bewohner und Umwelt des Dungeons.",
+        "note": "Sein Wissen über Elementargeister, darunter Undinen, ist Kabrus Gruppe bei ihren Erkundungen nützlich."
+      }
+    },
+    "character-tansu": {
+      "en": {
+        "n": 21,
+        "title": "Tansu",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gnome · Dungeon researcher and scholar",
+        "general": "An elderly, irritable but knowledgeable gnome scholar who investigates dungeon history and ecology with Namari, Kaka and Kiki as escorts.",
+        "nuances": "He approaches magical creatures and phenomena with an academic interest and often takes a more conventional view than Laios and Senshi.",
+        "note": "His party encounters an undine and other dangerous dungeon phenomena, illustrating the role of research and practical magic in exploration."
+      },
+      "de": {
+        "n": 21,
+        "title": "Tansu",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gnom · Dungeon-Forscher und Gelehrter",
+        "general": "Ein älterer, reizbarer, aber kenntnisreicher Gnomengelehrter, der mit Namari, Kaka und Kiki als Begleitschutz die Geschichte und Ökologie des Dungeons untersucht.",
+        "nuances": "Magischen Wesen und Phänomenen begegnet er mit wissenschaftlichem Interesse und vertritt häufig konventionellere Ansichten als Laios und Senshi.",
+        "note": "Seine Gruppe trifft auf eine Undine und weitere gefährliche Dungeon-Phänomene, die die Bedeutung von Forschung und praktischer Magie bei der Erkundung verdeutlichen."
+      }
+    },
+    "character-yarn": {
+      "en": {
+        "n": 22,
+        "title": "Yarn",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gnome · Tansu's wife",
+        "general": "The kind-hearted and sensible wife of the researcher Tansu, whose presence often tempers his gruff temperament.",
+        "nuances": "Even in the dungeon's harsh conditions she remains compassionate and hospitable, treating Namari with warmth.",
+        "note": "Together with Tansu she witnesses the unusual phenomena and changes taking place within the dungeon."
+      },
+      "de": {
+        "n": 22,
+        "title": "Yarn",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gnomin · Tansus Ehefrau",
+        "general": "Die gutherzige, besonnene Frau des Forschers Tansu, deren Anwesenheit häufig sein mürrisches Temperament mildert.",
+        "nuances": "Selbst unter den schwierigen Bedingungen des Dungeons bleibt sie mitfühlend und gastfreundlich und begegnet Namari mit Wärme.",
+        "note": "Gemeinsam mit Tansu erlebt sie die ungewöhnlichen Phänomene und Veränderungen im Dungeon."
+      }
+    },
+    "character-kaka": {
+      "en": {
+        "n": 23,
+        "title": "Kaka",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Tall-man · Twin bodyguard",
+        "general": "The male member of the tall, disciplined twin guards accompanying Tansu. He fights in close coordination with his twin sister Kiki.",
+        "nuances": "A professional protector, he prefers fulfilling his duties to unnecessary talk.",
+        "note": "He helps protect Tansu and Yarn during the undine encounter and other dungeon dangers."
+      },
+      "de": {
+        "n": 23,
+        "title": "Kaka",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Tallman · Zwillingsleibwächter",
+        "general": "Der männliche Teil der großen, disziplinierten Zwillingswächter, die Tansu begleiten. Er kämpft in enger Abstimmung mit seiner Zwillingsschwester Kiki.",
+        "nuances": "Als professioneller Beschützer zieht er die Erfüllung seiner Pflichten unnötigen Gesprächen vor.",
+        "note": "Bei der Begegnung mit der Undine und weiteren Dungeon-Gefahren hilft er, Tansu und Yarn zu schützen."
+      }
+    },
+    "character-kiki": {
+      "en": {
+        "n": 24,
+        "title": "Kiki",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Tall-man · Twin bodyguard",
+        "general": "Kaka's twin sister and another loyal guard in Tansu's party. She is alert and agile.",
+        "nuances": "Alongside Namari she represents the practical professionalism of hired dungeon escorts.",
+        "note": "She helps protect the researchers through their dungeon expeditions and the surrounding crisis."
+      },
+      "de": {
+        "n": 24,
+        "title": "Kiki",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Tallman · Zwillingsleibwächterin",
+        "general": "Kakas Zwillingsschwester und eine weitere treue Wächterin in Tansus Gruppe. Sie ist aufmerksam und beweglich.",
+        "nuances": "Gemeinsam mit Namari steht sie für die praktische Professionalität angeworbener Dungeon-Begleiter.",
+        "note": "Sie hilft, die Forscher während ihrer Dungeon-Expeditionen und der damit verbundenen Krise zu schützen."
+      }
+    }
   }
 }
