@@ -1329,6 +1329,102 @@
     "character-sister-lily": {
       "en": "A compassionate member of Hage's church.",
       "de": "Eine mitfühlende Angehörige der Kirche von Hage."
+    },
+    "character-liebe": {
+      "en": "A mysterious devil.",
+      "de": "Ein geheimnisvoller Teufel."
+    },
+    "character-lucifero": {
+      "en": "A feared being of the underworld.",
+      "de": "Ein gefürchtetes Wesen der Unterwelt."
+    },
+    "character-zagred": {
+      "en": "A powerful and mysterious devil.",
+      "de": "Ein mächtiger, geheimnisvoller Teufel."
+    },
+    "character-megicula": {
+      "en": "A dangerous devil associated with dark magic.",
+      "de": "Ein gefährlicher Teufel, der mit dunkler Magie verbunden ist."
+    },
+    "character-dante": {
+      "en": "An influential warrior of the Spade Kingdom.",
+      "de": "Ein einflussreicher Kämpfer des Königreichs Spade."
+    },
+    "character-zenon": {
+      "en": "A composed warrior of the Spade Kingdom.",
+      "de": "Ein beherrschter Kämpfer des Königreichs Spade."
+    },
+    "character-vanica": {
+      "en": "A combative mage of the Spade Kingdom.",
+      "de": "Eine kampflustige Magierin des Königreichs Spade."
+    },
+    "character-morris": {
+      "en": "A researcher connected to the Diamond Kingdom.",
+      "de": "Ein Forscher mit Verbindung zum Königreich Diamond."
+    },
+    "character-lolopechka": {
+      "en": "The young ruler of the Heart Kingdom.",
+      "de": "Die junge Herrscherin des Königreichs Heart."
+    },
+    "character-gaja": {
+      "en": "An experienced guardian of the Heart Kingdom.",
+      "de": "Ein erfahrener Wächter des Königreichs Heart."
+    },
+    "character-undine": {
+      "en": "A being counted among the four great spirits.",
+      "de": "Ein Wesen, das zu den vier großen Geistern zählt."
+    },
+    "character-mars": {
+      "en": "A talented warrior of the Diamond Kingdom.",
+      "de": "Ein begabter Kämpfer des Königreichs Diamond."
+    },
+    "character-fana": {
+      "en": "A mage with a mysterious past.",
+      "de": "Eine Magierin mit geheimnisvoller Vergangenheit."
+    },
+    "character-vetto": {
+      "en": "A powerful, combative mage.",
+      "de": "Ein mächtiger, kampflustiger Magier."
+    },
+    "character-rhya": {
+      "en": "A mysterious mage with a calm demeanour.",
+      "de": "Ein geheimnisvoller Magier mit ruhigem Auftreten."
+    },
+    "character-patry": {
+      "en": "A mysterious figure in the elves' story.",
+      "de": "Eine geheimnisvolle Gestalt in der Geschichte der Elfen."
+    },
+    "character-lumiere": {
+      "en": "A mage from the early history of the Clover Kingdom.",
+      "de": "Ein Magier aus der frühen Geschichte des Königreichs Clover."
+    },
+    "character-tetia": {
+      "en": "A noblewoman from Clover's past.",
+      "de": "Eine Adlige aus Clovers Vergangenheit."
+    },
+    "character-acier-silva": {
+      "en": "A formidable knight from the history of House Silva.",
+      "de": "Eine mächtige Ritterin aus der Geschichte des Hauses Silva."
+    },
+    "character-damnatio-kira": {
+      "en": "A strict official of the Magic Parliament.",
+      "de": "Ein strenger Amtsträger des Magieparlaments."
+    },
+    "character-cadi-kralicesi": {
+      "en": "The powerful ruler of the Witches' Forest.",
+      "de": "Die mächtige Herrscherin des Hexenwaldes."
+    },
+    "character-sally": {
+      "en": "A researcher fascinated by magical experiments.",
+      "de": "Eine Forscherin mit großer Neugier auf magische Experimente."
+    },
+    "character-rades-spirito": {
+      "en": "An unusual mage marked by his past.",
+      "de": "Ein ungewöhnlicher Magier, den seine Vergangenheit prägt."
+    },
+    "character-valtos": {
+      "en": "A mysterious Spatial mage.",
+      "de": "Ein geheimnisvoller Raummagier."
     }
   }
 }
