@@ -77,3 +77,7 @@ body .dd-realms-discovery .dd-page-head h1{font-size:clamp(32px,4vw,54px);line-h
  .dd-realm-poster-copy{padding:12px}
  .dd-realm-poster-copy h3{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.dd-realm-poster *{transition:none!important}}
+
+/* Shared editorial update status: theme-neutral, compact. */
+.dd-updated-label { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.dd-news-status { display: inline-flex; align-items: center; border: 1px solid currentColor; border-radius: 6px; padding: 2px 6px; font-size: 10px; line-height: 1.4; font-weight: 600; letter-spacing: .02em; text-transform: none; white-space: nowrap; }
