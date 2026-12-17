@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts sets 1–6, 96 complete EN/DE profiles. Remaining worlds pending. Targeted editorial adjustments; no comprehensive external canon verification.",
+  "scope": "Hogwarts 96/96 and Middle-earth 16/111 profiles complete in EN/DE; one alternative form translated. Remaining profiles pending. Targeted editorial corrections, no comprehensive canon review.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -142,5 +142,12 @@
   ],
   "completedWorlds": [
     "harry-potter"
+  ],
+  "progress": {
+    "harry-potter": 96,
+    "lord-of-the-rings": 16
+  },
+  "middleEarthEditorialNotes": [
+    "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
   ]
 }

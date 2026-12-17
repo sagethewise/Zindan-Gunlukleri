@@ -2304,5 +2304,415 @@
         "note": "Nachdem Harry im dritten Schuljahr versehentlich Tante Magda aufgeblasen hat, nimmt Tom ihn im Gasthaus auf. Dort trifft Harry Minister Fudge und verbringt einige Wochen in Sicherheit."
       }
     }
+  },
+  "lord-of-the-rings": {
+    "character-frodo": {
+      "en": {
+        "n": 1,
+        "title": "Frodo Baggins",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Ring-bearer",
+        "general": "A young, kind-hearted hobbit from the Shire and the adopted heir of his relative Bilbo Baggins. He is at the heart of the Fellowship, charged with taking the Dark Lord Sauron's One Ring to Mount Doom in Mordor to destroy it.",
+        "nuances": "Unlike most hobbits, he is interested in Elvish languages and the wider world. In the books he is fifty when he leaves the Shire with the Ring, retaining the youthful appearance he had at thirty-three; the film portrays him as young.",
+        "note": "At Mount Doom he succumbs to the Ring's will and claims it. Gollum bites off his finger and falls into the lava, unintentionally destroying the Ring. Unable to find peace in Middle-earth because of his deep spiritual and physical wounds, Frodo sails into the West."
+      },
+      "de": {
+        "n": 1,
+        "title": "Frodo Baggins",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Ringträger",
+        "general": "Ein junger, gutherziger Hobbit aus dem Auenland und Adoptiverbe seines Verwandten Bilbo Beutlin. Er steht im Mittelpunkt der Ringgemeinschaft und soll den Einen Ring des Dunklen Herrschers Sauron zum Schicksalsberg in Mordor bringen, um ihn zu vernichten.",
+        "nuances": "Anders als die meisten Hobbits interessiert er sich für Elbensprachen und die Welt außerhalb des Auenlandes. In den Büchern ist er fünfzig, als er mit dem Ring aufbricht, hat aber sein jugendliches Aussehen von dreiunddreißig Jahren bewahrt. Im Film wird er als junger Hobbit dargestellt.",
+        "note": "Am Schicksalsberg erliegt er dem Willen des Rings und beansprucht ihn für sich. Gollum beißt ihm den Finger ab und stürzt in die Lava, wodurch der Ring unbeabsichtigt vernichtet wird. Wegen seiner tiefen seelischen und körperlichen Wunden findet Frodo in Mittelerde keinen Frieden und segelt in den Westen."
+      }
+    },
+    "character-sam": {
+      "en": {
+        "n": 2,
+        "title": "Samwise Gamgee",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Frodo's loyal friend",
+        "general": "The gardener of Bag End and Frodo's most loyal companion. His humble life, unwavering loyalty and good sense make him one of the true heroes who sustain the spirit of the Fellowship.",
+        "nuances": "Tolkien calls Sam the chief hero in his correspondence. Sam dreams of a beautiful garden and a peaceful life in the Shire; his cooking and knowledge of plants repeatedly prove invaluable on the arduous journey.",
+        "note": "Believing Frodo dead at Cirith Ungol, he briefly carries the Ring but returns it without succumbing to ambition. He marries Rosie Cotton and later becomes Mayor of the Shire. After her death he sails to the Undying Lands as a Ring-bearer."
+      },
+      "de": {
+        "n": 2,
+        "title": "Samwise Gamgee",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Frodos treuer Freund",
+        "general": "Der Gärtner von Beutelsend und Frodos treuester Gefährte. Sein bescheidenes Leben, seine unerschütterliche Loyalität und sein gesunder Menschenverstand machen ihn zu einem der wahren Helden, die den Geist der Ringgemeinschaft bewahren.",
+        "nuances": "Tolkien bezeichnet Sam in seinen Briefen als Haupthelden der Geschichte. Sam träumt von einem schönen Garten und einem friedlichen Leben im Auenland. Seine Kochkünste und Pflanzenkenntnisse erweisen sich auf der beschwerlichen Reise immer wieder als wertvoll.",
+        "note": "Als er Frodo bei Cirith Ungol für tot hält, trägt er kurzzeitig den Ring, gibt ihn aber zurück, ohne dem Machtstreben zu verfallen. Er heiratet Rosie Hüttinger und wird später Bürgermeister des Auenlandes. Nach ihrem Tod segelt er als Ringträger in die Unsterblichen Lande."
+      }
+    },
+    "character-gandalf": {
+      "en": {
+        "n": 3,
+        "title": "Gandalf the Grey",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 61,
+            "title": "Gandalf the White",
+            "set": 4,
+            "role": "Maia (Istar) · White Rider and true leader of the Council",
+            "general": "Gandalf's renewed and strengthened form, sent back by Eru Ilúvatar after the Balrog battle in Moria to complete his mission. He returns as a White Wizard, taking the role Saruman should have fulfilled.",
+            "nuances": "He travels swiftly on the legendary horse Shadowfax. Retaining his wisdom and compassion, he now possesses greater authority and power to oppose Sauron.",
+            "note": "He breaks Saruman's staff, frees Théoden, directs the defence of Minas Tirith and, after the Ring's destruction and the completion of his mission, sails West.",
+            "sourceSpoiler": true,
+            "portrait": "lord-of-the-rings/characters/gandalf-the-white.webp"
+          }
+        ],
+        "role": "Maia (Istar) · Grey Wanderer",
+        "general": "Originally named Olórin, he is the wisest of the five Istari sent by the Valar to guide the peoples of Middle-earth against Sauron through hope and wisdom. With his grey cloak and staff he wanders tirelessly across the land.",
+        "nuances": "At the Grey Havens, Círdan entrusts him with Narya, the Ring of Fire, one of the Three Elven Rings. His faith in hobbits and the courage of humble people contrasts sharply with Saruman's arrogance.",
+        "note": "He fights Durin's Bane, a Balrog, on the Bridge of Khazad-dûm in Moria, falls into the abyss and dies after their battle on a mountain peak. Because his task remains unfinished, he is sent back by Eru Ilúvatar as the more powerful Gandalf the White."
+      },
+      "de": {
+        "n": 3,
+        "title": "Gandalf the Grey",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 61,
+            "title": "Gandalf der Weiße",
+            "set": 4,
+            "role": "Maia (Istar) · Weißer Reiter und rechtmäßiges Oberhaupt des Rates",
+            "general": "Gandalfs erneuerte und gestärkte Gestalt, die Eru Ilúvatar nach dem Kampf mit dem Balrog in Moria zurücksendet, damit er seine Aufgabe erfüllt. Als Weißer Zauberer übernimmt er die Rolle, die Saruman hätte erfüllen sollen.",
+            "nuances": "Auf dem legendären Pferd Schattenfell reist er mit großer Geschwindigkeit. Seine Weisheit und sein Mitgefühl bleiben erhalten; zugleich besitzt er größere Autorität und Macht im Widerstand gegen Sauron.",
+            "note": "Er zerbricht Sarumans Stab, befreit Théoden, leitet die Verteidigung von Minas Tirith und segelt nach der Vernichtung des Rings und der Erfüllung seiner Aufgabe in den Westen.",
+            "sourceSpoiler": true,
+            "portrait": "lord-of-the-rings/characters/gandalf-the-white.webp"
+          }
+        ],
+        "role": "Maia (Istar) · Grauer Wanderer",
+        "general": "Ursprünglich Olórin genannt, ist er der weiseste der fünf Istari, die von den Valar entsandt werden, um die Völker Mittelerdes mit Hoffnung und Weisheit gegen Sauron zu führen. Mit grauem Mantel und Stab durchwandert er unermüdlich das Land.",
+        "nuances": "An den Grauen Anfurten vertraut ihm Círdan Narya an, den Feuerring, einen der Drei Elbenringe. Sein Glaube an Hobbits und den Mut einfacher Menschen steht in scharfem Gegensatz zu Sarumans Hochmut.",
+        "note": "In Moria kämpft er auf der Brücke von Khazad-dûm gegen Durins Fluch, einen Balrog, stürzt in die Tiefe und stirbt nach dem Kampf auf einem Berggipfel. Da seine Aufgabe noch nicht erfüllt ist, wird er von Eru Ilúvatar als der mächtigere Gandalf der Weiße zurückgesandt."
+      }
+    },
+    "character-aragorn": {
+      "en": {
+        "n": 4,
+        "title": "Aragorn",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dúnedain · Heir of Gondor and Arnor",
+        "general": "A northern Dúnedain Ranger known as Strider, he is in fact a direct descendant of Isildur and rightful heir to Gondor and Arnor. He leads and guides the Fellowship after Gandalf.",
+        "nuances": "His Númenórean heritage allows him to remain vigorous at eighty-seven during the War of the Ring. He is skilled in Elvish and healing, fulfilling the saying that the hands of the king are the hands of a healer. Elrond raises him in Rivendell under the name Estel, meaning Hope.",
+        "note": "Wielding Andúril, reforged from the shards of Narsil, he leads the forces at the Pelennor Fields and the Black Gate. After Sauron's downfall he is crowned King Elessar, marries Arwen Undómiel and reigns for 120 years."
+      },
+      "de": {
+        "n": 4,
+        "title": "Aragorn",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dúnedain · Erbe Gondors und Arnors",
+        "general": "Ein Waldläufer der nördlichen Dúnedain, bekannt als Streicher. Tatsächlich ist er ein direkter Nachkomme Isildurs und rechtmäßiger Erbe Gondors und Arnors. Nach Gandalf führt er die Ringgemeinschaft an.",
+        "nuances": "Seine númenórische Abstammung lässt ihn im Ringkrieg trotz seiner siebenundachtzig Jahre als kraftvollen Krieger erscheinen. Er beherrscht Elbensprachen und Heilkunst und erfüllt den Spruch, dass die Hände des Königs die Hände eines Heilers sind. Elrond zieht ihn in Bruchtal unter dem Namen Estel, Hoffnung, auf.",
+        "note": "Mit Andúril, neu geschmiedet aus den Bruchstücken Narsils, führt er die Streitkräfte auf den Pelennor-Feldern und am Schwarzen Tor. Nach Saurons Sturz wird er als König Elessar gekrönt, heiratet Arwen Undómiel und regiert 120 Jahre."
+      }
+    },
+    "character-legolas": {
+      "en": {
+        "n": 5,
+        "title": "Legolas",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sindarin Elf · Prince of Mirkwood",
+        "general": "Son of Thranduil, King of Mirkwood, and the Elven representative in the Fellowship. His sharp eyesight, agility and mastery of the bow make him one of his companions' most reliable warriors.",
+        "nuances": "Tolkien does not explicitly establish his hair colour; the blond appearance has become iconic through the films. Initially shaped by historical tensions with Dwarves, he develops a legendary friendship with Gimli.",
+        "note": "After the War of the Ring he travels Middle-earth with Gimli and establishes an Elven settlement in Ithilien. Following King Elessar's death he sails West, and tradition says he takes his closest friend Gimli with him."
+      },
+      "de": {
+        "n": 5,
+        "title": "Legolas",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sindar-Elb · Prinz des Düsterwaldes",
+        "general": "Der Sohn Thranduils, des Königs des Düsterwaldes, vertritt die Elben in der Ringgemeinschaft. Sein scharfer Blick, seine Gewandtheit und seine Meisterschaft mit dem Bogen machen ihn zu einem der verlässlichsten Kämpfer der Gefährten.",
+        "nuances": "Tolkien legt seine Haarfarbe nicht ausdrücklich fest; die blonde Erscheinung wurde vor allem durch die Filme ikonisch. Anfangs von den historischen Spannungen mit den Zwergen geprägt, entwickelt er eine legendäre Freundschaft mit Gimli.",
+        "note": "Nach dem Ringkrieg bereist er Mittelerde mit Gimli und gründet eine Elbensiedlung in Ithilien. Nach König Elessars Tod segelt er in den Westen und nimmt der Überlieferung nach seinen engsten Freund Gimli mit."
+      }
+    },
+    "character-gimli": {
+      "en": {
+        "n": 6,
+        "title": "Gimli",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf (Durin's Folk) · Son of Glóin",
+        "general": "A proud, stubborn Dwarf warrior of Erebor and master of the axe, son of Glóin from The Hobbit. At the Council of Elrond he joins the Fellowship as the Dwarves' representative.",
+        "nuances": "In Lothlórien he asks Galadriel for a strand of her hair and receives three. This is especially meaningful in light of Fëanor's three unsuccessful requests in the Elder Days. His Orc-counting contest with Legolas at Helm's Deep illustrates their friendship.",
+        "note": "After the war he becomes Lord of Aglarond, the Glittering Caves. Tradition says he sails West with Legolas, the only Dwarf permitted to enter the Blessed Realm."
+      },
+      "de": {
+        "n": 6,
+        "title": "Gimli",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg (Durins Volk) · Sohn Glóins",
+        "general": "Ein stolzer, eigensinniger Zwergenkrieger aus Erebor und Meister der Axt, Sohn Glóins aus Der Hobbit. Auf Elronds Rat schließt er sich als Vertreter der Zwerge der Ringgemeinschaft an.",
+        "nuances": "In Lothlórien bittet er Galadriel um eine Strähne ihres Haares und erhält drei Haare. Dies ist besonders bedeutsam angesichts Fëanors dreier vergeblicher Bitten in den Altvorderen Tagen. Sein Ork-Zählwettstreit mit Legolas in Helms Klamm veranschaulicht ihre Freundschaft.",
+        "note": "Nach dem Krieg wird er Herr von Aglarond, den Glitzernden Grotten. Der Überlieferung nach segelt er mit Legolas in den Westen und ist der einzige Zwerg, dem der Zutritt zum Segensreich gewährt wird."
+      }
+    },
+    "character-boromir": {
+      "en": {
+        "n": 7,
+        "title": "Boromir",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Son of the Steward of Gondor",
+        "general": "The proud eldest son of Denethor, Steward of Gondor, and a courageous commander of Gondor. A noble warrior willing to do whatever it takes to protect his people and city from Mordor.",
+        "nuances": "He carries the Horn of Gondor and deeply loves his brother Faramir. He is tempted by the idea of using the Ring as a weapon to save his people rather than for deliberately evil ends.",
+        "note": "At Amon Hen he succumbs to the Ring's influence and tries to seize it from Frodo, immediately regretting his actions. He then dies defending Merry and Pippin against the Orcs, suffering numerous arrow wounds."
+      },
+      "de": {
+        "n": 7,
+        "title": "Boromir",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Sohn des Truchsessen von Gondor",
+        "general": "Der stolze älteste Sohn Denethors, des Truchsessen von Gondor, und ein mutiger Heerführer Gondors. Ein edler Krieger, der alles tun würde, um sein Volk und seine Stadt vor Mordor zu schützen.",
+        "nuances": "Er trägt das Horn von Gondor und liebt seinen Bruder Faramir. Er erliegt der Versuchung, den Ring als Waffe zur Rettung seines Volkes einzusetzen, nicht aus bewusst böser Absicht.",
+        "note": "Auf Amon Hen erliegt er dem Einfluss des Rings und versucht, Frodo diesen mit Gewalt abzunehmen. Sofort bereut er seine Tat. Danach stirbt er bei der Verteidigung Merrys und Pippins gegen die Orks an zahlreichen Pfeilwunden."
+      }
+    },
+    "character-galadriel": {
+      "en": {
+        "n": 8,
+        "title": "Galadriel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldorin Elf · Lady of Lothlórien",
+        "general": "Daughter of Finarfin and one of Middle-earth's oldest and most powerful Elven ladies, who witnessed the First Age. She rules the golden forest of Lothlórien with Celeborn and bears Nenya, the Ring of Water.",
+        "nuances": "She is Fëanor's niece and Elrond's mother-in-law. In her youth she left Valinor wishing to rule a realm of her own in Middle-earth; over the ages she acquired great wisdom and self-restraint.",
+        "note": "When Frodo offers her the One Ring, she undergoes a profound inner trial. She refuses to become a dark queen, accepting that she will diminish, go West and remain Galadriel. With the destruction of the One Ring, Nenya loses its power and she returns West."
+      },
+      "de": {
+        "n": 8,
+        "title": "Galadriel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldor-Elbin · Herrin von Lothlórien",
+        "general": "Finarfins Tochter und eine der ältesten und mächtigsten Elbenherrinnen Mittelerdes, die das Erste Zeitalter erlebt hat. Mit Celeborn herrscht sie über den Goldenen Wald Lothlórien und trägt Nenya, den Wasserring.",
+        "nuances": "Sie ist Fëanors Nichte und Elronds Schwiegermutter. In ihrer Jugend verließ sie Valinor mit dem Wunsch, in Mittelerde ein eigenes Reich zu regieren. Im Laufe der Zeitalter erwarb sie große Weisheit und Selbstbeherrschung.",
+        "note": "Als Frodo ihr den Einen Ring anbietet, besteht sie eine tiefe innere Prüfung. Sie lehnt es ab, eine dunkle Königin zu werden, und akzeptiert, dass sie schwinden, in den Westen gehen und Galadriel bleiben wird. Mit der Vernichtung des Einen Rings verliert Nenya seine Macht, und sie kehrt in den Westen zurück."
+      }
+    },
+    "character-elrond": {
+      "en": {
+        "n": 9,
+        "title": "Elrond",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Half-elf · Lord of Rivendell",
+        "general": "Son of Eärendil and Elwing, father of Arwen and wise lord of Rivendell (Imladris). Of both Elven and human descent, he bears the title Half-elven and possesses Vilya, the Ring of Air.",
+        "nuances": "At the end of the Second Age he joins the Last Alliance and witnesses Sauron's defeat. His brother Elros chooses mortality and becomes the first king of Númenor, making Aragorn a distant descendant of Elrond's brother.",
+        "note": "Although Arwen's love for Aragorn means the painful prospect of losing his daughter, he eventually consents to their marriage. At the close of the Third Age he sails West from the Grey Havens."
+      },
+      "de": {
+        "n": 9,
+        "title": "Elrond",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Halbelb · Herr von Bruchtal",
+        "general": "Der Sohn Eärendils und Elwings, Vater Arwens und weiser Herr von Bruchtal (Imladris). Aufgrund seiner elbischen und menschlichen Abstammung trägt er den Titel Halbelb und besitzt Vilya, den Luftring.",
+        "nuances": "Am Ende des Zweiten Zeitalters nimmt er am Letzten Bündnis teil und erlebt Saurons Niederlage. Sein Bruder Elros wählt die Sterblichkeit und wird der erste König Númenors. Aragorn ist somit ein entfernter Nachkomme von Elronds Bruder.",
+        "note": "Obwohl Arwens Liebe zu Aragorn für ihn den schmerzlichen Verlust seiner Tochter bedeutet, stimmt er schließlich ihrer Heirat zu. Am Ende des Dritten Zeitalters segelt er von den Grauen Anfurten in den Westen."
+      }
+    },
+    "character-arwen": {
+      "en": {
+        "n": 10,
+        "title": "Arwen",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Half-elf · Evenstar (Undómiel)",
+        "general": "Daughter of Elrond and Celebrían, an Elven lady called Undómiel, or Evenstar, by her people, whose beauty recalls Lúthien. She is Aragorn's great love.",
+        "nuances": "She has fewer action scenes in the books than in the films: Glorfindel helps Frodo reach the Ford of Bruinen in the novel. Instead, her significance is expressed through the banner she makes and sends to Aragorn.",
+        "note": "To remain with Aragorn she relinquishes Elven immortality and chooses a mortal life, as Lúthien did. After Aragorn's death she dies on Cerin Amroth in the deserted land of Lothlórien."
+      },
+      "de": {
+        "n": 10,
+        "title": "Arwen",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Halbelbin · Abendstern (Undómiel)",
+        "general": "Die Tochter Elronds und Celebríans ist eine Elbenherrin, die ihr Volk Undómiel, Abendstern, nennt. Ihre Schönheit erinnert an Lúthien. Sie ist Aragorns große Liebe.",
+        "nuances": "In den Büchern hat sie weniger Actionszenen als in den Filmen: Glorfindel hilft Frodo im Roman, die Bruinenfurt zu erreichen. Ihre Bedeutung zeigt sich stattdessen in dem Banner, das sie für Aragorn anfertigt und ihm schickt.",
+        "note": "Um bei Aragorn zu bleiben, verzichtet sie auf die Unsterblichkeit der Elben und wählt wie Lúthien ein sterbliches Leben. Nach Aragorns Tod stirbt sie auf Cerin Amroth im verlassenen Lothlórien."
+      }
+    },
+    "character-theoden": {
+      "en": {
+        "n": 11,
+        "title": "Théoden",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · King of Rohan",
+        "general": "The seventeenth King of Rohan, an honourable and courageous descendant of Eorl. Uncle of Éomer and Éowyn, he grieves deeply for his son Théodred, who dies fighting Isengard.",
+        "nuances": "Through the poisonous counsel and manipulation of Saruman's agent Gríma Wormtongue, he becomes physically and mentally weakened. His sword is Herugrim.",
+        "note": "Freed from his despair by Gandalf, he rises with renewed vigour and leads Rohan at Helm's Deep and the Pelennor Fields. On the Pelennor, his horse Snowmane falls upon him during the Witch-king's attack, and he dies honourably."
+      },
+      "de": {
+        "n": 11,
+        "title": "Théoden",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · König von Rohan",
+        "general": "Der siebzehnte König Rohans, ein ehrenhafter und mutiger Nachkomme Eorls. Er ist Éomers und Éowyns Onkel und trauert tief um seinen Sohn Théodred, der im Kampf gegen Isengart fällt.",
+        "nuances": "Durch die giftigen Ratschläge und Manipulationen von Sarumans Agenten Gríma Schlangenzunge wird er körperlich und seelisch geschwächt. Sein Schwert heißt Herugrim.",
+        "note": "Von Gandalf aus seiner Verzweiflung befreit, erhebt er sich mit neuer Kraft und führt Rohan in Helms Klamm und auf den Pelennor-Feldern. Auf dem Pelennor stürzt sein Pferd Schneemähne beim Angriff des Hexenkönigs auf ihn, und er stirbt ehrenvoll."
+      }
+    },
+    "character-eowyn": {
+      "en": {
+        "n": 12,
+        "title": "Éowyn",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Woman · White Lady of Rohan",
+        "general": "Théoden's niece and Éomer's sister, a courageous lady of Rohan who longs to fight and earn honour. She deeply fears confinement and being forgotten.",
+        "nuances": "She admires Aragorn and develops a hopeless love for him, falling into despair when she learns that his heart belongs to Arwen.",
+        "note": "Disguised as a man named Dernhelm, she rides into the Battle of the Pelennor Fields with Merry. With Merry's assistance she slays the Witch-king, fulfilling the prophecy that he will not fall by the hand of man. In the Houses of Healing she meets Faramir, falls in love and marries him."
+      },
+      "de": {
+        "n": 12,
+        "title": "Éowyn",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Weiße Herrin von Rohan",
+        "general": "Théodens Nichte und Éomers Schwester, eine mutige Herrin Rohans, die sich nach Kampf und Ehre sehnt. Sie fürchtet zutiefst, eingesperrt und vergessen zu werden.",
+        "nuances": "Sie bewundert Aragorn und entwickelt eine hoffnungslose Liebe zu ihm. Als sie erkennt, dass sein Herz Arwen gehört, verfällt sie in Verzweiflung.",
+        "note": "Als Mann namens Dernhelm verkleidet, reitet sie mit Merry in die Schlacht auf den Pelennor-Feldern. Mithilfe Merrys erschlägt sie den Hexenkönig und erfüllt die Prophezeiung, dass er nicht durch die Hand eines Mannes fallen werde. In den Häusern der Heilung lernt sie Faramir kennen, verliebt sich und heiratet ihn."
+      }
+    },
+    "character-bilbo": {
+      "en": {
+        "n": 13,
+        "title": "Bilbo Baggins",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Burglar and writer",
+        "general": "Frodo's older relative and the protagonist of The Hobbit. Invited by Gandalf, he joins Thorin and twelve other Dwarves on their journey to Erebor, leaving his quiet life in the Shire for an extraordinary adventure.",
+        "nuances": "Beneath the Misty Mountains he finds the One Ring, which Gollum has lost, and keeps it for years believing it merely grants invisibility. He writes There and Back Again, incorporated into the Red Book of Westmarch.",
+        "note": "He becomes the first known bearer to give up the One Ring voluntarily, before Sam does so briefly. After its destruction he grows frail and at 131 sails to the Undying Lands with Frodo, Gandalf and the Elves."
+      },
+      "de": {
+        "n": 13,
+        "title": "Bilbo Baggins",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Meisterdieb und Schriftsteller",
+        "general": "Frodos älterer Verwandter und Hauptfigur von Der Hobbit. Auf Gandalfs Einladung schließt er sich Thorin und zwölf weiteren Zwergen auf ihrer Reise nach Erebor an und tauscht das ruhige Leben im Auenland gegen ein außergewöhnliches Abenteuer.",
+        "nuances": "Unter dem Nebelgebirge findet er den Einen Ring, den Gollum verloren hat, und bewahrt ihn jahrelang im Glauben auf, er mache lediglich unsichtbar. Er schreibt Hin und wieder zurück, das in das Rote Buch der Westmark eingeht.",
+        "note": "Er ist der erste bekannte Träger, der den Einen Ring freiwillig aufgibt, noch vor Sam. Nach seiner Vernichtung wird er gebrechlich und segelt mit 131 Jahren zusammen mit Frodo, Gandalf und den Elben in die Unsterblichen Lande."
+      }
+    },
+    "character-gollum": {
+      "en": {
+        "n": 14,
+        "title": "Gollum",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former hobbit (Sméagol) · Slave of the Ring",
+        "general": "Originally Sméagol, a river-dwelling member of the Stoor branch of hobbits. After his relative Déagol finds the Ring, Sméagol kills him and takes it. Over centuries its influence transforms him into a pale cave-dwelling creature with divided impulses.",
+        "nuances": "He calls the Ring his Precious. His suppressed, affection-starved Sméagol side struggles constantly with the merciless Gollum side. Gandalf senses that he still has an important role to play.",
+        "note": "While guiding Frodo and Sam into Mordor, he betrays them to Shelob. Inside Mount Doom he bites off Frodo's finger and regains the Ring, but falls into the lava in his joy and unintentionally destroys it."
+      },
+      "de": {
+        "n": 14,
+        "title": "Gollum",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemaliger Hobbit (Sméagol) · Sklave des Rings",
+        "general": "Ursprünglich Sméagol, ein am Fluss lebender Hobbit aus dem Stamm der Starren. Nachdem sein Verwandter Déagol den Ring findet, tötet Sméagol ihn und nimmt ihn an sich. Über Jahrhunderte verwandelt ihn dessen Einfluss in ein bleiches, höhlenbewohnendes Wesen mit widerstreitenden Regungen.",
+        "nuances": "Er nennt den Ring seinen Schatz. Seine unterdrückte, nach Zuneigung dürstende Sméagol-Seite kämpft ständig mit der erbarmungslosen Gollum-Seite. Gandalf ahnt, dass ihm noch eine bedeutende Rolle zukommt.",
+        "note": "Als er Frodo und Sam nach Mordor führt, verrät er sie an Kankra. Im Schicksalsberg beißt er Frodo den Finger ab und gewinnt den Ring zurück, stürzt aber vor Freude in die Lava und vernichtet ihn unbeabsichtigt."
+      }
+    },
+    "character-saruman": {
+      "en": {
+        "n": 15,
+        "title": "Saruman",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia (Istar) · Former head of the White Council",
+        "general": "Initially Saruman the White and leader of the Istari, he is the powerful wizard of Orthanc tower in Isengard. He specialises in ring-lore and possesses a hypnotically persuasive voice.",
+        "nuances": "Obsessed with rings and machines, he becomes ruthless towards nature and trees, breeds armies of Uruk-hai and invades Rohan. He adopts a robe of many colours and calls himself Saruman of Many Colours.",
+        "note": "Through Orthanc's palantír he encounters Sauron's will and becomes a traitor. After the Ents destroy Isengard's defences, he flees to the Shire in the books and establishes a tyranny as Sharkey. Gríma Wormtongue kills him after the Scouring of the Shire; in the film he dies at Orthanc."
+      },
+      "de": {
+        "n": 15,
+        "title": "Saruman",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia (Istar) · Ehemaliges Oberhaupt des Weißen Rates",
+        "general": "Ursprünglich Saruman der Weiße und Oberhaupt der Istari, ist er der mächtige Zauberer des Turms Orthanc in Isengart. Er ist auf Ringkunde spezialisiert und besitzt eine hypnotisch überzeugende Stimme.",
+        "nuances": "Von Ringen und Maschinen besessen, wird er rücksichtslos gegenüber Natur und Bäumen, stellt Uruk-hai-Heere auf und fällt in Rohan ein. Er trägt ein Gewand aus vielen Farben und nennt sich Saruman der Vielfarbige.",
+        "note": "Durch Orthancs Palantír begegnet er Saurons Willen und wird zum Verräter. Nachdem die Ents Isengarts Befestigungen zerstört haben, flieht er in den Büchern ins Auenland und errichtet als Scharrer eine Gewaltherrschaft. Nach der Befreiung des Auenlandes tötet ihn Gríma Schlangenzunge; im Film stirbt er am Orthanc."
+      }
+    },
+    "character-sauron": {
+      "en": {
+        "n": 16,
+        "title": "Sauron",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Second Dark Lord",
+        "general": "Originally a wise Maia named Mairon in Aulë's service, he is corrupted by joining Morgoth and becomes the chief antagonist of the Second and Third Ages. As Annatar, Lord of Gifts, he deceives the Elven smiths and creates the One Ring.",
+        "nuances": "Unlike the films' giant flaming Eye imagery, the books suggest a terrifying embodied figure in Barad-dûr, Mordor, with four fingers on one hand. His will is driven by a desire for order and absolute control.",
+        "note": "Defeated at the end of the Second Age, he loses the Ring when Isildur cuts it from his hand. He gradually regains strength during the Third Age. When the One Ring is destroyed at Mount Doom, his spirit permanently loses its power and becomes an impotent shadow dispersed by the wind."
+      },
+      "de": {
+        "n": 16,
+        "title": "Sauron",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Zweiter Dunkler Herrscher",
+        "general": "Ursprünglich ein weiser Maia namens Mairon im Dienste Aulës, wird er durch seinen Anschluss an Morgoth verdorben und zum Hauptgegner des Zweiten und Dritten Zeitalters. Als Annatar, Herr der Geschenke, täuscht er die Elbenschmiede und erschafft den Einen Ring.",
+        "nuances": "Anders als das riesige flammende Auge in den Filmen deuten die Bücher eine furchterregende leibliche Gestalt in Barad-dûr in Mordor an, mit vier Fingern an einer Hand. Sein Wille ist von der Sehnsucht nach Ordnung und absoluter Kontrolle geprägt.",
+        "note": "Am Ende des Zweiten Zeitalters besiegt, verliert er den Ring, als Isildur ihn von seiner Hand schneidet. Im Dritten Zeitalter gewinnt er allmählich seine Kraft zurück. Mit der Vernichtung des Einen Rings am Schicksalsberg verliert sein Geist dauerhaft seine Macht und wird zu einem kraftlosen Schatten, den der Wind zerstreut."
+      }
+    }
   }
 }

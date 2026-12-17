@@ -1064,7 +1064,7 @@
       "set": 1,
       "role": "Hobbit • Yüzük Taşıyıcısı",
       "general": "Shire'lı genç ve iyi yürekli bir hobbit; amcası Bilbo Baggins'in evlat edindiği vârisi. Karanlık Lord Sauron'un Tek Yüzük'ünü Mordor'daki Hüküm Dağı'na götürerek yok etmekle görevlendirilen Yüzük Kardeşliği'nin merkezindeki kahramandır.",
-      "nuances": "Diğer hobbitlerin aksine Elf dillerine meraklı ve dış dünyaya açık bir yapıya sahiptir. Yüzük'ü Shire'dan aldığında kitaplarda 50 yaşındadır (ancak Yüzük'ün etkisiyle 33 yaşındaki genç görünümünü korumuştur); film uyarlamasında doğrudan genç olarak yansıtılır.",
+      "nuances": "Diğer hobbitlerin aksine Elf dillerine meraklı ve dış dünyaya açık bir yapıya sahiptir. Yüzük ile Shire'dan ayrıldığında kitaplarda 50 yaşındadır (ancak Yüzük'ün etkisiyle 33 yaşındaki genç görünümünü korumuştur); film uyarlamasında doğrudan genç olarak yansıtılır.",
       "note": "Hüküm Dağı'nın eşiğinde Yüzük'ün iradesine teslim olup onu kendine saklamaya karar verir; ancak Gollum'un parmağını ısırıp lavlara düşmesiyle Yüzük kazara yok olur. Aldığı derin manevi ve fiziksel yaralar nedeniyle Orta Dünya'da huzur bulamayıp Batı'ya (Valinor) yelken açar.",
       "sourceSpoiler": true,
       "variants": []
@@ -1076,7 +1076,7 @@
       "role": "Hobbit • Frodo'nun Sadık Dostu",
       "general": "Çıkın Çıkmazı'nın bahçıvanı ve Frodo'nun en sadık yol arkadaşı. Mütevazı yaşamı, sarsılmaz sadakati ve sağduyusuyla Yüzük Kardeşliği'nin ruhunu ayakta tutan gerçek kahramanlardandır.",
       "nuances": "Tolkien mektuplarında Sam'i 'hikâyenin baş kahramanı' (chief hero) olarak tanımlamıştır; hayali sadece güzel bir bahçe ve huzurlu bir Shire hayatıdır. Yemek yapma ve bitki bilgisi zorlu yolculukta defalarca hayat kurtarır.",
-      "note": "Cirith Ungol'da Frodo'yu ölü sanıp Yüzük'ü kısa süreliğine taşımış, ancak iktidar hırsına kapılmadan geri vermiştir. Yıllar sonra Shire Belediye Başkanı seçilir, Rosie Cotton ile evlenir ve eşinin vefatından sonra Yüzük Taşıyıcısı sıfatıyla Ölümsüz Topraklar'a gider.",
+      "note": "Cirith Ungol'da Frodo'yu ölü sanıp Yüzük'ü kısa süreliğine taşır, ancak iktidar hırsına kapılmadan geri verir. Rosie Cotton ile evlenir, yıllar sonra Shire Belediye Başkanı seçilir ve eşinin vefatından sonra Yüzük Taşıyıcısı sıfatıyla Ölümsüz Topraklar'a gider.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -1096,7 +1096,7 @@
           "set": 4,
           "role": "Maia (Istari) • Ak Süvari & Konseyin Gerçek Başı",
           "general": "Moria'daki Balrog dövüşünden sonra Eru Ilúvatar tarafından görevi tamamlaması için yeniden gönderilen Gandalf'ın arınmış ve güçlenmiş hâli. 'Saruman olması gerektiği gibi' bir Ak Büyücüdür.",
-          "nuances": "Gölgeyelesi (Shadowfax) adlı efsanevi atıyla ışık hızında seyahat eder. Gri formdaki bilgeliğini ve şefkatini korurken artık Sauron'a doğrudan meydan okuyabilecek otoriteye ve kudrete sahiptir.",
+          "nuances": "Gölgeyelesi (Shadowfax) adlı efsanevi atıyla büyük bir hızla seyahat eder. Gri formdaki bilgeliğini ve şefkatini korurken artık Sauron'a doğrudan meydan okuyabilecek otoriteye ve kudrete sahiptir.",
           "note": "Saruman'ın asasını kırar, Théoden'i özgürleştirir, Minas Tirith savunmasını yönetir ve Yüzük yok edildikten sonra görevi bitince Orta Dünya'dan Batı'ya (Valinor) yelken açar.",
           "sourceSpoiler": true,
           "portrait": "lord-of-the-rings/characters/gandalf-the-white.webp"
@@ -1131,7 +1131,7 @@
       "set": 1,
       "role": "Cüce (Durin'in Soyu) • Glóin'in Oğlu",
       "general": "Erebor'dan gelen gururlu, inatçı ve baltasında usta cüce savaşçı; Hobbit'teki Glóin'in oğludur. Elrond'un Divanı'nda Yüzük Kardeşliği'nin Cüce temsilcisi olarak yer alır.",
-      "nuances": "Lothlórien'de Galadriel'den üç tel saç istemesi büyük anlam taşır; zira Birinci Çağ'da büyük Fëanor aynı ricada üç kez bulunmuş ve üçünde de reddedilmiştir. Miğfer Dibi'nde Legolas ile ork sayma yarışı ikonik bir dostluk nüansıdır.",
+      "nuances": "Lothlórien'de Galadriel'den bir tel saç isteyip üç tel alması büyük anlam taşır; zira Birinci Çağ'da büyük Fëanor aynı ricada üç kez bulunmuş ve üçünde de reddedilmiştir. Miğfer Dibi'nde Legolas ile ork sayma yarışı ikonik bir dostluk nüansıdır.",
       "note": "Savaştan sonra Aglarond'un (Parıldayan Mağaralar) Beyi olur. Rivayetlere göre Valinor'a ayak basmasına izin verilen tek Cüce olarak Legolas ile birlikte Batı'ya yelken açmıştır.",
       "sourceSpoiler": true,
       "variants": []
@@ -1187,7 +1187,7 @@
       "role": "İnsan • Rohan Kralı",
       "general": "Rohan'ın 17. kralı, Eorl soyundan gelen onurlu ve cesur lider. Éomer ile Éowyn'in dayısıdır ve oğlu Théodred'i Isengard'a karşı savaşta kaybetmenin derin kederini taşır.",
       "nuances": "Saruman'ın casusu Gríma Solucandil'in zehirli sözleri ve manipülasyonlarıyla fiziksel ve ruhsal olarak çökmüş bir yaşlıya dönüşmüştür. Kılıcı Herugrim'dir.",
-      "note": "Gandalf tarafından zihinsel esaretten kurtarılınca yeniden gençleşmiş gibi ayağa kalkıp Miğfer Dibi ve Pelennor Çayırları savaşlarına liderlik eder. Pelennor'da Cadı Kral tarafından atı Karayelek altında ezilerek onurlu bir ölümle atalarının yanına katılır.",
+      "note": "Gandalf tarafından umutsuzluğundan kurtarılınca yeniden güç kazanır, Miğfer Dibi ve Pelennor Çayırları savaşlarına liderlik eder. Pelennor'da Cadı Kral'ın saldırısı sırasında atı Karayelek üzerine düşer ve onurlu bir ölümle atalarının yanına katılır.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -1218,7 +1218,7 @@
       "title": "Gollum",
       "set": 1,
       "role": "Eski Hobbit (Sméagol) • Yüzük Kölesi",
-      "general": "Aslen nehir kıyısında yaşayan Stoor kolundan bir hobbit olan Sméagol. Tek Yüzük'ü bulup kuzeni Déagol'ü öldürdükten sonra lanet tarafından 500 yıl boyunca mağaralarda yaşayan solgun, çift kişilikli bir yaratığa dönüştürülmüştür.",
+      "general": "Aslen nehir kıyısında yaşayan Stoor kolundan bir hobbit olan Sméagol, kuzeni Déagol Tek Yüzük'ü bulunca onu öldürür ve Yüzük'ü alır. Yüzük'ün etkisi yüzyıllar içinde onu mağaralarda yaşayan, birbiriyle çatışan kişilik özelliklerine sahip solgun bir varlığa dönüştürür.",
       "nuances": "Yüzük'e 'Kıymetlim' (My Precious) diye hitap eder; içinde hâlâ bastırılmış, şefkate hasret bir Sméagol kişiliği ile acımasız Gollum kişiliği sürekli çatışır. Gandalf, onun hikâyede henüz oynayacağı önemli bir rol olduğunu önceden sezmiştir.",
       "note": "Frodo ve Sam'i Mordor'a götürürken Shelob'un mağarasına çekerek ihanet eder. Hüküm Dağı'nın içinde Frodo'nun parmağını ısırıp Yüzük'ü geri alır ama sevinçle zıplarken lavlara düşer ve farkında olmadan Tek Yüzük'ü yok eden kişi olur.",
       "sourceSpoiler": true,

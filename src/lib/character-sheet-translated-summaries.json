@@ -384,5 +384,71 @@
       "en": "The friendly innkeeper of the Leaky Cauldron.",
       "de": "Der freundliche Wirt des Tropfenden Kessels."
     }
+  },
+  "lord-of-the-rings": {
+    "character-frodo": {
+      "en": "A curious, kind-hearted hobbit from the Shire.",
+      "de": "Ein neugieriger, gutherziger Hobbit aus dem Auenland."
+    },
+    "character-sam": {
+      "en": "A Shire hobbit devoted to his garden and friends.",
+      "de": "Ein Hobbit aus dem Auenland, der seinem Garten und seinen Freunden verbunden ist."
+    },
+    "character-gandalf": {
+      "en": "A wandering wizard known for his wisdom and grey cloak.",
+      "de": "Ein wandernder Zauberer, bekannt für Weisheit und grauen Mantel."
+    },
+    "character-aragorn": {
+      "en": "An experienced, mysterious Ranger of the North.",
+      "de": "Ein erfahrener, geheimnisvoller Waldläufer des Nordens."
+    },
+    "character-legolas": {
+      "en": "An agile Elven archer from Mirkwood.",
+      "de": "Ein wendiger Elbenbogenschütze aus dem Düsterwald."
+    },
+    "character-gimli": {
+      "en": "A proud Dwarf of Erebor, skilled with an axe.",
+      "de": "Ein stolzer Zwerg aus Erebor, geschickt mit der Axt."
+    },
+    "character-boromir": {
+      "en": "A warrior determined to protect the people of Gondor.",
+      "de": "Ein Krieger, der das Volk Gondors entschlossen verteidigt."
+    },
+    "character-galadriel": {
+      "en": "The ancient, wise Elven lady of Lothlórien.",
+      "de": "Die uralte, weise Elbenherrin von Lothlórien."
+    },
+    "character-elrond": {
+      "en": "The wise lord of Rivendell.",
+      "de": "Der weise Herr von Bruchtal."
+    },
+    "character-arwen": {
+      "en": "The Elven lady of Rivendell known as Evenstar.",
+      "de": "Die Elbenherrin von Bruchtal, bekannt als Abendstern."
+    },
+    "character-theoden": {
+      "en": "The honourable king of Rohan.",
+      "de": "Der ehrenhafte König von Rohan."
+    },
+    "character-eowyn": {
+      "en": "A brave, free-spirited lady of Rohan.",
+      "de": "Eine mutige, freiheitsliebende Herrin Rohans."
+    },
+    "character-bilbo": {
+      "en": "An adventurous hobbit from the Shire.",
+      "de": "Ein abenteuerlustiger Hobbit aus dem Auenland."
+    },
+    "character-gollum": {
+      "en": "A mysterious creature dwelling in caves.",
+      "de": "Ein geheimnisvolles Wesen, das in Höhlen lebt."
+    },
+    "character-saruman": {
+      "en": "A powerful wizard renowned for his learning.",
+      "de": "Ein mächtiger Zauberer, bekannt für seine Gelehrsamkeit."
+    },
+    "character-sauron": {
+      "en": "An ancient dark power of Middle-earth.",
+      "de": "Eine uralte dunkle Macht Mittelerdes."
+    }
   }
 }
