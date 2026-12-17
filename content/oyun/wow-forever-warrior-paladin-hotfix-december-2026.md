@@ -1,5 +1,5 @@
 ---
-title: "WoW Forever: Warrior ve Holy Paladin denge güncellemeleri"
+title: "WoW Forever: Warrior ve healer sınıflarına denge güncellemeleri"
 date: "2026-12-17"
 eventDate: "2026-12-16"
 featured: false
@@ -23,6 +23,10 @@ category: "WoW"
 ## Fury Enrage
 
 Normal hasar alındığında %30 olasılıkla %2/4/6/8/10 fiziksel hasar bonusu; kritik darbe alındığında kesin olarak %5/10/15/20/25 bonus kazanılır. Etki 12 saniye sürer. 16 Aralık'ta kritik darbe bonusunun uygulanması düzeltildi.
+
+## Priest ve Shaman
+
+Discipline için Penance temel iyileştirmesi iki katına çıktı; Soul Warding mana indirimi %60 oldu. Restoration Shaman için Riptide bekleme süresi 8 saniyeye indi, ilk iyileştirme uygulama anında gerçekleşiyor. Tidal Focus maksimum mana indirimi %10 oldu.
 
 ## Rehber etkisi
 
