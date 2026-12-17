@@ -9222,5 +9222,583 @@
         "note": "Von Asta, Noelle und Magna besiegt, beendet er sein Leben mit seiner eigenen Magie, statt die Geheimnisse seines Anführers preiszugeben."
       }
     }
+  },
+  "frieren": {
+    "character-frieren": {
+      "en": {
+        "n": 1,
+        "title": "Frieren",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf mage · Hero Party",
+        "general": "An elf mage over a thousand years old, seemingly detached but gradually learning to understand humans. A former member of the party that defeated the Demon King, she sets out for Ende after Himmel's death.",
+        "nuances": "She collects unusual everyday spells, including ones for sour grapes and cleaning clothes, and repeatedly falls for mimics. Following Flamme's advice, she conceals her mana to deceive demons.",
+        "note": "Her journey to Aureole becomes an exploration of her unspoken affection for Himmel. In the manga's El Dorado arc, Macht and Solitär present formidable challenges."
+      },
+      "de": {
+        "n": 1,
+        "title": "Frieren",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elfenmagierin · Heldengruppe",
+        "general": "Eine über tausend Jahre alte Elfenmagierin, die distanziert wirkt, aber allmählich lernt, Menschen zu verstehen. Nach dem Sieg ihrer früheren Gruppe über den Dämonenkönig und Himmels Tod bricht sie nach Ende auf.",
+        "nuances": "Sie sammelt ungewöhnliche Alltagszauber, etwa für saure Trauben und saubere Kleidung, und fällt immer wieder auf Mimics herein. Auf Flammes Rat verbirgt sie ihr Mana, um Dämonen zu täuschen.",
+        "note": "Ihre Reise nach Aureole wird zur Auseinandersetzung mit ihrer unausgesprochenen Zuneigung zu Himmel. Im El-Dorado-Handlungsbogen des Manga stellen Macht und Solitär sie vor große Herausforderungen."
+      }
+    },
+    "character-himmel": {
+      "en": {
+        "n": 2,
+        "title": "Himmel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Hero",
+        "general": "The charismatic leader of the Hero Party that defeats the Demon King is kind, generous, slightly vain and fond of statues of himself.",
+        "nuances": "He considers helping ordinary people more important than magical weapons. His statues also preserve memories for Frieren. Though unable to draw the legendary Hero's Sword, he proves himself a true hero.",
+        "note": "He dies of old age fifty years after the party disbands, yet continues to guide Frieren's decisions. In the manga's time-travel arc, she briefly encounters him again."
+      },
+      "de": {
+        "n": 2,
+        "title": "Himmel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Held",
+        "general": "Der charismatische Anführer der Heldengruppe, die den Dämonenkönig besiegt, ist freundlich, großzügig, etwas eitel und liebt Statuen seiner selbst.",
+        "nuances": "Für ihn ist Hilfe für gewöhnliche Menschen wichtiger als magische Waffen. Seine Statuen bewahren auch Erinnerungen für Frieren. Obwohl er das legendäre Heldenschwert nicht ziehen kann, erweist er sich als wahrer Held.",
+        "note": "Fünfzig Jahre nach der Auflösung der Gruppe stirbt er an Altersschwäche, prägt aber weiterhin Frierens Entscheidungen. Im Zeitreise-Handlungsbogen des Manga begegnet sie ihm kurz erneut."
+      }
+    },
+    "character-heiter": {
+      "en": {
+        "n": 3,
+        "title": "Heiter",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Priest",
+        "general": "The cheerful priest of the Hero Party heals with Goddess Magic. Himmel's childhood friend enjoys alcohol, earning Frieren's teasing nickname of corrupt priest.",
+        "nuances": "Behind his relaxed, often tipsy appearance lies exceptional mana. He eventually rises to the rank of bishop.",
+        "note": "He adopts the war orphan Fern and uses a pretext involving an undeciphered grimoire to persuade Frieren to train her before his death."
+      },
+      "de": {
+        "n": 3,
+        "title": "Heiter",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Priester",
+        "general": "Der fröhliche Priester der Heldengruppe heilt mit Göttinnenmagie. Himmels Kindheitsfreund trinkt gern Alkohol, weshalb Frieren ihn spöttisch einen korrupten Priester nennt.",
+        "nuances": "Hinter seiner gelassenen, oft angetrunkenen Erscheinung verbirgt sich außergewöhnliches Mana. Schließlich steigt er zum Bischof auf.",
+        "note": "Er nimmt die Kriegswaise Fern auf und bewegt Frieren unter dem Vorwand eines unentzifferten Grimoires dazu, sie vor seinem Tod auszubilden."
+      }
+    },
+    "character-eisen": {
+      "en": {
+        "n": 4,
+        "title": "Eisen",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Dwarf · Warrior",
+        "general": "The quiet, steadfast and exceptionally resilient dwarf warrior of the Hero Party possesses a body capable of surviving extraordinary impacts.",
+        "nuances": "He teaches Stark that fear helps one survive rather than signifying weakness. Even in old age he remains remarkably strong with his axe.",
+        "note": "He regrets striking Stark in a moment of fear. Too old to return to Ende himself, he entrusts the journey to Stark and Frieren."
+      },
+      "de": {
+        "n": 4,
+        "title": "Eisen",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zwerg · Krieger",
+        "general": "Der stille, standhafte und außergewöhnlich widerstandsfähige Zwergenkrieger der Heldengruppe besitzt einen Körper, der gewaltige Stöße übersteht.",
+        "nuances": "Er lehrt Stark, dass Angst beim Überleben hilft und kein Zeichen von Schwäche ist. Selbst im Alter bleibt er mit seiner Axt bemerkenswert stark.",
+        "note": "Er bereut, Stark in einem Moment der Angst geschlagen zu haben. Für eine erneute Reise nach Ende zu alt, vertraut er sie Stark und Frieren an."
+      }
+    },
+    "character-fern": {
+      "en": {
+        "n": 5,
+        "title": "Fern",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Mage and Frieren's apprentice",
+        "general": "An orphan adopted by Heiter and entrusted to Frieren, Fern is a composed, mature and highly talented young mage who often looks after her mentor.",
+        "nuances": "She masters mana concealment from childhood and excels at rapid casting, particularly Zoltraak. She loves sweets and puffs out her cheeks when upset.",
+        "note": "She passes the first-class mage exam and impresses Serie by noticing fluctuations in her concealed mana. A quiet romantic bond with Stark develops on their journey."
+      },
+      "de": {
+        "n": 5,
+        "title": "Fern",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Magierin und Frierens Schülerin",
+        "general": "Die von Heiter aufgenommene und Frieren anvertraute Waise ist eine gefasste, reife und hochbegabte junge Magierin, die sich oft um ihre Lehrmeisterin kümmert.",
+        "nuances": "Seit ihrer Kindheit beherrscht sie das Verbergen von Mana und besonders schnelle Zauber, vor allem Zoltraak. Sie liebt Süßigkeiten und bläht bei Ärger die Wangen auf.",
+        "note": "Sie besteht die Prüfung zur Magierin erster Klasse und beeindruckt Serie, indem sie Schwankungen ihres verborgenen Manas bemerkt. Auf der Reise entwickelt sich eine stille romantische Bindung zu Stark."
+      }
+    },
+    "character-stark": {
+      "en": {
+        "n": 6,
+        "title": "Stark",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Warrior and Eisen's apprentice",
+        "general": "A red-haired young axe warrior trained by Eisen. Though naturally fearful, he possesses the physical strength to confront giants and dragons when loved ones are endangered.",
+        "nuances": "He feels guilty for fleeing when demons destroyed his village. With Frieren and Fern he learns that courage means acting despite fear.",
+        "note": "He earns recognition by defeating a red dragon alone and becomes the indispensable front-line protector of Frieren and Fern."
+      },
+      "de": {
+        "n": 6,
+        "title": "Stark",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Krieger und Eisens Schüler",
+        "general": "Ein rothaariger junger Axtkämpfer, den Eisen ausbildet. Obwohl von Natur aus ängstlich, besitzt er die Kraft, sich Riesen und Drachen entgegenzustellen, wenn seine Lieben bedroht sind.",
+        "nuances": "Er fühlt sich schuldig, weil er bei der Zerstörung seines Dorfes durch Dämonen floh. Mit Frieren und Fern lernt er, dass Mut bedeutet, trotz Angst zu handeln.",
+        "note": "Durch den alleinigen Sieg über einen roten Drachen gewinnt er Anerkennung und wird zum unverzichtbaren Beschützer Frierens und Ferns an vorderster Front."
+      }
+    },
+    "character-sein": {
+      "en": {
+        "n": 7,
+        "title": "Sein",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Priest",
+        "general": "A gifted but laid-back priest who wastes his talents in his home village, enjoys smoking and drinking and is attracted to older women. He temporarily joins Frieren's party.",
+        "nuances": "His healing expertise covers curses and poisons. His emotional maturity helps the party address misunderstandings and unspoken feelings.",
+        "note": "He temporarily leaves the group to follow a different route in search of his childhood friend, Gorilla Warrior."
+      },
+      "de": {
+        "n": 7,
+        "title": "Sein",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Priester",
+        "general": "Ein begabter, aber gelassener Priester, der seine Fähigkeiten im Heimatdorf ungenutzt lässt, gern raucht und trinkt und ältere Frauen mag. Vorübergehend schließt er sich Frieren an.",
+        "nuances": "Seine Heilkunst umfasst Flüche und Gifte. Mit emotionaler Reife hilft er der Gruppe, Missverständnisse und unausgesprochene Gefühle zu klären.",
+        "note": "Auf der Suche nach seinem Kindheitsfreund Gorilla-Krieger verlässt er die Gruppe vorübergehend und folgt einer anderen Route."
+      }
+    },
+    "character-flamme": {
+      "en": {
+        "n": 8,
+        "title": "Flamme",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Legendary great mage",
+        "general": "A legendary mage who lived a millennium ago, trained under Serie and became Frieren's mentor and a foundational figure in human magical history.",
+        "nuances": "She teaches Frieren to conceal her mana throughout her life and deceive demons, shaping an enduring strategy for humanity's defence.",
+        "note": "Her surviving writings about Aureole, the resting place of souls in Ende, inspire Frieren's journey to speak with Himmel again."
+      },
+      "de": {
+        "n": 8,
+        "title": "Flamme",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Legendäre Großmagierin",
+        "general": "Eine legendäre Magierin vor einem Jahrtausend, die bei Serie lernte, Frierens Lehrmeisterin wurde und die menschliche Magietradition entscheidend prägte.",
+        "nuances": "Sie lehrt Frieren, ihr Mana lebenslang zu verbergen und Dämonen zu täuschen, und prägt damit eine dauerhafte Verteidigungsstrategie der Menschheit.",
+        "note": "Ihre erhaltenen Aufzeichnungen über Aureole, die Ruhestätte der Seelen in Ende, inspirieren Frieren zur Reise, um erneut mit Himmel zu sprechen."
+      }
+    },
+    "character-serie": {
+      "en": {
+        "n": 9,
+        "title": "Serie",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Founder of the Continental Magic Association",
+        "general": "An ancient elf mage and Flamme's mentor who knows an immense range of spells, resembling a living grimoire. She is proud, stern and drawn to combat magic.",
+        "nuances": "Unlike Flamme, she believes magic should be reserved for the exceptional, yet remembers her apprentices' favourite flowers and personal histories.",
+        "note": "She conducts the final first-class exam interviews, offers Fern an apprenticeship after Fern perceives her mana fluctuations, and bans Frieren from the association's facilities for a millennium."
+      },
+      "de": {
+        "n": 9,
+        "title": "Serie",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Gründerin des kontinentalen Magieverbands",
+        "general": "Eine uralte Elfenmagierin und Flammes Lehrmeisterin, die unzählige Zauber kennt und einem lebenden Grimoire gleicht. Sie ist stolz, streng und der Kampfmagie zugeneigt.",
+        "nuances": "Anders als Flamme hält sie Magie für außergewöhnlich Begabte bestimmt, erinnert sich jedoch an die Lieblingsblumen und Lebensgeschichten ihrer Schüler.",
+        "note": "Sie führt die abschließenden Gespräche der Prüfung erster Klasse, bietet Fern nach deren Wahrnehmung ihrer Manaschwankungen eine Ausbildung an und verbannt Frieren für ein Jahrtausend aus den Einrichtungen des Verbands."
+      }
+    },
+    "character-denken": {
+      "en": {
+        "n": 10,
+        "title": "Denken",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Imperial mage",
+        "general": "An experienced, wise and pragmatic imperial mage of noble background, among the oldest first-class exam candidates and more strategic than many younger rivals.",
+        "nuances": "Even when his mana is exhausted, he is prepared to fight with his fists. He acts as a paternal mentor to Laufen and Richter.",
+        "note": "After passing the exam, he seeks to undo Macht's gold curse on his homeland Weise and visit his late wife Lektüre's grave. He is central to the El Dorado arc."
+      },
+      "de": {
+        "n": 10,
+        "title": "Denken",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Kaiserlicher Magier",
+        "general": "Ein erfahrener, weiser und pragmatischer kaiserlicher Magier adliger Herkunft, einer der ältesten Kandidaten der Prüfung erster Klasse und strategischer als viele jüngere Rivalen.",
+        "nuances": "Selbst bei erschöpftem Mana ist er bereit, mit den Fäusten zu kämpfen. Laufen und Richter begegnet er als väterlicher Mentor.",
+        "note": "Nach bestandener Prüfung will er Machts Goldfluch über seiner Heimat Weise aufheben und das Grab seiner verstorbenen Frau Lektüre besuchen. Er steht im Zentrum des El-Dorado-Handlungsbogens."
+      }
+    },
+    "character-ubel": {
+      "en": {
+        "n": 11,
+        "title": "Übel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Unconventional mage",
+        "general": "A dangerous, captivating green-haired mage who can imitate the spells of people she empathises with. She gains notoriety after killing proctor Burg during a second-class exam.",
+        "nuances": "Her cutting spell Reelseiden relies on intuitive imagery, such as the conviction that cloth or hair can be cut, rather than logical explanations.",
+        "note": "She passes the first-class exam after cooperating with Land. Their cool but tense relationship continues during the manga's Empire arc."
+      },
+      "de": {
+        "n": 11,
+        "title": "Übel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Unkonventionelle Magierin",
+        "general": "Eine gefährliche, faszinierende grünhaarige Magierin, die Zauber von Menschen nachahmen kann, in die sie sich hineinversetzt. Sie erlangt Berüchtigtheit, nachdem sie bei einer Prüfung zweiter Klasse den Prüfer Burg tötet.",
+        "nuances": "Ihr Schnittzauber Reelseiden beruht auf intuitiven Vorstellungen, etwa dass Stoff oder Haare geschnitten werden können, statt auf logischen Erklärungen.",
+        "note": "Nach der Zusammenarbeit mit Land besteht sie die Prüfung erster Klasse. Ihre kühle, aber spannungsgeladene Beziehung setzt sich im Kaiserreich-Handlungsbogen des Manga fort."
+      }
+    },
+    "character-land": {
+      "en": {
+        "n": 12,
+        "title": "Land",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Clone specialist",
+        "general": "A pragmatic, reserved and bespectacled young mage who avoids sharing physical space with others and creates convincing clones from afar.",
+        "nuances": "He takes the first-class exam through his clones while remaining in his home village. Serie sees through his deception but recognises his exceptional ability.",
+        "note": "He conceals the loneliness associated with losing his grandmother. After the exam he works alongside Übel on a mission in the Empire."
+      },
+      "de": {
+        "n": 12,
+        "title": "Land",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Klonspezialist",
+        "general": "Ein pragmatischer, distanzierter junger Magier mit Brille, der körperliche Nähe zu anderen meidet und aus der Ferne überzeugende Klone erschafft.",
+        "nuances": "Er absolviert die Prüfung erster Klasse durch seine Klone, während er im Heimatdorf bleibt. Serie durchschaut ihn, erkennt aber seine außergewöhnliche Fähigkeit.",
+        "note": "Er verbirgt die Einsamkeit nach dem Verlust seiner Großmutter. Nach der Prüfung arbeitet er mit Übel bei einem Einsatz im Kaiserreich zusammen."
+      }
+    },
+    "character-kraft": {
+      "en": {
+        "n": 13,
+        "title": "Kraft",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Ancient monk and warrior",
+        "general": "An elf monk whose heroic age has long been forgotten. He finds comfort in believing that the Goddess will remember his deeds.",
+        "nuances": "His muscular, serene presence confronts Frieren with the weight of ageing and being forgotten across the centuries.",
+        "note": "During a northern blizzard he spends the winter with Frieren, Fern and Stark, offering them encouragement before they part."
+      },
+      "de": {
+        "n": 13,
+        "title": "Kraft",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Uralter Mönch und Krieger",
+        "general": "Ein Elfenmönch, dessen Heldenzeit längst vergessen ist. Trost findet er im Glauben, dass die Göttin sich an seine Taten erinnern wird.",
+        "nuances": "Seine muskulöse, gelassene Erscheinung konfrontiert Frieren mit der Last des Alterns und des Vergessenwerdens über Jahrhunderte hinweg.",
+        "note": "Während eines Schneesturms im Norden verbringt er den Winter mit Frieren, Fern und Stark und spricht ihnen vor dem Abschied Mut zu."
+      }
+    },
+    "character-wirbel": {
+      "en": {
+        "n": 14,
+        "title": "Wirbel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Northern Magic Corps captain",
+        "general": "A composed veteran of battles against demons in the Northern Plateau who is more compassionate than he appears. His spell Sorganeil immobilises targets within his field of vision.",
+        "nuances": "He struggles to kill opponents who look young or innocent, and memories of a childhood love remain important to him.",
+        "note": "He confronts members of Frieren's party during the first-class exam and passes. In the manga, he later provides support in the north."
+      },
+      "de": {
+        "n": 14,
+        "title": "Wirbel",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Hauptmann des nördlichen Magierkorps",
+        "general": "Ein gefasster Veteran der Dämonenkämpfe auf dem nördlichen Hochplateau, der mitfühlender ist, als er wirkt. Sein Zauber Sorganeil lähmt Ziele in seinem Sichtfeld.",
+        "nuances": "Es fällt ihm schwer, jung oder unschuldig wirkende Gegner zu töten, und die Erinnerung an eine Kindheitsliebe bleibt ihm wichtig.",
+        "note": "Während der Prüfung erster Klasse trifft er auf Mitglieder von Frierens Gruppe und besteht. Im Manga leistet er später Unterstützung im Norden."
+      }
+    },
+    "character-sense": {
+      "en": {
+        "n": 15,
+        "title": "Sense",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · First-class mage and examiner",
+        "general": "A seemingly pacifist first-class mage who can turn her floor-length hair into formidable weapons. She supervises the dungeon stage of the exam.",
+        "nuances": "She values candidates' survival and recognises Frieren's exceptional abilities.",
+        "note": "Her dungeon replica seems nearly impossible to defeat until Übel uses her intuitive belief that hair can be cut."
+      },
+      "de": {
+        "n": 15,
+        "title": "Sense",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Magierin erster Klasse und Prüferin",
+        "general": "Eine scheinbar pazifistische Magierin erster Klasse, die ihr bodenlanges Haar in gefährliche Waffen verwandeln kann. Sie beaufsichtigt die Dungeon-Etappe der Prüfung.",
+        "nuances": "Das Überleben der Kandidaten ist ihr wichtig, und sie erkennt Frierens außergewöhnliche Fähigkeiten.",
+        "note": "Ihr Abbild im Dungeon scheint fast unbesiegbar, bis Übel intuitiv davon ausgeht, dass Haare geschnitten werden können."
+      }
+    },
+    "character-aura": {
+      "en": {
+        "n": 16,
+        "title": "Aura the Guillotine",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Demon · Seven Sages of Destruction",
+        "general": "A demon over five centuries old and one of the Demon King's powerful generals. She uses Auserlese, a spell associated with the Scales of Obedience.",
+        "nuances": "The scales compare the mana of two souls; the greater reserve allows control over the other. She decapitates enslaved victims to maintain an army of puppets.",
+        "note": "She underestimates Frieren's mana because Frieren has concealed it for centuries. When the scales favour Frieren, Aura is forced to take her own life."
+      },
+      "de": {
+        "n": 16,
+        "title": "Aura the Guillotine",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dämonin · Sieben Weise der Zerstörung",
+        "general": "Eine über fünf Jahrhunderte alte Dämonin und mächtige Generalin des Dämonenkönigs. Sie setzt Auserlese ein, einen Zauber der Waage des Gehorsams.",
+        "nuances": "Die Waage vergleicht das Mana zweier Seelen; die größere Reserve ermöglicht die Kontrolle über die andere. Sie enthauptet versklavte Opfer, um ein Heer von Marionetten zu unterhalten.",
+        "note": "Sie unterschätzt Frierens Mana, das diese seit Jahrhunderten verbirgt. Als die Waage zugunsten Frierens ausschlägt, wird Aura gezwungen, sich selbst das Leben zu nehmen."
+      }
+    },
+    "character-kanne": {
+      "en": {
+        "n": 17,
+        "title": "Kanne",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Water mage candidate",
+        "general": "A cheerful, sometimes timid young mage skilled at manipulating water. She and her childhood friend Lawine constantly bicker but depend on each other.",
+        "nuances": "Without water her powers are limited, but rain or lakes allow her to produce waves powerful enough to overwhelm mages such as Richter.",
+        "note": "After Frieren breaks the exam barrier, rain enables Kanne to defeat Richter. She fails Serie's final assessment."
+      },
+      "de": {
+        "n": 17,
+        "title": "Kanne",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Wassermagierin und Prüfungskandidatin",
+        "general": "Eine fröhliche, gelegentlich ängstliche junge Magierin, die Wasser beherrscht. Mit ihrer Kindheitsfreundin Lawine streitet sie ständig, doch beide brauchen einander.",
+        "nuances": "Ohne Wasser sind ihre Kräfte begrenzt; Regen oder Seen ermöglichen ihr jedoch Wellen, die selbst Magier wie Richter überwältigen.",
+        "note": "Nachdem Frieren die Prüfungsbarriere durchbricht, hilft der Regen Kanne, Richter zu besiegen. Series abschließende Beurteilung besteht sie nicht."
+      }
+    },
+    "character-lawine": {
+      "en": {
+        "n": 18,
+        "title": "Lawine",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Ice mage candidate",
+        "general": "Kanne's sharp-tongued, disciplined partner deeply values their friendship. She freezes water instantly for attack and defence.",
+        "nuances": "Although she often teases Kanne, she pushes her own limits to protect her. Growing up with older brothers contributes to her tough exterior.",
+        "note": "She is injured during the dungeon exam and withdraws using the emergency escape mechanism. Her friendship with Kanne endures."
+      },
+      "de": {
+        "n": 18,
+        "title": "Lawine",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Eismagierin und Prüfungskandidatin",
+        "general": "Kannes scharfzüngige, disziplinierte Partnerin schätzt ihre Freundschaft zutiefst. Für Angriff und Verteidigung lässt sie Wasser augenblicklich gefrieren.",
+        "nuances": "Obwohl sie Kanne häufig aufzieht, geht sie zu ihrem Schutz an ihre Grenzen. Das Aufwachsen mit älteren Brüdern prägt ihre harte Fassade.",
+        "note": "Während der Dungeon-Prüfung wird sie verletzt und zieht sich mithilfe des Notfallmechanismus zurück. Ihre Freundschaft mit Kanne bleibt bestehen."
+      }
+    },
+    "character-laufen": {
+      "en": {
+        "n": 19,
+        "title": "Laufen",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · High-speed magic candidate",
+        "general": "An agile young mage known for Jilwer, a spell enabling extremely fast movement. She joins Denken's team and develops an affectionate, almost granddaughter-like bond with him.",
+        "nuances": "She enjoys sweets, especially doughnut-like pastries. Her clever attempt to outmanoeuvre Frieren is ultimately defeated by experience.",
+        "note": "She reaches the final stage of the first-class exam but does not pass Serie's interview."
+      },
+      "de": {
+        "n": 19,
+        "title": "Laufen",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Kandidatin mit Geschwindigkeitsmagie",
+        "general": "Eine flinke junge Magierin, bekannt für Jilwer, einen Zauber für extrem schnelle Bewegungen. Sie gehört zu Denkens Team und entwickelt eine fast enkelhafte Zuneigung zu ihm.",
+        "nuances": "Sie liebt Süßigkeiten, besonders krapfenartiges Gebäck. Ihr geschickter Versuch, Frieren auszutricksen, scheitert letztlich an deren Erfahrung.",
+        "note": "Sie erreicht die letzte Etappe der Prüfung erster Klasse, besteht Series Gespräch jedoch nicht."
+      }
+    },
+    "character-richter": {
+      "en": {
+        "n": 20,
+        "title": "Richter",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Human · Earth mage candidate",
+        "general": "A blunt, pragmatic Earth mage who believes weakness can be fatal in magical combat. He belongs to Denken's team.",
+        "nuances": "Despite his harsh words, he runs a magic shop and repairs damaged magical items, revealing a more considerate side.",
+        "note": "He is forced to withdraw during the dungeon stage after encountering a replica and returns to his shop with respect for Denken."
+      },
+      "de": {
+        "n": 20,
+        "title": "Richter",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Mensch · Erdmagier und Prüfungskandidat",
+        "general": "Ein grober, pragmatischer Erdmagier, der Schwäche im magischen Kampf für lebensgefährlich hält. Er gehört zu Denkens Team.",
+        "nuances": "Trotz seiner harten Worte betreibt er ein Magiegeschäft und repariert beschädigte magische Gegenstände, was eine fürsorglichere Seite zeigt.",
+        "note": "Bei der Dungeon-Etappe muss er nach einer Begegnung mit einem Abbild aufgeben und kehrt mit Respekt für Denken in sein Geschäft zurück."
+      }
+    },
+    "character-edel": {
+      "en": {
+        "n": 21,
+        "title": "Edel",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Mental magic candidate",
+        "general": "A noble, reserved young mage specialising in hypnosis and mental magic. She forms a team with Blei and Dünste.",
+        "nuances": "She is trained to suppress emotions and read minds, but mental interference is difficult when the target's mind differs fundamentally from a human's.",
+        "note": "After withdrawing from the dungeon exam, she later provides vital help in reading Macht's memories during the El Dorado arc."
+      },
+      "de": {
+        "n": 21,
+        "title": "Edel",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Kandidatin für mentale Magie",
+        "general": "Eine adlige, distanzierte junge Magierin, spezialisiert auf Hypnose und mentale Magie. Sie bildet mit Blei und Dünste ein Team.",
+        "nuances": "Sie ist darin geschult, Gefühle zu unterdrücken und Gedanken zu lesen. Mentale Eingriffe sind jedoch schwierig, wenn sich der Geist des Ziels grundlegend vom menschlichen unterscheidet.",
+        "note": "Nach ihrem Rückzug aus der Dungeon-Prüfung leistet sie im El-Dorado-Handlungsbogen entscheidende Hilfe beim Lesen von Machts Erinnerungen."
+      }
+    },
+    "character-methode": {
+      "en": {
+        "n": 22,
+        "title": "Methode",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Versatile mage",
+        "general": "A tall, kind and intelligent mage proficient in healing, binding and offensive magic. She has a particular fondness for hugging things she considers small and cute, including Frieren and Serie.",
+        "nuances": "Her experience caring for younger siblings contributes to her patience and reliability. Her composure is evident in the dungeon exam.",
+        "note": "Serie recognises her ability and temperament and grants her first-class status. She later joins northern missions in the manga."
+      },
+      "de": {
+        "n": 22,
+        "title": "Methode",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Vielseitige Magierin",
+        "general": "Eine große, freundliche und kluge Magierin, die Heil-, Fessel- und Angriffszauber beherrscht. Besonders gern umarmt sie Dinge, die sie klein und niedlich findet, darunter Frieren und Serie.",
+        "nuances": "Ihre Erfahrung mit jüngeren Geschwistern trägt zu ihrer Geduld und Zuverlässigkeit bei. Bei der Dungeon-Prüfung zeigt sie große Gelassenheit.",
+        "note": "Serie erkennt ihre Fähigkeiten und ihr Temperament an und verleiht ihr den Rang erster Klasse. Im Manga nimmt sie später an Einsätzen im Norden teil."
+      }
+    },
+    "character-lernen": {
+      "en": {
+        "n": 23,
+        "title": "Lernen",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · Serie's first first-class mage",
+        "general": "The first mage to receive first-class status within the Continental Magic Association, a master of golem magic who fears being forgotten by Serie.",
+        "nuances": "Despite his age, he remains exceptionally powerful and perceptive enough to notice subtle fluctuations in Frieren's concealed mana.",
+        "note": "Seeking to leave a lasting mark for his mentor, he attacks Frieren after the exam. She refuses to continue the fight. His connections with Edel appear later in the manga."
+      },
+      "de": {
+        "n": 23,
+        "title": "Lernen",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Series erster Magier erster Klasse",
+        "general": "Der erste Magier mit dem Rang erster Klasse im kontinentalen Magieverband ist ein Meister der Golemmagie und fürchtet, von Serie vergessen zu werden.",
+        "nuances": "Trotz seines Alters ist er außerordentlich mächtig und aufmerksam genug, feine Schwankungen in Frierens verborgenem Mana zu bemerken.",
+        "note": "Um seiner Lehrmeisterin ein bleibendes Andenken zu hinterlassen, greift er Frieren nach der Prüfung an. Sie lehnt einen weiteren Kampf ab. Seine Verbindung zu Edel wird später im Manga gezeigt."
+      }
+    },
+    "character-genau": {
+      "en": {
+        "n": 24,
+        "title": "Genau",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human · First-class mage and examiner",
+        "general": "A cold, pragmatic and apparently unemotional first-class mage who supervises the first exam stage. His magic creates powerful black metallic wings.",
+        "nuances": "Although seemingly indifferent to candidates' deaths, he carries the responsibility of selecting capable mages for humanity.",
+        "note": "In the manga he confronts the demon general Divine Revolte in his devastated home village alongside Methode and Frieren's party."
+      },
+      "de": {
+        "n": 24,
+        "title": "Genau",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Magier erster Klasse und Prüfer",
+        "general": "Ein kalter, pragmatischer und scheinbar gefühlloser Magier erster Klasse, der die erste Prüfungsetappe beaufsichtigt. Seine Magie erschafft mächtige schwarze Metallflügel.",
+        "nuances": "Obwohl ihm der Tod von Kandidaten gleichgültig zu sein scheint, trägt er die Verantwortung, fähige Magier für die Menschheit auszuwählen.",
+        "note": "Im Manga stellt er sich gemeinsam mit Methode und Frierens Gruppe dem Dämonengeneral Divine Revolte in seinem verwüsteten Heimatdorf."
+      }
+    }
   }
 }
