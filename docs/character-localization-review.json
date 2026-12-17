@@ -152,7 +152,8 @@
     "lord-of-the-rings": 111,
     "dune": 92,
     "black-clover": 80,
-    "frieren": 48
+    "frieren": 48,
+    "delicious-in-dungeon": 24
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -207,5 +208,8 @@
   ],
   "frierenSet2Notes": [
     "Profiles 25–48 translated; qualified claims concerning Ehre, Tot, Revolte, Solitär and Sword Village chief. Turkish source reconciliation and independent canon QA pending."
+  ],
+  "deliciousSet1Notes": [
+    "Profiles 1–24 and Falin's Chimera variant translated. Qualified claims regarding Laios, Mithrun, Thistle, Izutsumi and the Winged Lion; Turkish source reconciliation and independent canon QA pending."
   ]
 }
