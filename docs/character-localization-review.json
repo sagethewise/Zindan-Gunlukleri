@@ -150,7 +150,8 @@
     "harry-potter": 96,
     "lord-of-the-rings": 111,
     "dune": 92,
-    "black-clover": 80
+    "black-clover": 80,
+    "frieren": 24
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -199,5 +200,8 @@
   ],
   "blackCloverSet4Notes": [
     "Profiles 57–80 translated. Qualified uncertain claims concerning Adrammelech, En Ringard, Puli Angel, Fragil, Kahono and Kiato; preserved film distinction for Conrad. Independent canon QA and Turkish reconciliation pending."
+  ],
+  "frierenSet1Notes": [
+    "Profiles 1–24 translated; qualified source claims where needed. Turkish reconciliation and independent canon QA pending."
   ]
 }
