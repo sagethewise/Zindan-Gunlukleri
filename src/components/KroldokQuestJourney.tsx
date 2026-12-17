@@ -1,0 +1,17 @@
+"use client";
+import {useState} from "react";
+import type {Locale} from "@/lib/i18n";
+import records from "@/lib/kroldok-quest-snapshot.json";
+const copy={
+tr:{title:"Twilight Mementos — görev yolculuğu",note:"Alliance · ForeverDB / Supabase anlık veri kopyası. Bunlar dungeon giriş şartları değildir. Classic bağlantıları ve sunulma sırası zorunlu kabul edilmemelidir.",start:"Başlangıç",end:"Teslim",min:"Minimum seviye",goal:"Hedefler",missing:"Hedef detayı eksik",previous:"Önceki bağlantılar",classic:"Classic — doğrulanmalı",after:"Sonrasında sunulur",required:"Önce tamamla",unknown:"Düşman adı eksik",progress:"Tamamlanan",reset:"Sıfırla"},
+en:{title:"Twilight Mementos — quest journey",note:"Alliance · ForeverDB / Supabase snapshot. These are not dungeon entry requirements. Classic links and offered-after relations are not confirmed mandatory.",start:"Start",end:"Turn in",min:"Minimum level",goal:"Objectives",missing:"Objective details missing",previous:"Previous links",classic:"Classic — verify",after:"Offered after",required:"Complete first",unknown:"Enemy name missing",progress:"Completed",reset:"Reset"},
+de:{title:"Twilight Mementos — Questreise",note:"Alliance · ForeverDB / Supabase-Datenstand. Keine Dungeon-Zugangsvoraussetzungen. Classic-Verbindungen und Angebotsreihenfolgen sind nicht als zwingend bestätigt.",start:"Start",end:"Abgabe",min:"Mindeststufe",goal:"Ziele",missing:"Zieldetails fehlen",previous:"Vorherige Verbindungen",classic:"Classic — prüfen",after:"Danach angeboten",required:"Zuerst abschließen",unknown:"Gegnername fehlt",progress:"Erledigt",reset:"Zurücksetzen"}
+};
+
+const order:number[]=[];const visited=new Set<number>();
+function visit(id:number){if(visited.has(id))return;visited.add(id);const q=records.find(r=>r.id===id);if(!q)return;q.previous.forEach(p=>visit(p.id));order.push(id)}
+visit(94983);
+export default function KroldokQuestJourney({locale}:{locale:Locale}){
+ const t=copy[locale];const [done,setDone]=useState<number[]>([]);
+ return <section className="dd-krol-journey"><h4>{t.title}</h4><p>{t.note}</p><div className="dd-quick-progress"><span>{t.progress}: {done.length}/{order.length}</span><button type="button" onClick={()=>setDone([])}>{t.reset}</button></div><progress value={done.length} max={order.length}/><div className="dd-dalaran-bosses">{order.map(id=>{const q=records.find(r=>r.id===id)!;return <details key={id} className="dd-dalaran-boss" open={id===94983?true:undefined}><summary><span className="dd-dalaran-index">{order.indexOf(id)+1}</span><div><strong>{q.name}</strong><small>#{id} · {t.min} {q.level}{done.includes(id)?" · ✓":""}</small></div></summary><div className="dd-dalaran-boss-body"><label><input type="checkbox" checked={done.includes(id)} onChange={()=>setDone(old=>old.includes(id)?old.filter(x=>x!==id):[...old,id])}/>{t.progress}</label>{([["start",q.starts],["end",q.ends]] as const).map(([kind,npcs])=><div key={kind}><strong>{t[kind]}:</strong> {npcs.map(n=>n.name+" · "+n.zone+" ("+n.coordinates.x+", "+n.coordinates.y+")").join("; ")}</div>)}<strong>{t.goal}</strong>{q.objectives.length?<ul>{q.objectives.map((o,i)=><li key={i}>{o.count} × {o.name==="slain"?t.unknown:o.name}</li>)}</ul>:<p>{t.missing}</p>}{q.previous.length>0&&<><strong>{t.previous}</strong><ul>{q.previous.map(p=><li key={p.id}>{p.name} — {p.source.startsWith("Classic")?t.classic:p.relation==="Offered after"?t.after:t.required}</li>)}</ul></>}</div></details>})}</div></section>
+}
