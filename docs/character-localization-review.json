@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts set 1, 16 profiles in TR/EN/DE. Full translated role, general, nuances and notes. Other profiles remain untranslated. Targeted canon corrections, not comprehensive source verification.",
+  "scope": "Hogwarts sets 1–2, 32 profiles with full EN/DE translations. Remaining profiles pending. Set 2 translated with targeted editorial adjustments; no comprehensive external canon verification.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -18,7 +18,23 @@
     "character-neville",
     "character-ginny",
     "character-bellatrix-lestrange",
-    "character-dobby"
+    "character-dobby",
+    "character-lily-potter",
+    "character-james-potter",
+    "character-fred-weasley",
+    "character-george-weasley",
+    "character-cedric-diggory",
+    "character-nymphadora-tonks",
+    "character-alastor-moody",
+    "character-colin-creevey",
+    "character-molly-weasley",
+    "character-arthur-weasley",
+    "character-fleur-delacour",
+    "character-kingsley-shacklebolt",
+    "character-lucius-malfoy",
+    "character-narcissa-malfoy",
+    "character-peter-pettigrew",
+    "character-cho-chang"
   ],
   "corrections": [
     "character-harry",
@@ -40,5 +56,12 @@
     "https://www.harrypotter.com/fact-file/magical-miscellany/the-black-family",
     "https://www.harrypotter.com/features/andromeda-narcissa-and-bellatrix-a-tale-of-three-sisters",
     "https://www.harrypotter.com/features/heroic-house-elves-of-the-wizarding-world"
+  ],
+  "batch2EditorialNotes": [
+    "Lily: distinguish sacrificial protection and Dumbledore's blood protection.",
+    "James: stag rather than silver stag.",
+    "Fleur: tournament period rather than third book.",
+    "Lucius: cane detail attributed to film adaptation.",
+    "Narcissa: youngest Black sister."
   ]
 }

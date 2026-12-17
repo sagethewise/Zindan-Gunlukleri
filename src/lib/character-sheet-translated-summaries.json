@@ -63,6 +63,70 @@
     "character-dobby": {
       "en": "An unusual house-elf initially serving the Malfoy family.",
       "de": "Ein ungewöhnlicher Hauself, der zunächst der Familie Malfoy dient."
+    },
+    "character-lily-potter": {
+      "en": "Harry's gifted and compassionate mother.",
+      "de": "Harrys begabte und mitfühlende Mutter."
+    },
+    "character-james-potter": {
+      "en": "Harry's Quidditch-loving father.",
+      "de": "Harrys Quidditch-begeisterter Vater."
+    },
+    "character-fred-weasley": {
+      "en": "A Weasley twin known for his inventive pranks.",
+      "de": "Ein Weasley-Zwilling, bekannt für seine einfallsreichen Streiche."
+    },
+    "character-george-weasley": {
+      "en": "A Weasley twin renowned for his humour.",
+      "de": "Ein Weasley-Zwilling, bekannt für seinen Humor."
+    },
+    "character-cedric-diggory": {
+      "en": "A courteous Hufflepuff Quidditch player.",
+      "de": "Ein fairer und höflicher Quidditchspieler aus Hufflepuff."
+    },
+    "character-nymphadora-tonks": {
+      "en": "An energetic, colourful young Auror.",
+      "de": "Eine energiegeladene, farbenfrohe junge Aurorin."
+    },
+    "character-alastor-moody": {
+      "en": "A veteran Auror devoted to constant vigilance.",
+      "de": "Ein erfahrener Auror, für den ständige Wachsamkeit oberstes Gebot ist."
+    },
+    "character-colin-creevey": {
+      "en": "An enthusiastic pupil who loves photography.",
+      "de": "Ein begeisterter Schüler mit einer Leidenschaft für Fotografie."
+    },
+    "character-molly-weasley": {
+      "en": "The caring mother of the Weasley family.",
+      "de": "Die fürsorgliche Mutter der Familie Weasley."
+    },
+    "character-arthur-weasley": {
+      "en": "A Ministry employee fascinated by Muggle technology.",
+      "de": "Ein Ministeriumsmitarbeiter, der sich für Muggeltechnik begeistert."
+    },
+    "character-fleur-delacour": {
+      "en": "A talented pupil from Beauxbatons.",
+      "de": "Eine begabte Schülerin aus Beauxbatons."
+    },
+    "character-kingsley-shacklebolt": {
+      "en": "An Auror known for his composure.",
+      "de": "Ein Auror, bekannt für seine Besonnenheit."
+    },
+    "character-lucius-malfoy": {
+      "en": "The influential father of the Malfoy family.",
+      "de": "Der einflussreiche Vater der Familie Malfoy."
+    },
+    "character-narcissa-malfoy": {
+      "en": "A member of the Malfoy family who puts her loved ones first.",
+      "de": "Ein Mitglied der Familie Malfoy, das seine Angehörigen an erste Stelle setzt."
+    },
+    "character-peter-pettigrew": {
+      "en": "An acquaintance from James Potter's school years.",
+      "de": "Ein Bekannter aus James Potters Schulzeit."
+    },
+    "character-cho-chang": {
+      "en": "Ravenclaw's talented Quidditch Seeker.",
+      "de": "Ravenclaws begabte Quidditch-Sucherin."
     }
   }
 }

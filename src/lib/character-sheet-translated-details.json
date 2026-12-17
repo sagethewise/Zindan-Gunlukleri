@@ -383,6 +383,390 @@
         "nuances": "Nach seiner Befreiung möchte er im Gegensatz zu den meisten anderen Hauselfen gegen Bezahlung arbeiten und sammelt Socken. Er arbeitet für Lohn in der Küche von Hogwarts und kann ohne Zauberstab mächtige Hauselfenmagie wirken.",
         "note": "Am Ende von Harrys zweitem Schuljahr bringt Harry Lucius Malfoy mit einer List dazu, Dobby eine Socke zu überreichen; dadurch erlangt der Elf seine Freiheit. Im siebten Jahr wird Dobby bei der Rettung von Harry und seinen Freunden aus dem Anwesen der Malfoys durch ein von Bellatrix Lestrange geworfenes Messer tödlich verletzt."
       }
+    },
+    "character-lily-potter": {
+      "en": {
+        "n": 17,
+        "title": "Lily Potter",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Harry's mother",
+        "general": "A gifted, compassionate Muggle-born witch, James Potter's wife and Petunia Dursley's sister. She shows a natural talent for Potions.",
+        "nuances": "Her Patronus is a silver doe. She is close to Severus Snape at school, but they part ways when he embraces the Dark Arts and insults her.",
+        "note": "Despite Voldemort offering to spare her at Snape's request, she refuses to step aside and sacrifices herself for Harry. Her sacrifice gives Harry magical protection; Dumbledore subsequently extends that protection through the bond of blood until his seventeenth birthday."
+      },
+      "de": {
+        "n": 17,
+        "title": "Lily Potter",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Harrys Mutter",
+        "general": "Eine außergewöhnlich begabte, mitfühlende muggelstämmige Hexe, James Potters Ehefrau und Petunia Dursleys Schwester. Sie besitzt ein natürliches Talent für Zaubertränke.",
+        "nuances": "Ihr Patronus ist eine silberne Hirschkuh. In der Schulzeit ist sie eng mit Severus Snape befreundet, doch seine Hinwendung zu den dunklen Künsten und seine Beleidigung beenden ihre Freundschaft.",
+        "note": "Obwohl Voldemort ihr auf Snapes Bitte das Leben schenken will, weigert sie sich, Harry preiszugeben, und opfert sich für ihn. Ihr Opfer schützt Harry durch alte Magie; Dumbledore verlängert diesen Schutz mithilfe der Blutsverwandtschaft bis zu Harrys siebzehntem Geburtstag."
+      }
+    },
+    "character-james-potter": {
+      "en": {
+        "n": 18,
+        "title": "James Potter",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Marauders (Prongs)",
+        "general": "Harry's father is a charismatic, talented Quidditch player from the wealthy pure-blood Potter family and a brave young member of the Order of the Phoenix.",
+        "nuances": "An unregistered Animagus, he can transform into a stag, hence the nickname Prongs. Arrogant and bullying towards Snape in his early school years, he matures by his seventh year and wins Lily's affection.",
+        "note": "His trust in Peter Pettigrew as Secret Keeper proves fatal. On 31 October 1981, he confronts Voldemort at Godric's Hollow without his wand and is killed while trying to protect his wife and son."
+      },
+      "de": {
+        "n": 18,
+        "title": "James Potter",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Rumtreiber (Krone)",
+        "general": "Harrys Vater ist ein charismatischer, begabter Quidditchspieler aus der wohlhabenden reinblütigen Familie Potter und ein mutiges junges Mitglied des Ordens des Phönix.",
+        "nuances": "Als nicht registrierter Animagus kann er sich in einen Hirsch verwandeln; daher sein Spitzname Krone. In den ersten Schuljahren ist er überheblich und schikaniert Snape, doch bis zum siebten Jahr reift er und gewinnt Lilys Zuneigung.",
+        "note": "Sein Vertrauen in Peter Pettigrew als Geheimniswahrer erweist sich als verhängnisvoll. Am 31. Oktober 1981 stellt er sich Voldemort in Godric's Hollow ohne seinen Zauberstab entgegen und wird beim Versuch getötet, seine Frau und seinen Sohn zu schützen."
+      }
+    },
+    "character-fred-weasley": {
+      "en": {
+        "n": 19,
+        "title": "Fred Weasley",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Co-founder of Weasleys' Wizard Wheezes",
+        "general": "The more outspoken and sometimes sharper-tongued of the Weasley twins. Together with George, he is regarded as one of Hogwarts' legendary pranksters.",
+        "nuances": "The twins take the Marauder's Map from Filch's office and eventually pass it to Harry. Despite modest academic results, their creativity in potions, spells and business leads them to open a successful joke shop in Diagon Alley.",
+        "note": "During the Battle of Hogwarts in the Second Wizarding War, an explosion in a school corridor kills him while he is joking with Percy."
+      },
+      "de": {
+        "n": 19,
+        "title": "Fred Weasley",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Mitbegründer von Weasleys Zauberhafte Zauberscherze",
+        "general": "Der vorlautere und bisweilen scharfzüngigere der Weasley-Zwillinge. Zusammen mit George zählt er zu den legendären Spaßmachern von Hogwarts.",
+        "nuances": "Die Zwillinge entwenden die Karte des Rumtreibers aus Filchs Büro und geben sie später Harry. Trotz eher bescheidener Schulnoten zeigen sie außergewöhnliche Kreativität bei Zaubertränken, Zaubersprüchen und im Geschäftsleben und eröffnen einen erfolgreichen Scherzartikelladen in der Winkelgasse.",
+        "note": "In der Schlacht von Hogwarts während des Zweiten Zaubererkriegs kommt er bei einer Explosion in einem Schulflur ums Leben, während er mit Percy scherzt."
+      }
+    },
+    "character-george-weasley": {
+      "en": {
+        "n": 20,
+        "title": "George Weasley",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Co-founder of Weasleys' Wizard Wheezes",
+        "general": "Fred Weasley's inseparable twin and co-founder of their joke business. Slightly gentler than Fred, he shares his brother's humour and courage.",
+        "nuances": "Their red hair, freckles and habit of finishing each other's sentences can confuse even their mother Molly. They famously defy Umbridge's oppressive regime and leave Hogwarts in a spectacular display of fireworks.",
+        "note": "He loses his left ear during the Battle of the Seven Potters when a Sectumsempra spell cast by Snape hits him unintentionally. After losing Fred in the war, he marries Angelina Johnson and names his son after his twin."
+      },
+      "de": {
+        "n": 20,
+        "title": "George Weasley",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Mitbegründer von Weasleys Zauberhafte Zauberscherze",
+        "general": "Fred Weasleys unzertrennlicher Zwillingsbruder und Mitbegründer ihres Scherzartikelgeschäfts. Etwas sanfter als Fred, teilt er dessen Humor und Mut.",
+        "nuances": "Ihre roten Haare, Sommersprossen und die Gewohnheit, gegenseitig ihre Sätze zu beenden, verwirren selbst ihre Mutter Molly. Mit einem spektakulären Feuerwerk widersetzen sie sich Umbridges repressiver Herrschaft und verlassen Hogwarts.",
+        "note": "In der Schlacht der Sieben Potter verliert er sein linkes Ohr, als ihn versehentlich ein von Snape gewirkter Sectumsempra-Zauber trifft. Nach Freds Tod im Krieg heiratet er Angelina Johnson und benennt seinen Sohn nach seinem Zwilling."
+      }
+    },
+    "character-cedric-diggory": {
+      "en": {
+        "n": 21,
+        "title": "Cedric Diggory",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hufflepuff · Triwizard champion",
+        "general": "An exemplary Hufflepuff pupil, Quidditch captain and prefect, widely liked and respected for his honesty, courtesy and sense of fairness.",
+        "nuances": "When Harry falls during a Hufflepuff match because of Dementors, Cedric offers a rematch. He dates Cho Chang and offers to share victory with Harry by touching the Triwizard Cup together.",
+        "note": "At the tournament's climax the Cup, a Portkey, transports them to the Little Hangleton graveyard. On Voldemort's orders, Peter Pettigrew kills Cedric with the Killing Curse."
+      },
+      "de": {
+        "n": 21,
+        "title": "Cedric Diggory",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hufflepuff · Champion des Trimagischen Turniers",
+        "general": "Ein vorbildlicher Hufflepuff-Schüler, Quidditchkapitän und Vertrauensschüler, der wegen seiner Ehrlichkeit, Höflichkeit und seines Gerechtigkeitssinns geschätzt wird.",
+        "nuances": "Als Harry bei einem Spiel gegen Hufflepuff wegen Dementoren abstürzt, bietet Cedric eine Wiederholung an. Er ist mit Cho Chang zusammen und schlägt Harry vor, den Trimagischen Pokal gemeinsam zu berühren und sich den Sieg zu teilen.",
+        "note": "Im Finale bringt sie der als Portschlüssel präparierte Pokal auf den Friedhof von Little Hangleton. Auf Voldemorts Befehl tötet Peter Pettigrew Cedric mit dem Todesfluch."
+      }
+    },
+    "character-nymphadora-tonks": {
+      "en": {
+        "n": 22,
+        "title": "Nymphadora Tonks",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hufflepuff · Auror",
+        "general": "A young, energetic Auror and lively member of the Order of the Phoenix whose clumsiness often causes amusement. She dislikes her first name and asks everyone to call her Tonks.",
+        "nuances": "She is a rare Metamorphmagus, able to change her appearance, hair colour and nose without a potion or wand. Her mother, Andromeda Black, is Bellatrix's sister.",
+        "note": "She falls in love with Remus Lupin and marries him despite his fears about their age difference and his lycanthropy. Their son is Teddy. Her aunt Bellatrix Lestrange kills her during the Battle of Hogwarts."
+      },
+      "de": {
+        "n": 22,
+        "title": "Nymphadora Tonks",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hufflepuff · Aurorin",
+        "general": "Eine junge, energiegeladene Aurorin und lebhaftes Mitglied des Ordens des Phönix, deren Tollpatschigkeit oft für Heiterkeit sorgt. Sie mag ihren Vornamen nicht und möchte nur Tonks genannt werden.",
+        "nuances": "Als seltener Metamorphmagus kann sie ohne Trank oder Zauberstab ihr Aussehen, ihre Haarfarbe und Nasenform verändern. Ihre Mutter Andromeda Black ist Bellatrix' Schwester.",
+        "note": "Sie verliebt sich in Remus Lupin und heiratet ihn trotz seiner Bedenken wegen des Altersunterschieds und seines Werwolffluchs. Ihr Sohn heißt Teddy. In der Schlacht von Hogwarts wird sie von ihrer Tante Bellatrix Lestrange getötet."
+      }
+    },
+    "character-alastor-moody": {
+      "en": {
+        "n": 23,
+        "title": "Alastor Moody",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former Auror · Order of the Phoenix",
+        "general": "Nicknamed Mad-Eye, the legendary Auror is credited with filling many of Azkaban's cells. He is renowned for his constant vigilance and insistence on being prepared.",
+        "nuances": "He has a rotating magical blue eye that can see through walls and invisibility cloaks, and a wooden prosthetic leg. He refuses food or drink prepared by others and drinks from his own flask.",
+        "note": "Throughout Harry's fourth year, Barty Crouch Jr keeps him imprisoned in a trunk and impersonates him using Polyjuice Potion. Voldemort kills Moody during the Seven Potters operation at the beginning of the final book."
+      },
+      "de": {
+        "n": 23,
+        "title": "Alastor Moody",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemaliger Auror · Orden des Phönix",
+        "general": "Der legendäre Auror mit dem Spitznamen Mad-Eye hat zahlreiche Insassen nach Askaban gebracht. Er ist für seine ständige Wachsamkeit und seine sorgfältigen Vorsichtsmaßnahmen bekannt.",
+        "nuances": "Er besitzt ein bewegliches blaues Zauberauge, das durch Wände und Tarnumhänge sehen kann, sowie ein hölzernes Bein. Er lehnt von anderen zubereitete Speisen und Getränke ab und trinkt aus seinem eigenen Flachmann.",
+        "note": "Während Harrys viertem Schuljahr hält Barty Crouch junior ihn in einer Truhe gefangen und nimmt mithilfe von Vielsafttrank seine Gestalt an. Zu Beginn des letzten Buches tötet Voldemort Moody während der Aktion der Sieben Potter."
+      }
+    },
+    "character-colin-creevey": {
+      "en": {
+        "n": 24,
+        "title": "Colin Creevey",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Harry Potter admirer",
+        "general": "An excitable, curious Muggle-born Gryffindor pupil who is rarely without his old Muggle camera and is forever trying to photograph Harry.",
+        "nuances": "After learning that photographs can move when developed with a special potion, he enthusiastically documents school events. His younger brother Dennis is also an admirer of Harry.",
+        "note": "He is petrified rather than killed when he sees the Basilisk through his camera in Harry's second year. Although underage, he secretly returns for the Battle of Hogwarts in the final book and dies in the fighting."
+      },
+      "de": {
+        "n": 24,
+        "title": "Colin Creevey",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Harry-Potter-Bewunderer",
+        "general": "Ein aufgeregter, neugieriger muggelstämmiger Gryffindor-Schüler, der fast immer seine alte Muggelkamera dabeihat und ständig versucht, Harry zu fotografieren.",
+        "nuances": "Als er erfährt, dass Fotos sich bewegen können, wenn sie mit einem besonderen Trank entwickelt werden, dokumentiert er mit Begeisterung das Schulleben. Sein jüngerer Bruder Dennis bewundert Harry ebenfalls.",
+        "note": "Als er den Basilisken im zweiten Schuljahr durch seine Kamera sieht, wird er versteinert, statt zu sterben. Obwohl er minderjährig ist, kehrt er im letzten Buch heimlich zur Schlacht von Hogwarts zurück und kommt dabei ums Leben."
+      }
+    },
+    "character-molly-weasley": {
+      "en": {
+        "n": 25,
+        "title": "Molly Weasley",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Heart of the Weasley family",
+        "general": "The loving but sometimes formidable mother of seven children. Her Howlers, hand-knitted jumpers and cooking make her the heart of the Burrow.",
+        "nuances": "She treats Harry as her own son. Her Boggart takes the form of her loved ones' dead bodies. Born Molly Prewett, she loses her two brothers in the First Wizarding War.",
+        "note": "Although she may appear to be an ordinary homemaker, she reveals her formidable magical skill during the Battle of Hogwarts when she confronts and kills Bellatrix Lestrange after Bellatrix attacks Ginny."
+      },
+      "de": {
+        "n": 25,
+        "title": "Molly Weasley",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Herz der Familie Weasley",
+        "general": "Die liebevolle, bei Bedarf aber sehr resolute Mutter von sieben Kindern. Mit ihren Heulern, selbst gestrickten Pullovern und ihrem guten Essen bildet sie das Herz des Fuchsbaus.",
+        "nuances": "Sie behandelt Harry wie ihren eigenen Sohn. Ihr Irrwicht nimmt die Gestalt der Leichen ihrer Angehörigen an. Ihr Geburtsname lautet Prewett; ihre beiden Brüder kommen im Ersten Zaubererkrieg ums Leben.",
+        "note": "Obwohl sie nach außen wie eine gewöhnliche Hausfrau wirken mag, zeigt sie in der Schlacht von Hogwarts ihre beeindruckende magische Kraft, als sie Bellatrix Lestrange nach deren Angriff auf Ginny im Duell tötet."
+      }
+    },
+    "character-arthur-weasley": {
+      "en": {
+        "n": 26,
+        "title": "Arthur Weasley",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ministry of Magic · Misuse of Muggle Artefacts Office",
+        "general": "The father of the Weasley family and a civil servant who, despite his pure-blood background, has a childlike fascination with Muggles and their technology. His tolerant outlook does not help his advancement in the Ministry.",
+        "nuances": "He longs to understand how aeroplanes stay in the air, collects plugs and batteries, and enchants a Ford Anglia to fly. He is a trusted member of the Order of the Phoenix.",
+        "note": "While guarding the Department of Mysteries in Harry's fifth year, he is seriously injured by Voldemort's snake Nagini. Harry witnesses the attack through his mental connection and alerts others in time to save him."
+      },
+      "de": {
+        "n": 26,
+        "title": "Arthur Weasley",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zaubereiministerium · Büro gegen den Missbrauch von Muggelartefakten",
+        "general": "Der Vater der Familie Weasley und ein Beamter, der sich trotz seiner reinblütigen Herkunft mit kindlicher Neugier für die Muggelwelt und ihre Technik begeistert. Seine tolerante Haltung ist seiner Karriere im Ministerium nicht förderlich.",
+        "nuances": "Er möchte verstehen, wie Flugzeuge in der Luft bleiben, sammelt Stecker und Batterien und verzaubert einen Ford Anglia, damit dieser fliegen kann. Er ist ein verlässliches Mitglied des Ordens des Phönix.",
+        "note": "Während einer Wache in der Mysteriumsabteilung in Harrys fünftem Schuljahr wird er von Voldemorts Schlange Nagini schwer verletzt. Harry erlebt den Angriff über seine geistige Verbindung mit und kann rechtzeitig Hilfe veranlassen."
+      }
+    },
+    "character-fleur-delacour": {
+      "en": {
+        "n": 27,
+        "title": "Fleur Delacour",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Beauxbatons champion · Quarter-Veela",
+        "general": "A talented witch from France's Beauxbatons Academy who comes to Hogwarts for the Triwizard Tournament. Though initially proud and aloof, she is deeply devoted to her family and loved ones.",
+        "nuances": "Her Veela heritage through her grandmother gives her extraordinary allure, and her wand contains one of her grandmother's hairs. She meets Bill Weasley during the tournament period and later settles in Britain.",
+        "note": "After the werewolf Fenrir Greyback disfigures Bill's face, Fleur's love remains unchanged, earning Molly Weasley's respect. The couple later provides Harry's group with refuge at Shell Cottage."
+      },
+      "de": {
+        "n": 27,
+        "title": "Fleur Delacour",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Champion von Beauxbatons · Viertel-Veela",
+        "general": "Eine begabte Hexe der französischen Akademie Beauxbatons, die zum Trimagischen Turnier nach Hogwarts kommt. Anfangs wirkt sie stolz und distanziert, doch sie hängt sehr an ihrer Familie und ihren Angehörigen.",
+        "nuances": "Durch ihre Großmutter besitzt sie Veela-Abstammung und außergewöhnliche Anziehungskraft; im Kern ihres Zauberstabs befindet sich ein Haar ihrer Großmutter. Während des Turniers lernt sie Bill Weasley kennen und lässt sich später in Großbritannien nieder.",
+        "note": "Nachdem der Werwolf Fenrir Greyback Bills Gesicht entstellt hat, bleibt ihre Liebe unverändert, womit sie Molly Weasleys Respekt gewinnt. Später bietet das Paar Harrys Gruppe Zuflucht im Muschelhaus."
+      }
+    },
+    "character-kingsley-shacklebolt": {
+      "en": {
+        "n": 28,
+        "title": "Kingsley Shacklebolt",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Auror · Order of the Phoenix",
+        "general": "A senior Auror with a deep, calm voice and a remarkably composed manner. He serves undercover for a time as protection for the Muggle Prime Minister, bridging the two worlds.",
+        "nuances": "He wears immaculate suits to blend into the Muggle world, while his purple robes and gold earring stand out in wizarding society. He deliberately misdirects the hunt for Sirius Black to help the Order.",
+        "note": "During the Battle of Hogwarts he fights Voldemort alongside McGonagall and Slughorn. Afterwards he becomes acting and then permanent Minister for Magic, undertaking reforms to address corruption."
+      },
+      "de": {
+        "n": 28,
+        "title": "Kingsley Shacklebolt",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Auror · Orden des Phönix",
+        "general": "Ein hochrangiger Auror mit tiefer, ruhiger Stimme und bemerkenswerter Gelassenheit. Zeitweise schützt er verdeckt den Muggelpremierminister und bildet so eine Brücke zwischen beiden Welten.",
+        "nuances": "In der Muggelwelt fällt er mit makellosen Anzügen nicht auf; in der Zaubererwelt ist er an seinem violetten Umhang und goldenen Ohrring zu erkennen. Er lenkt die Suche nach Sirius Black absichtlich in die falsche Richtung, um dem Orden zu helfen.",
+        "note": "In der Schlacht von Hogwarts kämpft er zusammen mit McGonagall und Slughorn gegen Voldemort. Anschließend wird er zunächst kommissarischer und dann regulärer Zaubereiminister und setzt Reformen gegen Korruption um."
+      }
+    },
+    "character-lucius-malfoy": {
+      "en": {
+        "n": 29,
+        "title": "Lucius Malfoy",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Death Eater and influential Ministry patron",
+        "general": "Draco's father, a former Hogwarts governor and aristocratic wizard who promotes pure-blood supremacy through wealth and political influence. After Voldemort's first downfall, he escapes imprisonment by claiming to have been under the Imperius Curse.",
+        "nuances": "His silver serpent-headed cane conceals his wand in the films, complementing his elaborate appearance and long platinum-blond hair. He often exploits his influence as a donor with Minister Cornelius Fudge.",
+        "note": "He slips Tom Riddle's diary into Ginny Weasley's belongings, triggering the second-year crisis. His failure to obtain the prophecy leads to his disgrace with Voldemort; in the final battle his only concern is finding and protecting his family."
+      },
+      "de": {
+        "n": 29,
+        "title": "Lucius Malfoy",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Todesser und einflussreicher Förderer des Ministeriums",
+        "general": "Dracos Vater, ehemaliges Mitglied des Schulrats von Hogwarts und aristokratischer Zauberer, der mit Reichtum und politischem Einfluss die Vorherrschaft der Reinblüter fördert. Nach Voldemorts erstem Sturz entgeht er der Haft mit der Behauptung, unter dem Imperius-Fluch gestanden zu haben.",
+        "nuances": "In den Filmen verbirgt sein silberner Gehstock mit Schlangenkopf den Zauberstab und ergänzt sein auffälliges Erscheinungsbild mit langem platinblondem Haar. Seinen Einfluss als Geldgeber bei Minister Cornelius Fudge nutzt er häufig für eigene Zwecke.",
+        "note": "Er schmuggelt Tom Riddles Tagebuch in Ginny Weasleys Sachen und löst damit die Krise des zweiten Schuljahres aus. Weil er die Prophezeiung nicht erlangt, fällt er bei Voldemort in Ungnade. In der letzten Schlacht will er nur noch seine Familie finden und schützen."
+      }
+    },
+    "character-narcissa-malfoy": {
+      "en": {
+        "n": 30,
+        "title": "Narcissa Malfoy",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Lady of the Malfoy family",
+        "general": "Lucius Malfoy's wife, Draco's mother and the youngest of the three Black sisters, alongside Bellatrix and Andromeda. Rather than pursuing political fanaticism, she places her family's safety, particularly Draco's, above all else.",
+        "nuances": "Born Narcissa Black, she is Sirius's cousin. She sympathises with pure-blood ideals but is not a formally marked Death Eater. Beneath her cool demeanour lies a powerful maternal instinct.",
+        "note": "When sent to check Harry in the Forbidden Forest, she asks whether Draco is alive. On learning that he is, she falsely tells Voldemort that Harry is dead, helping bring about the Dark Lord's defeat."
+      },
+      "de": {
+        "n": 30,
+        "title": "Narcissa Malfoy",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Herrin der Familie Malfoy",
+        "general": "Lucius Malfoys Ehefrau, Dracos Mutter und die jüngste der drei Black-Schwestern neben Bellatrix und Andromeda. Statt politischem Fanatismus stellt sie die Sicherheit ihrer Familie, insbesondere Dracos, über alles.",
+        "nuances": "Als Narcissa Black geboren, ist sie Sirius' Cousine. Sie sympathisiert mit reinblütigen Idealen, ist aber keine offiziell mit dem Dunklen Mal gekennzeichnete Todesserin. Hinter ihrer kühlen Haltung verbirgt sich ein starker mütterlicher Beschützerinstinkt.",
+        "note": "Als sie im Verbotenen Wald Harrys Zustand überprüfen soll, fragt sie, ob Draco lebt. Nachdem sie dies erfährt, belügt sie Voldemort und erklärt Harry für tot. Damit trägt sie zur Niederlage des Dunklen Lords bei."
+      }
+    },
+    "character-peter-pettigrew": {
+      "en": {
+        "n": 31,
+        "title": "Peter Pettigrew",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Marauders (Wormtail)",
+        "general": "A timid wizard who admires James, Sirius and Remus as a pupil. His instinct for self-preservation and cowardice ultimately lead him to betray his friends.",
+        "nuances": "As an unregistered Animagus he transforms into a rat with a missing toe, living for twelve years as the Weasleys' pet Scabbers. On the Marauder's Map he is known as Wormtail.",
+        "note": "He betrays the Potters' location to Voldemort and frames Sirius. In Harry's fourth year he helps restore Voldemort's body and receives a silver hand. In the final book, the hand strangles him after a momentary hesitation to harm Harry."
+      },
+      "de": {
+        "n": 31,
+        "title": "Peter Pettigrew",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Rumtreiber (Wurmschwanz)",
+        "general": "Ein ängstlicher Zauberer, der James, Sirius und Remus während seiner Schulzeit bewundert. Sein Überlebensinstinkt und seine Feigheit führen schließlich dazu, dass er seine Freunde verrät.",
+        "nuances": "Als nicht registrierter Animagus verwandelt er sich in eine Ratte mit fehlender Zehe und lebt zwölf Jahre lang als Haustier Krätze bei den Weasleys. Auf der Karte des Rumtreibers heißt er Wurmschwanz.",
+        "note": "Er verrät Voldemort den Aufenthaltsort der Potters und schiebt Sirius die Schuld zu. In Harrys viertem Schuljahr hilft er Voldemort, seinen Körper zurückzuerlangen, und erhält eine silberne Hand. Im letzten Buch erwürgt ihn diese Hand, nachdem er einen Augenblick zögert, Harry zu schaden."
+      }
+    },
+    "character-cho-chang": {
+      "en": {
+        "n": 32,
+        "title": "Cho Chang",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ravenclaw · Quidditch Seeker",
+        "general": "A popular, accomplished Ravenclaw pupil and the team's Seeker. As Harry's first major romantic interest, she plays a significant role in his emotional life.",
+        "nuances": "She joins Dumbledore's Army and chooses to believe Harry despite her mother's employment at the Ministry. Following Cedric's death she experiences profound grief and conflicting emotions.",
+        "note": "In the film, she appears to betray the group under the influence of Veritaserum. In the books the informant is her friend Marietta Edgecombe; Cho's defence of Marietta causes a rift with Harry."
+      },
+      "de": {
+        "n": 32,
+        "title": "Cho Chang",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ravenclaw · Quidditch-Sucherin",
+        "general": "Eine beliebte, erfolgreiche Ravenclaw-Schülerin und Sucherin ihrer Mannschaft. Als Harrys erste große Schwärmerei spielt sie eine wichtige Rolle in seinem Gefühlsleben.",
+        "nuances": "Sie tritt Dumbledores Armee bei und glaubt Harry, obwohl ihre Mutter im Ministerium arbeitet. Nach Cedrics Tod erlebt sie tiefe Trauer und widersprüchliche Gefühle.",
+        "note": "Im Film scheint sie die Gruppe unter dem Einfluss von Veritaserum zu verraten. In den Büchern ist ihre Freundin Marietta Edgecombe die Informantin; Chos Verteidigung Mariettas führt zum Zerwürfnis mit Harry."
+      }
     }
   }
 }

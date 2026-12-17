@@ -183,7 +183,7 @@
       "role": "Gryffindor • Harry'nin Annesi",
       "general": "Muggle doğumlu, son derece yetenekli ve merhametli bir cadı; James Potter'ın eşi. Petunia Dursley'nin kız kardeşidir ve iksir alanında doğuştan gelen bir ustalık sergilemiştir.",
       "nuances": "Patronus'u gümüş bir dişi geyiktir. Okul yıllarında Severus Snape ile yakın arkadaştı ancak Snape'in Karanlık Sanatlara yönelmesi ve kendisine hakaret etmesi üzerine yolları tamamen ayrılmıştır.",
-      "note": "Voldemort'tan hayatını bağışlama teklifi almasına rağmen (Snape'in ricası üzerine) Harry'nin önünden çekilmeyi reddedip kendini feda etmiştir. Bu kadim 'sevgi koruması' büyüsü Harry'nin 17 yaşına kadar güvende kalmasını sağlar.",
+      "note": "Voldemort, Snape'in ricası üzerine hayatını bağışlamayı teklif etse de Lily Harry'nin önünden çekilmeyi reddeder ve kendini feda eder. Bu fedakârlık Harry'ye kadim bir büyüsel koruma sağlar; Dumbledore kan bağı yoluyla korumayı Harry'nin on yedinci doğum gününe kadar uzatır.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -193,7 +193,7 @@
       "set": 2,
       "role": "Gryffindor • Çapulcular (Çatalak)",
       "general": "Safkan ve varlıklı Potter ailesinden gelen, karizmatik ve yetenekli Quidditch oyuncusu; Harry'nin babası. Zümrüdüanka Yoldaşlığı'nın genç ve cesur üyelerindendir.",
-      "nuances": "Kayıtsız bir Animagus olarak gümüş bir erkek geyiğe ('Çatalak' / Prongs) dönüşebilir. Okulun ilk yıllarında kibirli ve Snape'e karşı zorba davranabilen biri olsa da yedinci yılına doğru olgunlaşarak Lily'nin kalbini kazanmıştır.",
+      "nuances": "Kayıtsız bir Animagus olarak bir erkek geyiğe ('Çatalak' / Prongs) dönüşebilir. Okulun ilk yıllarında kibirli ve Snape'e karşı zorba davranabilen biri olsa da yedinci yılına doğru olgunlaşarak Lily'nin kalbini kazanmıştır.",
       "note": "Sadakati uğruna en yakın arkadaşı Peter Pettigrew'yu Sır Tutucu seçmesi ölümcül bir hataya dönüşür. 31 Ekim 1981 gecesi Godric's Hollow'da asası yanında olmadan Voldemort'a direnir ve eşiyle oğlunu korumak için ilk öldürülen kişi olur.",
       "sourceSpoiler": true,
       "variants": []
@@ -292,7 +292,7 @@
       "set": 2,
       "role": "Beauxbatons Şampiyonu • Çeyrek Veela",
       "general": "Fransa'daki Beauxbatons Akademisi'nden Üçbüyücü Turnuvası için gelen yetenekli cadı. Başlangıçta kibirli ve soğuk görünse de ailesine ve sevdiklerine derinden bağlıdır.",
-      "nuances": "Anneannesinden miras kalan Veela kanı sayesinde olağanüstü çekiciliğe sahiptir ve asasının özünde anneannesinin bir saç teli bulunur. Üçüncü ve sonraki kitaplarda Bill Weasley ile tanışıp İngiltere'ye yerleşir.",
+      "nuances": "Anneannesinden miras kalan Veela kanı sayesinde olağanüstü çekiciliğe sahiptir ve asasının özünde anneannesinin bir saç teli bulunur. Turnuva döneminde Bill Weasley ile tanışıp İngiltere'ye yerleşir.",
       "note": "Bill'in kurtadam Fenrir Greyback tarafından yüzünün parçalanmasının ardından bile sevgisinden vazgeçmeyip Molly Weasley'nin saygısını kazanır; çift, Denizkabuğu Kulübesi'nde saklanan ekibe sığınak sağlar.",
       "sourceSpoiler": true,
       "variants": []
@@ -314,7 +314,7 @@
       "set": 2,
       "role": "Slytherin • Ölüm Yiyen & Bakanlık Nüfuzlusu",
       "general": "Draco'nun babası, eski bir Hogwarts yöneticisi ve safkan üstünlüğünü parasal ve siyasi gücüyle dayatan aristokrat büyücü. Voldemort'un ilk çöküşünden sonra Imperius Laneti altında olduğunu iddia ederek hapse girmekten kurtulmuştur.",
-      "nuances": "Gümüş yılan başlı bastonunun içinde asasını gizler ve uzun platin sarısı saçlarıyla gösterişli bir imaj çizer. Sihir Bakanı Cornelius Fudge üzerindeki bağışçı nüfuzunu sıkça kendi çıkarları için kullanır.",
+      "nuances": "Film uyarlamalarında gümüş yılan başlı bastonunun içinde asasını gizler ve uzun platin sarısı saçlarıyla gösterişli bir imaj çizer. Sihir Bakanı Cornelius Fudge üzerindeki bağışçı nüfuzunu sıkça kendi çıkarları için kullanır.",
       "note": "Tom Riddle'ın günlüğünü Ginny Weasley'nin kazanına atarak ikinci yıldaki krizi başlatır. Kehanet'i almaya çalışırken başarısız olunca Voldemort'un gözünden düşer; son savaşta ise tek derdi ailesini bulup hayatta kalmaktır.",
       "sourceSpoiler": true,
       "variants": []
@@ -324,7 +324,7 @@
       "title": "Narcissa Malfoy",
       "set": 2,
       "role": "Slytherin • Malfoy Ailesi Hanımı",
-      "general": "Lucius Malfoy'un eşi, Draco'nun annesi; Black kız kardeşlerin (Bellatrix ve Andromeda) ortancası. Siyasi fanatizmden çok ailesinin, özellikle de oğlunun güvenliğini her şeyin üstünde tutar.",
+      "general": "Lucius Malfoy'un eşi, Draco'nun annesi; Black kız kardeşlerin (Bellatrix ve Andromeda) en küçüğü. Siyasi fanatizmden çok ailesinin, özellikle de oğlunun güvenliğini her şeyin üstünde tutar.",
       "nuances": "Kızlık soyadı Black olup Sirius'un kuzenidir. Kendisi resmi olarak Ölüm Yiyen işareti taşımayan nadir safkan destekçilerdendir; soğuk duruşunun altında güçlü bir annelik içgüdüsü yatar.",
       "note": "Voldemort'un Yasak Orman'da öldürmeye çalıştığı Harry'nin canlı olup olmadığını kontrol ederken tek bir soru sorar: 'Draco sağ mı?' Harry 'Evet' deyince Voldemort'a Harry'nin öldüğü yalanını söyleyerek karanlık tarafın yenilgisini sağlar.",
       "sourceSpoiler": true,
