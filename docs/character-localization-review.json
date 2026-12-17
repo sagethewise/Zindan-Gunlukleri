@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96 and Middle-earth 95/111 profiles complete in EN/DE, including Gandalf alternate form. Remaining profiles pending. Targeted editorial adjustments; no comprehensive canon review.",
+  "scope": "Hogwarts 96/96 and Middle-earth 111/111 profiles complete in EN/DE, including Gandalf alternate form. Remaining four worlds pending. Targeted editorial adjustments; no comprehensive canon review.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -141,11 +141,12 @@
     "Corrected Dawlish's role, Flamel's portrayal, Lee Jordan's tarantula chronology, Figg's motivation; qualified unsupported Pince claim and omitted unconfirmed Xenophilius house."
   ],
   "completedWorlds": [
-    "harry-potter"
+    "harry-potter",
+    "lord-of-the-rings"
   ],
   "progress": {
     "harry-potter": 96,
-    "lord-of-the-rings": 95
+    "lord-of-the-rings": 111
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -164,5 +165,8 @@
   ],
   "middleEarthSet6Notes": [
     "Corrected Beregond's company; distinguished Shadowfax's uncertain book fate from film depiction."
+  ],
+  "middleEarthSet7Notes": [
+    "Corrected the One Ring's resistance to Ancalagon's fire and qualified the origin of the Mearas; retained mythological distinctions and uncertain traditions."
   ]
 }

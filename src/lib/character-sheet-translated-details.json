@@ -4609,6 +4609,390 @@
         "nuances": "Obwohl er gewohnt ist, Befehle zu befolgen, wird er beim Anblick von Frodos wertvollem Mithrilhemd von Habgier erfasst.",
         "note": "Er streitet mit Gorbag um das Hemd, wodurch Kämpfe ausbrechen, die fast die ganze Besatzung vernichten und Sam die Rettung Frodos ermöglichen. Schagrat gelingt es, das Mithrilhemd zu Sauron zu bringen."
       }
+    },
+    "character-manwe": {
+      "en": {
+        "n": 97,
+        "title": "Manwë",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · King of the Valar (Lord of Arda)",
+        "general": "The chief of the Valar in Eru Ilúvatar's design, lord of the winds, skies, clouds and Great Eagles. He dwells on Taniquetil with his wife Varda.",
+        "nuances": "Because evil is foreign to his mind, he struggles to comprehend Melkor's lies and malice. He makes the grave mistake of granting Melkor pardon after his imprisonment.",
+        "note": "After the War of Wrath, the Valar refrain from direct intervention in Middle-earth; Manwë presides over the council that sends the Istari to oppose Sauron."
+      },
+      "de": {
+        "n": 97,
+        "title": "Manwë",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · König der Valar (Herr Ardas)",
+        "general": "Der oberste der Valar nach Eru Ilúvatars Plan, Herr der Winde, des Himmels, der Wolken und der Großen Adler. Er wohnt mit seiner Gemahlin Varda auf dem Taniquetil.",
+        "nuances": "Da das Böse seinem Denken fremd ist, fällt es ihm schwer, Melkors Lügen und Bosheit zu begreifen. Er begeht den schweren Fehler, Melkor nach dessen Gefangenschaft zu begnadigen.",
+        "note": "Nach dem Krieg des Zorns verzichten die Valar auf unmittelbare Eingriffe in Mittelerde. Manwë leitet den Rat, der die Istari gegen Sauron entsendet."
+      }
+    },
+    "character-varda": {
+      "en": {
+        "n": 98,
+        "title": "Varda",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Valië · Queen of the Stars (Elbereth)",
+        "general": "Manwë's wife, maker of the stars and greatest lady of light. As the stars are the first sights of the awakening Elves in Middle-earth, they revere her especially, invoking her as Elbereth Gilthoniel.",
+        "nuances": "She is the Vala Morgoth most fears and hates, for her light opposes Melkor's darkness.",
+        "note": "When Frodo confronts Shelob, he invokes Elbereth, drawing courage from the starlight."
+      },
+      "de": {
+        "n": 98,
+        "title": "Varda",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Valië · Königin der Sterne (Elbereth)",
+        "general": "Manwës Gemahlin, Schöpferin der Sterne und höchste Herrin des Lichts. Da die Sterne das Erste sind, was die erwachenden Elben in Mittelerde erblicken, verehren sie sie besonders und rufen sie als Elbereth Gilthoniel an.",
+        "nuances": "Sie ist die Vala, die Morgoth am meisten fürchtet und hasst, denn ihr Licht steht Melkors Finsternis entgegen.",
+        "note": "Als Frodo Kankra gegenübertritt, ruft er Elbereth an und schöpft Mut aus dem Sternenlicht."
+      }
+    },
+    "character-ulmo": {
+      "en": {
+        "n": 99,
+        "title": "Ulmo",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · Lord of Waters",
+        "general": "The solitary, mighty lord of seas, rivers and lakes. Unlike the other Valar, he seldom attends gatherings in Valinor and travels through Arda's waters, listening to events throughout the world.",
+        "nuances": "He does not abandon Elves and Men in their darkest hours. When his shell horns, the Ulumúri, sound, they awaken a deep longing for the sea.",
+        "note": "By guiding Turgon towards Gondolin and Finrod towards Nargothrond, and sending Tuor to warn Gondolin, he prepares the way for Eärendil and the First Age's hope of deliverance."
+      },
+      "de": {
+        "n": 99,
+        "title": "Ulmo",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · Herr der Wasser",
+        "general": "Der einsame, mächtige Herr der Meere, Flüsse und Seen. Anders als die anderen Valar nimmt er selten an Zusammenkünften in Valinor teil und durchzieht Ardas Gewässer, um die Geschehnisse der Welt zu vernehmen.",
+        "nuances": "In ihren dunkelsten Stunden lässt er Elben und Menschen nicht im Stich. Wenn seine Muschelhörner, die Ulumúri, erklingen, wecken sie tiefe Sehnsucht nach dem Meer.",
+        "note": "Indem er Turgon nach Gondolin und Finrod nach Nargothrond weist und Tuor mit einer Warnung nach Gondolin sendet, bereitet er den Weg für Eärendil und die Hoffnung auf Rettung im Ersten Zeitalter."
+      }
+    },
+    "character-aule": {
+      "en": {
+        "n": 100,
+        "title": "Aulë",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Vala · Lord of smiths and craftsmen",
+        "general": "Lord of mountains, metals, rocks and creative craftsmanship, and husband of Yavanna. The Noldor learn many of their skills directly from him.",
+        "nuances": "Before their fall, Sauron and Saruman are gifted Maiar associated with Aulë. Their stories illustrate the dangers of excessive desire to create and control.",
+        "note": "Impatient for the coming of Ilúvatar's Children, he secretly fashions the Seven Fathers of the Dwarves. When Eru rebukes him, he raises his hammer to destroy them in obedience, but Eru grants them independent life."
+      },
+      "de": {
+        "n": 100,
+        "title": "Aulë",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Vala · Herr der Schmiede und Handwerker",
+        "general": "Herr der Berge, Metalle, Gesteine und schöpferischen Handwerkskunst und Gemahl Yavannas. Die Noldor lernen viele ihrer Fertigkeiten unmittelbar von ihm.",
+        "nuances": "Vor ihrem Fall sind Sauron und Saruman begabte, mit Aulë verbundene Maiar. Ihre Geschichten verdeutlichen die Gefahren übermäßigen Schöpfungs- und Kontrollstrebens.",
+        "note": "Ungeduldig auf die Ankunft von Ilúvatars Kindern erschafft er heimlich die Sieben Väter der Zwerge. Als Eru ihn zurechtweist, erhebt er gehorsam den Hammer, um sie zu vernichten, doch Eru schenkt ihnen eigenständiges Leben."
+      }
+    },
+    "character-yavanna": {
+      "en": {
+        "n": 101,
+        "title": "Yavanna",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Valië · Queen of fruits and growing things",
+        "general": "Aulë's wife, the creator and guardian of plants, trees and growing things. Her song brings forth the Two Trees of Valinor, Telperion and Laurelin.",
+        "nuances": "When Aulë creates the Dwarves, she fears for her trees and seeks protection for them. Her concern helps bring about the Ents, the shepherds of the forest.",
+        "note": "She specifically asks that Aiwendil, later known as Radagast the Brown, be sent among the Istari to Middle-earth, where he cares for plants and animals."
+      },
+      "de": {
+        "n": 101,
+        "title": "Yavanna",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Valië · Königin der Früchte und des Wachstums",
+        "general": "Aulës Gemahlin, Schöpferin und Hüterin der Pflanzen, Bäume und aller wachsenden Dinge. Ihr Gesang bringt die Zwei Bäume Valinors hervor, Telperion und Laurelin.",
+        "nuances": "Als Aulë die Zwerge erschafft, fürchtet sie um ihre Bäume und sucht Schutz für sie. Ihre Sorge trägt zur Entstehung der Ents, der Hirten des Waldes, bei.",
+        "note": "Sie bittet ausdrücklich darum, Aiwendil, später Radagast der Braune genannt, mit den Istari nach Mittelerde zu entsenden, wo er sich um Pflanzen und Tiere kümmert."
+      }
+    },
+    "character-mandos": {
+      "en": {
+        "n": 102,
+        "title": "Mandos",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · Judge of the Dead (Námo)",
+        "general": "The Doomsman of the Valar, whose true name is Námo. He is known by the name of his dwelling, the Halls of Mandos in the West, where the spirits of dead Elves and, temporarily, Men gather.",
+        "nuances": "He knows much of what is to come but reveals it only when Manwë permits. He pronounces the Doom of the Noldor, also called the Prophecy of the North, upon Fëanor and his people.",
+        "note": "Lúthien's sorrowful song for Beren moves Mandos to pity, a unique event in Arda's history. After consultation with Manwë, a return to life is granted to the couple under exceptional conditions."
+      },
+      "de": {
+        "n": 102,
+        "title": "Mandos",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · Richter der Toten (Námo)",
+        "general": "Der Schicksalssprecher der Valar, dessen wahrer Name Námo lautet. Er ist nach seiner Wohnstatt benannt, den Hallen von Mandos im Westen, in denen sich die Geister verstorbener Elben und vorübergehend der Menschen versammeln.",
+        "nuances": "Er weiß vieles über die Zukunft, offenbart es aber nur mit Manwës Erlaubnis. Über Fëanor und sein Volk spricht er den Schicksalsspruch der Noldor, auch Weissagung des Nordens genannt.",
+        "note": "Lúthiens trauriger Gesang für Beren bewegt Mandos zum Mitleid, ein einzigartiges Ereignis in Ardas Geschichte. Nach Rücksprache mit Manwë wird dem Paar unter besonderen Bedingungen die Rückkehr ins Leben gewährt."
+      }
+    },
+    "character-nienna": {
+      "en": {
+        "n": 103,
+        "title": "Nienna",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Valië · Lady of mercy and mourning",
+        "general": "Sister of Mandos, a Valië who mourns the suffering and wounds of the world, transforming grief into wisdom and compassion. Her tears nourish the Two Trees.",
+        "nuances": "Before coming to Middle-earth, Gandalf, or Olórin, learns from her. His compassion for Frodo, Gollum and the humblest beings is rooted in her teaching.",
+        "note": "Her mercy leads her to plead on Melkor's behalf when he seeks release from his chains, illustrating the vulnerability of innocence before deceit."
+      },
+      "de": {
+        "n": 103,
+        "title": "Nienna",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Valië · Herrin des Erbarmens und der Trauer",
+        "general": "Mandos' Schwester, eine Valië, die das Leid und die Wunden der Welt betrauert und Trauer in Weisheit und Mitgefühl verwandelt. Ihre Tränen nähren die Zwei Bäume.",
+        "nuances": "Bevor Gandalf, oder Olórin, nach Mittelerde kommt, lernt er von ihr. Sein Mitgefühl für Frodo, Gollum und die unscheinbarsten Wesen wurzelt in ihrer Lehre.",
+        "note": "Ihr Erbarmen bewegt sie dazu, für Melkor einzutreten, als er um Befreiung von seinen Ketten bittet. Dies zeigt die Verletzlichkeit der Unschuld gegenüber Täuschung."
+      }
+    },
+    "character-orome": {
+      "en": {
+        "n": 104,
+        "title": "Oromë",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · The Great Huntsman",
+        "general": "A courageous Vala who hunts Morgoth's monsters in the forests of Middle-earth with his horse Nahar and horn Valaróma. He is the first of the Valar to discover the awakened Elves and invites them to Valinor.",
+        "nuances": "The ancestral horse of Rohan's Mearas, Felaróf, is associated in Rohirric tradition with Oromë's horses.",
+        "note": "When Théoden charges on the Pelennor Fields, his glorious appearance recalls Oromë the Great Huntsman in the tales of old."
+      },
+      "de": {
+        "n": 104,
+        "title": "Oromë",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · Der Große Jäger",
+        "general": "Ein mutiger Vala, der auf seinem Pferd Nahar und mit seinem Horn Valaróma Morgoths Ungeheuer in Mittelerdes Wäldern jagt. Als erster der Valar entdeckt er die erwachten Elben und lädt sie nach Valinor ein.",
+        "nuances": "Felaróf, das Stammvaterpferd der Mearas Rohans, wird in der Überlieferung der Rohirrim mit Oromës Pferden in Verbindung gebracht.",
+        "note": "Als Théoden auf den Pelennor-Feldern zum Angriff reitet, erinnert seine strahlende Erscheinung an Oromë, den Großen Jäger aus den alten Sagen."
+      }
+    },
+    "character-melian-the-maia": {
+      "en": {
+        "n": 105,
+        "title": "Melian the Maia",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Queen of Doriath",
+        "general": "A wise and powerful Maia who encounters and falls in love with the Elven king Thingol in Middle-earth, becoming queen of Doriath and mother of Lúthien.",
+        "nuances": "For centuries she protects Doriath from Morgoth and hostile forces with the enchanted barrier called the Girdle of Melian. Galadriel learns from her for many years.",
+        "note": "When Dwarves kill Thingol in the dispute over the Nauglamír, Melian withdraws her protection in grief. Doriath is left vulnerable to ruin, and she returns to Valinor."
+      },
+      "de": {
+        "n": 105,
+        "title": "Melian the Maia",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Königin von Doriath",
+        "general": "Eine weise und mächtige Maia, die in Mittelerde dem Elbenkönig Thingol begegnet und sich in ihn verliebt. Sie wird Königin von Doriath und Mutter Lúthiens.",
+        "nuances": "Jahrhundertelang schützt sie Doriath mit einer magischen Grenze, Melians Gürtel genannt, vor Morgoth und feindlichen Mächten. Galadriel lernt viele Jahre von ihr.",
+        "note": "Als Zwerge Thingol im Streit um das Nauglamír töten, zieht Melian aus Trauer ihren Schutz zurück. Doriath bleibt der Zerstörung ausgeliefert, und sie kehrt nach Valinor zurück."
+      }
+    },
+    "character-tulkas": {
+      "en": {
+        "n": 106,
+        "title": "Tulkas",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · Champion of strength and laughter",
+        "general": "The last of the Valar to arrive in Arda, a tremendously strong warrior who fights without weapons or armour. He is renowned for laughter, courage and anger that passes quickly.",
+        "nuances": "In the early days, Morgoth fears his laughter and arrival enough to flee. Tulkas has little patience for cunning schemes.",
+        "note": "During the War of the Powers, he wrestles Morgoth to the ground and helps bind him with the chain Angainor."
+      },
+      "de": {
+        "n": 106,
+        "title": "Tulkas",
+        "set": 7,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Vala · Kämpfer der Kraft und des Lachens",
+        "general": "Der letzte der Valar, der nach Arda kommt, ein ungeheuer starker Krieger, der ohne Waffen und Rüstung kämpft. Er ist für sein Lachen, seinen Mut und seinen rasch vergehenden Zorn bekannt.",
+        "nuances": "In den frühen Tagen fürchtet Morgoth sein Lachen und seine Ankunft so sehr, dass er flieht. Tulkas hat wenig Geduld für listige Pläne.",
+        "note": "Im Krieg der Mächte ringt er Morgoth zu Boden und hilft, ihn mit der Kette Angainor zu fesseln."
+      }
+    },
+    "character-eonwe": {
+      "en": {
+        "n": 107,
+        "title": "Eönwë",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Herald of Manwë and military leader",
+        "general": "The standard-bearer and herald of the Valar, a Maia renowned as the greatest master of arms in Arda.",
+        "nuances": "He commands the host of Valinor, representing the power and authority of the Valar.",
+        "note": "In the War of Wrath he leads the host from the West and overthrows Morgoth's forces. Afterwards the surviving sons of Fëanor steal the Silmarils; Eönwë refrains from killing them and does not claim the ultimate authority of the Valar over their fate."
+      },
+      "de": {
+        "n": 107,
+        "title": "Eönwë",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Maia · Herold Manwës und Heerführer",
+        "general": "Der Bannerträger und Herold der Valar, ein Maia, der als größter Meister der Waffen in Arda gilt.",
+        "nuances": "Er befehligt das Heer Valinors und vertritt die Macht und Autorität der Valar.",
+        "note": "Im Krieg des Zorns führt er das Heer aus dem Westen und besiegt Morgoths Streitkräfte. Danach stehlen Fëanors überlebende Söhne die Silmaril. Eönwë lässt sie am Leben und beansprucht nicht die letzte Entscheidungsgewalt der Valar über ihr Schicksal."
+      }
+    },
+    "character-finrod-felagund": {
+      "en": {
+        "n": 108,
+        "title": "Finrod Felagund",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldorin Elf · King of Nargothrond",
+        "general": "Galadriel's elder brother, the noble and friendly Elven king of Nargothrond who first encounters the Edain and shares music and wisdom with them. His name Felagund evokes his work in the caves.",
+        "nuances": "He gives Barahir his ring as a pledge of enduring friendship and aid, the same ring that eventually passes to Aragorn.",
+        "note": "Accompanying Beren on the quest for a Silmaril, he is captured in Sauron's tower. Defeated by Sauron in a contest of songs, he is imprisoned. When a werewolf attacks Beren, Finrod breaks his chains and kills it unarmed, sacrificing his own life."
+      },
+      "de": {
+        "n": 108,
+        "title": "Finrod Felagund",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldor-Elb · König von Nargothrond",
+        "general": "Galadriels älterer Bruder, der edle und freundliche Elbenkönig von Nargothrond, der als Erster den Edain begegnet und Musik und Weisheit mit ihnen teilt. Sein Name Felagund erinnert an seine Arbeit in den Höhlen.",
+        "nuances": "Er übergibt Barahir seinen Ring als Zeichen dauerhafter Freundschaft und Hilfe, denselben Ring, der später an Aragorn gelangt.",
+        "note": "Als er Beren auf der Suche nach einem Silmaril begleitet, wird er in Saurons Turm gefangen genommen. Sauron besiegt ihn im Wettstreit der Gesänge und sperrt ihn ein. Als ein Werwolf Beren angreift, sprengt Finrod seine Ketten und tötet ihn unbewaffnet, wobei er sein eigenes Leben opfert."
+      }
+    },
+    "character-tuor": {
+      "en": {
+        "n": 109,
+        "title": "Tuor",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Messenger of Ulmo and husband of Idril",
+        "general": "Son of Huor and nephew of Húrin, a great human hero chosen directly by Ulmo to deliver a warning to Gondolin.",
+        "nuances": "He marries Idril, daughter of King Turgon, forming the second great union of Elves and Men. He is the father of Eärendil.",
+        "note": "During Gondolin's fall he helps his wife, son and survivors escape through the secret tunnel. In his old age he sails West; according to Elven tradition, he alone among Men is granted immortality and numbered among the Elves."
+      },
+      "de": {
+        "n": 109,
+        "title": "Tuor",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Bote Ulmos und Gemahl Idrils",
+        "general": "Huors Sohn und Húrins Neffe, ein großer menschlicher Held, den Ulmo unmittelbar erwählt, um Gondolin eine Warnung zu überbringen.",
+        "nuances": "Er heiratet Idril, König Turgons Tochter, und begründet damit die zweite große Verbindung zwischen Elben und Menschen. Er ist Eärendils Vater.",
+        "note": "Beim Fall Gondolins hilft er seiner Frau, seinem Sohn und Überlebenden, durch den geheimen Tunnel zu entkommen. Im Alter segelt er in den Westen; nach elbischer Überlieferung wird ihm als einzigem Menschen Unsterblichkeit gewährt, und er wird zu den Elben gezählt."
+      }
+    },
+    "character-maedhros": {
+      "en": {
+        "n": 110,
+        "title": "Maedhros",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldorin Elf · Eldest son of Fëanor",
+        "general": "The eldest and among the most reasonable of Fëanor's seven sons. A tragic Elven lord, bound to his father's terrible oath and burdened by remorse throughout his life.",
+        "nuances": "Morgoth hangs him by his right hand on Thangorodrim. Fingon rescues him by cutting off the trapped hand; Maedhros subsequently becomes even more deadly with a sword in his left hand.",
+        "note": "At the end of the War of Wrath he and Maglor steal the two remaining Silmarils, but their deeds make the jewels burn their hands. Despairing, Maedhros casts himself and his Silmaril into a fiery chasm."
+      },
+      "de": {
+        "n": 110,
+        "title": "Maedhros",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldor-Elb · Fëanors ältester Sohn",
+        "general": "Der älteste und einer der besonnensten von Fëanors sieben Söhnen. Ein tragischer Elbenherr, der an den furchtbaren Eid seines Vaters gebunden ist und lebenslang von Gewissensbissen geplagt wird.",
+        "nuances": "Morgoth hängt ihn an der rechten Hand am Thangorodrim auf. Fingon rettet ihn, indem er die gefesselte Hand abtrennt. Danach wird Maedhros mit dem Schwert in der linken Hand noch gefährlicher.",
+        "note": "Am Ende des Krieges des Zorns stehlen er und Maglor die beiden verbliebenen Silmaril, doch wegen ihrer Taten verbrennen die Edelsteine ihre Hände. Verzweifelt stürzt sich Maedhros mitsamt seinem Silmaril in einen feurigen Abgrund."
+      }
+    },
+    "character-glaurung": {
+      "en": {
+        "n": 111,
+        "title": "Glaurung",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "First dragon · Father of dragons",
+        "general": "The first of Morgoth's dragons, a gigantic wingless reptile. Besides breathing fire, he possesses a sinister intelligence and a hypnotic gaze capable of enchanting Elves and Men.",
+        "nuances": "He destroys Nargothrond, takes possession of its treasure and ruins the lives of Túrin and Nienor through his enchantments.",
+        "note": "While crossing a ravine near Brethil he is wounded from below by Túrin's black sword Gurthang. With his dying words he lifts Nienor's enchantment and reveals the siblings' tragedy."
+      },
+      "de": {
+        "n": 111,
+        "title": "Glaurung",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Erster Drache · Vater der Drachen",
+        "general": "Der erste von Morgoths Drachen, ein gewaltiges flügelloses Reptil. Neben seinem Feueratem besitzt er eine heimtückische Intelligenz und einen hypnotischen Blick, der Elben und Menschen verzaubern kann.",
+        "nuances": "Er zerstört Nargothrond, nimmt dessen Schatz in Besitz und vernichtet durch seine Zauber das Leben Túrins und Nienors.",
+        "note": "Beim Überqueren einer Schlucht nahe Brethil verwundet Túrin ihn von unten mit dem schwarzen Schwert Gurthang. Mit seinen letzten Worten hebt er Nienors Verzauberung auf und enthüllt die Tragödie der Geschwister."
+      }
+    },
+    "character-ancalagon-the-black": {
+      "en": {
+        "n": 112,
+        "title": "Ancalagon the Black",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Winged dragon · Greatest of the winged dragons",
+        "general": "The greatest of the winged fire-drakes released by Morgoth from Angband as a final weapon in the War of Wrath. His immense strength helps drive back the host of the Valar.",
+        "nuances": "His size and destructive power are legendary, though Tolkien does not provide precise dimensions. Gandalf explains that even Ancalagon's fire could not harm the One Ring.",
+        "note": "Eärendil, sailing the heavens aboard Vingilot and supported by the Great Eagles, kills him after a battle lasting the day and night. Falling from the sky, Ancalagon breaks the towers of Thangorodrim."
+      },
+      "de": {
+        "n": 112,
+        "title": "Ancalagon the Black",
+        "set": 7,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Geflügelter Drache · Größter der geflügelten Drachen",
+        "general": "Der größte der geflügelten Feuerdrachen, die Morgoth als letzte Waffe im Krieg des Zorns aus Angband freilässt. Seine gewaltige Kraft trägt dazu bei, das Heer der Valar zurückzudrängen.",
+        "nuances": "Seine Größe und Zerstörungskraft sind legendär, doch Tolkien nennt keine genauen Maße. Gandalf erklärt, dass selbst Ancalagons Feuer dem Einen Ring nichts anhaben könnte.",
+        "note": "Eärendil, der auf der Vingilot durch den Himmel segelt und von den Großen Adlern unterstützt wird, tötet ihn nach einem Kampf, der Tag und Nacht dauert. Beim Sturz vom Himmel zertrümmert Ancalagon die Türme des Thangorodrim."
+      }
     }
   }
 }

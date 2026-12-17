@@ -1869,7 +1869,7 @@
       "role": "İnsan • Arnor ve Gondor Yüksek Kralı",
       "general": "Númenor'un çöküşünden kurtulan 'Sadıklar'ın lideri; İsildur ve Anárion'un babası. 'Uzun Boylu Elendil' olarak bilinir ve Orta Dünya'da Sürgün Krallıkları'nı (Arnor ve Gondor) kuran efsanevi hükümdardır.",
       "nuances": "Kılıcı Narsil'dir; İkinci Çağ sonunda Gil-galad ile Son İttifak'ı kurarak Mordor'u kuşatmıştır.",
-      "note": "Hüküm Dağı eteklerinde Sauron ile girdiği çarpışmada Gil-galad ile birlikte ölür; kılıcı Narsil bedeninin altında kırılır ancak oğlu İsildur kabzadaki parçayla Tek Yüzük'ü keser.",
+      "note": "Hüküm Dağı eteklerinde Sauron ile girdiği çarpışmada Gil-galad ile birlikte ölür; kılıcı Narsil bedeninin altında kırılır ancak oğlu İsildur kırık kılıcın bir parçasıyla Tek Yüzük'ü keser.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -2198,7 +2198,7 @@
       "set": 7,
       "role": "Vala • Büyük Avcı",
       "general": "Atı Nahar ve borusu Valaróma ile Orta Dünya ormanlarını dolaşıp Morgoth'un canavarlarını avlayan yiğit Vala. Elfler uyandığında onları karanlıkta ilk bulan ve Valinor'a davet eden kişidir.",
-      "nuances": "Rohan'ın efsanevi Mearas atlarının atası, Oromë'nin atı Nahar'ın soyundan gelir.",
+      "nuances": "Rohan geleneğinde Mearas soyunun atası Felaróf, Oromë'nin atlarıyla ilişkilendirilir.",
       "note": "Théoden Pelennor Çayırları'nda hücuma kalkarken o kadar görkemli bir ışığa bürünür ki ozanlar onu Büyük Avcı Oromë'ye benzetir.",
       "sourceSpoiler": false,
       "variants": []
@@ -2286,7 +2286,7 @@
       "set": 7,
       "role": "Kanatlı Ejderha • Tarihin En Büyük Ejderhası",
       "general": "Morgoth'un Gazap Savaşı'nın son çaresi olarak Angband'dan saldığı ilk ve en devasa kanatlı ateş ejderhası. Gökleri karartacak büyüklükte ve gücüyle Valar ordularını bile geri püskürtüp sarsmıştır.",
-      "nuances": "Sauron'un bile sahip olmadığı bir yıkım ölçeğindedir; Tolkien'in notlarında Gandalf, Tek Yüzük'ün bile onun ateşine zarar veremeyeceğini ancak eritebileceğini ima eder.",
+      "nuances": "Büyüklüğü ve yıkım gücü efsanevidir; Tolkien kesin boyutlar vermez. Gandalf, Ancalagon'un ateşinin bile Tek Yüzük'e zarar veremeyeceğini açıklar.",
       "note": "Eärendil'in gökyüzünden Vingilot gemisi ve Büyük Kartallarla gerçekleştirdiği 24 saatlik savaş sonunda öldürülür; dev bedeni düşerken üç dağ zirvesi olan Thangorodrim'i yerle bir eder.",
       "sourceSpoiler": true,
       "variants": []

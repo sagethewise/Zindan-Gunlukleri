@@ -765,6 +765,70 @@
     "character-shagrat": {
       "en": "One of Mordor's Orc guards.",
       "de": "Einer der Orkwächter Mordors."
+    },
+    "character-manwe": {
+      "en": "The Vala associated with the skies and winds.",
+      "de": "Der Vala, der mit Himmel und Winden verbunden ist."
+    },
+    "character-varda": {
+      "en": "The mighty Valië associated with the stars.",
+      "de": "Die mächtige Valië, die mit den Sternen verbunden ist."
+    },
+    "character-ulmo": {
+      "en": "The ancient Vala of waters and seas.",
+      "de": "Der uralte Vala der Gewässer und Meere."
+    },
+    "character-aule": {
+      "en": "The Vala associated with craftsmanship and minerals.",
+      "de": "Der Vala des Handwerks und der Bodenschätze."
+    },
+    "character-yavanna": {
+      "en": "The Valië associated with plants and living nature.",
+      "de": "Die Valië der Pflanzen und der lebendigen Natur."
+    },
+    "character-mandos": {
+      "en": "An ancient Vala associated with fate.",
+      "de": "Ein uralter Vala, verbunden mit dem Schicksal."
+    },
+    "character-nienna": {
+      "en": "The Valië associated with compassion and grief.",
+      "de": "Die Valië des Mitgefühls und der Trauer."
+    },
+    "character-orome": {
+      "en": "The Vala associated with forests and hunting.",
+      "de": "Der Vala der Wälder und der Jagd."
+    },
+    "character-melian-the-maia": {
+      "en": "The wise Maia of Doriath.",
+      "de": "Die weise Maia von Doriath."
+    },
+    "character-tulkas": {
+      "en": "A Vala known for strength and laughter.",
+      "de": "Ein Vala, bekannt für Kraft und Frohsinn."
+    },
+    "character-eonwe": {
+      "en": "The mighty herald of the Valar.",
+      "de": "Der mächtige Herold der Valar."
+    },
+    "character-finrod-felagund": {
+      "en": "The wise Elven ruler of Nargothrond.",
+      "de": "Der weise Elbenherrscher von Nargothrond."
+    },
+    "character-tuor": {
+      "en": "A brave human wanderer of the First Age.",
+      "de": "Ein mutiger menschlicher Wanderer des Ersten Zeitalters."
+    },
+    "character-maedhros": {
+      "en": "An Elven warrior among the sons of Fëanor.",
+      "de": "Ein Elbenkrieger unter Fëanors Söhnen."
+    },
+    "character-glaurung": {
+      "en": "The feared dragon of the First Age.",
+      "de": "Der gefürchtete Drache des Ersten Zeitalters."
+    },
+    "character-ancalagon-the-black": {
+      "en": "The gigantic winged dragon of Tolkien's mythology.",
+      "de": "Der gewaltige geflügelte Drache in Tolkiens Mythologie."
     }
   }
 }
