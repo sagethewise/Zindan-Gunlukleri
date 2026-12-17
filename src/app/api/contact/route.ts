@@ -1,5 +1,6 @@
 import {NextRequest,NextResponse} from "next/server";
 import nodemailer from "nodemailer";
+import {windowAllowed} from "@/lib/api-window";
 import {createHash} from "node:crypto";
 import {CONTACT_EMAIL} from "@/lib/contact";
 export const runtime="nodejs";
@@ -25,6 +26,9 @@ export async function POST(req:NextRequest){
  const now=Date.now();for(const [k,v] of windows)if(v.until<=now)windows.delete(k);
  const ip=req.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim()||"unknown";
  const key=createHash("sha256").update(ip).digest("hex");const limit=windows.get(key)||{count:0,until:now+600000};if(limit.count>=3||(!windows.has(key)&&windows.size>=1000))return reply(429,"Try again later");limit.count++;windows.set(key,limit);
+ const allowedByWindow=await windowAllowed(ip,'contact');
+ if(allowedByWindow===false)return reply(429,"Try again later");
+ if(allowedByWindow===null)return reply(503,"Service unavailable");
  const transport=nodemailer.createTransport({host:"smtpout.secureserver.net",port:465,secure:true,auth:{user,pass:password},connectionTimeout:8000,greetingTimeout:8000,socketTimeout:12000,tls:{rejectUnauthorized:true,minVersion:"TLSv1.2"},disableFileAccess:true,disableUrlAccess:true});
  try{const info=await transport.sendMail({from:{name:"Dungeon Diaries",address:user},to:CONTACT_EMAIL,replyTo:{name:name||"Visitor",address:email},subject:"[Dungeon Diaries] "+subject,text:"Name: "+(name||"—")+"\nEmail: "+email+"\nSubject: "+subject+(house?"\nHogwarts house: "+house:"")+"\n\n"+message});if(!info.accepted?.length)return reply(502,"Delivery not accepted");return reply(200,"Accepted")}catch{return reply(502,"Delivery could not be confirmed")}finally{transport.close()}
 }
