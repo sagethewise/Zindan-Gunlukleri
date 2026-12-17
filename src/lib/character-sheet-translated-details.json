@@ -10977,6 +10977,558 @@
         "nuances": "Gemeinsam mit Namari steht sie für die praktische Professionalität angeworbener Dungeon-Begleiter.",
         "note": "Sie hilft, die Forscher während ihrer Dungeon-Expeditionen und der damit verbundenen Krise zu schützen."
       }
+    },
+    "character-inutade": {
+      "en": {
+        "n": 25,
+        "title": "Inutade",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Oni (ogre) · Shuro's party",
+        "general": "A young oni woman recognised by her small forehead horn, enormous strength and broad, sincere smile. She is a formidable close-range fighter in Shuro's entourage.",
+        "nuances": "Despite her imposing appearance, she is cheerful, innocent and enthusiastic about food. She wields her heavy iron club with remarkable ease.",
+        "note": "She provides physical support during Shuro's expedition to rescue Falin and is notably receptive to monster cuisine."
+      },
+      "de": {
+        "n": 25,
+        "title": "Inutade",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Oni (Ogerin) · Shuros Gruppe",
+        "general": "Eine junge Oni-Frau, erkennbar an ihrem kleinen Stirnhorn, ihrer gewaltigen Kraft und ihrem breiten, aufrichtigen Lächeln. In Shuros Gefolge ist sie eine beeindruckende Nahkämpferin.",
+        "nuances": "Trotz ihrer imposanten Erscheinung ist sie fröhlich, unbefangen und begeistert vom Essen. Ihre schwere Eisenkeule schwingt sie mit bemerkenswerter Leichtigkeit.",
+        "note": "Bei Shuros Expedition zur Rettung Falins leistet sie tatkräftige Unterstützung und zeigt sich der Monsterküche gegenüber besonders aufgeschlossen."
+      }
+    },
+    "character-hien": {
+      "en": {
+        "n": 26,
+        "title": "Hien",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Eastern tall-man · Shuro's kunoichi",
+        "general": "An irritable, sharp-eyed and agile ninja in Shuro's entourage who remains vigilant about his safety.",
+        "nuances": "Together with Benichidori she reacts uneasily to the unfamiliar manners and behaviour of Laios's group.",
+        "note": "Even after Izutsumi leaves to join Laios, Hien remains loyal to Shuro and continues carrying out her duties."
+      },
+      "de": {
+        "n": 26,
+        "title": "Hien",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Östlicher Tallman · Shuros Kunoichi",
+        "general": "Eine reizbare, scharfsichtige und flinke Ninja in Shuros Gefolge, die stets auf seine Sicherheit achtet.",
+        "nuances": "Gemeinsam mit Benichidori reagiert sie angespannt auf die ungewohnten Umgangsformen und Verhaltensweisen von Laios' Gruppe.",
+        "note": "Auch nachdem Izutsumi sich Laios anschließt, bleibt Hien Shuro treu und erfüllt weiterhin ihre Pflichten."
+      }
+    },
+    "character-benichidori": {
+      "en": {
+        "n": 27,
+        "title": "Benichidori",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Eastern tall-man · Shuro's kunoichi",
+        "general": "A reserved, disciplined ninja who operates alongside Hien as part of Shuro's entourage.",
+        "nuances": "Her concise manner and controlled outward appearance reflect her training and concern for maintaining a professional image.",
+        "note": "During the violent confrontation with Falin's chimera form, she works to protect Shuro and her companions."
+      },
+      "de": {
+        "n": 27,
+        "title": "Benichidori",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Östlicher Tallman · Shuros Kunoichi",
+        "general": "Eine zurückhaltende, disziplinierte Ninja, die gemeinsam mit Hien in Shuros Gefolge tätig ist.",
+        "nuances": "Ihre knappe Ausdrucksweise und kontrollierte äußere Erscheinung spiegeln ihre Ausbildung und ihr Bemühen um ein professionelles Auftreten wider.",
+        "note": "Bei der heftigen Auseinandersetzung mit Falins Chimärengestalt bemüht sie sich, Shuro und ihre Gefährten zu schützen."
+      }
+    },
+    "character-cithis": {
+      "en": {
+        "n": 28,
+        "title": "Cithis",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Canaries illusionist",
+        "general": "A cunning, sardonic and intelligent elf serving in the Canaries as a convicted offender. Her interactions with Kabru reveal her keen understanding of people.",
+        "nuances": "Her expertise in illusion and mental manipulation makes her useful in dungeon operations despite her criminal background.",
+        "note": "Under Mithrun's command, her abilities become valuable to the team's efforts during the dungeon crisis."
+      },
+      "de": {
+        "n": 28,
+        "title": "Cithis",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Illusionistin der Kanarienvögel",
+        "general": "Eine listige, spöttische und kluge Elfe, die als verurteilte Straftäterin bei den Kanarienvögeln dient. Ihre Begegnungen mit Kabru zeigen ihre ausgeprägte Menschenkenntnis.",
+        "nuances": "Ihre Fähigkeiten in Illusionsmagie und mentaler Manipulation machen sie trotz ihrer kriminellen Vergangenheit bei Dungeon-Einsätzen wertvoll.",
+        "note": "Unter Mithruns Kommando kommen ihre Fähigkeiten dem Team während der Dungeon-Krise zugute."
+      }
+    },
+    "character-fleki": {
+      "en": {
+        "n": 29,
+        "title": "Fleki",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Canaries familiar specialist",
+        "general": "An energetic, mischievous member of the Canaries who uses magical familiars for reconnaissance and other operations.",
+        "nuances": "Her criminal history involves forbidden magical practices and drug use, yet she retains a lively, irreverent personality.",
+        "note": "She shares a close partnership with Lycion and participates in the chaotic events surrounding Marcille's tenure as dungeon lord."
+      },
+      "de": {
+        "n": 29,
+        "title": "Fleki",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Spezialistin für Vertraute bei den Kanarienvögeln",
+        "general": "Ein energiegeladenes, schelmisches Mitglied der Kanarienvögel, das magische Vertraute für Aufklärung und weitere Einsätze verwendet.",
+        "nuances": "Ihre kriminelle Vergangenheit umfasst verbotene magische Praktiken und Drogenkonsum, doch sie bewahrt ihre lebhafte, respektlose Art.",
+        "note": "Sie verbindet eine enge Partnerschaft mit Lycion und ist an den chaotischen Ereignissen während Marcilles Herrschaft über den Dungeon beteiligt."
+      }
+    },
+    "character-lycion": {
+      "en": {
+        "n": 30,
+        "title": "Lycion",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Canaries beastkin",
+        "general": "An elegant, courteous-looking member of the Canaries who can transform into a formidable wolf-like beastkin. His conviction is connected to forbidden magic involving animal souls.",
+        "nuances": "Having altered his own body through beastkin magic, he shares a connection with Izutsumi's unusual condition, though their experiences and motivations differ.",
+        "note": "He fights under Mithrun's command and remains associated with his fellow Canaries through the final crisis."
+      },
+      "de": {
+        "n": 30,
+        "title": "Lycion",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Tiermensch bei den Kanarienvögeln",
+        "general": "Ein elegant und höflich wirkendes Mitglied der Kanarienvögel, das sich in einen beeindruckenden wolfsartigen Tiermenschen verwandeln kann. Seine Verurteilung steht mit verbotener Magie um Tierseelen in Verbindung.",
+        "nuances": "Da er seinen eigenen Körper durch Tiermenschenmagie verändert hat, besteht eine Parallele zu Izutsumis ungewöhnlichem Zustand, obwohl sich ihre Erfahrungen und Beweggründe unterscheiden.",
+        "note": "Er kämpft unter Mithruns Kommando und bleibt seinen Gefährten bei den Kanarienvögeln während der letzten Krise verbunden."
+      }
+    },
+    "character-otta": {
+      "en": {
+        "n": 31,
+        "title": "Otta",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Canaries scout and convicted offender",
+        "general": "A short-haired, sharp-eyed elf serving in the Canaries, known for her interest in adult half-foot women.",
+        "nuances": "Her practical intelligence and magical abilities contribute to the unit's reconnaissance and movement through the dungeon.",
+        "note": "She supports her fellow Canaries during the final conflict. Her personal preferences also prompt uncomfortable conversations about differences in lifespan among the peoples."
+      },
+      "de": {
+        "n": 31,
+        "title": "Otta",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf · Späherin und verurteiltes Mitglied der Kanarienvögel",
+        "general": "Eine kurzhaarige, scharfsichtige Elfe im Dienst der Kanarienvögel, bekannt für ihr Interesse an erwachsenen Halbfuß-Frauen.",
+        "nuances": "Ihr praktischer Verstand und ihre magischen Fähigkeiten unterstützen die Aufklärung und Fortbewegung der Einheit im Dungeon.",
+        "note": "Im letzten Konflikt unterstützt sie ihre Gefährten. Ihre persönlichen Vorlieben führen auch zu unangenehmen Gesprächen über die unterschiedlichen Lebensspannen der Völker."
+      }
+    },
+    "character-milsiril": {
+      "en": {
+        "n": 32,
+        "title": "Milsiril",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Kabru's adoptive mother",
+        "general": "An elven noblewoman and former Canary who adopts Kabru after he loses his family in a dungeon disaster.",
+        "nuances": "Her upbringing and instruction help shape Kabru's understanding of people and his combat skills, although their relationship is complicated by her overprotectiveness.",
+        "note": "Her past service connects her to experienced members of the Canaries and the broader elven response to dungeon disasters."
+      },
+      "de": {
+        "n": 32,
+        "title": "Milsiril",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Kabrus Adoptivmutter",
+        "general": "Eine elfische Adlige und ehemalige Angehörige der Kanarienvögel, die Kabru nach dem Verlust seiner Familie bei einer Dungeon-Katastrophe aufnimmt.",
+        "nuances": "Ihre Erziehung und Ausbildung prägen Kabrus Menschenkenntnis und Kampffähigkeiten, obwohl ihre übermäßige Fürsorge die Beziehung erschwert.",
+        "note": "Ihr früherer Dienst verbindet sie mit erfahrenen Angehörigen der Kanarienvögel und dem Vorgehen der Elfen gegen Dungeon-Katastrophen."
+      }
+    },
+    "character-delgal": {
+      "en": {
+        "n": 33,
+        "title": "King Delgal",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Golden Kingdom · Ancient king",
+        "general": "The former king of the Golden Kingdom, whom Thistle serves and protects for centuries. He does not wish his people to remain confined within the dungeon forever.",
+        "nuances": "Unlike Thistle, he accepts ageing and death as natural and attempts to escape the confinement imposed by the mage.",
+        "note": "After reaching the surface, he appeals for adventurers to save his kingdom and crumbles into dust, setting the central dungeon expedition in motion."
+      },
+      "de": {
+        "n": 33,
+        "title": "King Delgal",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Goldenes Königreich · Einstiger König",
+        "general": "Der ehemalige König des Goldenen Königreichs, dem Thistle seit Jahrhunderten dient und den er beschützt. Er möchte nicht, dass sein Volk für immer im Dungeon eingeschlossen bleibt.",
+        "nuances": "Anders als Thistle akzeptiert er Alter und Tod als natürliche Vorgänge und versucht, der vom Magier auferlegten Gefangenschaft zu entkommen.",
+        "note": "An der Oberfläche angekommen, bittet er Abenteurer um die Rettung seines Reiches und zerfällt zu Staub. Damit setzt er die zentrale Dungeon-Expedition in Gang."
+      }
+    },
+    "character-queen-of-the-elves": {
+      "en": {
+        "n": 34,
+        "title": "Queen of the Elves",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elven kingdom · Queen",
+        "general": "The powerful, cautious ruler of the western elves and the highest authority behind the dispatch of the Canaries to investigate the dungeon on the Island.",
+        "nuances": "She regards uncontrolled dungeons as a threat to the wider world. The long lifespan of elves informs their political approach towards shorter-lived peoples.",
+        "note": "The emergence of Laios's new kingdom requires the elves to reconsider their relationship with the Island and its inhabitants."
+      },
+      "de": {
+        "n": 34,
+        "title": "Queen of the Elves",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elfenreich · Königin",
+        "general": "Die mächtige, vorsichtige Herrscherin der westlichen Elfen und höchste Autorität hinter der Entsendung der Kanarienvögel zur Untersuchung des Dungeons auf der Insel.",
+        "nuances": "Unkontrollierte Dungeons betrachtet sie als Bedrohung für die gesamte Welt. Die lange Lebensspanne der Elfen prägt deren politische Haltung gegenüber kurzlebigeren Völkern.",
+        "note": "Mit der Entstehung von Laios' neuem Königreich müssen die Elfen ihr Verhältnis zur Insel und ihren Bewohnern neu überdenken."
+      }
+    },
+    "character-zon": {
+      "en": {
+        "n": 35,
+        "title": "Zon",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Orc · Tribal chief",
+        "general": "The proud but pragmatic warrior leader of an orc community living in the dungeon. Together with his sister Leed, he seeks to protect his people from adventurers and other dangers.",
+        "nuances": "Although distrustful of outsiders, particularly those responsible for displacing orcs, he respects Senshi's knowledge and longstanding dealings with his community.",
+        "note": "His community becomes an important source of assistance and information for Laios's party during its difficulties in the dungeon."
+      },
+      "de": {
+        "n": 35,
+        "title": "Zon",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ork · Stammesoberhaupt",
+        "general": "Der stolze, aber pragmatische Krieger und Anführer einer Orkgemeinschaft im Dungeon. Gemeinsam mit seiner Schwester Leed versucht er, sein Volk vor Abenteurern und anderen Gefahren zu schützen.",
+        "nuances": "Obwohl er Außenstehenden misstraut, insbesondere jenen, die für die Vertreibung der Orks verantwortlich sind, schätzt er Senshis Wissen und dessen langjährigen Umgang mit seiner Gemeinschaft.",
+        "note": "Seine Gemeinschaft wird während der Schwierigkeiten von Laios' Gruppe im Dungeon zu einer wichtigen Quelle von Hilfe und Informationen."
+      }
+    },
+    "character-leed": {
+      "en": {
+        "n": 36,
+        "title": "Leed",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Orc · Young warrior",
+        "general": "The courageous, outspoken and capable younger sister of the orc chief Zon represents the younger generation of her community.",
+        "nuances": "Her interactions with Marcille and the other adventurers highlight cultural differences, including contrasting ideas about appearance and beauty.",
+        "note": "She assists Laios's party during its struggles in the dungeon and helps establish cooperation between orcs and other peoples."
+      },
+      "de": {
+        "n": 36,
+        "title": "Leed",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ork · Junge Kriegerin",
+        "general": "Die mutige, direkte und fähige jüngere Schwester des Orkoberhaupts Zon vertritt die jüngere Generation ihrer Gemeinschaft.",
+        "nuances": "Ihre Begegnungen mit Marcille und den anderen Abenteurern verdeutlichen kulturelle Unterschiede, darunter verschiedene Vorstellungen von Aussehen und Schönheit.",
+        "note": "Sie hilft Laios' Gruppe bei ihren Schwierigkeiten im Dungeon und trägt zur Zusammenarbeit zwischen Orks und anderen Völkern bei."
+      }
+    },
+    "character-doni": {
+      "en": {
+        "n": 37,
+        "title": "Doni",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Tall-man · Novice adventurer",
+        "general": "An inexperienced but well-intentioned young adventurer exploring the upper dungeon floors with Fionil. He encounters Laios's party during their expedition.",
+        "nuances": "He represents ordinary beginners struggling to survive the risks of dungeon exploration rather than exceptional heroes.",
+        "note": "His reactions to the experienced party's unconventional practices provide a contrast to Laios's approach to adventuring."
+      },
+      "de": {
+        "n": 37,
+        "title": "Doni",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Tallman · Unerfahrener Abenteurer",
+        "general": "Ein unerfahrener, aber gutwilliger junger Abenteurer, der mit Fionil die oberen Ebenen des Dungeons erkundet. Während ihrer Expedition begegnet er Laios' Gruppe.",
+        "nuances": "Er steht für gewöhnliche Anfänger, die mit den Risiken der Dungeon-Erkundung ringen, statt für außergewöhnliche Helden.",
+        "note": "Seine Reaktionen auf die unkonventionellen Methoden der erfahrenen Gruppe bilden einen Kontrast zu Laios' Art des Abenteurertums."
+      }
+    },
+    "character-fionil": {
+      "en": {
+        "n": 38,
+        "title": "Fionil",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Novice adventuring mage",
+        "general": "A cheerful, inquisitive but inexperienced elf mage travelling with Doni. She relies on her magical education to navigate the dungeon.",
+        "nuances": "Her relative optimism and inexperience contrast with Marcille's more seasoned, anxious approach.",
+        "note": "Her experiences with Doni illustrate how difficult dungeon exploration can be for beginning adventurers."
+      },
+      "de": {
+        "n": 38,
+        "title": "Fionil",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Elf · Unerfahrene Abenteurermagierin",
+        "general": "Eine fröhliche, neugierige, aber unerfahrene Elfenmagierin, die mit Doni unterwegs ist. Bei der Erkundung des Dungeons stützt sie sich auf ihre magische Ausbildung.",
+        "nuances": "Ihr vergleichsweiser Optimismus und ihre Unerfahrenheit stehen im Gegensatz zu Marcilles erfahrenerer, besorgter Art.",
+        "note": "Ihre Erlebnisse mit Doni zeigen, wie schwierig die Erkundung eines Dungeons für unerfahrene Abenteurer sein kann."
+      }
+    },
+    "character-kensuke": {
+      "en": {
+        "n": 40,
+        "title": "Kensuke",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Living sword · Living Armour mollusc",
+        "general": "A small Living Armour creature inhabiting Laios's sword after the encounter with the animated armour. Its presence becomes visible when the sword's hilt is opened.",
+        "nuances": "It reacts to nearby monsters, sometimes serving as an organic warning system. Laios treats it with fascination and affection.",
+        "note": "Throughout the story the sword remains associated with Laios's unusual approach to monsters, although the creature's own instincts do not always align with his intentions."
+      },
+      "de": {
+        "n": 40,
+        "title": "Kensuke",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Lebendes Schwert · Weichtier einer Lebenden Rüstung",
+        "general": "Ein kleines Wesen aus einer Lebenden Rüstung, das nach der Begegnung mit den belebten Rüstungen in Laios' Schwert lebt. Beim Öffnen des Schwertgriffs wird seine Anwesenheit sichtbar.",
+        "nuances": "Es reagiert auf Monster in der Nähe und dient mitunter als organisches Warnsystem. Laios begegnet ihm mit Faszination und Zuneigung.",
+        "note": "Im Verlauf der Geschichte bleibt das Schwert mit Laios' ungewöhnlichem Umgang mit Monstern verbunden, auch wenn die Instinkte des Wesens nicht immer seinen Absichten entsprechen."
+      }
+    },
+    "character-red-dragon": {
+      "en": {
+        "n": 41,
+        "title": "Red Dragon",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dragon · Dungeon apex predator",
+        "general": "The enormous, red-scaled, fire-breathing dragon whose swallowing of Falin initiates the central adventure. It is a fearsome predator of the dungeon's middle levels.",
+        "nuances": "Its feeding habits, periods of dormancy and devastating fire force Laios's party to devise a carefully coordinated strategy.",
+        "note": "The party defeats it through a combination of planning and teamwork. Its flesh and remains are then used in Marcille's attempt to resurrect Falin."
+      },
+      "de": {
+        "n": 41,
+        "title": "Red Dragon",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Drache · Spitzenprädator des Dungeons",
+        "general": "Der gewaltige, rot geschuppte, feuerspeiende Drache, der Falin verschlingt und damit das zentrale Abenteuer auslöst. Er ist ein gefürchteter Räuber der mittleren Dungeon-Ebenen.",
+        "nuances": "Seine Ernährungsgewohnheiten, Ruhephasen und sein verheerendes Feuer zwingen Laios' Gruppe zu einer sorgfältig abgestimmten Strategie.",
+        "note": "Die Gruppe besiegt ihn durch Planung und Zusammenarbeit. Anschließend verwendet Marcille sein Fleisch und seine Überreste für den Versuch, Falin wiederzubeleben."
+      }
+    },
+    "character-walking-mushroom": {
+      "en": {
+        "n": 42,
+        "title": "Walking Mushroom",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Walking mushroom",
+        "general": "A small, spotted dungeon mushroom that moves on two little legs. It is among the iconic creatures Laios's party cooks early in the story.",
+        "nuances": "Although ordinary adventurers may not consider it food, Senshi prepares it as part of a nourishing meal alongside other dungeon ingredients.",
+        "note": "It becomes a memorable example of the series' playful exploration of ecosystems and cuisine."
+      },
+      "de": {
+        "n": 42,
+        "title": "Walking Mushroom",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Laufender Pilz",
+        "general": "Ein kleiner, gefleckter Dungeon-Pilz, der sich auf zwei winzigen Beinen fortbewegt. Er gehört zu den ikonischen Wesen, die Laios' Gruppe früh in der Geschichte zubereitet.",
+        "nuances": "Obwohl gewöhnliche Abenteurer ihn kaum als Nahrung betrachten, bereitet Senshi ihn mit anderen Dungeon-Zutaten zu einer nahrhaften Mahlzeit zu.",
+        "note": "Er wird zu einem einprägsamen Beispiel für die spielerische Auseinandersetzung der Serie mit Ökosystemen und Küche."
+      }
+    },
+    "character-living-armor": {
+      "en": {
+        "n": 43,
+        "title": "Living Armor",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Living Armour colony",
+        "general": "Apparently empty suits of knightly armour that seem haunted, but are actually moved by colonies of small, mollusc-like creatures living inside them.",
+        "nuances": "Discovering their biological nature allows Laios and Senshi to approach them as edible creatures rather than supernatural armour.",
+        "note": "One of the organisms associated with these suits later inhabits Laios's sword, Kensuke."
+      },
+      "de": {
+        "n": 43,
+        "title": "Living Armor",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Kolonie der Lebenden Rüstungen",
+        "general": "Scheinbar leere Ritterrüstungen, die wie von Geistern besessen wirken, tatsächlich aber von Kolonien kleiner, weichtierartiger Wesen im Inneren bewegt werden.",
+        "nuances": "Die Entdeckung ihrer biologischen Natur ermöglicht es Laios und Senshi, sie als essbare Lebewesen statt als übernatürliche Rüstungen zu betrachten.",
+        "note": "Eines der mit diesen Rüstungen verbundenen Lebewesen bewohnt später Laios' Schwert Kensuke."
+      }
+    },
+    "character-kelpie": {
+      "en": {
+        "n": 44,
+        "title": "Kelpie",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Aquatic horse",
+        "general": "A dangerous horse-like aquatic creature with a wet, vegetation-like mane. It lures riders onto its back before dragging them into the water.",
+        "nuances": "Senshi's familiarity with a kelpie illustrates that even a seemingly friendly monster can retain dangerous instincts. The encounter challenges his assumptions about nature.",
+        "note": "The episode explores the ecology of the dungeon's waterways and the limits of human understanding of monster behaviour."
+      },
+      "de": {
+        "n": 44,
+        "title": "Kelpie",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Wasserpferd",
+        "general": "Ein gefährliches pferdeartiges Wasserwesen mit nasser, pflanzenähnlicher Mähne. Es lockt Reiter auf seinen Rücken, bevor es sie ins Wasser zieht.",
+        "nuances": "Senshis Vertrautheit mit einem Kelpie zeigt, dass selbst ein scheinbar freundliches Monster gefährliche Instinkte behalten kann. Die Begegnung stellt seine Annahmen über die Natur infrage.",
+        "note": "Die Episode behandelt die Ökologie der Dungeon-Gewässer und die Grenzen des menschlichen Verständnisses für das Verhalten von Monstern."
+      }
+    },
+    "character-dryad": {
+      "en": {
+        "n": 45,
+        "title": "Dryad",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Plant monster · Dryad",
+        "general": "Plant-like dungeon creatures with humanoid features associated with flowers, pollen and fruit. Their pollen can interfere with adventurers' senses and combat abilities.",
+        "nuances": "Senshi turns edible parts of the plants into dishes resembling familiar vegetable preparations.",
+        "note": "The encounter illustrates Laios's curiosity about the distinction between animal-like and plant-like monsters."
+      },
+      "de": {
+        "n": 45,
+        "title": "Dryad",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Pflanzenmonster · Dryade",
+        "general": "Pflanzenartige Dungeon-Wesen mit menschenähnlichen Zügen, die mit Blüten, Pollen und Früchten verbunden sind. Ihre Pollen können die Sinne und Kampffähigkeiten von Abenteurern beeinträchtigen.",
+        "nuances": "Senshi verarbeitet essbare Pflanzenteile zu Gerichten, die an vertraute Gemüsezubereitungen erinnern.",
+        "note": "Die Begegnung zeigt Laios' Neugier auf die Unterscheidung zwischen tier- und pflanzenartigen Monstern."
+      }
+    },
+    "character-undine": {
+      "en": {
+        "n": 46,
+        "title": "Undine",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Water elemental · Spirit",
+        "general": "A dangerous water spirit formed by magical organisms in water rich in mana. It attacks using powerful jets of water.",
+        "nuances": "The encounter creates a serious crisis for Laios's party and brings them into contact with Tansu's research group.",
+        "note": "The party's understanding of magic and Senshi's practical ingenuity help neutralise the threat and demonstrate the biological perspective of the series."
+      },
+      "de": {
+        "n": 46,
+        "title": "Undine",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Wasserelementar · Wassergeist",
+        "general": "Ein gefährlicher Wassergeist, der aus magischen Organismen in manareichem Wasser entsteht. Er greift mit kräftigen Wasserstrahlen an.",
+        "nuances": "Die Begegnung führt zu einer ernsten Krise für Laios' Gruppe und bringt sie mit Tansus Forschungsteam zusammen.",
+        "note": "Das Magiewissen der Gruppe und Senshis praktischer Einfallsreichtum helfen, die Gefahr zu überwinden, und verdeutlichen die biologische Perspektive der Serie."
+      }
+    },
+    "character-golem": {
+      "en": {
+        "n": 47,
+        "title": "Golem",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Construct · Earth guardian and vegetable garden",
+        "general": "A magically animated guardian made from earth and stone. Senshi cultivates fresh vegetables in the soil of the golems, creating a source of produce within the dungeon.",
+        "nuances": "His unconventional use of golems reflects a practical philosophy of living in balance with the dungeon environment.",
+        "note": "The golems provide a memorable example of ecological cycles, resource management and agriculture within the setting."
+      },
+      "de": {
+        "n": 47,
+        "title": "Golem",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Konstrukt · Erdwächter und Gemüsegarten",
+        "general": "Ein magisch belebter Wächter aus Erde und Stein. Senshi baut in der Erde der Golems frisches Gemüse an und schafft so eine Nahrungsquelle im Dungeon.",
+        "nuances": "Seine unkonventionelle Nutzung der Golems spiegelt eine praktische Philosophie des Lebens im Einklang mit der Dungeon-Umwelt wider.",
+        "note": "Die Golems sind ein einprägsames Beispiel für ökologische Kreisläufe, Ressourcenmanagement und Landwirtschaft in dieser Welt."
+      }
+    },
+    "character-siren": {
+      "en": {
+        "n": 48,
+        "title": "Siren",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Winged singer",
+        "general": "A winged creature associated with underground waters whose enchanting song can influence adventurers and draw them into danger.",
+        "nuances": "Preventing exposure to its song is an important defence. Laios's unusual fascination with its singing produces one of the party's comic encounters.",
+        "note": "The episode turns the creature's song into a challenge of knowledge and survival during the expedition to rescue Falin."
+      },
+      "de": {
+        "n": 48,
+        "title": "Siren",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Monster · Geflügelte Sängerin",
+        "general": "Ein geflügeltes Wesen aus dem Umfeld unterirdischer Gewässer, dessen bezaubernder Gesang Abenteurer beeinflussen und in Gefahr locken kann.",
+        "nuances": "Sich vor seinem Gesang zu schützen ist eine wichtige Verteidigung. Laios' ungewöhnliche Faszination für die Gesänge sorgt für eine komische Begegnung der Gruppe.",
+        "note": "Die Episode macht den Gesang während der Expedition zur Rettung Falins zu einer Herausforderung für Wissen und Überleben."
+      }
     }
   }
 }
