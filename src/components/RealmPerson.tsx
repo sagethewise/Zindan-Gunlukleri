@@ -1,5 +1,5 @@
 import CharacterSheetReader from "./CharacterSheetReader";
-import {sheetProfile} from "@/lib/character-sheet";
+import {sheetProfile,hasSheetDetails} from "@/lib/character-sheet";
 import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
 import {SpoilerAlert} from "./WorldTimeline";
@@ -16,7 +16,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const person=characters(world,locale).find(p=>p.slug===slug);
  const sheet=sheetProfile(world,slug);
- if(locale==="tr"&&sheet){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}/>;}
+ if(sheet&&hasSheetDetails(world,slug,locale)){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} locale={locale} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}/>;}
  if(!person)return null;
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
  const protect=isSpoiler(hub+"/"+slug);

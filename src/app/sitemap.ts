@@ -1,4 +1,4 @@
-import {sheetProfile} from "@/lib/character-sheet";
+import {sheetProfile,sheetLanguages} from "@/lib/character-sheet";
 import {hogwartsNewSlugs} from "@/lib/hogwarts-content";
 import {allHubs} from "@/lib/game-hubs";
 import type {MetadataRoute} from "next";
@@ -37,7 +37,7 @@ export default function sitemap():MetadataRoute.Sitemap{
  }
  for(const suffix of new Set(suffixes)){
   const parts=suffix.split("/");const sheet=sheetProfile(parts[parts.length-2],parts[parts.length-1]);
-  const available=sheet&&!sheet.existing||suffix.startsWith("/hub/fantastik/harry-potter/")&&hogwartsNewSlugs.some(slug=>suffix.endsWith("/"+slug))?locales.filter(l=>l==="tr"):locales;
+  const available=sheet?sheetLanguages(parts[parts.length-2],parts[parts.length-1]):suffix.startsWith("/hub/fantastik/harry-potter/")&&hogwartsNewSlugs.some(slug=>suffix.endsWith("/"+slug))?locales.filter(l=>l==="tr"):locales;
   const languages={...Object.fromEntries(available.map(l=>[l,origin+universePaths[l]+suffix])),"x-default":origin+universePaths.tr+suffix};
   for(const l of available)pages.push({url:origin+universePaths[l]+suffix,alternates:{languages}});
  }

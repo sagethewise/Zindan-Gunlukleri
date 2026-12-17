@@ -1,4 +1,4 @@
-import {characterCardsFor,sheetProfile,shortCharacterSummary} from "@/lib/character-sheet";
+import {characterCardsFor,sheetProfile,shortCharacterSummary,sheetLanguages} from "@/lib/character-sheet";
 import {characters} from "@/lib/realm-characters";
 import {portraitFor} from "@/lib/universe-media";
 import LorePager from "./LorePager";
@@ -66,7 +66,7 @@ function story(locale:Locale,world:string,slug:string){
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
  const sheet=sheetProfile(world,slug);
- if(sheet)return pageMetadata({title:sheet.title+" | "+guide(world,locale).name,description:shortCharacterSummary(world,slug,locale),locale,path:a.href,languages:Object.fromEntries((sheet.existing?["tr","en","de"] as const:["tr"] as const).map(l=>[l,guide(world,l).base+"/"+slug])),image:portraitFor(world,slug)});
+ if(sheet)return pageMetadata({title:sheet.title+" | "+guide(world,locale).name,description:shortCharacterSummary(world,slug,locale),locale,path:a.href,languages:Object.fromEntries(sheetLanguages(world,slug).map(l=>[l,guide(world,l).base+"/"+slug])),image:portraitFor(world,slug)});
  const middle=world==="lord-of-the-rings"?middleEarthArticle(locale,slug):undefined;
  if(middle)return {...pageMetadata({title:middle.seo,description:isSpoiler(a.href)?({tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):middle.description,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/fantastik/lord-of-the-rings/"+slug])),image:a.image}),title:{absolute:middle.seo}};
  const hp=world==="harry-potter"&&locale==="tr"?hogwartsArticle(slug):undefined;

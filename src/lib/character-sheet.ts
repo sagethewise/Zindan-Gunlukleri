@@ -1,4 +1,5 @@
 import data from "./character-sheet-index.json";
+import translated from "./character-sheet-translated-summaries.json";
 import type {Locale} from "./i18n";
 import {portraitFor} from "./universe-media";
 import {isSpoiler} from "./spoilers";
@@ -7,6 +8,11 @@ export type CharacterCardData={slug:string;title:string;summary:string;href:stri
 const index:Record<string,SheetProfile[]>=data;
 export const sheetProfiles=(world:string)=>index[world]??[];
 export const sheetProfile=(world:string,slug:string)=>sheetProfiles(world).find(p=>p.slug===slug);
+// Only complete, reviewed localized detail records are listed here. Existing legacy routes stay available.
+const translatedSummaries:Record<string,Record<string,Partial<Record<Locale,string>>>>=translated;
+export const hasSheetDetails=(world:string,slug:string,locale:Locale)=>!!sheetProfile(world,slug)&&(locale==="tr"||!!translatedSummaries[world]?.[slug]?.[locale]);
+export const sheetProfilesForLocale=(world:string,locale:Locale)=>sheetProfiles(world).filter(p=>hasSheetDetails(world,p.slug,locale));
+export const sheetLanguages=(world:string,slug:string):Locale[]=>{const p=sheetProfile(world,slug);return (["tr","en","de"] as Locale[]).filter(l=>p&&(hasSheetDetails(world,slug,l)||p.existing))};
 const legacyGroups=new Set(["character-ucuncu-goz","character-hien-ve-benichidori","character-fleki-ve-ekibi","character-zon-ve-leed"]);
 const localized:Record<string,[string,string]>={
  "character-harry":["A young wizard discovering the wizarding world at Hogwarts.","Ein junger Zauberer, der in Hogwarts die magische Welt entdeckt."],
@@ -66,10 +72,10 @@ const localized:Record<string,[string,string]>={
  "character-izutsumi":["An agile and independent young fighter.","Eine wendige und unabhängige junge Kämpferin."],
 };
 const fallback:Record<Locale,string>={tr:"Karakterin dünyadaki yeri ve hikâyesine dair profil.",en:"Explore the character's background and place in the story.",de:"Entdecke den Hintergrund und die Rolle der Figur in der Geschichte."};
-export function shortCharacterSummary(world:string,slug:string,locale:Locale){const p=sheetProfile(world,slug);return locale==="tr"?p?.summary??fallback.tr:localized[slug]?.[locale==="en"?0:1]??fallback[locale]}
+export function shortCharacterSummary(world:string,slug:string,locale:Locale){const p=sheetProfile(world,slug);return locale==="tr"?p?.summary??fallback.tr:translatedSummaries[world]?.[slug]?.[locale]??localized[slug]?.[locale==="en"?0:1]??fallback[locale]}
 export function characterCardsFor(world:string,locale:Locale,hub:string,legacy:{slug:string;title:string}[]):CharacterCardData[]{
- const sheets=sheetProfiles(world);
- const source=locale==="tr"&&sheets.length?[...sheets,...legacy.filter(p=>!sheets.some(s=>s.slug===p.slug)&&!legacyGroups.has(p.slug))]:legacy;
+ const sheets=sheetProfilesForLocale(world,locale);
+ const source=sheets.length?[...sheets,...legacy.filter(p=>!sheets.some(s=>s.slug===p.slug)&&(locale!=="tr"||!legacyGroups.has(p.slug)))]:legacy;
  return source.map(p=>{
  const sheet=sheetProfile(world,p.slug);const href=hub+"/"+p.slug;
  return {slug:p.slug,title:sheet?.title??p.title,summary:shortCharacterSummary(world,p.slug,locale),href,image:portraitFor(world,p.slug),spoiler:sheet?.spoiler??isSpoiler(href)};

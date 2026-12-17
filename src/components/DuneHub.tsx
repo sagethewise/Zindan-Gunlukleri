@@ -1,4 +1,4 @@
-import {characterCardsFor,sheetProfiles,sheetProfile,shortCharacterSummary} from "@/lib/character-sheet";
+import {characterCardsFor,sheetProfilesForLocale,sheetProfile,shortCharacterSummary,hasSheetDetails,sheetLanguages} from "@/lib/character-sheet";
 import CharacterSheetReader from "./CharacterSheetReader";
 import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
@@ -121,7 +121,7 @@ const extra=[
 ];
 import {profiles,articleSlugs,metadataFor,sources,storyTypes} from "./dune-registry";
 import {biography} from "./dune-bios";
-export const duneSlugs=(locale:Locale)=>[...new Set([...articleSlugs,...profiles(locale).map(p=>p.slug),...(locale==="tr"?sheetProfiles("dune").map(p=>p.slug):[])])];
+export const duneSlugs=(locale:Locale)=>[...new Set([...articleSlugs,...profiles(locale).map(p=>p.slug),...sheetProfilesForLocale("dune",locale).map(p=>p.slug)])];
 export const slugs=duneSlugs("tr");
 function reference(locale:Locale,slug:string){
  return profiles(locale).find(p=>p.slug===slug);
@@ -157,7 +157,7 @@ export function DuneHub({locale}:{locale:Locale}){
 }
 export function storyInfo(locale:Locale,slug:string){
  const sheet=sheetProfile("dune",slug);
- if(sheet&&(locale==="tr"||sheet.existing))return pageMetadata({title:sheet.title+" | Dune",description:shortCharacterSummary("dune",slug,locale),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((sheet.existing?["tr","en","de"] as const:["tr"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)});
+ if(sheet&&sheetLanguages("dune",slug).includes(locale))return pageMetadata({title:sheet.title+" | Dune",description:shortCharacterSummary("dune",slug,locale),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries(sheetLanguages("dune",slug).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)});
  const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
  return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?({tr:"Hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
@@ -165,7 +165,7 @@ export function storyInfo(locale:Locale,slug:string){
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale);
  const p=profiles(locale).find(x=>x.slug===slug);
- if(locale==="tr"&&sheetProfile("dune",slug)){const members=profiles(locale),bio=p?biography(slug,locale):undefined;return <CharacterSheetReader world="dune" slug={slug} hub={base(locale)} related={[...(p?.links??[]).flatMap(id=>members.filter(m=>m.slug===id).map(m=>({href:base(locale)+"/"+m.slug,title:m.title}))),...(p?.books??[]).flatMap(i=>all[i]?[{href:base(locale)+"/"+all[i].slug,title:all[i].title}]:[])]} legacy={p?[p.body,bio?.story??"",bio?.spoiler??""]:[]}/>;}
+ if(hasSheetDetails("dune",slug,locale)){const members=profiles(locale),bio=p?biography(slug,locale):undefined;return <CharacterSheetReader world="dune" slug={slug} hub={base(locale)} locale={locale} related={[...(p?.links??[]).flatMap(id=>members.filter(m=>m.slug===id).map(m=>({href:base(locale)+"/"+m.slug,title:m.title}))),...(p?.books??[]).flatMap(i=>all[i]?[{href:base(locale)+"/"+all[i].slug,title:all[i].title}]:[])]} legacy={p?[p.body,bio?.story??"",bio?.spoiler??""]:[]}/>;}
  if(p){
  const hub=base(locale),t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const members=profiles(locale),bio=biography(slug,locale);
