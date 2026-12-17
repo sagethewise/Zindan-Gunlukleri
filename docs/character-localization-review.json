@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96 and Middle-earth 16/111 profiles complete in EN/DE; one alternative form translated. Remaining profiles pending. Targeted editorial corrections, no comprehensive canon review.",
+  "scope": "Hogwarts 96/96 and Middle-earth 32/111 profiles complete in EN/DE; one alternative form translated. Other profiles pending. Targeted editorial corrections, no comprehensive canon review.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -145,9 +145,12 @@
   ],
   "progress": {
     "harry-potter": 96,
-    "lord-of-the-rings": 16
+    "lord-of-the-rings": 32
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
+  ],
+  "middleEarthSet2Notes": [
+    "Distinguished book and film details for Éomer, Haldir and the Mouth of Sauron; qualified unidentified origins and uncertain fates."
   ]
 }

@@ -449,6 +449,70 @@
     "character-sauron": {
       "en": "An ancient dark power of Middle-earth.",
       "de": "Eine uralte dunkle Macht Mittelerdes."
+    },
+    "character-merry": {
+      "en": "A cheerful, curious hobbit of the Shire.",
+      "de": "Ein fröhlicher, neugieriger Hobbit aus dem Auenland."
+    },
+    "character-pippin": {
+      "en": "An energetic young hobbit from the Shire.",
+      "de": "Ein lebensfroher junger Hobbit aus dem Auenland."
+    },
+    "character-faramir": {
+      "en": "A thoughtful commander of Gondor.",
+      "de": "Ein nachdenklicher Heerführer Gondors."
+    },
+    "character-eomer": {
+      "en": "A brave mounted warrior of Rohan.",
+      "de": "Ein mutiger Reiterkrieger Rohans."
+    },
+    "character-denethor": {
+      "en": "The authoritative Steward of Gondor.",
+      "de": "Der autoritäre Truchsess von Gondor."
+    },
+    "character-treebeard": {
+      "en": "The ancient and patient Ent of Fangorn.",
+      "de": "Der uralte, geduldige Ent von Fangorn."
+    },
+    "character-haldir": {
+      "en": "An Elf guarding the forests of Lothlórien.",
+      "de": "Ein Elb, der die Wälder Lothlóriens bewacht."
+    },
+    "character-celeborn": {
+      "en": "The respected Elven lord of Lothlórien.",
+      "de": "Der angesehene Elbenherr von Lothlórien."
+    },
+    "character-grima-wormtongue": {
+      "en": "The mysterious adviser at Rohan's court.",
+      "de": "Der geheimnisvolle Berater am Hof Rohans."
+    },
+    "character-witch-king-of-angmar": {
+      "en": "The feared leader of the Nazgûl.",
+      "de": "Der gefürchtete Anführer der Nazgûl."
+    },
+    "character-lurtz": {
+      "en": "An Uruk-hai warrior from the film adaptation.",
+      "de": "Ein Uruk-hai-Krieger aus der Verfilmung."
+    },
+    "character-gothmog": {
+      "en": "One of Mordor's military commanders.",
+      "de": "Einer der Heerführer Mordors."
+    },
+    "character-tom-bombadil": {
+      "en": "A mysterious forest dweller known for his songs.",
+      "de": "Ein geheimnisvoller Waldbewohner, bekannt für seine Lieder."
+    },
+    "character-glorfindel": {
+      "en": "An ancient and powerful Elven warrior.",
+      "de": "Ein uralter und mächtiger Elbenkrieger."
+    },
+    "character-rosie-cotton": {
+      "en": "A warm-hearted hobbit from the Shire.",
+      "de": "Eine warmherzige Hobbitfrau aus dem Auenland."
+    },
+    "character-mouth-of-sauron": {
+      "en": "The mysterious emissary of the Black Land.",
+      "de": "Der geheimnisvolle Gesandte des Schwarzen Landes."
     }
   }
 }

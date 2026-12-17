@@ -2713,6 +2713,390 @@
         "nuances": "Anders als das riesige flammende Auge in den Filmen deuten die Bücher eine furchterregende leibliche Gestalt in Barad-dûr in Mordor an, mit vier Fingern an einer Hand. Sein Wille ist von der Sehnsucht nach Ordnung und absoluter Kontrolle geprägt.",
         "note": "Am Ende des Zweiten Zeitalters besiegt, verliert er den Ring, als Isildur ihn von seiner Hand schneidet. Im Dritten Zeitalter gewinnt er allmählich seine Kraft zurück. Mit der Vernichtung des Einen Rings am Schicksalsberg verliert sein Geist dauerhaft seine Macht und wird zu einem kraftlosen Schatten, den der Wind zerstreut."
       }
+    },
+    "character-merry": {
+      "en": {
+        "n": 17,
+        "title": "Merry Brandybuck",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Knight of Rohan",
+        "general": "Meriadoc Brandybuck is Frodo's intelligent, resourceful and courageous cousin. One of the Fellowship's four hobbits, he is generally the more sensible partner in his and Pippin's mischief.",
+        "nuances": "He knows the Shire's maps and plants, particularly pipe-weed. He swears allegiance to King Théoden of Rohan, earning the name Holdwine and the honour of knighthood.",
+        "note": "With Pippin he helps persuade Treebeard and the Ents to attack Isengard. Riding secretly into battle with Éowyn at the Pelennor Fields, he strikes the Witch-king from behind with his Barrow-blade, breaking the enchantment that protects him and enabling victory."
+      },
+      "de": {
+        "n": 17,
+        "title": "Merry Brandybuck",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Ritter von Rohan",
+        "general": "Meriadoc Brandybock ist Frodos kluger, einfallsreicher und mutiger Vetter. Als einer der vier Hobbits der Ringgemeinschaft ist er bei seinen Streichen mit Pippin meist der besonnenere Partner.",
+        "nuances": "Er kennt die Karten und Pflanzen des Auenlandes, insbesondere Pfeifenkraut. Er schwört König Théoden von Rohan die Treue und erhält den Namen Holdwine sowie die Ritterwürde.",
+        "note": "Mit Pippin hilft er, Baumbart und die Ents zum Angriff auf Isengart zu bewegen. Heimlich reitet er mit Éowyn in die Schlacht auf den Pelennor-Feldern und trifft den Hexenkönig von hinten mit seiner Klinge aus den Hügelgräbern. Damit bricht er dessen Schutzzauber und ermöglicht den Sieg."
+      }
+    },
+    "character-pippin": {
+      "en": {
+        "n": 18,
+        "title": "Pippin Took",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Guard of the Citadel of Gondor",
+        "general": "Peregrin Took is the youngest, curious and sometimes troublesome hobbit of the Fellowship. His warmth and natural courage set unexpected events in motion.",
+        "nuances": "He is famous for dropping a stone down a well in Moria and looking into the palantír at Isengard. Later he inherits the title of Thain. After drinking Ent-draught with Merry, he becomes one of the tallest hobbits in history.",
+        "note": "In Gondor he swears service to Denethor in gratitude for Boromir's sacrifice. He summons Gandalf to rescue Faramir from his father's attempt to burn him alive. At the Black Gate he proves himself by slaying a troll."
+      },
+      "de": {
+        "n": 18,
+        "title": "Pippin Took",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Wache der Zitadelle Gondors",
+        "general": "Peregrin Tuk ist der jüngste, neugierigste und bisweilen unvorsichtige Hobbit der Ringgemeinschaft. Seine Herzlichkeit und sein natürlicher Mut lösen unerwartete Ereignisse aus.",
+        "nuances": "Berühmt ist er dafür, in Moria einen Stein in einen Brunnen fallen zu lassen und in Isengart in den Palantír zu blicken. Später erbt er den Titel des Thains. Nachdem er mit Merry Enttrank getrunken hat, gehört er zu den größten Hobbits der Geschichte.",
+        "note": "In Gondor schwört er Denethor aus Dankbarkeit für Boromirs Opfer die Treue. Er holt Gandalf, um Faramir davor zu retten, von seinem Vater lebendig verbrannt zu werden. Am Schwarzen Tor beweist er sich, indem er einen Troll erschlägt."
+      }
+    },
+    "character-faramir": {
+      "en": {
+        "n": 19,
+        "title": "Faramir",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Captain of Gondor and Prince of Ithilien",
+        "general": "Denethor's younger son and Boromir's brother. Despite his father's coldness, he is a noble captain of Gondor whose wisdom, compassion and historical learning complement his military skill.",
+        "nuances": "Tolkien identifies Faramir as the character most like himself in his letters. In the book he rejects the idea of taking the Ring even if he found it by the roadside; the film instead has him take the hobbits to Osgiliath.",
+        "note": "He is gravely wounded during the defence of Gondor and rescued by Pippin and Gandalf when his despairing father attempts to burn him alive. In the Houses of Healing he falls in love with Éowyn, marries her and is made Prince of Ithilien by King Elessar."
+      },
+      "de": {
+        "n": 19,
+        "title": "Faramir",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Hauptmann von Gondor und Fürst von Ithilien",
+        "general": "Denethors jüngerer Sohn und Boromirs Bruder. Trotz der Kälte seines Vaters ist er ein edler Hauptmann Gondors, dessen Weisheit, Mitgefühl und Geschichtskenntnisse seine militärischen Fähigkeiten ergänzen.",
+        "nuances": "Tolkien bezeichnet Faramir in seinen Briefen als die Figur, die ihm selbst am ähnlichsten sei. Im Buch lehnt er es ab, den Ring an sich zu nehmen, selbst wenn er ihn am Wegesrand fände. Im Film bringt er die Hobbits dagegen nach Osgiliath.",
+        "note": "Bei der Verteidigung Gondors wird er schwer verwundet. Pippin und Gandalf retten ihn, als sein verzweifelter Vater ihn lebendig verbrennen will. In den Häusern der Heilung verliebt er sich in Éowyn, heiratet sie und wird von König Elessar zum Fürsten von Ithilien ernannt."
+      }
+    },
+    "character-eomer": {
+      "en": {
+        "n": 20,
+        "title": "Éomer",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Marshal of Rohan and later king",
+        "general": "Théoden's nephew, Éowyn's older brother and a courageous commander of the Rohirrim. Although he falls out of favour at the court under Saruman's influence, and is exiled in the film, he remains devoted to his country.",
+        "nuances": "His sword is Gúthwinë. When he first encounters Aragorn, Legolas and Gimli, he trusts them and lends them horses, a step towards renewing the alliance between Rohan and Gondor.",
+        "note": "After Théoden dies on the Pelennor Fields, Éomer becomes King of Rohan on the battlefield. He continues fighting alongside Aragorn, marries Lothíriel and ushers in a prosperous era for Rohan."
+      },
+      "de": {
+        "n": 20,
+        "title": "Éomer",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Marschall von Rohan und späterer König",
+        "general": "Théodens Neffe, Éowyns älterer Bruder und ein mutiger Befehlshaber der Rohirrim. Obwohl er am von Saruman beeinflussten Hof in Ungnade fällt und im Film verbannt wird, bleibt er seinem Land treu.",
+        "nuances": "Sein Schwert heißt Gúthwinë. Bei seiner ersten Begegnung mit Aragorn, Legolas und Gimli vertraut er ihnen und leiht ihnen Pferde, ein Schritt zur Erneuerung des Bündnisses zwischen Rohan und Gondor.",
+        "note": "Nach Théodens Tod auf den Pelennor-Feldern wird Éomer noch auf dem Schlachtfeld König von Rohan. Er kämpft weiter an Aragorns Seite, heiratet Lothíriel und leitet eine Blütezeit Rohans ein."
+      }
+    },
+    "character-denethor": {
+      "en": {
+        "n": 21,
+        "title": "Denethor",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Last ruling Steward of Gondor",
+        "general": "Father of Boromir and Faramir, a proud and perceptive Steward charged with defending Minas Tirith. Although he appears arrogant and harsh, he bears a tremendous burden in protecting his people.",
+        "nuances": "He openly favours Boromir and disparages Faramir for his association with Gandalf. He descends from the Númenóreans and in his youth competes with Thorongil, Aragorn's assumed identity.",
+        "note": "Secretly using the palantír of Minas Tirith, he sees overwhelming enemy forces presented to him by Sauron and descends into despair. After Boromir's death, he attempts to end both his own and Faramir's lives on a funeral pyre, but Faramir is rescued."
+      },
+      "de": {
+        "n": 21,
+        "title": "Denethor",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Letzter regierender Truchsess Gondors",
+        "general": "Vater Boromirs und Faramirs, ein stolzer, scharfsinniger Truchsess, der Minas Tirith verteidigt. Obwohl er hochmütig und hart erscheint, trägt er eine gewaltige Last beim Schutz seines Volkes.",
+        "nuances": "Er bevorzugt Boromir offen und verachtet Faramir wegen dessen Nähe zu Gandalf. Er stammt von den Númenórern ab und rivalisiert in seiner Jugend mit Thorongil, Aragorns Decknamen.",
+        "note": "Heimlich benutzt er den Palantír von Minas Tirith, sieht die ihm von Sauron gezeigte gewaltige Übermacht und verfällt in Verzweiflung. Nach Boromirs Tod versucht er, sein eigenes und Faramirs Leben auf einem Scheiterhaufen zu beenden, doch Faramir wird gerettet."
+      }
+    },
+    "character-treebeard": {
+      "en": {
+        "n": 22,
+        "title": "Treebeard",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ent · Shepherd of the forest (Fangorn)",
+        "general": "One of Middle-earth's oldest living beings, a giant shepherd of trees dwelling in Fangorn Forest. He speaks slowly, dislikes haste and carries memories spanning centuries.",
+        "nuances": "For millennia he has searched for the lost Entwives. He prefers neutrality in wars until he witnesses Saruman's ruthless destruction of his trees.",
+        "note": "After hearing Merry and Pippin's news and seeing the devastation himself, he convenes the Entmoot and marches on Isengard. The Ents break the dams and flood the stronghold, ending Saruman's power there."
+      },
+      "de": {
+        "n": 22,
+        "title": "Treebeard",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ent · Hirte des Waldes (Fangorn)",
+        "general": "Eines der ältesten lebenden Wesen Mittelerdes, ein riesiger Baumhirte, der im Fangornwald lebt. Er spricht langsam, lehnt Hast ab und bewahrt Erinnerungen aus vielen Jahrhunderten.",
+        "nuances": "Seit Jahrtausenden sucht er die verschwundenen Entfrauen. In Kriegen bleibt er lieber neutral, bis er Sarumans rücksichtslose Zerstörung seiner Bäume erlebt.",
+        "note": "Nach Merrys und Pippins Nachrichten und dem Anblick der Verwüstung beruft er das Entthing ein und zieht gegen Isengart. Die Ents brechen die Dämme und überfluten die Festung, wodurch Sarumans Macht dort endet."
+      }
+    },
+    "character-haldir": {
+      "en": {
+        "n": 23,
+        "title": "Haldir",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elven border guard · Lothlórien",
+        "general": "An agile Elven scout who guards Lothlórien's borders with his brothers Rúmil and Orophin. He welcomes the Fellowship into the forest and guides them blindfolded to Caras Galadhon.",
+        "nuances": "Unlike many of the woodland Elves, he speaks Westron, the Common Speech, fluently and has some contact with the world beyond the forest.",
+        "note": "In Peter Jackson's adaptation he leads an Elven contingent to Helm's Deep and dies there. In Tolkien's books he never goes to Helm's Deep, and his later fate is not recorded in detail."
+      },
+      "de": {
+        "n": 23,
+        "title": "Haldir",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elbischer Grenzwächter · Lothlórien",
+        "general": "Ein wendiger elbischer Kundschafter, der mit seinen Brüdern Rúmil und Orophin die Grenzen Lothlóriens bewacht. Er nimmt die Ringgemeinschaft im Wald auf und führt sie mit verbundenen Augen nach Caras Galadhon.",
+        "nuances": "Anders als viele Waldelben spricht er Westron, die Gemeinsame Sprache, fließend und hat gewisse Kontakte zur Welt außerhalb des Waldes.",
+        "note": "In Peter Jacksons Verfilmung führt er eine Elbentruppe nach Helms Klamm und stirbt dort. In Tolkiens Büchern reist er nicht nach Helms Klamm; sein späteres Schicksal wird nicht näher geschildert."
+      }
+    },
+    "character-celeborn": {
+      "en": {
+        "n": 24,
+        "title": "Celeborn",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sindarin Elf · Lord of Lothlórien",
+        "general": "Galadriel's husband, an ancient and wise Elven lord associated with Doriath. Together with her he rules the golden forest of Lothlórien.",
+        "nuances": "He has witnessed wars across Middle-earth since the Second Age. Although his memory of Doriath's destruction makes him wary of Dwarves, he comes to show respect for Gimli.",
+        "note": "During Sauron's downfall his forces assault Dol Guldur and cleanse the forest. After Galadriel departs West, he remains for a time in East Lórien and Rivendell before eventually sailing West, though the date is unknown."
+      },
+      "de": {
+        "n": 24,
+        "title": "Celeborn",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sindar-Elb · Herr von Lothlórien",
+        "general": "Galadriels Gemahl, ein uralter, weiser Elbenherr, der mit Doriath verbunden ist. Gemeinsam mit ihr regiert er den Goldenen Wald Lothlórien.",
+        "nuances": "Seit dem Zweiten Zeitalter erlebt er Kriege in ganz Mittelerde. Obwohl ihn die Erinnerung an Doriaths Zerstörung den Zwergen gegenüber misstrauisch macht, lernt er Gimli zu achten.",
+        "note": "Bei Saurons Sturz greifen seine Truppen Dol Guldur an und reinigen den Wald. Nach Galadriels Abreise in den Westen bleibt er eine Zeit lang in Ost-Lórien und Bruchtal, bevor auch er in den Westen segelt; der genaue Zeitpunkt ist unbekannt."
+      }
+    },
+    "character-grima-wormtongue": {
+      "en": {
+        "n": 25,
+        "title": "Gríma Wormtongue",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Saruman's spy",
+        "general": "Chief adviser to King Théoden of Rohan, a pale, calculating manipulator whose poisonous words weaken the king and leave the kingdom vulnerable to Isengard.",
+        "nuances": "He expects power as a reward from Saruman, as well as possession of Éowyn, whom he secretly desires. His name evokes the Old English word for a mask.",
+        "note": "Banished from Rohan, he seeks refuge with Saruman. In the books, unable to endure his master's final cruelty in the Shire, he cuts Saruman's throat and is killed by hobbit archers while fleeing. In the extended film adaptation he dies at Orthanc."
+      },
+      "de": {
+        "n": 25,
+        "title": "Gríma Wormtongue",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Sarumans Spion",
+        "general": "Der oberste Ratgeber König Théodens, ein blasser, berechnender Manipulator, dessen giftige Worte den König schwächen und Rohan gegenüber Isengart verwundbar machen.",
+        "nuances": "Er erwartet von Saruman als Belohnung Macht und die Hand Éowyns, die er heimlich begehrt. Sein Name erinnert an das altenglische Wort für Maske.",
+        "note": "Aus Rohan vertrieben, sucht er Zuflucht bei Saruman. In den Büchern erträgt er dessen letzte Grausamkeit im Auenland nicht mehr, schneidet Saruman die Kehle durch und wird auf der Flucht von Hobbit-Bogenschützen getötet. In der erweiterten Filmfassung stirbt er am Orthanc."
+      }
+    },
+    "character-witch-king-of-angmar": {
+      "en": {
+        "n": 26,
+        "title": "Witch-king of Angmar",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Leader of the Nazgûl · Chief servant of the Dark Lord",
+        "general": "The most feared of the Nine Ringwraiths and their leader. His original identity is unknown, although he is often associated with the powerful rulers of ancient Men. He founds Angmar and destroys the northern kingdom of Arnor.",
+        "nuances": "At Weathertop he wounds Frodo with a Morgul-knife. According to Glorfindel's prophecy, he will not fall by the hand of man.",
+        "note": "At the Battle of the Pelennor Fields he brings down Théoden while riding a winged beast. Merry wounds him with an enchanted blade, allowing Éowyn to deliver the fatal blow."
+      },
+      "de": {
+        "n": 26,
+        "title": "Witch-king of Angmar",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Anführer der Nazgûl · Oberster Diener des Dunklen Herrschers",
+        "general": "Der gefürchtetste der neun Ringgeister und ihr Anführer. Seine ursprüngliche Identität ist unbekannt, obwohl man ihn häufig mit mächtigen Herrschern der Menschen aus alter Zeit verbindet. Er gründet Angmar und zerstört das nördliche Königreich Arnor.",
+        "nuances": "Auf der Wetterspitze verwundet er Frodo mit einem Morgulmesser. Nach Glorfindels Prophezeiung wird er nicht durch die Hand eines Mannes fallen.",
+        "note": "In der Schlacht auf den Pelennor-Feldern bringt er Théoden auf einem geflügelten Ungeheuer zu Fall. Merry verwundet ihn mit einer verzauberten Klinge, sodass Éowyn den tödlichen Schlag ausführen kann."
+      }
+    },
+    "character-lurtz": {
+      "en": {
+        "n": 27,
+        "title": "Lurtz",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Uruk-hai · Commander of Saruman's hunters",
+        "general": "In the films, the formidable commander of Saruman's Uruk-hai raised at Isengard and sent to pursue the Fellowship.",
+        "nuances": "No character by this name appears in Tolkien's books. Peter Jackson creates him to give the Amon Hen confrontation a dramatic focus; in the novel Boromir is struck by unnamed Orc archers.",
+        "note": "At Amon Hen he mortally wounds Boromir with arrows, then dies in a sword fight with Aragorn."
+      },
+      "de": {
+        "n": 27,
+        "title": "Lurtz",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Uruk-hai · Befehlshaber von Sarumans Jägern",
+        "general": "In den Filmen ist er der gefürchtete Befehlshaber von Sarumans in Isengart gezüchteten Uruk-hai und wird zur Verfolgung der Ringgemeinschaft entsandt.",
+        "nuances": "In Tolkiens Büchern gibt es keine Figur dieses Namens. Peter Jackson erschafft ihn als dramatischen Mittelpunkt der Auseinandersetzung auf Amon Hen. Im Roman wird Boromir von namenlosen Ork-Bogenschützen getroffen.",
+        "note": "Auf Amon Hen verwundet er Boromir mit Pfeilen tödlich und stirbt anschließend im Schwertkampf gegen Aragorn."
+      }
+    },
+    "character-gothmog": {
+      "en": {
+        "n": 28,
+        "title": "Gothmog",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Commander of Mordor · Lieutenant of Minas Morgul",
+        "general": "A senior field commander of Mordor who assumes command after the Witch-king falls at the Pelennor Fields. He shares his name with the Lord of Balrogs of the First Age but is a different figure.",
+        "nuances": "The books do not specify his race; theories include a Man or Black Númenórean. Peter Jackson's films portray him as a pale Orc general with a deformed face.",
+        "note": "He commits Mordor's reserves at a critical point in the battle, but the army is defeated by the Rohirrim and the southern forces brought by Aragorn."
+      },
+      "de": {
+        "n": 28,
+        "title": "Gothmog",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Befehlshaber Mordors · Statthalter von Minas Morgul",
+        "general": "Ein ranghoher Feldherr Mordors, der nach dem Fall des Hexenkönigs auf den Pelennor-Feldern das Kommando übernimmt. Er trägt denselben Namen wie der Herr der Balrogs des Ersten Zeitalters, ist aber eine andere Figur.",
+        "nuances": "Die Bücher nennen sein Volk nicht; zu den Vermutungen gehören ein Mensch oder ein Schwarzer Númenórer. Peter Jacksons Filme zeigen ihn als bleichen Orkgeneral mit entstelltem Gesicht.",
+        "note": "An einem entscheidenden Punkt der Schlacht setzt er Mordors Reserven ein, doch das Heer unterliegt den Rohirrim und den von Aragorn herangeführten Truppen aus dem Süden."
+      }
+    },
+    "character-tom-bombadil": {
+      "en": {
+        "n": 29,
+        "title": "Tom Bombadil",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ancient mysterious being · Master of the Old Forest",
+        "general": "A mysterious being in a blue coat and yellow boots, always singing cheerful songs and living in harmony with nature. In Middle-earth he is known as Iarwain Ben-adar, the oldest and fatherless.",
+        "nuances": "He is absent from Peter Jackson's film trilogy. The One Ring neither makes him invisible nor affects him when he wears it. The Council of Elrond regards him as an unreliable guardian who might simply forget the Ring.",
+        "note": "Tolkien deliberately leaves his origin unexplained; whether he is a Maia, a nature spirit or something else remains a mystery."
+      },
+      "de": {
+        "n": 29,
+        "title": "Tom Bombadil",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Uraltes geheimnisvolles Wesen · Herr des Alten Waldes",
+        "general": "Ein geheimnisvolles Wesen mit blauem Mantel und gelben Stiefeln, das ständig fröhliche Lieder singt und im Einklang mit der Natur lebt. In Mittelerde kennt man ihn als Iarwain Ben-adar, den Ältesten und Vaterlosen.",
+        "nuances": "In Peter Jacksons Filmtrilogie fehlt er. Der Eine Ring macht ihn weder unsichtbar noch übt er beim Tragen Einfluss auf ihn aus. Elronds Rat hält ihn für einen unzuverlässigen Hüter, der den Ring womöglich einfach vergessen würde.",
+        "note": "Tolkien lässt seine Herkunft bewusst unerklärt. Ob er ein Maia, ein Naturgeist oder etwas anderes ist, bleibt ein Rätsel."
+      }
+    },
+    "character-glorfindel": {
+      "en": {
+        "n": 30,
+        "title": "Glorfindel",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldorin Elf · Lord of Rivendell",
+        "general": "A legendary Elven lord known for his light and golden hair, powerful in both the Seen and Unseen worlds. Even the Nazgûl fear confronting him.",
+        "nuances": "In the books he helps Frodo reach the Ford of Bruinen on his horse Asfaloth; the film gives this role to Arwen. He also delivers the famous prophecy concerning the Witch-king's death.",
+        "note": "During the fall of Gondolin in the First Age he dies after fighting and killing a Balrog. He is later re-embodied after his time in the Halls of Mandos and sent back to Middle-earth, in Tolkien's later accounts during the Second Age."
+      },
+      "de": {
+        "n": 30,
+        "title": "Glorfindel",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Noldor-Elb · Herr von Bruchtal",
+        "general": "Ein legendärer Elbenherr, bekannt für sein Licht und goldenes Haar, mächtig sowohl in der sichtbaren als auch in der unsichtbaren Welt. Selbst die Nazgûl fürchten die Begegnung mit ihm.",
+        "nuances": "In den Büchern hilft er Frodo, auf seinem Pferd Asfaloth die Bruinenfurt zu erreichen; im Film übernimmt Arwen diese Aufgabe. Auch die berühmte Prophezeiung über den Tod des Hexenkönigs stammt von ihm.",
+        "note": "Beim Fall Gondolins im Ersten Zeitalter stirbt er nach dem Kampf mit einem Balrog, den er erschlägt. Nach seiner Zeit in Mandos' Hallen erhält er erneut einen Körper und wird nach Mittelerde zurückgesandt, nach Tolkiens späteren Darstellungen im Zweiten Zeitalter."
+      }
+    },
+    "character-rosie-cotton": {
+      "en": {
+        "n": 31,
+        "title": "Rosie Cotton",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Samwise Gamgee's wife",
+        "general": "A warm, cheerful hobbit woman from the Cotton family of Bywater in the Shire. She is Samwise Gamgee's longstanding love.",
+        "nuances": "During Sam's darkest moments on the journey to Mordor, she represents the home to which he hopes to return and his motivation to survive.",
+        "note": "After the war she marries Sam, and they have thirteen children, including Elanor. She lives in the Shire for the rest of her life; after her death Sam sails West."
+      },
+      "de": {
+        "n": 31,
+        "title": "Rosie Cotton",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hobbit · Samweis Gamdschies Ehefrau",
+        "general": "Eine herzliche, fröhliche Hobbitfrau aus der Familie Hüttinger in Wasserau im Auenland. Sie ist Samweis Gamdschies langjährige große Liebe.",
+        "nuances": "In Sams dunkelsten Stunden auf der Reise nach Mordor verkörpert sie das Zuhause, zu dem er zurückkehren möchte, und seinen Lebenswillen.",
+        "note": "Nach dem Krieg heiratet sie Sam; sie bekommen dreizehn Kinder, darunter Elanor. Bis zu ihrem Tod lebt sie im Auenland. Danach segelt Sam in den Westen."
+      }
+    },
+    "character-mouth-of-sauron": {
+      "en": {
+        "n": 32,
+        "title": "Mouth of Sauron",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Númenórean · Emissary of Barad-dûr",
+        "general": "A Black Númenórean and chief servant who represents Sauron's voice and will and has forgotten even his own name. He emerges from the Black Gate to negotiate mockingly with Aragorn and his allies.",
+        "nuances": "The extended film adaptation portrays him with a grotesquely distorted mouth and face; the novel describes him differently and does not kill him during the parley. He retreats, intimidated by Aragorn's gaze.",
+        "note": "He displays Frodo's mithril coat, Sam's sword and a cloak, claiming that the captive has suffered and threatening further torment to intimidate the allies. In the extended film Aragorn kills him."
+      },
+      "de": {
+        "n": 32,
+        "title": "Mouth of Sauron",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarzer Númenórer · Gesandter von Barad-dûr",
+        "general": "Ein Schwarzer Númenórer und oberster Diener, der Saurons Stimme und Willen verkörpert und selbst seinen eigenen Namen vergessen hat. Er kommt aus dem Schwarzen Tor, um spöttisch mit Aragorn und seinen Verbündeten zu verhandeln.",
+        "nuances": "In der erweiterten Verfilmung hat er einen grotesk entstellten Mund und ein entstelltes Gesicht. Der Roman beschreibt ihn anders und lässt ihn während der Verhandlung am Leben. Von Aragorns Blick eingeschüchtert, zieht er sich zurück.",
+        "note": "Er zeigt Frodos Mithrilhemd, Sams Schwert und einen Mantel, behauptet, der Gefangene habe gelitten, und droht mit weiterer Qual, um die Verbündeten einzuschüchtern. In der erweiterten Filmfassung tötet Aragorn ihn."
+      }
     }
   }
 }
