@@ -405,5 +405,26 @@
       "Build verification",
       "Tooltip behaviour and Hogwarts animation regression tests"
     ]
+  },
+  "designRegressionPolicy": {
+    "authority": "Latest approved implementation takes precedence over older Figma snapshots; update Figma to reflect newer approved changes rather than reverting implementation.",
+    "protected": [
+      "Compact character cards",
+      "24-character pagination",
+      "Localized display titles",
+      "Watercolor WebP portraits",
+      "Default-closed spoilers with safe introductions",
+      "Liquid Glass",
+      "1440px safe area",
+      "Hogwarts signature animations"
+    ],
+    "figmaReferences": [
+      "79:10095",
+      "90:11489",
+      "90:11645",
+      "94:13172",
+      "94:13473"
+    ],
+    "validation": "Figma reference inventory inspected; browser visual comparison and interaction tests pending."
   }
 }
