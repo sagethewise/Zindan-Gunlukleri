@@ -1619,6 +1619,102 @@
     "character-genau": {
       "en": "A strict and experienced mage.",
       "de": "Ein strenger, erfahrener Magier."
+    },
+    "character-falsch": {
+      "en": "A mage associated with the examinations.",
+      "de": "Ein Magier, der bei den Prüfungen eine wichtige Rolle spielt."
+    },
+    "character-scharf": {
+      "en": "A talented young examination candidate.",
+      "de": "Ein begabter junger Prüfungskandidat."
+    },
+    "character-ehre": {
+      "en": "A disciplined young human mage.",
+      "de": "Eine disziplinierte junge menschliche Magierin."
+    },
+    "character-burg": {
+      "en": "A figure associated with the mage examinations.",
+      "de": "Eine Gestalt aus dem Umfeld der Magierprüfungen."
+    },
+    "character-stolz": {
+      "en": "A figure from the human world and Stark's past.",
+      "de": "Eine menschliche Gestalt aus Starks Vergangenheit."
+    },
+    "character-count-granat": {
+      "en": "A noble of the northern frontier.",
+      "de": "Ein Adliger aus dem nördlichen Grenzgebiet."
+    },
+    "character-voll": {
+      "en": "An experienced, long-lived dwarf.",
+      "de": "Ein erfahrener, langlebiger Zwerg."
+    },
+    "character-gorilla-warrior": {
+      "en": "An old friend associated with Sein's journey.",
+      "de": "Ein alter Freund, der mit Seins Reise verbunden ist."
+    },
+    "character-lugner": {
+      "en": "A dangerous demon with refined manners.",
+      "de": "Ein gefährlicher Dämon mit gewandten Umgangsformen."
+    },
+    "character-linie": {
+      "en": "A demon known for her agility.",
+      "de": "Eine für ihre Beweglichkeit bekannte Dämonin."
+    },
+    "character-draht": {
+      "en": "A young warrior among the demons.",
+      "de": "Ein junger Kämpfer unter den Dämonen."
+    },
+    "character-qual": {
+      "en": "One of the ancient and powerful demons.",
+      "de": "Einer der uralten, mächtigen Dämonen."
+    },
+    "character-macht": {
+      "en": "A mysterious and powerful demon.",
+      "de": "Ein geheimnisvoller, mächtiger Dämon."
+    },
+    "character-solitar": {
+      "en": "A mysterious demon fascinated by humanity.",
+      "de": "Eine geheimnisvolle Dämonin, die sich für Menschen interessiert."
+    },
+    "character-schlacht": {
+      "en": "A figure among the ancient demons.",
+      "de": "Eine Gestalt unter den uralten Dämonen."
+    },
+    "character-grausam": {
+      "en": "A mysterious demon mage.",
+      "de": "Ein geheimnisvoller Dämonenmagier."
+    },
+    "character-divine-revolte": {
+      "en": "A powerful warrior of the demon world.",
+      "de": "Ein mächtiger Krieger aus der Welt der Dämonen."
+    },
+    "character-tot": {
+      "en": "A mysterious figure in demon lore.",
+      "de": "Eine geheimnisvolle Gestalt der Dämonenüberlieferung."
+    },
+    "character-gluck": {
+      "en": "A noble associated with the northern regions.",
+      "de": "Ein Adliger aus dem Umfeld der nördlichen Regionen."
+    },
+    "character-guneyin-kahramani": {
+      "en": "The legendary human hero of the South.",
+      "de": "Der legendäre menschliche Held des Südens."
+    },
+    "character-sword-village-chief": {
+      "en": "The young leader of the Sword Village.",
+      "de": "Die junge Vorsteherin des Schwertdorfs."
+    },
+    "character-fass": {
+      "en": "A dwarf craftsman encountered on the journey.",
+      "de": "Ein Zwergenhandwerker, dem die Gruppe auf ihrer Reise begegnet."
+    },
+    "character-lord-orden": {
+      "en": "A respected noble of the northern regions.",
+      "de": "Ein angesehener Adliger der nördlichen Regionen."
+    },
+    "character-mimic": {
+      "en": "An unusual monster resembling a treasure chest.",
+      "de": "Ein ungewöhnliches Monster, das einer Schatztruhe ähnelt."
     }
   }
 }
