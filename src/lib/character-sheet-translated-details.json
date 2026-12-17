@@ -6195,6 +6195,342 @@
         "nuances": "Bei der Wahl seines Fremen-Namens übernimmt Paul den Namen der Maus, Muad'Dib, der mit dem Schatten auf Arrakis' zweitem Mond verbunden ist.",
         "note": "Dieser bescheidene Name wird zum Symbol eines Kaisers und eines blutigen Dschihad, der das bekannte Universum erschüttert."
       }
+    },
+    "liet-kynes": {
+      "en": {
+        "n": 49,
+        "title": "Liet-Kynes",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Imperial planetologist of Arrakis · Fremen leader",
+        "general": "The imperial representative studying Arrakis's ecology is also a secret leader of the Fremen. Chani's father continues his father Pardot Kynes's dream of transforming Arrakis into a green paradise.",
+        "nuances": "Though outwardly an impartial imperial official, his loyalties lie with the desert and its people. The 2021 adaptation portrays the character as a woman.",
+        "note": "After aiding Paul and Jessica's escape, he is abandoned in the desert without a stillsuit. He dies in a spice blow while hearing his father's voice."
+      },
+      "de": {
+        "n": 49,
+        "title": "Liet-Kynes",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Imperialer Planetologe von Arrakis · Fremen-Anführer",
+        "general": "Der kaiserliche Beauftragte für die Ökologie von Arrakis ist zugleich ein geheimer Anführer der Fremen. Chanis Vater setzt den Traum seines Vaters Pardot Kynes fort, Arrakis in ein grünes Paradies zu verwandeln.",
+        "nuances": "Nach außen ein unparteiischer Beamter des Imperiums, gilt seine Treue der Wüste und ihren Bewohnern. In der Verfilmung von 2021 wird die Figur als Frau dargestellt.",
+        "note": "Nachdem er Paul und Jessica bei der Flucht geholfen hat, wird er ohne Destillanzug in der Wüste ausgesetzt. Er stirbt bei einer Gewürzexplosion, während er die Stimme seines Vaters hört."
+      }
+    },
+    "character-pardot-kynes": {
+      "en": {
+        "n": 50,
+        "title": "Pardot Kynes",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Imperial planetologist · Architect of Arrakis's ecological vision",
+        "general": "The pioneering imperial planetologist sent to Arrakis and father of Liet-Kynes. He shows the Fremen how their world could become green and water-rich over several centuries.",
+        "nuances": "By offering a scientific vision he unites the Fremen, marries a Fremen woman and joins their community. His story is detailed in the appendices to the first novel.",
+        "note": "He dies in a cave-in while working with his students. Generations later his dream is realised as Rakis becomes greener, though the transformation endangers the sandworms."
+      },
+      "de": {
+        "n": 50,
+        "title": "Pardot Kynes",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Imperialer Planetologe · Architekt der ökologischen Vision von Arrakis",
+        "general": "Der wegweisende imperialer Planetologe, der nach Arrakis entsandt wird, und Vater von Liet-Kynes. Er zeigt den Fremen, wie ihre Welt innerhalb mehrerer Jahrhunderte grün und wasserreich werden könnte.",
+        "nuances": "Mit seiner wissenschaftlichen Vision vereint er die Fremen, heiratet eine Fremen-Frau und schließt sich ihrer Gemeinschaft an. Seine Geschichte wird in den Anhängen des ersten Romans ausführlich erzählt.",
+        "note": "Er stirbt bei einem Höhleneinsturz während der Arbeit mit seinen Schülern. Generationen später erfüllt sich sein Traum, als Rakis grüner wird; zugleich gefährdet die Veränderung die Sandwürmer."
+      }
+    },
+    "character-staban-tuek": {
+      "en": {
+        "n": 51,
+        "title": "Staban Tuek",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Smuggler leader · Esmar Tuek's son",
+        "general": "A pragmatic, capable leader who takes over the smuggling network after the Harkonnen invasion. After his father Esmar is killed, he shelters Gurney Halleck and surviving Atreides soldiers.",
+        "nuances": "Although he detests the Harkonnens and their cruelty, his first priority is the survival of his business.",
+        "note": "As Paul and the Fremen seize Arrakis, his connections with Gurney help bring the smugglers into contact with the Atreides."
+      },
+      "de": {
+        "n": 51,
+        "title": "Staban Tuek",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schmugglerführer · Esmar Tueks Sohn",
+        "general": "Ein pragmatischer, fähiger Anführer, der nach der Harkonnen-Invasion das Schmugglernetzwerk übernimmt. Nach dem Tod seines Vaters Esmar gewährt er Gurney Halleck und überlebenden Atreides-Soldaten Zuflucht.",
+        "nuances": "Obwohl er die Harkonnen und ihre Grausamkeit verabscheut, steht das Überleben seines Geschäfts für ihn an erster Stelle.",
+        "note": "Als Paul und die Fremen Arrakis erobern, tragen seine Verbindungen zu Gurney dazu bei, die Schmuggler mit den Atreides in Kontakt zu bringen."
+      }
+    },
+    "character-bijaz": {
+      "en": {
+        "n": 52,
+        "title": "Bijaz",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Tleilax · Dwarf and conditioning agent",
+        "general": "An enigmatic dwarf presented to Paul by Otheym in Dune Messiah, who speaks in riddles and songs. Beneath his apparently harmless jester's exterior lies a remarkable memory and capacity for manipulation.",
+        "nuances": "The Tleilaxu send him to activate the dormant conditioning implanted in Hayt, Duncan's ghola.",
+        "note": "His attempt to compel Hayt to kill Paul instead helps awaken Duncan Idaho's original memories. After Scytale dies, Duncan kills Bijaz."
+      },
+      "de": {
+        "n": 52,
+        "title": "Bijaz",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Tleilax · Zwerg und Auslöser einer Konditionierung",
+        "general": "Ein rätselhafter Zwerg, den Otheym Paul in Der Herr des Wüstenplaneten übergibt und der in Rätseln und Liedern spricht. Hinter seinem scheinbar harmlosen Narrenwesen verbergen sich ein außergewöhnliches Gedächtnis und manipulative Fähigkeiten.",
+        "nuances": "Die Tleilaxu schicken ihn, um die in Hayt, Duncans Ghola, verborgene Konditionierung auszulösen.",
+        "note": "Sein Versuch, Hayt zur Tötung Pauls zu zwingen, trägt stattdessen zum Erwachen von Duncan Idahos ursprünglichen Erinnerungen bei. Nach Scytales Tod tötet Duncan Bijaz."
+      }
+    },
+    "character-reverend-mother-lucilla": {
+      "en": {
+        "n": 53,
+        "title": "Reverend Mother Lucilla",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Imprinting specialist",
+        "general": "An intelligent, beautiful Reverend Mother assigned to protect and train the Duncan Idaho ghola during Heretics of Dune.",
+        "nuances": "She specialises in Bene Gesserit imprinting, using deep knowledge of emotional vulnerabilities to influence others.",
+        "note": "After helping Duncan and Miles Teg escape the dangers on Gammu, she transfers her memories to the Reverend Mother Rebecca. Captured by the Honored Matres, she is killed by Dama."
+      },
+      "de": {
+        "n": 53,
+        "title": "Reverend Mother Lucilla",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Spezialistin für Prägung",
+        "general": "Eine kluge, schöne Ehrwürdige Mutter, die in Die Ketzer des Wüstenplaneten den Auftrag erhält, den Duncan-Idaho-Ghola zu beschützen und auszubilden.",
+        "nuances": "Sie ist auf die Prägung der Bene Gesserit spezialisiert und nutzt ihr tiefes Verständnis emotionaler Schwächen, um andere zu beeinflussen.",
+        "note": "Nachdem sie Duncan und Miles Teg bei der Flucht vor den Gefahren auf Gammu geholfen hat, überträgt sie ihre Erinnerungen an die Ehrwürdige Mutter Rebecca. In der Gefangenschaft der Geehrten Matres wird sie von Dama getötet."
+      }
+    },
+    "character-bellonda": {
+      "en": {
+        "n": 54,
+        "title": "Bellonda",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Mentat archivist",
+        "general": "A stout, irritable but brilliant Mentat Reverend Mother responsible for the Bene Gesserit archives on Chapterhouse. She is Darwi Odrade's stern critic and trusted source of intelligence.",
+        "nuances": "She is devoted to food and her archives. Believing the Duncan Idaho ghola dangerous, she repeatedly argues for his execution.",
+        "note": "Although she strongly opposes Odrade's risky plans, she continues to apply her intellect to the order's survival."
+      },
+      "de": {
+        "n": 54,
+        "title": "Bellonda",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Mentat-Archivarin",
+        "general": "Eine rundliche, reizbare, aber brillante Mentat und Ehrwürdige Mutter, verantwortlich für die Archive der Bene Gesserit auf Chapterhouse. Sie ist Darwi Odrades scharfe Kritikerin und verlässliche Informationsquelle.",
+        "nuances": "Sie liebt gutes Essen und ihre Archive. Weil sie den Duncan-Idaho-Ghola für gefährlich hält, fordert sie wiederholt seine Hinrichtung.",
+        "note": "Obwohl sie Odrades riskante Pläne entschieden ablehnt, setzt sie ihren Verstand weiterhin für das Überleben des Ordens ein."
+      }
+    },
+    "character-burzmali": {
+      "en": {
+        "n": 55,
+        "title": "Burzmali",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Bashar",
+        "general": "Miles Teg's trusted pupil and a successful commander of the Bene Gesserit forces in Heretics of Dune.",
+        "nuances": "He deeply respects Teg and understands his teacher's unconventional strategic instincts particularly well.",
+        "note": "During the events on Gammu and Rakis he helps protect Lucilla and Duncan and participates in the conflict with the Honored Matres."
+      },
+      "de": {
+        "n": 55,
+        "title": "Burzmali",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Bashar",
+        "general": "Miles Tegs vertrauter Schüler und ein erfolgreicher Befehlshaber der Streitkräfte der Bene Gesserit in Die Ketzer des Wüstenplaneten.",
+        "nuances": "Er achtet Teg zutiefst und versteht die unkonventionellen strategischen Instinkte seines Lehrers besonders gut.",
+        "note": "Während der Ereignisse auf Gammu und Rakis trägt er zum Schutz Lucillas und Duncans bei und beteiligt sich am Konflikt mit den Geehrten Matres."
+      }
+    },
+    "character-iakin-nefud": {
+      "en": {
+        "n": 56,
+        "title": "Iakin Nefud",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Harkonnen · Captain of the guard",
+        "general": "Baron Harkonnen's guard captain, addicted to semuta and its accompanying music. A corrupt but useful officer who follows the Baron's orders unquestioningly.",
+        "nuances": "He exemplifies how the Harkonnen regime purchases loyalty through fear and dependency.",
+        "note": "He serves in the Baron's security apparatus during the overthrow of Duke Leto and its aftermath."
+      },
+      "de": {
+        "n": 56,
+        "title": "Iakin Nefud",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Harkonnen · Hauptmann der Wache",
+        "general": "Baron Harkonnens Wachhauptmann, abhängig von Semuta und der dazugehörigen Musik. Ein korrupter, aber nützlicher Offizier, der die Befehle des Barons ohne Widerspruch befolgt.",
+        "nuances": "Er veranschaulicht, wie das Harkonnen-Regime Loyalität durch Furcht und Abhängigkeit erkauft.",
+        "note": "Während des Sturzes von Herzog Leto und danach dient er im Sicherheitsapparat des Barons."
+      }
+    },
+    "character-daniel": {
+      "en": {
+        "n": 57,
+        "title": "Daniel",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Advanced Face Dancer · Mysterious gardener",
+        "general": "A mysterious elderly man who appears in Duncan Idaho's visions of space-time at the end of Chapterhouse: Dune, relaxed and cheerful in a garden alongside Marty.",
+        "nuances": "The original novel suggests a connection to highly evolved Face Dancers who have become independent of their masters and absorbed other identities.",
+        "note": "They attempt to ensnare the no-ship carrying Duncan, Sheeana and Miles Teg, but Duncan escapes along an unexpected route. Frank Herbert's death leaves the mystery unresolved in his own series."
+      },
+      "de": {
+        "n": 57,
+        "title": "Daniel",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fortgeschrittener Gesichtstänzer · Geheimnisvoller Gärtner",
+        "general": "Ein rätselhafter alter Mann, der am Ende von Die Ordensburg des Wüstenplaneten in Duncan Idahos Raumzeitvisionen erscheint, entspannt und fröhlich neben Marty in einem Garten.",
+        "nuances": "Der ursprüngliche Roman deutet eine Verbindung zu hochentwickelten Gesichtstänzern an, die sich von ihren Herren unabhängig gemacht und fremde Identitäten aufgenommen haben.",
+        "note": "Sie versuchen, das Nichtschiff mit Duncan, Sheeana und Miles Teg einzufangen, doch Duncan entkommt auf einer unerwarteten Route. Frank Herberts Tod lässt das Rätsel in seiner eigenen Reihe ungelöst."
+      }
+    },
+    "character-marty": {
+      "en": {
+        "n": 58,
+        "title": "Marty",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Advanced Face Dancer · Mysterious gardener",
+        "general": "Daniel's companion and the other mysterious elderly figure who appears to Duncan at the end of Chapterhouse: Dune. While gardening, they discuss cosmic forces with apparent ease.",
+        "nuances": "Together with Daniel, she embodies Frank Herbert's unresolved question about the identity of the great enemy beyond the Bene Gesserit and Honored Matres.",
+        "note": "The original novel suggests evolved Face Dancers; the later continuation novels by Brian Herbert and Kevin J. Anderson instead connect these figures with Omnius and Erasmus and the machines."
+      },
+      "de": {
+        "n": 58,
+        "title": "Marty",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Fortgeschrittene Gesichtstänzerin · Geheimnisvolle Gärtnerin",
+        "general": "Daniels Gefährtin und die zweite rätselhafte ältere Gestalt, die Duncan am Ende von Die Ordensburg des Wüstenplaneten erscheint. Bei der Gartenarbeit sprechen beide scheinbar mühelos über kosmische Kräfte.",
+        "nuances": "Zusammen mit Daniel verkörpert sie Frank Herberts ungelöste Frage nach der Identität des großen Feindes jenseits der Bene Gesserit und der Geehrten Matres.",
+        "note": "Der ursprüngliche Roman deutet auf weiterentwickelte Gesichtstänzer hin. Die späteren Fortsetzungsromane von Brian Herbert und Kevin J. Anderson verbinden die Gestalten dagegen mit Omnius, Erasmus und den Maschinen."
+      }
+    },
+    "character-muriz": {
+      "en": {
+        "n": 61,
+        "title": "Muriz",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Guardian of Jacurutu/Fondak",
+        "general": "An older Fremen associated with the Preacher in Children of Dune and father of Assan Tariq. He stands amid the conflict between old Fremen traditions and Alia's oppressive regime.",
+        "nuances": "He belongs to the small Fremen circle associated with the blind Preacher's survival in the desert.",
+        "note": "His involvement with Jacurutu and Alia's priestly circle places him within the intrigues surrounding the Preacher's fate."
+      },
+      "de": {
+        "n": 61,
+        "title": "Muriz",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Wächter von Jacurutu/Fondak",
+        "general": "Ein älterer Fremen aus dem Umfeld des Predigers in Die Kinder des Wüstenplaneten und Vater Assan Tariqs. Er steht im Konflikt zwischen alten Fremen-Traditionen und Alias repressiver Herrschaft.",
+        "nuances": "Er gehört zum kleinen Kreis der Fremen, die mit dem Überleben des blinden Predigers in der Wüste verbunden sind.",
+        "note": "Seine Verbindungen zu Jacurutu und Alias Priesterkreis verstricken ihn in die Intrigen um das Schicksal des Predigers."
+      }
+    },
+    "character-assan-tariq": {
+      "en": {
+        "n": 62,
+        "title": "Assan Tariq",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Young guide of the Preacher",
+        "general": "The loyal young Fremen boy who guides the blind Preacher through the streets of Arrakeen and the desert. He is Muriz's son.",
+        "nuances": "As the guide of a former emperor who cannot see, he represents the poignant contrast between innocence and destiny.",
+        "note": "He knows the Preacher's true identity as Muad'Dib and is involved in the events leading to the Preacher's death at the end of Children of Dune."
+      },
+      "de": {
+        "n": 62,
+        "title": "Assan Tariq",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Junger Führer des Predigers",
+        "general": "Der junge Fremen, der den blinden Prediger durch die Straßen Arrakeens und die Wüste führt. Er ist Muriz' Sohn.",
+        "nuances": "Als Begleiter eines blinden ehemaligen Kaisers verkörpert er den bewegenden Gegensatz zwischen Unschuld und Schicksal.",
+        "note": "Er kennt die wahre Identität des Predigers als Muad'Dib und ist in die Ereignisse verwickelt, die am Ende von Die Kinder des Wüstenplaneten zu dessen Tod führen."
+      }
+    },
+    "character-empress-anirul": {
+      "en": {
+        "n": 63,
+        "title": "Empress Anirul",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Empress",
+        "general": "The Bene Gesserit wife of Emperor Shaddam IV and mother of Princesses Irulan, Wensicia, Chalice, Josifa and Rugi. She is associated with the sisterhood's secret Kwisatz Haderach breeding programme.",
+        "nuances": "Under Bene Gesserit instructions she gives Shaddam five daughters but no son, leaving the future of the Corrino throne subject to the order's plans.",
+        "note": "In the Prelude to Dune prequel series she dies young amid the political intrigues involving the imperial court."
+      },
+      "de": {
+        "n": 63,
+        "title": "Empress Anirul",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Kaiserin",
+        "general": "Die Bene-Gesserit-Gemahlin Kaiser Shaddams IV. und Mutter der Prinzessinnen Irulan, Wensicia, Chalice, Josifa und Rugi. Sie ist mit dem geheimen Kwisatz-Haderach-Zuchtprogramm des Ordens verbunden.",
+        "nuances": "Nach Anweisung der Bene Gesserit schenkt sie Shaddam fünf Töchter, aber keinen Sohn, sodass die Zukunft des Corrino-Throns von den Plänen des Ordens abhängt.",
+        "note": "In der Vorgeschichtenreihe Prelude to Dune stirbt sie jung inmitten der politischen Intrigen am Kaiserhof."
+      }
+    },
+    "character-javid": {
+      "en": {
+        "n": 64,
+        "title": "Javid",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Qizarate · Alia's chief priest",
+        "general": "A calculating, corrupt and scheming high-ranking priest at Alia Atreides' court in Children of Dune, seeking influence as her mental condition deteriorates.",
+        "nuances": "He is associated with the outcast Fremen community of Jacurutu and intrigues against the Atreides dynasty.",
+        "note": "He becomes entangled in the struggle involving Alia, the Preacher and Leto II. His political ambitions end amid the collapse of Alia's regime."
+      },
+      "de": {
+        "n": 64,
+        "title": "Javid",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Qizarat · Alias oberster Priester",
+        "general": "Ein berechnender, korrupter und intrigierender hoher Priester am Hof Alia Atreides' in Die Kinder des Wüstenplaneten, der mit ihrer geistigen Verschlechterung an Einfluss zu gewinnen versucht.",
+        "nuances": "Er steht mit der ausgestoßenen Fremen-Gemeinschaft Jacurutu in Verbindung und intrigiert gegen die Atreides-Dynastie.",
+        "note": "Er gerät in den Machtkampf um Alia, den Prediger und Leto II. Seine politischen Ambitionen enden im Zusammenbruch von Alias Regime."
+      }
     }
   }
 }

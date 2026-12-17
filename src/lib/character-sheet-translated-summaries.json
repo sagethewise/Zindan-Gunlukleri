@@ -1015,6 +1015,62 @@
     "character-muad-dib-mouse": {
       "en": "A small, hardy desert mouse of Arrakis.",
       "de": "Eine kleine, widerstandsfähige Wüstenmaus von Arrakis."
+    },
+    "liet-kynes": {
+      "en": "An imperial planetologist working on Arrakis.",
+      "de": "Ein imperialer Planetologe auf Arrakis."
+    },
+    "character-pardot-kynes": {
+      "en": "A planetologist studying the ecology of Arrakis.",
+      "de": "Ein Planetologe, der die Ökologie von Arrakis erforscht."
+    },
+    "character-staban-tuek": {
+      "en": "A figure in Arrakis's smuggling circles.",
+      "de": "Eine Gestalt aus dem Schmugglermilieu von Arrakis."
+    },
+    "character-bijaz": {
+      "en": "An unusual character associated with the Bene Tleilax.",
+      "de": "Eine ungewöhnliche Gestalt mit Verbindung zu den Bene Tleilax."
+    },
+    "character-reverend-mother-lucilla": {
+      "en": "A trained Reverend Mother of the Bene Gesserit.",
+      "de": "Eine ausgebildete Ehrwürdige Mutter der Bene Gesserit."
+    },
+    "character-bellonda": {
+      "en": "An experienced member of the Bene Gesserit.",
+      "de": "Ein erfahrenes Mitglied der Bene Gesserit."
+    },
+    "character-burzmali": {
+      "en": "An experienced warrior associated with the Bene Gesserit.",
+      "de": "Ein erfahrener Krieger im Umfeld der Bene Gesserit."
+    },
+    "character-iakin-nefud": {
+      "en": "A military officer of House Harkonnen.",
+      "de": "Ein militärischer Amtsträger des Hauses Harkonnen."
+    },
+    "character-daniel": {
+      "en": "A mysterious figure from the later Dune novels.",
+      "de": "Eine geheimnisvolle Gestalt aus den späteren Dune-Romanen."
+    },
+    "character-marty": {
+      "en": "A mysterious woman from the later Dune novels.",
+      "de": "Eine geheimnisvolle Frau aus den späteren Dune-Romanen."
+    },
+    "character-muriz": {
+      "en": "A Fremen living in the deserts of Arrakis.",
+      "de": "Ein Fremen aus den Wüsten von Arrakis."
+    },
+    "character-assan-tariq": {
+      "en": "A young member of the Fremen community.",
+      "de": "Ein junges Mitglied der Fremen-Gemeinschaft."
+    },
+    "character-empress-anirul": {
+      "en": "An educated lady of imperial circles.",
+      "de": "Eine gebildete Frau aus dem Umfeld des Kaiserhofs."
+    },
+    "character-javid": {
+      "en": "A figure in Arrakis's religious and political circles.",
+      "de": "Eine Gestalt aus den religiösen und politischen Kreisen von Arrakis."
     }
   }
 }

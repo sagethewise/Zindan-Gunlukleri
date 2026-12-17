@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96, Middle-earth 111/111 and Dune 46/92 complete in EN/DE; five alternative forms translated. Remaining profiles pending. Translations contain editorial qualifications; comprehensive canon review pending.",
+  "scope": "Hogwarts 96/96, Middle-earth 111/111 and Dune 60/92 complete in EN/DE; five alternative forms translated. Remaining profiles pending. Editorial qualifications and unresolved canon discrepancies need review.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -147,7 +147,7 @@
   "progress": {
     "harry-potter": 96,
     "lord-of-the-rings": 111,
-    "dune": 46
+    "dune": 60
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -175,5 +175,8 @@
   ],
   "duneSet2Notes": [
     "Retained the alternative identities as spoiler sections; qualified uncertain chronology and details involving Korba, Otheym and Scytale."
+  ],
+  "duneSet4Notes": [
+    "Distinguished original novel's unresolved mystery from continuation novels; qualified Lucilla's family claim and ambiguous Muriz, Javid, Assan Tariq events. Turkish source requires reconciliation."
   ]
 }
