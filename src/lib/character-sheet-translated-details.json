@@ -7493,6 +7493,582 @@
         "nuances": "Seine Portale sind für die Fortbewegung und Taktik des Ordens unverzichtbar, insbesondere bei kombinierten Angriffen mit Asta und Vanessa.",
         "note": "Bei der Auswahlprüfung für die königlichen Ritter stellt er sich Langris endlich entgegen, statt davonzulaufen. Als er schwer verletzt wird, versammeln sich die Schwarzen Stiere in einer unvergesslichen Szene zu seinem Schutz."
       }
+    },
+    "character-secre": {
+      "en": {
+        "n": 9,
+        "title": "Secre Swallowtail",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Sealing mage (Nero)",
+        "general": "Initially seen as Nero, the mysterious, irritable bird perched on Asta's head, she possesses an ancient and enigmatic form of magic.",
+        "nuances": "Behind her reserved manner lies the sorrow and wisdom of someone who has witnessed five centuries of the kingdom's history.",
+        "note": "She served the first Wizard King Lumiere. Forbidden magic used to seal Zagred left her with horns and trapped her in bird form; she regains her human form during the elf conflict and joins the Black Bulls."
+      },
+      "de": {
+        "n": 9,
+        "title": "Secre Swallowtail",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Versiegelungsmagierin (Nero)",
+        "general": "Zunächst erscheint sie als Nero, der geheimnisvolle, mürrische Vogel auf Astas Kopf. Sie besitzt eine uralte, rätselhafte Magie.",
+        "nuances": "Hinter ihrer zurückhaltenden Art verbergen sich die Trauer und Weisheit einer Zeugin von fünf Jahrhunderten Königreichsgeschichte.",
+        "note": "Sie diente dem ersten König der Magier Lumiere. Verbotene Magie zur Versiegelung Zagreds hinterließ Hörner und bannte sie in Vogelgestalt; während des Elfenkonflikts wird sie wieder menschlich und schließt sich den Schwarzen Stieren an."
+      }
+    },
+    "character-nacht": {
+      "en": {
+        "n": 10,
+        "title": "Nacht Faust",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Vice-captain and shadow mage",
+        "general": "The courteous but sharp-tongued vice-captain emerges after a lengthy undercover mission in the Spade Kingdom. He initially openly declares his dislike of his squadmates.",
+        "nuances": "He has contracts with four devils: Gimodelo, Slotos, Plumede and Walgner, and is an experienced devil host.",
+        "note": "Raised in a noble family alongside his twin Morgen, a friend of Yami, Nacht caused his brother's death through a forbidden devil ritual. He trains Asta to achieve Devil Union."
+      },
+      "de": {
+        "n": 10,
+        "title": "Nacht Faust",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Vizehauptmann und Schattenmagier",
+        "general": "Der höfliche, aber scharfzüngige Vizehauptmann tritt nach einem langen Spionageeinsatz im Königreich Spade in Erscheinung. Zunächst erklärt er offen seine Abneigung gegen seine Ordensgefährten.",
+        "nuances": "Er hat Verträge mit vier Teufeln: Gimodelo, Slotos, Plumede und Walgner, und besitzt große Erfahrung als Teufelswirt.",
+        "note": "Er wächst mit seinem Zwillingsbruder Morgen, einem Freund Yamis, in einer Adelsfamilie auf. Durch ein verbotenes Teufelsritual verursacht er Morgens Tod. Später bringt er Asta die Teufelsvereinigung bei."
+      }
+    },
+    "character-julius": {
+      "en": {
+        "n": 11,
+        "title": "Julius Novachrono",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Clover Kingdom · 28th Wizard King",
+        "general": "A beloved, fair ruler who uses Time Magic and marvels at unfamiliar spells with childlike enthusiasm. He seeks to make merit rather than nobility the basis of advancement.",
+        "nuances": "His disguised excursions in search of new magic exasperate Marx. He recognises the potential of Asta and Yami early on.",
+        "note": "He sacrifices himself to protect civilians during his fight with Patolli and returns in a thirteen-year-old body using stored time. Later it is revealed that he shares his body with Lucius Zogratis."
+      },
+      "de": {
+        "n": 11,
+        "title": "Julius Novachrono",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Königreich Clover · 28. König der Magier",
+        "general": "Ein beliebter, gerechter Herrscher, der Zeitmagie einsetzt und unbekannte Zauber mit kindlicher Begeisterung bestaunt. Für ihn sollen Verdienste statt Adel über den Aufstieg entscheiden.",
+        "nuances": "Seine verkleideten Streifzüge auf der Suche nach neuer Magie treiben Marx zur Verzweiflung. Er erkennt früh das Potenzial Astas und Yamis.",
+        "note": "Im Kampf gegen Patolli opfert er sich zum Schutz der Bevölkerung und kehrt dank gespeicherter Zeit im Körper eines Dreizehnjährigen zurück. Später zeigt sich, dass er seinen Körper mit Lucius Zogratis teilt."
+      }
+    },
+    "character-william": {
+      "en": {
+        "n": 12,
+        "title": "William Vangeance",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Golden Dawn · Captain and World Tree mage",
+        "general": "The charismatic, respected captain of the kingdom's foremost squad wears a mask over his upper face and creates vast magical trees.",
+        "nuances": "Julius accepts him without prejudice and gives him a mask to conceal his facial scar; William is torn between two loyalties.",
+        "note": "He has shared his body with Patolli's soul since childhood. Unable to choose between his friends, he allows Patolli to act, enabling the attack on Julius and the elf uprising; he later seeks atonement."
+      },
+      "de": {
+        "n": 12,
+        "title": "William Vangeance",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Goldene Morgendämmerung · Hauptmann und Weltenbaummagier",
+        "general": "Der charismatische, angesehene Hauptmann des führenden Ordens trägt eine Maske über der oberen Gesichtshälfte und erschafft gewaltige magische Bäume.",
+        "nuances": "Julius akzeptiert ihn ohne Vorurteile und schenkt ihm eine Maske für seine Gesichtsnarbe; William ist zwischen zwei Loyalitäten hin- und hergerissen.",
+        "note": "Seit seiner Kindheit teilt er den Körper mit Patollis Seele. Weil er sich nicht zwischen seinen Freunden entscheiden kann, lässt er Patolli gewähren und ermöglicht den Angriff auf Julius sowie den Elfenaufstand; später sucht er nach Sühne."
+      }
+    },
+    "character-nozel": {
+      "en": {
+        "n": 13,
+        "title": "Nozel Silva",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silver Eagles · Captain and Mercury mage",
+        "general": "The eldest Silva son and captain of the Silver Eagles is a proud, aloof noble who treats Noelle harshly and rivals Fuegoleon.",
+        "nuances": "His rare Mercury Magic combines traits associated with his parents' magical attributes, steel and water.",
+        "note": "Fear that Noelle might suffer their mother's curse motivates his attempts to keep her away from combat. He eventually reveals the truth and apologises."
+      },
+      "de": {
+        "n": 13,
+        "title": "Nozel Silva",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silberne Adler · Hauptmann und Quecksilbermagier",
+        "general": "Der älteste Sohn der Silvas und Hauptmann der Silbernen Adler ist ein stolzer, distanzierter Adliger, der Noelle hart behandelt und mit Fuegoleon rivalisiert.",
+        "nuances": "Seine seltene Quecksilbermagie vereint Eigenschaften der magischen Attribute seiner Eltern, Stahl und Wasser.",
+        "note": "Aus Angst, Noelle könnte dem Fluch ihrer Mutter erliegen, versucht er, sie von Kämpfen fernzuhalten. Schließlich offenbart er die Wahrheit und entschuldigt sich."
+      }
+    },
+    "character-mereoleona": {
+      "en": {
+        "n": 14,
+        "title": "Mereoleona Vermillion",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Crimson Lion Kings · Former acting captain",
+        "general": "The fearless, formidable elder sister of Fuegoleon and Leopold, known as the Uncrowned, Undefeated Lioness, despises court politics and prefers the wilderness.",
+        "nuances": "Even Yami regards her with wary respect; she channels natural mana into her fists through Mana Zone.",
+        "note": "During Fuegoleon's coma she leads the Crimson Lions and Royal Knights, holding her own against five elves."
+      },
+      "de": {
+        "n": 14,
+        "title": "Mereoleona Vermillion",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Purpurne Löwen · Ehemalige kommissarische Hauptfrau",
+        "general": "Die furchtlose, gewaltige ältere Schwester Fuegoleons und Leopolds, bekannt als ungekrönte, unbesiegte Löwin, verabscheut Hofpolitik und bevorzugt die Wildnis.",
+        "nuances": "Selbst Yami begegnet ihr mit vorsichtigem Respekt; durch die Mana-Zone bündelt sie natürliches Mana in ihren Fäusten.",
+        "note": "Während Fuegoleons Koma führt sie die Purpurnen Löwen und die königlichen Ritter an und behauptet sich allein gegen fünf Elfen."
+      }
+    },
+    "character-fuegoleon": {
+      "en": {
+        "n": 15,
+        "title": "Fuegoleon Vermillion",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Crimson Lion Kings · Captain and fire mage",
+        "general": "An honourable, wise leader of House Vermillion and Nozel's friendly rival. Believing nobles should protect the weak, he is among the first captains to respect Asta and commoners.",
+        "nuances": "He values determination and morality as well as strength, setting an example among nobles.",
+        "note": "He loses his right arm in Patolli's trap and falls into a coma. On awakening he is chosen by Salamander, the fire spirit, and returns with an arm made of flame."
+      },
+      "de": {
+        "n": 15,
+        "title": "Fuegoleon Vermillion",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Purpurne Löwen · Hauptmann und Feuermagier",
+        "general": "Ein ehrenhafter, weiser Anführer des Hauses Vermillion und freundschaftlicher Rivale Nozels. Weil Adlige die Schwachen schützen sollen, begegnet er Asta und einfachen Leuten früh mit Respekt.",
+        "nuances": "Neben Stärke schätzt er Willenskraft und Moral und gibt damit dem Adel ein Beispiel.",
+        "note": "In Patollis Falle verliert er den rechten Arm und fällt ins Koma. Nach dem Erwachen erwählt ihn der Feuergeist Salamander, und er kehrt mit einem Arm aus Flammen zurück."
+      }
+    },
+    "character-licht": {
+      "en": {
+        "n": 16,
+        "title": "Licht",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elf leader · Sword Magic",
+        "general": "The noble, peaceful leader of the elves five centuries ago and close friend of Lumiere sought harmony between humans and elves.",
+        "nuances": "The figure calling himself Licht early in the story is actually Patolli. The real Licht wields Sword Magic and originally possesses a four-leaf grimoire.",
+        "note": "After the wedding massacre, Zagred drives him towards despair and his grimoire becomes five-leafed. Licht transforms himself into a giant demon to thwart Zagred and is stopped by Lumiere. Reincarnated centuries later, he helps defeat Zagred."
+      },
+      "de": {
+        "n": 16,
+        "title": "Licht",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Elfenanführer · Schwertmagie",
+        "general": "Der edle, friedliebende Anführer der Elfen vor fünf Jahrhunderten und enge Freund Lumieres strebt nach Eintracht zwischen Menschen und Elfen.",
+        "nuances": "Die Figur, die sich anfangs Licht nennt, ist tatsächlich Patolli. Der wahre Licht beherrscht Schwertmagie und besitzt ursprünglich ein vierblättriges Grimoire.",
+        "note": "Nach dem Hochzeitsmassaker treibt Zagred ihn zur Verzweiflung und sein Grimoire wird fünfblättrig. Um Zagred aufzuhalten, verwandelt Licht sich in einen Riesendämon und wird von Lumiere gestoppt. Jahrhunderte später hilft er nach seiner Wiedergeburt, Zagred zu besiegen."
+      }
+    },
+    "character-vanessa": {
+      "en": {
+        "n": 17,
+        "title": "Vanessa Enoteca",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Witch and Thread Magic user",
+        "general": "A graceful, seemingly irresponsible witch who escaped the Witches' Forest and loves wine and freedom. She treasures the Black Bulls because Yami freed her from captivity.",
+        "nuances": "Despite her flirtatious manner, she is a caring older-sister figure who nurtures Asta's and Noelle's confidence.",
+        "note": "In the Witches' Forest she awakens Rouge, a red thread cat capable of altering fate and preventing fatal outcomes for allies within its protection."
+      },
+      "de": {
+        "n": 17,
+        "title": "Vanessa Enoteca",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Hexe und Fadenmagierin",
+        "general": "Eine elegante, scheinbar verantwortungslose Hexe, die dem Hexenwald entfloh und Wein sowie Freiheit liebt. Weil Yami sie befreite, hängen ihr die Schwarzen Stiere besonders am Herzen.",
+        "nuances": "Trotz ihrer koketten Art ist sie eine fürsorgliche große Schwester, die Astas und Noelles Selbstvertrauen stärkt.",
+        "note": "Im Hexenwald erweckt sie Rouge, eine rote Fadenkatze, die das Schicksal verändern und tödliche Folgen für geschützte Verbündete verhindern kann."
+      }
+    },
+    "character-gauche": {
+      "en": {
+        "n": 18,
+        "title": "Gauche Adlai",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Black Bulls · Mirror mage",
+        "general": "A former noble devoted to his little sister Marie and rude to almost everyone else. His comic nosebleeds signal his obsession with her.",
+        "nuances": "His Mirror Magic enables him to create numerous copies of himself and his allies.",
+        "note": "His bonds with the Black Bulls, especially Grey, teach him to fight for others as well. He risks himself during the elf conflict and is saved by Grey after Dante inflicts a life-threatening injury."
+      },
+      "de": {
+        "n": 18,
+        "title": "Gauche Adlai",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Schwarze Stiere · Spiegelmagier",
+        "general": "Ein ehemaliger Adliger, der seiner kleinen Schwester Marie ergeben ist und sich fast allen anderen gegenüber unhöflich verhält. Sein komisches Nasenbluten verrät seine Fixierung auf sie.",
+        "nuances": "Mit Spiegelmagie erschafft er zahlreiche Abbilder von sich und seinen Gefährten.",
+        "note": "Durch seine Bindung zu den Schwarzen Stieren, besonders Grey, lernt er, auch für andere zu kämpfen. Im Elfenkonflikt riskiert er sein Leben; nach einer lebensgefährlichen Verletzung durch Dante rettet Grey ihn."
+      }
+    },
+    "character-grey": {
+      "en": {
+        "n": 19,
+        "title": "Grey",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Transformation mage",
+        "general": "Initially appearing as a large, blue-haired figure who communicates through smoke, Grey is actually an extremely shy young woman.",
+        "nuances": "Bullied by her stepmother and stepsisters in a Cinderella-like childhood, she conceals her appearance.",
+        "note": "When Dante mortally wounds Gauche, Grey discovers that her magic can alter the very substance of matter rather than merely its appearance, saving Gauche's life."
+      },
+      "de": {
+        "n": 19,
+        "title": "Grey",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Verwandlungsmagierin",
+        "general": "Zunächst erscheint Grey als große, blauhaarige Gestalt, die sich durch Rauch verständigt. Tatsächlich ist sie eine äußerst schüchterne junge Frau.",
+        "nuances": "Wie Aschenputtel wird sie von ihrer Stiefmutter und ihren Stiefschwestern schikaniert und verbirgt deshalb ihr Aussehen.",
+        "note": "Als Dante Gauche tödlich verwundet, entdeckt Grey, dass ihre Magie nicht nur das Aussehen, sondern die Substanz der Materie verändern kann, und rettet Gauches Leben."
+      }
+    },
+    "character-gordon": {
+      "en": {
+        "n": 20,
+        "title": "Gordon Agrippa",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Poison and curse mage",
+        "general": "A pale, darkly made-up knight whose murmurs are scarcely audible, despite his exceptionally sweet and friendly nature.",
+        "nuances": "His family's generations of work with curses have isolated them socially. His simple dream is to picnic with all his friends.",
+        "note": "He develops his family's knowledge of curses into techniques that transform harmful effects, providing important support in the conflict against the devils."
+      },
+      "de": {
+        "n": 20,
+        "title": "Gordon Agrippa",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Gift- und Fluchmagier",
+        "general": "Ein blasser, dunkel geschminkter Ritter, dessen Murmeln kaum hörbar ist, obwohl er außerordentlich liebenswürdig und freundlich ist.",
+        "nuances": "Die jahrhundertelange Beschäftigung seiner Familie mit Flüchen hat sie gesellschaftlich isoliert. Sein einfacher Traum ist ein Picknick mit allen Freunden.",
+        "note": "Er entwickelt das Fluchwissen seiner Familie zu Techniken weiter, die schädliche Wirkungen umwandeln, und leistet wichtige Unterstützung im Kampf gegen die Teufel."
+      }
+    },
+    "character-zora": {
+      "en": {
+        "n": 21,
+        "title": "Zora Ideale",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Trap mage",
+        "general": "A masked, outspoken rebel who despises corrupt noble Magic Knights and can overcome formidable opponents with traps and reflected spells.",
+        "nuances": "His father Zara, a pioneering commoner knight, was murdered by noble squadmates, shaping Zora's cynical pursuit of justice.",
+        "note": "He infiltrates the Royal Knights Selection Exam disguised as Xerx to expose corruption, then helps Magna develop the Soul Chain spell that defeats Dante."
+      },
+      "de": {
+        "n": 21,
+        "title": "Zora Ideale",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Fallenmagier",
+        "general": "Ein maskierter, scharfzüngiger Rebell, der korrupte adlige Magieritter verachtet und mächtige Gegner mit Fallen und reflektierten Zaubern überwinden kann.",
+        "nuances": "Sein Vater Zara, ein Wegbereiter unter den Rittern einfacher Herkunft, wird von adligen Ordensgefährten ermordet. Das prägt Zoras zynischen Gerechtigkeitssinn.",
+        "note": "Als Xerx getarnt schleicht er sich in die Auswahlprüfung der königlichen Ritter ein, um Korruption aufzudecken. Später hilft er Magna, den Seelenkettenzauber gegen Dante zu entwickeln."
+      }
+    },
+    "character-henry": {
+      "en": {
+        "n": 22,
+        "title": "Henry Legolant",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Black Bulls · Recombination mage",
+        "general": "A young former noble secretly living inside the mobile Black Bulls hideout, speaking slowly and suffering from a curse that drains nearby mana.",
+        "nuances": "He has quietly helped the squad by rearranging the hideout's rooms and walls, while longing for company.",
+        "note": "Asta can stay near him safely because he has no mana to drain. Henry assembles the hideout into giant moving constructs for the battles against the elves and devils."
+      },
+      "de": {
+        "n": 22,
+        "title": "Henry Legolant",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Schwarze Stiere · Rekombinationsmagier",
+        "general": "Ein junger ehemaliger Adliger, der heimlich im beweglichen Hauptquartier der Schwarzen Stiere lebt, langsam spricht und unter einem Fluch leidet, der Mana aus seiner Umgebung entzieht.",
+        "nuances": "Er hilft dem Orden heimlich, indem er Räume und Wände des Hauptquartiers neu anordnet, und sehnt sich nach Gesellschaft.",
+        "note": "Asta kann gefahrlos bei ihm bleiben, weil er kein Mana besitzt. Henry setzt das Hauptquartier im Kampf gegen Elfen und Teufel zu riesigen beweglichen Konstruktionen zusammen."
+      }
+    },
+    "character-charlotte": {
+      "en": {
+        "n": 23,
+        "title": "Charlotte Roselei",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Blue Rose Knights · Captain and Briar mage",
+        "general": "The noble, serious captain of the Blue Roses seems to despise men. Her stern exterior conceals a family curse and her deep affection for Yami.",
+        "nuances": "Her blushing, sudden escapes and awkward behaviour around Yami provide recurring comedy.",
+        "note": "Her curse changes her originally red briars to blue; Yami helps her overcome its immediate danger. After the elf reincarnation, she develops techniques to counter curses, including Vanica's."
+      },
+      "de": {
+        "n": 23,
+        "title": "Charlotte Roselei",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Blaue Rosen · Hauptfrau und Dornenmagierin",
+        "general": "Die adlige, ernste Hauptfrau der Blauen Rosen scheint Männer zu verachten. Hinter ihrer strengen Fassade verbergen sich ein Familienfluch und tiefe Zuneigung zu Yami.",
+        "nuances": "Ihr Erröten, ihre plötzlichen Fluchten und ihr unbeholfenes Verhalten in Yamis Nähe sorgen wiederholt für Komik.",
+        "note": "Ihr Fluch verfärbt die ursprünglich roten Dornenranken blau; Yami hilft ihr, die unmittelbare Gefahr zu überwinden. Nach der Wiedergeburt der Elfen entwickelt sie Techniken gegen Flüche, darunter Vanicas."
+      }
+    },
+    "character-rill": {
+      "en": {
+        "n": 24,
+        "title": "Rill Boismortier",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Azure Deer · Captain and Painting mage",
+        "general": "The youngest captain in the kingdom's history, appointed at nineteen, is a playful noble artist of boundless imagination. His paintings manifest objects and magical effects.",
+        "nuances": "Even during combat he pursues the perfect artistic composition.",
+        "note": "He befriends Asta and develops an admiration for Charmy. Later, Twilight of Valhalla offers extraordinary support, temporarily sustaining allies despite otherwise fatal injuries."
+      },
+      "de": {
+        "n": 24,
+        "title": "Rill Boismortier",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Blaue Hirsche · Hauptmann und Malereimagier",
+        "general": "Der mit neunzehn Jahren ernannte jüngste Hauptmann der Geschichte des Königreichs ist ein verspielter adliger Künstler mit grenzenloser Fantasie. Seine Gemälde lassen Gegenstände und magische Effekte Wirklichkeit werden.",
+        "nuances": "Selbst im Kampf sucht er nach der perfekten künstlerischen Komposition.",
+        "note": "Er freundet sich mit Asta an und bewundert Charmy. Später bietet seine Dämmerung von Walhall außergewöhnliche Unterstützung, indem sie Verbündete trotz sonst tödlicher Verletzungen vorübergehend aufrechterhält."
+      }
+    },
+    "character-jack": {
+      "en": {
+        "n": 25,
+        "title": "Jack the Ripper",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Green Praying Mantises · Captain and Slash mage",
+        "general": "Yami's perennial sparring partner is a fierce captain obsessed with cutting anything. His commoner origins leave him unimpressed by noble status.",
+        "nuances": "His evolving blades adapt to opponents' defences and magical attributes until they can cut through them.",
+        "note": "In the later manga conflict against Lucius's Paladins, particularly Morgen Faust, he makes a final stand and sacrifices his life."
+      },
+      "de": {
+        "n": 25,
+        "title": "Jack the Ripper",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Grüne Gottesanbeterinnen · Hauptmann und Schnittmagier",
+        "general": "Yamis ewiger Sparringspartner ist ein wilder Hauptmann, der alles zerschneiden möchte. Aufgrund seiner einfachen Herkunft beeindruckt ihn der Adelsstand nicht.",
+        "nuances": "Seine Klingen passen sich den Abwehrtechniken und magischen Attributen seiner Gegner an, bis sie diese durchtrennen können.",
+        "note": "Im späteren Manga-Konflikt gegen Lucius' Paladine, insbesondere Morgen Faust, leistet er letzten Widerstand und opfert sein Leben."
+      }
+    },
+    "character-dorothy": {
+      "en": {
+        "n": 26,
+        "title": "Dorothy Unsworth",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Coral Peacocks · Captain and Dream mage",
+        "general": "A powerful witch captain who is usually asleep but can create Glamour World, a dream dimension where her thoughts become reality.",
+        "nuances": "Although often seen with closed eyes, she is energetic, cheerful and strategically formidable in the dream world.",
+        "note": "She originates in the Witches' Forest. During the elf conflict, the confrontation between her own and the possessed dream magic causes the dream dimension to collapse."
+      },
+      "de": {
+        "n": 26,
+        "title": "Dorothy Unsworth",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Korallenpfauen · Hauptfrau und Traummagierin",
+        "general": "Eine mächtige Hexenhauptfrau, die meist schläft, aber Glamour World erschaffen kann, eine Traumdimension, in der Gedanken Wirklichkeit werden.",
+        "nuances": "Obwohl man sie oft mit geschlossenen Augen sieht, ist sie in der Traumwelt energiegeladen, fröhlich und strategisch äußerst gefährlich.",
+        "note": "Sie stammt aus dem Hexenwald. Während des Elfenkonflikts führt die Konfrontation ihrer eigenen Traummagie mit der besessenen Gestalt zum Zusammenbruch der Traumdimension."
+      }
+    },
+    "character-mimosa": {
+      "en": {
+        "n": 27,
+        "title": "Mimosa Vermillion",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Golden Dawn · Healing and Plant mage",
+        "general": "Noelle's gentle, cheerful and empathetic cousin from House Vermillion is a talented healer and reconnaissance mage.",
+        "nuances": "She quietly admires Asta, expressing her feelings more calmly than Noelle.",
+        "note": "After learning Ultimate Magic through her training, her Princess-Healing Flower Paradise can restore allies with near-fatal injuries, making her indispensable on the battlefield."
+      },
+      "de": {
+        "n": 27,
+        "title": "Mimosa Vermillion",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Goldene Morgendämmerung · Heil- und Pflanzenmagierin",
+        "general": "Noelles sanfte, fröhliche und mitfühlende Cousine aus dem Haus Vermillion ist eine begabte Heil- und Aufklärungsmagierin.",
+        "nuances": "Sie bewundert Asta insgeheim und drückt ihre Gefühle ruhiger aus als Noelle.",
+        "note": "Nach dem Erlernen Ultimativer Magie kann ihr heilendes Blumenparadies selbst Verbündete mit beinahe tödlichen Verletzungen retten, was sie auf dem Schlachtfeld unverzichtbar macht."
+      }
+    },
+    "character-leopold": {
+      "en": {
+        "n": 28,
+        "title": "Leopold Vermillion",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Crimson Lion Kings · Fire mage",
+        "general": "The energetic, proud younger brother of Fuegoleon and Mereoleona declares himself Asta's rival.",
+        "nuances": "He trains relentlessly to step out of his siblings' shadow and cultivate his own flames.",
+        "note": "During training in the Heart Kingdom he learns to use natural mana runes for powerful explosive fire spells, demonstrating his potential."
+      },
+      "de": {
+        "n": 28,
+        "title": "Leopold Vermillion",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Purpurne Löwen · Feuermagier",
+        "general": "Der energiegeladene, stolze jüngere Bruder Fuegoleons und Mereoleonas erklärt sich zu Astas Rivalen.",
+        "nuances": "Er trainiert unermüdlich, um aus dem Schatten seiner Geschwister zu treten und seine eigenen Flammen zu entwickeln.",
+        "note": "Beim Training im Königreich Heart lernt er, natürliche Mana-Runen für gewaltige explosive Feuerzauber einzusetzen, und beweist sein Potenzial."
+      }
+    },
+    "character-kirsch-vermillion": {
+      "en": {
+        "n": 29,
+        "title": "Kirsch Vermillion",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Coral Peacocks · Vice-captain and Cherry Blossom mage",
+        "general": "Mimosa's pink-haired elder brother is narcissistic, worships beauty and despises ugliness, but possesses considerable tactical intelligence.",
+        "nuances": "Asta's supposedly ugly yet unwavering determination earns his respect after the Royal Knights Selection Exam.",
+        "note": "He effectively oversees the Coral Peacocks while Dorothy sleeps."
+      },
+      "de": {
+        "n": 29,
+        "title": "Kirsch Vermillion",
+        "set": 2,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Korallenpfauen · Vizehauptmann und Kirschblütenmagier",
+        "general": "Mimosas rosahaariger älterer Bruder ist narzisstisch, verehrt Schönheit und verabscheut Hässlichkeit, besitzt jedoch erhebliches taktisches Geschick.",
+        "nuances": "Astas vermeintlich hässliche, aber unbeugsame Entschlossenheit gewinnt nach der Auswahlprüfung der königlichen Ritter seinen Respekt.",
+        "note": "Während Dorothy schläft, übernimmt er faktisch die Leitung der Korallenpfauen."
+      }
+    },
+    "character-langris": {
+      "en": {
+        "n": 30,
+        "title": "Langris Vaude",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Golden Dawn · Vice-captain and offensive Spatial mage",
+        "general": "Finral's more gifted but arrogant and jealous younger brother wields offensive spatial spheres that erase what they touch.",
+        "nuances": "Burdened by his family's expectations, he deeply envies Finral's apparent freedom.",
+        "note": "He becomes a vessel during the elf reincarnation. After confronting and reconciling with Finral, he fights alongside Yuno against Zenon Zogratis."
+      },
+      "de": {
+        "n": 30,
+        "title": "Langris Vaude",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Goldene Morgendämmerung · Vizehauptmann und offensiver Raummagier",
+        "general": "Finrals begabterer, aber arroganter und eifersüchtiger jüngerer Bruder setzt offensive Raumkugeln ein, die alles auslöschen, was sie berühren.",
+        "nuances": "Unter dem Druck der Erwartungen seiner Familie beneidet er Finral zutiefst um dessen scheinbare Freiheit.",
+        "note": "Bei der Wiedergeburt der Elfen wird er zum Gefäß. Nach der Auseinandersetzung und Versöhnung mit Finral kämpft er gemeinsam mit Yuno gegen Zenon Zogratis."
+      }
+    },
+    "character-klaus": {
+      "en": {
+        "n": 31,
+        "title": "Klaus Lunettes",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Golden Dawn · Steel mage",
+        "general": "A bespectacled, rule-abiding noble initially looks down on commoners such as Asta and Yuno but quickly recognises his mistake and becomes their staunch supporter.",
+        "nuances": "His emotional nature and fiercely protective pride in his friends are both comic and sincere.",
+        "note": "During the elf conflict and Zenon's attack on the Golden Dawn he puts his life at risk to protect his comrades."
+      },
+      "de": {
+        "n": 31,
+        "title": "Klaus Lunettes",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Goldene Morgendämmerung · Stahlmagier",
+        "general": "Ein bebrillter, regeltreuer Adliger, der zunächst auf einfache Leute wie Asta und Yuno herabblickt, seinen Fehler jedoch rasch erkennt und zu ihrem entschiedenen Unterstützer wird.",
+        "nuances": "Seine Emotionalität und sein überaus beschützender Stolz auf seine Freunde sind zugleich komisch und aufrichtig.",
+        "note": "Im Elfenkonflikt und bei Zenons Angriff auf die Goldene Morgendämmerung riskiert er sein Leben zum Schutz seiner Gefährten."
+      }
+    },
+    "character-sister-lily": {
+      "en": {
+        "n": 32,
+        "title": "Sister Lily",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hage church · Nun and water mage",
+        "general": "The compassionate nun who raises Asta and Yuno in Hage possesses powerful Water Magic. She repeatedly rejects Asta's proposals, often with a water fist.",
+        "nuances": "Although she appears to be an ordinary village nun, she comes from the noble Aquaria family.",
+        "note": "Lucius Zogratis transforms her into a Paladin in the later manga. Asta confronts her and uses Zetten to undo the transformation."
+      },
+      "de": {
+        "n": 32,
+        "title": "Sister Lily",
+        "set": 2,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Kirche von Hage · Nonne und Wassermagierin",
+        "general": "Die mitfühlende Nonne, die Asta und Yuno in Hage großzieht, besitzt mächtige Wassermagie. Astas Heiratsanträge weist sie immer wieder zurück, häufig mit einer Wasserfaust.",
+        "nuances": "Obwohl sie wie eine einfache Dorfnonnne wirkt, stammt sie aus der Adelsfamilie Aquaria.",
+        "note": "Im späteren Manga verwandelt Lucius Zogratis sie in einen Paladin. Asta stellt sich ihr und hebt die Verwandlung mithilfe von Zetten auf."
+      }
     }
   }
 }
