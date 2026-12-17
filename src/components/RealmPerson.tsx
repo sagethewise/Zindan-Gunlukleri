@@ -1,3 +1,5 @@
+import CharacterSheetReader from "./CharacterSheetReader";
+import {sheetProfile} from "@/lib/character-sheet";
 import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
 import {SpoilerAlert} from "./WorldTimeline";
@@ -13,6 +15,8 @@ type Article={slug:string;title:string;href:string;image:string;body:string;more
 export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;locale:Locale;rows:Article[];slug:string;hub:string}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const person=characters(world,locale).find(p=>p.slug===slug);
+ const sheet=sheetProfile(world,slug);
+ if(locale==="tr"&&sheet){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}/>;}
  if(!person)return null;
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
  const protect=isSpoiler(hub+"/"+slug);
@@ -23,7 +27,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  <Link className="dd-text-link" href={hub+"#characters"}>← {t("Karakterler","Characters","Figuren")}</Link>
  <div className={s.profile}><aside className={s.identity}>
  <div className={s.idTop}><div className={s.idPhoto}>{image&&<Image src={image} fill priority sizes="170px" alt="" className="object-cover"/>}</div>
- <div className={s.idFacts}><h1>{person.title}</h1>{!protect&&<><small>{t("Bağlantı","Connection","Verbindung")}</small><p>{person.affiliation}</p></>}</div></div>
+ <div className={s.idFacts}><h1>{sheet?.title??person.title}</h1>{!protect&&<><small>{t("Bağlantı","Connection","Verbindung")}</small><p>{person.affiliation}</p></>}</div></div>
  <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/>{protect&&<SpoilerAlert locale={locale}/>}</div>
  {!protect&&<div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>}
  </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">

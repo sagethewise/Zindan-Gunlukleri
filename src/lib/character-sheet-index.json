@@ -1,0 +1,3464 @@
+{
+  "harry-potter": [
+    {
+      "n": 1,
+      "slug": "character-harry",
+      "title": "Harry Potter",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Hogwarts'ta büyücülük dünyasını keşfeden genç büyücü."
+    },
+    {
+      "n": 2,
+      "slug": "character-hermione",
+      "title": "Hermione Granger",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Bilgisi ve çalışkanlığıyla tanınan Hogwarts öğrencisi."
+    },
+    {
+      "n": 3,
+      "slug": "character-ron",
+      "title": "Ron Weasley",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Weasley ailesinin sadık ve satranç meraklısı üyesi."
+    },
+    {
+      "n": 4,
+      "slug": "character-dumbledore",
+      "title": "Albus Dumbledore",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Hogwarts'ın saygın müdürü ve deneyimli büyücü."
+    },
+    {
+      "n": 5,
+      "slug": "character-snape",
+      "title": "Severus Snape",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Hogwarts'ın titiz iksir profesörü."
+    },
+    {
+      "n": 6,
+      "slug": "character-lord-voldemort",
+      "title": "Lord Voldemort",
+      "spoiler": true,
+      "summary": "Büyücülük dünyasının korkulan karanlık büyücüsü."
+    },
+    {
+      "n": 7,
+      "slug": "character-rubeus-hagrid",
+      "title": "Rubeus Hagrid",
+      "spoiler": true,
+      "summary": "Sihirli yaratıklara düşkün Hogwarts bekçisi."
+    },
+    {
+      "n": 8,
+      "slug": "character-minerva-mcgonagall",
+      "title": "Minerva McGonagall",
+      "spoiler": true,
+      "summary": "Disiplinli ve adil Biçim Değiştirme profesörü."
+    },
+    {
+      "n": 9,
+      "slug": "character-sirius-black",
+      "title": "Sirius Black",
+      "spoiler": true,
+      "summary": "Black ailesinin asi ve gizemli üyesi."
+    },
+    {
+      "n": 10,
+      "slug": "character-remus-lupin",
+      "title": "Remus Lupin",
+      "spoiler": true,
+      "summary": "Anlayışlı ve bilgili bir Hogwarts profesörü."
+    },
+    {
+      "n": 11,
+      "slug": "character-draco",
+      "title": "Draco Malfoy",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Malfoy ailesinin rekabetçi genç büyücüsü."
+    },
+    {
+      "n": 12,
+      "slug": "character-luna",
+      "title": "Luna Lovegood",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Hayata farklı bakan Ravenclaw öğrencisi."
+    },
+    {
+      "n": 13,
+      "slug": "character-neville",
+      "title": "Neville Longbottom",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Bitkibilime ilgi duyan çekingen Gryffindor öğrencisi."
+    },
+    {
+      "n": 14,
+      "slug": "character-ginny",
+      "title": "Ginny Weasley",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Weasley ailesinin güçlü iradeli en küçük çocuğu."
+    },
+    {
+      "n": 15,
+      "slug": "character-bellatrix-lestrange",
+      "title": "Bellatrix Lestrange",
+      "spoiler": true,
+      "summary": "Karanlık Sanatlarla anılan Black ailesinden cadı."
+    },
+    {
+      "n": 16,
+      "slug": "character-dobby",
+      "title": "Dobby",
+      "spoiler": true,
+      "summary": "Malfoy ailesinin hizmetindeki sıra dışı ev cini."
+    },
+    {
+      "n": 17,
+      "slug": "character-lily-potter",
+      "title": "Lily Potter",
+      "spoiler": true,
+      "summary": "Harry'nin yetenekli ve şefkatli annesi."
+    },
+    {
+      "n": 18,
+      "slug": "character-james-potter",
+      "title": "James Potter",
+      "spoiler": true,
+      "summary": "Harry'nin Quidditch tutkunu babası."
+    },
+    {
+      "n": 19,
+      "slug": "character-fred-weasley",
+      "title": "Fred Weasley",
+      "spoiler": true,
+      "summary": "Yaratıcı şakalarıyla bilinen Weasley ikizi."
+    },
+    {
+      "n": 20,
+      "slug": "character-george-weasley",
+      "title": "George Weasley",
+      "spoiler": true,
+      "summary": "Mizahıyla tanınan Weasley ikizi."
+    },
+    {
+      "n": 21,
+      "slug": "character-cedric-diggory",
+      "title": "Cedric Diggory",
+      "spoiler": true,
+      "summary": "Hufflepuff'ın centilmen Quidditch oyuncusu."
+    },
+    {
+      "n": 22,
+      "slug": "character-nymphadora-tonks",
+      "title": "Nymphadora Tonks",
+      "spoiler": true,
+      "summary": "Enerjik ve renkli genç Seherbaz."
+    },
+    {
+      "n": 23,
+      "slug": "character-alastor-moody",
+      "title": "Alastor Moody",
+      "spoiler": true,
+      "summary": "Tetikte olmayı ilke edinen tecrübeli Seherbaz."
+    },
+    {
+      "n": 24,
+      "slug": "character-colin-creevey",
+      "title": "Colin Creevey",
+      "spoiler": true,
+      "summary": "Fotoğraf çekmeyi seven heyecanlı öğrenci."
+    },
+    {
+      "n": 25,
+      "slug": "character-molly-weasley",
+      "title": "Molly Weasley",
+      "spoiler": true,
+      "summary": "Weasley ailesinin şefkatli annesi."
+    },
+    {
+      "n": 26,
+      "slug": "character-arthur-weasley",
+      "title": "Arthur Weasley",
+      "spoiler": true,
+      "summary": "Muggle teknolojisine meraklı Bakanlık çalışanı."
+    },
+    {
+      "n": 27,
+      "slug": "character-fleur-delacour",
+      "title": "Fleur Delacour",
+      "spoiler": true,
+      "summary": "Beauxbatons'un yetenekli öğrencisi."
+    },
+    {
+      "n": 28,
+      "slug": "character-kingsley-shacklebolt",
+      "title": "Kingsley Shacklebolt",
+      "spoiler": true,
+      "summary": "Soğukkanlılığıyla tanınan Seherbaz."
+    },
+    {
+      "n": 29,
+      "slug": "character-lucius-malfoy",
+      "title": "Lucius Malfoy",
+      "spoiler": true,
+      "summary": "Malfoy ailesinin nüfuzlu babası."
+    },
+    {
+      "n": 30,
+      "slug": "character-narcissa-malfoy",
+      "title": "Narcissa Malfoy",
+      "spoiler": true,
+      "summary": "Sevdiklerini önceliklendiren Malfoy ailesi üyesi."
+    },
+    {
+      "n": 31,
+      "slug": "character-peter-pettigrew",
+      "title": "Peter Pettigrew",
+      "spoiler": true,
+      "summary": "James Potter'ın okul yıllarından bir tanıdığı."
+    },
+    {
+      "n": 32,
+      "slug": "character-cho-chang",
+      "title": "Cho Chang",
+      "spoiler": true,
+      "summary": "Ravenclaw'un başarılı Quidditch Arayıcısı."
+    },
+    {
+      "n": 33,
+      "slug": "character-dolores-umbridge",
+      "title": "Dolores Umbridge",
+      "spoiler": true,
+      "summary": "Pembe kıyafetleriyle tanınan otoriter Bakanlık görevlisi."
+    },
+    {
+      "n": 34,
+      "slug": "character-sybill-trelawney",
+      "title": "Sybill Trelawney",
+      "spoiler": true,
+      "summary": "Hogwarts'ın sıra dışı Kehanet profesörü."
+    },
+    {
+      "n": 35,
+      "slug": "character-horace-slughorn",
+      "title": "Horace Slughorn",
+      "spoiler": true,
+      "summary": "Yetenekli öğrencileri bir araya getiren iksir ustası."
+    },
+    {
+      "n": 36,
+      "slug": "character-gilderoy-lockhart",
+      "title": "Gilderoy Lockhart",
+      "spoiler": true,
+      "summary": "Gösterişli kişiliğiyle tanınan büyücü yazar."
+    },
+    {
+      "n": 37,
+      "slug": "character-argus-filch",
+      "title": "Argus Filch",
+      "spoiler": true,
+      "summary": "Kurallara düşkün Hogwarts hademesi."
+    },
+    {
+      "n": 38,
+      "slug": "character-garrick-ollivander",
+      "title": "Garrick Ollivander",
+      "spoiler": true,
+      "summary": "Diagon Yolu'nun ünlü asa yapımcısı."
+    },
+    {
+      "n": 39,
+      "slug": "character-aberforth-dumbledore",
+      "title": "Aberforth Dumbledore",
+      "spoiler": true,
+      "summary": "Domuz Kafası hanının sahibi."
+    },
+    {
+      "n": 40,
+      "slug": "character-quirinus-quirrell",
+      "title": "Quirinus Quirrell",
+      "spoiler": true,
+      "summary": "Çekingen tavırlı Hogwarts profesörü."
+    },
+    {
+      "n": 41,
+      "slug": "character-viktor-krum",
+      "title": "Viktor Krum",
+      "spoiler": true,
+      "summary": "Bulgaristan'ın yıldız Quidditch Arayıcısı."
+    },
+    {
+      "n": 42,
+      "slug": "character-bill-weasley",
+      "title": "Bill Weasley",
+      "spoiler": true,
+      "summary": "Gringotts'ta çalışan en büyük Weasley kardeşi."
+    },
+    {
+      "n": 43,
+      "slug": "character-percy-weasley",
+      "title": "Percy Weasley",
+      "spoiler": true,
+      "summary": "Kurallara bağlı çalışkan Weasley kardeşi."
+    },
+    {
+      "n": 44,
+      "slug": "character-oliver-wood",
+      "title": "Oliver Wood",
+      "spoiler": true,
+      "summary": "Gryffindor Quidditch takımının tutkulu kaptanı."
+    },
+    {
+      "n": 45,
+      "slug": "character-rita-skeeter",
+      "title": "Rita Skeeter",
+      "spoiler": true,
+      "summary": "Sansasyonel haberleriyle tanınan gazeteci."
+    },
+    {
+      "n": 46,
+      "slug": "character-moaning-myrtle",
+      "title": "Moaning Myrtle",
+      "spoiler": true,
+      "summary": "Hogwarts'ın tuvaletinde yaşayan hayalet."
+    },
+    {
+      "n": 47,
+      "slug": "character-nearly-headless-nick",
+      "title": "Nearly Headless Nick",
+      "spoiler": true,
+      "summary": "Gryffindor'un kibar ve gösterişli hayaleti."
+    },
+    {
+      "n": 48,
+      "slug": "character-kreacher",
+      "title": "Kreacher",
+      "spoiler": true,
+      "summary": "Black ailesinin yaşlı ev cini."
+    },
+    {
+      "n": 49,
+      "slug": "character-pomona-sprout",
+      "title": "Pomona Sprout",
+      "spoiler": true,
+      "summary": "Neşeli ve çalışkan Bitkibilim profesörü."
+    },
+    {
+      "n": 50,
+      "slug": "character-filius-flitwick",
+      "title": "Filius Flitwick",
+      "spoiler": true,
+      "summary": "Hogwarts'ın yetenekli Tılsım profesörü."
+    },
+    {
+      "n": 51,
+      "slug": "character-madam-pomfrey",
+      "title": "Madam Pomfrey",
+      "spoiler": true,
+      "summary": "Hogwarts'ın titiz hemşiresi."
+    },
+    {
+      "n": 52,
+      "slug": "character-madam-hooch",
+      "title": "Madam Hooch",
+      "spoiler": true,
+      "summary": "Hogwarts'ın uçuş eğitmeni ve Quidditch hakemi."
+    },
+    {
+      "n": 53,
+      "slug": "character-gellert-grindelwald",
+      "title": "Gellert Grindelwald",
+      "spoiler": true,
+      "summary": "Geçmiş çağın nüfuzlu karanlık büyücüsü."
+    },
+    {
+      "n": 54,
+      "slug": "character-barty-crouch-jr",
+      "title": "Barty Crouch Jr.",
+      "spoiler": true,
+      "summary": "Bakanlık yetkilisi Barty Crouch'un oğlu."
+    },
+    {
+      "n": 55,
+      "slug": "character-fenrir-greyback",
+      "title": "Fenrir Greyback",
+      "spoiler": true,
+      "summary": "Büyücülük dünyasının korkulan kurtadamı."
+    },
+    {
+      "n": 56,
+      "slug": "character-regulus-black",
+      "title": "Regulus Black",
+      "spoiler": true,
+      "summary": "Black ailesinin geleneklerine bağlı genç üyesi."
+    },
+    {
+      "n": 57,
+      "slug": "character-seamus-finnigan",
+      "title": "Seamus Finnigan",
+      "spoiler": true,
+      "summary": "Gryffindor'un enerjik İrlandalı öğrencisi."
+    },
+    {
+      "n": 58,
+      "slug": "character-dean-thomas",
+      "title": "Dean Thomas",
+      "spoiler": true,
+      "summary": "Resim ve futbol meraklısı Gryffindor öğrencisi."
+    },
+    {
+      "n": 59,
+      "slug": "character-lavender-brown",
+      "title": "Lavender Brown",
+      "spoiler": true,
+      "summary": "Kehanet dersine ilgi duyan öğrenci."
+    },
+    {
+      "n": 60,
+      "slug": "character-charlie-weasley",
+      "title": "Charlie Weasley",
+      "spoiler": true,
+      "summary": "Ejderhalarla çalışan Weasley kardeşi."
+    },
+    {
+      "n": 61,
+      "slug": "character-vernon-dursley",
+      "title": "Vernon Dursley",
+      "spoiler": true,
+      "summary": "Sıradanlığa düşkün Dursley ailesi babası."
+    },
+    {
+      "n": 62,
+      "slug": "character-petunia-dursley",
+      "title": "Petunia Dursley",
+      "spoiler": true,
+      "summary": "Harry'nin Muggle dünyasında yaşayan teyzesi."
+    },
+    {
+      "n": 63,
+      "slug": "character-dudley-dursley",
+      "title": "Dudley Dursley",
+      "spoiler": true,
+      "summary": "Harry'nin şımartılmış kuzeni."
+    },
+    {
+      "n": 64,
+      "slug": "character-griphook",
+      "title": "Griphook",
+      "spoiler": true,
+      "summary": "Gringotts'ta çalışan goblin."
+    },
+    {
+      "n": 65,
+      "slug": "character-cornelius-fudge",
+      "title": "Cornelius Fudge",
+      "spoiler": true,
+      "summary": "Britanya büyücülük dünyasının bürokratik lideri."
+    },
+    {
+      "n": 66,
+      "slug": "character-rufus-scrimgeour",
+      "title": "Rufus Scrimgeour",
+      "spoiler": true,
+      "summary": "Sert mizacıyla tanınan Bakanlık görevlisi."
+    },
+    {
+      "n": 67,
+      "slug": "character-barty-crouch-sr",
+      "title": "Barty Crouch Sr.",
+      "spoiler": true,
+      "summary": "Katı ve kuralcı Sihir Bakanlığı yetkilisi."
+    },
+    {
+      "n": 68,
+      "slug": "character-madame-maxime",
+      "title": "Madame Maxime",
+      "spoiler": true,
+      "summary": "Beauxbatons Akademisi'nin zarif müdiresi."
+    },
+    {
+      "n": 69,
+      "slug": "character-igor-karkaroff",
+      "title": "Igor Karkaroff",
+      "spoiler": true,
+      "summary": "Durmstrang'ın mesafeli müdürü."
+    },
+    {
+      "n": 70,
+      "slug": "character-ludo-bagman",
+      "title": "Ludo Bagman",
+      "spoiler": true,
+      "summary": "Quidditch geçmişi olan spor yöneticisi."
+    },
+    {
+      "n": 71,
+      "slug": "character-madam-rosmerta",
+      "title": "Madam Rosmerta",
+      "spoiler": true,
+      "summary": "Üç Süpürge hanının sahibesi."
+    },
+    {
+      "n": 72,
+      "slug": "character-stan-shunpike",
+      "title": "Stan Shunpike",
+      "spoiler": true,
+      "summary": "Hızır Otobüs'ün geveze genç kondüktörü."
+    },
+    {
+      "n": 73,
+      "slug": "character-pansy-parkinson",
+      "title": "Pansy Parkinson",
+      "spoiler": true,
+      "summary": "Keskin diliyle tanınan Slytherin öğrencisi."
+    },
+    {
+      "n": 74,
+      "slug": "character-vincent-crabbe",
+      "title": "Vincent Crabbe",
+      "spoiler": true,
+      "summary": "Draco Malfoy'un iri yapılı okul arkadaşı."
+    },
+    {
+      "n": 75,
+      "slug": "character-gregory-goyle",
+      "title": "Gregory Goyle",
+      "spoiler": true,
+      "summary": "Crabbe ve Draco'nun yakın okul arkadaşı."
+    },
+    {
+      "n": 76,
+      "slug": "character-angelina-johnson",
+      "title": "Angelina Johnson",
+      "spoiler": true,
+      "summary": "Disiplinli Gryffindor Quidditch oyuncusu."
+    },
+    {
+      "n": 77,
+      "slug": "character-peeves",
+      "title": "Peeves",
+      "spoiler": true,
+      "summary": "Hogwarts'ın şamatacı hortlağı."
+    },
+    {
+      "n": 78,
+      "slug": "character-the-fat-lady",
+      "title": "The Fat Lady",
+      "spoiler": true,
+      "summary": "Gryffindor ortak salonunu koruyan tablo."
+    },
+    {
+      "n": 79,
+      "slug": "character-the-grey-lady",
+      "title": "The Grey Lady",
+      "spoiler": true,
+      "summary": "Ravenclaw'un sessiz ve gizemli hayaleti."
+    },
+    {
+      "n": 80,
+      "slug": "character-winky",
+      "title": "Winky",
+      "spoiler": true,
+      "summary": "Crouch ailesine hizmet eden ev cini."
+    },
+    {
+      "n": 81,
+      "slug": "character-augusta-longbottom",
+      "title": "Augusta Longbottom",
+      "spoiler": true,
+      "summary": "Neville'in disiplinli babaannesi."
+    },
+    {
+      "n": 82,
+      "slug": "character-nicolas-flamel",
+      "title": "Nicolas Flamel",
+      "spoiler": true,
+      "summary": "Simya çalışmalarıyla ün kazanmış büyücü."
+    },
+    {
+      "n": 83,
+      "slug": "character-madam-pince",
+      "title": "Madam Pince",
+      "spoiler": true,
+      "summary": "Hogwarts kütüphanesinin titiz sorumlusu."
+    },
+    {
+      "n": 84,
+      "slug": "character-elphias-doge",
+      "title": "Elphias Doge",
+      "spoiler": true,
+      "summary": "Dumbledore'un eski okul arkadaşı."
+    },
+    {
+      "n": 85,
+      "slug": "character-lee-jordan",
+      "title": "Lee Jordan",
+      "spoiler": true,
+      "summary": "Esprili Hogwarts Quidditch spikeri."
+    },
+    {
+      "n": 86,
+      "slug": "character-katie-bell",
+      "title": "Katie Bell",
+      "spoiler": true,
+      "summary": "Gryffindor'un başarılı Kovalayıcısı."
+    },
+    {
+      "n": 87,
+      "slug": "character-cormac-mclaggen",
+      "title": "Cormac McLaggen",
+      "spoiler": true,
+      "summary": "Quidditch'e meraklı, özgüvenli öğrenci."
+    },
+    {
+      "n": 88,
+      "slug": "character-blaise-zabini",
+      "title": "Blaise Zabini",
+      "spoiler": true,
+      "summary": "Seçkinci tavırlı Slytherin öğrencisi."
+    },
+    {
+      "n": 89,
+      "slug": "character-the-bloody-baron",
+      "title": "The Bloody Baron",
+      "spoiler": true,
+      "summary": "Slytherin'in ürkütücü hayaleti."
+    },
+    {
+      "n": 90,
+      "slug": "character-the-fat-friar",
+      "title": "The Fat Friar",
+      "spoiler": true,
+      "summary": "Hufflepuff'ın neşeli hayaleti."
+    },
+    {
+      "n": 91,
+      "slug": "character-frank-longbottom",
+      "title": "Frank Longbottom",
+      "spoiler": true,
+      "summary": "Cesaretiyle tanınan deneyimli Seherbaz."
+    },
+    {
+      "n": 92,
+      "slug": "character-alice-longbottom",
+      "title": "Alice Longbottom",
+      "spoiler": true,
+      "summary": "Saygın ve yetenekli Seherbaz."
+    },
+    {
+      "n": 93,
+      "slug": "character-arabella-figg",
+      "title": "Arabella Figg",
+      "spoiler": true,
+      "summary": "Privet Drive'ın kedi meraklısı komşusu."
+    },
+    {
+      "n": 94,
+      "slug": "character-mundungus-fletcher",
+      "title": "Mundungus Fletcher",
+      "spoiler": true,
+      "summary": "Yeraltı dünyasının bağlantılarını bilen büyücü."
+    },
+    {
+      "n": 95,
+      "slug": "character-xenophilius-lovegood",
+      "title": "Xenophilius Lovegood",
+      "spoiler": true,
+      "summary": "Luna'nın açık fikirli babası ve dergi editörü."
+    },
+    {
+      "n": 96,
+      "slug": "character-tom-the-barkeep",
+      "title": "Tom the Barkeep",
+      "spoiler": true,
+      "summary": "Çatlak Kazan'ın sıcakkanlı barmeni."
+    }
+  ],
+  "lord-of-the-rings": [
+    {
+      "n": 1,
+      "slug": "character-frodo",
+      "title": "Frodo Baggins",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Shire'ın meraklı ve iyi yürekli hobbit'i."
+    },
+    {
+      "n": 2,
+      "slug": "character-sam",
+      "title": "Samwise Gamgee",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Bahçesine ve dostlarına bağlı Shire hobbit'i."
+    },
+    {
+      "n": 3,
+      "slug": "character-gandalf",
+      "title": "Gandalf",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Gri pelerini ve bilgeliğiyle tanınan gezgin büyücü."
+    },
+    {
+      "n": 4,
+      "slug": "character-aragorn",
+      "title": "Aragorn",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kuzey'in tecrübeli ve gizemli kolcusu."
+    },
+    {
+      "n": 5,
+      "slug": "character-legolas",
+      "title": "Legolas",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kuyutorman'ın çevik Elf okçusu."
+    },
+    {
+      "n": 6,
+      "slug": "character-gimli",
+      "title": "Gimli",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Baltasında usta, gururlu Erebor cücesi."
+    },
+    {
+      "n": 7,
+      "slug": "character-boromir",
+      "title": "Boromir",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Gondor halkını korumaya kararlı savaşçı."
+    },
+    {
+      "n": 8,
+      "slug": "character-galadriel",
+      "title": "Galadriel",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Lothlórien'in kadim ve bilge Elf hanımı."
+    },
+    {
+      "n": 9,
+      "slug": "character-elrond",
+      "title": "Elrond",
+      "spoiler": true,
+      "summary": "Ayrıkvadi'nin bilge yöneticisi."
+    },
+    {
+      "n": 10,
+      "slug": "character-arwen",
+      "title": "Arwen",
+      "spoiler": true,
+      "summary": "Ayrıkvadi'nin Akşamyıldızı olarak bilinen Elf hanımı."
+    },
+    {
+      "n": 11,
+      "slug": "character-theoden",
+      "title": "Théoden",
+      "spoiler": true,
+      "summary": "Rohan'ın onurlu kralı."
+    },
+    {
+      "n": 12,
+      "slug": "character-eowyn",
+      "title": "Éowyn",
+      "spoiler": true,
+      "summary": "Rohan'ın cesur ve özgür ruhlu hanımı."
+    },
+    {
+      "n": 13,
+      "slug": "character-bilbo",
+      "title": "Bilbo Baggins",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Shire'ın macera tutkunu hobbit'i."
+    },
+    {
+      "n": 14,
+      "slug": "character-gollum",
+      "title": "Gollum",
+      "spoiler": true,
+      "summary": "Mağaralarda yaşayan gizemli varlık."
+    },
+    {
+      "n": 15,
+      "slug": "character-saruman",
+      "title": "Saruman",
+      "spoiler": true,
+      "summary": "Bilgisiyle tanınan güçlü büyücü."
+    },
+    {
+      "n": 16,
+      "slug": "character-sauron",
+      "title": "Sauron",
+      "spoiler": true,
+      "summary": "Orta Dünya'nın kadim karanlık gücü."
+    },
+    {
+      "n": 17,
+      "slug": "character-merry",
+      "title": "Merry Brandybuck",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Neşeli ve meraklı Shire hobbit'i."
+    },
+    {
+      "n": 18,
+      "slug": "character-pippin",
+      "title": "Pippin Took",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Enerjik genç Shire hobbit'i."
+    },
+    {
+      "n": 19,
+      "slug": "character-faramir",
+      "title": "Faramir",
+      "spoiler": true,
+      "summary": "Gondor'un düşünceli komutanı."
+    },
+    {
+      "n": 20,
+      "slug": "character-eomer",
+      "title": "Éomer",
+      "spoiler": true,
+      "summary": "Rohan'ın cesur atlı savaşçısı."
+    },
+    {
+      "n": 21,
+      "slug": "character-denethor",
+      "title": "Denethor",
+      "spoiler": true,
+      "summary": "Gondor'un otoriter vekilharcı."
+    },
+    {
+      "n": 22,
+      "slug": "character-treebeard",
+      "title": "Treebeard",
+      "spoiler": true,
+      "summary": "Fangorn'un kadim ve sabırlı Ent'i."
+    },
+    {
+      "n": 23,
+      "slug": "character-haldir",
+      "title": "Haldir",
+      "spoiler": true,
+      "summary": "Lothlórien'in ormanlarını koruyan Elf."
+    },
+    {
+      "n": 24,
+      "slug": "character-celeborn",
+      "title": "Celeborn",
+      "spoiler": true,
+      "summary": "Lothlórien'in saygın Elf yöneticisi."
+    },
+    {
+      "n": 25,
+      "slug": "character-grima-wormtongue",
+      "title": "Gríma Wormtongue",
+      "spoiler": true,
+      "summary": "Rohan sarayının gizemli danışmanı."
+    },
+    {
+      "n": 26,
+      "slug": "character-witch-king-of-angmar",
+      "title": "Witch-king of Angmar",
+      "spoiler": true,
+      "summary": "Nazgûl'lerin korkulan lideri."
+    },
+    {
+      "n": 27,
+      "slug": "character-lurtz",
+      "title": "Lurtz",
+      "spoiler": true,
+      "summary": "Film uyarlamasının Uruk-hai savaşçısı."
+    },
+    {
+      "n": 28,
+      "slug": "character-gothmog",
+      "title": "Gothmog",
+      "spoiler": true,
+      "summary": "Mordor kuvvetlerinin komutanlarından biri."
+    },
+    {
+      "n": 29,
+      "slug": "character-tom-bombadil",
+      "title": "Tom Bombadil",
+      "spoiler": true,
+      "summary": "Şarkılarıyla tanınan gizemli orman sakini."
+    },
+    {
+      "n": 30,
+      "slug": "character-glorfindel",
+      "title": "Glorfindel",
+      "spoiler": true,
+      "summary": "Kadim ve kudretli Elf savaşçısı."
+    },
+    {
+      "n": 31,
+      "slug": "character-rosie-cotton",
+      "title": "Rosie Cotton",
+      "spoiler": true,
+      "summary": "Shire'ın sıcak kalpli hobbit'i."
+    },
+    {
+      "n": 32,
+      "slug": "character-mouth-of-sauron",
+      "title": "Mouth of Sauron",
+      "spoiler": true,
+      "summary": "Kara Toprakların gizemli elçisi."
+    },
+    {
+      "n": 33,
+      "slug": "character-thorin-oakenshield",
+      "title": "Thorin Oakenshield",
+      "spoiler": true,
+      "summary": "Erebor mirasına bağlı kararlı cüce lideri."
+    },
+    {
+      "n": 34,
+      "slug": "character-balin",
+      "title": "Balin",
+      "spoiler": true,
+      "summary": "Bilgeliğiyle öne çıkan deneyimli cüce."
+    },
+    {
+      "n": 35,
+      "slug": "character-dwalin",
+      "title": "Dwalin",
+      "spoiler": true,
+      "summary": "Thorin'in kafilesinin güçlü savaşçısı."
+    },
+    {
+      "n": 36,
+      "slug": "character-fili",
+      "title": "Fíli",
+      "spoiler": true,
+      "summary": "Thorin'in genç ve cesur yol arkadaşı."
+    },
+    {
+      "n": 37,
+      "slug": "character-kili",
+      "title": "Kíli",
+      "spoiler": true,
+      "summary": "Çevikliğiyle bilinen genç cüce."
+    },
+    {
+      "n": 38,
+      "slug": "character-oin",
+      "title": "Óin",
+      "spoiler": true,
+      "summary": "Thorin'in yolculuğundaki deneyimli cüce."
+    },
+    {
+      "n": 39,
+      "slug": "character-gloin",
+      "title": "Glóin",
+      "spoiler": true,
+      "summary": "Erebor yolculuğuna katılan saygın cüce."
+    },
+    {
+      "n": 40,
+      "slug": "character-dori",
+      "title": "Dori",
+      "spoiler": true,
+      "summary": "Thorin'in kafilesindeki güçlü cüce."
+    },
+    {
+      "n": 41,
+      "slug": "character-nori",
+      "title": "Nori",
+      "spoiler": true,
+      "summary": "Becerikli bir cüce maceracı."
+    },
+    {
+      "n": 42,
+      "slug": "character-ori",
+      "title": "Ori",
+      "spoiler": true,
+      "summary": "Kafilenin genç ve meraklı üyesi."
+    },
+    {
+      "n": 43,
+      "slug": "character-bifur",
+      "title": "Bifur",
+      "spoiler": true,
+      "summary": "Sıra dışı görünümüyle tanınan cüce."
+    },
+    {
+      "n": 44,
+      "slug": "character-bofur",
+      "title": "Bofur",
+      "spoiler": true,
+      "summary": "Neşesi ve müziğe düşkünlüğüyle tanınan cüce."
+    },
+    {
+      "n": 45,
+      "slug": "character-bombur",
+      "title": "Bombur",
+      "spoiler": true,
+      "summary": "Yemek sevgisiyle bilinen cüce."
+    },
+    {
+      "n": 46,
+      "slug": "character-bard-the-bowman",
+      "title": "Bard the Bowman",
+      "spoiler": true,
+      "summary": "Göl Kasabası'nın yetenekli okçusu."
+    },
+    {
+      "n": 47,
+      "slug": "character-thranduil",
+      "title": "Thranduil",
+      "spoiler": true,
+      "summary": "Kuyutorman'ın kudretli Elf kralı."
+    },
+    {
+      "n": 48,
+      "slug": "character-tauriel",
+      "title": "Tauriel",
+      "spoiler": true,
+      "summary": "Film uyarlamasının cesur orman Elf'i."
+    },
+    {
+      "n": 49,
+      "slug": "character-radagast-the-brown",
+      "title": "Radagast the Brown",
+      "spoiler": true,
+      "summary": "Hayvanlara ve doğaya düşkün gezgin büyücü."
+    },
+    {
+      "n": 50,
+      "slug": "character-beorn",
+      "title": "Beorn",
+      "spoiler": true,
+      "summary": "Doğayla iç içe yaşayan gizemli savaşçı."
+    },
+    {
+      "n": 51,
+      "slug": "character-dain-ironfoot",
+      "title": "Dáin Ironfoot",
+      "spoiler": true,
+      "summary": "Demir Tepeler'in güçlü cüce lideri."
+    },
+    {
+      "n": 52,
+      "slug": "character-master-of-lake-town",
+      "title": "Master of Lake-town",
+      "spoiler": true,
+      "summary": "Göl Kasabası'nın siyasi yöneticisi."
+    },
+    {
+      "n": 53,
+      "slug": "character-azog-the-defiler",
+      "title": "Azog the Defiler",
+      "spoiler": true,
+      "summary": "Korkulan ve güçlü ork savaşçısı."
+    },
+    {
+      "n": 54,
+      "slug": "character-bolg",
+      "title": "Bolg",
+      "spoiler": true,
+      "summary": "Ork ordularının acımasız savaşçısı."
+    },
+    {
+      "n": 55,
+      "slug": "character-great-goblin",
+      "title": "Great Goblin",
+      "spoiler": true,
+      "summary": "Sisli Dağlar'daki goblinlerin hükümdarı."
+    },
+    {
+      "n": 56,
+      "slug": "character-smaug",
+      "title": "Smaug",
+      "spoiler": true,
+      "summary": "Erebor hazineleriyle anılan kudretli ejderha."
+    },
+    {
+      "n": 57,
+      "slug": "character-thror",
+      "title": "Thrór",
+      "spoiler": true,
+      "summary": "Durin soyunun eski cüce krallarından biri."
+    },
+    {
+      "n": 58,
+      "slug": "character-thrain",
+      "title": "Thráin",
+      "spoiler": true,
+      "summary": "Thorin'in babası ve Durin soyunun mensubu."
+    },
+    {
+      "n": 59,
+      "slug": "character-alfrid-lickspittle",
+      "title": "Alfrid Lickspittle",
+      "spoiler": true,
+      "summary": "Film uyarlamasının Göl Kasabası görevlisi."
+    },
+    {
+      "n": 60,
+      "slug": "character-bain",
+      "title": "Bain",
+      "spoiler": true,
+      "summary": "Göl Kasabası'nda yaşayan genç insan."
+    },
+    {
+      "n": 62,
+      "slug": "character-balrog",
+      "title": "Balrog",
+      "spoiler": true,
+      "summary": "Derinliklerde yaşayan kadim ve korkutucu varlık."
+    },
+    {
+      "n": 63,
+      "slug": "character-shelob",
+      "title": "Shelob",
+      "spoiler": true,
+      "summary": "Karanlık geçitlerin dev örümceği."
+    },
+    {
+      "n": 64,
+      "slug": "character-gwaihir",
+      "title": "Gwaihir",
+      "spoiler": true,
+      "summary": "Büyük Kartalların soylu lideri."
+    },
+    {
+      "n": 65,
+      "slug": "character-morgoth",
+      "title": "Morgoth",
+      "spoiler": true,
+      "summary": "Tolkien mitolojisinin kadim karanlık gücü."
+    },
+    {
+      "n": 66,
+      "slug": "character-feanor",
+      "title": "Fëanor",
+      "spoiler": true,
+      "summary": "Noldor halkının yetenekli zanaatkârı."
+    },
+    {
+      "n": 67,
+      "slug": "character-fingolfin",
+      "title": "Fingolfin",
+      "spoiler": true,
+      "summary": "Noldor Elflerinin saygın hükümdarı."
+    },
+    {
+      "n": 68,
+      "slug": "character-luthien",
+      "title": "Lúthien",
+      "spoiler": true,
+      "summary": "Doriath'ın şarkılarıyla tanınan Elf hanımı."
+    },
+    {
+      "n": 69,
+      "slug": "character-beren",
+      "title": "Beren",
+      "spoiler": true,
+      "summary": "Birinci Çağ'ın cesur insan kahramanı."
+    },
+    {
+      "n": 70,
+      "slug": "character-turin-turambar",
+      "title": "Túrin Turambar",
+      "spoiler": true,
+      "summary": "Birinci Çağ'ın gururlu savaşçısı."
+    },
+    {
+      "n": 71,
+      "slug": "character-earendil",
+      "title": "Eärendil",
+      "spoiler": true,
+      "summary": "Denizcilikle anılan kadim kahraman."
+    },
+    {
+      "n": 72,
+      "slug": "character-gil-galad",
+      "title": "Gil-galad",
+      "spoiler": true,
+      "summary": "İkinci Çağ'ın saygın Elf kralı."
+    },
+    {
+      "n": 73,
+      "slug": "character-celebrimbor",
+      "title": "Celebrimbor",
+      "spoiler": true,
+      "summary": "Eregion'un usta Elf zanaatkârı."
+    },
+    {
+      "n": 74,
+      "slug": "character-elendil",
+      "title": "Elendil",
+      "spoiler": true,
+      "summary": "Númenor kökenli soylu insan lideri."
+    },
+    {
+      "n": 75,
+      "slug": "character-isildur",
+      "title": "Isildur",
+      "spoiler": true,
+      "summary": "Elendil'in oğlu ve kadim savaşçı."
+    },
+    {
+      "n": 76,
+      "slug": "character-anarion",
+      "title": "Anárion",
+      "spoiler": true,
+      "summary": "Elendil'in oğlu ve Gondor'un kurucu figürü."
+    },
+    {
+      "n": 77,
+      "slug": "character-cirdan",
+      "title": "Círdan",
+      "spoiler": true,
+      "summary": "Gri Limanlar'ın kadim gemi ustası."
+    },
+    {
+      "n": 78,
+      "slug": "character-ecthelion",
+      "title": "Ecthelion",
+      "spoiler": true,
+      "summary": "Gondolin'in saygın Elf savaşçısı."
+    },
+    {
+      "n": 79,
+      "slug": "character-hurin",
+      "title": "Húrin",
+      "spoiler": true,
+      "summary": "Birinci Çağ'ın cesur insan savaşçısı."
+    },
+    {
+      "n": 80,
+      "slug": "character-ungoliant",
+      "title": "Ungoliant",
+      "spoiler": true,
+      "summary": "Kadim ve gizemli örümcek."
+    },
+    {
+      "n": 81,
+      "slug": "character-barliman-butterbur",
+      "title": "Barliman Butterbur",
+      "spoiler": true,
+      "summary": "Bree'deki Sıçrayan Midilli hanının sahibi."
+    },
+    {
+      "n": 82,
+      "slug": "character-farmer-maggot",
+      "title": "Farmer Maggot",
+      "spoiler": true,
+      "summary": "Shire'ın cesur ve tecrübeli çiftçisi."
+    },
+    {
+      "n": 83,
+      "slug": "character-lobelia-sackville-baggins",
+      "title": "Lobelia Sackville-Baggins",
+      "spoiler": true,
+      "summary": "Baggins ailesinin inatçı Shire sakini."
+    },
+    {
+      "n": 84,
+      "slug": "character-goldberry",
+      "title": "Goldberry",
+      "spoiler": true,
+      "summary": "Nehir ve doğayla anılan gizemli hanım."
+    },
+    {
+      "n": 85,
+      "slug": "character-beregond",
+      "title": "Beregond",
+      "spoiler": true,
+      "summary": "Gondor'un sadık muhafızlarından biri."
+    },
+    {
+      "n": 86,
+      "slug": "character-prince-imrahil",
+      "title": "Prince Imrahil",
+      "spoiler": true,
+      "summary": "Dol Amroth'un saygın prensi."
+    },
+    {
+      "n": 87,
+      "slug": "character-gamling",
+      "title": "Gamling",
+      "spoiler": true,
+      "summary": "Rohan'ın deneyimli savaşçısı."
+    },
+    {
+      "n": 88,
+      "slug": "character-hama",
+      "title": "Háma",
+      "spoiler": true,
+      "summary": "Rohan sarayının sadık muhafızı."
+    },
+    {
+      "n": 89,
+      "slug": "character-king-of-the-dead",
+      "title": "King of the Dead",
+      "spoiler": true,
+      "summary": "Dağların gizemli ruhlarıyla anılan kral."
+    },
+    {
+      "n": 90,
+      "slug": "character-elladan",
+      "title": "Elladan",
+      "spoiler": true,
+      "summary": "Elrond'un maceracı oğullarından biri."
+    },
+    {
+      "n": 91,
+      "slug": "character-elrohir",
+      "title": "Elrohir",
+      "spoiler": true,
+      "summary": "Elrond'un cesur oğullarından biri."
+    },
+    {
+      "n": 92,
+      "slug": "character-halbarad",
+      "title": "Halbarad",
+      "spoiler": true,
+      "summary": "Kuzey'in sadık Dúnedain kolcusu."
+    },
+    {
+      "n": 93,
+      "slug": "character-shadowfax",
+      "title": "Shadowfax",
+      "spoiler": true,
+      "summary": "Rohan'ın efsanevi hızlı atı."
+    },
+    {
+      "n": 94,
+      "slug": "character-bill-the-pony",
+      "title": "Bill the Pony",
+      "spoiler": true,
+      "summary": "Bree'den gelen dayanıklı midilli."
+    },
+    {
+      "n": 95,
+      "slug": "character-ghan-buri-ghan",
+      "title": "Ghân-buri-Ghân",
+      "spoiler": true,
+      "summary": "Drúedain halkının tecrübeli lideri."
+    },
+    {
+      "n": 96,
+      "slug": "character-shagrat",
+      "title": "Shagrat",
+      "spoiler": true,
+      "summary": "Mordor'un ork muhafızlarından biri."
+    },
+    {
+      "n": 97,
+      "slug": "character-manwe",
+      "title": "Manwë",
+      "spoiler": true,
+      "summary": "Gökyüzü ve rüzgârlarla anılan Vala."
+    },
+    {
+      "n": 98,
+      "slug": "character-varda",
+      "title": "Varda",
+      "spoiler": true,
+      "summary": "Yıldızlarla ilişkilendirilen kudretli Valië."
+    },
+    {
+      "n": 99,
+      "slug": "character-ulmo",
+      "title": "Ulmo",
+      "spoiler": true,
+      "summary": "Suların ve denizlerin kadim Vala'sı."
+    },
+    {
+      "n": 100,
+      "slug": "character-aule",
+      "title": "Aulë",
+      "spoiler": true,
+      "summary": "Zanaat ve madenlerle anılan Vala."
+    },
+    {
+      "n": 101,
+      "slug": "character-yavanna",
+      "title": "Yavanna",
+      "spoiler": true,
+      "summary": "Bitkiler ve canlı doğayla anılan Valië."
+    },
+    {
+      "n": 102,
+      "slug": "character-mandos",
+      "title": "Mandos",
+      "spoiler": true,
+      "summary": "Kaderle ilişkilendirilen kadim Vala."
+    },
+    {
+      "n": 103,
+      "slug": "character-nienna",
+      "title": "Nienna",
+      "spoiler": true,
+      "summary": "Merhamet ve kederle anılan Valië."
+    },
+    {
+      "n": 104,
+      "slug": "character-orome",
+      "title": "Oromë",
+      "spoiler": true,
+      "summary": "Ormanlar ve avla ilişkilendirilen Vala."
+    },
+    {
+      "n": 105,
+      "slug": "character-melian-the-maia",
+      "title": "Melian the Maia",
+      "spoiler": true,
+      "summary": "Doriath'ın bilge Maia'sı."
+    },
+    {
+      "n": 106,
+      "slug": "character-tulkas",
+      "title": "Tulkas",
+      "spoiler": true,
+      "summary": "Gücü ve neşesiyle tanınan Vala."
+    },
+    {
+      "n": 107,
+      "slug": "character-eonwe",
+      "title": "Eönwë",
+      "spoiler": true,
+      "summary": "Valar'ın kudretli habercisi."
+    },
+    {
+      "n": 108,
+      "slug": "character-finrod-felagund",
+      "title": "Finrod Felagund",
+      "spoiler": true,
+      "summary": "Nargothrond'un bilge Elf hükümdarı."
+    },
+    {
+      "n": 109,
+      "slug": "character-tuor",
+      "title": "Tuor",
+      "spoiler": true,
+      "summary": "Birinci Çağ'ın cesur insan gezgini."
+    },
+    {
+      "n": 110,
+      "slug": "character-maedhros",
+      "title": "Maedhros",
+      "spoiler": true,
+      "summary": "Fëanor'un oğullarından Elf savaşçısı."
+    },
+    {
+      "n": 111,
+      "slug": "character-glaurung",
+      "title": "Glaurung",
+      "spoiler": true,
+      "summary": "Birinci Çağ'ın korkulan ejderhası."
+    },
+    {
+      "n": 112,
+      "slug": "character-ancalagon-the-black",
+      "title": "Ancalagon the Black",
+      "spoiler": true,
+      "summary": "Tolkien mitolojisinin dev kanatlı ejderhası."
+    }
+  ],
+  "dune": [
+    {
+      "n": 1,
+      "slug": "paul-atreides",
+      "title": "Paul Atreides",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Atreides Hanesi'nin genç ve eğitimli varisi."
+    },
+    {
+      "n": 2,
+      "slug": "jessica",
+      "title": "Lady Jessica",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Bene Gesserit eğitimi almış Atreides hanımı."
+    },
+    {
+      "n": 3,
+      "slug": "leto-atreides",
+      "title": "Duke Leto Atreides",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Atreides Hanesi'nin saygın dükü."
+    },
+    {
+      "n": 4,
+      "slug": "gurney-halleck",
+      "title": "Gurney Halleck",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Atreides'in savaş ve müzik ustası."
+    },
+    {
+      "n": 5,
+      "slug": "duncan-idaho",
+      "title": "Duncan Idaho",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Atreides'e bağlı yetenekli kılıç ustası."
+    },
+    {
+      "n": 6,
+      "slug": "thufir-hawat",
+      "title": "Thufir Hawat",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Atreides'in deneyimli Mentat danışmanı."
+    },
+    {
+      "n": 7,
+      "slug": "chani",
+      "title": "Chani",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Arrakis çöllerinin genç Fremen savaşçısı."
+    },
+    {
+      "n": 8,
+      "slug": "stilgar",
+      "title": "Stilgar",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Arrakis'in deneyimli Fremen topluluk lideri."
+    },
+    {
+      "n": 9,
+      "slug": "vladimir-harkonnen",
+      "title": "Baron Harkonnen",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Harkonnen Hanesi'nin nüfuzlu baronu."
+    },
+    {
+      "n": 10,
+      "slug": "feyd-rautha",
+      "title": "Feyd-Rautha",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Harkonnen Hanesi'nin hırslı genç savaşçısı."
+    },
+    {
+      "n": 11,
+      "slug": "character-glossu-rabban",
+      "title": "Glossu Rabban",
+      "spoiler": true,
+      "summary": "Harkonnen Hanesi'nin sert yöneticisi."
+    },
+    {
+      "n": 12,
+      "slug": "character-gaius-helen-mohiam",
+      "title": "Gaius Helen Mohiam",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in saygın başrahibesi."
+    },
+    {
+      "n": 13,
+      "slug": "irulan",
+      "title": "Princess Irulan",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Corrino Hanesi'nin eğitimli prensesi."
+    },
+    {
+      "n": 14,
+      "slug": "shaddam-iv",
+      "title": "Emperor Shaddam IV",
+      "spoiler": true,
+      "existing": true,
+      "summary": "İmparatorluğun Corrino hükümdarı."
+    },
+    {
+      "n": 15,
+      "slug": "character-alia-atreides",
+      "title": "Alia Atreides",
+      "spoiler": true,
+      "summary": "Atreides ailesinin sıra dışı genç üyesi."
+    },
+    {
+      "n": 16,
+      "slug": "character-dr-wellington-yueh",
+      "title": "Dr. Wellington Yueh",
+      "spoiler": true,
+      "summary": "Atreides'in Suk Okulu eğitimli doktoru."
+    },
+    {
+      "n": 17,
+      "slug": "leto-ii",
+      "title": "Leto II Atreides",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Atreides soyunun genç üyelerinden biri."
+    },
+    {
+      "n": 18,
+      "slug": "character-ghanima-atreides",
+      "title": "Ghanima Atreides",
+      "spoiler": true,
+      "summary": "Atreides ailesinin genç mensuplarından biri."
+    },
+    {
+      "n": 20,
+      "slug": "character-piter-de-vries",
+      "title": "Piter De Vries",
+      "spoiler": true,
+      "summary": "Harkonnen Hanesi'nin yetenekli Mentat danışmanı."
+    },
+    {
+      "n": 21,
+      "slug": "character-jamis",
+      "title": "Jamis",
+      "spoiler": true,
+      "summary": "Arrakis'in deneyimli Fremen savaşçısı."
+    },
+    {
+      "n": 22,
+      "slug": "character-harah",
+      "title": "Harah",
+      "spoiler": true,
+      "summary": "Fremen toplumunun aile yaşamıyla anılan üyesi."
+    },
+    {
+      "n": 23,
+      "slug": "character-otheym",
+      "title": "Otheym",
+      "spoiler": true,
+      "summary": "Fremenlerin deneyimli savaşçısı."
+    },
+    {
+      "n": 24,
+      "slug": "character-korba",
+      "title": "Korba",
+      "spoiler": true,
+      "summary": "Fremen toplumunun öne çıkan isimlerinden biri."
+    },
+    {
+      "n": 25,
+      "slug": "character-farad-n-corrino",
+      "title": "Farad'n Corrino",
+      "spoiler": true,
+      "summary": "Corrino Hanesi'nin genç varislerinden biri."
+    },
+    {
+      "n": 26,
+      "slug": "character-wensicia-corrino",
+      "title": "Wensicia Corrino",
+      "spoiler": true,
+      "summary": "Corrino Hanesi'nin nüfuzlu üyesi."
+    },
+    {
+      "n": 27,
+      "slug": "character-count-hasimir-fenring",
+      "title": "Count Hasimir Fenring",
+      "spoiler": true,
+      "summary": "İmparatorluk çevrelerinin deneyimli siyasetçisi."
+    },
+    {
+      "n": 28,
+      "slug": "character-lady-margot-fenring",
+      "title": "Lady Margot Fenring",
+      "spoiler": true,
+      "summary": "Bene Gesserit geleneğinin eğitimli üyesi."
+    },
+    {
+      "n": 29,
+      "slug": "character-reverend-mother-ramallo",
+      "title": "Reverend Mother Ramallo",
+      "spoiler": true,
+      "summary": "Fremenlerin saygın ruhani önderi."
+    },
+    {
+      "n": 30,
+      "slug": "character-scytale",
+      "title": "Scytale",
+      "spoiler": true,
+      "summary": "Bene Tleilax ile anılan gizemli figür."
+    },
+    {
+      "n": 31,
+      "slug": "mapes",
+      "title": "Shadout Mapes",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Atreides'in Arrakis'teki Fremen hizmetkârı."
+    },
+    {
+      "n": 32,
+      "slug": "character-esmar-tuek",
+      "title": "Esmar Tuek",
+      "spoiler": true,
+      "summary": "Arrakis'in deneyimli kaçakçı lideri."
+    },
+    {
+      "n": 34,
+      "slug": "character-siona-atreides",
+      "title": "Siona Atreides",
+      "spoiler": true,
+      "summary": "Atreides soyunun sonraki kuşaklarından biri."
+    },
+    {
+      "n": 35,
+      "slug": "character-moneo-atreides",
+      "title": "Moneo Atreides",
+      "spoiler": true,
+      "summary": "Atreides soyunun sonraki dönemlerinden figür."
+    },
+    {
+      "n": 36,
+      "slug": "character-hwi-noree",
+      "title": "Hwi Noree",
+      "spoiler": true,
+      "summary": "Ix dünyasıyla bağlantılı gizemli karakter."
+    },
+    {
+      "n": 37,
+      "slug": "character-miles-teg",
+      "title": "Miles Teg",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in deneyimli askeri stratejisti."
+    },
+    {
+      "n": 38,
+      "slug": "character-darwi-odrade",
+      "title": "Darwi Odrade",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in saygın ve yetenekli üyesi."
+    },
+    {
+      "n": 39,
+      "slug": "character-sheeana",
+      "title": "Sheeana",
+      "spoiler": true,
+      "summary": "Rakis gezegeninde yaşayan genç karakter."
+    },
+    {
+      "n": 40,
+      "slug": "character-murbella",
+      "title": "Murbella",
+      "spoiler": true,
+      "summary": "Dune'un sonraki dönemlerinde öne çıkan savaşçı."
+    },
+    {
+      "n": 41,
+      "slug": "character-edric",
+      "title": "Edric",
+      "spoiler": true,
+      "summary": "Uzay Loncası'nın gizemli seyrüsefercisi."
+    },
+    {
+      "n": 42,
+      "slug": "character-tylwyth-waff",
+      "title": "Tylwyth Waff",
+      "spoiler": true,
+      "summary": "Bene Tleilax geleneğinin önemli temsilcisi."
+    },
+    {
+      "n": 43,
+      "slug": "character-sardaukar-commander",
+      "title": "Sardaukar Commander",
+      "spoiler": true,
+      "summary": "İmparatorluğun Sardaukar birliklerinin komutanı."
+    },
+    {
+      "n": 44,
+      "slug": "character-fedaykin-commando",
+      "title": "Fedaykin Commando",
+      "spoiler": true,
+      "summary": "Fremenlerin seçkin savaşçı birliklerinden biri."
+    },
+    {
+      "n": 45,
+      "slug": "character-alma-mavis-taraza",
+      "title": "Alma Mavis Taraza",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in deneyimli yöneticisi."
+    },
+    {
+      "n": 46,
+      "slug": "character-nayla",
+      "title": "Nayla",
+      "spoiler": true,
+      "summary": "Balık Konuşmacıları ile anılan savaşçı."
+    },
+    {
+      "n": 47,
+      "slug": "character-shai-hulud",
+      "title": "Shai-Hulud",
+      "spoiler": true,
+      "summary": "Arrakis'in dev kum solucanı."
+    },
+    {
+      "n": 48,
+      "slug": "character-muad-dib-mouse",
+      "title": "Muad'Dib Mouse",
+      "spoiler": true,
+      "summary": "Arrakis'in küçük ve dayanıklı çöl faresi."
+    },
+    {
+      "n": 49,
+      "slug": "liet-kynes",
+      "title": "Liet-Kynes",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Arrakis'te görev yapan imparatorluk gezegenbilimcisi."
+    },
+    {
+      "n": 50,
+      "slug": "character-pardot-kynes",
+      "title": "Pardot Kynes",
+      "spoiler": true,
+      "summary": "Arrakis ekolojisini araştıran gezegenbilimci."
+    },
+    {
+      "n": 51,
+      "slug": "character-staban-tuek",
+      "title": "Staban Tuek",
+      "spoiler": true,
+      "summary": "Arrakis'in kaçakçı çevrelerinden biri."
+    },
+    {
+      "n": 52,
+      "slug": "character-bijaz",
+      "title": "Bijaz",
+      "spoiler": true,
+      "summary": "Bene Tleilax ile bağlantılı sıra dışı karakter."
+    },
+    {
+      "n": 53,
+      "slug": "character-reverend-mother-lucilla",
+      "title": "Reverend Mother Lucilla",
+      "spoiler": true,
+      "summary": "Bene Gesserit geleneğinin eğitimli başrahibesi."
+    },
+    {
+      "n": 54,
+      "slug": "character-bellonda",
+      "title": "Bellonda",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in deneyimli üyesi."
+    },
+    {
+      "n": 55,
+      "slug": "character-burzmali",
+      "title": "Burzmali",
+      "spoiler": true,
+      "summary": "Bene Gesserit ile bağlantılı tecrübeli savaşçı."
+    },
+    {
+      "n": 56,
+      "slug": "character-iakin-nefud",
+      "title": "Iakin Nefud",
+      "spoiler": true,
+      "summary": "Harkonnen Hanesi'nin askeri görevlisi."
+    },
+    {
+      "n": 57,
+      "slug": "character-daniel",
+      "title": "Daniel",
+      "spoiler": true,
+      "summary": "Dune'un sonraki kitaplarından gizemli figür."
+    },
+    {
+      "n": 58,
+      "slug": "character-marty",
+      "title": "Marty",
+      "spoiler": true,
+      "summary": "Dune'un sonraki kitaplarından gizemli kadın."
+    },
+    {
+      "n": 61,
+      "slug": "character-muriz",
+      "title": "Muriz",
+      "spoiler": true,
+      "summary": "Arrakis çöllerinde yaşayan Fremen."
+    },
+    {
+      "n": 62,
+      "slug": "character-assan-tariq",
+      "title": "Assan Tariq",
+      "spoiler": true,
+      "summary": "Fremenlerin genç üyelerinden biri."
+    },
+    {
+      "n": 63,
+      "slug": "character-empress-anirul",
+      "title": "Empress Anirul",
+      "spoiler": true,
+      "summary": "İmparatorluk çevresinden eğitimli hanım."
+    },
+    {
+      "n": 64,
+      "slug": "character-javid",
+      "title": "Javid",
+      "spoiler": true,
+      "summary": "Arrakis'in dini ve siyasi çevrelerinden biri."
+    },
+    {
+      "n": 65,
+      "slug": "character-valya-harkonnen",
+      "title": "Valya Harkonnen",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in Harkonnen kökenli üyesi."
+    },
+    {
+      "n": 66,
+      "slug": "character-tula-harkonnen",
+      "title": "Tula Harkonnen",
+      "spoiler": true,
+      "summary": "Harkonnen ailesinden Bene Gesserit üyesi."
+    },
+    {
+      "n": 67,
+      "slug": "character-vorian-atreides",
+      "title": "Vorian Atreides",
+      "spoiler": true,
+      "summary": "Butler Cihadı döneminin savaşçılarından biri."
+    },
+    {
+      "n": 68,
+      "slug": "character-xavier-harkonnen",
+      "title": "Xavier Harkonnen",
+      "spoiler": true,
+      "summary": "Butler Cihadı döneminin Harkonnen komutanı."
+    },
+    {
+      "n": 69,
+      "slug": "character-serena-butler",
+      "title": "Serena Butler",
+      "spoiler": true,
+      "summary": "Butler Cihadı döneminin direniş figürü."
+    },
+    {
+      "n": 70,
+      "slug": "character-norma-cenva",
+      "title": "Norma Cenva",
+      "spoiler": true,
+      "summary": "Bilim ve matematikte yetenekli mucit."
+    },
+    {
+      "n": 71,
+      "slug": "character-erasmus",
+      "title": "Erasmus",
+      "spoiler": true,
+      "summary": "Butler Cihadı döneminin bağımsız robotu."
+    },
+    {
+      "n": 72,
+      "slug": "character-omnius",
+      "title": "Omnius",
+      "spoiler": true,
+      "summary": "Düşünen makinelerle anılan merkezi zekâ."
+    },
+    {
+      "n": 73,
+      "slug": "character-raquella-berto-anirul",
+      "title": "Raquella Berto-Anirul",
+      "spoiler": true,
+      "summary": "Bene Gesserit geleneğinin erken dönem figürü."
+    },
+    {
+      "n": 74,
+      "slug": "character-rhombur-vernius",
+      "title": "Rhombur Vernius",
+      "spoiler": true,
+      "summary": "Ix dünyasının Vernius Hanesi'nden soylu."
+    },
+    {
+      "n": 75,
+      "slug": "character-desmond-hart",
+      "title": "Desmond Hart",
+      "spoiler": true,
+      "summary": "Dune: Prophecy dizisinin gizemli savaşçısı."
+    },
+    {
+      "n": 76,
+      "slug": "character-emperor-salvador-corrino",
+      "title": "Emperor Salvador Corrino",
+      "spoiler": true,
+      "summary": "Corrino Hanesi'nin tarihsel imparatoru."
+    },
+    {
+      "n": 77,
+      "slug": "character-reverend-mother-dorotea",
+      "title": "Reverend Mother Dorotea",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in erken dönem başrahibesi."
+    },
+    {
+      "n": 78,
+      "slug": "character-abulurd-harkonnen",
+      "title": "Abulurd Harkonnen",
+      "spoiler": true,
+      "summary": "Harkonnen ailesinin tarihsel üyesi."
+    },
+    {
+      "n": 79,
+      "slug": "character-gilbertus-albans",
+      "title": "Gilbertus Albans",
+      "spoiler": true,
+      "summary": "Mentat geleneğinin erken dönem düşünürü."
+    },
+    {
+      "n": 80,
+      "slug": "character-selim-wormrider",
+      "title": "Selim Wormrider",
+      "spoiler": true,
+      "summary": "Arrakis'in erken dönem çöl kültüründen gezgin."
+    },
+    {
+      "n": 81,
+      "slug": "character-paulus-atreides",
+      "title": "Paulus Atreides",
+      "spoiler": true,
+      "summary": "Atreides Hanesi'nin önceki kuşaklarından dük."
+    },
+    {
+      "n": 82,
+      "slug": "character-emperor-elrood-ix",
+      "title": "Emperor Elrood IX",
+      "spoiler": true,
+      "summary": "Corrino Hanesi'nin önceki kuşaklarından imparator."
+    },
+    {
+      "n": 83,
+      "slug": "character-dominic-vernius",
+      "title": "Dominic Vernius",
+      "spoiler": true,
+      "summary": "Ix dünyasının Vernius Hanesi'nden lider."
+    },
+    {
+      "n": 84,
+      "slug": "character-kailea-vernius",
+      "title": "Kailea Vernius",
+      "spoiler": true,
+      "summary": "Vernius Hanesi'nin Ix kökenli genç üyesi."
+    },
+    {
+      "n": 85,
+      "slug": "character-great-honored-matre",
+      "title": "Great Honored Matre",
+      "spoiler": true,
+      "summary": "Honored Matres topluluğunun nüfuzlu lideri."
+    },
+    {
+      "n": 86,
+      "slug": "character-malky",
+      "title": "Malky",
+      "spoiler": true,
+      "summary": "Ix dünyasının siyasi çevrelerinden biri."
+    },
+    {
+      "n": 87,
+      "slug": "character-tamalane",
+      "title": "Tamalane",
+      "spoiler": true,
+      "summary": "Bene Gesserit'in deneyimli üyelerinden biri."
+    },
+    {
+      "n": 88,
+      "slug": "character-tyekanik",
+      "title": "Tyekanik",
+      "spoiler": true,
+      "summary": "Corrino Hanesi'nin askeri danışmanı."
+    },
+    {
+      "n": 89,
+      "slug": "character-agamemnon",
+      "title": "Agamemnon",
+      "spoiler": true,
+      "summary": "Butler Cihadı öncesinin Cymek figürü."
+    },
+    {
+      "n": 90,
+      "slug": "character-iblis-ginjo",
+      "title": "Iblis Ginjo",
+      "spoiler": true,
+      "summary": "Butler Cihadı döneminin siyasi figürü."
+    },
+    {
+      "n": 91,
+      "slug": "character-tio-holtzman",
+      "title": "Tio Holtzman",
+      "spoiler": true,
+      "summary": "İmparatorluk tarihinin tanınmış mucidi."
+    },
+    {
+      "n": 92,
+      "slug": "character-lichna",
+      "title": "Lichna",
+      "spoiler": true,
+      "summary": "Fremen topluluğunun gizemli üyesi."
+    },
+    {
+      "n": 93,
+      "slug": "character-emperor-javicco-corrino",
+      "title": "Emperor Javicco Corrino",
+      "spoiler": true,
+      "summary": "Dune: Prophecy dizisinin Corrino hükümdarı."
+    },
+    {
+      "n": 94,
+      "slug": "character-princess-ynez-corrino",
+      "title": "Princess Ynez Corrino",
+      "spoiler": true,
+      "summary": "Dune: Prophecy dizisinin Corrino prensesi."
+    },
+    {
+      "n": 95,
+      "slug": "character-keiran-atreides",
+      "title": "Keiran Atreides",
+      "spoiler": true,
+      "summary": "Dune: Prophecy dizisinin kılıç ustası."
+    },
+    {
+      "n": 96,
+      "slug": "character-helena-atreides",
+      "title": "Helena Atreides",
+      "spoiler": true,
+      "summary": "Atreides ve Richese hanedanlarıyla bağlantılı soylu."
+    }
+  ],
+  "frieren": [
+    {
+      "n": 1,
+      "slug": "character-frieren",
+      "title": "Frieren",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Uzun ömürlü ve büyü toplamayı seven elf büyücü."
+    },
+    {
+      "n": 2,
+      "slug": "character-himmel",
+      "title": "Himmel",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Cesareti ve iyiliğiyle tanınan insan kahraman."
+    },
+    {
+      "n": 3,
+      "slug": "character-heiter",
+      "title": "Heiter",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kahraman grubunun neşeli rahibi."
+    },
+    {
+      "n": 4,
+      "slug": "character-eisen",
+      "title": "Eisen",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kahraman grubunun deneyimli cüce savaşçısı."
+    },
+    {
+      "n": 5,
+      "slug": "character-fern",
+      "title": "Fern",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Disiplinli ve yetenekli genç büyücü."
+    },
+    {
+      "n": 6,
+      "slug": "character-stark",
+      "title": "Stark",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Cesaretini geliştiren genç balta savaşçısı."
+    },
+    {
+      "n": 7,
+      "slug": "character-sein",
+      "title": "Sein",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Dostlarına önem veren gezgin rahip."
+    },
+    {
+      "n": 8,
+      "slug": "character-flamme",
+      "title": "Flamme",
+      "spoiler": true,
+      "existing": true,
+      "summary": "İnsanların büyü geleneğinin saygın ustası."
+    },
+    {
+      "n": 9,
+      "slug": "character-serie",
+      "title": "Serie",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kadim ve güçlü elf büyücü."
+    },
+    {
+      "n": 10,
+      "slug": "character-denken",
+      "title": "Denken",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Deneyimli ve sağduyulu insan büyücü."
+    },
+    {
+      "n": 11,
+      "slug": "character-ubel",
+      "title": "Übel",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kendine özgü yaklaşımıyla dikkat çeken büyücü."
+    },
+    {
+      "n": 12,
+      "slug": "character-land",
+      "title": "Land",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Mesafeli ve analitik genç büyücü."
+    },
+    {
+      "n": 13,
+      "slug": "character-kraft",
+      "title": "Kraft",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Uzun ömürlü tecrübeli elf savaşçı."
+    },
+    {
+      "n": 14,
+      "slug": "character-wirbel",
+      "title": "Wirbel",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Deneyimli ve kararlı insan büyücü."
+    },
+    {
+      "n": 15,
+      "slug": "character-sense",
+      "title": "Sense",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Sakin tavırlı saygın büyücü."
+    },
+    {
+      "n": 16,
+      "slug": "character-aura",
+      "title": "Aura the Guillotine",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Güçlü ve korkulan iblislerden biri."
+    },
+    {
+      "n": 17,
+      "slug": "character-kanne",
+      "title": "Kanne",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Su büyüsüyle öne çıkan genç büyücü."
+    },
+    {
+      "n": 18,
+      "slug": "character-lawine",
+      "title": "Lawine",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Buz büyüsüne yatkın genç büyücü."
+    },
+    {
+      "n": 19,
+      "slug": "character-laufen",
+      "title": "Laufen",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Çevikliğiyle tanınan genç büyücü."
+    },
+    {
+      "n": 20,
+      "slug": "character-richter",
+      "title": "Richter",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Pratik düşünen deneyimli büyücü."
+    },
+    {
+      "n": 21,
+      "slug": "character-edel",
+      "title": "Edel",
+      "spoiler": true,
+      "existing": true,
+      "summary": "İnsan zihni üzerine çalışan büyücü."
+    },
+    {
+      "n": 22,
+      "slug": "character-methode",
+      "title": "Methode",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Sakin ve çok yönlü büyücü."
+    },
+    {
+      "n": 23,
+      "slug": "character-lernen",
+      "title": "Lernen",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Büyü geleneğinin deneyimli temsilcisi."
+    },
+    {
+      "n": 24,
+      "slug": "character-genau",
+      "title": "Genau",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Katı ve deneyimli büyücü."
+    },
+    {
+      "n": 25,
+      "slug": "character-falsch",
+      "title": "Falsch",
+      "spoiler": true,
+      "summary": "Büyü sınavlarında öne çıkan büyücü."
+    },
+    {
+      "n": 26,
+      "slug": "character-scharf",
+      "title": "Scharf",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Sınavlara katılan yetenekli genç büyücü."
+    },
+    {
+      "n": 27,
+      "slug": "character-ehre",
+      "title": "Ehre",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Disiplinli genç insan büyücü."
+    },
+    {
+      "n": 28,
+      "slug": "character-burg",
+      "title": "Burg",
+      "spoiler": true,
+      "summary": "Büyü sınavlarının katılımcılarından biri."
+    },
+    {
+      "n": 29,
+      "slug": "character-stolz",
+      "title": "Stolz",
+      "spoiler": true,
+      "summary": "İnsan büyü dünyasının figürlerinden biri."
+    },
+    {
+      "n": 30,
+      "slug": "character-count-granat",
+      "title": "Count Granat",
+      "spoiler": true,
+      "summary": "Kuzeydeki bir bölgenin soylusu."
+    },
+    {
+      "n": 31,
+      "slug": "character-voll",
+      "title": "Voll",
+      "spoiler": true,
+      "summary": "Uzun ömürlü deneyimli cüce."
+    },
+    {
+      "n": 32,
+      "slug": "character-gorilla-warrior",
+      "title": "Gorilla Warrior",
+      "spoiler": true,
+      "summary": "Sein'in yolculuğuyla anılan eski dostu."
+    },
+    {
+      "n": 33,
+      "slug": "character-lugner",
+      "title": "Lügner",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Zarif tavırlı tehlikeli iblis."
+    },
+    {
+      "n": 34,
+      "slug": "character-linie",
+      "title": "Linie",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Çevikliğiyle tanınan iblis."
+    },
+    {
+      "n": 35,
+      "slug": "character-draht",
+      "title": "Draht",
+      "spoiler": true,
+      "existing": true,
+      "summary": "İblis topluluğunun genç savaşçısı."
+    },
+    {
+      "n": 36,
+      "slug": "character-qual",
+      "title": "Qual",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kadim ve güçlü iblislerden biri."
+    },
+    {
+      "n": 37,
+      "slug": "character-macht",
+      "title": "Macht",
+      "spoiler": true,
+      "summary": "Gizemli ve güçlü iblis."
+    },
+    {
+      "n": 38,
+      "slug": "character-solitar",
+      "title": "Solitär",
+      "spoiler": true,
+      "summary": "İnsanlara merak duyan gizemli iblis."
+    },
+    {
+      "n": 39,
+      "slug": "character-schlacht",
+      "title": "Schlacht",
+      "spoiler": true,
+      "summary": "Kadim iblisler arasında anılan figür."
+    },
+    {
+      "n": 40,
+      "slug": "character-grausam",
+      "title": "Grausam",
+      "spoiler": true,
+      "summary": "Gizemli iblis büyücüsü."
+    },
+    {
+      "n": 41,
+      "slug": "character-divine-revolte",
+      "title": "Divine Revolte",
+      "spoiler": true,
+      "summary": "İblis dünyasının güçlü savaşçısı."
+    },
+    {
+      "n": 42,
+      "slug": "character-tot",
+      "title": "Tot",
+      "spoiler": true,
+      "summary": "İblis anlatılarının gizemli figürü."
+    },
+    {
+      "n": 43,
+      "slug": "character-gluck",
+      "title": "Glück",
+      "spoiler": true,
+      "summary": "Kuzey bölgelerinde anılan soylu."
+    },
+    {
+      "n": 44,
+      "slug": "character-guneyin-kahramani",
+      "title": "Hero of the South",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Güney'in efsanevi insan kahramanı."
+    },
+    {
+      "n": 45,
+      "slug": "character-sword-village-chief",
+      "title": "Sword Village Chief",
+      "spoiler": true,
+      "summary": "Kılıç Köyü'nün genç yöneticisi."
+    },
+    {
+      "n": 46,
+      "slug": "character-fass",
+      "title": "Fass",
+      "spoiler": true,
+      "summary": "Yolculuklarda karşılaşılan cüce zanaatkâr."
+    },
+    {
+      "n": 47,
+      "slug": "character-lord-orden",
+      "title": "Lord Orden",
+      "spoiler": true,
+      "summary": "Kuzey bölgelerinin saygın soylusu."
+    },
+    {
+      "n": 48,
+      "slug": "character-mimic",
+      "title": "Mimic",
+      "spoiler": true,
+      "summary": "Hazine sandığını andıran sıra dışı canavar."
+    }
+  ],
+  "black-clover": [
+    {
+      "n": 1,
+      "slug": "character-asta",
+      "title": "Asta",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Büyü gücü olmadan Büyücü Kral olmayı hedefleyen genç savaşçı."
+    },
+    {
+      "n": 2,
+      "slug": "character-yuno",
+      "title": "Yuno",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Hage köyünden gelen yetenekli ve kararlı büyücü."
+    },
+    {
+      "n": 3,
+      "slug": "character-noelle",
+      "title": "Noelle Silva",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Silva ailesinin azimli genç büyücüsü."
+    },
+    {
+      "n": 4,
+      "slug": "character-yami",
+      "title": "Yami Sukehiro",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kara Boğalar'ın deneyimli kaptanı."
+    },
+    {
+      "n": 5,
+      "slug": "character-luck",
+      "title": "Luck Voltia",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Mücadeleye düşkün enerjik Kara Boğalar üyesi."
+    },
+    {
+      "n": 6,
+      "slug": "character-magna",
+      "title": "Magna Swing",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Tutkulu ve cesur Kara Boğalar şövalyesi."
+    },
+    {
+      "n": 7,
+      "slug": "character-charmy",
+      "title": "Charmy Pappitson",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Yemek merakıyla tanınan neşeli şövalye."
+    },
+    {
+      "n": 8,
+      "slug": "character-finral",
+      "title": "Finral Roulacase",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Uzamsal büyüye yatkın Kara Boğalar üyesi."
+    },
+    {
+      "n": 9,
+      "slug": "character-secre",
+      "title": "Secre",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Gizemli ve sessiz genç büyücü."
+    },
+    {
+      "n": 10,
+      "slug": "character-nacht",
+      "title": "Nacht Faust",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Gizemli tavırlarıyla dikkat çeken büyücü."
+    },
+    {
+      "n": 11,
+      "slug": "character-julius",
+      "title": "Julius Novachrono",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Yonca Krallığı'nın büyüye hayran lideri."
+    },
+    {
+      "n": 12,
+      "slug": "character-william",
+      "title": "William Vangeance",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Altın Şafak'ın saygın kaptanı."
+    },
+    {
+      "n": 13,
+      "slug": "character-nozel",
+      "title": "Nozel Silva",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Gümüş Kartallar'ın disiplinli kaptanı."
+    },
+    {
+      "n": 14,
+      "slug": "character-mereoleona",
+      "title": "Mereoleona Vermillion",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Bağımsız ruhlu Vermillion ailesi üyesi."
+    },
+    {
+      "n": 15,
+      "slug": "character-fuegoleon",
+      "title": "Fuegoleon Vermillion",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kızıl Aslanlar'ın saygın kaptanı."
+    },
+    {
+      "n": 16,
+      "slug": "character-licht",
+      "title": "Licht",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Geçmişin gizemli elf figürü."
+    },
+    {
+      "n": 17,
+      "slug": "character-vanessa",
+      "title": "Vanessa Enoteca",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Özgürlüğüne düşkün yaratıcı Kara Boğalar üyesi."
+    },
+    {
+      "n": 18,
+      "slug": "character-gauche",
+      "title": "Gauche Adlai",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Ailesine düşkün Kara Boğalar şövalyesi."
+    },
+    {
+      "n": 19,
+      "slug": "character-grey",
+      "title": "Grey",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Çekingen ve sıra dışı Kara Boğalar üyesi."
+    },
+    {
+      "n": 20,
+      "slug": "character-gordon",
+      "title": "Gordon Agrippa",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Sessiz ama arkadaş canlısı şövalye."
+    },
+    {
+      "n": 21,
+      "slug": "character-zora",
+      "title": "Zora Ideale",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Adalet anlayışıyla öne çıkan şövalye."
+    },
+    {
+      "n": 22,
+      "slug": "character-henry",
+      "title": "Henry Legolant",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kara Boğalar ile bağlantılı gizemli genç."
+    },
+    {
+      "n": 23,
+      "slug": "character-charlotte",
+      "title": "Charlotte Roselei",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Mavi Güller'in disiplinli kaptanı."
+    },
+    {
+      "n": 24,
+      "slug": "character-rill",
+      "title": "Rill Boismortier",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Sanat sevgisiyle tanınan Gök Geyikleri kaptanı."
+    },
+    {
+      "n": 25,
+      "slug": "character-jack",
+      "title": "Jack the Ripper",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Yeşil Peygamberdevesi'nin mücadeleci kaptanı."
+    },
+    {
+      "n": 26,
+      "slug": "character-dorothy",
+      "title": "Dorothy Unsworth",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Mercan Tavus Kuşu'nun sıra dışı kaptanı."
+    },
+    {
+      "n": 27,
+      "slug": "character-mimosa",
+      "title": "Mimosa Vermillion",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Vermillion ailesinden nazik ve yetenekli büyücü."
+    },
+    {
+      "n": 28,
+      "slug": "character-leopold",
+      "title": "Leopold Vermillion",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Vermillion ailesinin enerjik şövalyesi."
+    },
+    {
+      "n": 29,
+      "slug": "character-kirsch-vermillion",
+      "title": "Kirsch Vermillion",
+      "spoiler": true,
+      "summary": "Güzelliğe önem veren yetenekli büyücü."
+    },
+    {
+      "n": 30,
+      "slug": "character-langris",
+      "title": "Langris Vaude",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Altın Şafak'ın hırslı üyesi."
+    },
+    {
+      "n": 31,
+      "slug": "character-klaus",
+      "title": "Klaus Lunettes",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Altın Şafak'ın çalışkan şövalyesi."
+    },
+    {
+      "n": 32,
+      "slug": "character-sister-lily",
+      "title": "Sister Lily",
+      "spoiler": true,
+      "summary": "Hage köyünün şefkatli kilise görevlisi."
+    },
+    {
+      "n": 33,
+      "slug": "character-liebe",
+      "title": "Liebe",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Gizemli bir şeytan figürü."
+    },
+    {
+      "n": 34,
+      "slug": "character-lucifero",
+      "title": "Lucifero",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Yeraltı dünyasının korkulan varlıklarından biri."
+    },
+    {
+      "n": 35,
+      "slug": "character-zagred",
+      "title": "Zagred",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Güçlü ve gizemli şeytan."
+    },
+    {
+      "n": 36,
+      "slug": "character-megicula",
+      "title": "Megicula",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Karanlık büyüyle anılan tehlikeli şeytan."
+    },
+    {
+      "n": 37,
+      "slug": "character-dante",
+      "title": "Dante Zogratis",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Maça Krallığı'nın nüfuzlu savaşçısı."
+    },
+    {
+      "n": 38,
+      "slug": "character-zenon",
+      "title": "Zenon Zogratis",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Maça Krallığı'nın soğukkanlı savaşçısı."
+    },
+    {
+      "n": 39,
+      "slug": "character-vanica",
+      "title": "Vanica Zogratis",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Maça Krallığı'nın mücadeleci büyücüsü."
+    },
+    {
+      "n": 40,
+      "slug": "character-morris",
+      "title": "Morris",
+      "spoiler": true,
+      "summary": "Elmas Krallığı ile bağlantılı araştırmacı."
+    },
+    {
+      "n": 41,
+      "slug": "character-lolopechka",
+      "title": "Lolopechka",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kalp Krallığı'nın genç yöneticisi."
+    },
+    {
+      "n": 42,
+      "slug": "character-gaja",
+      "title": "Gadjah",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kalp Krallığı'nın deneyimli muhafızı."
+    },
+    {
+      "n": 43,
+      "slug": "character-undine",
+      "title": "Undine",
+      "spoiler": true,
+      "summary": "Dört büyük ruh arasında anılan varlık."
+    },
+    {
+      "n": 44,
+      "slug": "character-mars",
+      "title": "Mars",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Elmas Krallığı'nın yetenekli savaşçısı."
+    },
+    {
+      "n": 45,
+      "slug": "character-fana",
+      "title": "Fana",
+      "spoiler": true,
+      "summary": "Gizemli geçmişiyle dikkat çeken büyücü."
+    },
+    {
+      "n": 46,
+      "slug": "character-vetto",
+      "title": "Vetto",
+      "spoiler": true,
+      "summary": "Güçlü ve mücadeleci büyücü."
+    },
+    {
+      "n": 47,
+      "slug": "character-rhya",
+      "title": "Rhya",
+      "spoiler": true,
+      "summary": "Sakin tavırlı gizemli büyücü."
+    },
+    {
+      "n": 48,
+      "slug": "character-patry",
+      "title": "Patolli",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Elf anlatılarında yer alan gizemli figür."
+    },
+    {
+      "n": 49,
+      "slug": "character-lumiere",
+      "title": "Lumiere",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Yonca Krallığı'nın eski dönemlerinden büyücü."
+    },
+    {
+      "n": 50,
+      "slug": "character-tetia",
+      "title": "Tetia",
+      "spoiler": true,
+      "summary": "Yonca Krallığı'nın geçmişinden soylu kadın."
+    },
+    {
+      "n": 51,
+      "slug": "character-acier-silva",
+      "title": "Acier Silva",
+      "spoiler": true,
+      "summary": "Silva ailesinin geçmişindeki güçlü şövalye."
+    },
+    {
+      "n": 52,
+      "slug": "character-damnatio-kira",
+      "title": "Damnatio Kira",
+      "spoiler": true,
+      "summary": "Sihir Parlamentosu'nun kuralcı yetkilisi."
+    },
+    {
+      "n": 53,
+      "slug": "character-cadi-kralicesi",
+      "title": "Witch Queen",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Cadılar Ormanı'nın güçlü yöneticisi."
+    },
+    {
+      "n": 54,
+      "slug": "character-sally",
+      "title": "Sally",
+      "spoiler": true,
+      "summary": "Büyü deneylerine meraklı araştırmacı."
+    },
+    {
+      "n": 55,
+      "slug": "character-rades-spirito",
+      "title": "Rades Spirito",
+      "spoiler": true,
+      "summary": "Geçmişiyle anılan sıra dışı büyücü."
+    },
+    {
+      "n": 56,
+      "slug": "character-valtos",
+      "title": "Valtos",
+      "spoiler": true,
+      "summary": "Gizemli uzamsal büyücü."
+    },
+    {
+      "n": 57,
+      "slug": "character-ladros",
+      "title": "Ladros",
+      "spoiler": true,
+      "summary": "Elmas Krallığı'nın sıra dışı savaşçısı."
+    },
+    {
+      "n": 58,
+      "slug": "character-fanzell-kruger",
+      "title": "Fanzell Kruger",
+      "spoiler": true,
+      "summary": "Elmas Krallığı kökenli deneyimli eğitmen."
+    },
+    {
+      "n": 59,
+      "slug": "character-kahono",
+      "title": "Kahono",
+      "spoiler": true,
+      "summary": "Sualtı Tapınağı'nın müzik tutkunu büyücüsü."
+    },
+    {
+      "n": 60,
+      "slug": "character-kiato",
+      "title": "Kiato",
+      "spoiler": true,
+      "summary": "Sualtı Tapınağı'nın dans tutkunu savaşçısı."
+    },
+    {
+      "n": 61,
+      "slug": "character-ichika-yami",
+      "title": "Ichika Yami",
+      "spoiler": true,
+      "summary": "Hino ülkesinin kararlı genç savaşçısı."
+    },
+    {
+      "n": 62,
+      "slug": "character-ryuya-ryudo",
+      "title": "Ryuya Ryudo",
+      "spoiler": true,
+      "summary": "Hino ülkesinin saygın yöneticisi."
+    },
+    {
+      "n": 63,
+      "slug": "character-lilith",
+      "title": "Lilith",
+      "spoiler": true,
+      "summary": "Yeraltı dünyasının güçlü şeytanı."
+    },
+    {
+      "n": 64,
+      "slug": "character-naamah",
+      "title": "Naamah",
+      "spoiler": true,
+      "summary": "Yeraltı dünyasının korkulan şeytanı."
+    },
+    {
+      "n": 65,
+      "slug": "character-sekke-bronzazza",
+      "title": "Sekke Bronzazza",
+      "spoiler": true,
+      "summary": "Kendine güvenen Yeşil Peygamberdevesi üyesi."
+    },
+    {
+      "n": 66,
+      "slug": "character-father-orsi",
+      "title": "Father Orsi",
+      "spoiler": true,
+      "summary": "Hage köyünün şefkatli rahibi."
+    },
+    {
+      "n": 67,
+      "slug": "character-sol-marron",
+      "title": "Sol Marron",
+      "spoiler": true,
+      "summary": "Mavi Güller'in güçlü ve sadık şövalyesi."
+    },
+    {
+      "n": 68,
+      "slug": "character-kaiser",
+      "title": "Kaiser Granvorka",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Mor Orkalar'ın deneyimli kaptanı."
+    },
+    {
+      "n": 69,
+      "slug": "character-solid-silva",
+      "title": "Solid Silva",
+      "spoiler": true,
+      "summary": "Silva ailesinin gururlu genç büyücüsü."
+    },
+    {
+      "n": 70,
+      "slug": "character-nebra-silva",
+      "title": "Nebra Silva",
+      "spoiler": true,
+      "summary": "Silva ailesinin mesafeli genç üyesi."
+    },
+    {
+      "n": 71,
+      "slug": "character-augustus-kira-clover-xiii",
+      "title": "Augustus Kira Clover XIII",
+      "spoiler": true,
+      "summary": "Yonca Krallığı'nın gösterişli kralı."
+    },
+    {
+      "n": 72,
+      "slug": "character-gueldre-poizot",
+      "title": "Gueldre Poizot",
+      "spoiler": true,
+      "summary": "Mor Orkalar ile anılan deneyimli şövalye."
+    },
+    {
+      "n": 73,
+      "slug": "character-conrad-leto",
+      "title": "Conrad Leto",
+      "spoiler": true,
+      "summary": "Sword of the Wizard King filminin önemli figürü."
+    },
+    {
+      "n": 74,
+      "slug": "character-adrammelech",
+      "title": "Adrammelech",
+      "spoiler": true,
+      "summary": "Yeraltı dünyasının gizemli şeytanı."
+    },
+    {
+      "n": 75,
+      "slug": "character-gifso",
+      "title": "Gifso",
+      "spoiler": true,
+      "summary": "Sualtı Tapınağı'nın deneyimli ruhani lideri."
+    },
+    {
+      "n": 76,
+      "slug": "character-en-ringard",
+      "title": "En Ringard",
+      "spoiler": true,
+      "summary": "Yeşil Peygamberdevesi'nin yetenekli şövalyesi."
+    },
+    {
+      "n": 77,
+      "slug": "character-rebecca-scarlet",
+      "title": "Rebecca Scarlet",
+      "spoiler": true,
+      "summary": "Kikka kasabasının yardımsever genç kadını."
+    },
+    {
+      "n": 78,
+      "slug": "character-puli-angel",
+      "title": "Puli Angel",
+      "spoiler": true,
+      "summary": "Mavi Güller'in deneyimli şövalyesi."
+    },
+    {
+      "n": 79,
+      "slug": "character-fragil-tormenta",
+      "title": "Fragil Tormenta",
+      "spoiler": true,
+      "summary": "Gök Geyikleri'nin genç büyücüsü."
+    },
+    {
+      "n": 80,
+      "slug": "character-heath-grice",
+      "title": "Heath Grice",
+      "spoiler": true,
+      "summary": "Geçmişiyle anılan soğukkanlı büyücü."
+    }
+  ],
+  "delicious-in-dungeon": [
+    {
+      "n": 1,
+      "slug": "character-laios",
+      "title": "Laios Touden",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Canavarları ve zindan ekolojisini merak eden maceracı lider."
+    },
+    {
+      "n": 2,
+      "slug": "character-marcille",
+      "title": "Marcille Donato",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Bilgisi ve azmiyle tanınan yetenekli büyücü."
+    },
+    {
+      "n": 3,
+      "slug": "character-chilchuck",
+      "title": "Chilchuck Tims",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kilit ve tuzaklar konusunda deneyimli ekip üyesi."
+    },
+    {
+      "n": 4,
+      "slug": "character-senshi",
+      "title": "Senshi",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Zindan yemeklerinde ustalaşmış deneyimli cüce."
+    },
+    {
+      "n": 5,
+      "slug": "character-falin",
+      "title": "Falin Touden",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Şefkatli ve yetenekli genç büyücü."
+    },
+    {
+      "n": 6,
+      "slug": "character-izutsumi",
+      "title": "Izutsumi",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Bağımsız ruhlu çevik genç savaşçı."
+    },
+    {
+      "n": 7,
+      "slug": "character-shuro",
+      "title": "Shuro",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Doğu'dan gelen disiplinli savaşçı."
+    },
+    {
+      "n": 8,
+      "slug": "character-namari",
+      "title": "Namari",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Silah ve zırh konusunda deneyimli cüce."
+    },
+    {
+      "n": 9,
+      "slug": "character-kabru",
+      "title": "Kabru",
+      "spoiler": true,
+      "existing": true,
+      "summary": "İnsanları gözlemlemekte yetenekli maceracı lider."
+    },
+    {
+      "n": 10,
+      "slug": "character-rinsha",
+      "title": "Rinsha",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kabru'nun kafilesinin insan büyücüsü."
+    },
+    {
+      "n": 11,
+      "slug": "character-mithrun",
+      "title": "Captain Mithrun",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Elf topluluğunun deneyimli kaptanı."
+    },
+    {
+      "n": 12,
+      "slug": "character-thistle",
+      "title": "Thistle",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Altın Krallık ile anılan gizemli büyücü."
+    },
+    {
+      "n": 13,
+      "slug": "character-maizuru",
+      "title": "Maizuru",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Doğulu kafilenin tecrübeli görevlisi."
+    },
+    {
+      "n": 14,
+      "slug": "character-yaad",
+      "title": "Yaad",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Altın Krallık'ın genç mensubu."
+    },
+    {
+      "n": 15,
+      "slug": "character-pattadol",
+      "title": "Pattadol",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Elflerin disiplinli görevlisi."
+    },
+    {
+      "n": 16,
+      "slug": "character-winged-lion",
+      "title": "Winged Lion",
+      "spoiler": true,
+      "summary": "Zindan efsanelerinde anılan gizemli varlık."
+    },
+    {
+      "n": 17,
+      "slug": "character-kuro",
+      "title": "Kuro",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Sadık ve çevik kobold maceracı."
+    },
+    {
+      "n": 18,
+      "slug": "character-mickbell",
+      "title": "Mickbell",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Pratik düşünen half-foot maceracı."
+    },
+    {
+      "n": 19,
+      "slug": "character-daya",
+      "title": "Daya",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kabru'nun ekibindeki deneyimli cüce."
+    },
+    {
+      "n": 20,
+      "slug": "character-holm",
+      "title": "Holm",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Kabru'nun kafilesinin gnome büyücüsü."
+    },
+    {
+      "n": 21,
+      "slug": "character-tansu",
+      "title": "Tansu",
+      "spoiler": true,
+      "summary": "Zindan araştırmalarıyla ilgilenen gnome.",
+      "existing": true
+    },
+    {
+      "n": 22,
+      "slug": "character-yarn",
+      "title": "Yarn",
+      "spoiler": true,
+      "summary": "Tansu'nun araştırmalarına eşlik eden gnome."
+    },
+    {
+      "n": 23,
+      "slug": "character-kaka",
+      "title": "Kaka",
+      "spoiler": true,
+      "summary": "Kafilesine sadık genç maceracı."
+    },
+    {
+      "n": 24,
+      "slug": "character-kiki",
+      "title": "Kiki",
+      "spoiler": true,
+      "summary": "Kafilesine bağlı genç maceracı."
+    },
+    {
+      "n": 25,
+      "slug": "character-inutade",
+      "title": "Inutade",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Doğu kökenli güçlü ve neşeli savaşçı."
+    },
+    {
+      "n": 26,
+      "slug": "character-hien",
+      "title": "Hien",
+      "spoiler": true,
+      "summary": "Doğulu kafilenin çevik görevlisi."
+    },
+    {
+      "n": 27,
+      "slug": "character-benichidori",
+      "title": "Benichidori",
+      "spoiler": true,
+      "summary": "Doğulu kafilenin yetenekli görevlisi."
+    },
+    {
+      "n": 28,
+      "slug": "character-cithis",
+      "title": "Cithis",
+      "spoiler": true,
+      "summary": "Elflerin kendine güvenen deneyimli üyesi."
+    },
+    {
+      "n": 29,
+      "slug": "character-fleki",
+      "title": "Fleki",
+      "spoiler": true,
+      "summary": "Elflerin enerjik ve sıra dışı büyücüsü."
+    },
+    {
+      "n": 30,
+      "slug": "character-lycion",
+      "title": "Lycion",
+      "spoiler": true,
+      "summary": "Elf topluluğunun gizemli güçlü üyesi."
+    },
+    {
+      "n": 31,
+      "slug": "character-otta",
+      "title": "Otta",
+      "spoiler": true,
+      "summary": "Elf topluluğunun bağımsız ruhlu üyesi."
+    },
+    {
+      "n": 32,
+      "slug": "character-milsiril",
+      "title": "Milsiril",
+      "spoiler": true,
+      "summary": "Geçmişiyle anılan deneyimli elf."
+    },
+    {
+      "n": 33,
+      "slug": "character-delgal",
+      "title": "King Delgal",
+      "spoiler": true,
+      "existing": true,
+      "summary": "Altın Krallık'ın efsanevi hükümdarı."
+    },
+    {
+      "n": 34,
+      "slug": "character-queen-of-the-elves",
+      "title": "Queen of the Elves",
+      "spoiler": true,
+      "summary": "Elf krallığının saygın hükümdarı."
+    },
+    {
+      "n": 35,
+      "slug": "character-zon",
+      "title": "Zon",
+      "spoiler": true,
+      "summary": "Zindandaki ork topluluğunun lideri."
+    },
+    {
+      "n": 36,
+      "slug": "character-leed",
+      "title": "Leed",
+      "spoiler": true,
+      "summary": "Ork topluluğunun genç cesur üyesi."
+    },
+    {
+      "n": 37,
+      "slug": "character-doni",
+      "title": "Doni",
+      "spoiler": true,
+      "summary": "Zindanda macera arayan genç savaşçı."
+    },
+    {
+      "n": 38,
+      "slug": "character-fionil",
+      "title": "Fionil",
+      "spoiler": true,
+      "summary": "Zindanı keşfeden genç elf büyücü."
+    },
+    {
+      "n": 40,
+      "slug": "character-kensuke",
+      "title": "Kensuke",
+      "spoiler": true,
+      "summary": "Zindanın canlı zırhlarıyla anılan kılıç."
+    },
+    {
+      "n": 41,
+      "slug": "character-red-dragon",
+      "title": "Red Dragon",
+      "spoiler": true,
+      "summary": "Zindanın kudretli ve tehlikeli ejderhası."
+    },
+    {
+      "n": 42,
+      "slug": "character-walking-mushroom",
+      "title": "Walking Mushroom",
+      "spoiler": true,
+      "summary": "Zindanda dolaşan mantar biçimli yaratık."
+    },
+    {
+      "n": 43,
+      "slug": "character-living-armor",
+      "title": "Living Armor",
+      "spoiler": true,
+      "summary": "Zindanda karşılaşılan gizemli zırh yaratığı."
+    },
+    {
+      "n": 44,
+      "slug": "character-kelpie",
+      "title": "Kelpie",
+      "spoiler": true,
+      "summary": "Su kenarlarında yaşayan tehlikeli yaratık."
+    },
+    {
+      "n": 45,
+      "slug": "character-dryad",
+      "title": "Dryad",
+      "spoiler": true,
+      "summary": "Zindanın bitkisel varlıklarından biri."
+    },
+    {
+      "n": 46,
+      "slug": "character-undine",
+      "title": "Undine",
+      "spoiler": true,
+      "summary": "Suyla ilişkili büyülü element varlığı."
+    },
+    {
+      "n": 47,
+      "slug": "character-golem",
+      "title": "Golem",
+      "spoiler": true,
+      "summary": "Zindanda karşılaşılan yapay yaratık."
+    },
+    {
+      "n": 48,
+      "slug": "character-siren",
+      "title": "Siren",
+      "spoiler": true,
+      "summary": "Şarkılarıyla anılan gizemli su yaratığı."
+    }
+  ]
+}

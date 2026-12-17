@@ -1,3 +1,4 @@
+import {sheetProfiles,sheetProfile,shortCharacterSummary} from "./character-sheet";
 import {portraitFor} from "./universe-media";
 import {hogwartsArticleImages} from "./hogwarts-media";
 import {middleEarthPack} from "./middle-earth-pack";
@@ -109,10 +110,13 @@ export function guide(world:string,locale:Locale){
    if(existing>=0)data[i][existing]=item;else data[i].push(item);
   }
  }
- for(const p of characters(world,locale)){
+ const legacyCharacters=characters(world,locale);
+ for(const p of legacyCharacters){
  const source=data[i].find(r=>r.slug===p.read[0])??data[i][0];
- data[i].push({...row(p.slug,2,0,p.title,p.body,p.more),image:portraitFor(world,p.slug)??(i===0&&source.image==="/images/universes/great-hall.webp"?hogwartsArticleImages.hogwarts:source.image)});
+ const sheet=sheetProfile(world,p.slug);
+ data[i].push({...row(p.slug,2,0,sheet?.title??p.title,sheet?shortCharacterSummary(world,p.slug,locale):p.body,sheet&&locale==="tr"?"":p.more),image:portraitFor(world,p.slug)??(i===0&&source.image==="/images/universes/great-hall.webp"?hogwartsArticleImages.hogwarts:source.image)});
  }
+ if(locale==="tr")for(const p of sheetProfiles(world))if(!data[i].some(r=>r.slug===p.slug))data[i].push({...row(p.slug,2,0,p.title,p.summary,""),image:portraitFor(world,p.slug)??data[i][0].image});
  // Apply only explicit article matches after individual character profiles have been created.
  // The uploaded characters cover is an encyclopedia illustration, not an individual portrait.
  if(i===0)for(const item of data[i])if(hogwartsArticleImages[item.slug])item.image=hogwartsArticleImages[item.slug];

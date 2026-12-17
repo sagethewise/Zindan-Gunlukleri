@@ -1,3 +1,5 @@
+import {characterCardsFor} from "@/lib/character-sheet";
+import {characters} from "@/lib/realm-characters";
 import Spoiler from "./Spoiler";
 import LorePager from "./LorePager";
 import RealmPerson from "./RealmPerson";
@@ -25,7 +27,7 @@ export function StarHub({locale}:{locale:Locale}){
  <h1 id="game-hub-title">{{tr:"Star Wars Evreni",en:"The Star Wars Universe",de:"Das Star-Wars-Universum"}[locale]}</h1>
  <p>{{tr:"Uzak, çok uzak bir galakside Güç, kadim gelenekler ve özgürlük mücadelesi.",en:"In a galaxy far, far away: the Force, ancient traditions and the struggle for freedom.",de:"In einer weit, weit entfernten Galaxis: die Macht, alte Traditionen und der Kampf um Freiheit."}[locale]}</p>
  </section>
- <DuneTabs star locale={locale} labels={labels} keysList={keys} rows={rows}/></>
+ <DuneTabs star locale={locale} labels={labels} keysList={keys} rows={rows} characterCards={characterCardsFor("star-wars",locale,starBase(locale),characters("star-wars",locale))}/></>
 }
 function getStory(locale:Locale,slug:string){
  const article=starCatalog(locale).rows.find(r=>r.slug===slug);

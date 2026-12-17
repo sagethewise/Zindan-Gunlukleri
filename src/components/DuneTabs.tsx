@@ -1,4 +1,6 @@
 "use client";
+import CharacterGlassGrid from "./CharacterGlassGrid";
+import type {CharacterCardData} from "@/lib/character-sheet";
 import Spoiler from "./Spoiler";
 import {hogwartsEmblems} from "@/lib/hogwarts-media";
 import HogwartsHouseGrid from "./HogwartsHouseGrid";
@@ -39,7 +41,7 @@ function guideOrder(world:string,locale:Locale){
  if(locale!=="tr")return localizedBooks(world,locale).map(a=>a.slug);
  return (world==="frieren"?frierenBooks:world==="black-clover"?cloverBooks:world==="delicious-in-dungeon"?meshiBooks:[]).map(a=>a.slug);
 }
-export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:{guide?:{name:string;intro:string};star?:boolean;locale:Locale;labels:string[];keysList:string[];rows:Row[]}){
+export default function DuneTabs({locale,labels,keysList,rows,star=false,guide,characterCards=[]}:{characterCards?:CharacterCardData[];guide?:{name:string;intro:string};star?:boolean;locale:Locale;labels:string[];keysList:string[];rows:Row[]}){
  const icons=guide?[Compass,ScrollText,Users,BookOpen,keysList[4]==="games"?Gamepad2:Film,ScrollText,Newspaper]:star?[Compass,Newspaper,ScrollText,BookOpen,Film,Tv,Clapperboard,Gamepad2]:[Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2];
  const Overview=star?StarDiscover:Discover;
  const [index,set]=useState(0),[q,search]=useState(""),[sort,order]=useState("default");
@@ -56,7 +58,8 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  const sectionKeys=guideSections.map(s=>s.key);
  const topics:Record<string,string>={lore:t("Hikâyeler","Stories","Geschichten"),characters:t("Karakterler","Characters","Figuren"),houses:t("Hanedanlar","Houses","Häuser"),powers:t("Organizasyonlar","Organizations","Organisationen"),atlas:"Atlas",encyclopedia:t("Ansiklopedi","Encyclopedia","Lexikon")};
  const guideDirectory=!!guide&&sectionKeys.includes(sub);
- const extra=guideDirectory||((dune||star||!!guide&&sub==="characters"&&rows.some(r=>r.href.includes("/character-")))&&Object.prototype.hasOwnProperty.call(topics,sub)&&sub!=="lore");
+ const characterView=sub==="characters"&&characterCards.length>0;
+ const extra=characterView||guideDirectory||((dune||star||!!guide&&sub==="characters"&&rows.some(r=>r.href.includes("/character-")))&&Object.prototype.hasOwnProperty.call(topics,sub)&&sub!=="lore");
  const news=keysList.indexOf("news"),lore=keysList.indexOf("lore");
  const main=dune?(index>=3?3:index):index===0?0:index===news?1:["lore","characters"].includes(keysList[index])?2:3;
  const primary=[0,lore,3,...(news>=0?[news]:[])];
@@ -107,7 +110,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide}:
  </nav>
 </div>
  {main>0&&(dune||star&&main===2||children.length>1&&main!==1)&&<nav aria-label={titles[main]} style={{display:"flex",flexWrap:"wrap",gap:"6px 10px",margin:"12px 0 20px"}}>{(star&&main===2?Object.keys(topics):!dune?children:main===1?Object.keys(feed):main===2?Object.keys(topics):keysList.slice(3)).map(k=><a key={k} href={"#"+k} aria-current={sub===k?"page":undefined} style={{padding:"8px 12px",borderRadius:8,fontSize:15,background:sub===k?"#ffffff18":"transparent",color:sub===k?"#f6c98a":"inherit"}}>{star&&main===2?topics[k]:!dune?(guideSections.find(s=>s.key===k)?.label??(k==="lore"?topics.lore:labels[keysList.indexOf(k)])):feed[k]??topics[k]??(k==="screen"?t("Sinema ve Diziler","Film & TV","Filme & Serien"):labels[keysList.indexOf(k)])}</a>)}</nav>}
- {guideDirectory&&guide?<GuideDiscover key={sub} view={sub} guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:extra&&!dune?<StarDiscover key={sub} view={sub} world={star?"star-wars":rows[0].href.split("/").slice(-2)[0]} locale={locale} rows={rows} jump={i=>{location.hash=keysList[i]}}/>:extra?<Discover key={sub} locale={locale} rows={rows} view={sub} jump={i=>{location.hash=keysList[i]}}/>:!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
+ {characterView?<CharacterGlassGrid key={locale+"-characters"} cards={characterCards} locale={locale}/>:guideDirectory&&guide?<GuideDiscover key={sub} view={sub} guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:extra&&!dune?<StarDiscover key={sub} view={sub} world={star?"star-wars":rows[0].href.split("/").slice(-2)[0]} locale={locale} rows={rows} jump={i=>{location.hash=keysList[i]}}/>:extra?<Discover key={sub} locale={locale} rows={rows} view={sub} jump={i=>{location.hash=keysList[i]}}/>:!index&&guide?<GuideDiscover guide={guide} rows={rows} labels={labels} keysList={keysList} locale={locale}/>:!index?<Overview locale={locale} rows={rows} jump={i=>{location.hash=keysList[i];document.getElementById("articles")?.scrollIntoView({block:"start"})}}/>:<>
  {guide&&keysList[index]==="films"&&rows.filter(r=>r.href.endsWith("/films")).map(r=><Link key={r.href} href={r.href} className="dd-text-link">{t("İzleme rehberi","Viewing guide","Reihenfolge")} · {r.title} ↗</Link>)}
  <div className="dd-filter">
  <label className="dd-search" style={{flex:"1 1 280px",minWidth:0}}><Search size={18}/><input aria-label={placeholder} placeholder={placeholder} value={q} onChange={e=>search(e.target.value)}/></label>

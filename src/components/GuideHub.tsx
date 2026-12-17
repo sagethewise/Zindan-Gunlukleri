@@ -1,3 +1,6 @@
+import {characterCardsFor,sheetProfile,shortCharacterSummary} from "@/lib/character-sheet";
+import {characters} from "@/lib/realm-characters";
+import {portraitFor} from "@/lib/universe-media";
 import LorePager from "./LorePager";
 import MiddleEarthArticle from "./MiddleEarthArticle";
 import {middleEarthArticle,middleEarthPack} from "@/lib/middle-earth-pack";
@@ -54,7 +57,7 @@ export function GuideHub({locale,world,crumbs}:{locale:Locale;world:string;crumb
  <Breadcrumbs locale={locale} items={crumbs}/>
  <section className={s.cinematicHero+" "+s.guideHero} style={{backgroundImage:"linear-gradient(90deg,"+themes[i]+"ed,"+themes[i]+"55 57%,transparent),linear-gradient(0deg,"+themes[i]+",transparent 48%),url("+art+")"}} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{world==="black-clover"&&locale==="tr"?<>Black Clover<span className="sr-only">{cloverHub.title.slice(12)}</span></>:world==="frieren"&&locale==="tr"?<>Frieren<span className="sr-only">: Beyond Journey&apos;s End Evreni – Zaman, Büyü ve Unutulmuş Hatıralar</span></>:name}</h1><p>{world==="delicious-in-dungeon"&&locale==="tr"?"Dungeon Meshi · Zindan Ekolojisi, Büyü ve Gastronomi":world==="black-clover"&&locale==="tr"?"Büyü, Sınıf Çatışması ve Şeytan Anlaşmaları":world==="frieren"&&locale==="tr"?"Zaman, Büyü ve Unutulmuş Hatıralar":animeHub(world,locale)?.subtitle??subtitle}</p></section>
  {world==="warcraft"&&<div style={{display:"flex",gap:24,justifyContent:"center",paddingTop:16}}><Link className="dd-text-link" href={localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide")}>Warcraft Lore ↗</Link><Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>World of Warcraft ↗</Link></div>}
- <DuneTabs guide={{name,intro}} locale={locale} labels={labels} keysList={keys} rows={rows}/></div>
+ <DuneTabs guide={{name,intro}} locale={locale} labels={labels} keysList={keys} rows={rows} characterCards={characterCardsFor(world,locale,guide(world,locale).base,characters(world,locale))}/></div>
 }
 function story(locale:Locale,world:string,slug:string){
  const a=guide(world,locale).rows.find(r=>r.slug===slug);
@@ -62,6 +65,8 @@ function story(locale:Locale,world:string,slug:string){
 }
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
+ const sheet=sheetProfile(world,slug);
+ if(sheet)return pageMetadata({title:sheet.title+" | "+guide(world,locale).name,description:shortCharacterSummary(world,slug,locale),locale,path:a.href,languages:Object.fromEntries((sheet.existing?["tr","en","de"] as const:["tr"] as const).map(l=>[l,guide(world,l).base+"/"+slug])),image:portraitFor(world,slug)});
  const middle=world==="lord-of-the-rings"?middleEarthArticle(locale,slug):undefined;
  if(middle)return {...pageMetadata({title:middle.seo,description:isSpoiler(a.href)?({tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):middle.description,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/fantastik/lord-of-the-rings/"+slug])),image:a.image}),title:{absolute:middle.seo}};
  const hp=world==="harry-potter"&&locale==="tr"?hogwartsArticle(slug):undefined;

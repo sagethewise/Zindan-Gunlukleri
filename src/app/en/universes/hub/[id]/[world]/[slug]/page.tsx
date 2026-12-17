@@ -2,11 +2,11 @@ import {GuideReader,guideInfo} from "@/components/GuideHub";
 import {worlds,guide} from "@/lib/world-guide";
 import {StarReader,starInfo} from "@/components/StarHub";
 import {starCatalog} from "@/lib/star-catalog";
-import {DuneReader,slugs,storyInfo} from "@/components/DuneHub";
+import {DuneReader,duneSlugs,storyInfo} from "@/components/DuneHub";
 import {notFound} from "next/navigation";
 export const dynamicParams=false;
 const locale="en";
-export function generateStaticParams(){return [...worlds.flatMap(world=>{const g=guide(world,locale);return g.rows.map(({slug})=>({id:g.category,world,slug}))}),...slugs.map(slug=>({id:"bilimkurgu",world:"dune",slug})),...starCatalog(locale).rows.map(({slug})=>({id:"bilimkurgu",world:"star-wars",slug}))]}
+export function generateStaticParams(){return [...worlds.flatMap(world=>{const g=guide(world,locale);return g.rows.map(({slug})=>({id:g.category,world,slug}))}),...duneSlugs(locale).map(slug=>({id:"bilimkurgu",world:"dune",slug})),...starCatalog(locale).rows.map(({slug})=>({id:"bilimkurgu",world:"star-wars",slug}))]}
 type Props={params:Promise<{id:string;world:string;slug:string}>};
 async function read({params}:Props){
  const {id,world,slug}=await params;

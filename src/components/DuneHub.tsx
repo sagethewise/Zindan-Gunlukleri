@@ -1,3 +1,5 @@
+import {characterCardsFor,sheetProfiles,sheetProfile,shortCharacterSummary} from "@/lib/character-sheet";
+import CharacterSheetReader from "./CharacterSheetReader";
 import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
 import LorePager from "./LorePager";
@@ -119,7 +121,8 @@ const extra=[
 ];
 import {profiles,articleSlugs,metadataFor,sources,storyTypes} from "./dune-registry";
 import {biography} from "./dune-bios";
-export const slugs=[...articleSlugs,...profiles("tr").map(p=>p.slug)];
+export const duneSlugs=(locale:Locale)=>[...new Set([...articleSlugs,...profiles(locale).map(p=>p.slug),...(locale==="tr"?sheetProfiles("dune").map(p=>p.slug):[])])];
+export const slugs=duneSlugs("tr");
 function reference(locale:Locale,slug:string){
  return profiles(locale).find(p=>p.slug===slug);
 }
@@ -149,10 +152,12 @@ export function DuneHub({locale}:{locale:Locale}){
  const all=catalog(locale),sections=duneSections(locale);
  return <>
  <section className={s.cinematicHero} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{{tr:"Dune Evreni",en:"The Dune Universe",de:"Das Dune-Universum"}[locale]}</h1><p>{{tr:"Baharat, güç ve insanlığın geleceği üzerine kurulu epik bir evren.",en:"An epic universe of spice, power and humanity’s future.",de:"Ein episches Universum voller Gewürz, Macht und der Zukunft der Menschheit."}[locale]}</p></section>
- <DuneTabs locale={locale} labels={sections.map(s=>s.label)} keysList={groups} rows={all.map(a=>({title:a.title,body:a.body,group:a.group,href:base(locale)+"/"+a.slug,image:cover(a.i),id:a.i}))}/>
+ <DuneTabs locale={locale} labels={sections.map(s=>s.label)} keysList={groups} rows={all.map(a=>({title:a.title,body:a.body,group:a.group,href:base(locale)+"/"+a.slug,image:cover(a.i),id:a.i}))} characterCards={characterCardsFor("dune",locale,base(locale),profiles(locale))}/>
  </>
 }
 export function storyInfo(locale:Locale,slug:string){
+ const sheet=sheetProfile("dune",slug);
+ if(sheet&&(locale==="tr"||sheet.existing))return pageMetadata({title:sheet.title+" | Dune",description:shortCharacterSummary("dune",slug,locale),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((sheet.existing?["tr","en","de"] as const:["tr"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)});
  const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
  return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?({tr:"Hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
@@ -160,6 +165,7 @@ export function storyInfo(locale:Locale,slug:string){
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  const all=catalog(locale);
  const p=profiles(locale).find(x=>x.slug===slug);
+ if(locale==="tr"&&sheetProfile("dune",slug)){const members=profiles(locale),bio=p?biography(slug,locale):undefined;return <CharacterSheetReader world="dune" slug={slug} hub={base(locale)} related={[...(p?.links??[]).flatMap(id=>members.filter(m=>m.slug===id).map(m=>({href:base(locale)+"/"+m.slug,title:m.title}))),...(p?.books??[]).flatMap(i=>all[i]?[{href:base(locale)+"/"+all[i].slug,title:all[i].title}]:[])]} legacy={p?[p.body,bio?.story??"",bio?.spoiler??""]:[]}/>;}
  if(p){
  const hub=base(locale),t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const members=profiles(locale),bio=biography(slug,locale);

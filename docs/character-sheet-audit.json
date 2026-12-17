@@ -1,0 +1,133 @@
+{
+  "source": "Diyarlar_Karakter_Sheet_Ansiklopedisi.docx",
+  "date": "2026-12-17",
+  "sourceRecords": 480,
+  "sourceSpoilers": 347,
+  "policy": "All original details, including unmarked notes and nuances, remain closed by default. Curated summaries only on cards. Variants grouped. Canon verification and full EN/DE translations pending.",
+  "worlds": {
+    "harry-potter": {
+      "sourceRecords": 96,
+      "profileCount": 96,
+      "variants": 0,
+      "existing": 9,
+      "newProfiles": 87,
+      "missingPortraits": [],
+      "heldPortraits": [
+        "George Weasley",
+        "Alastor Moody",
+        "Peter Pettigrew",
+        "Quirinus Quirrell",
+        "Bill Weasley",
+        "Barty Crouch Jr.",
+        "Regulus Black"
+      ],
+      "unusedAssets": [],
+      "retainedLegacy": []
+    },
+    "lord-of-the-rings": {
+      "sourceRecords": 112,
+      "profileCount": 111,
+      "variants": 1,
+      "existing": 11,
+      "newProfiles": 100,
+      "missingPortraits": [
+        "Frodo Baggins",
+        "Samwise Gamgee",
+        "Gandalf",
+        "Aragorn",
+        "Legolas",
+        "Gimli",
+        "Boromir",
+        "Galadriel",
+        "Elrond",
+        "Arwen",
+        "Théoden",
+        "Éowyn",
+        "Bilbo Baggins",
+        "Gollum",
+        "Saruman",
+        "Sauron"
+      ],
+      "heldPortraits": [],
+      "unusedAssets": [],
+      "retainedLegacy": []
+    },
+    "dune": {
+      "sourceRecords": 96,
+      "profileCount": 92,
+      "variants": 4,
+      "existing": 15,
+      "newProfiles": 77,
+      "missingPortraits": [
+        "Farad'n Corrino",
+        "Muad'Dib Mouse"
+      ],
+      "heldPortraits": [
+        "Paul Atreides",
+        "Duncan Idaho",
+        "Leto II Atreides"
+      ],
+      "unusedAssets": [
+        "dune/characters/faradn-corrino.webp",
+        "dune/characters/muaddib-mouse.webp"
+      ],
+      "retainedLegacy": []
+    },
+    "frieren": {
+      "sourceRecords": 48,
+      "profileCount": 48,
+      "variants": 0,
+      "existing": 31,
+      "newProfiles": 17,
+      "missingPortraits": [],
+      "heldPortraits": [],
+      "unusedAssets": [],
+      "retainedLegacy": [
+        "character-iblis-krali"
+      ]
+    },
+    "black-clover": {
+      "sourceRecords": 80,
+      "profileCount": 80,
+      "variants": 0,
+      "existing": 44,
+      "newProfiles": 36,
+      "missingPortraits": [],
+      "heldPortraits": [
+        "Asta",
+        "Yuno",
+        "Secre",
+        "Nacht Faust",
+        "Licht",
+        "Liebe",
+        "Patolli"
+      ],
+      "unusedAssets": [],
+      "retainedLegacy": [
+        "character-ucuncu-goz",
+        "character-beelzebub"
+      ]
+    },
+    "delicious-in-dungeon": {
+      "sourceRecords": 48,
+      "profileCount": 47,
+      "variants": 1,
+      "existing": 21,
+      "newProfiles": 26,
+      "missingPortraits": [],
+      "heldPortraits": [
+        "Marcille Donato",
+        "Falin Touden",
+        "Thistle",
+        "Winged Lion"
+      ],
+      "unusedAssets": [],
+      "retainedLegacy": [
+        "character-hien-ve-benichidori",
+        "character-fleki-ve-ekibi",
+        "character-tansu",
+        "character-zon-ve-leed"
+      ]
+    }
+  }
+}

@@ -26,6 +26,274 @@
     },
     "character-dumbledore": {
       "path": "harry-potter/characters/Albus Dumbledore.webp"
+    },
+    "character-lord-voldemort": {
+      "path": "harry-potter/characters/Lord Voldemort.webp"
+    },
+    "character-rubeus-hagrid": {
+      "path": "harry-potter/characters/Rubeus Hagrid.webp"
+    },
+    "character-minerva-mcgonagall": {
+      "path": "harry-potter/characters/Minerva McGonagall.webp"
+    },
+    "character-sirius-black": {
+      "path": "harry-potter/characters/Sirius Black.webp"
+    },
+    "character-remus-lupin": {
+      "path": "harry-potter/characters/Remus Lupin.webp"
+    },
+    "character-bellatrix-lestrange": {
+      "path": "harry-potter/characters/Bellatrix Lestrange.webp"
+    },
+    "character-dobby": {
+      "path": "harry-potter/characters/Dobby.webp"
+    },
+    "character-lily-potter": {
+      "path": "harry-potter/characters/Lily Potter.webp"
+    },
+    "character-james-potter": {
+      "path": "harry-potter/characters/James Potter.webp"
+    },
+    "character-fred-weasley": {
+      "path": "harry-potter/characters/Fred Weasley.webp"
+    },
+    "character-george-weasley": {
+      "path": "harry-potter/characters/George Weasley.webp",
+      "protected": true
+    },
+    "character-cedric-diggory": {
+      "path": "harry-potter/characters/Cedric Diggory.webp"
+    },
+    "character-nymphadora-tonks": {
+      "path": "harry-potter/characters/Nymphadora Tonks.webp"
+    },
+    "character-alastor-moody": {
+      "path": "harry-potter/characters/Alastor Moody.webp",
+      "protected": true
+    },
+    "character-colin-creevey": {
+      "path": "harry-potter/characters/Colin Creevey.webp"
+    },
+    "character-molly-weasley": {
+      "path": "harry-potter/characters/Molly Weasley.webp"
+    },
+    "character-arthur-weasley": {
+      "path": "harry-potter/characters/Arthur Weasley.webp"
+    },
+    "character-fleur-delacour": {
+      "path": "harry-potter/characters/Fleur Delacour.webp"
+    },
+    "character-kingsley-shacklebolt": {
+      "path": "harry-potter/characters/Kingsley Shacklebolt.webp"
+    },
+    "character-lucius-malfoy": {
+      "path": "harry-potter/characters/Lucius Malfoy.webp"
+    },
+    "character-narcissa-malfoy": {
+      "path": "harry-potter/characters/Narcissa Malfoy.webp"
+    },
+    "character-peter-pettigrew": {
+      "path": "harry-potter/characters/Peter Pettigrew.webp",
+      "protected": true
+    },
+    "character-cho-chang": {
+      "path": "harry-potter/characters/Cho Chang.webp"
+    },
+    "character-dolores-umbridge": {
+      "path": "harry-potter/characters/Dolores Umbridge.webp"
+    },
+    "character-sybill-trelawney": {
+      "path": "harry-potter/characters/Sybill Trelawney.webp"
+    },
+    "character-horace-slughorn": {
+      "path": "harry-potter/characters/Horace Slughorn.webp"
+    },
+    "character-gilderoy-lockhart": {
+      "path": "harry-potter/characters/Gilderoy Lockhart.webp"
+    },
+    "character-argus-filch": {
+      "path": "harry-potter/characters/Argus Filch.webp"
+    },
+    "character-garrick-ollivander": {
+      "path": "harry-potter/characters/Garrick Ollivander.webp"
+    },
+    "character-aberforth-dumbledore": {
+      "path": "harry-potter/characters/Aberforth Dumbledore.webp"
+    },
+    "character-quirinus-quirrell": {
+      "path": "harry-potter/characters/Quirinus Quirrell.webp",
+      "protected": true
+    },
+    "character-viktor-krum": {
+      "path": "harry-potter/characters/Viktor Krum.webp"
+    },
+    "character-bill-weasley": {
+      "path": "harry-potter/characters/Bill Weasley.webp",
+      "protected": true
+    },
+    "character-percy-weasley": {
+      "path": "harry-potter/characters/Percy Weasley.webp"
+    },
+    "character-oliver-wood": {
+      "path": "harry-potter/characters/Oliver Wood.webp"
+    },
+    "character-rita-skeeter": {
+      "path": "harry-potter/characters/Rita Skeeter.webp"
+    },
+    "character-moaning-myrtle": {
+      "path": "harry-potter/characters/Moaning Myrtle.webp"
+    },
+    "character-nearly-headless-nick": {
+      "path": "harry-potter/characters/Nearly Headless Nick.webp"
+    },
+    "character-kreacher": {
+      "path": "harry-potter/characters/Kreacher.webp"
+    },
+    "character-pomona-sprout": {
+      "path": "harry-potter/characters/Pomona Sprout.webp"
+    },
+    "character-filius-flitwick": {
+      "path": "harry-potter/characters/Filius Flitwick.webp"
+    },
+    "character-madam-pomfrey": {
+      "path": "harry-potter/characters/Madam Pomfrey.webp"
+    },
+    "character-madam-hooch": {
+      "path": "harry-potter/characters/Madam Hooch.webp"
+    },
+    "character-gellert-grindelwald": {
+      "path": "harry-potter/characters/Gellert Grindelwald.webp"
+    },
+    "character-barty-crouch-jr": {
+      "path": "harry-potter/characters/Barty Crouch Jr..webp",
+      "protected": true
+    },
+    "character-fenrir-greyback": {
+      "path": "harry-potter/characters/Fenrir Greyback.webp"
+    },
+    "character-regulus-black": {
+      "path": "harry-potter/characters/Regulus Black.webp",
+      "protected": true
+    },
+    "character-seamus-finnigan": {
+      "path": "harry-potter/characters/Seamus Finnigan.webp"
+    },
+    "character-dean-thomas": {
+      "path": "harry-potter/characters/Dean Thomas.webp"
+    },
+    "character-lavender-brown": {
+      "path": "harry-potter/characters/Lavender Brown.webp"
+    },
+    "character-charlie-weasley": {
+      "path": "harry-potter/characters/Charlie Weasley.webp"
+    },
+    "character-vernon-dursley": {
+      "path": "harry-potter/characters/Vernon Dursley.webp"
+    },
+    "character-petunia-dursley": {
+      "path": "harry-potter/characters/Petunia Dursley.webp"
+    },
+    "character-dudley-dursley": {
+      "path": "harry-potter/characters/Dudley Dursley.webp"
+    },
+    "character-griphook": {
+      "path": "harry-potter/characters/Griphook.webp"
+    },
+    "character-cornelius-fudge": {
+      "path": "harry-potter/characters/Cornelius Fudge.webp"
+    },
+    "character-rufus-scrimgeour": {
+      "path": "harry-potter/characters/Rufus Scrimgeour.webp"
+    },
+    "character-barty-crouch-sr": {
+      "path": "harry-potter/characters/Barty Crouch Sr..webp"
+    },
+    "character-madame-maxime": {
+      "path": "harry-potter/characters/Madame Maxime.webp"
+    },
+    "character-igor-karkaroff": {
+      "path": "harry-potter/characters/Igor Karkaroff.webp"
+    },
+    "character-ludo-bagman": {
+      "path": "harry-potter/characters/Ludo Bagman.webp"
+    },
+    "character-madam-rosmerta": {
+      "path": "harry-potter/characters/Madam Rosmerta.webp"
+    },
+    "character-stan-shunpike": {
+      "path": "harry-potter/characters/Stan Shunpike.webp"
+    },
+    "character-pansy-parkinson": {
+      "path": "harry-potter/characters/Pansy Parkinson.webp"
+    },
+    "character-vincent-crabbe": {
+      "path": "harry-potter/characters/Vincent Crabbe.webp"
+    },
+    "character-gregory-goyle": {
+      "path": "harry-potter/characters/Gregory Goyle.webp"
+    },
+    "character-angelina-johnson": {
+      "path": "harry-potter/characters/Angelina Johnson.webp"
+    },
+    "character-peeves": {
+      "path": "harry-potter/characters/Peeves.webp"
+    },
+    "character-the-fat-lady": {
+      "path": "harry-potter/characters/The Fat Lady.webp"
+    },
+    "character-the-grey-lady": {
+      "path": "harry-potter/characters/The Grey Lady.webp"
+    },
+    "character-winky": {
+      "path": "harry-potter/characters/Winky.webp"
+    },
+    "character-augusta-longbottom": {
+      "path": "harry-potter/characters/Augusta Longbottom.webp"
+    },
+    "character-nicolas-flamel": {
+      "path": "harry-potter/characters/Nicolas Flamel.webp"
+    },
+    "character-madam-pince": {
+      "path": "harry-potter/characters/Madam Pince.webp"
+    },
+    "character-elphias-doge": {
+      "path": "harry-potter/characters/Elphias Doge.webp"
+    },
+    "character-lee-jordan": {
+      "path": "harry-potter/characters/Lee Jordan.webp"
+    },
+    "character-katie-bell": {
+      "path": "harry-potter/characters/Katie Bell.webp"
+    },
+    "character-cormac-mclaggen": {
+      "path": "harry-potter/characters/Cormac McLaggen.webp"
+    },
+    "character-blaise-zabini": {
+      "path": "harry-potter/characters/Blaise Zabini.webp"
+    },
+    "character-the-bloody-baron": {
+      "path": "harry-potter/characters/The Bloody Baron.webp"
+    },
+    "character-the-fat-friar": {
+      "path": "harry-potter/characters/The Fat Friar.webp"
+    },
+    "character-frank-longbottom": {
+      "path": "harry-potter/characters/Frank Longbottom.webp"
+    },
+    "character-alice-longbottom": {
+      "path": "harry-potter/characters/Alice Longbottom.webp"
+    },
+    "character-arabella-figg": {
+      "path": "harry-potter/characters/Arabella Figg.webp"
+    },
+    "character-mundungus-fletcher": {
+      "path": "harry-potter/characters/Mundungus Fletcher.webp"
+    },
+    "character-xenophilius-lovegood": {
+      "path": "harry-potter/characters/Xenophilius Lovegood.webp"
+    },
+    "character-tom-the-barkeep": {
+      "path": "harry-potter/characters/Tom the Barkeep.webp"
     }
   },
   "lord-of-the-rings": {
@@ -35,9 +303,284 @@
     "character-pippin": {
       "path": "lord-of-the-rings/characters/pippin-took.webp"
     },
-    "character-gandalf": {
-      "path": "lord-of-the-rings/characters/gandalf-the-white.webp",
-      "protected": true
+    "character-faramir": {
+      "path": "lord-of-the-rings/characters/faramir.webp"
+    },
+    "character-eomer": {
+      "path": "lord-of-the-rings/characters/eomer.webp"
+    },
+    "character-denethor": {
+      "path": "lord-of-the-rings/characters/denethor.webp"
+    },
+    "character-treebeard": {
+      "path": "lord-of-the-rings/characters/treebeard.webp"
+    },
+    "character-haldir": {
+      "path": "lord-of-the-rings/characters/haldir.webp"
+    },
+    "character-celeborn": {
+      "path": "lord-of-the-rings/characters/celeborn.webp"
+    },
+    "character-grima-wormtongue": {
+      "path": "lord-of-the-rings/characters/grima-wormtongue.webp"
+    },
+    "character-witch-king-of-angmar": {
+      "path": "lord-of-the-rings/characters/witch-king-of-angmar.webp"
+    },
+    "character-lurtz": {
+      "path": "lord-of-the-rings/characters/lurtz.webp"
+    },
+    "character-gothmog": {
+      "path": "lord-of-the-rings/characters/gothmog.webp"
+    },
+    "character-tom-bombadil": {
+      "path": "lord-of-the-rings/characters/tom-bombadil.webp"
+    },
+    "character-glorfindel": {
+      "path": "lord-of-the-rings/characters/glorfindel.webp"
+    },
+    "character-rosie-cotton": {
+      "path": "lord-of-the-rings/characters/rosie-cotton.webp"
+    },
+    "character-mouth-of-sauron": {
+      "path": "lord-of-the-rings/characters/mouth-of-sauron.webp"
+    },
+    "character-thorin-oakenshield": {
+      "path": "lord-of-the-rings/characters/thorin-oakenshield.webp"
+    },
+    "character-balin": {
+      "path": "lord-of-the-rings/characters/balin.webp"
+    },
+    "character-dwalin": {
+      "path": "lord-of-the-rings/characters/dwalin.webp"
+    },
+    "character-fili": {
+      "path": "lord-of-the-rings/characters/fili.webp"
+    },
+    "character-kili": {
+      "path": "lord-of-the-rings/characters/kili.webp"
+    },
+    "character-oin": {
+      "path": "lord-of-the-rings/characters/oin.webp"
+    },
+    "character-gloin": {
+      "path": "lord-of-the-rings/characters/gloin.webp"
+    },
+    "character-dori": {
+      "path": "lord-of-the-rings/characters/dori.webp"
+    },
+    "character-nori": {
+      "path": "lord-of-the-rings/characters/nori.webp"
+    },
+    "character-ori": {
+      "path": "lord-of-the-rings/characters/ori.webp"
+    },
+    "character-bifur": {
+      "path": "lord-of-the-rings/characters/bifur.webp"
+    },
+    "character-bofur": {
+      "path": "lord-of-the-rings/characters/bofur.webp"
+    },
+    "character-bombur": {
+      "path": "lord-of-the-rings/characters/bombur.webp"
+    },
+    "character-bard-the-bowman": {
+      "path": "lord-of-the-rings/characters/bard-the-bowman.webp"
+    },
+    "character-thranduil": {
+      "path": "lord-of-the-rings/characters/thranduil.webp"
+    },
+    "character-tauriel": {
+      "path": "lord-of-the-rings/characters/tauriel.webp"
+    },
+    "character-radagast-the-brown": {
+      "path": "lord-of-the-rings/characters/radagast-the-brown.webp"
+    },
+    "character-beorn": {
+      "path": "lord-of-the-rings/characters/beorn.webp"
+    },
+    "character-dain-ironfoot": {
+      "path": "lord-of-the-rings/characters/dain-ironfoot.webp"
+    },
+    "character-master-of-lake-town": {
+      "path": "lord-of-the-rings/characters/master-of-lake-town.webp"
+    },
+    "character-azog-the-defiler": {
+      "path": "lord-of-the-rings/characters/azog-the-defiler.webp"
+    },
+    "character-bolg": {
+      "path": "lord-of-the-rings/characters/bolg.webp"
+    },
+    "character-great-goblin": {
+      "path": "lord-of-the-rings/characters/great-goblin.webp"
+    },
+    "character-smaug": {
+      "path": "lord-of-the-rings/characters/smaug.webp"
+    },
+    "character-thror": {
+      "path": "lord-of-the-rings/characters/thror.webp"
+    },
+    "character-thrain": {
+      "path": "lord-of-the-rings/characters/thrain.webp"
+    },
+    "character-alfrid-lickspittle": {
+      "path": "lord-of-the-rings/characters/alfrid-lickspittle.webp"
+    },
+    "character-bain": {
+      "path": "lord-of-the-rings/characters/bain.webp"
+    },
+    "character-balrog": {
+      "path": "lord-of-the-rings/characters/balrog.webp"
+    },
+    "character-shelob": {
+      "path": "lord-of-the-rings/characters/shelob.webp"
+    },
+    "character-gwaihir": {
+      "path": "lord-of-the-rings/characters/gwaihir.webp"
+    },
+    "character-morgoth": {
+      "path": "lord-of-the-rings/characters/morgoth.webp"
+    },
+    "character-feanor": {
+      "path": "lord-of-the-rings/characters/feanor.webp"
+    },
+    "character-fingolfin": {
+      "path": "lord-of-the-rings/characters/fingolfin.webp"
+    },
+    "character-luthien": {
+      "path": "lord-of-the-rings/characters/luthien.webp"
+    },
+    "character-beren": {
+      "path": "lord-of-the-rings/characters/beren.webp"
+    },
+    "character-turin-turambar": {
+      "path": "lord-of-the-rings/characters/turin-turambar.webp"
+    },
+    "character-earendil": {
+      "path": "lord-of-the-rings/characters/earendil.webp"
+    },
+    "character-gil-galad": {
+      "path": "lord-of-the-rings/characters/gil-galad.webp"
+    },
+    "character-celebrimbor": {
+      "path": "lord-of-the-rings/characters/celebrimbor.webp"
+    },
+    "character-elendil": {
+      "path": "lord-of-the-rings/characters/elendil.webp"
+    },
+    "character-isildur": {
+      "path": "lord-of-the-rings/characters/isildur.webp"
+    },
+    "character-anarion": {
+      "path": "lord-of-the-rings/characters/anarion.webp"
+    },
+    "character-cirdan": {
+      "path": "lord-of-the-rings/characters/cirdan.webp"
+    },
+    "character-ecthelion": {
+      "path": "lord-of-the-rings/characters/ecthelion.webp"
+    },
+    "character-hurin": {
+      "path": "lord-of-the-rings/characters/hurin.webp"
+    },
+    "character-ungoliant": {
+      "path": "lord-of-the-rings/characters/ungoliant.webp"
+    },
+    "character-barliman-butterbur": {
+      "path": "lord-of-the-rings/characters/barliman-butterbur.webp"
+    },
+    "character-farmer-maggot": {
+      "path": "lord-of-the-rings/characters/farmer-maggot.webp"
+    },
+    "character-lobelia-sackville-baggins": {
+      "path": "lord-of-the-rings/characters/lobelia-sackville-baggins.webp"
+    },
+    "character-goldberry": {
+      "path": "lord-of-the-rings/characters/goldberry.webp"
+    },
+    "character-beregond": {
+      "path": "lord-of-the-rings/characters/beregond.webp"
+    },
+    "character-prince-imrahil": {
+      "path": "lord-of-the-rings/characters/prince-imrahil.webp"
+    },
+    "character-gamling": {
+      "path": "lord-of-the-rings/characters/gamling.webp"
+    },
+    "character-hama": {
+      "path": "lord-of-the-rings/characters/hama.webp"
+    },
+    "character-king-of-the-dead": {
+      "path": "lord-of-the-rings/characters/king-of-the-dead.webp"
+    },
+    "character-elladan": {
+      "path": "lord-of-the-rings/characters/elladan.webp"
+    },
+    "character-elrohir": {
+      "path": "lord-of-the-rings/characters/elrohir.webp"
+    },
+    "character-halbarad": {
+      "path": "lord-of-the-rings/characters/halbarad.webp"
+    },
+    "character-shadowfax": {
+      "path": "lord-of-the-rings/characters/shadowfax.webp"
+    },
+    "character-bill-the-pony": {
+      "path": "lord-of-the-rings/characters/bill-the-pony.webp"
+    },
+    "character-ghan-buri-ghan": {
+      "path": "lord-of-the-rings/characters/ghan-buri-ghan.webp"
+    },
+    "character-shagrat": {
+      "path": "lord-of-the-rings/characters/shagrat.webp"
+    },
+    "character-manwe": {
+      "path": "lord-of-the-rings/characters/manwe.webp"
+    },
+    "character-varda": {
+      "path": "lord-of-the-rings/characters/varda.webp"
+    },
+    "character-ulmo": {
+      "path": "lord-of-the-rings/characters/ulmo.webp"
+    },
+    "character-aule": {
+      "path": "lord-of-the-rings/characters/aule.webp"
+    },
+    "character-yavanna": {
+      "path": "lord-of-the-rings/characters/yavanna.webp"
+    },
+    "character-mandos": {
+      "path": "lord-of-the-rings/characters/mandos.webp"
+    },
+    "character-nienna": {
+      "path": "lord-of-the-rings/characters/nienna.webp"
+    },
+    "character-orome": {
+      "path": "lord-of-the-rings/characters/orome.webp"
+    },
+    "character-melian-the-maia": {
+      "path": "lord-of-the-rings/characters/melian-the-maia.webp"
+    },
+    "character-tulkas": {
+      "path": "lord-of-the-rings/characters/tulkas.webp"
+    },
+    "character-eonwe": {
+      "path": "lord-of-the-rings/characters/eonwe.webp"
+    },
+    "character-finrod-felagund": {
+      "path": "lord-of-the-rings/characters/finrod-felagund.webp"
+    },
+    "character-tuor": {
+      "path": "lord-of-the-rings/characters/tuor.webp"
+    },
+    "character-maedhros": {
+      "path": "lord-of-the-rings/characters/maedhros.webp"
+    },
+    "character-glaurung": {
+      "path": "lord-of-the-rings/characters/glaurung.webp"
+    },
+    "character-ancalagon-the-black": {
+      "path": "lord-of-the-rings/characters/ancalagon-the-black.webp"
     }
   },
   "black-clover": {
@@ -160,14 +703,16 @@
       "path": "anime/black-clover/lumiere.webp"
     },
     "character-licht": {
-      "path": "anime/black-clover/licht.webp"
+      "path": "anime/black-clover/licht.webp",
+      "protected": true
     },
     "character-patry": {
       "path": "anime/black-clover/patolli.webp",
       "protected": true
     },
     "character-liebe": {
-      "path": "anime/black-clover/liebe.webp"
+      "path": "anime/black-clover/liebe.webp",
+      "protected": true
     },
     "character-zagred": {
       "path": "anime/black-clover/zagred.webp"
@@ -177,6 +722,114 @@
     },
     "character-megicula": {
       "path": "anime/black-clover/megicula.webp"
+    },
+    "character-kirsch-vermillion": {
+      "path": "anime/black-clover/kirsch-vermillion.webp"
+    },
+    "character-sister-lily": {
+      "path": "anime/black-clover/sister-lily.webp"
+    },
+    "character-morris": {
+      "path": "anime/black-clover/morris.webp"
+    },
+    "character-undine": {
+      "path": "anime/black-clover/undine.webp"
+    },
+    "character-fana": {
+      "path": "anime/black-clover/fana.webp"
+    },
+    "character-vetto": {
+      "path": "anime/black-clover/vetto.webp"
+    },
+    "character-rhya": {
+      "path": "anime/black-clover/rhya.webp"
+    },
+    "character-tetia": {
+      "path": "anime/black-clover/tetia.webp"
+    },
+    "character-acier-silva": {
+      "path": "anime/black-clover/acier-silva.webp"
+    },
+    "character-damnatio-kira": {
+      "path": "anime/black-clover/damnatio-kira.webp"
+    },
+    "character-sally": {
+      "path": "anime/black-clover/sally.webp"
+    },
+    "character-rades-spirito": {
+      "path": "anime/black-clover/rades-spirito.webp"
+    },
+    "character-valtos": {
+      "path": "anime/black-clover/valtos.webp"
+    },
+    "character-ladros": {
+      "path": "anime/black-clover/ladros.webp"
+    },
+    "character-fanzell-kruger": {
+      "path": "anime/black-clover/fanzell-kruger.webp"
+    },
+    "character-kahono": {
+      "path": "anime/black-clover/kahono.webp"
+    },
+    "character-kiato": {
+      "path": "anime/black-clover/kiato.webp"
+    },
+    "character-ichika-yami": {
+      "path": "anime/black-clover/ichika-yami.webp"
+    },
+    "character-ryuya-ryudo": {
+      "path": "anime/black-clover/ryuya-ryudo.webp"
+    },
+    "character-lilith": {
+      "path": "anime/black-clover/lilith.webp"
+    },
+    "character-naamah": {
+      "path": "anime/black-clover/naamah.webp"
+    },
+    "character-sekke-bronzazza": {
+      "path": "anime/black-clover/sekke-bronzazza.webp"
+    },
+    "character-father-orsi": {
+      "path": "anime/black-clover/father-orsi.webp"
+    },
+    "character-sol-marron": {
+      "path": "anime/black-clover/sol-marron.webp"
+    },
+    "character-solid-silva": {
+      "path": "anime/black-clover/solid-silva.webp"
+    },
+    "character-nebra-silva": {
+      "path": "anime/black-clover/nebra-silva.webp"
+    },
+    "character-augustus-kira-clover-xiii": {
+      "path": "anime/black-clover/augustus-kira-clover-xiii.webp"
+    },
+    "character-gueldre-poizot": {
+      "path": "anime/black-clover/gueldre-poizot.webp"
+    },
+    "character-conrad-leto": {
+      "path": "anime/black-clover/conrad-leto.webp"
+    },
+    "character-adrammelech": {
+      "path": "anime/black-clover/adrammelech.webp"
+    },
+    "character-gifso": {
+      "path": "anime/black-clover/gifso.webp"
+    },
+    "character-en-ringard": {
+      "path": "anime/black-clover/en-ringard.webp"
+    },
+    "character-rebecca-scarlet": {
+      "path": "anime/black-clover/rebecca-scarlet.webp"
+    },
+    "character-puli-angel": {
+      "path": "anime/black-clover/puli-angel.webp"
+    },
+    "character-fragil-tormenta": {
+      "path": "anime/black-clover/fragil-tormenta.webp"
+    },
+    "character-heath-grice": {
+      "path": "anime/black-clover/heath-grice.webp"
     }
   },
   "delicious-in-dungeon": {
@@ -184,7 +837,8 @@
       "path": "anime/delicious-in-dungeon/laios-touden.webp"
     },
     "character-marcille": {
-      "path": "anime/delicious-in-dungeon/marcille-donato.webp"
+      "path": "anime/delicious-in-dungeon/marcille-donato.webp",
+      "protected": true
     },
     "character-chilchuck": {
       "path": "anime/delicious-in-dungeon/chilchuck-tims.webp"
@@ -247,6 +901,82 @@
     },
     "character-tansu": {
       "path": "anime/delicious-in-dungeon/tansu.webp"
+    },
+    "character-winged-lion": {
+      "path": "anime/delicious-in-dungeon/winged-lion.webp",
+      "protected": true
+    },
+    "character-yarn": {
+      "path": "anime/delicious-in-dungeon/yarn.webp"
+    },
+    "character-kaka": {
+      "path": "anime/delicious-in-dungeon/kaka.webp"
+    },
+    "character-kiki": {
+      "path": "anime/delicious-in-dungeon/kiki.webp"
+    },
+    "character-hien": {
+      "path": "anime/delicious-in-dungeon/hien.webp"
+    },
+    "character-benichidori": {
+      "path": "anime/delicious-in-dungeon/benichidori.webp"
+    },
+    "character-cithis": {
+      "path": "anime/delicious-in-dungeon/cithis.webp"
+    },
+    "character-fleki": {
+      "path": "anime/delicious-in-dungeon/fleki.webp"
+    },
+    "character-lycion": {
+      "path": "anime/delicious-in-dungeon/lycion.webp"
+    },
+    "character-otta": {
+      "path": "anime/delicious-in-dungeon/otta.webp"
+    },
+    "character-milsiril": {
+      "path": "anime/delicious-in-dungeon/milsiril.webp"
+    },
+    "character-queen-of-the-elves": {
+      "path": "anime/delicious-in-dungeon/queen-of-the-elves.webp"
+    },
+    "character-zon": {
+      "path": "anime/delicious-in-dungeon/zon.webp"
+    },
+    "character-leed": {
+      "path": "anime/delicious-in-dungeon/leed.webp"
+    },
+    "character-doni": {
+      "path": "anime/delicious-in-dungeon/doni.webp"
+    },
+    "character-fionil": {
+      "path": "anime/delicious-in-dungeon/fionil.webp"
+    },
+    "character-kensuke": {
+      "path": "anime/delicious-in-dungeon/kensuke.webp"
+    },
+    "character-red-dragon": {
+      "path": "anime/delicious-in-dungeon/red-dragon.webp"
+    },
+    "character-walking-mushroom": {
+      "path": "anime/delicious-in-dungeon/walking-mushroom.webp"
+    },
+    "character-living-armor": {
+      "path": "anime/delicious-in-dungeon/living-armor.webp"
+    },
+    "character-kelpie": {
+      "path": "anime/delicious-in-dungeon/kelpie.webp"
+    },
+    "character-dryad": {
+      "path": "anime/delicious-in-dungeon/dryad.webp"
+    },
+    "character-undine": {
+      "path": "anime/delicious-in-dungeon/undine.webp"
+    },
+    "character-golem": {
+      "path": "anime/delicious-in-dungeon/golem.webp"
+    },
+    "character-siren": {
+      "path": "anime/delicious-in-dungeon/siren.webp"
     }
   },
   "frieren": {
@@ -342,11 +1072,63 @@
     },
     "character-draht": {
       "path": "anime/frieren/characters/draht.webp"
+    },
+    "character-falsch": {
+      "path": "anime/frieren/characters/falsch.webp"
+    },
+    "character-burg": {
+      "path": "anime/frieren/characters/burg.webp"
+    },
+    "character-stolz": {
+      "path": "anime/frieren/characters/stolz.webp"
+    },
+    "character-count-granat": {
+      "path": "anime/frieren/characters/count-granat.webp"
+    },
+    "character-voll": {
+      "path": "anime/frieren/characters/voll.webp"
+    },
+    "character-gorilla-warrior": {
+      "path": "anime/frieren/characters/gorilla-warrior.webp"
+    },
+    "character-macht": {
+      "path": "anime/frieren/characters/macht.webp"
+    },
+    "character-solitar": {
+      "path": "anime/frieren/characters/solitar.webp"
+    },
+    "character-schlacht": {
+      "path": "anime/frieren/characters/schlacht.webp"
+    },
+    "character-grausam": {
+      "path": "anime/frieren/characters/grausam.webp"
+    },
+    "character-divine-revolte": {
+      "path": "anime/frieren/characters/divine-revolte.webp"
+    },
+    "character-tot": {
+      "path": "anime/frieren/characters/tot.webp"
+    },
+    "character-gluck": {
+      "path": "anime/frieren/characters/gluck.webp"
+    },
+    "character-sword-village-chief": {
+      "path": "anime/frieren/characters/sword-village-chief.webp"
+    },
+    "character-fass": {
+      "path": "anime/frieren/characters/fass.webp"
+    },
+    "character-lord-orden": {
+      "path": "anime/frieren/characters/lord-orden.webp"
+    },
+    "character-mimic": {
+      "path": "anime/frieren/characters/mimic.webp"
     }
   },
   "dune": {
     "paul-atreides": {
-      "path": "dune/characters/paul-atreides.webp"
+      "path": "dune/characters/paul-atreides.webp",
+      "protected": true
     },
     "jessica": {
       "path": "dune/characters/lady-jessica.webp"
@@ -355,7 +1137,8 @@
       "path": "dune/characters/duke-leto-atreides.webp"
     },
     "duncan-idaho": {
-      "path": "dune/characters/duncan-idaho.webp"
+      "path": "dune/characters/duncan-idaho.webp",
+      "protected": true
     },
     "gurney-halleck": {
       "path": "dune/characters/gurney-halleck.webp"
@@ -390,6 +1173,231 @@
     "leto-ii": {
       "path": "dune/characters/leto-ii-atreides.webp",
       "protected": true
+    },
+    "character-glossu-rabban": {
+      "path": "dune/characters/glossu-rabban.webp"
+    },
+    "character-gaius-helen-mohiam": {
+      "path": "dune/characters/gaius-helen-mohiam.webp"
+    },
+    "character-alia-atreides": {
+      "path": "dune/characters/alia-atreides.webp"
+    },
+    "character-dr-wellington-yueh": {
+      "path": "dune/characters/dr-wellington-yueh.webp"
+    },
+    "character-ghanima-atreides": {
+      "path": "dune/characters/ghanima-atreides.webp"
+    },
+    "character-piter-de-vries": {
+      "path": "dune/characters/piter-de-vries.webp"
+    },
+    "character-jamis": {
+      "path": "dune/characters/jamis.webp"
+    },
+    "character-harah": {
+      "path": "dune/characters/harah.webp"
+    },
+    "character-otheym": {
+      "path": "dune/characters/otheym.webp"
+    },
+    "character-korba": {
+      "path": "dune/characters/korba.webp"
+    },
+    "character-wensicia-corrino": {
+      "path": "dune/characters/wensicia-corrino.webp"
+    },
+    "character-count-hasimir-fenring": {
+      "path": "dune/characters/count-hasimir-fenring.webp"
+    },
+    "character-lady-margot-fenring": {
+      "path": "dune/characters/lady-margot-fenring.webp"
+    },
+    "character-reverend-mother-ramallo": {
+      "path": "dune/characters/reverend-mother-ramallo.webp"
+    },
+    "character-scytale": {
+      "path": "dune/characters/scytale.webp"
+    },
+    "character-esmar-tuek": {
+      "path": "dune/characters/esmar-tuek.webp"
+    },
+    "character-siona-atreides": {
+      "path": "dune/characters/siona-atreides.webp"
+    },
+    "character-moneo-atreides": {
+      "path": "dune/characters/moneo-atreides.webp"
+    },
+    "character-hwi-noree": {
+      "path": "dune/characters/hwi-noree.webp"
+    },
+    "character-miles-teg": {
+      "path": "dune/characters/miles-teg.webp"
+    },
+    "character-darwi-odrade": {
+      "path": "dune/characters/darwi-odrade.webp"
+    },
+    "character-sheeana": {
+      "path": "dune/characters/sheeana.webp"
+    },
+    "character-murbella": {
+      "path": "dune/characters/murbella.webp"
+    },
+    "character-edric": {
+      "path": "dune/characters/edric.webp"
+    },
+    "character-tylwyth-waff": {
+      "path": "dune/characters/tylwyth-waff.webp"
+    },
+    "character-sardaukar-commander": {
+      "path": "dune/characters/sardaukar-commander.webp"
+    },
+    "character-fedaykin-commando": {
+      "path": "dune/characters/fedaykin-commando.webp"
+    },
+    "character-alma-mavis-taraza": {
+      "path": "dune/characters/alma-mavis-taraza.webp"
+    },
+    "character-nayla": {
+      "path": "dune/characters/nayla.webp"
+    },
+    "character-shai-hulud": {
+      "path": "dune/characters/shai-hulud.webp"
+    },
+    "character-pardot-kynes": {
+      "path": "dune/characters/pardot-kynes.webp"
+    },
+    "character-staban-tuek": {
+      "path": "dune/characters/staban-tuek.webp"
+    },
+    "character-bijaz": {
+      "path": "dune/characters/bijaz.webp"
+    },
+    "character-reverend-mother-lucilla": {
+      "path": "dune/characters/reverend-mother-lucilla.webp"
+    },
+    "character-bellonda": {
+      "path": "dune/characters/bellonda.webp"
+    },
+    "character-burzmali": {
+      "path": "dune/characters/burzmali.webp"
+    },
+    "character-iakin-nefud": {
+      "path": "dune/characters/iakin-nefud.webp"
+    },
+    "character-daniel": {
+      "path": "dune/characters/daniel.webp"
+    },
+    "character-marty": {
+      "path": "dune/characters/marty.webp"
+    },
+    "character-muriz": {
+      "path": "dune/characters/muriz.webp"
+    },
+    "character-assan-tariq": {
+      "path": "dune/characters/assan-tariq.webp"
+    },
+    "character-empress-anirul": {
+      "path": "dune/characters/empress-anirul.webp"
+    },
+    "character-javid": {
+      "path": "dune/characters/javid.webp"
+    },
+    "character-valya-harkonnen": {
+      "path": "dune/characters/valya-harkonnen.webp"
+    },
+    "character-tula-harkonnen": {
+      "path": "dune/characters/tula-harkonnen.webp"
+    },
+    "character-vorian-atreides": {
+      "path": "dune/characters/vorian-atreides.webp"
+    },
+    "character-xavier-harkonnen": {
+      "path": "dune/characters/xavier-harkonnen.webp"
+    },
+    "character-serena-butler": {
+      "path": "dune/characters/serena-butler.webp"
+    },
+    "character-norma-cenva": {
+      "path": "dune/characters/norma-cenva.webp"
+    },
+    "character-erasmus": {
+      "path": "dune/characters/erasmus.webp"
+    },
+    "character-omnius": {
+      "path": "dune/characters/omnius.webp"
+    },
+    "character-raquella-berto-anirul": {
+      "path": "dune/characters/raquella-berto-anirul.webp"
+    },
+    "character-rhombur-vernius": {
+      "path": "dune/characters/rhombur-vernius.webp"
+    },
+    "character-desmond-hart": {
+      "path": "dune/characters/desmond-hart.webp"
+    },
+    "character-emperor-salvador-corrino": {
+      "path": "dune/characters/emperor-salvador-corrino.webp"
+    },
+    "character-reverend-mother-dorotea": {
+      "path": "dune/characters/reverend-mother-dorotea.webp"
+    },
+    "character-abulurd-harkonnen": {
+      "path": "dune/characters/abulurd-harkonnen.webp"
+    },
+    "character-gilbertus-albans": {
+      "path": "dune/characters/gilbertus-albans.webp"
+    },
+    "character-selim-wormrider": {
+      "path": "dune/characters/selim-wormrider.webp"
+    },
+    "character-paulus-atreides": {
+      "path": "dune/characters/paulus-atreides.webp"
+    },
+    "character-emperor-elrood-ix": {
+      "path": "dune/characters/emperor-elrood-ix.webp"
+    },
+    "character-dominic-vernius": {
+      "path": "dune/characters/dominic-vernius.webp"
+    },
+    "character-kailea-vernius": {
+      "path": "dune/characters/kailea-vernius.webp"
+    },
+    "character-great-honored-matre": {
+      "path": "dune/characters/great-honored-matre.webp"
+    },
+    "character-malky": {
+      "path": "dune/characters/malky.webp"
+    },
+    "character-tamalane": {
+      "path": "dune/characters/tamalane.webp"
+    },
+    "character-tyekanik": {
+      "path": "dune/characters/tyekanik.webp"
+    },
+    "character-agamemnon": {
+      "path": "dune/characters/agamemnon.webp"
+    },
+    "character-iblis-ginjo": {
+      "path": "dune/characters/iblis-ginjo.webp"
+    },
+    "character-tio-holtzman": {
+      "path": "dune/characters/tio-holtzman.webp"
+    },
+    "character-lichna": {
+      "path": "dune/characters/lichna.webp"
+    },
+    "character-emperor-javicco-corrino": {
+      "path": "dune/characters/emperor-javicco-corrino.webp"
+    },
+    "character-princess-ynez-corrino": {
+      "path": "dune/characters/princess-ynez-corrino.webp"
+    },
+    "character-keiran-atreides": {
+      "path": "dune/characters/keiran-atreides.webp"
+    },
+    "character-helena-atreides": {
+      "path": "dune/characters/helena-atreides.webp"
     }
   }
 }
