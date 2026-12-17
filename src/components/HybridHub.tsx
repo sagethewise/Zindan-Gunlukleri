@@ -41,7 +41,7 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  ["Leveling Builds",build("leveling"),"barbarian-whirlwind-leveling-s16"],["Endgame Builds",build("endgame"),"druid-leap-trample-endgame-s16"],
  [t("Sınıf rehberleri","Class guides","Klassen-Guides"),"#builds","rogue-dance-of-knives-leveling-s16"],["Buff / Nerf",article("diablo-iv-patch-3-3-1-december-2026"),"diablo-iv-patch-3-3-1-december-2026"]
  ]:[["Shadowheart","bg3-shadowheart-novel-2027"],["Patch 8","bg3patch8"],["Dream of Silence","bg3-dream-of-silence-game-awards-2026"],["PC Gamer Top 100","bg3-pc-gamer-top-100-2026"]].map(([name,slug])=>[name,article(slug),slug]);
- const art=(src:string,size="360px")=><Image alt="" fill src={src||hub.image} sizes={size} priority={size==="100vw"}/>;
+ const art=(src:string,size="360px")=><Image alt="" fill src={src||hub.image} sizes={size==="100vw"?"(max-width:1440px) 100vw, 1376px":size} priority={size==="100vw"}/>;
  const head=(title:string,desc:string)=><header><small>GAME PORTAL</small><h2>{title}</h2><p>{desc}</p></header>;
  const detail=wow&&typeof query.view==="string"&&["news","guides","raid-guides","dungeon-guides","class-insights","class-analytics","lore"].includes(query.view);
  const season=t("Sezon 16","Season 16","Saison 16");

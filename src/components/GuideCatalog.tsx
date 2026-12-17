@@ -13,10 +13,13 @@ import {guideTranslation} from "@/lib/guide-translations";
 import {catalogQueryString,contentInView,contentLabel,contentText,contentViews,isGossip,foreverNewsPriority,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
 import GuideCards from "./GuideCards";
 import {CATALOG_CARD_SIZES} from "@/lib/image-sizes";
-import ClassAnalytics from "./ClassAnalytics";
-import RaidGuides from "./RaidGuides";
-import DungeonGuides from "./DungeonGuides";
+import dynamic from "next/dynamic";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
+
+// Load only the requested guide. Keep SSR for deep links and crawlers.
+const RaidGuides=dynamic(()=>import("./RaidGuides"));
+const DungeonGuides=dynamic(()=>import("./DungeonGuides"));
+const ClassAnalytics=dynamic(()=>import("./ClassAnalytics"));
 
 function subscribe(listener:()=>void) {
  window.addEventListener("popstate",listener);

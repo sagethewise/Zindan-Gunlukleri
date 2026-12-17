@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   // hreflang and robots directives are present in the initial document head.
   htmlLimitedBots: /.*/,
   outputFileTracingIncludes: { "/*": ["./content/oyun/**/*", "./content/translations/**/*"] },
+  async headers() {
+    return [{source:"/fonts/:file*",headers:[{key:"Cache-Control",value:"public, max-age=604800, stale-while-revalidate=86400"}]}];
+  },
   images: {
     domains: ["img.youtube.com"],
     remotePatterns: [
