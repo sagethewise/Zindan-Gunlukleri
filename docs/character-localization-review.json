@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96, Middle-earth 111/111 and Dune 92/92 complete in EN/DE; five alternative forms translated. Three anime worlds pending. Editorial qualifications and unresolved canon discrepancies need review. Black Clover first eight EN/DE profiles translated; Turkish canon reconciliation pending.",
+  "scope": "Hogwarts 96/96, Middle-earth 111/111, Dune 92/92 and Black Clover 80/80 translated in EN/DE; Frieren and Delicious in Dungeon pending. Editorial and canon reconciliation pending.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -143,13 +143,14 @@
   "completedWorlds": [
     "harry-potter",
     "lord-of-the-rings",
-    "dune"
+    "dune",
+    "black-clover"
   ],
   "progress": {
     "harry-potter": 96,
     "lord-of-the-rings": 111,
     "dune": 92,
-    "black-clover": 56
+    "black-clover": 80
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -195,5 +196,8 @@
   ],
   "blackCloverSet3Notes": [
     "Profiles 33–56 translated; qualified claims concerning Megicula, Tetia, Acier, Mars, Fana and Dante. Turkish reconciliation and independent canon QA pending."
+  ],
+  "blackCloverSet4Notes": [
+    "Profiles 57–80 translated. Qualified uncertain claims concerning Adrammelech, En Ringard, Puli Angel, Fragil, Kahono and Kiato; preserved film distinction for Conrad. Independent canon QA and Turkish reconciliation pending."
   ]
 }
