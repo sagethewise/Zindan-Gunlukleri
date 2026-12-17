@@ -7300,5 +7300,199 @@
         "note": "Als ihre Rolle in der Verschwörung um den Tod ihres Mannes ans Licht kommt, verbannt Leto sie lebenslang in ein Kloster, statt sie hinrichten zu lassen."
       }
     }
+  },
+  "black-clover": {
+    "character-asta": {
+      "en": {
+        "n": 1,
+        "title": "Asta",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Anti-Magic Knight",
+        "general": "A young warrior raised in Hage who was born without mana or magic. His unyielding determination, five-leaf grimoire and Anti-Magic swords drive him towards his dream of becoming the Wizard King.",
+        "nuances": "His lack of mana allows him to wield Anti-Magic, which nullifies spells. He faces prejudice because of his devil powers, while his childish crush on Sister Lily is a recurring comic motif.",
+        "note": "The devil Liebe in his grimoire was raised by Asta's mother Licita, making them adoptive brothers in spirit. Their Devil Union helps defeat Lucifero, and Asta becomes a crucial opponent of Lucius Zogratis."
+      },
+      "de": {
+        "n": 1,
+        "title": "Asta",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Antimagie-Ritter",
+        "general": "Ein in Hage aufgewachsener junger Kämpfer, der ohne Mana und Magie geboren wurde. Mit unbeugsamer Entschlossenheit, einem fünfblättrigen Grimoire und Antimagie-Schwertern verfolgt er seinen Traum, König der Magier zu werden.",
+        "nuances": "Sein fehlendes Mana ermöglicht ihm den Einsatz von Antimagie, die Zauber aufhebt. Wegen seiner Teufelskräfte begegnet er Vorurteilen; seine kindliche Schwärmerei für Schwester Lily sorgt wiederholt für Komik.",
+        "note": "Der Teufel Liebe in seinem Grimoire wurde von Astas Mutter Licita aufgenommen, wodurch beide gewissermaßen Brüder sind. Ihre Teufelsvereinigung trägt zum Sieg über Lucifero bei, und Asta wird zu einem entscheidenden Gegner von Lucius Zogratis."
+      }
+    },
+    "character-yuno": {
+      "en": {
+        "n": 2,
+        "title": "Yuno",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Golden Dawn · Wind mage and Asta's rival",
+        "general": "An orphan left at the church in Hage on the same day as Asta. Calm and exceptionally gifted, he receives a legendary four-leaf grimoire and becomes Asta's closest friend and lifelong rival.",
+        "nuances": "Chosen by the wind spirit Sylph, also called Bell, he respects villagers and Asta regardless of social status.",
+        "note": "He is Yuno Grinberryall, the lost prince of the Spade Kingdom. His Wind Magic is connected to the reincarnated soul of Licht's unborn child; his own Star Magic awakens with a second grimoire."
+      },
+      "de": {
+        "n": 2,
+        "title": "Yuno",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Goldene Morgendämmerung · Windmagier und Astas Rivale",
+        "general": "Ein Waisenkind, das am selben Tag wie Asta vor der Kirche in Hage ausgesetzt wurde. Der ruhige, außergewöhnlich begabte Magier erhält ein legendäres vierblättriges Grimoire und wird Astas engster Freund und ewiger Rivale.",
+        "nuances": "Der Windgeist Sylph, auch Bell genannt, wählt ihn aus. Unabhängig vom gesellschaftlichen Rang begegnet er den Dorfbewohnern und Asta mit Respekt.",
+        "note": "Er ist Yuno Grinberryall, der verschollene Prinz des Königreichs Spade. Seine Windmagie hängt mit der wiedergeborenen Seele von Lichts ungeborenem Kind zusammen; seine eigene Sternenmagie erwacht mit einem zweiten Grimoire."
+      }
+    },
+    "character-noelle": {
+      "en": {
+        "n": 3,
+        "title": "Noelle Silva",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · House Silva",
+        "general": "The youngest daughter of the influential royal Silva family of the Clover Kingdom. Despite her enormous reserves of water-aspected mana, her initial inability to control her magic leads her siblings to reject her.",
+        "nuances": "Her seemingly arrogant behaviour conceals a longing for affection and acceptance. She embraces the Black Bulls as her true family and gradually recognises her feelings for Asta.",
+        "note": "Nozel's cold treatment is partly motivated by a desire to protect her from their mother's fate. By forming a temporary pact with Undine she reaches Saint Stage and, with her allies, confronts Megicula to avenge Acier."
+      },
+      "de": {
+        "n": 3,
+        "title": "Noelle Silva",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Haus Silva",
+        "general": "Die jüngste Tochter der einflussreichen Königsfamilie Silva im Königreich Clover. Trotz gewaltiger Manareserven für Wassermagie wird sie von ihren Geschwistern ausgegrenzt, weil sie ihre Magie zunächst nicht beherrscht.",
+        "nuances": "Hinter ihrer scheinbar arroganten Art verbirgt sich die Sehnsucht nach Zuneigung und Anerkennung. Die Schwarzen Stiere werden zu ihrer eigentlichen Familie, und allmählich erkennt sie ihre Gefühle für Asta.",
+        "note": "Nozels kühles Verhalten entspringt teilweise dem Wunsch, sie vor dem Schicksal ihrer Mutter zu bewahren. Durch einen vorübergehenden Pakt mit Undine erreicht sie die heilige Stufe und stellt sich gemeinsam mit ihren Verbündeten Megicula, um Acier zu rächen."
+      }
+    },
+    "character-yami": {
+      "en": {
+        "n": 4,
+        "title": "Yami Sukehiro",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Captain and dark mage",
+        "general": "A foreign swordsman washed ashore in the Clover Kingdom who leads the supposedly worst Magic Knight squad. He combines his katana with Dark Magic and is notorious for his bathroom breaks.",
+        "nuances": "His demand that others surpass their limits encourages them to grow. He brings together overlooked talents such as Asta, Noelle, Vanessa and Nacht, and teaches Asta to read ki, or life energy.",
+        "note": "He comes from a warrior family in the Land of the Sun, where his sister Ichika lives. The Dark Triad abducts him and William Vangeance to initiate the Tree of Qliphoth ritual."
+      },
+      "de": {
+        "n": 4,
+        "title": "Yami Sukehiro",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Hauptmann und Dunkelmagier",
+        "general": "Ein fremder Schwertkämpfer, der im Königreich Clover an Land gespült wurde und den vermeintlich schlechtesten Magierorden anführt. Er verbindet sein Katana mit Dunkelmagie und ist für seine Toilettenpausen berüchtigt.",
+        "nuances": "Er fordert andere auf, über ihre Grenzen hinauszuwachsen. Er versammelt unterschätzte Talente wie Asta, Noelle, Vanessa und Nacht und bringt Asta bei, Ki, die Lebensenergie, wahrzunehmen.",
+        "note": "Er stammt aus einer Kriegerfamilie im Land der Sonne, wo seine Schwester Ichika lebt. Die Dunkle Triade entführt ihn und William Vangeance, um das Ritual des Qliphoth-Baumes einzuleiten."
+      }
+    },
+    "character-luck": {
+      "en": {
+        "n": 5,
+        "title": "Luck Voltia",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Lightning mage",
+        "general": "A hyperactive lightning mage whose cheerful smile accompanies an insatiable appetite for fighting strong opponents. He is known as the Cheery Berserker.",
+        "nuances": "His mother's conditional affection in childhood contributes to his obsession with winning and smiling. Among the Black Bulls he finds acceptance beyond his victories.",
+        "note": "During the elf reincarnation he is possessed by the elf Rufel. After Asta and Magna help free him, he further develops his mana techniques and lightning-based combat abilities."
+      },
+      "de": {
+        "n": 5,
+        "title": "Luck Voltia",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Blitzmagier",
+        "general": "Ein hyperaktiver Blitzmagier, dessen fröhliches Lächeln mit einer unstillbaren Lust auf Kämpfe gegen starke Gegner einhergeht. Er ist als lächelnder Berserker bekannt.",
+        "nuances": "Die an Erfolge geknüpfte Zuneigung seiner Mutter prägt seinen Drang, stets zu siegen und zu lächeln. Bei den Schwarzen Stieren findet er Anerkennung unabhängig von seinen Siegen.",
+        "note": "Während der Wiedergeburt der Elfen wird er vom Elfen Rufel besessen. Nachdem Asta und Magna ihm zur Befreiung verhelfen, entwickelt er seine Manatechniken und Blitzkampffähigkeiten weiter."
+      }
+    },
+    "character-magna": {
+      "en": {
+        "n": 6,
+        "title": "Magna Swing",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Fire mage",
+        "general": "A tough-looking fire mage with a rebellious spirit and a deeply emotional, loyal heart. He comes from a rural commoner background and greatly admires Yami.",
+        "nuances": "Known for his fiery projectiles inspired by baseball and his knightly honour, he constantly strives to prove himself despite having less mana than nobles.",
+        "note": "With Zora Ideale's guidance he spends six months developing a secret rune-based spell, Soul Chain Deathmatch, which divides the two combatants' mana equally. He defeats Dante Zogratis in a fistfight."
+      },
+      "de": {
+        "n": 6,
+        "title": "Magna Swing",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Feuermagier",
+        "general": "Ein rau wirkender Feuermagier mit rebellischem Geist und einem äußerst gefühlvollen, loyalen Herzen. Er stammt aus einfachen ländlichen Verhältnissen und bewundert Yami.",
+        "nuances": "Er ist für seine vom Baseball inspirierten Feuerprojektile und seine Ritterehre bekannt. Trotz geringerer Manareserven als die Adligen versucht er stets, sich zu beweisen.",
+        "note": "Mit Zora Ideales Unterstützung entwickelt er sechs Monate lang einen geheimen Runenzauber, der das Mana zweier Kämpfer gleichmäßig aufteilt. Dadurch besiegt er Dante Zogratis im Faustkampf."
+      }
+    },
+    "character-charmy": {
+      "en": {
+        "n": 7,
+        "title": "Charmy Pappitson",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Cotton and Food Magic",
+        "general": "A diminutive, comical Black Bull who adores eating and sharing food. Her magic summons charming sheep cooks whose meals can replenish her companions' mana.",
+        "nuances": "When food is threatened she displays remarkable anger and determination. She also becomes a source of artistic inspiration for Rill Boismortier.",
+        "note": "She is a human-dwarf hybrid. When her food is threatened, she can transform into a taller form and use Food Magic, summoning a wolf that devours magic and overwhelms the elf-possessed Rill."
+      },
+      "de": {
+        "n": 7,
+        "title": "Charmy Pappitson",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Baumwoll- und Nahrungsmagie",
+        "general": "Ein kleines, humorvolles Mitglied der Schwarzen Stiere, das Essen und dessen Verteilung über alles liebt. Ihre Magie beschwört niedliche Schafköche, deren Mahlzeiten das Mana ihrer Gefährten wieder auffüllen können.",
+        "nuances": "Wird ihr Essen bedroht, zeigt sie erstaunliche Wut und Entschlossenheit. Zudem wird sie für Rill Boismortier zur künstlerischen Inspirationsquelle.",
+        "note": "Sie ist halb Mensch, halb Zwerg. Wird ihr Essen bedroht, kann sie eine größere Gestalt annehmen und Nahrungsmagie einsetzen: Ein Wolf verschlingt Magie und überwältigt den von einem Elfen besessenen Rill."
+      }
+    },
+    "character-finral": {
+      "en": {
+        "n": 8,
+        "title": "Finral Roulacase",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Black Bulls · Spatial mage",
+        "general": "A kind-hearted Black Bull overshadowed by his younger brother Langris. Fond of flirting and reluctant to fight, he specialises in supportive Spatial Magic that transports allies instantly rather than attacking opponents.",
+        "nuances": "His portals are essential to the squad's travel and tactics, especially in combination attacks alongside Asta and Vanessa.",
+        "note": "During the Royal Knights Selection Exam he finally stands up to Langris instead of fleeing. When he is badly injured, the Black Bulls rally to protect him in a memorable scene."
+      },
+      "de": {
+        "n": 8,
+        "title": "Finral Roulacase",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schwarze Stiere · Raummagier",
+        "general": "Ein gutherziges Mitglied der Schwarzen Stiere, das im Schatten seines jüngeren Bruders Langris steht. Er flirtet gern und scheut Kämpfe; seine unterstützende Raummagie dient vor allem dem sofortigen Transport seiner Verbündeten.",
+        "nuances": "Seine Portale sind für die Fortbewegung und Taktik des Ordens unverzichtbar, insbesondere bei kombinierten Angriffen mit Asta und Vanessa.",
+        "note": "Bei der Auswahlprüfung für die königlichen Ritter stellt er sich Langris endlich entgegen, statt davonzulaufen. Als er schwer verletzt wird, versammeln sich die Schwarzen Stiere in einer unvergesslichen Szene zu seinem Schutz."
+      }
+    }
   }
 }
