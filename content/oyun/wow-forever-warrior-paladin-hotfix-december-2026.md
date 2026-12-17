@@ -1,6 +1,8 @@
 ---
 title: "WoW Forever: Warrior ve healer sınıflarına denge güncellemeleri"
 date: "2026-12-17"
+publishedAt: "2026-12-17"
+updatedAt: "2026-12-17"
 eventDate: "2026-12-16"
 featured: false
 summary: "15 Aralık sınıf düzenlemeleri ve 16 Aralık Enrage hata düzeltmesi."
