@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96, Middle-earth 111/111, Dune 92/92, Black Clover 80/80 and Frieren 48/48 translated in EN/DE; Delicious in Dungeon pending. Editorial and canon reconciliation pending.",
+  "scope": "All six worlds translated in EN/DE: Hogwarts 96/96, Middle-earth 111/111, Dune 92/92, Black Clover 80/80, Frieren 48/48, Delicious in Dungeon 47/47. All six alternate forms translated per current localization coverage; independent canon review, Turkish reconciliation and UI QA pending.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -145,7 +145,8 @@
     "lord-of-the-rings",
     "dune",
     "black-clover",
-    "frieren"
+    "frieren",
+    "delicious-in-dungeon"
   ],
   "progress": {
     "harry-potter": 96,
@@ -153,7 +154,7 @@
     "dune": 92,
     "black-clover": 80,
     "frieren": 48,
-    "delicious-in-dungeon": 24
+    "delicious-in-dungeon": 47
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -211,5 +212,8 @@
   ],
   "deliciousSet1Notes": [
     "Profiles 1–24 and Falin's Chimera variant translated. Qualified claims regarding Laios, Mithrun, Thistle, Izutsumi and the Winged Lion; Turkish source reconciliation and independent canon QA pending."
+  ],
+  "deliciousSet2Notes": [
+    "Remaining 23 profiles translated. Qualified unsupported details concerning the Canaries, elf queen, kelpie, Kensuke and minor adventurers; corrected kelpie encounter attribution and avoided treating the elf queen's unverified name as established fact. Turkish reconciliation and independent canon QA pending."
   ]
 }
