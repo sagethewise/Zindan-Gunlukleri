@@ -513,6 +513,70 @@
     "character-mouth-of-sauron": {
       "en": "The mysterious emissary of the Black Land.",
       "de": "Der geheimnisvolle Gesandte des Schwarzen Landes."
+    },
+    "character-thorin-oakenshield": {
+      "en": "A determined Dwarf leader devoted to Erebor's heritage.",
+      "de": "Ein entschlossener Zwergenführer, der dem Erbe Erebors verbunden ist."
+    },
+    "character-balin": {
+      "en": "An experienced Dwarf distinguished by his wisdom.",
+      "de": "Ein erfahrener Zwerg, der sich durch Weisheit auszeichnet."
+    },
+    "character-dwalin": {
+      "en": "A powerful warrior in Thorin's company.",
+      "de": "Ein kraftvoller Krieger in Thorins Gemeinschaft."
+    },
+    "character-fili": {
+      "en": "A young, courageous companion of Thorin.",
+      "de": "Ein junger, mutiger Gefährte Thorins."
+    },
+    "character-kili": {
+      "en": "A young Dwarf known for his agility.",
+      "de": "Ein junger Zwerg, bekannt für seine Gewandtheit."
+    },
+    "character-oin": {
+      "en": "An experienced Dwarf on Thorin's quest.",
+      "de": "Ein erfahrener Zwerg auf Thorins Reise."
+    },
+    "character-gloin": {
+      "en": "A respected Dwarf who joins the quest for Erebor.",
+      "de": "Ein angesehener Zwerg auf der Reise nach Erebor."
+    },
+    "character-dori": {
+      "en": "A strong Dwarf in Thorin's company.",
+      "de": "Ein kräftiger Zwerg in Thorins Gemeinschaft."
+    },
+    "character-nori": {
+      "en": "A resourceful Dwarven adventurer.",
+      "de": "Ein einfallsreicher Zwergenabenteurer."
+    },
+    "character-ori": {
+      "en": "A young, inquisitive member of the company.",
+      "de": "Ein junges, neugieriges Mitglied der Gemeinschaft."
+    },
+    "character-bifur": {
+      "en": "A Dwarf known for his distinctive appearance.",
+      "de": "Ein Zwerg, bekannt für sein ungewöhnliches Aussehen."
+    },
+    "character-bofur": {
+      "en": "A Dwarf known for his cheerfulness and love of music.",
+      "de": "Ein Zwerg, bekannt für seinen Frohsinn und seine Musikliebe."
+    },
+    "character-bombur": {
+      "en": "A Dwarf known for his love of food.",
+      "de": "Ein Zwerg, bekannt für seine Liebe zum Essen."
+    },
+    "character-bard-the-bowman": {
+      "en": "A skilled archer of Lake-town.",
+      "de": "Ein geschickter Bogenschütze der Seestadt."
+    },
+    "character-thranduil": {
+      "en": "The powerful Elven king of Mirkwood.",
+      "de": "Der mächtige Elbenkönig des Düsterwaldes."
+    },
+    "character-tauriel": {
+      "en": "A brave woodland Elf from the film adaptation.",
+      "de": "Eine mutige Waldelbin aus der Verfilmung."
     }
   }
 }

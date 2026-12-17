@@ -3097,6 +3097,390 @@
         "nuances": "In der erweiterten Verfilmung hat er einen grotesk entstellten Mund und ein entstelltes Gesicht. Der Roman beschreibt ihn anders und lässt ihn während der Verhandlung am Leben. Von Aragorns Blick eingeschüchtert, zieht er sich zurück.",
         "note": "Er zeigt Frodos Mithrilhemd, Sams Schwert und einen Mantel, behauptet, der Gefangene habe gelitten, und droht mit weiterer Qual, um die Verbündeten einzuschüchtern. In der erweiterten Filmfassung tötet Aragorn ihn."
       }
+    },
+    "character-thorin-oakenshield": {
+      "en": {
+        "n": 33,
+        "title": "Thorin Oakenshield",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf (Durin's Folk) · King of Erebor",
+        "general": "Grandson of Thrór, King under the Mountain, and proud leader of twelve Dwarves and Bilbo on a quest to reclaim Erebor from Smaug. At Azanulbizar he earns the name Oakenshield by using an oak branch after his shield breaks.",
+        "nuances": "Noble, brave and devoted to his kin, he is also susceptible to the desire to restore his dynasty's glory and the greed associated with the dragon's hoard.",
+        "note": "Mortally wounded leading a charge at the Battle of Five Armies, he reconciles with Bilbo and dies recognising that food, cheer and song matter more than hoarded gold."
+      },
+      "de": {
+        "n": 33,
+        "title": "Thorin Oakenshield",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg (Durins Volk) · König von Erebor",
+        "general": "Enkel Thrórs, des Königs unter dem Berg, und stolzer Anführer von zwölf Zwergen und Bilbo auf dem Zug zur Rückeroberung Erebors von Smaug. Bei Azanulbizar erhält er den Namen Eichenschild, weil er nach dem Zerbrechen seines Schildes einen Eichenzweig benutzt.",
+        "nuances": "Er ist edel, mutig und seinen Verwandten verbunden, kann sich aber vom Streben nach dem alten Glanz seines Hauses und der Habgier angesichts des Drachenschatzes blenden lassen.",
+        "note": "Bei einem Ausfall in der Schlacht der Fünf Heere wird er tödlich verwundet, versöhnt sich mit Bilbo und stirbt mit der Erkenntnis, dass Essen, Frohsinn und Gesang mehr wert sind als gehortetes Gold."
+      }
+    },
+    "character-balin": {
+      "en": {
+        "n": 34,
+        "title": "Balin",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Thorin's trusted adviser",
+        "general": "Son of Fundin and Dwalin's elder brother, one of Thorin's oldest and wisest companions and among the first to treat Bilbo warmly. His red hood and white beard are distinctive.",
+        "nuances": "His friendship with Bilbo is one of The Hobbit's warmest relationships; years after the adventure he visits Bilbo at Bag End with Gandalf.",
+        "note": "He later leads an expedition to reclaim Moria and becomes its lord, but after five years is killed by an Orc in the Dimrill Dale. The Fellowship discovers his tomb recording his name, father and lordship."
+      },
+      "de": {
+        "n": 34,
+        "title": "Balin",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Thorins vertrauter Ratgeber",
+        "general": "Fundins Sohn und Dwalins älterer Bruder, einer von Thorins ältesten und weisesten Gefährten und einer der Ersten, die Bilbo herzlich behandeln. Seine rote Kapuze und sein weißer Bart sind unverkennbar.",
+        "nuances": "Seine Freundschaft mit Bilbo gehört zu den herzlichsten Beziehungen in Der Hobbit. Jahre nach dem Abenteuer besucht er Bilbo mit Gandalf in Beutelsend.",
+        "note": "Später führt er einen Zug zur Rückeroberung Morias an und wird dessen Herr, fällt jedoch nach fünf Jahren im Schattenbachtal einem Ork zum Opfer. Die Ringgemeinschaft entdeckt sein Grab mit der Inschrift, die ihn als Fundins Sohn und Herrn von Moria bezeichnet."
+      }
+    },
+    "character-dwalin": {
+      "en": {
+        "n": 35,
+        "title": "Dwalin",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Thorin's warrior",
+        "general": "Balin's younger brother, a formidable and steadfast warrior of Thorin's company. He is the first Dwarf to arrive at Bag End, distinguished by strength, courage and loyalty.",
+        "nuances": "The book describes his blue beard; the films give him a distinctive warrior's appearance with a tattooed bald head and thick dark beard.",
+        "note": "He survives the Battle of Five Armies and lives to the exceptionally old age of 340."
+      },
+      "de": {
+        "n": 35,
+        "title": "Dwalin",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Thorins Krieger",
+        "general": "Balins jüngerer Bruder, ein starker und standhafter Krieger in Thorins Gemeinschaft. Als erster Zwerg trifft er in Beutelsend ein; Stärke, Mut und Treue zeichnen ihn aus.",
+        "nuances": "Im Buch hat er einen blauen Bart; in den Filmen erhält er mit tätowiertem kahlem Kopf und dichtem dunklem Bart ein unverwechselbares Aussehen.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und erreicht das außergewöhnlich hohe Alter von 340 Jahren."
+      }
+    },
+    "character-fili": {
+      "en": {
+        "n": 36,
+        "title": "Fíli",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Thorin's nephew",
+        "general": "The elder son of Thorin's sister Dís and Kíli's older brother. As one of the company's two youngest members, he excels at tasks requiring scouting, agility and courage.",
+        "nuances": "The books describe him as fair-bearded and keen-eyed. He is among Thorin's immediate heirs.",
+        "note": "In the Battle of Five Armies he dies alongside Kíli while defending their wounded uncle Thorin."
+      },
+      "de": {
+        "n": 36,
+        "title": "Fíli",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Thorins Neffe",
+        "general": "Der ältere Sohn von Thorins Schwester Dís und Kílis großer Bruder. Als einer der beiden jüngsten Gefährten zeichnet er sich bei Aufgaben aus, die Kundschaftertalent, Gewandtheit und Mut verlangen.",
+        "nuances": "Die Bücher beschreiben ihn mit blondem Bart und scharfen Augen. Er gehört zu Thorins unmittelbaren Erben.",
+        "note": "In der Schlacht der Fünf Heere fällt er gemeinsam mit Kíli bei der Verteidigung ihres verwundeten Onkels Thorin."
+      }
+    },
+    "character-kili": {
+      "en": {
+        "n": 37,
+        "title": "Kíli",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Thorin's nephew",
+        "general": "Fíli's younger brother and the youngest member of the company. He is an energetic, cheerful and daring warrior.",
+        "nuances": "In the film trilogy he is portrayed as younger-looking and nearly beardless, with a romantic storyline involving the Elf Tauriel. No such romance exists in Tolkien's book.",
+        "note": "Like Fíli, he dies heroically defending their uncle Thorin during the Battle of Five Armies."
+      },
+      "de": {
+        "n": 37,
+        "title": "Kíli",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Thorins Neffe",
+        "general": "Fílis jüngerer Bruder und das jüngste Mitglied der Gemeinschaft. Er ist ein lebhafter, fröhlicher und kühner Krieger.",
+        "nuances": "In der Filmtrilogie wirkt er jugendlicher und beinahe bartlos; eine Liebesgeschichte verbindet ihn mit der Elbin Tauriel. In Tolkiens Buch gibt es diese Romanze nicht.",
+        "note": "Wie Fíli fällt er in der Schlacht der Fünf Heere bei der heldenhaften Verteidigung ihres Onkels Thorin."
+      }
+    },
+    "character-oin": {
+      "en": {
+        "n": 38,
+        "title": "Óin",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Glóin's elder brother",
+        "general": "One of the oldest Dwarves in the company, Glóin's elder brother, skilled at making fires. The films additionally portray him as a healer.",
+        "nuances": "In the film adaptation his hearing loss and brass ear trumpet provide a distinctive comic touch.",
+        "note": "He survives the Battle of Five Armies and later joins Balin's Moria expedition, but is killed by the Watcher in the Water near Moria's West-gate."
+      },
+      "de": {
+        "n": 38,
+        "title": "Óin",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Glóins älterer Bruder",
+        "general": "Einer der ältesten Zwerge der Gemeinschaft, Glóins älterer Bruder und geschickt im Feuermachen. In den Filmen ist er außerdem als Heiler tätig.",
+        "nuances": "In der Verfilmung sorgen seine Schwerhörigkeit und sein messingfarbenes Hörrohr für eine besondere humorvolle Note.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und schließt sich später Balins Moria-Zug an, wird aber vom Wächter im Wasser nahe Morias Westtor getötet."
+      }
+    },
+    "character-gloin": {
+      "en": {
+        "n": 39,
+        "title": "Glóin",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Dwarf · Father of Gimli",
+        "general": "Óin's younger brother and the proud father of Gimli of the Fellowship. In the company he is skilled at fire-making and practical matters.",
+        "nuances": "A traditional Dwarf with a distinctive beard and strong voice. In The Lord of the Rings he reappears with Gimli at the Council of Elrond.",
+        "note": "He survives the Battle of Five Armies and gains wealth and standing in the restored kingdom of Erebor."
+      },
+      "de": {
+        "n": 39,
+        "title": "Glóin",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zwerg · Vater Gimlis",
+        "general": "Óins jüngerer Bruder und stolzer Vater Gimlis aus der Ringgemeinschaft. Er ist in der Gemeinschaft geschickt im Feuermachen und in praktischen Angelegenheiten.",
+        "nuances": "Ein traditionsbewusster Zwerg mit markantem Bart und kräftiger Stimme. In Der Herr der Ringe erscheint er mit Gimli erneut bei Elronds Rat.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und erlangt Wohlstand und Ansehen im wiedererrichteten Königreich Erebor."
+      }
+    },
+    "character-dori": {
+      "en": {
+        "n": 40,
+        "title": "Dori",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Brother of Nori and Ori",
+        "general": "A strong, courteous Dwarf who is protective of Nori and Ori. One of the company's strongest members, he carries Bilbo on his back in the Misty Mountains.",
+        "nuances": "Compared with the other Dwarves, he is fastidious and concerned with courtesy and proper behaviour.",
+        "note": "He survives the Battle of Five Armies and settles in Erebor; little is recorded about his later life."
+      },
+      "de": {
+        "n": 40,
+        "title": "Dori",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Bruder von Nori und Ori",
+        "general": "Ein kräftiger, höflicher Zwerg, der Nori und Ori beschützt. Als einer der stärksten Gefährten trägt er Bilbo im Nebelgebirge auf dem Rücken.",
+        "nuances": "Im Vergleich zu anderen Zwergen ist er besonders gewissenhaft und legt Wert auf Höflichkeit und angemessenes Benehmen.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und lässt sich in Erebor nieder; über sein späteres Leben ist wenig überliefert."
+      }
+    },
+    "character-nori": {
+      "en": {
+        "n": 41,
+        "title": "Nori",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Brother of Dori and Ori",
+        "general": "A secretive, cunning and mischievous member of the company. The films suggest he may have been involved in questionable dealings, but he is loyal when it matters.",
+        "nuances": "The film adaptation gives him a distinctive three-pointed hairstyle and beard.",
+        "note": "He survives the Battle of Five Armies and shares in Erebor's restoration."
+      },
+      "de": {
+        "n": 41,
+        "title": "Nori",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Bruder von Dori und Ori",
+        "general": "Ein verschlossener, listiger und schelmischer Gefährte. Die Filme deuten an, dass er in fragwürdige Geschäfte verwickelt war, doch im entscheidenden Moment ist er loyal.",
+        "nuances": "In der Verfilmung fallen seine besondere dreizackige Frisur und sein Bart auf.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und erlebt den Wiederaufbau Erebors."
+      }
+    },
+    "character-ori": {
+      "en": {
+        "n": 42,
+        "title": "Ori",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Scribe and Dori's brother",
+        "general": "A gentle, artistic and sensitive Dwarf, portrayed in the films as young and skilled with a slingshot.",
+        "nuances": "His knitted scarf and journal give him a scholarly appearance in the films. His historical significance lies in the later records from Moria.",
+        "note": "He joins Balin's expedition to Moria and dies during the Orc siege after recording the colony's final days in the Book of Mazarbul. The Fellowship finds the book and his remains."
+      },
+      "de": {
+        "n": 42,
+        "title": "Ori",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Schreiber und Doris Bruder",
+        "general": "Ein sanfter, künstlerisch veranlagter und empfindsamer Zwerg, der in den Filmen als jung und geschickt mit der Schleuder dargestellt wird.",
+        "nuances": "Sein gestrickter Schal und sein Tagebuch verleihen ihm in den Filmen ein gelehrtes Erscheinungsbild. Seine eigentliche geschichtliche Bedeutung liegt in den späteren Aufzeichnungen aus Moria.",
+        "note": "Er schließt sich Balins Moria-Zug an und stirbt bei der Belagerung durch Orks, nachdem er die letzten Tage der Siedlung im Buch von Mazarbul festgehalten hat. Die Ringgemeinschaft findet das Buch und seine Überreste."
+      }
+    },
+    "character-bifur": {
+      "en": {
+        "n": 43,
+        "title": "Bifur",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Cousin of Bofur and Bombur",
+        "general": "A courageous and loyal warrior descended from the Dwarves of Moria, unlike several companions not of Durin's royal line.",
+        "nuances": "In the films a rusty Orc axe embedded in his forehead leaves him speaking primarily Khuzdul, the ancient Dwarvish language. The axe is not described in Tolkien's book.",
+        "note": "He survives the Battle of Five Armies and settles in restored Erebor."
+      },
+      "de": {
+        "n": 43,
+        "title": "Bifur",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Vetter von Bofur und Bombur",
+        "general": "Ein mutiger, treuer Krieger aus dem Volk der Zwerge Morias, der anders als einige Gefährten nicht aus Durins Königsgeschlecht stammt.",
+        "nuances": "In den Filmen steckt eine rostige Orkaxt in seiner Stirn, weshalb er hauptsächlich Khuzdul, die alte Zwergensprache, spricht. In Tolkiens Buch wird eine solche Axt nicht beschrieben.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und lässt sich im wiedererrichteten Erebor nieder."
+      }
+    },
+    "character-bofur": {
+      "en": {
+        "n": 44,
+        "title": "Bofur",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Cheerful warrior",
+        "general": "Bombur's brother and Bifur's cousin, a warm-hearted Dwarf who retains his optimism and good humour even in hardship. In the films he befriends and encourages Bilbo.",
+        "nuances": "He plays a clarinet in the book. His distinctive ear-flapped hat and mining tool make him a memorable supporting character in the films.",
+        "note": "He survives the Battle of Five Armies and settles in Erebor."
+      },
+      "de": {
+        "n": 44,
+        "title": "Bofur",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Fröhlicher Krieger",
+        "general": "Bomburs Bruder und Bifurs Vetter, ein warmherziger Zwerg, der auch in schwierigen Zeiten Optimismus und Humor bewahrt. In den Filmen freundet er sich mit Bilbo an und macht ihm Mut.",
+        "nuances": "Im Buch spielt er Klarinette. Seine markante Mütze mit Ohrenklappen und sein Bergbauwerkzeug machen ihn in den Filmen zu einer einprägsamen Nebenfigur.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und lässt sich in Erebor nieder."
+      }
+    },
+    "character-bombur": {
+      "en": {
+        "n": 45,
+        "title": "Bombur",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dwarf · Bofur's brother",
+        "general": "A good-natured, heavyset Dwarf who loves food and sleep. Falling into Mirkwood's enchanted stream and sleeping for days is a memorable episode of the quest.",
+        "nuances": "Because of his size he walks at the rear and often complains. In The Lord of the Rings he has grown so heavy that six young Dwarves must help him rise from his couch.",
+        "note": "He survives the Battle of Five Armies and lives in Erebor."
+      },
+      "de": {
+        "n": 45,
+        "title": "Bombur",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Zwerg · Bofurs Bruder",
+        "general": "Ein gutmütiger, beleibter Zwerg, der Essen und Schlaf liebt. Sein Sturz in den verzauberten Fluss des Düsterwaldes und der tagelange Schlaf sind eine unvergessliche Episode der Reise.",
+        "nuances": "Aufgrund seiner Körperfülle geht er am Ende der Gemeinschaft und klagt häufig. In Der Herr der Ringe ist er so schwer geworden, dass sechs junge Zwerge ihm beim Aufstehen von seinem Lager helfen müssen.",
+        "note": "Er überlebt die Schlacht der Fünf Heere und lebt in Erebor."
+      }
+    },
+    "character-bard-the-bowman": {
+      "en": {
+        "n": 46,
+        "title": "Bard the Bowman",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Man · Bowman of Lake-town and King of Dale",
+        "general": "A descendant of Girion, a stern but honourable guard and master archer of Lake-town. When Smaug attacks, he remains with the people and organises their resistance.",
+        "nuances": "A thrush relays the weakness in Smaug's armour learned by Bilbo. Bard uses his inherited Black Arrow to aim at the bare patch on the dragon's breast.",
+        "note": "He kills Smaug with one shot. After the Battle of Five Armies he rebuilds the ruined city of Dale and rules it as a just king."
+      },
+      "de": {
+        "n": 46,
+        "title": "Bard the Bowman",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mensch · Bogenschütze der Seestadt und König von Thal",
+        "general": "Ein Nachkomme Girions, ein streng wirkender, aber ehrenhafter Wächter und Meisterschütze der Seestadt. Als Smaug angreift, bleibt er bei den Menschen und organisiert ihren Widerstand.",
+        "nuances": "Eine Drossel übermittelt ihm die von Bilbo entdeckte Schwachstelle in Smaugs Panzer. Mit seinem ererbten Schwarzen Pfeil zielt Bard auf die ungeschützte Stelle an der Brust des Drachen.",
+        "note": "Er tötet Smaug mit einem einzigen Schuss. Nach der Schlacht der Fünf Heere baut er die zerstörte Stadt Thal wieder auf und herrscht als gerechter König."
+      }
+    },
+    "character-thranduil": {
+      "en": {
+        "n": 47,
+        "title": "Thranduil",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sindarin Elf · King of Mirkwood",
+        "general": "Legolas's father, the proud, guarded Elvenking of Mirkwood, formerly Greenwood. His people preserve traditions associated with Doriath, and he puts their safety first.",
+        "nuances": "He has a fondness for white gems and wears a woodland crown that varies with the season. Though reserved, he is a veteran of earlier conflicts against darkness.",
+        "note": "After the Battle of Five Armies he lays Orcrist on Thorin's tomb, setting aside their quarrel over treasure. During the War of the Ring he defends his woodland realm against forces from Dol Guldur."
+      },
+      "de": {
+        "n": 47,
+        "title": "Thranduil",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sindar-Elb · König des Düsterwaldes",
+        "general": "Legolas' Vater, der stolze, vorsichtige Elbenkönig des Düsterwaldes, einst Grünwald genannt. Sein Volk bewahrt Traditionen, die mit Doriath verbunden sind, und er stellt dessen Sicherheit an erste Stelle.",
+        "nuances": "Er liebt weiße Edelsteine und trägt eine der Jahreszeit entsprechende Waldkrone. Obwohl er distanziert wirkt, ist er ein Veteran früherer Kämpfe gegen die Finsternis.",
+        "note": "Nach der Schlacht der Fünf Heere legt er Orcrist auf Thorins Grab und beendet den Streit um den Schatz. Im Ringkrieg verteidigt er sein Waldreich gegen die Streitkräfte aus Dol Guldur."
+      }
+    },
+    "character-tauriel": {
+      "en": {
+        "n": 48,
+        "title": "Tauriel",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silvan Elf · Captain of the Mirkwood guard",
+        "general": "An agile, courageous captain of the woodland guard of Mirkwood, skilled with twin daggers and a bow.",
+        "nuances": "An important distinction: Tauriel does not appear in Tolkien's books. She is an original character created for Peter Jackson's Hobbit trilogy to expand the woodland realm's story and include a female warrior.",
+        "note": "In the films her love for Kíli and attempts to help him lead her to defy Thranduil. She witnesses Kíli's death at the end of the Battle of Five Armies and is overcome with grief."
+      },
+      "de": {
+        "n": 48,
+        "title": "Tauriel",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Waldelbin · Hauptfrau der Wache des Düsterwaldes",
+        "general": "Eine wendige, mutige Hauptfrau der Waldwache im Düsterwald, geschickt mit zwei Dolchen und dem Bogen.",
+        "nuances": "Wichtige Unterscheidung: Tauriel kommt in Tolkiens Büchern nicht vor. Sie wurde für Peter Jacksons Hobbit-Trilogie geschaffen, um die Geschichte des Waldreichs zu erweitern und eine Kriegerin einzuführen.",
+        "note": "In den Filmen widersetzt sie sich Thranduil aus Liebe zu Kíli und weil sie ihm helfen will. Am Ende der Schlacht der Fünf Heere erlebt sie Kílis Tod und wird von tiefer Trauer überwältigt."
+      }
     }
   }
 }
