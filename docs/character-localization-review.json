@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96, Middle-earth 111/111, Dune 92/92 and Black Clover 80/80 translated in EN/DE; Frieren and Delicious in Dungeon pending. Editorial and canon reconciliation pending.",
+  "scope": "Hogwarts 96/96, Middle-earth 111/111, Dune 92/92, Black Clover 80/80 and Frieren 48/48 translated in EN/DE; Delicious in Dungeon pending. Editorial and canon reconciliation pending.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -144,14 +144,15 @@
     "harry-potter",
     "lord-of-the-rings",
     "dune",
-    "black-clover"
+    "black-clover",
+    "frieren"
   ],
   "progress": {
     "harry-potter": 96,
     "lord-of-the-rings": 111,
     "dune": 92,
     "black-clover": 80,
-    "frieren": 24
+    "frieren": 48
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -203,5 +204,8 @@
   ],
   "frierenSet1Notes": [
     "Profiles 1–24 translated; qualified source claims where needed. Turkish reconciliation and independent canon QA pending."
+  ],
+  "frierenSet2Notes": [
+    "Profiles 25–48 translated; qualified claims concerning Ehre, Tot, Revolte, Solitär and Sword Village chief. Turkish source reconciliation and independent canon QA pending."
   ]
 }
