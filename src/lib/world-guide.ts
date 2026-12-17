@@ -1,4 +1,4 @@
-import {sheetProfilesForLocale,sheetProfile,shortCharacterSummary,hasSheetDetails} from "./character-sheet";
+import {sheetProfilesForLocale,sheetProfile,shortCharacterSummary,hasSheetDetails,characterDisplayTitle} from "./character-sheet";
 import {portraitFor} from "./universe-media";
 import {hogwartsArticleImages} from "./hogwarts-media";
 import {middleEarthPack} from "./middle-earth-pack";
@@ -114,9 +114,9 @@ export function guide(world:string,locale:Locale){
  for(const p of legacyCharacters){
  const source=data[i].find(r=>r.slug===p.read[0])??data[i][0];
  const sheet=sheetProfile(world,p.slug);
- data[i].push({...row(p.slug,2,0,sheet?.title??p.title,sheet?shortCharacterSummary(world,p.slug,locale):p.body,sheet&&hasSheetDetails(world,p.slug,locale)?"":p.more),image:portraitFor(world,p.slug)??(i===0&&source.image==="/images/universes/great-hall.webp"?hogwartsArticleImages.hogwarts:source.image)});
+ data[i].push({...row(p.slug,2,0,characterDisplayTitle(world,p.slug,locale)??p.title,sheet?shortCharacterSummary(world,p.slug,locale):p.body,sheet&&hasSheetDetails(world,p.slug,locale)?"":p.more),image:portraitFor(world,p.slug)??(i===0&&source.image==="/images/universes/great-hall.webp"?hogwartsArticleImages.hogwarts:source.image)});
  }
- for(const p of sheetProfilesForLocale(world,locale))if(!data[i].some(r=>r.slug===p.slug))data[i].push({...row(p.slug,2,0,p.title,shortCharacterSummary(world,p.slug,locale),""),image:portraitFor(world,p.slug)??data[i][0].image});
+ for(const p of sheetProfilesForLocale(world,locale))if(!data[i].some(r=>r.slug===p.slug))data[i].push({...row(p.slug,2,0,characterDisplayTitle(world,p.slug,locale)??p.title,shortCharacterSummary(world,p.slug,locale),""),image:portraitFor(world,p.slug)??data[i][0].image});
  // Apply only explicit article matches after individual character profiles have been created.
  // The uploaded characters cover is an encyclopedia illustration, not an individual portrait.
  if(i===0)for(const item of data[i])if(hogwartsArticleImages[item.slug])item.image=hogwartsArticleImages[item.slug];
