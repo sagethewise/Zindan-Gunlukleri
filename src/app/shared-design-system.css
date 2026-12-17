@@ -81,3 +81,8 @@ body .dd-realms-discovery .dd-page-head h1{font-size:clamp(32px,4vw,54px);line-h
 /* Shared editorial update status: theme-neutral, compact. */
 .dd-updated-label { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
 .dd-news-status { display: inline-flex; align-items: center; border: 1px solid currentColor; border-radius: 6px; padding: 2px 6px; font-size: 10px; line-height: 1.4; font-weight: 600; letter-spacing: .02em; text-transform: none; white-space: nowrap; }
+
+.dd-editorial-date-row { display:flex; align-items:center; justify-content:space-between; gap:6px 10px; flex-wrap:wrap; border-top:1px solid color-mix(in srgb,currentColor 14%,transparent); padding-top:9px; margin-top:8px; font-size:11px; line-height:1.5; }
+.dd-editorial-dates { display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:5px; margin-inline-start:auto; opacity:.72; font-variant-numeric:tabular-nums; }
+.dd-editorial-date-row .dd-news-status { color:#94600b; background:color-mix(in srgb,#d99a29 12%,transparent); border-color:color-mix(in srgb,#d99a29 45%,transparent); }
+.dark .dd-editorial-date-row .dd-news-status, [data-theme='dark'] .dd-editorial-date-row .dd-news-status { color:#efc477; }
