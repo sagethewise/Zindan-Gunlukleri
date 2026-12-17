@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts 96/96, Middle-earth 111/111 and Dune 92/92 complete in EN/DE; five alternative forms translated. Three anime worlds pending. Editorial qualifications and unresolved canon discrepancies need review.",
+  "scope": "Hogwarts 96/96, Middle-earth 111/111 and Dune 92/92 complete in EN/DE; five alternative forms translated. Three anime worlds pending. Editorial qualifications and unresolved canon discrepancies need review. Black Clover first eight EN/DE profiles translated; Turkish canon reconciliation pending.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -148,7 +148,8 @@
   "progress": {
     "harry-potter": 96,
     "lord-of-the-rings": 111,
-    "dune": 92
+    "dune": 92,
+    "black-clover": 8
   },
   "middleEarthEditorialNotes": [
     "Adjusted departure age wording, Sam's marriage chronology, Gimli's gift, Théoden's death and Déagol's discovery; removed literal light-speed claim."
@@ -185,5 +186,8 @@
   ],
   "duneSet6Notes": [
     "Qualified uncertain Malky, Tyekanik and Holtzman details; retained original vs screen distinctions; Turkish source requires reconciliation."
+  ],
+  "blackCloverSet1Notes": [
+    "Qualified Asta's role in defeating Lucifero, clarified Yuno's two grimoires, Noelle's allies, and Charmy's elf-possessed opponent. Turkish source reconciliation and canon verification pending."
   ]
 }
