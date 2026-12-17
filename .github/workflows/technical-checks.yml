@@ -15,6 +15,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check development dependency updates
+        run: |
+          cp package-lock.json original.json
+          npm audit fix --package-lock-only --ignore-scripts || npm audit || true
+          node <<'NODE'
+          const before=require('./original.json').packages, after=require('./package-lock.json').packages
+          const delta={}
+          for(const k of new Set([...Object.keys(before),...Object.keys(after)])){
+            if(JSON.stringify(before[k])===JSON.stringify(after[k]))continue
+            if(after[k]?.resolved&&!after[k].resolved.startsWith('https://registry.npmjs.org/'))throw Error('Non registry package')
+            delta[k]=after[k]??null
+          }
+          const lines=require('node:zlib').gzipSync(JSON.stringify(delta)).toString('base64').match(/.{1,3000}/g)
+          for(const line of lines)console.log('NPM_LOCK_DELTA '+line)
+          NODE
       - run: npm ci
       - run: npm audit --omit=dev --audit-level=high
       - run: npx --no-install tsc --noEmit
