@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "partial",
-  "scope": "Hogwarts sets 1–5, 80 complete EN/DE profiles. Remaining profiles pending. Targeted editorial adjustments; no comprehensive external canon verification.",
+  "scope": "Hogwarts sets 1–6, 96 complete EN/DE profiles. Remaining worlds pending. Targeted editorial adjustments; no comprehensive external canon verification.",
   "translated": [
     "character-harry",
     "character-hermione",
@@ -82,7 +82,23 @@
     "character-peeves",
     "character-the-fat-lady",
     "character-the-grey-lady",
-    "character-winky"
+    "character-winky",
+    "character-augusta-longbottom",
+    "character-nicolas-flamel",
+    "character-madam-pince",
+    "character-elphias-doge",
+    "character-lee-jordan",
+    "character-katie-bell",
+    "character-cormac-mclaggen",
+    "character-blaise-zabini",
+    "character-the-bloody-baron",
+    "character-the-fat-friar",
+    "character-frank-longbottom",
+    "character-alice-longbottom",
+    "character-arabella-figg",
+    "character-mundungus-fletcher",
+    "character-xenophilius-lovegood",
+    "character-tom-the-barkeep"
   ],
   "corrections": [
     "character-harry",
@@ -120,5 +136,11 @@
   ],
   "batch5EditorialNotes": [
     "Clarified Crouch imprisonment timeline, Stan's identity reveal, and Helena's contribution to Harry's search; removed inaccurate specificity about Karkaroff's testimony."
+  ],
+  "batch6EditorialNotes": [
+    "Corrected Dawlish's role, Flamel's portrayal, Lee Jordan's tarantula chronology, Figg's motivation; qualified unsupported Pince claim and omitted unconfirmed Xenophilius house."
+  ],
+  "completedWorlds": [
+    "harry-potter"
   ]
 }

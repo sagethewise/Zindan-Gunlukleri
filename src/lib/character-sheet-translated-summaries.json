@@ -319,6 +319,70 @@
     "character-winky": {
       "en": "A house-elf serving the Crouch family.",
       "de": "Ein Hauself im Dienst der Familie Crouch."
+    },
+    "character-augusta-longbottom": {
+      "en": "Neville's disciplined grandmother.",
+      "de": "Nevilles disziplinierte Großmutter."
+    },
+    "character-nicolas-flamel": {
+      "en": "A wizard renowned for his alchemical work.",
+      "de": "Ein Zauberer, der durch seine alchemistischen Arbeiten berühmt wurde."
+    },
+    "character-madam-pince": {
+      "en": "The meticulous librarian of Hogwarts.",
+      "de": "Die gewissenhafte Bibliothekarin von Hogwarts."
+    },
+    "character-elphias-doge": {
+      "en": "An old school friend of Dumbledore.",
+      "de": "Ein alter Schulfreund Dumbledores."
+    },
+    "character-lee-jordan": {
+      "en": "Hogwarts' witty Quidditch commentator.",
+      "de": "Der humorvolle Quidditch-Kommentator von Hogwarts."
+    },
+    "character-katie-bell": {
+      "en": "A talented Gryffindor Chaser.",
+      "de": "Eine begabte Jägerin von Gryffindor."
+    },
+    "character-cormac-mclaggen": {
+      "en": "A self-confident pupil interested in Quidditch.",
+      "de": "Ein selbstbewusster Schüler mit Interesse an Quidditch."
+    },
+    "character-blaise-zabini": {
+      "en": "A Slytherin pupil with an elitist attitude.",
+      "de": "Ein Slytherin-Schüler mit elitärer Haltung."
+    },
+    "character-the-bloody-baron": {
+      "en": "Slytherin's frightening house ghost.",
+      "de": "Der unheimliche Hausgeist von Slytherin."
+    },
+    "character-the-fat-friar": {
+      "en": "Hufflepuff's cheerful house ghost.",
+      "de": "Der fröhliche Hausgeist von Hufflepuff."
+    },
+    "character-frank-longbottom": {
+      "en": "An experienced Auror known for his courage.",
+      "de": "Ein erfahrener Auror, der für seinen Mut bekannt ist."
+    },
+    "character-alice-longbottom": {
+      "en": "A respected and talented Auror.",
+      "de": "Eine angesehene und begabte Aurorin."
+    },
+    "character-arabella-figg": {
+      "en": "The cat-loving neighbour of Privet Drive.",
+      "de": "Die katzenliebende Nachbarin des Ligusterwegs."
+    },
+    "character-mundungus-fletcher": {
+      "en": "A wizard familiar with the criminal underworld.",
+      "de": "Ein Zauberer mit guten Kontakten zur Unterwelt."
+    },
+    "character-xenophilius-lovegood": {
+      "en": "Luna's open-minded father and magazine editor.",
+      "de": "Lunas aufgeschlossener Vater und Zeitschriftenherausgeber."
+    },
+    "character-tom-the-barkeep": {
+      "en": "The friendly innkeeper of the Leaky Cauldron.",
+      "de": "Der freundliche Wirt des Tropfenden Kessels."
     }
   }
 }

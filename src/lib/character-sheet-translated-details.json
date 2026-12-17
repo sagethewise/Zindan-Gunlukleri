@@ -1919,6 +1919,390 @@
         "nuances": "Bei der Quidditch-Weltmeisterschaft im vierten Buch hält sie trotz ihrer Höhenangst einen Sitzplatz für ihren Herrn frei. Im Buch spielt sie eine bedeutende Rolle, in der Verfilmung fehlt sie.",
         "note": "Während sie heimlich Barty Crouch junior beaufsichtigt, beschwört er mit Harrys Zauberstab das Dunkle Mal, und sie wird dafür verantwortlich gemacht. Crouch senior entlässt sie, indem er ihr Kleidung gibt. In der Hogwarts-Küche kämpft sie mit ihrer Butterbierabhängigkeit und versucht, sich mit Dobbys Hilfe zu erholen."
       }
+    },
+    "character-augusta-longbottom": {
+      "en": {
+        "n": 81,
+        "title": "Augusta Longbottom",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Neville's grandmother · Powerful witch",
+        "general": "The traditional, disciplined and proud witch who raises Neville Longbottom, recognisable by the stuffed vulture on her hat and her red handbag.",
+        "nuances": "For years she expects Neville to become a powerful Auror like his father Frank and burdens him with high expectations. Over time she learns to appreciate his own courage and qualities.",
+        "note": "When Auror Dawlish comes to arrest her in the seventh year, she puts him in hospital and escapes despite her age. She joins the Battle of Hogwarts, proud that her grandson is fighting Voldemort."
+      },
+      "de": {
+        "n": 81,
+        "title": "Augusta Longbottom",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Nevilles Großmutter · Mächtige Hexe",
+        "general": "Die traditionsbewusste, disziplinierte und stolze Hexe, die Neville Longbottom großzieht. Sie ist an dem ausgestopften Geier auf ihrem Hut und ihrer roten Handtasche zu erkennen.",
+        "nuances": "Jahrelang erwartet sie, dass Neville wie sein Vater Frank ein mächtiger Auror wird, und belastet ihn mit hohen Erwartungen. Mit der Zeit lernt sie, seinen eigenen Mut und seine Qualitäten zu schätzen.",
+        "note": "Als der Auror Dawlish sie im siebten Jahr verhaften will, bringt sie ihn trotz ihres Alters ins Krankenhaus und entkommt. Sie nimmt an der Schlacht von Hogwarts teil, stolz darauf, dass ihr Enkel gegen Voldemort kämpft."
+      }
+    },
+    "character-nicolas-flamel": {
+      "en": {
+        "n": 82,
+        "title": "Nicolas Flamel",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Renowned alchemist · Creator of the Philosopher's Stone",
+        "general": "Inspired by the historical French writer associated with alchemy, Flamel is Albus Dumbledore's former collaborator and the only known maker of the Philosopher's Stone. He and his wife Perenelle live for more than six hundred years.",
+        "nuances": "His role in the first book establishes the series' central theme of immortality. He also appears in the Fantastic Beasts film series as an elderly alchemist.",
+        "note": "At the end of the first book he agrees with Dumbledore to destroy the Stone so that Voldemort cannot obtain it. This decision means that he and his wife can prepare for a peaceful death."
+      },
+      "de": {
+        "n": 82,
+        "title": "Nicolas Flamel",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Berühmter Alchemist · Schöpfer des Steins der Weisen",
+        "general": "Die Figur ist vom historischen französischen Schreiber inspiriert, der mit Alchemie in Verbindung gebracht wird. Flamel ist ein früherer Mitarbeiter Albus Dumbledores und der einzige bekannte Hersteller des Steins der Weisen. Er und seine Frau Perenelle leben über sechshundert Jahre.",
+        "nuances": "Seine Rolle im ersten Buch begründet das zentrale Motiv der Unsterblichkeit in der Reihe. In der Filmreihe Phantastische Tierwesen erscheint er ebenfalls als alter Alchemist.",
+        "note": "Am Ende des ersten Buches vereinbart er mit Dumbledore, den Stein zu zerstören, damit Voldemort ihn nicht erlangen kann. Dadurch können er und seine Frau sich auf einen friedlichen Tod vorbereiten."
+      }
+    },
+    "character-madam-pince": {
+      "en": {
+        "n": 83,
+        "title": "Madam Pince",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Librarian (Irma Pince)",
+        "general": "The stern, thin, hawk-eyed librarian of Hogwarts, who guards her books jealously. At the first sign of damage she chases pupils away with enchanted objects or severe warnings.",
+        "nuances": "She has a quiet rapport with Filch, prompting fan speculation about a closer friendship. She cannot tolerate pupils folding book pages or bringing food near the library's books.",
+        "note": "Her concern for the library's safety is a defining trait. The claim that she specifically maintained the Restricted Section during Voldemort's rule is not established in detail by the novels."
+      },
+      "de": {
+        "n": 83,
+        "title": "Madam Pince",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hogwarts · Bibliothekarin (Irma Pince)",
+        "general": "Die strenge, hagere, scharfäugige Bibliothekarin von Hogwarts hütet ihre Bücher eifersüchtig. Beim geringsten Anzeichen einer Beschädigung vertreibt sie Schüler mit verzauberten Gegenständen oder strengen Ermahnungen.",
+        "nuances": "Mit Filch verbindet sie ein stilles Einvernehmen, das unter Fans Spekulationen über eine engere Freundschaft auslöst. Umgeknickte Buchseiten oder Essen in der Nähe ihrer Bücher duldet sie nicht.",
+        "note": "Die Sorge um die Sicherheit der Bibliothek ist ein prägender Charakterzug. Dass sie während Voldemorts Herrschaft ausdrücklich die Verbotene Abteilung in Ordnung hielt, wird in den Romanen nicht näher belegt."
+      }
+    },
+    "character-elphias-doge": {
+      "en": {
+        "n": 84,
+        "title": "Elphias Doge",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Order of the Phoenix · Jurist and writer",
+        "general": "One of Albus Dumbledore's earliest and most loyal school friends. With his wheezy voice and elderly but kindly manner, he attends meetings of the Order.",
+        "nuances": "After contracting dragon pox as a young boy, he is shunned by other pupils until Dumbledore offers him friendship. He never forgets that kindness.",
+        "note": "In the seventh book he writes a heartfelt obituary defending Dumbledore in the Daily Prophet and tries to protect his friend's legacy against Rita Skeeter's allegations."
+      },
+      "de": {
+        "n": 84,
+        "title": "Elphias Doge",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Orden des Phönix · Jurist und Autor",
+        "general": "Einer von Albus Dumbledores frühesten und treuesten Schulfreunden. Mit seiner keuchenden Stimme und seinem betagten, aber freundlichen Auftreten nimmt er an Treffen des Ordens teil.",
+        "nuances": "Nachdem er als Junge an Drachenpocken erkrankt ist, meiden ihn andere Schüler, bis Dumbledore ihm Freundschaft anbietet. Diese Freundlichkeit vergisst er nie.",
+        "note": "Im siebten Buch schreibt er im Tagespropheten einen bewegenden Nachruf zu Dumbledores Verteidigung und versucht, das Vermächtnis seines Freundes gegen Rita Kimmkorns Behauptungen zu schützen."
+      }
+    },
+    "character-lee-jordan": {
+      "en": {
+        "n": 85,
+        "title": "Lee Jordan",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditch commentator",
+        "general": "Fred and George Weasley's closest friend, a dreadlocked, witty commentator famous for his partisan coverage of Hogwarts Quidditch matches. His commentary regularly earns McGonagall's reprimands.",
+        "nuances": "At the beginning of Harry's first school year he is seen showing off a large tarantula. Alongside the twins he takes an active part in pranks and rule-breaking.",
+        "note": "In the seventh book he hosts the clandestine resistance radio programme Potterwatch under the code name River, bringing reliable news and hope to the magical world under Voldemort's regime."
+      },
+      "de": {
+        "n": 85,
+        "title": "Lee Jordan",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditch-Kommentator",
+        "general": "Fred und George Weasleys engster Freund, ein witziger Kommentator mit Dreadlocks, berühmt für seine parteiische Berichterstattung bei Hogwarts-Quidditchspielen. Seine Kommentare bringen ihm regelmäßig McGonagalls Ermahnungen ein.",
+        "nuances": "Zu Beginn von Harrys erstem Schuljahr zeigt er eine große Tarantel herum. Gemeinsam mit den Zwillingen beteiligt er sich aktiv an Streichen und Regelverstößen.",
+        "note": "Im siebten Buch moderiert er unter dem Decknamen River die geheime Widerstandssendung Potterwatch und bringt der magischen Welt unter Voldemorts Herrschaft verlässliche Nachrichten und Hoffnung."
+      }
+    },
+    "character-katie-bell": {
+      "en": {
+        "n": 86,
+        "title": "Katie Bell",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditch Chaser",
+        "general": "A talented pupil who forms Gryffindor's renowned Chaser trio with Angelina Johnson and Alicia Spinnet. She is also a reliable member of Dumbledore's Army.",
+        "nuances": "She is one of the team's most consistent players during her school years and firmly supports Harry during his time as captain.",
+        "note": "Returning from Hogsmeade in the sixth year, she touches a cursed opal necklace given to her by Madam Rosmerta under the Imperius Curse. A tiny hole in her glove allows it to touch her bare skin, and she spends months receiving treatment at St Mungo's."
+      },
+      "de": {
+        "n": 86,
+        "title": "Katie Bell",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditch-Jägerin",
+        "general": "Eine begabte Schülerin, die mit Angelina Johnson und Alicia Spinnet Gryffindors berühmtes Jägerinnen-Trio bildet. Sie ist auch ein verlässliches Mitglied von Dumbledores Armee.",
+        "nuances": "Während ihrer Schulzeit gehört sie zu den beständigsten Spielerinnen der Mannschaft und unterstützt Harry während seiner Zeit als Kapitän entschieden.",
+        "note": "Auf dem Rückweg aus Hogsmeade im sechsten Schuljahr berührt sie eine verfluchte Opalkette, die ihr Madam Rosmerta unter dem Imperius-Fluch gegeben hat. Durch ein winziges Loch im Handschuh kommt die Kette mit ihrer Haut in Berührung, sodass sie monatelang in St. Mungo behandelt werden muss."
+      }
+    },
+    "character-cormac-mclaggen": {
+      "en": {
+        "n": 87,
+        "title": "Cormac McLaggen",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Arrogant pupil and Keeper",
+        "general": "A highly self-confident Gryffindor pupil and Slug Club member who boasts about his well-connected uncle. He competes with Ron for the Quidditch Keeper position in Harry's sixth year.",
+        "nuances": "Though reasonably skilled, his bossiness and conviction that he knows everything cause serious problems for the team. During one match he accidentally knocks Harry unconscious with a Beater's bat and Bludger.",
+        "note": "Hermione invites him to Slughorn's Christmas party to make Ron jealous. She spends much of the evening avoiding him and escaping his attempts to get her under the mistletoe."
+      },
+      "de": {
+        "n": 87,
+        "title": "Cormac McLaggen",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Arroganter Schüler und Hüter",
+        "general": "Ein überaus selbstbewusster Gryffindor-Schüler und Mitglied des Slug-Clubs, der mit seinem einflussreichen Onkel prahlt. In Harrys sechstem Schuljahr konkurriert er mit Ron um die Position des Hüters.",
+        "nuances": "Obwohl er durchaus geschickt ist, verursacht er durch seine rechthaberische und befehlende Art erhebliche Probleme in der Mannschaft. Bei einem Spiel schlägt er Harry versehentlich mit einem Treiberschläger und Klatscher bewusstlos.",
+        "note": "Hermine lädt ihn zu Slughorns Weihnachtsfeier ein, um Ron eifersüchtig zu machen. Einen großen Teil des Abends verbringt sie damit, ihm und seinen Versuchen auszuweichen, sie unter den Mistelzweig zu bringen."
+      }
+    },
+    "character-blaise-zabini": {
+      "en": {
+        "n": 88,
+        "title": "Blaise Zabini",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Slytherin · Aloof and elitist pupil",
+        "general": "A tall, handsome and extremely arrogant Slytherin who looks down on those outside his elite social circle. His family's standing earns him a place in the Slug Club.",
+        "nuances": "His mother is a celebrated witch who has married seven times, inheriting considerable fortunes after her husbands' mysterious deaths.",
+        "note": "He is less blindly devoted to Malfoy than Crabbe and Goyle. In the film adaptation he appears in the Room of Requirement scene in place of Crabbe."
+      },
+      "de": {
+        "n": 88,
+        "title": "Blaise Zabini",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Slytherin · Distanziert und elitär",
+        "general": "Ein großer, gut aussehender und äußerst arroganter Slytherin-Schüler, der Menschen außerhalb seines elitären Umfelds geringschätzt. Das Ansehen seiner Familie verschafft ihm einen Platz im Slug-Club.",
+        "nuances": "Seine Mutter ist eine berühmte Hexe, die siebenmal geheiratet und nach dem mysteriösen Tod ihrer Ehemänner jeweils beträchtliche Vermögen geerbt hat.",
+        "note": "Er folgt Malfoy weniger blind als Crabbe und Goyle. In der Verfilmung erscheint er an Crabbes Stelle in der Szene im Raum der Wünsche."
+      }
+    },
+    "character-the-bloody-baron": {
+      "en": {
+        "n": 89,
+        "title": "The Bloody Baron",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · House ghost",
+        "general": "The frightening, hollow-eyed Slytherin ghost, marked by silvery bloodstains and chains. He is the one figure at Hogwarts whom even Peeves fears and respects.",
+        "nuances": "The origin of his bloodstains and the reason for his chains remain a mystery in school legends for centuries.",
+        "note": "He was a nobleman hopelessly in love with Helena Ravenclaw, the Grey Lady. Rowena Ravenclaw sends him to Albania to retrieve her daughter. When Helena refuses, he kills her in anger, then takes his own life in remorse. He wears chains as penance."
+      },
+      "de": {
+        "n": 89,
+        "title": "The Bloody Baron",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Hausgeist",
+        "general": "Der furchteinflößende Slytherin-Geist mit leerem Blick, silbrigen Blutflecken und Ketten. Er ist die einzige Gestalt in Hogwarts, vor der selbst Peeves Angst und Respekt hat.",
+        "nuances": "Die Herkunft seiner Blutflecken und der Grund für seine Ketten bleiben jahrhundertelang ein Rätsel in den Schullegenden.",
+        "note": "Er war ein Adliger, der hoffnungslos in Helena Ravenclaw, die Graue Dame, verliebt war. Rowena Ravenclaw schickt ihn nach Albanien, um ihre Tochter zurückzuholen. Als Helena sich weigert, tötet er sie im Zorn und nimmt sich aus Reue das Leben. Die Ketten trägt er als Buße."
+      }
+    },
+    "character-the-fat-friar": {
+      "en": {
+        "n": 90,
+        "title": "The Fat Friar",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hufflepuff · House ghost",
+        "general": "The cheerful, plump and forgiving Hufflepuff ghost. Unlike many of the other ghosts, he is kind enough to argue that even Peeves deserves another chance.",
+        "nuances": "He enjoys encouraging pupils and embodies Hufflepuff's inclusive and peaceful character.",
+        "note": "As a medieval cleric, he attracted the suspicion of church leaders by magically curing people, including curing pox with a touch of his wand. He was executed."
+      },
+      "de": {
+        "n": 90,
+        "title": "The Fat Friar",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hufflepuff · Hausgeist",
+        "general": "Der fröhliche, rundliche und nachsichtige Hufflepuff-Geist. Anders als viele andere Geister ist er so gutmütig, dass er selbst Peeves eine weitere Chance zugestehen möchte.",
+        "nuances": "Er macht Schülern gerne Mut und verkörpert den offenen und friedlichen Charakter Hufflepuffs.",
+        "note": "Als mittelalterlicher Geistlicher erregte er das Misstrauen kirchlicher Vorgesetzter, weil er Menschen mit Magie heilte, unter anderem Pocken durch eine Berührung mit seinem Zauberstab. Er wurde hingerichtet."
+      }
+    },
+    "character-frank-longbottom": {
+      "en": {
+        "n": 91,
+        "title": "Frank Longbottom",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former Auror · Order of the Phoenix member",
+        "general": "Neville Longbottom's father, an exceptionally capable and courageous Auror. He and his wife Alice earn considerable respect by defying Voldemort three times and surviving.",
+        "nuances": "His family is one of two, alongside the Potters, whose child could fulfil the prophecy concerning Voldemort's rival.",
+        "note": "Shortly after Voldemort's first downfall, Bellatrix Lestrange, Rodolphus and Rabastan Lestrange and Barty Crouch Jr torture him with the Cruciatus Curse, causing lasting psychological injury. He lives in a long-term ward at St Mungo's."
+      },
+      "de": {
+        "n": 91,
+        "title": "Frank Longbottom",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemaliger Auror · Mitglied des Ordens des Phönix",
+        "general": "Neville Longbottoms Vater ist ein außerordentlich fähiger und mutiger Auror. Zusammen mit seiner Frau Alice erwirbt er großen Respekt, indem beide Voldemort dreimal trotzen und überleben.",
+        "nuances": "Seine Familie ist neben den Potters eine von zwei Familien, deren Kind die Prophezeiung über Voldemorts Rivalen erfüllen könnte.",
+        "note": "Kurz nach Voldemorts erstem Sturz foltern Bellatrix Lestrange, Rodolphus und Rabastan Lestrange sowie Barty Crouch junior ihn mit dem Cruciatus-Fluch und verursachen bleibende psychische Schäden. Er lebt auf einer Langzeitstation in St. Mungo."
+      }
+    },
+    "character-alice-longbottom": {
+      "en": {
+        "n": 92,
+        "title": "Alice Longbottom",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former Auror · Order of the Phoenix member",
+        "general": "Neville's mother and Frank's wife, a respected Auror as capable as her husband. She belongs to the original generation of the Order of the Phoenix.",
+        "nuances": "Her bond with Neville is shown in a moving hospital scene: she quietly gives him empty Drooble's sweet wrappers, which he treasures.",
+        "note": "Tortured alongside her husband by Bellatrix and her associates in their search for Voldemort, she suffers lasting psychological damage and never fully recovers."
+      },
+      "de": {
+        "n": 92,
+        "title": "Alice Longbottom",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemalige Aurorin · Mitglied des Ordens des Phönix",
+        "general": "Nevilles Mutter und Franks Ehefrau ist eine angesehene Aurorin, die ihrem Mann an Fähigkeiten nicht nachsteht. Sie gehört der ursprünglichen Generation des Ordens des Phönix an.",
+        "nuances": "Ihre Verbindung zu Neville zeigt sich in einer bewegenden Krankenhausszene: Sie reicht ihm heimlich leere Droobles-Bonbonpapiere, die er sorgsam aufbewahrt.",
+        "note": "Bellatrix und ihre Verbündeten foltern sie und ihren Mann auf der Suche nach Voldemort. Sie erleidet bleibende psychische Schäden und erholt sich nie vollständig."
+      }
+    },
+    "character-arabella-figg": {
+      "en": {
+        "n": 93,
+        "title": "Arabella Figg",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Squib · Order of the Phoenix observer",
+        "general": "An elderly neighbour near Privet Drive whose home smells of cats and cabbage. During Harry's childhood, the Dursleys frequently leave him in her care when they go away.",
+        "nuances": "She deliberately makes his visits dull so the Dursleys will continue to send him to her while she watches over him for Dumbledore. Her cats, including Mr Tibbles, Snowy, Mr Paws and Tufty, include part-Kneazles.",
+        "note": "At the beginning of the fifth book she reveals her connection to the magical world. Although she is a Squib and cannot perform magic, she courageously testifies for Harry before the Ministry after the Dementor attack."
+      },
+      "de": {
+        "n": 93,
+        "title": "Arabella Figg",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Squib · Beobachterin des Ordens des Phönix",
+        "general": "Eine ältere Nachbarin in der Nähe des Ligusterwegs, deren Haus nach Katzen und Kohl riecht. In Harrys Kindheit geben ihn die Dursleys oft in ihre Obhut, wenn sie verreisen.",
+        "nuances": "Sie gestaltet seine Besuche bewusst langweilig, damit die Dursleys ihn weiterhin zu ihr schicken, während sie für Dumbledore über ihn wacht. Unter ihren Katzen, darunter Mr Tibbles, Snowy, Mr Paws und Tufty, befinden sich Halb-Kniesel.",
+        "note": "Zu Beginn des fünften Buches offenbart sie ihre Verbindung zur magischen Welt. Obwohl sie als Squib nicht zaubern kann, sagt sie nach dem Dementorenangriff mutig vor dem Ministerium für Harry aus."
+      }
+    },
+    "character-mundungus-fletcher": {
+      "en": {
+        "n": 94,
+        "title": "Mundungus Fletcher",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Order of the Phoenix · Thief and informant",
+        "general": "An unkempt man smelling of tobacco and alcohol who makes a living from petty theft. Dumbledore employs him as an informant because of his underworld connections.",
+        "nuances": "Dumbledore once rescued him from serious trouble, leaving Mundungus indebted to him. Even so, he does not resist opportunities to sell stolen cauldrons.",
+        "note": "In Harry's fifth year he abandons his guard duty for profit, leaving Harry vulnerable to Dementors. After Sirius's death, he steals possessions from Grimmauld Place, including Slytherin's locket Horcrux, which he subsequently gives Umbridge as a bribe."
+      },
+      "de": {
+        "n": 94,
+        "title": "Mundungus Fletcher",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Orden des Phönix · Dieb und Informant",
+        "general": "Ein ungepflegter, nach Tabak und Alkohol riechender Mann, der von kleinen Diebstählen lebt. Dumbledore setzt ihn aufgrund seiner Unterweltkontakte als Informanten ein.",
+        "nuances": "Dumbledore rettete ihn einmal aus ernsthaften Schwierigkeiten, weshalb Mundungus ihm etwas schuldet. Dennoch lässt er sich Gelegenheiten zum Verkauf gestohlener Kessel nicht entgehen.",
+        "note": "In Harrys fünftem Schuljahr verlässt er aus Gewinnstreben seinen Wachposten und lässt Harry den Dementoren schutzlos ausgeliefert. Nach Sirius' Tod stiehlt er Gegenstände aus dem Grimmauldplatz, darunter Slytherins Medaillon-Horkrux, den er später Umbridge als Bestechung überlässt."
+      }
+    },
+    "character-xenophilius-lovegood": {
+      "en": {
+        "n": 95,
+        "title": "Xenophilius Lovegood",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Editor of The Quibbler",
+        "general": "Luna Lovegood's eccentric, open-minded father, known for his bright yellow clothes, unusual theories and deep affection for his daughter. He runs the independent magazine The Quibbler.",
+        "nuances": "In the fifth year, while mainstream newspapers smear Harry, he bravely publishes Harry's account of Voldemort's return, helping shift public opinion.",
+        "note": "In the seventh year the Death Eaters abduct Luna. Desperate, he invites Harry, Ron and Hermione into his home and attempts to hand them over to the authorities. Before doing so he tells them the story of the Deathly Hallows, providing an important clue."
+      },
+      "de": {
+        "n": 95,
+        "title": "Xenophilius Lovegood",
+        "set": 6,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Herausgeber des Klitterers",
+        "general": "Luna Lovegoods exzentrischer, aufgeschlossener Vater ist für seine leuchtend gelben Kleider, ungewöhnlichen Theorien und tiefe Liebe zu seiner Tochter bekannt. Er leitet die unabhängige Zeitschrift Der Klitterer.",
+        "nuances": "Im fünften Schuljahr, als die etablierten Zeitungen Harry verleumden, veröffentlicht er mutig Harrys Bericht über Voldemorts Rückkehr und trägt damit zu einem Umschwung der öffentlichen Meinung bei.",
+        "note": "Im siebten Jahr entführen die Todesser Luna. Verzweifelt lädt er Harry, Ron und Hermine zu sich ein und versucht, sie den Behörden auszuliefern. Zuvor erzählt er ihnen die Geschichte der Heiligtümer des Todes und liefert damit einen wichtigen Hinweis."
+      }
+    },
+    "character-tom-the-barkeep": {
+      "en": {
+        "n": 96,
+        "title": "Tom the Barkeep",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Leaky Cauldron · Innkeeper",
+        "general": "The elderly, toothless but very friendly innkeeper of the historic Leaky Cauldron, which connects Muggle London with Diagon Alley.",
+        "nuances": "The films portray him differently: he is welcoming and fairly conventional in the first film, but considerably more eccentric and hunched in the third.",
+        "note": "After Harry accidentally inflates Aunt Marge in the third year, Tom welcomes him at the inn, where he meets Minister Fudge and spends several weeks in safety."
+      },
+      "de": {
+        "n": 96,
+        "title": "Tom the Barkeep",
+        "set": 6,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Tropfender Kessel · Wirt",
+        "general": "Der alte, zahnlose, aber ausgesprochen freundliche Wirt des historischen Tropfenden Kessels, der das London der Muggel mit der Winkelgasse verbindet.",
+        "nuances": "Die Filme stellen ihn unterschiedlich dar: Im ersten Film erscheint er herzlich und eher unauffällig, im dritten deutlich exzentrischer und gebeugter.",
+        "note": "Nachdem Harry im dritten Schuljahr versehentlich Tante Magda aufgeblasen hat, nimmt Tom ihn im Gasthaus auf. Dort trifft Harry Minister Fudge und verbringt einige Wochen in Sicherheit."
+      }
     }
   }
 }

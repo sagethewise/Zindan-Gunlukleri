@@ -887,7 +887,7 @@
       "role": "Neville'in Babaannesi • Güçlü Cadı",
       "general": "Neville Longbottom'ı büyüten, gelenekçi, disiplinli ve son derece gururlu büyücü büyükanne. Şapkasının tepesindeki doldurulmuş akbaba ve kırmızı el çantasıyla tanınır.",
       "nuances": "Uzun yıllar torununun babası Frank gibi güçlü bir Seherbaz olmasını beklemiş ve onu bu yüksek beklentilerle biraz ezmiştir; ancak zamanla Neville'in kendi cesaretini ve değerini takdir etmeye başlar.",
-      "note": "Yedinci yılda Ölüm Yiyen Dawlish onu tutuklamaya geldiğinde yaşlı hâline rağmen onu hastanelik edip kaçar ve Hogwarts Savaşı'na katılarak 'Benim torunum Voldemort'a karşı savaşıyor!' diye gururla savaşır.",
+      "note": "Yedinci yılda Seherbaz Dawlish onu tutuklamaya geldiğinde yaşlı hâline rağmen onu hastanelik edip kaçar ve Hogwarts Savaşı'na katılarak 'Benim torunum Voldemort'a karşı savaşıyor!' diye gururla savaşır.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -896,8 +896,8 @@
       "title": "Nicolas Flamel",
       "set": 6,
       "role": "Ünlü Simyacı • Felsefe Taşı'nın Yaratıcısı",
-      "general": "Gerçek tarihteki 14. yüzyıl Fransız yazar ve simyacısından uyarlanan, Albus Dumbledore'un eski ortağı ve Felsefe Taşı'nın tek bilinen üreticisi. Eşi Perenelle ile birlikte 600 yılı aşkın süre yaşamıştır.",
-      "nuances": "Yalnızca birinci kitapta adı geçse de tüm serinin temel ölümsüzlük temasına zemin hazırlar; ayrıca Fantastik Canavarlar filmlerinde de genç/yaşlı hâliyle görünmüştür.",
+      "general": "Gerçek tarihte simya ile ilişkilendirilen Fransız kâtipten uyarlanan, Albus Dumbledore'un eski ortağı ve Felsefe Taşı'nın tek bilinen üreticisi. Eşi Perenelle ile birlikte 600 yılı aşkın süre yaşamıştır.",
+      "nuances": "Yalnızca birinci kitapta adı geçse de tüm serinin temel ölümsüzlük temasına zemin hazırlar; ayrıca Fantastik Canavarlar filmlerinde de yaşlı bir simyacı olarak görünmüştür.",
       "note": "Birinci kitabın sonunda taşın Voldemort'un eline geçmemesi için Dumbledore ile konuşarak Felsefe Taşı'nın yok edilmesini kabul eder; bu karar onun ve eşinin huzurlu bir şekilde ölmesi anlamına gelir.",
       "sourceSpoiler": true,
       "variants": []
@@ -909,7 +909,7 @@
       "role": "Hogwarts • Kütüphaneci (Irma Pince)",
       "general": "Hogwarts Kütüphanesi'nin kitaplarına gözü gibi bakan, katı, zayıf ve şahin bakışlı sorumlusu. Kitaplara zarar verildiğini hissettiği an öğrencileri büyülü bir tüyle ya da sert uyarılarla kovalar.",
       "nuances": "Filch ile arasında sessiz ama yakın bir anlaşma vardır; bazı hayran teorileri ikisinin gizli bir dostluk kurduğuna işaret eder. Kütüphane kitaplarını kıvıran veya yemekle yaklaşan öğrencilere tahammülü yoktur.",
-      "note": "Kitaplarının güvenliği konusunda öylesine titizdir ki Voldemort dönemindeki karmaşada bile Yasak Bölüm'ün düzenini korumaya çalışmıştır.",
+      "note": "Kütüphanenin güvenliği konusundaki titizliği belirgin bir karakter özelliğidir. Voldemort döneminde özellikle Yasak Bölüm'ün düzenini koruduğu iddiası romanlarda ayrıntılı biçimde doğrulanmaz.",
       "sourceSpoiler": false,
       "variants": []
     },
@@ -930,7 +930,7 @@
       "set": 6,
       "role": "Gryffindor • Quidditch Spikeri",
       "general": "Fred ve George Weasley'nin en yakın arkadaşı; rasta saçlı, esprili ve taraf tutmasıyla ünlü Hogwarts Quidditch maçı spikeri. Maç anlatımları McGonagall'ın sürekli uyarılarına konu olur.",
-      "nuances": "Üçüncü yılda dev bir tarantulayı okulda gezdirmesiyle bilinir; ikizlerle birlikte şaka ve kural bozma işlerinde aktif rol almıştır.",
+      "nuances": "Harry'nin ilk okul yılının başında dev bir tarantulayı okulda gezdirmesiyle bilinir; ikizlerle birlikte şaka ve kural bozma işlerinde aktif rol almıştır.",
       "note": "Yedinci kitapta 'Potterwatch' adlı gizli direniş radyo programını 'River' (Nehir) kod adıyla sunarak büyücü dünyasına Voldemort rejimine karşı gerçek haberleri ve umudu ulaştırır.",
       "sourceSpoiler": true,
       "variants": []
@@ -1018,7 +1018,7 @@
       "set": 6,
       "role": "Kofti (Squib) • Zümrüdüanka Yoldaşlığı Casusu",
       "general": "Privet Drive'da yaşayan, evinde kedi ve lahana kokusu eksik olmayan yaşlı komşu teyze. Harry çocukluğunda Dursley'ler tatile çıktığında sık sık ona emanet edilir.",
-      "nuances": "Harry'nin kedilerden ve yaşlı teyzenin sıkıcı albümlerinden kurtulabilmesi için Dumbledore'un talimatıyla kasten 'eğlencesiz' davranmıştır. Aslında Mr. Tibbles, Snowy, Mr. Paws ve Tufty adlı kedilerinin bir kısmı yarı-Kneazle'dır.",
+      "nuances": "Dursley'lerin Harry'yi kendisine bırakmaya devam etmesi için ziyaretleri kasıtlı olarak sıkıcı hâle getirmiş, bu sırada Dumbledore adına onu gözetmiştir. Aslında Mr. Tibbles, Snowy, Mr. Paws ve Tufty adlı kedilerinin bir kısmı yarı-Kneazle'dır.",
       "note": "Beşinci kitabın başında büyülü bir dünyaya ait olduğunu ilk kez açıklar ve büyü yapamayan bir Kofti (Squib) olmasına rağmen Harry'yi Ruh Emici saldırısı davasında Bakanlık önünde cesurca savunur.",
       "sourceSpoiler": false,
       "variants": []
@@ -1038,7 +1038,7 @@
       "n": 95,
       "title": "Xenophilius Lovegood",
       "set": 6,
-      "role": "Ravenclaw • 'Dırdırcı' Dergisi Editörü",
+      "role": "'Dırdırcı' Dergisi Editörü",
       "general": "Luna Lovegood'un eksantrik ve açık fikirli babası; uçuk sarı kıyafetleri, ilginç teorileri ve kızına duyduğu derin sevgiyle bilinir. 'Dırdırcı' (The Quibbler) adlı bağımsız dergiyi yönetir.",
       "nuances": "Beşinci yılda ana akım medya Harry'yi karalarken Harry'nin Voldemort röportajını cesurca yayınlayarak kamuoyunda önemli bir kırılma yaratır.",
       "note": "Yedinci yılda kızı Luna Ölüm Yiyenler tarafından kaçırıldığı için çaresizce Harry, Ron ve Hermione'yi evine çağırıp Bakanlık yetkililerine ihbar etmek zorunda kalır; ancak öncesinde onlara Ölüm Yadigârları masalını anlatıp hayati ipucunu verir.",
