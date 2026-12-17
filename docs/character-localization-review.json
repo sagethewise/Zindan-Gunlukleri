@@ -303,5 +303,77 @@
       "Build and browser tests",
       "Figma and performance QA"
     ]
+  },
+  "qaPass2": {
+    "scope": "Targeted Dune Turkish reconciliation and adaptation distinction; HP and Middle-earth sample checked against existing translations.",
+    "fields": [
+      {
+        "world": "dune",
+        "slug": "character-reverend-mother-lucilla",
+        "field": "general"
+      },
+      {
+        "world": "dune",
+        "slug": "character-reverend-mother-lucilla",
+        "field": "note"
+      },
+      {
+        "world": "dune",
+        "slug": "character-tula-harkonnen",
+        "field": "note"
+      },
+      {
+        "world": "dune",
+        "slug": "character-raquella-berto-anirul",
+        "field": "general"
+      },
+      {
+        "world": "dune",
+        "slug": "character-raquella-berto-anirul",
+        "field": "nuances"
+      },
+      {
+        "world": "dune",
+        "slug": "character-raquella-berto-anirul",
+        "field": "note"
+      },
+      {
+        "world": "dune",
+        "slug": "character-abulurd-harkonnen",
+        "field": "general"
+      },
+      {
+        "world": "dune",
+        "slug": "character-malky",
+        "field": "general"
+      },
+      {
+        "world": "dune",
+        "slug": "character-malky",
+        "field": "nuances"
+      },
+      {
+        "world": "dune",
+        "slug": "character-malky",
+        "field": "note"
+      },
+      {
+        "world": "dune",
+        "slug": "character-tyekanik",
+        "field": "note"
+      },
+      {
+        "world": "dune",
+        "slug": "character-tio-holtzman",
+        "field": "note"
+      }
+    ],
+    "externalReferences": [
+      "https://dune.fandom.com/wiki/Lucilla",
+      "https://en.wikipedia.org/wiki/Tula_Harkonnen",
+      "https://en.wikipedia.org/wiki/List_of_Dune%3A_Prophecy_characters",
+      "https://www.vulture.com/article/dune-prophecy-recap-season-1-episode-6-the-high-handed-enemy-finale.html"
+    ],
+    "qualification": "External references support Lucilla, Tula and succession distinction; other edits reconcile prior EN/DE decisions and are not independently canon-verified."
   }
 }
