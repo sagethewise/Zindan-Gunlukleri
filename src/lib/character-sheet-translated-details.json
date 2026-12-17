@@ -8645,6 +8645,582 @@
         "nuances": "Weil er aus einer schwierigen Vergangenheit gerettet wurde, fühlt er sich Patolli verpflichtet.",
         "note": "Als er erfährt, dass Patolli ihn ausgenutzt hat, ist er am Boden zerstört. Gemeinsam mit Rades und Sally hilft er im Kampf gegen Zagred und beginnt einen Weg der Sühne."
       }
+    },
+    "character-ladros": {
+      "en": {
+        "n": 57,
+        "title": "Ladros",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Diamond Kingdom · Shining General",
+        "general": "Born without a magical attribute, this arrogant warrior gains the ability to absorb and release magic through Morris's experiments.",
+        "nuances": "He serves as a foil to Asta: while Asta develops through training, Ladros relies on experimental shortcuts.",
+        "note": "Defeated by Asta's newly awakened Black form in the Witches' Forest, he subsequently joins Mars in seeking to reform the Diamond Kingdom."
+      },
+      "de": {
+        "n": 57,
+        "title": "Ladros",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Königreich Diamond · Strahlender General",
+        "general": "Ohne magisches Attribut geboren, erlangt dieser arrogante Kämpfer durch Morris' Experimente die Fähigkeit, Magie aufzunehmen und wieder freizusetzen.",
+        "nuances": "Er bildet einen Gegenpol zu Asta: Während Asta durch Training wächst, setzt Ladros auf experimentelle Abkürzungen.",
+        "note": "Im Hexenwald von Astas neu erwachter schwarzer Gestalt besiegt, unterstützt er anschließend Mars bei der Reform des Königreichs Diamond."
+      }
+    },
+    "character-fanzell-kruger": {
+      "en": {
+        "n": 58,
+        "title": "Fanzell Kruger",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Former Diamond Kingdom instructor · Wind Magic",
+        "general": "A cheerful, kind-hearted former military instructor who teaches Asta the fundamentals of swordsmanship. Introduced in a light novel, he also appears in the manga and anime.",
+        "nuances": "He lives in hiding with his fiancée Dominante and pupil Mariella and formerly trained Mars and Ladros.",
+        "note": "During the assault on the Witches' Forest he supports Asta's group with swordsmanship and tactical experience."
+      },
+      "de": {
+        "n": 58,
+        "title": "Fanzell Kruger",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ehemaliger Ausbilder des Königreichs Diamond · Windmagie",
+        "general": "Ein fröhlicher, gutherziger ehemaliger Militärausbilder, der Asta die Grundlagen des Schwertkampfs beibringt. Ursprünglich in einer Light Novel eingeführt, erscheint er auch in Manga und Anime.",
+        "nuances": "Er lebt mit seiner Verlobten Dominante und seiner Schülerin Mariella im Verborgenen und bildete früher Mars und Ladros aus.",
+        "note": "Beim Angriff auf den Hexenwald unterstützt er Astas Gruppe mit Schwertkunst und taktischer Erfahrung."
+      }
+    },
+    "character-kahono": {
+      "en": {
+        "n": 59,
+        "title": "Kahono",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Underwater Temple · Song mage",
+        "general": "A cheerful, courageous girl who dreams of becoming an idol and quickly befriends Noelle. Her singing magic can put opponents to sleep or heal allies.",
+        "nuances": "She helps Noelle overcome her insecurity and develop better control of her Water Magic.",
+        "note": "Vetto injures her throat, depriving her of her singing voice. Magic obtained through the Witches' Forest later heals her."
+      },
+      "de": {
+        "n": 59,
+        "title": "Kahono",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Unterwassertempel · Gesangsmagierin",
+        "general": "Ein fröhliches, mutiges Mädchen, das von einer Karriere als Idol träumt und sich schnell mit Noelle anfreundet. Ihre Gesangsmagie kann Gegner einschläfern oder Verbündete heilen.",
+        "nuances": "Sie hilft Noelle, ihre Unsicherheit zu überwinden und ihre Wassermagie besser zu kontrollieren.",
+        "note": "Vetto verletzt ihre Kehle, sodass sie ihre Singstimme verliert. Magie aus dem Hexenwald heilt sie später."
+      }
+    },
+    "character-kiato": {
+      "en": {
+        "n": 60,
+        "title": "Kiato",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Underwater Temple · Dance mage",
+        "general": "Kahono's older brother is a gifted warrior whose hypnotic dance movements produce unpredictable sword attacks. He shares her dream of reaching the surface and becoming famous.",
+        "nuances": "He takes an interest in Asta's unusual swordsmanship.",
+        "note": "He loses a leg during Vetto's attack, but magic obtained in the Witches' Forest later restores it."
+      },
+      "de": {
+        "n": 60,
+        "title": "Kiato",
+        "set": 4,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Unterwassertempel · Tanzmagier",
+        "general": "Kahonos älterer Bruder ist ein begabter Kämpfer, dessen hypnotische Tanzbewegungen unvorhersehbare Schwertangriffe ermöglichen. Er teilt ihren Traum, an die Oberfläche zu gelangen und berühmt zu werden.",
+        "nuances": "Astas ungewöhnliche Schwertkunst weckt sein Interesse.",
+        "note": "Bei Vettos Angriff verliert er ein Bein, das später durch Magie aus dem Hexenwald wiederhergestellt wird."
+      }
+    },
+    "character-ichika-yami": {
+      "en": {
+        "n": 61,
+        "title": "Ichika Yami",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Land of the Sun · Ryuzen Seven",
+        "general": "Yami Sukehiro's younger sister is a serious, honourable swordswoman who combines her katana with dark yojutsu.",
+        "nuances": "Believing her brother massacred their clan before fleeing, she harbours intense resentment towards him.",
+        "note": "While training Asta in Zetten, she learns that her brother took the blame to protect her. This revelation changes her understanding of their past."
+      },
+      "de": {
+        "n": 61,
+        "title": "Ichika Yami",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Land der Sonne · Ryuzen-Sieben",
+        "general": "Yami Sukehiros jüngere Schwester ist eine ernste, ehrenhafte Schwertkämpferin, die ihr Katana mit dunklem Yojutsu verbindet.",
+        "nuances": "Weil sie glaubt, ihr Bruder habe ihren Clan vor seiner Flucht ausgelöscht, hegt sie tiefen Groll gegen ihn.",
+        "note": "Während sie Asta in Zetten unterrichtet, erfährt sie, dass ihr Bruder die Schuld auf sich nahm, um sie zu schützen. Diese Erkenntnis verändert ihr Verständnis der Vergangenheit."
+      }
+    },
+    "character-ryuya-ryudo": {
+      "en": {
+        "n": 62,
+        "title": "Ryuya Ryudo",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Land of the Sun · Shogun",
+        "general": "Hino's relaxed, humorous and wise leader is Yami Sukehiro's childhood friend.",
+        "nuances": "His clairvoyant Tengentsu eye allows him to observe distant events; he sacrificed his own magical power to obtain it.",
+        "note": "He rescues the injured Asta after his arrival in Hino and arranges the Zetten training that prepares him for the confrontation with Lucius."
+      },
+      "de": {
+        "n": 62,
+        "title": "Ryuya Ryudo",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Land der Sonne · Shogun",
+        "general": "Hinos gelassener, humorvoller und weiser Anführer ist Yami Sukehiros Kindheitsfreund.",
+        "nuances": "Sein hellseherisches Tengentsu-Auge ermöglicht ihm, entfernte Ereignisse zu beobachten; dafür opferte er seine eigene magische Kraft.",
+        "note": "Er rettet den verletzten Asta nach dessen Ankunft in Hino und organisiert das Zetten-Training, das ihn auf die Auseinandersetzung mit Lucius vorbereitet."
+      }
+    },
+    "character-lilith": {
+      "en": {
+        "n": 63,
+        "title": "Lilith",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Supreme devil · Devil Ice Magic",
+        "general": "A sadistic, arrogant devil who emerges through Qliphoth's first gate with Naamah. Her Devil Ice Magic can freeze even intangible phenomena.",
+        "nuances": "She treats the destruction of lesser beings as entertainment.",
+        "note": "After threatening Nacht, she merges with Naamah. Asta and Liebe defeat their combined form using Devil Union."
+      },
+      "de": {
+        "n": 63,
+        "title": "Lilith",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Höchstrangiger Teufel · Teufelseismagie",
+        "general": "Ein sadistischer, arroganter Teufel, der gemeinsam mit Naamah durch Qliphoths erstes Tor erscheint. Ihre Teufelseismagie kann sogar immaterielle Phänomene gefrieren lassen.",
+        "nuances": "Die Vernichtung unterlegener Wesen betrachtet sie als Unterhaltung.",
+        "note": "Nachdem sie Nacht bedroht hat, verschmilzt sie mit Naamah. Asta und Liebe besiegen ihre vereinte Gestalt durch die Teufelsvereinigung."
+      }
+    },
+    "character-naamah": {
+      "en": {
+        "n": 64,
+        "title": "Naamah",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Supreme devil · Devil Fire Magic",
+        "general": "Lilith's counterpart is a ferocious devil whose Devil Fire Magic can burn even intangible phenomena.",
+        "nuances": "Their fused form creates an enormous mass of fire and ice capable of devastating the kingdom.",
+        "note": "Naamah and Lilith are destroyed during Asta and Liebe's early use of their time-limited Devil Union."
+      },
+      "de": {
+        "n": 64,
+        "title": "Naamah",
+        "set": 4,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Höchstrangiger Teufel · Teufelsfeuermagie",
+        "general": "Liliths Gegenstück ist ein wilder Teufel, dessen Teufelsfeuermagie sogar immaterielle Phänomene verbrennen kann.",
+        "nuances": "Ihre verschmolzene Gestalt erschafft eine gewaltige Masse aus Feuer und Eis, die das Königreich verwüsten könnte.",
+        "note": "Naamah und Lilith werden besiegt, als Asta und Liebe erstmals ihre zeitlich begrenzte Teufelsvereinigung einsetzen."
+      }
+    },
+    "character-sekke-bronzazza": {
+      "en": {
+        "n": 65,
+        "title": "Sekke Bronzazza",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Green Praying Mantises · Bronze Magic",
+        "general": "A comic figure who tries to humiliate Asta in the entrance exam but loses almost immediately. Through luck and flattery he repeatedly rises in royal circles; his trademark laugh is Bah-ha.",
+        "nuances": "Cowardice rather than malice drives his exaggerated lies, which sometimes earn him undeserved credit.",
+        "note": "Eventually ashamed of his repeated retreats, he resolves to genuinely defend the kingdom and its people."
+      },
+      "de": {
+        "n": 65,
+        "title": "Sekke Bronzazza",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Grüne Gottesanbeterinnen · Bronzemagie",
+        "general": "Eine komische Figur, die Asta bei der Aufnahmeprüfung demütigen will, aber fast sofort verliert. Durch Glück und Schmeichelei steigt er immer wieder am Königshof auf; sein Markenzeichen ist das Lachen Bah-ha.",
+        "nuances": "Eher Feigheit als Bosheit treibt ihn zu übertriebenen Lügen, für die er gelegentlich unverdienten Ruhm erhält.",
+        "note": "Schließlich schämt er sich seiner wiederholten Fluchten und beschließt, das Königreich und seine Bevölkerung tatsächlich zu verteidigen."
+      }
+    },
+    "character-father-orsi": {
+      "en": {
+        "n": 66,
+        "title": "Father Orsi",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hage church · Priest",
+        "general": "An emotional, frequently tearful village priest who raises Asta and Yuno with boundless affection.",
+        "nuances": "Initially doubtful of Asta's dream of becoming a Magic Knight, he becomes immensely proud when Asta receives his grimoire and passes the entrance exam.",
+        "note": "As the two boys become heroes of the kingdom, their achievements fill the village with pride. He does his best to protect Hage during the elf attack."
+      },
+      "de": {
+        "n": 66,
+        "title": "Father Orsi",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Kirche von Hage · Priester",
+        "general": "Ein gefühlvoller, häufig zu Tränen gerührter Dorfpriester, der Asta und Yuno mit grenzenloser Zuneigung großzieht.",
+        "nuances": "Zunächst zweifelt er an Astas Traum, Magieritter zu werden. Als Asta sein Grimoire erhält und die Aufnahmeprüfung besteht, ist er außerordentlich stolz.",
+        "note": "Als die beiden Jungen zu Helden des Königreichs werden, erfüllt ihr Erfolg das Dorf mit Stolz. Beim Elfenangriff bemüht er sich nach Kräften, Hage zu schützen."
+      }
+    },
+    "character-sol-marron": {
+      "en": {
+        "n": 67,
+        "title": "Sol Marron",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Blue Rose Knights · Earth Magic",
+        "general": "A tall, energetic knight who idolises Captain Charlotte as her big sister and appears hostile towards men.",
+        "nuances": "Despite her tough exterior, she is kind-hearted and can cooperate readily with fellow knights such as Noelle.",
+        "note": "Discovering Charlotte's concealed feelings for Yami leaves her surprised and forces her to reconsider her assumptions."
+      },
+      "de": {
+        "n": 67,
+        "title": "Sol Marron",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Blaue Rosen · Erdmagie",
+        "general": "Eine große, energiegeladene Ritterin, die Hauptfrau Charlotte als große Schwester verehrt und Männern gegenüber ablehnend wirkt.",
+        "nuances": "Trotz ihrer harten Fassade ist sie gutherzig und kann problemlos mit anderen Ritterinnen wie Noelle zusammenarbeiten.",
+        "note": "Als sie Charlottes verborgene Gefühle für Yami erkennt, ist sie überrascht und muss ihre bisherigen Annahmen überdenken."
+      }
+    },
+    "character-kaiser": {
+      "en": {
+        "n": 68,
+        "title": "Kaiser Granvorka",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Purple Orcas · Captain and Vortex mage",
+        "general": "A paternal, honest veteran appointed to lead the Purple Orcas after Gueldre's betrayal. He is renowned for his exceptional defensive abilities.",
+        "nuances": "Although often overshadowed by other captains, his Vortex Magic can divert remarkably powerful attacks.",
+        "note": "During the elf reincarnation he is possessed by an elf and fights a difficult duel against Fuegoleon."
+      },
+      "de": {
+        "n": 68,
+        "title": "Kaiser Granvorka",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Purpurne Orcas · Hauptmann und Wirbelmagier",
+        "general": "Ein väterlicher, ehrlicher Veteran, der nach Gueldres Verrat die Purpurnen Orcas übernimmt. Er ist für seine außergewöhnlichen Verteidigungsfähigkeiten bekannt.",
+        "nuances": "Obwohl er oft im Schatten anderer Hauptleute steht, kann seine Wirbelmagie bemerkenswert starke Angriffe ablenken.",
+        "note": "Bei der Wiedergeburt der Elfen wird er von einem Elf besessen und liefert sich ein schwieriges Duell mit Fuegoleon."
+      }
+    },
+    "character-solid-silva": {
+      "en": {
+        "n": 69,
+        "title": "Solid Silva",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silver Eagles · House Silva",
+        "general": "One of Noelle's older brothers, a cruel and arrogant noble who mocks her inability to control her magic for years.",
+        "nuances": "He exemplifies the Silva family's damaging culture of perfectionism.",
+        "note": "During the Royal Knights Selection Exam, Noelle overwhelms him with Sea Dragon's Roar. Over time he is forced to acknowledge her strength."
+      },
+      "de": {
+        "n": 69,
+        "title": "Solid Silva",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silberne Adler · Haus Silva",
+        "general": "Einer von Noelles älteren Brüdern, ein grausamer, arroganter Adliger, der jahrelang ihre mangelnde Kontrolle über ihre Magie verspottet.",
+        "nuances": "Er verkörpert den schädlichen Perfektionismus der Familie Silva.",
+        "note": "Bei der Auswahlprüfung der königlichen Ritter überwältigt Noelle ihn mit dem Brüllen des Seedrachen. Mit der Zeit muss er ihre Stärke anerkennen."
+      }
+    },
+    "character-nebra-silva": {
+      "en": {
+        "n": 70,
+        "title": "Nebra Silva",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silver Eagles · House Silva and Mist Magic",
+        "general": "Noelle's arrogant, distant elder sister belittles and excludes her for years alongside Solid.",
+        "nuances": "Her mist clones enable tactical combat, although her emotional maturity is limited.",
+        "note": "When Noelle awakens Valkyrie Dress and protects her family during the elf attack, Nebra is confronted with the inadequacy of her prejudices."
+      },
+      "de": {
+        "n": 70,
+        "title": "Nebra Silva",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Silberne Adler · Haus Silva und Nebelmagie",
+        "general": "Noelles arrogante, distanzierte ältere Schwester setzt sie gemeinsam mit Solid jahrelang herab und grenzt sie aus.",
+        "nuances": "Ihre Nebelklone ermöglichen taktische Kämpfe, doch ihre emotionale Reife ist begrenzt.",
+        "note": "Als Noelle ihre Valkürenrüstung erweckt und ihre Familie beim Elfenangriff schützt, wird Nebra mit der Unzulänglichkeit ihrer Vorurteile konfrontiert."
+      }
+    },
+    "character-augustus-kira-clover-xiii": {
+      "en": {
+        "n": 71,
+        "title": "Augustus Kira Clover XIII",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Clover Kingdom · King and Light mage",
+        "general": "The arrogant, cowardly and selfish king envies the popularity of Wizard King Julius, by whom he feels overshadowed.",
+        "nuances": "He uses Light Magic, albeit slowly, and devotes himself largely to luxury and self-praise.",
+        "note": "He fears for his life during the elf invasion and later elevates Sekke to a trusted royal position through a misunderstanding."
+      },
+      "de": {
+        "n": 71,
+        "title": "Augustus Kira Clover XIII",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Königreich Clover · König und Lichtmagier",
+        "general": "Der arrogante, feige und selbstsüchtige König beneidet den beliebten König der Magier Julius, in dessen Schatten er sich fühlt.",
+        "nuances": "Er beherrscht Lichtmagie, wenn auch langsam, und widmet sich vor allem Luxus und Selbstbeweihräucherung.",
+        "note": "Während der Elfeninvasion fürchtet er um sein Leben und erhebt Sekke später aufgrund eines Missverständnisses in eine königliche Vertrauensstellung."
+      }
+    },
+    "character-gueldre-poizot": {
+      "en": {
+        "n": 72,
+        "title": "Gueldre Poizot",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Purple Orcas · Former captain and Permeation mage",
+        "general": "A greedy, corrupt former captain who prioritises commercial profit over his knights' safety. His rare magic grants invisibility and allows him to pass through magical attacks.",
+        "nuances": "He embodies institutional corruption within the Magic Knights.",
+        "note": "His misconduct and involvement with the Eye of the Midnight Sun are exposed, leading to imprisonment. He later escapes and acts opportunistically alongside Revchi during the devil conflict."
+      },
+      "de": {
+        "n": 72,
+        "title": "Gueldre Poizot",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Purpurne Orcas · Ehemaliger Hauptmann und Durchdringungsmagier",
+        "general": "Ein gieriger, korrupter ehemaliger Hauptmann, der geschäftlichen Gewinn über die Sicherheit seiner Ritter stellt. Seine seltene Magie macht ihn unsichtbar und lässt magische Angriffe durch ihn hindurchgehen.",
+        "nuances": "Er verkörpert institutionelle Korruption unter den Magierittern.",
+        "note": "Seine Verfehlungen und Verbindungen zum Auge der Mitternachtssonne werden aufgedeckt; er kommt ins Gefängnis. Später entkommt er und handelt während des Teufelskonflikts gemeinsam mit Revchi opportunistisch."
+      }
+    },
+    "character-conrad-leto": {
+      "en": {
+        "n": 73,
+        "title": "Conrad Leto",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sword of the Wizard King · 27th Wizard King",
+        "general": "The central antagonist of the film Black Clover: Sword of the Wizard King is Julius Novachrono's predecessor and a user of Key Magic.",
+        "nuances": "He is a tragic former hero created for the film rather than a character directly introduced in the main manga narrative.",
+        "note": "After corrupt nobles cause the deaths of his wife and companions, he seeks to destroy and rebuild the kingdom. Asta ultimately defeats him."
+      },
+      "de": {
+        "n": 73,
+        "title": "Conrad Leto",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Sword of the Wizard King · 27. König der Magier",
+        "general": "Der zentrale Gegenspieler des Films Black Clover: Sword of the Wizard King ist Julius Novachronos Vorgänger und beherrscht Schlüsselmagie.",
+        "nuances": "Er ist ein tragischer ehemaliger Held, der für den Film geschaffen und nicht direkt in die Haupthandlung des Manga eingeführt wurde.",
+        "note": "Nachdem korrupte Adlige den Tod seiner Frau und Gefährten verursacht haben, will er das Königreich vernichten und neu aufbauen. Asta besiegt ihn schließlich."
+      }
+    },
+    "character-adrammelech": {
+      "en": {
+        "n": 74,
+        "title": "Adrammelech",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Supreme devil · Qliphoth",
+        "general": "A mysterious, unusually composed and sardonic devil who observes events from the sidelines after emerging during the Qliphoth conflict.",
+        "nuances": "He watches even Lucifero's defeat with apparent amusement and without intervening.",
+        "note": "After Lucifero falls, he takes his heart and leaves; his cooperation with Lucius Zogratis is subsequently revealed."
+      },
+      "de": {
+        "n": 74,
+        "title": "Adrammelech",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Höchstrangiger Teufel · Qliphoth",
+        "general": "Ein geheimnisvoller, ungewöhnlich gelassener und spöttischer Teufel, der nach seinem Erscheinen im Qliphoth-Konflikt die Ereignisse vom Rand aus beobachtet.",
+        "nuances": "Selbst Lucifero bei seiner Niederlage beobachtet er scheinbar amüsiert, ohne einzugreifen.",
+        "note": "Nach Lucifero Niederlage nimmt er dessen Herz an sich und verschwindet; später wird seine Zusammenarbeit mit Lucius Zogratis enthüllt."
+      }
+    },
+    "character-gifso": {
+      "en": {
+        "n": 75,
+        "title": "Gifso",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Underwater Temple · High priest",
+        "general": "Kahono and Kiato's eccentric, cheerful grandfather hates boredom and presides over the temple's games and rules.",
+        "nuances": "On receiving the Magic Knights, he turns the temple into a competitive battle arena.",
+        "note": "Vetto's brutal attack forces him to take the danger seriously and support his grandchildren and the visiting knights."
+      },
+      "de": {
+        "n": 75,
+        "title": "Gifso",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Unterwassertempel · Hohepriester",
+        "general": "Kahonos und Kiatos exzentrischer, fröhlicher Großvater hasst Langeweile und leitet die Spiele und Regeln des Tempels.",
+        "nuances": "Beim Empfang der Magieritter verwandelt er den Tempel in eine Arena für einen Wettkampf.",
+        "note": "Vettos brutaler Angriff zwingt ihn, die Gefahr ernst zu nehmen und seine Enkel sowie die anwesenden Ritter zu unterstützen."
+      }
+    },
+    "character-en-ringard": {
+      "en": {
+        "n": 76,
+        "title": "En Ringard",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Green Praying Mantises · Mushroom mage",
+        "general": "A shy, red-haired knight associated with unusual mushrooms and a modest demeanour.",
+        "nuances": "His seemingly small Mushroom Magic provides inventive support, allowing him to communicate and interfere with enemies.",
+        "note": "His participation in the Royal Knights Selection Exam demonstrates the practical value of his abilities."
+      },
+      "de": {
+        "n": 76,
+        "title": "En Ringard",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Grüne Gottesanbeterinnen · Pilzmagier",
+        "general": "Ein schüchterner, rothaariger Ritter, der mit ungewöhnlichen Pilzen und bescheidenem Auftreten auffällt.",
+        "nuances": "Seine scheinbar unscheinbare Pilzmagie bietet einfallsreiche Unterstützung, ermöglicht Kommunikation und kann Gegner behindern.",
+        "note": "Seine Teilnahme an der Auswahlprüfung der königlichen Ritter zeigt den praktischen Wert seiner Fähigkeiten."
+      }
+    },
+    "character-rebecca-scarlet": {
+      "en": {
+        "n": 77,
+        "title": "Rebecca Scarlet",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Town of Kikka · Waitress",
+        "general": "A hardworking, warm-hearted young woman who cares for her younger siblings. Asta's cheerfulness and determination attract her interest.",
+        "nuances": "She recognises Asta's devotion to Sister Lily and steps back, while her interest in him provokes Noelle's jealousy.",
+        "note": "When children including her siblings are kidnapped during the incident involving Gauche and Baro, Asta helps rescue them. Rebecca remains his friend."
+      },
+      "de": {
+        "n": 77,
+        "title": "Rebecca Scarlet",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Stadt Kikka · Kellnerin",
+        "general": "Eine fleißige, warmherzige junge Frau, die sich um ihre jüngeren Geschwister kümmert. Astas Fröhlichkeit und Entschlossenheit wecken ihr Interesse.",
+        "nuances": "Sie erkennt Astas Zuneigung zu Schwester Lily und zieht sich zurück, während ihr Interesse an ihm Noelles Eifersucht weckt.",
+        "note": "Als beim Vorfall um Gauche und Baro Kinder, darunter ihre Geschwister, entführt werden, hilft Asta bei ihrer Rettung. Rebecca bleibt seine Freundin."
+      }
+    },
+    "character-puli-angel": {
+      "en": {
+        "n": 78,
+        "title": "Puli Angel",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Blue Rose Knights · Wing Magic",
+        "general": "An energetic Blue Rose knight with short pale hair who creates angel-like wings, flies at high speed and provides aerial support.",
+        "nuances": "She participates in the Royal Knights Selection Exam, bringing her flight abilities and upbeat personality to the competition.",
+        "note": "Although a supporting character, her wing-based abilities are valuable for aerial operations and assisting allies."
+      },
+      "de": {
+        "n": 78,
+        "title": "Puli Angel",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Blaue Rosen · Flügelmagie",
+        "general": "Eine energiegeladene Ritterin der Blauen Rosen mit kurzen hellen Haaren, die engelartige Flügel erschafft, schnell fliegt und Unterstützung aus der Luft leistet.",
+        "nuances": "Sie nimmt an der Auswahlprüfung der königlichen Ritter teil und bringt ihre Flugfähigkeiten sowie ihre fröhliche Persönlichkeit in den Wettbewerb ein.",
+        "note": "Obwohl sie eine Nebenfigur ist, sind ihre Flügelfähigkeiten für Einsätze aus der Luft und die Unterstützung von Verbündeten wertvoll."
+      }
+    },
+    "character-fragil-tormenta": {
+      "en": {
+        "n": 79,
+        "title": "Fragil Tormenta",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Azure Deer · Snow mage",
+        "general": "A graceful, polite and shy blue-haired knight from Rill Boismortier's squad, skilled in Snow Magic.",
+        "nuances": "Her illusion-like snow spells can dull her opponents' senses and hinder their movements.",
+        "note": "She participates in the Royal Knights Selection Exam and later faces the dangers of the elf conflict."
+      },
+      "de": {
+        "n": 79,
+        "title": "Fragil Tormenta",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Blaue Hirsche · Schneemagierin",
+        "general": "Eine elegante, höfliche und schüchterne blauhaarige Ritterin aus Rill Boismortiers Orden, die Schneemagie beherrscht.",
+        "nuances": "Ihre illusionsartigen Schneezauber können die Sinne ihrer Gegner dämpfen und ihre Bewegungen behindern.",
+        "note": "Sie nimmt an der Auswahlprüfung der königlichen Ritter teil und begegnet später den Gefahren des Elfenkonflikts."
+      }
+    },
+    "character-heath-grice": {
+      "en": {
+        "n": 80,
+        "title": "Heath Grice",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Former Eye of the Midnight Sun · Ice mage",
+        "general": "A cold, punctual and obsessive Ice mage who attacks Saussy village during Asta's first major mission.",
+        "nuances": "He shows no mercy towards villagers while searching for a magic stone, confronting Asta with an uncompromising fanatic.",
+        "note": "Defeated by Asta, Noelle and Magna, he uses his own magic to end his life rather than divulge his leader's secrets."
+      },
+      "de": {
+        "n": 80,
+        "title": "Heath Grice",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ehemaliges Auge der Mitternachtssonne · Eismagier",
+        "general": "Ein kalter, pünktlicher und zwanghafter Eismagier, der während Astas erster größerer Mission das Dorf Saussy angreift.",
+        "nuances": "Auf der Suche nach einem magischen Stein zeigt er gegenüber den Dorfbewohnern kein Erbarmen und konfrontiert Asta mit kompromisslosem Fanatismus.",
+        "note": "Von Asta, Noelle und Magna besiegt, beendet er sein Leben mit seiner eigenen Magie, statt die Geheimnisse seines Anführers preiszugeben."
+      }
     }
   }
 }
