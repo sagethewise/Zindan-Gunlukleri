@@ -454,3 +454,6 @@
 .characterReader .bio details>summary{min-height:44px;box-sizing:border-box;overflow-wrap:anywhere}
 .characterReader .bio details>div{overflow-wrap:anywhere}
 @media(max-width:767px){.characterReader:global(.dd-shell.dd-editorial-reader){width:100%;padding-inline:12px}.characterReader .profile{gap:12px}.characterReader .profile .bio{padding:12px}.characterReader .idFacts p{font-size:13px}.characterReader .idFacts h1{font-size:21px;margin-bottom:8px}.characterReader .bio details>summary{padding:10px;gap:7px}.characterReader .bio details>div{padding-inline:10px}}
+
+/* Uniform character introduction text; retain the shared section heading style. */
+.characterReader .bio .characterIntroduction p{font-size:14px!important;line-height:1.6!important;font-weight:400}
