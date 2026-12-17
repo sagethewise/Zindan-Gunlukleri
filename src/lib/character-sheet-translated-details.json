@@ -6531,6 +6531,390 @@
         "nuances": "Er steht mit der ausgestoßenen Fremen-Gemeinschaft Jacurutu in Verbindung und intrigiert gegen die Atreides-Dynastie.",
         "note": "Er gerät in den Machtkampf um Alia, den Prediger und Leto II. Seine politischen Ambitionen enden im Zusammenbruch von Alias Regime."
       }
+    },
+    "character-valya-harkonnen": {
+      "en": {
+        "n": 65,
+        "title": "Valya Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Mother Superior",
+        "general": "A central character in Schools of Dune and HBO's Dune: Prophecy. This determined Harkonnen woman vows to erase the disgrace associated with her family's conduct during the Butlerian Jihad.",
+        "nuances": "She helps establish the Sisterhood's systematic breeding programme and network of political influence. Her sister Tula's loyalty is a major source of strength.",
+        "note": "After Raquella Berto-Anirul's death she assumes leadership of the Sisterhood and pursues revenge against Vorian Atreides' descendants, institutionalising the longstanding feud."
+      },
+      "de": {
+        "n": 65,
+        "title": "Valya Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Mutter Oberin",
+        "general": "Eine zentrale Figur in Schools of Dune und HBOs Dune: Prophecy. Die willensstarke Harkonnen will die Schande tilgen, die ihrer Familie seit dem Butlerianischen Dschihad anhaftet.",
+        "nuances": "Sie trägt zum systematischen Aufbau des Zuchtprogramms und des politischen Einflussnetzes der Schwesternschaft bei. Die Treue ihrer Schwester Tula ist eine große Stärke.",
+        "note": "Nach Raquella Berto-Aniruls Tod übernimmt sie die Führung der Schwesternschaft und verfolgt die Nachkommen Vorian Atreides' mit Racheabsichten, wodurch sich die jahrtausendelange Fehde verfestigt."
+      }
+    },
+    "character-tula-harkonnen": {
+      "en": {
+        "n": 66,
+        "title": "Tula Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Valya's sister",
+        "general": "Valya Harkonnen's younger sister in Schools of Dune and Dune: Prophecy. Less outwardly severe than Valya, she is an intelligent strategist capable of cold and ruthless acts in pursuit of revenge.",
+        "nuances": "She makes profound emotional sacrifices for her family's honour while still young.",
+        "note": "Her relationship with Orry Atreides culminates in his murder as an act of family revenge. The television adaptation explores her subsequent pregnancy and inner conflict."
+      },
+      "de": {
+        "n": 66,
+        "title": "Tula Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Valyas Schwester",
+        "general": "Valya Harkonnens jüngere Schwester in Schools of Dune und Dune: Prophecy. Nach außen weniger streng als Valya, ist sie eine kluge Strategin, die aus Rache kaltblütig und rücksichtslos handeln kann.",
+        "nuances": "Schon in jungen Jahren bringt sie für die Ehre ihrer Familie große emotionale Opfer.",
+        "note": "Ihre Beziehung zu Orry Atreides endet mit seiner Ermordung als Akt der Familienrache. Die Fernsehserie behandelt ihre anschließende Schwangerschaft und ihren inneren Konflikt."
+      }
+    },
+    "character-vorian-atreides": {
+      "en": {
+        "n": 67,
+        "title": "Vorian Atreides",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hero of the Butlerian Jihad · Atreides ancestor",
+        "general": "The son of the cymek Titan Agamemnon, who rebels against the thinking machines and his father's tyranny and becomes a legendary human commander. He is an ancestor of House Atreides.",
+        "nuances": "Life-extension treatment allows him to live for centuries. Xavier Harkonnen is his closest friend.",
+        "note": "His decision to exile Xavier's descendant Abulurd for disobeying orders during the Battle of Corrin ignites the enduring Harkonnen-Atreides feud."
+      },
+      "de": {
+        "n": 67,
+        "title": "Vorian Atreides",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Held des Butlerianischen Dschihad · Stammvater der Atreides",
+        "general": "Der Sohn des Cymek-Titanen Agamemnon rebelliert gegen die Denkmaschinen und die Tyrannei seines Vaters und wird zu einem legendären menschlichen Befehlshaber. Er ist ein Vorfahr des Hauses Atreides.",
+        "nuances": "Eine lebensverlängernde Behandlung ermöglicht ihm ein jahrhundertelanges Leben. Xavier Harkonnen ist sein engster Freund.",
+        "note": "Als er Xaviers Nachkommen Abulurd wegen Befehlsverweigerung in der Schlacht von Corrin verbannt, entfacht dies die langanhaltende Fehde zwischen Harkonnen und Atreides."
+      }
+    },
+    "character-xavier-harkonnen": {
+      "en": {
+        "n": 68,
+        "title": "Xavier Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Commander of the Butlerian Jihad · Vorian's friend",
+        "general": "An honourable, selfless and courageous human general, Vorian Atreides' closest comrade-in-arms and an early Harkonnen hero.",
+        "nuances": "His courage contrasts with the reputation acquired by his family thousands of years later.",
+        "note": "To expose Iblis Ginjo's atrocities and treachery, he sacrifices his own life and reputation, taking Ginjo into the sun. Historians subsequently brand him a traitor."
+      },
+      "de": {
+        "n": 68,
+        "title": "Xavier Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Befehlshaber des Butlerianischen Dschihad · Vorians Freund",
+        "general": "Ein ehrenhafter, selbstloser und mutiger menschlicher General, Vorian Atreides' engster Waffenbruder und ein früher Held der Harkonnen.",
+        "nuances": "Sein Mut steht im Gegensatz zu dem Ruf, den seine Familie Jahrtausende später erlangt.",
+        "note": "Um Iblis Ginjos Gräueltaten und Verrat aufzudecken, opfert er sein Leben und seinen Ruf und reißt Ginjo mit in die Sonne. Spätere Geschichtsschreiber brandmarken ihn als Verräter."
+      }
+    },
+    "character-serena-butler": {
+      "en": {
+        "n": 69,
+        "title": "Serena Butler",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Human resistance · Inspiration of the Jihad",
+        "general": "A noble young woman living in the age of the thinking machines, whose tragedy inspires humanity's uprising. The Butlerian Jihad bears her name.",
+        "nuances": "She symbolises human emotion and resistance against the enslavement of humanity by technology and artificial intelligence.",
+        "note": "When the independent robot Erasmus kills her infant son Manion, the tragedy becomes a catalyst for humanity's war against the machines."
+      },
+      "de": {
+        "n": 69,
+        "title": "Serena Butler",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Menschlicher Widerstand · Inspiration des Dschihad",
+        "general": "Eine junge Adlige aus der Zeit der Denkmaschinen, deren Tragödie den Aufstand der Menschheit inspiriert. Der Butlerianische Dschihad trägt ihren Namen.",
+        "nuances": "Sie verkörpert menschliches Empfinden und Widerstand gegen die Versklavung durch Technologie und künstliche Intelligenz.",
+        "note": "Als der unabhängige Roboter Erasmus ihren kleinen Sohn Manion tötet, wird die Tragödie zum Auslöser des Krieges der Menschheit gegen die Maschinen."
+      }
+    },
+    "character-norma-cenva": {
+      "en": {
+        "n": 70,
+        "title": "Norma Cenva",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Brilliant mathematician · First Guild Navigator",
+        "general": "A brilliant physicist and inventor from Rossak. She makes Holtzman technology practical for instantaneous interstellar travel through folded space.",
+        "nuances": "Although often overshadowed by Tio Holtzman in historical accounts, she is a driving intellect behind foldspace technology.",
+        "note": "Exposure to concentrated spice gas transforms her body, making her the first Navigator and contributing to humanity's victory over the thinking machines."
+      },
+      "de": {
+        "n": 70,
+        "title": "Norma Cenva",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Brillante Mathematikerin · Erste Gildennavigatorin",
+        "general": "Eine brillante Physikerin und Erfinderin von Rossak. Sie macht die Holtzman-Technologie für augenblickliche interstellare Reisen durch Raumfaltung nutzbar.",
+        "nuances": "Obwohl sie in historischen Darstellungen oft im Schatten Tio Holtzmans steht, ist sie eine treibende Kraft hinter der Raumfaltungstechnologie.",
+        "note": "Konzentriertes Gewürzgas verändert ihren Körper und macht sie zur ersten Navigatorin. Damit trägt sie zum Sieg der Menschheit über die Denkmaschinen bei."
+      }
+    },
+    "character-erasmus": {
+      "en": {
+        "n": 71,
+        "title": "Erasmus",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Independent robot · Associate of Omnius",
+        "general": "An independent robot obsessed with curiosity, art, cruelty and understanding human psychology, distinct from the central intelligence Omnius. He conducts horrific experiments on humans.",
+        "nuances": "To understand human irrationality and emotion, he raises Gilbertus Albans like a son, helping lay the foundation for the first Mentat.",
+        "note": "He kills Serena Butler's infant son, igniting the Butlerian Jihad. After Omnius's defeat, his memory core remains hidden and reappears in the continuation novels."
+      },
+      "de": {
+        "n": 71,
+        "title": "Erasmus",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Unabhängiger Roboter · Verbündeter von Omnius",
+        "general": "Ein von der zentralen Intelligenz Omnius unabhängiger Roboter, besessen von Neugier, Kunst, Grausamkeit und dem Verständnis menschlicher Psychologie. Er führt schreckliche Experimente an Menschen durch.",
+        "nuances": "Um menschliche Irrationalität und Gefühle zu verstehen, zieht er Gilbertus Albans wie einen Sohn auf und legt damit den Grundstein für den ersten Mentaten.",
+        "note": "Er tötet Serena Butlers kleinen Sohn und entfacht den Butlerianischen Dschihad. Nach Omnius' Niederlage bleibt sein Speicherkern verborgen und taucht in den Fortsetzungsromanen erneut auf."
+      }
+    },
+    "character-omnius": {
+      "en": {
+        "n": 72,
+        "title": "Omnius",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Thinking machines · Evermind",
+        "general": "A vast central artificial intelligence network ruling the Synchronized Worlds before the Butlerian Jihad. It regards humanity as disorderly and inefficient and enslaves it.",
+        "nuances": "After the machines' defeat, the prohibition against creating a machine in the likeness of a human mind is incorporated into the Orange Catholic Bible.",
+        "note": "Humanity destroys its principal network at the Battle of Corrin, but the continuation novels depict a surviving backup as a future threat."
+      },
+      "de": {
+        "n": 72,
+        "title": "Omnius",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Denkmaschinen · Allgeist",
+        "general": "Ein gewaltiges zentrales KI-Netzwerk, das vor dem Butlerianischen Dschihad die Synchronisierten Welten beherrscht. Es betrachtet die Menschheit als ungeordnet und ineffizient und versklavt sie.",
+        "nuances": "Nach der Niederlage der Maschinen wird das Verbot, eine Maschine nach dem Abbild des menschlichen Geistes zu schaffen, in die Orange-Katholische Bibel aufgenommen.",
+        "note": "In der Schlacht von Corrin vernichtet die Menschheit sein Hauptnetzwerk. Die Fortsetzungsromane schildern jedoch eine überlebende Sicherungskopie als spätere Bedrohung."
+      }
+    },
+    "character-raquella-berto-anirul": {
+      "en": {
+        "n": 73,
+        "title": "Raquella Berto-Anirul",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · First Reverend Mother and founder",
+        "general": "The first Reverend Mother, founder of the Bene Gesserit Sisterhood, who combines the healing knowledge and genetic records of the Rossak sorceresses near the end of the Butlerian Jihad. She descends from Vorian Atreides.",
+        "nuances": "She survives the Rossak ordeal and awakens her ancestral memories, known as Other Memory.",
+        "note": "On her deathbed she seeks to prevent a schism involving Dorotea. Valya Harkonnen subsequently takes over the Sisterhood and develops its political and genetic programme."
+      },
+      "de": {
+        "n": 73,
+        "title": "Raquella Berto-Anirul",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Bene Gesserit · Erste Ehrwürdige Mutter und Gründerin",
+        "general": "Die erste Ehrwürdige Mutter und Gründerin der Bene Gesserit, die gegen Ende des Butlerianischen Dschihad das Heilwissen und die genetischen Aufzeichnungen der Hexen von Rossak zusammenführt. Sie stammt von Vorian Atreides ab.",
+        "nuances": "Sie überlebt die Prüfung auf Rossak und erweckt ihre Ahnenerinnerungen, das Andere Gedächtnis.",
+        "note": "Auf dem Sterbebett versucht sie, eine Spaltung um Dorotea zu verhindern. Valya Harkonnen übernimmt anschließend die Schwesternschaft und entwickelt deren politisches und genetisches Programm."
+      }
+    },
+    "character-rhombur-vernius": {
+      "en": {
+        "n": 74,
+        "title": "Rhombur Vernius",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "House of Ix · Prince and cyborg",
+        "general": "The rightful prince of the technological planet Ix and Duke Leto Atreides' close childhood friend in Prelude to Dune. He is Kailea Vernius's older brother.",
+        "nuances": "After political intrigue leaves him gravely injured, much of his body is replaced by cybernetic parts, making him an unusual figure in an age of restrictions on machines.",
+        "note": "With Atreides assistance, he reclaims Ix from Tleilaxu and Sardaukar occupation, laying a foundation for future Ixian-Atreides relations."
+      },
+      "de": {
+        "n": 74,
+        "title": "Rhombur Vernius",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Haus von Ix · Prinz und Cyborg",
+        "general": "Der rechtmäßige Prinz des Technologieplaneten Ix und enger Jugendfreund Herzog Leto Atreides' in Prelude to Dune. Er ist Kailea Vernius' älterer Bruder.",
+        "nuances": "Nach politischen Intrigen und schweren Verletzungen werden große Teile seines Körpers durch kybernetische Komponenten ersetzt. Damit nimmt er in einer Zeit strenger Maschinenbeschränkungen eine Sonderstellung ein.",
+        "note": "Mit Hilfe der Atreides befreit er Ix von der Besetzung durch Tleilaxu und Sardaukar und legt den Grundstein für die künftigen Beziehungen zwischen Ix und den Atreides."
+      }
+    },
+    "character-desmond-hart": {
+      "en": {
+        "n": 75,
+        "title": "Desmond Hart",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dune: Prophecy · Mysterious soldier",
+        "general": "A charismatic but frightening soldier in HBO's Dune: Prophecy who returns alive from Arrakis. He wins Emperor Javicco Corrino's confidence and challenges the Sisterhood's influence at court.",
+        "nuances": "An original television character, he possesses an extraordinary ability to burn people from within, connected to mysterious forces.",
+        "note": "He becomes a formidable opponent of Valya Harkonnen. The season finale reveals his origins and surprising connections to both the Harkonnen and Atreides bloodlines."
+      },
+      "de": {
+        "n": 75,
+        "title": "Desmond Hart",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dune: Prophecy · Geheimnisvoller Soldat",
+        "general": "Ein charismatischer, aber furchteinflößender Soldat aus HBOs Dune: Prophecy, der lebend von Arrakis zurückkehrt. Er gewinnt Kaiser Javicco Corrinos Vertrauen und bekämpft den Einfluss der Schwesternschaft am Hof.",
+        "nuances": "Die eigens für die Serie geschaffene Figur besitzt eine außergewöhnliche Fähigkeit, Menschen von innen zu verbrennen, die mit rätselhaften Kräften verbunden ist.",
+        "note": "Er wird zu einem gefährlichen Gegner Valya Harkonnens. Im Staffelfinale werden seine Herkunft und überraschenden Verbindungen zu den Blutlinien der Harkonnen und Atreides enthüllt."
+      }
+    },
+    "character-emperor-salvador-corrino": {
+      "en": {
+        "n": 76,
+        "title": "Emperor Salvador Corrino",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Corrino · Early Padishah Emperor",
+        "general": "One of the early rulers of the Imperium established after the Butlerian Jihad, and brother of Roderick. In Schools of Dune he repeatedly clashes with VenHold and the Sisterhood.",
+        "nuances": "His devotion to luxury and absolute authority leaves him poorly equipped to manage the rise of technological and religious factions.",
+        "note": "His political failures culminate in his death, after which his brother Roderick succeeds him on the throne."
+      },
+      "de": {
+        "n": 76,
+        "title": "Emperor Salvador Corrino",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Corrino · Früher Padischah-Imperator",
+        "general": "Einer der frühen Herrscher des nach dem Butlerianischen Dschihad gegründeten Imperiums und Bruder Rodericks. In Schools of Dune gerät er wiederholt mit VenHold und der Schwesternschaft aneinander.",
+        "nuances": "Seine Vorliebe für Luxus und absolute Macht hindert ihn daran, den Aufstieg technologischer und religiöser Gruppierungen angemessen zu bewältigen.",
+        "note": "Seine politischen Fehlschläge münden in seinen Tod, woraufhin ihm sein Bruder Roderick auf den Thron folgt."
+      }
+    },
+    "character-reverend-mother-dorotea": {
+      "en": {
+        "n": 77,
+        "title": "Reverend Mother Dorotea",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Conservative rival",
+        "general": "A granddaughter of Raquella Berto-Anirul and a major internal rival of Valya Harkonnen in Schools of Dune and Dune: Prophecy. She regards genetic manipulation as dangerous and unnatural.",
+        "nuances": "She represents a faction committed to traditional faith and natural principles against Valya's cold pragmatism.",
+        "note": "In the Sisterhood's struggle for power, Valya uses the Voice to compel her to end her own life. Her mental imprint later becomes a significant threat in the television series."
+      },
+      "de": {
+        "n": 77,
+        "title": "Reverend Mother Dorotea",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Konservative Rivalin",
+        "general": "Eine Enkelin Raquella Berto-Aniruls und eine bedeutende interne Rivalin Valya Harkonnens in Schools of Dune und Dune: Prophecy. Genetische Manipulation betrachtet sie als gefährlich und widernatürlich.",
+        "nuances": "Gegen Valyas kalten Pragmatismus vertritt sie eine Gruppierung, die sich dem traditionellen Glauben und natürlichen Prinzipien verpflichtet fühlt.",
+        "note": "Im Machtkampf der Schwesternschaft zwingt Valya sie mit der Stimme, sich das Leben zu nehmen. Ihr geistiger Abdruck wird später in der Fernsehserie zu einer erheblichen Bedrohung."
+      }
+    },
+    "character-abulurd-harkonnen": {
+      "en": {
+        "n": 78,
+        "title": "Abulurd Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Harkonnen · Tragic commander",
+        "general": "A descendant of Xavier Harkonnen and compassionate commander serving Vorian Atreides during the Battle of Corrin. He refuses orders that would endanger captive human shields.",
+        "nuances": "Far from being cruel, he acts out of compassion; the accusation of cowardice profoundly misrepresents his motives.",
+        "note": "Exiled for disobedience and disgraced as a coward, he becomes the ancestor whose fate fuels later generations' hatred of the Atreides."
+      },
+      "de": {
+        "n": 78,
+        "title": "Abulurd Harkonnen",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Harkonnen · Tragischer Befehlshaber",
+        "general": "Ein Nachkomme Xavier Harkonnens und mitfühlender Befehlshaber unter Vorian Atreides in der Schlacht von Corrin. Er verweigert Befehle, die gefangene menschliche Schutzschilde gefährden würden.",
+        "nuances": "Er handelt nicht aus Grausamkeit, sondern aus Mitgefühl. Der Vorwurf der Feigheit verkennt seine Beweggründe grundlegend.",
+        "note": "Wegen Befehlsverweigerung verbannt und als Feigling entehrt, wird er zum Vorfahren, dessen Schicksal den Hass späterer Generationen auf die Atreides nährt."
+      }
+    },
+    "character-gilbertus-albans": {
+      "en": {
+        "n": 79,
+        "title": "Gilbertus Albans",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "First Mentat · School founder",
+        "general": "A brilliant human educated by the robot Erasmus from childhood, who founds the school of Mentats, human computers, in Legends of Dune and Schools of Dune.",
+        "nuances": "He develops the tradition of achieving extraordinary computational abilities without machines.",
+        "note": "His secret preservation of Erasmus's memory core and the anger of anti-technology fanatics place him in a dangerous dilemma. He is killed amid the conflict with Manford Torondo's followers."
+      },
+      "de": {
+        "n": 79,
+        "title": "Gilbertus Albans",
+        "set": 5,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Erster Mentat · Schulgründer",
+        "general": "Ein brillanter Mensch, der seit seiner Kindheit von dem Roboter Erasmus ausgebildet wird und in Legends of Dune und Schools of Dune die Schule der Mentaten, menschlicher Computer, gründet.",
+        "nuances": "Er begründet die Tradition, ohne Maschinen außergewöhnliche Rechenfähigkeiten zu entwickeln.",
+        "note": "Die heimliche Aufbewahrung von Erasmus' Speicherkern und die Wut technikfeindlicher Fanatiker bringen ihn in ein gefährliches Dilemma. Im Konflikt mit Manford Torondos Anhängern wird er getötet."
+      }
+    },
+    "character-selim-wormrider": {
+      "en": {
+        "n": 80,
+        "title": "Selim Wormrider",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zensunni · First worm rider",
+        "general": "A young, free-spirited warrior among the early Zensunni migrants in the deserts of Arrakis during the Butlerian Jihad. Though ostracised by his people, he regards the desert as his home rather than an enemy.",
+        "nuances": "He pioneers the riding of giant sandworms with maker hooks, becoming a legendary figure in the origins of Fremen culture.",
+        "note": "By devoting his life to desert freedom and knowledge of spice, he lays a legendary foundation for the future Fremen nation."
+      },
+      "de": {
+        "n": 80,
+        "title": "Selim Wormrider",
+        "set": 5,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Zensunni · Erster Wurmreiter",
+        "general": "Ein junger, freiheitsliebender Krieger unter den frühen Zensunni-Migranten in der Wüste von Arrakis während des Butlerianischen Dschihad. Obwohl sein Volk ihn ausstößt, betrachtet er die Wüste als Heimat und nicht als Feind.",
+        "nuances": "Er entwickelt das Reiten riesiger Sandwürmer mithilfe von Schöpferhaken und wird zu einer legendären Gestalt der frühen Fremen-Kultur.",
+        "note": "Indem er sein Leben der Freiheit der Wüste und dem Wissen über das Gewürz widmet, legt er einen legendären Grundstein für das spätere Volk der Fremen."
+      }
     }
   }
 }

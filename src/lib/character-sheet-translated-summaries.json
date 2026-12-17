@@ -1071,6 +1071,70 @@
     "character-javid": {
       "en": "A figure in Arrakis's religious and political circles.",
       "de": "Eine Gestalt aus den religiösen und politischen Kreisen von Arrakis."
+    },
+    "character-valya-harkonnen": {
+      "en": "A Bene Gesserit sister of Harkonnen descent.",
+      "de": "Eine Bene-Gesserit-Schwester aus dem Hause Harkonnen."
+    },
+    "character-tula-harkonnen": {
+      "en": "A Bene Gesserit sister from House Harkonnen.",
+      "de": "Eine Bene-Gesserit-Schwester aus dem Hause Harkonnen."
+    },
+    "character-vorian-atreides": {
+      "en": "A warrior of the Butlerian Jihad era.",
+      "de": "Ein Krieger aus der Zeit des Butlerianischen Dschihad."
+    },
+    "character-xavier-harkonnen": {
+      "en": "A Harkonnen commander of the Butlerian Jihad.",
+      "de": "Ein Harkonnen-Befehlshaber des Butlerianischen Dschihad."
+    },
+    "character-serena-butler": {
+      "en": "A figure of human resistance during the Butlerian Jihad.",
+      "de": "Eine Gestalt des menschlichen Widerstands im Butlerianischen Dschihad."
+    },
+    "character-norma-cenva": {
+      "en": "A gifted inventor and mathematician.",
+      "de": "Eine begabte Erfinderin und Mathematikerin."
+    },
+    "character-erasmus": {
+      "en": "An independent robot of the Butlerian Jihad era.",
+      "de": "Ein unabhängiger Roboter aus der Zeit des Butlerianischen Dschihad."
+    },
+    "character-omnius": {
+      "en": "The central intelligence associated with the thinking machines.",
+      "de": "Die zentrale Intelligenz der Denkmaschinen."
+    },
+    "character-raquella-berto-anirul": {
+      "en": "An early figure in the Bene Gesserit tradition.",
+      "de": "Eine frühe Gestalt der Bene-Gesserit-Tradition."
+    },
+    "character-rhombur-vernius": {
+      "en": "A noble of House Vernius of Ix.",
+      "de": "Ein Adliger des Hauses Vernius von Ix."
+    },
+    "character-desmond-hart": {
+      "en": "A mysterious soldier in Dune: Prophecy.",
+      "de": "Ein geheimnisvoller Soldat aus Dune: Prophecy."
+    },
+    "character-emperor-salvador-corrino": {
+      "en": "A historical emperor of House Corrino.",
+      "de": "Ein historischer Kaiser des Hauses Corrino."
+    },
+    "character-reverend-mother-dorotea": {
+      "en": "An early Reverend Mother of the Bene Gesserit.",
+      "de": "Eine frühe Ehrwürdige Mutter der Bene Gesserit."
+    },
+    "character-abulurd-harkonnen": {
+      "en": "A historical member of House Harkonnen.",
+      "de": "Ein historischer Angehöriger des Hauses Harkonnen."
+    },
+    "character-gilbertus-albans": {
+      "en": "An early thinker of the Mentat tradition.",
+      "de": "Ein früher Denker der Mentat-Tradition."
+    },
+    "character-selim-wormrider": {
+      "en": "A wanderer from Arrakis's early desert culture.",
+      "de": "Ein Wanderer aus der frühen Wüstenkultur von Arrakis."
     }
   }
 }
