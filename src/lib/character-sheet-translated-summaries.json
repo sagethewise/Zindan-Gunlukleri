@@ -1,0 +1,68 @@
+{
+  "harry-potter": {
+    "character-harry": {
+      "en": "A young wizard discovering the wizarding world at Hogwarts.",
+      "de": "Ein junger Zauberer, der in Hogwarts die magische Welt entdeckt."
+    },
+    "character-hermione": {
+      "en": "A talented Hogwarts pupil known for her knowledge and diligence.",
+      "de": "Eine begabte Hogwarts-Schülerin, die für ihr Wissen und ihren Fleiß bekannt ist."
+    },
+    "character-ron": {
+      "en": "A loyal member of the Weasley family with a love of wizard chess.",
+      "de": "Ein treuer Weasley mit einer Vorliebe für Zauberschach."
+    },
+    "character-dumbledore": {
+      "en": "The respected headmaster of Hogwarts and an experienced wizard.",
+      "de": "Der angesehene Schulleiter von Hogwarts und ein erfahrener Zauberer."
+    },
+    "character-snape": {
+      "en": "The stern and meticulous Potions professor at Hogwarts.",
+      "de": "Der strenge und gewissenhafte Zaubertranklehrer von Hogwarts."
+    },
+    "character-lord-voldemort": {
+      "en": "A feared dark wizard who threatens the magical world.",
+      "de": "Ein gefürchteter dunkler Zauberer, der die magische Welt bedroht."
+    },
+    "character-rubeus-hagrid": {
+      "en": "The Hogwarts gamekeeper with a fondness for magical creatures.",
+      "de": "Der Wildhüter von Hogwarts mit einer Vorliebe für magische Tierwesen."
+    },
+    "character-minerva-mcgonagall": {
+      "en": "The disciplined and fair Transfiguration professor at Hogwarts.",
+      "de": "Die disziplinierte und gerechte Verwandlungslehrerin von Hogwarts."
+    },
+    "character-sirius-black": {
+      "en": "The rebellious and mysterious member of the Black family.",
+      "de": "Das rebellische und geheimnisvolle Mitglied der Familie Black."
+    },
+    "character-remus-lupin": {
+      "en": "A knowledgeable and understanding Hogwarts professor.",
+      "de": "Ein sachkundiger und verständnisvoller Hogwarts-Lehrer."
+    },
+    "character-draco": {
+      "en": "A competitive young wizard from the wealthy Malfoy family.",
+      "de": "Ein ehrgeiziger junger Zauberer aus der wohlhabenden Familie Malfoy."
+    },
+    "character-luna": {
+      "en": "A Ravenclaw pupil with an unconventional outlook on life.",
+      "de": "Eine Ravenclaw-Schülerin mit einer ungewöhnlichen Weltsicht."
+    },
+    "character-neville": {
+      "en": "A shy Gryffindor pupil with an interest in Herbology.",
+      "de": "Ein schüchterner Gryffindor-Schüler mit Interesse an Kräuterkunde."
+    },
+    "character-ginny": {
+      "en": "The strong-willed youngest member of the Weasley family.",
+      "de": "Das willensstarke jüngste Kind der Familie Weasley."
+    },
+    "character-bellatrix-lestrange": {
+      "en": "A witch of the Black family associated with the Dark Arts.",
+      "de": "Eine Hexe aus der Familie Black, die mit den dunklen Künsten verbunden ist."
+    },
+    "character-dobby": {
+      "en": "An unusual house-elf initially serving the Malfoy family.",
+      "de": "Ein ungewöhnlicher Hauself, der zunächst der Familie Malfoy dient."
+    }
+  }
+}

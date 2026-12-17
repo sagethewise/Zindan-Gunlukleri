@@ -1,0 +1,388 @@
+{
+  "harry-potter": {
+    "character-harry": {
+      "en": {
+        "n": 1,
+        "title": "Harry Potter",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · The Boy Who Lived",
+        "general": "An orphaned wizard who becomes famous in the magical community after surviving Voldemort's Killing Curse as a baby. Raised by the Dursleys, he is sorted into Gryffindor at Hogwarts and becomes a symbol of resistance to Lord Voldemort.",
+        "nuances": "The lightning-shaped scar on his forehead is a lasting mark of the attack. He has a natural talent for flying and Defence Against the Dark Arts, plays Seeker for Gryffindor and influences the Sorting Hat's decision to place him in Gryffindor rather than Slytherin.",
+        "note": "He effectively becomes a Horcrux when a fragment of Voldemort's soul unintentionally attaches itself to him. In the final conflict he accepts the prospect of sacrificing himself; the Killing Curse destroys the fragment inside him. Harry returns to face Voldemort once more. His acceptance of mortality lies at the heart of the Deathly Hallows' Master of Death theme."
+      },
+      "de": {
+        "n": 1,
+        "title": "Harry Potter",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Der Junge, der überlebte",
+        "general": "Ein verwaister Zauberer, der in der magischen Gemeinschaft berühmt wird, weil er als Säugling Voldemorts Todesfluch überlebt. Er wächst bei den Dursleys auf, kommt in Hogwarts nach Gryffindor und wird zu einer Symbolfigur des Widerstands gegen Lord Voldemort.",
+        "nuances": "Die blitzförmige Narbe auf seiner Stirn erinnert an den Angriff. Er besitzt ein natürliches Talent fürs Fliegen und für Verteidigung gegen die dunklen Künste, spielt als Sucher für Gryffindor und beeinflusst die Entscheidung des Sprechenden Hutes, ihn Gryffindor statt Slytherin zuzuteilen.",
+        "note": "Ein abgespaltenes Stück von Voldemorts Seele heftet sich unbeabsichtigt an Harry, sodass er faktisch zu einem Horkrux wird. Im letzten Kampf nimmt er die Möglichkeit seines eigenen Opfers an; der Todesfluch vernichtet das Seelenfragment in ihm. Harry kehrt zurück und stellt sich Voldemort ein letztes Mal. Seine Bereitschaft, die eigene Sterblichkeit anzuerkennen, steht im Zentrum des Motivs vom Meister des Todes in den Heiligtümern des Todes."
+      }
+    },
+    "character-hermione": {
+      "en": {
+        "n": 2,
+        "title": "Hermione Granger",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Muggle-born witch",
+        "general": "Harry and Ron's closest friend and one of the most gifted witches of her generation. The daughter of two Muggle dentists, she enters the magical world with no family background in magic and becomes an outstanding pupil through exceptional discipline.",
+        "nuances": "She founds S.P.E.W., a campaign for house-elf welfare, drawing attention to inequality in wizarding society. Alongside her emotional intelligence, she earns enough trust to use a Time-Turner and repeatedly helps the group solve logical puzzles.",
+        "note": "Before the war, she alters her parents' memories to protect them and sends them to Australia. After the war, she finds them and restores their memories."
+      },
+      "de": {
+        "n": 2,
+        "title": "Hermione Granger",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gryffindor · Muggelstämmige Hexe",
+        "general": "Harrys und Rons engste Freundin und eine der begabtesten Hexen ihrer Generation. Als Tochter zweier Muggel-Zahnärzte betritt sie die magische Welt ohne familiäre Vorkenntnisse und wird durch außergewöhnliche Disziplin zu einer hervorragenden Schülerin.",
+        "nuances": "Mit B.ELFE.R., ihrem Bund für die Rechte der Hauselfen, macht sie auf Ungleichheiten in der Zauberergesellschaft aufmerksam. Neben ihrer emotionalen Intelligenz genießt sie genügend Vertrauen, um einen Zeitumkehrer zu benutzen, und hilft der Gruppe immer wieder bei logischen Rätseln.",
+        "note": "Vor dem Krieg verändert sie zum Schutz ihrer Eltern deren Erinnerungen und schickt sie nach Australien. Nach dem Krieg findet sie sie wieder und stellt ihre Erinnerungen wieder her."
+      }
+    },
+    "character-ron": {
+      "en": {
+        "n": 3,
+        "title": "Ron Weasley",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Pure-blood wizard",
+        "general": "The sixth Weasley child and Harry's first friend at Hogwarts. Growing up in a warm but financially struggling pure-blood family, he helps Harry and Hermione understand the traditions and everyday customs of wizarding society.",
+        "nuances": "He excels at wizard chess. His fear of living in his family's shadow, reflected in the Mirror of Erised, is central to his personal development. He is also deeply afraid of spiders, especially Aragog and his offspring.",
+        "note": "During the search for the Deathly Hallows, the influence of Slytherin's locket Horcrux drives him away from his friends for a time. He finds his way back with the Deluminator and destroys the locket with the Sword of Gryffindor."
+      },
+      "de": {
+        "n": 3,
+        "title": "Ron Weasley",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Reinblütiger Zauberer",
+        "general": "Das sechste Kind der Weasleys und Harrys erster Freund in Hogwarts. Er wächst in einer herzlichen, aber finanziell eingeschränkten reinblütigen Familie auf und vermittelt Harry und Hermine die Traditionen und Alltagsgewohnheiten der Zauberergesellschaft.",
+        "nuances": "Er beherrscht Zauberschach ausgezeichnet. Seine Angst, im Schatten seiner Familie zu stehen, spiegelt sich im Spiegel Nerhegeb wider und prägt seine persönliche Entwicklung. Außerdem fürchtet er sich sehr vor Spinnen, insbesondere vor Aragog und dessen Nachkommen.",
+        "note": "Auf der Suche nach den Heiligtümern des Todes treibt ihn der Einfluss von Slytherins Medaillon-Horkrux vorübergehend von seinen Freunden weg. Mithilfe des Deluminators findet er zurück und zerstört das Medaillon mit dem Schwert von Gryffindor."
+      }
+    },
+    "character-dumbledore": {
+      "en": {
+        "n": 4,
+        "title": "Albus Dumbledore",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hogwarts headmaster · Founder of the Order of the Phoenix",
+        "general": "An exceptionally powerful and respected wizard and headmaster of Hogwarts School of Witchcraft and Wizardry. He is the opponent Voldemort fears most and serves as Harry's mentor.",
+        "nuances": "He enjoys sherbet lemons and knitting patterns. He tells Harry he sees himself holding thick socks in the Mirror of Erised, though Harry doubts the answer. Defeating Gellert Grindelwald in 1945 and winning the Elder Wand further establish his reputation.",
+        "note": "As a young man he shared Grindelwald's dangerous ideal of the greater good and was involved in the circumstances surrounding his sister Ariana's death. After being cursed during the Horcrux hunt, he arranges his own death in advance with Severus Snape."
+      },
+      "de": {
+        "n": 4,
+        "title": "Albus Dumbledore",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Schulleiter von Hogwarts · Gründer des Ordens des Phönix",
+        "general": "Ein außerordentlich mächtiger und angesehener Zauberer und Schulleiter der Hogwarts-Schule für Hexerei und Zauberei. Er ist der Gegner, den Voldemort am meisten fürchtet, und dient Harry als Mentor.",
+        "nuances": "Er mag Zitronenbonbons und Strickmuster. Harry erzählt er, im Spiegel Nerhegeb sehe er sich mit einem Paar dicker Socken; Harry zweifelt allerdings an dieser Antwort. Sein Sieg über Gellert Grindelwald im Jahr 1945 und der Erwerb des Elderstabs festigen seinen Ruf.",
+        "note": "In seiner Jugend teilte er Grindelwalds gefährliche Vorstellung vom größeren Wohl und war in die Umstände des Todes seiner Schwester Ariana verwickelt. Nachdem er bei der Suche nach Horkruxen verflucht wurde, vereinbart er mit Severus Snape im Voraus seinen eigenen Tod."
+      }
+    },
+    "character-snape": {
+      "en": {
+        "n": 5,
+        "title": "Severus Snape",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Head of Slytherin · Potions master",
+        "general": "A cold, sarcastic and mysterious teacher of Potions and, later, Defence Against the Dark Arts at Hogwarts. His hostility towards Harry from the beginning is one of the series' enduring mysteries.",
+        "nuances": "In his youth he called himself the Half-Blood Prince and annotated his textbooks with improved potion recipes and spells, including Sectumsempra. He is a master of Occlumency, skilled enough to deceive Voldemort.",
+        "note": "He remains in love with Lily Potter and works as Dumbledore's double agent within Voldemort's ranks to protect her son. His Patronus takes the form of a silver doe, like Lily's. As he dies at Voldemort's hands, he passes his final memories to Harry."
+      },
+      "de": {
+        "n": 5,
+        "title": "Severus Snape",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Hauslehrer von Slytherin · Meister der Zaubertränke",
+        "general": "Ein kühler, sarkastischer und geheimnisvoller Lehrer für Zaubertränke und später für Verteidigung gegen die dunklen Künste in Hogwarts. Seine Feindseligkeit gegenüber Harry von Anfang an gehört zu den großen Rätseln der Reihe.",
+        "nuances": "In seiner Jugend nannte er sich den Halbblutprinzen und notierte in seinen Lehrbüchern verbesserte Trankrezepte und Zaubersprüche, darunter Sectumsempra. Er beherrscht die Okklumentik so meisterhaft, dass er selbst Voldemort täuschen kann.",
+        "note": "Seine Liebe zu Lily Potter bleibt bestehen. Um ihren Sohn zu schützen, arbeitet er für Dumbledore als Doppelagent in Voldemorts Reihen. Sein Patronus hat wie Lilys die Gestalt einer silbernen Hirschkuh. Als er durch Voldemort stirbt, übergibt er Harry seine letzten Erinnerungen."
+      }
+    },
+    "character-lord-voldemort": {
+      "en": {
+        "n": 6,
+        "title": "Lord Voldemort",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dark Lord · Leader of the Death Eaters",
+        "general": "Born Tom Marvolo Riddle, he becomes one of the most dangerous dark wizards to attend Hogwarts. His pursuit of immortality and pure-blood supremacy plunges Britain's magical community into two major wars.",
+        "nuances": "He descends from Salazar Slytherin and speaks Parseltongue. In English, Tom Marvolo Riddle is an anagram of I am Lord Voldemort. Dumbledore believes his mother Merope may have used a love potion on Tom Riddle Sr.; this is not established as a magical cause of Voldemort's inability to understand love.",
+        "note": "He intends to divide his soul into seven parts: the portion in his own body and six deliberate Horcruxes. The unintended fragment attached to Harry brings the total to eight soul fragments. In the final battle, his Killing Curse rebounds because the Elder Wand's allegiance belongs to Harry, not Voldemort."
+      },
+      "de": {
+        "n": 6,
+        "title": "Lord Voldemort",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Dunkler Lord · Anführer der Todesser",
+        "general": "Als Tom Marvolo Riddle geboren, wird er zu einem der gefährlichsten dunklen Zauberer, die Hogwarts besucht haben. Sein Streben nach Unsterblichkeit und reinblütiger Vorherrschaft stürzt die britische Zauberergesellschaft in zwei große Kriege.",
+        "nuances": "Er stammt von Salazar Slytherin ab und spricht Parsel. Im englischen Original ist Tom Marvolo Riddle ein Anagramm von I am Lord Voldemort. Dumbledore vermutet, dass seine Mutter Merope Tom Riddle senior mithilfe eines Liebestranks beeinflusst haben könnte. Ein magischer ursächlicher Zusammenhang mit Voldemorts Unfähigkeit, Liebe zu verstehen, ist jedoch nicht belegt.",
+        "note": "Er will seine Seele in sieben Teile aufspalten: den Teil in seinem eigenen Körper und sechs absichtlich geschaffene Horkruxe. Durch das unbeabsichtigt an Harry gebundene Seelenfragment entstehen insgesamt acht Teile. In der letzten Schlacht prallt sein Todesfluch zurück, weil die Treue des Elderstabs Harry und nicht Voldemort gilt."
+      }
+    },
+    "character-rubeus-hagrid": {
+      "en": {
+        "n": 7,
+        "title": "Rubeus Hagrid",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Gamekeeper · Keeper of Keys and Grounds at Hogwarts",
+        "general": "A half-giant gamekeeper and Harry's first true friend in the wizarding world. He later becomes Hogwarts' teacher of Care of Magical Creatures.",
+        "nuances": "Despite his imposing appearance, he is sensitive and affectionate. He cares deeply for dangerous creatures such as dragons, giant spiders and Blast-Ended Skrewts. The story strongly implies that the pieces of his broken wand are hidden inside his pink umbrella.",
+        "note": "Tom Riddle falsely accuses him of opening the Chamber of Secrets as a pupil, leading to his expulsion. His innocence is established in Harry's second year. During the Battle of Hogwarts he carries Harry, who is believed to be dead."
+      },
+      "de": {
+        "n": 7,
+        "title": "Rubeus Hagrid",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Wildhüter · Hüter der Schlüssel und Ländereien von Hogwarts",
+        "general": "Ein halbriesischer Wildhüter und Harrys erster wahrer Freund in der Zaubererwelt. Später unterrichtet er in Hogwarts Pflege magischer Geschöpfe.",
+        "nuances": "Trotz seines imposanten Aussehens ist er sensibel und liebevoll. Er kümmert sich mit großer Zuneigung um gefährliche Geschöpfe wie Drachen, Riesenspinnen und Knallrümpfige Kröter. Die Geschichte deutet deutlich an, dass sich die Teile seines zerbrochenen Zauberstabs in seinem rosa Regenschirm befinden.",
+        "note": "Tom Riddle beschuldigt ihn als Schüler fälschlich, die Kammer des Schreckens geöffnet zu haben, woraufhin er von der Schule verwiesen wird. In Harrys zweitem Schuljahr wird seine Unschuld bewiesen. Während der Schlacht von Hogwarts trägt er Harry, den alle für tot halten."
+      }
+    },
+    "character-minerva-mcgonagall": {
+      "en": {
+        "n": 8,
+        "title": "Minerva McGonagall",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Head of Gryffindor · Transfiguration professor",
+        "general": "The deputy headmistress of Hogwarts and a disciplined, fair and courageous member of the Order of the Phoenix. Her sharp gaze and high standards inspire both respect and affection among her pupils.",
+        "nuances": "She is a registered Animagus and can transform into a tabby cat with markings around its eyes resembling spectacles. An enthusiastic Gryffindor Quidditch supporter, she helps Harry join the team in his first year despite the usual school rules.",
+        "note": "She stays at the school to protect pupils during the periods of Umbridge's rule and Death Eater control. In the Battle of Hogwarts, she animates the stone statues with Piertotum Locomotor and helps lead the defence. She becomes headmistress after the war."
+      },
+      "de": {
+        "n": 8,
+        "title": "Minerva McGonagall",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Hauslehrerin von Gryffindor · Professorin für Verwandlung",
+        "general": "Die stellvertretende Schulleiterin von Hogwarts und ein diszipliniertes, gerechtes und mutiges Mitglied des Ordens des Phönix. Mit ihrem scharfen Blick und ihren hohen Ansprüchen gewinnt sie sowohl Respekt als auch Zuneigung ihrer Schülerinnen und Schüler.",
+        "nuances": "Als registrierter Animagus kann sie sich in eine getigerte Katze mit brillenähnlichen Zeichnungen um die Augen verwandeln. Sie ist begeisterte Anhängerin des Gryffindor-Quidditchteams und ermöglicht Harry entgegen den üblichen Schulregeln schon im ersten Jahr den Einstieg in die Mannschaft.",
+        "note": "Unter Umbridge und während der Herrschaft der Todesser bleibt sie in der Schule, um die Kinder zu schützen. In der Schlacht von Hogwarts erweckt sie mit Piertotum Locomotor steinerne Statuen zum Leben und leitet die Verteidigung mit. Nach dem Krieg wird sie Schulleiterin."
+      }
+    },
+    "character-sirius-black": {
+      "en": {
+        "n": 9,
+        "title": "Sirius Black",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Marauders (Padfoot)",
+        "general": "A rebellious wizard who breaks away from the pure-blood Black family's dark magical sympathies and is sorted into Gryffindor. He is James Potter's closest friend and Harry's godfather.",
+        "nuances": "An unregistered Animagus, he can transform into a large black dog, which explains his Marauder's Map nickname Padfoot. He is known for his magical motorbike and a love of freedom that sometimes makes him reckless.",
+        "note": "Falsely accused of betraying the Potters and murdering Peter Pettigrew, he spends twelve years in Azkaban. He escapes in Harry's third year to try to clear his name. During the battle at the Department of Mysteries, Bellatrix Lestrange strikes him and he falls through the Veil, dying."
+      },
+      "de": {
+        "n": 9,
+        "title": "Sirius Black",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Rumtreiber (Tatze)",
+        "general": "Ein rebellischer Zauberer, der sich von den Sympathien seiner reinblütigen Familie Black für die dunklen Künste löst und nach Gryffindor kommt. Er ist James Potters engster Freund und Harrys Pate.",
+        "nuances": "Als nicht registrierter Animagus kann er sich in einen großen schwarzen Hund verwandeln. Daher stammt sein Spitzname Tatze auf der Karte des Rumtreibers. Er ist für sein magisches Motorrad bekannt; seine Freiheitsliebe führt ihn manchmal zu unbedachtem Verhalten.",
+        "note": "Fälschlich des Verrats an den Potters und des Mordes an Peter Pettigrew beschuldigt, verbringt er zwölf Jahre in Askaban. In Harrys drittem Jahr flieht er, um seinen Namen reinzuwaschen. Im Kampf in der Mysteriumsabteilung trifft ihn ein Fluch von Bellatrix Lestrange; er fällt durch den Schleier und stirbt."
+      }
+    },
+    "character-remus-lupin": {
+      "en": {
+        "n": 10,
+        "title": "Remus Lupin",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Marauders (Moony)",
+        "general": "The popular and capable Defence Against the Dark Arts teacher during Harry's third year. He is a calm, compassionate wizard with extensive knowledge.",
+        "nuances": "Bitten by the werewolf Fenrir Greyback as a child, he transforms at each full moon. James, Sirius and Peter become Animagi so that they can accompany him. His nickname on the map is Moony, and he recommends chocolate to help pupils recover from Dementor encounters.",
+        "note": "He marries Nymphadora Tonks and they have a son, Teddy Lupin. He is killed by Antonin Dolohov during the Battle of Hogwarts and appears among the figures Harry calls forth using the Resurrection Stone."
+      },
+      "de": {
+        "n": 10,
+        "title": "Remus Lupin",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Rumtreiber (Moony)",
+        "general": "Der beliebte und fähige Lehrer für Verteidigung gegen die dunklen Künste in Harrys drittem Schuljahr. Er ist ein ruhiger, mitfühlender Zauberer mit umfassendem Wissen.",
+        "nuances": "Als Kind vom Werwolf Fenrir Greyback gebissen, verwandelt er sich bei jedem Vollmond. James, Sirius und Peter werden Animagi, um ihn begleiten zu können. Sein Spitzname auf der Karte lautet Moony; nach Begegnungen mit Dementoren empfiehlt er seinen Schülern Schokolade zur Erholung.",
+        "note": "Er heiratet Nymphadora Tonks; ihr Sohn heißt Teddy Lupin. In der Schlacht von Hogwarts wird er von Antonin Dolohow getötet. Er gehört zu den Gestalten, die Harry mithilfe des Steins der Auferstehung zu sich ruft."
+      }
+    },
+    "character-draco": {
+      "en": {
+        "n": 11,
+        "title": "Draco Malfoy",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Heir to a pure-blood family",
+        "general": "The only child of the affluent and established Malfoy family, and Harry's principal school rival. He grows up adopting his father Lucius's ideas about pure-blood superiority.",
+        "nuances": "He plays Seeker for Slytherin and uses sarcasm and arrogance to intimidate other pupils. As the books progress, fear and regret become increasingly apparent as he faces pressure to protect his family.",
+        "note": "In his sixth year Voldemort orders him to kill Dumbledore. On the Astronomy Tower he disarms Dumbledore but cannot bring himself to kill him, unknowingly gaining the Elder Wand's allegiance. The Malfoys withdraw from the conflict and survive the war."
+      },
+      "de": {
+        "n": 11,
+        "title": "Draco Malfoy",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Slytherin · Erbe einer reinblütigen Familie",
+        "general": "Das einzige Kind der wohlhabenden und alteingesessenen Familie Malfoy und Harrys wichtigster Schulrivale. Schon früh übernimmt er die Vorstellungen seines Vaters Lucius von der Überlegenheit reinblütiger Zauberer.",
+        "nuances": "Er spielt als Sucher für Slytherin und versucht mit Spott und Arroganz, andere Schüler einzuschüchtern. Im Verlauf der Bücher treten Angst und Reue immer deutlicher hervor, als er unter Druck gerät, seine Familie zu schützen.",
+        "note": "In seinem sechsten Schuljahr beauftragt ihn Voldemort, Dumbledore zu töten. Auf dem Astronomieturm entwaffnet er Dumbledore, bringt es aber nicht über sich, ihn zu töten. Unwissentlich gewinnt er dadurch die Treue des Elderstabs. Die Malfoys ziehen sich aus dem Kampf zurück und überleben den Krieg."
+      }
+    },
+    "character-luna": {
+      "en": {
+        "n": 12,
+        "title": "Luna Lovegood",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · Unconventional witch",
+        "general": "A dreamy and candid Ravenclaw pupil who embodies the spirit of The Quibbler, the magazine edited by her father Xenophilius Lovegood. She is one of Harry's most loyal and non-judgemental friends.",
+        "nuances": "She believes in unproven creatures such as Nargles and Crumple-Horned Snorkacks, and wears radish earrings and Spectrespecs. Having witnessed her mother's death in a magical experiment as a child, she can see Thestrals.",
+        "note": "An active member of Dumbledore's Army, she fights in the Department of Mysteries and at Hogwarts. In her seventh-year period, the Death Eaters hold her captive at Malfoy Manor to put pressure on her father. She later becomes a magizoologist and marries Rolf Scamander."
+      },
+      "de": {
+        "n": 12,
+        "title": "Luna Lovegood",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ravenclaw · Unkonventionelle Hexe",
+        "general": "Eine verträumte, offenherzige Ravenclaw-Schülerin, die den Geist des Klitterers verkörpert, der Zeitschrift ihres Vaters Xenophilius Lovegood. Sie ist eine von Harrys treuesten Freundinnen und urteilt nicht vorschnell über andere.",
+        "nuances": "Sie glaubt an nicht nachgewiesene Wesen wie Nargel und Schrumpfhörnige Schnarchkackler, trägt Radieschenohrringe und eine Spectrespecs-Brille. Als Kind erlebte sie den Tod ihrer Mutter bei einem Zauberexperiment mit; deshalb kann sie Thestrale sehen.",
+        "note": "Sie ist ein aktives Mitglied von Dumbledores Armee und kämpft in der Mysteriumsabteilung sowie in Hogwarts. Während der letzten Schuljahre halten die Todesser sie im Anwesen der Malfoys gefangen, um Druck auf ihren Vater auszuüben. Später wird sie Magizoologin und heiratet Rolf Scamander."
+      }
+    },
+    "character-neville": {
+      "en": {
+        "n": 13,
+        "title": "Neville Longbottom",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Herbology enthusiast",
+        "general": "A Gryffindor pupil who initially seems forgetful, clumsy and insecure but gradually develops remarkable courage. His grandmother Augusta Longbottom raises him.",
+        "nuances": "He is one of the two children who could fit the prophecy, the other being Harry. His exceptional skill in Herbology eventually leads him to become a Hogwarts professor.",
+        "note": "His parents lose their mental health after being tortured by Bellatrix Lestrange and other Death Eaters. During the Battle of Hogwarts he draws the Sword of Gryffindor from the Sorting Hat and kills Nagini, the last remaining Horcrux."
+      },
+      "de": {
+        "n": 13,
+        "title": "Neville Longbottom",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Begeisterter Kräuterkundler",
+        "general": "Ein Gryffindor-Schüler, der zunächst vergesslich, ungeschickt und unsicher wirkt, aber im Laufe der Zeit bemerkenswerten Mut entwickelt. Er wird von seiner Großmutter Augusta Longbottom großgezogen.",
+        "nuances": "Er ist eines der beiden Kinder, auf die die Prophezeiung zutreffen könnte; das andere ist Harry. Sein außergewöhnliches Talent für Kräuterkunde führt später dazu, dass er Professor in Hogwarts wird.",
+        "note": "Seine Eltern verlieren ihre geistige Gesundheit, nachdem Bellatrix Lestrange und weitere Todesser sie gefoltert haben. In der Schlacht von Hogwarts zieht er das Schwert von Gryffindor aus dem Sprechenden Hut und tötet Nagini, den letzten verbliebenen Horkrux."
+      }
+    },
+    "character-ginny": {
+      "en": {
+        "n": 14,
+        "title": "Ginny Weasley",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditch player",
+        "general": "The youngest Weasley child and the first girl born into the family for generations. Her strong will, humour and powerful magic, particularly the Bat-Bogey Hex, set her apart.",
+        "nuances": "Initially shy around Harry, she soon develops her own identity and confidence. She later plays professionally for the Holyhead Harpies and becomes a sports journalist for the Daily Prophet.",
+        "note": "In her first year, Tom Riddle's diary possesses her and compels her to open the Chamber of Secrets; Harry rescues her. After the war, she marries Harry Potter and they have three children: James Sirius, Albus Severus and Lily Luna."
+      },
+      "de": {
+        "n": 14,
+        "title": "Ginny Weasley",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Gryffindor · Quidditchspielerin",
+        "general": "Das jüngste Kind der Weasleys und das erste Mädchen der Familie seit Generationen. Sie zeichnet sich durch ihren starken Willen, ihren Humor und ihre kraftvolle Magie aus, insbesondere durch den Flederwicht-Fluch.",
+        "nuances": "Anfangs ist sie in Harrys Gegenwart schüchtern, entwickelt aber bald eine eigenständige Identität und Selbstvertrauen. Später spielt sie professionell bei den Holyhead Harpies und wird Sportjournalistin beim Tagespropheten.",
+        "note": "In ihrem ersten Schuljahr ergreift Tom Riddles Tagebuch Besitz von ihr und zwingt sie, die Kammer des Schreckens zu öffnen; Harry rettet sie. Nach dem Krieg heiratet sie Harry Potter. Ihre drei Kinder heißen James Sirius, Albus Severus und Lily Luna."
+      }
+    },
+    "character-bellatrix-lestrange": {
+      "en": {
+        "n": 15,
+        "title": "Bellatrix Lestrange",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Death Eater · Fanatical supporter of Voldemort",
+        "general": "Born into the Black family, she is a cruel, unstable and fanatical dark witch. Her obsessive devotion to Voldemort makes her one of the most feared Death Eaters.",
+        "nuances": "She is the aunt of Nymphadora Tonks and Draco Malfoy, cousin of Sirius Black, and sister of Narcissa and Andromeda. She takes pleasure in using the Cruciatus Curse; her maiden name is Black.",
+        "note": "Imprisoned in Azkaban for torturing Frank and Alice Longbottom, she later escapes. She kills Sirius Black and Dobby. During the Battle of Hogwarts, Molly Weasley defeats and kills her after she attacks Ginny."
+      },
+      "de": {
+        "n": 15,
+        "title": "Bellatrix Lestrange",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Todesserin · Fanatische Anhängerin Voldemorts",
+        "general": "Als Angehörige der Familie Black ist sie eine grausame, unberechenbare und fanatische dunkle Hexe. Ihre besessene Ergebenheit gegenüber Voldemort macht sie zu einer der gefürchtetsten Todesserinnen.",
+        "nuances": "Sie ist die Tante von Nymphadora Tonks und Draco Malfoy, die Cousine von Sirius Black sowie die Schwester von Narcissa und Andromeda. Sie setzt den Cruciatus-Fluch mit Vergnügen ein; ihr Geburtsname lautet Black.",
+        "note": "Wegen der Folter an Frank und Alice Longbottom wird sie in Askaban inhaftiert, aus dem sie später flieht. Sie tötet Sirius Black und Dobby. In der Schlacht von Hogwarts besiegt und tötet Molly Weasley sie, nachdem sie Ginny angegriffen hat."
+      }
+    },
+    "character-dobby": {
+      "en": {
+        "n": 16,
+        "title": "Dobby",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Free house-elf · Harry's loyal friend",
+        "general": "A large-eyed, bat-eared house-elf who is initially enslaved by the Malfoy family. He is known for the extraordinary lengths he goes to in his attempts to protect Harry.",
+        "nuances": "After gaining his freedom, he seeks paid employment, unlike most other house-elves, and collects socks. He works for wages in the Hogwarts kitchens and can perform powerful house-elf magic without a wand.",
+        "note": "At the end of Harry's second year, Harry tricks Lucius Malfoy into giving Dobby a sock, granting the elf his freedom. In the seventh year, Dobby is fatally wounded by a knife thrown by Bellatrix Lestrange while rescuing Harry and his friends from Malfoy Manor."
+      },
+      "de": {
+        "n": 16,
+        "title": "Dobby",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Freier Hauself · Harrys treuer Freund",
+        "general": "Ein Hauself mit großen Augen und fledermausartigen Ohren, der zunächst von der Familie Malfoy versklavt wird. Er ist dafür bekannt, außergewöhnliche Anstrengungen zu unternehmen, um Harry zu schützen.",
+        "nuances": "Nach seiner Befreiung möchte er im Gegensatz zu den meisten anderen Hauselfen gegen Bezahlung arbeiten und sammelt Socken. Er arbeitet für Lohn in der Küche von Hogwarts und kann ohne Zauberstab mächtige Hauselfenmagie wirken.",
+        "note": "Am Ende von Harrys zweitem Schuljahr bringt Harry Lucius Malfoy mit einer List dazu, Dobby eine Socke zu überreichen; dadurch erlangt der Elf seine Freiheit. Im siebten Jahr wird Dobby bei der Rettung von Harry und seinen Freunden aus dem Anwesen der Malfoys durch ein von Bellatrix Lestrange geworfenes Messer tödlich verletzt."
+      }
+    }
+  }
+}

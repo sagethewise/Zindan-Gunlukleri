@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-17",
+  "status": "partial",
+  "scope": "Hogwarts set 1, 16 profiles in TR/EN/DE. Full translated role, general, nuances and notes. Other profiles remain untranslated. Targeted canon corrections, not comprehensive source verification.",
+  "translated": [
+    "character-harry",
+    "character-hermione",
+    "character-ron",
+    "character-dumbledore",
+    "character-snape",
+    "character-lord-voldemort",
+    "character-rubeus-hagrid",
+    "character-minerva-mcgonagall",
+    "character-sirius-black",
+    "character-remus-lupin",
+    "character-draco",
+    "character-luna",
+    "character-neville",
+    "character-ginny",
+    "character-bellatrix-lestrange",
+    "character-dobby"
+  ],
+  "corrections": [
+    "character-harry",
+    "character-dumbledore",
+    "character-lord-voldemort",
+    "character-rubeus-hagrid",
+    "character-draco",
+    "character-bellatrix-lestrange",
+    "character-dobby"
+  ],
+  "sources": [
+    "https://www.harrypotter.com/features/history-of-voldemorts-horcruxes",
+    "https://www.harrypotter.com/features/when-magic-in-harry-potter-goes-really-really-wrong",
+    "https://www.harrypotter.com/features/best-theories-made-by-harry-potter-characters",
+    "https://www.harrypotter.com/features/everything-we-know-about-the-elder-wand",
+    "https://www.harrypotter.com/features/things-you-may-not-have-noticed-about-albus-dumbledore",
+    "https://www.harrypotter.com/features/what-we-learned-from-rubeus-hagrid",
+    "https://www.harrypotter.com/features/love-potion-guide-hogwarts-most-intoxicating-tonic",
+    "https://www.harrypotter.com/fact-file/magical-miscellany/the-black-family",
+    "https://www.harrypotter.com/features/andromeda-narcissa-and-bellatrix-a-tale-of-three-sisters",
+    "https://www.harrypotter.com/features/heroic-house-elves-of-the-wizarding-world"
+  ]
+}

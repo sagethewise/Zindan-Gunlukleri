@@ -7,7 +7,7 @@
       "role": "Gryffindor • Sağ Kalan Çocuk",
       "general": "Voldemort'un öldürme lanetinden kurtulan tek kişi olarak büyücü dünyasında efsaneleşen yetim büyücü. Dursley ailesinin yanında büyüdükten sonra Hogwarts'ta Gryffindor'a seçilir ve Lord Voldemort'a karşı mücadelenin sembolü hâline gelir.",
       "nuances": "Alnındaki şimşek biçimli yara izi, lanet gecesinden kalan en belirgin işarettir. Uçma ve Karanlık Sanatlara Karşı Savunma konularında doğal yeteneklidir; Hogwarts'ta Arayıcı (Seeker) olarak Quidditch oynar ve Seçmen Şapka onu Slytherin yerine kendi tercihiyle Gryffindor'a yerleştirmiştir.",
-      "note": "Voldemort'un parçalanmış ruhundan bir parçayı istemsizce içinde taşıyan bir Hortkuluk'tur; son savaşta bu bağı kırmak için kendini feda eder ve Ölüm'ün Efendisi olarak geri dönerek Voldemort'u yener.",
+      "note": "Voldemort'un ruhundan kopan bir parçayı istemeden içinde taşıdığı için fiilen bir Hortkuluk hâline gelmiştir. Son savaşta kendini feda etmeyi kabul eder; Ölümcül Lanet içindeki ruh parçasını yok eder. Harry geri dönerek Voldemort'la son kez karşılaşır. Ölüm Yadigârları bağlamında ölümü kabullenmesi, 'Ölüm'ün Efendisi' temasının temelidir.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -39,7 +39,7 @@
       "set": 1,
       "role": "Hogwarts Müdürü • Zümrüdüanka Yoldaşlığı Kurucusu",
       "general": "Büyücü dünyasının en güçlü ve saygı duyulan büyücüsü, Hogwarts Cadılık ve Büyücülük Okulu Müdürü. Hem Karanlık Lord Voldemort'un tek korktuğu rakip hem de Harry'nin akıl hocasıdır.",
-      "nuances": "Tatlılara, özellikle limonlu şerbete ve örgü dergilerine düşkündür; çorap koleksiyonu takıntısı vardır. Mürver Asa'nın sahibi olması ve 1945'te Gellert Grindelwald'ı yenmesi ona uluslararası ün kazandırmıştır.",
+      "nuances": "Limonlu şekerleri ve örgü desenlerini sever; Kelid Aynası'nda kendisini bir çift kalın çorapla gördüğünü söyler, ancak Harry bu yanıtın dürüstlüğünden emin değildir. 1945'te Gellert Grindelwald'ı yenerek Mürver Asa'nın hâkimiyetini kazanması ününü pekiştirir.",
       "note": "Gençliğinde Grindelwald ile 'Çoğunluğun İyiliği İçin' adlı tehlikeli bir ideolojiyi paylaşmış ve kız kardeşi Ariana'nın ölümünde payı olmuştur. Hortkuluk avında lanetlenen elini durduramadığı için kendi ölümünü Severus Snape ile önceden planlar.",
       "sourceSpoiler": true,
       "variants": []
@@ -61,8 +61,8 @@
       "set": 1,
       "role": "Karanlık Lord • Ölüm Yiyenlerin Lideri",
       "general": "Gerçek adı Tom Marvolo Riddle olan, Hogwarts'tan yetişen en tehlikeli ve karanlık büyücü. Ölümsüzlüğü ve safkan üstünlüğünü hedefleyerek Britanya büyücü dünyasını iki büyük savaşa sürükler.",
-      "nuances": "Salazar Slytherin'in son vârisi olarak Çatalağız (Parseltongue) konuşabilir. Tom Riddle ismi ile 'I am Lord Voldemort' ifadesi anagramdır; ayrıca bir Aşk İksiri'nin (Amortentia) etkisi altında doğduğu için sevgiyi asla anlayamamıştır.",
-      "note": "Ruhunu 7 parçaya (Harry dahil 7. Hortkuluk olarak istemeden toplam 8 parçaya) bölerek ölümsüzlük arar. Tüm Hortkuluk'ları yok edildikten sonra Mürver Asa'nın gerçek sahibi Harry olmadığı için laneti geri teper ve hayatını kaybeder.",
+      "nuances": "Salazar Slytherin'in soyundan gelir ve Çatalağız (Parseltongue) konuşabilir. İngilizce Tom Marvolo Riddle adı, 'I am Lord Voldemort' ifadesinin anagramıdır. Dumbledore, annesi Merope'nin Tom Riddle Sr.'ı bir aşk iksiriyle etkilemiş olabileceğini düşünür; bu, sevgiyi anlayamamasının kanıtlanmış büyüsel nedeni değildir.",
+      "note": "Ruhunu yedi parçaya ayırmayı amaçlar: kendi bedenindeki parça ve altı kasıtlı Hortkuluk. Harry'nin içinde istemeden kalan parça da hesaba katıldığında toplam sekiz ruh parçası ortaya çıkar. Son savaşta Mürver Asa'nın sadakati Voldemort'a değil Harry'ye ait olduğundan Ölümcül Lanet geri teper ve Voldemort ölür.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -72,7 +72,7 @@
       "set": 1,
       "role": "Hogwarts Bekçisi • Anahtarların ve Toprakların Koruyucusu",
       "general": "Dev kanı taşıyan yarı dev bekçi ve Harry'nin büyücü dünyasındaki ilk gerçek dostu. İlerleyen yıllarda Hogwarts'ta Sihirli Yaratıkların Bakımı dersini vermeye başlar.",
-      "nuances": "Görünümünün aksine son derece hassas ve duygusaldır; tehlikeli yaratıklara (ejderhalar, dev örümcekler, Patlayıcı Uçlu Kelebekler) 'tatlı ve uysal' muamelesi yapar. Kırılan asasının parçalarını pembe şemsiyesinin içinde gizler.",
+      "nuances": "Görünümünün aksine son derece hassas ve duygusaldır; ejderhalar, dev örümcekler ve Blast-Ended Skrewts (patlayıcı uçlu büyülü yaratıklar) gibi tehlikeli türlere sevgiyle yaklaşır. Kırılan asasının parçalarını pembe şemsiyesinde sakladığı güçlü biçimde ima edilir.",
       "note": "Gençliğinde Sırlar Odası'nı açtığı yönünde Tom Riddle tarafından atılan iftira nedeniyle okuldan atılmıştır; ancak Harry'nin ikinci yılında suçsuzluğu kanıtlanır ve Hogwarts Savaşı'nda ölü sanılan Harry'yi kucağında taşır.",
       "sourceSpoiler": false,
       "variants": []
@@ -117,7 +117,7 @@
       "role": "Slytherin • Safkan Aile Vârisi",
       "general": "Varlıklı ve köklü Malfoy ailesinin tek çocuğu, Harry'nin Hogwarts'taki başlıca okul rakibi. Babası Lucius'un safkan üstünlüğü fikirlerini küçük yaştan itibaren benimseyerek büyür.",
       "nuances": "Slytherin'in Arayıcısıdır ve alaycı, kibirli tavırlarıyla çevresindeki öğrencileri sindirmeye çalışır. İlerleyen kitaplarda ailesini korumak zorunda kaldıkça korku ve pişmanlık duyguları belirginleşir.",
-      "note": "Altıncı yılda Voldemort tarafından Dumbledore'u öldürmekle görevlendirilir ancak son anda asasını indiremez; böylece Mürver Asa'nın gerçek efendisi farkında olmadan kendisi olur. Savaşın sonunda ailesiyle birlikte taraf değiştirip hayatta kalır.",
+      "note": "Altıncı yılda Voldemort tarafından Dumbledore'u öldürmekle görevlendirilir. Astronomi Kulesi'nde Dumbledore'u silahsızlandırır fakat onu öldüremez. Böylece Mürver Asa'nın sadakatini farkında olmadan kazanır. Savaşın sonunda Malfoy ailesi çatışmadan uzaklaşarak hayatta kalır.",
       "sourceSpoiler": true,
       "variants": []
     },
@@ -160,7 +160,7 @@
       "set": 1,
       "role": "Ölüm Yiyen • Voldemort'un En Sadık Destekçisi",
       "general": "Black ailesinden doğan, acımasız, dengesiz ve fanatik bir Karanlık cadı. Voldemort'a duyduğu saplantılı bağlılıkla Ölüm Yiyenler arasındaki en korkulan isimlerden biridir.",
-      "nuances": "Sirius Black ve Nymphadora Tonks'un teyzesi, Narcissa Malfoy'un kız kardeşidir. Cruciatus Laneti'ni (işkence laneti) kullanmaktan zevk alır; evlilik öncesi soyadı Black'tir.",
+      "nuances": "Nymphadora Tonks ve Draco Malfoy'un teyzesi, Sirius Black'in kuzeni; Narcissa ve Andromeda'nın kız kardeşidir. Cruciatus Laneti'ni kullanmaktan zevk alır; evlilik öncesi soyadı Black'tir.",
       "note": "Frank ve Alice Longbottom'a işkence ettiği için Azkaban'da yattıktan sonra kaçar. Sirius Black'i ve Dobby'yi öldürür; Hogwarts Savaşı'nda Ginny'ye saldırmasının ardından Molly Weasley tarafından yenilerek öldürülür.",
       "sourceSpoiler": true,
       "variants": []
@@ -172,7 +172,7 @@
       "role": "Özgür Ev Cini • Harry'nin Sadık Dostu",
       "general": "Başlangıçta Malfoy ailesinin kölesi olan, büyük gözlü ve yarasa kulaklı ev cini. Harry'yi korumak için türlü çılgın yollara başvurmasıyla tanınır.",
       "nuances": "Özgürlüğüne kavuştuktan sonra diğer ev cinlerinin aksine ücretli çalışmak ister ve çorap koleksiyonu biriktirir. Hogwarts mutfağında ücretli çalışan tek cin olarak bilinir; asaya ihtiyaç duymadan güçlü cin büyüsü yapabilir.",
-      "note": "İkinci yılın sonunda Harry'nin Lucius Malfoy'u kandırarak günlüğün içine bir çorap koymasıyla özgürleşir. Yedinci yılda Malfoy Malikanesi'nden Harry ve arkadaşlarını kurtarırken Bellatrix Lestrange'ın fırlattığı gümüş bıçakla hayatını kaybeder.",
+      "note": "İkinci yılın sonunda Harry, Lucius Malfoy'u bir çorabı Dobby'ye vermesi için kandırır; böylece ev cini özgürlüğüne kavuşur. Yedinci yılda Malfoy Malikanesi'nden Harry ve arkadaşlarını kurtarırken Bellatrix Lestrange'ın fırlattığı bıçakla ölümcül biçimde yaralanır.",
       "sourceSpoiler": true,
       "variants": []
     },
