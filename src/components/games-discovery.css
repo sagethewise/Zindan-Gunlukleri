@@ -65,7 +65,7 @@
 .dd-games-index #articles .dd-guide-image{width:100%;height:210px;flex:0 0 210px;aspect-ratio:auto;border-radius:12px;overflow:hidden}
 .dd-games-index #articles .dd-overlay-tag{inset:auto auto 8px 12px;padding:0 9px;font-size:11px;line-height:24px;background:#0c0f13;border-radius:6px;max-width:calc(100% - 24px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dd-games-index #articles .dd-guide-info{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:0 10px 8px;min-height:0}
-.dd-games-index #articles .dd-guide-info>:not(.dd-kicker,h3,p,.dd-text-link){display:none}
+.dd-games-index #articles .dd-guide-info>:not(.dd-kicker,h3,p,.dd-text-link,.dd-editorial-date-row){display:none}
 .dd-games-index #articles .dd-guide-info .dd-kicker{font-size:11px;line-height:14px;color:#afb6bf;margin:0}
 .dd-games-index #articles .dd-guide-info :is(h3,p){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0;overflow-wrap:anywhere;min-height:0}
 .dd-games-index #articles .dd-guide-info h3{font:600 22px/1.22 Outfit,sans-serif;color:#eeeae3}
@@ -80,3 +80,7 @@
 .dd-games-index #articles .dd-guide-info h3{font-size:20px;-webkit-line-clamp:3}
 .dd-games-index #articles .dd-filter .dd-search{flex-basis:100%}
 }
+
+.dd-games-index #articles .dd-guide-info > .dd-editorial-date-row { display:flex; align-self:stretch; width:100%; box-sizing:border-box; }
+.dd-games-index #articles .dd-guide-info { flex:1; }
+.dd-games-index #articles .dd-guide-info > .dd-editorial-date-row { margin-top:auto; }
