@@ -830,5 +830,71 @@
       "en": "The gigantic winged dragon of Tolkien's mythology.",
       "de": "Der gewaltige geflügelte Drache in Tolkiens Mythologie."
     }
+  },
+  "dune": {
+    "paul-atreides": {
+      "en": "The young and educated heir of House Atreides.",
+      "de": "Der junge, gebildete Erbe des Hauses Atreides."
+    },
+    "jessica": {
+      "en": "A woman of House Atreides trained by the Bene Gesserit.",
+      "de": "Eine Frau des Hauses Atreides mit Bene-Gesserit-Ausbildung."
+    },
+    "leto-atreides": {
+      "en": "The respected Duke of House Atreides.",
+      "de": "Der angesehene Herzog des Hauses Atreides."
+    },
+    "gurney-halleck": {
+      "en": "A veteran fighter and musician of House Atreides.",
+      "de": "Ein erfahrener Kämpfer und Musiker des Hauses Atreides."
+    },
+    "duncan-idaho": {
+      "en": "A skilled swordmaster loyal to House Atreides.",
+      "de": "Ein fähiger Schwertmeister im Dienst des Hauses Atreides."
+    },
+    "thufir-hawat": {
+      "en": "A veteran Mentat serving House Atreides.",
+      "de": "Ein erfahrener Mentat im Dienst des Hauses Atreides."
+    },
+    "chani": {
+      "en": "A young Fremen warrior of Arrakis.",
+      "de": "Eine junge Fremen-Kriegerin von Arrakis."
+    },
+    "stilgar": {
+      "en": "An experienced Fremen community leader.",
+      "de": "Ein erfahrener Anführer der Fremen."
+    },
+    "vladimir-harkonnen": {
+      "en": "The influential Baron of House Harkonnen.",
+      "de": "Der einflussreiche Baron des Hauses Harkonnen."
+    },
+    "feyd-rautha": {
+      "en": "An ambitious young warrior of House Harkonnen.",
+      "de": "Ein ehrgeiziger junger Krieger des Hauses Harkonnen."
+    },
+    "character-glossu-rabban": {
+      "en": "A harsh governor of House Harkonnen.",
+      "de": "Ein harter Statthalter des Hauses Harkonnen."
+    },
+    "character-gaius-helen-mohiam": {
+      "en": "A respected Reverend Mother of the Bene Gesserit.",
+      "de": "Eine angesehene Ehrwürdige Mutter der Bene Gesserit."
+    },
+    "irulan": {
+      "en": "An educated princess of House Corrino.",
+      "de": "Eine gebildete Prinzessin des Hauses Corrino."
+    },
+    "shaddam-iv": {
+      "en": "The Corrino ruler of the Imperium.",
+      "de": "Der Corrino-Herrscher des Imperiums."
+    },
+    "character-alia-atreides": {
+      "en": "An unusual young member of House Atreides.",
+      "de": "Ein außergewöhnliches junges Mitglied des Hauses Atreides."
+    },
+    "character-dr-wellington-yueh": {
+      "en": "The Atreides physician trained at the Suk School.",
+      "de": "Der an der Suk-Schule ausgebildete Arzt der Atreides."
+    }
   }
 }

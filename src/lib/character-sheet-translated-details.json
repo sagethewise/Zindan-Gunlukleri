@@ -4994,5 +4994,439 @@
         "note": "Eärendil, der auf der Vingilot durch den Himmel segelt und von den Großen Adlern unterstützt wird, tötet ihn nach einem Kampf, der Tag und Nacht dauert. Beim Sturz vom Himmel zertrümmert Ancalagon die Türme des Thangorodrim."
       }
     }
+  },
+  "dune": {
+    "paul-atreides": {
+      "en": {
+        "n": 1,
+        "title": "Paul Atreides",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 60,
+            "title": "The Preacher",
+            "set": 4,
+            "role": "Mysterious blind preacher · Streets of Arrakeen",
+            "general": "In Children of Dune, a blind prophet emerges from the desert into Arrakeen, guided by a young boy, to denounce Alia's corrupt religion and priesthood.",
+            "nuances": "His courageous, wise words disturb and impress the public. The Qizarate priests hesitate to silence him because he reminds them of Muad'Dib himself.",
+            "note": "He is Paul Atreides, blinded and presumed dead after walking into the desert. Following his encounter with Leto II, he publicly denounces Alia in Arrakeen and is stabbed to death.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/the-preacher.webp"
+          }
+        ],
+        "role": "House Atreides · Muad'Dib / Kwisatz Haderach",
+        "general": "The son of Duke Leto Atreides and Lady Jessica, whose move from Caladan to Arrakis changes the fate of the Imperium. Among the Fremen he becomes a messianic figure known as Usul and Muad'Dib.",
+        "nuances": "He receives Bene Gesserit training, Mentat discipline and instruction in Atreides martial arts. Surviving the gom jabbar test demonstrates extraordinary self-control, but prescience increasingly confines rather than liberates him.",
+        "note": "He overthrows Shaddam IV and ascends the imperial throne, yet cannot prevent the jihad fought in his name from killing billions. In Dune Messiah a stone burner blinds him, and he walks into the desert according to Fremen custom. Years later he returns as the Preacher."
+      },
+      "de": {
+        "n": 1,
+        "title": "Paul Atreides",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 60,
+            "title": "Der Prediger",
+            "set": 4,
+            "role": "Geheimnisvoller blinder Prediger · Straßen von Arrakeen",
+            "general": "In Die Kinder des Wüstenplaneten kommt ein blinder Prophet aus der Wüste nach Arrakeen. Von einem Jungen geführt, prangert er Alias korrupte Religion und Priesterschaft an.",
+            "nuances": "Seine mutigen, weisen Worte verunsichern und beeindrucken das Volk. Die Priester des Qizarats zögern, ihn zum Schweigen zu bringen, weil er sie an Muad'Dib selbst erinnert.",
+            "note": "Er ist Paul Atreides, der nach seinem Gang in die Wüste für tot gehalten wurde. Nach der Begegnung mit Leto II. prangert er Alia öffentlich in Arrakeen an und wird erstochen.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/the-preacher.webp"
+          }
+        ],
+        "role": "Haus Atreides · Muad'Dib / Kwisatz Haderach",
+        "general": "Der Sohn Herzog Leto Atreides' und Lady Jessicas, dessen Umzug von Caladan nach Arrakis das Schicksal des Imperiums verändert. Unter den Fremen wird er zu einer messianischen Gestalt namens Usul und Muad'Dib.",
+        "nuances": "Er erhält eine Bene-Gesserit-Ausbildung, Mentat-Schulung und Unterricht in den Kampfkünsten der Atreides. Das Überleben der Gom-Jabbar-Prüfung beweist außergewöhnliche Selbstbeherrschung, doch seine Hellsicht engt ihn zunehmend ein, statt ihn zu befreien.",
+        "note": "Er stürzt Shaddam IV. und besteigt den Kaiserthron, kann aber nicht verhindern, dass der in seinem Namen geführte Dschihad Milliarden Menschen tötet. In Der Herr des Wüstenplaneten erblindet er durch einen Steinbrenner und geht nach Fremen-Brauch in die Wüste. Jahre später kehrt er als Prediger zurück."
+      }
+    },
+    "jessica": {
+      "en": {
+        "n": 2,
+        "title": "Lady Jessica",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Lady of House Atreides",
+        "general": "Duke Leto's beloved concubine and mother of Paul and Alia. Trained in the ancient Bene Gesserit sisterhood, she masters the Voice, bodily control and the interpretation of human psychology.",
+        "nuances": "Out of love for Leto she disobeys the Bene Gesserit order to bear a daughter and gives birth to Paul. The Kwisatz Haderach thus arrives a generation earlier than planned.",
+        "note": "Her biological father is revealed to be Baron Vladimir Harkonnen, the Atreides' chief enemy. While pregnant, she survives the Water of Life ordeal and becomes a Reverend Mother, awakening Alia's ancestral memories before birth."
+      },
+      "de": {
+        "n": 2,
+        "title": "Lady Jessica",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Lady des Hauses Atreides",
+        "general": "Herzog Letos geliebte Konkubine und Mutter von Paul und Alia. Im alten Schwesternorden der Bene Gesserit ausgebildet, beherrscht sie die Stimme, Körperkontrolle und das Lesen menschlicher Verhaltensweisen.",
+        "nuances": "Aus Liebe zu Leto missachtet sie den Befehl der Bene Gesserit, eine Tochter zu gebären, und bringt Paul zur Welt. Damit erscheint der Kwisatz Haderach eine Generation früher als geplant.",
+        "note": "Ihr leiblicher Vater ist ausgerechnet Baron Wladimir Harkonnen, der Erzfeind der Atreides. Während ihrer Schwangerschaft übersteht sie die Prüfung mit dem Wasser des Lebens und wird zur Ehrwürdigen Mutter; dadurch erwachen Alias Ahnenerinnerungen bereits vor ihrer Geburt."
+      }
+    },
+    "leto-atreides": {
+      "en": {
+        "n": 3,
+        "title": "Duke Leto Atreides",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Atreides · Duke",
+        "general": "The honourable, just and beloved ruler of Caladan, and Paul's father. By imperial order he assumes control of the profitable but dangerous planet Arrakis from the Harkonnens.",
+        "nuances": "Unlike Baron Harkonnen, he rules through loyalty and compassion rather than fear and cruelty. Knowing Arrakis may be a trap, he nevertheless hopes to gain the desert power of the Fremen.",
+        "note": "Betrayed by his physician Wellington Yueh, he is captured by the Harkonnens. He attempts to kill the Baron by biting the poison tooth Yueh has implanted; Piter De Vries and guards die, but the Baron escapes."
+      },
+      "de": {
+        "n": 3,
+        "title": "Duke Leto Atreides",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Atreides · Herzog",
+        "general": "Der ehrenhafte, gerechte und bei seinem Volk beliebte Herrscher Caladans und Vater Pauls. Auf kaiserlichen Befehl übernimmt er von den Harkonnen die Herrschaft über den einträglichen, aber gefährlichen Planeten Arrakis.",
+        "nuances": "Anders als Baron Harkonnen herrscht er durch Loyalität und Mitgefühl statt durch Furcht und Grausamkeit. Obwohl er eine Falle auf Arrakis vermutet, hofft er, die Wüstenmacht der Fremen für sich zu gewinnen.",
+        "note": "Durch seinen Leibarzt Wellington Yueh verraten, gerät er in Harkonnen-Gefangenschaft. Mit dem von Yueh eingesetzten Giftzahn versucht er, den Baron zu töten. Piter De Vries und Wachen sterben, doch der Baron entkommt."
+      }
+    },
+    "gurney-halleck": {
+      "en": {
+        "n": 4,
+        "title": "Gurney Halleck",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Master-at-arms and minstrel",
+        "general": "One of the Atreides' most loyal and formidable military instructors and a close mentor to Paul. Beneath his scarred appearance lies deep sensitivity and a love of poetry and the baliset.",
+        "nuances": "His long facial scar comes from a whip wielded by Glossu Rabban in the slave pits of Giedi Prime, fuelling his enduring hatred of the Harkonnens.",
+        "note": "He survives the attack on Arrakis and joins smugglers. When reunited with Paul, he initially believes Jessica is the traitor and nearly kills her. Paul reveals the truth, and Gurney remains loyal to the Atreides."
+      },
+      "de": {
+        "n": 4,
+        "title": "Gurney Halleck",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Waffenmeister und Barde",
+        "general": "Einer der loyalsten und gefürchtetsten Kampfausbilder der Atreides und ein enger Mentor Pauls. Hinter seiner vernarbten Erscheinung verbirgt sich tiefe Empfindsamkeit und die Liebe zur Dichtung und zum Baliset.",
+        "nuances": "Seine lange Gesichtsnarbe stammt von einer Peitsche Glossu Rabbans in den Sklavengruben von Giedi Prime und nährt seinen anhaltenden Hass auf die Harkonnen.",
+        "note": "Er überlebt den Angriff auf Arrakis und schließt sich Schmugglern an. Bei der Wiederbegegnung mit Paul hält er zunächst Jessica für die Verräterin und will sie töten. Paul klärt ihn auf, und Gurney bleibt den Atreides treu."
+      }
+    },
+    "duncan-idaho": {
+      "en": {
+        "n": 5,
+        "title": "Duncan Idaho",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 19,
+            "title": "Hayt",
+            "set": 2,
+            "role": "Tleilaxu ghola · Mentat philosopher",
+            "general": "In Dune Messiah the metallic-eyed, reserved and philosophical ghola is presented to Paul as a gift by the Spacing Guild and Tleilaxu conspirators, intended to undermine him emotionally and ensnare him.",
+            "nuances": "The Tleilaxu give him the training of a Zensunni philosopher and Mentat alongside his fighting abilities, creating a distinctive inner conflict.",
+            "note": "He is a recreation of Duncan Idaho, the faithful swordmaster killed in the first novel. By resisting the implanted command intended to make him kill Paul, he recovers Duncan's original memories and renews his loyalty.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/hayt.webp"
+          }
+        ],
+        "role": "Atreides · Swordmaster",
+        "general": "A graduate of the Ginaz Sword School, an outstanding Atreides swordmaster and loyal protector whom Paul regards as an older brother. Sent ahead to Arrakis, he establishes the first bonds of trust with the Fremen.",
+        "nuances": "An iconic figure of loyalty, he remains central to the saga across millennia through successive gholas created by the Tleilaxu.",
+        "note": "In the first novel he sacrifices himself fighting Sardaukar to allow Paul and Jessica to escape. In Dune Messiah he returns as a ghola called Hayt."
+      },
+      "de": {
+        "n": 5,
+        "title": "Duncan Idaho",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [
+          {
+            "n": 19,
+            "title": "Hayt",
+            "set": 2,
+            "role": "Tleilaxu-Ghola · Mentat und Philosoph",
+            "general": "In Der Herr des Wüstenplaneten überreichen die Verschwörer der Raumgilde und der Tleilaxu Paul den metalläugigen, zurückhaltenden und philosophischen Ghola als Geschenk. Er soll ihn emotional schwächen und in eine Falle locken.",
+            "nuances": "Neben seinen kämpferischen Fähigkeiten erhält er von den Tleilaxu die Ausbildung eines Zensunni-Philosophen und Mentaten, wodurch ein besonderer innerer Konflikt entsteht.",
+            "note": "Er ist eine Wiedererschaffung Duncan Idahos, des treuen Schwertmeisters, der im ersten Roman stirbt. Indem er dem eingepflanzten Befehl widersteht, Paul zu töten, gewinnt er Duncans ursprüngliche Erinnerungen zurück und erneuert seine Treue.",
+            "sourceSpoiler": true,
+            "portrait": "dune/characters/hayt.webp"
+          }
+        ],
+        "role": "Atreides · Schwertmeister",
+        "general": "Absolvent der Schwertschule von Ginaz, herausragender Schwertmeister der Atreides und treuer Beschützer, den Paul wie einen älteren Bruder betrachtet. Als Vorausgesandter auf Arrakis knüpft er erste Vertrauensbeziehungen zu den Fremen.",
+        "nuances": "Als Sinnbild der Treue bleibt er durch die von den Tleilaxu geschaffenen Gholas über Jahrtausende im Mittelpunkt der Saga.",
+        "note": "Im ersten Roman opfert er sich im Kampf gegen Sardaukar, damit Paul und Jessica entkommen können. In Der Herr des Wüstenplaneten kehrt er als Ghola namens Hayt zurück."
+      }
+    },
+    "thufir-hawat": {
+      "en": {
+        "n": 6,
+        "title": "Thufir Hawat",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mentat · Atreides security and intelligence chief",
+        "general": "The legendary elderly Atreides security chief trained as a human computer, a Mentat. A master strategist, he has served three generations of the family.",
+        "nuances": "His intensely logical, suspicious mind sometimes misreads human emotion. He overlooks the possibility of Yueh's betrayal while wrongly suspecting Lady Jessica.",
+        "note": "Captured after the attack, he is forced to replace Piter as the Baron's Mentat by a poison whose antidote the Baron controls. Rather than obeying an order to kill Paul, he accepts his own death in Paul's arms."
+      },
+      "de": {
+        "n": 6,
+        "title": "Thufir Hawat",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Mentat · Sicherheits- und Geheimdienstchef der Atreides",
+        "general": "Der legendäre alte Sicherheitschef der Atreides, zum menschlichen Computer, einem Mentaten, ausgebildet. Als meisterhafter Stratege dient er der Familie seit drei Generationen.",
+        "nuances": "Sein äußerst logisches, misstrauisches Denken lässt ihn menschliche Gefühle bisweilen falsch einschätzen. Er übersieht die Möglichkeit von Yuehs Verrat und verdächtigt zu Unrecht Lady Jessica.",
+        "note": "Nach dem Angriff gerät er in Gefangenschaft. Mithilfe eines Gifts, dessen Gegenmittel der Baron kontrolliert, wird er gezwungen, Piter als Mentat zu ersetzen. Statt Paul auf Befehl zu töten, nimmt er seinen eigenen Tod in Pauls Armen hin."
+      }
+    },
+    "chani": {
+      "en": {
+        "n": 7,
+        "title": "Chani",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Paul's beloved (Sihaya)",
+        "general": "Stilgar's niece and daughter of planetologist Liet-Kynes, a brave, perceptive Fremen warrior who embodies Paul's dreams of the desert. She becomes the great love of his life.",
+        "nuances": "Paul's marriage to Princess Irulan is political; Chani remains his beloved companion. He calls her Sihaya, a Fremen expression meaning desert spring.",
+        "note": "In Dune Messiah she dies after giving birth to the twins Leto II and Ghanima, following severe complications compounded by the contraceptives Irulan secretly administered."
+      },
+      "de": {
+        "n": 7,
+        "title": "Chani",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Pauls Geliebte (Sihaya)",
+        "general": "Stilgars Nichte und Tochter des Planetologen Liet-Kynes, eine mutige, scharfsinnige Fremen-Kriegerin, in der sich Pauls Träume von der Wüste verkörpern. Sie wird die große Liebe seines Lebens.",
+        "nuances": "Pauls Ehe mit Prinzessin Irulan ist politischer Natur; Chani bleibt seine geliebte Gefährtin. Er nennt sie Sihaya, einen Fremen-Ausdruck für Wüstenfrühling.",
+        "note": "In Der Herr des Wüstenplaneten stirbt sie nach der Geburt der Zwillinge Leto II. und Ghanima an schweren Komplikationen, zu denen die von Irulan heimlich verabreichten Verhütungsmittel beitragen."
+      }
+    },
+    "stilgar": {
+      "en": {
+        "n": 8,
+        "title": "Stilgar",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Fremen · Naib of Sietch Tabr",
+        "general": "The disciplined, wise and deeply respected leader, or Naib, of Sietch Tabr. Chani's uncle accepts Paul and Jessica into the desert community, helping forge the Atreides-Fremen alliance.",
+        "nuances": "His evolution from a pragmatic warrior-leader into a disciple who deifies Paul illustrates Frank Herbert's critique of charismatic leadership.",
+        "note": "After Paul's departure he protects Leto II and Ghanima. In Children of Dune he plays a significant role in the resistance to Alia's increasingly corrupt rule."
+      },
+      "de": {
+        "n": 8,
+        "title": "Stilgar",
+        "set": 1,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Fremen · Naib von Sietch Tabr",
+        "general": "Der disziplinierte, weise und hochgeachtete Anführer, oder Naib, von Sietch Tabr. Chanis Onkel nimmt Paul und Jessica in die Wüstengemeinschaft auf und trägt zum Bündnis zwischen Atreides und Fremen bei.",
+        "nuances": "Seine Entwicklung vom pragmatischen Krieger zum Anhänger, der Paul vergöttlicht, veranschaulicht Frank Herberts Kritik an charismatischer Führung.",
+        "note": "Nach Pauls Verschwinden beschützt er Leto II. und Ghanima. In Die Kinder des Wüstenplaneten spielt er eine wichtige Rolle im Widerstand gegen Alias zunehmend korrupte Herrschaft."
+      }
+    },
+    "vladimir-harkonnen": {
+      "en": {
+        "n": 9,
+        "title": "Baron Harkonnen",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Harkonnen · Baron Vladimir Harkonnen",
+        "general": "The Atreides' longstanding enemy and the ruthless, hedonistic and scheming ruler of Giedi Prime. Suspensor devices support his immense body, allowing him to move with apparent weightlessness.",
+        "nuances": "Behind his overt cruelty lies a calculating and patient political intellect. He secretly cooperates with Emperor Shaddam IV to set a trap for the Atreides on Arrakis.",
+        "note": "He plans for Rabban to oppress Arrakis so that Feyd-Rautha can replace him as a popular saviour. The young Alia, his own granddaughter, kills him with a poisoned gom jabbar in the Emperor's presence."
+      },
+      "de": {
+        "n": 9,
+        "title": "Baron Harkonnen",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Harkonnen · Baron Wladimir Harkonnen",
+        "general": "Der Erzfeind der Atreides und rücksichtslose, hedonistische, intrigante Herrscher von Giedi Prime. Suspensoren tragen seinen gewaltigen Körper und ermöglichen ihm eine beinahe schwerelose Bewegung.",
+        "nuances": "Hinter seiner offenen Grausamkeit verbirgt sich ein berechnender, geduldiger politischer Verstand. Heimlich arbeitet er mit Kaiser Shaddam IV. zusammen, um den Atreides auf Arrakis eine Falle zu stellen.",
+        "note": "Rabban soll Arrakis so sehr unterdrücken, dass Feyd-Rautha ihn als gefeierter Retter ablösen kann. Die junge Alia, seine eigene Enkelin, tötet ihn in Gegenwart des Kaisers mit einem vergifteten Gom Jabbar."
+      }
+    },
+    "feyd-rautha": {
+      "en": {
+        "n": 10,
+        "title": "Feyd-Rautha",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Harkonnen · Baron's heir (na-Baron)",
+        "general": "The charismatic, lethal and sadistic young nephew of Baron Vladimir Harkonnen. Unlike his elder brother Rabban, he is a subtle and sophisticated manipulator. His genetic line is intended for union with the Atreides line in the Bene Gesserit breeding programme.",
+        "nuances": "He is unscrupulous enough to rig gladiatorial contests with drugs and poison, yet is genuinely dangerous in knife combat.",
+        "note": "At the end of the first novel he duels Paul Atreides at Arrakeen. Despite his concealed poisoned weapon, Paul defeats and kills him."
+      },
+      "de": {
+        "n": 10,
+        "title": "Feyd-Rautha",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Harkonnen · Erbe des Barons (Na-Baron)",
+        "general": "Der charismatische, tödliche und sadistische junge Neffe Baron Wladimir Harkonnens. Anders als sein älterer Bruder Rabban manipuliert er listig und subtil. Seine genetische Linie soll im Zuchtprogramm der Bene Gesserit mit der Atreides-Linie vereint werden.",
+        "nuances": "Er ist skrupellos genug, Gladiatorenkämpfe mit Drogen und Gift zu manipulieren, bleibt aber im Messerkampf tatsächlich gefährlich.",
+        "note": "Am Ende des ersten Romans kämpft er in Arrakeen im Zweikampf gegen Paul Atreides. Trotz seiner verborgenen Giftwaffe wird er von Paul besiegt und getötet."
+      }
+    },
+    "character-glossu-rabban": {
+      "en": {
+        "n": 11,
+        "title": "Glossu Rabban",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Harkonnen · Beast Rabban",
+        "general": "The Baron's elder nephew and Feyd-Rautha's brutal, volatile older brother. Nicknamed the Beast, he governs Arrakis with an iron fist and extreme cruelty.",
+        "nuances": "Because of his limited political judgement, the Baron uses him as a pawn to exhaust the Fremen and the population through repression.",
+        "note": "In the novel he is killed during the uprising on Arrakis. In Denis Villeneuve's Dune: Part Two he dies fighting Gurney Halleck."
+      },
+      "de": {
+        "n": 11,
+        "title": "Glossu Rabban",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Harkonnen · Bestie Rabban",
+        "general": "Der ältere Neffe des Barons und Feyd-Rauthas brutaler, jähzorniger Bruder. Unter dem Beinamen Bestie herrscht er mit eiserner Faust und großer Grausamkeit über Arrakis.",
+        "nuances": "Wegen seines begrenzten politischen Urteilsvermögens benutzt der Baron ihn als Werkzeug, um die Fremen und die Bevölkerung durch Unterdrückung zu zermürben.",
+        "note": "Im Roman kommt er während des Aufstands auf Arrakis ums Leben. In Denis Villeneuves Dune: Part Two stirbt er im Kampf gegen Gurney Halleck."
+      }
+    },
+    "character-gaius-helen-mohiam": {
+      "en": {
+        "n": 12,
+        "title": "Gaius Helen Mohiam",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Imperial Truthsayer",
+        "general": "Emperor Shaddam IV's chief adviser and a powerful Bene Gesserit Reverend Mother. Cold and strong-willed, she subjects Paul to the lethal gom jabbar test on Caladan.",
+        "nuances": "Expanded-universe books identify her as Lady Jessica's biological mother. Her test of Paul examines whether he can master instinct through conscious self-control.",
+        "note": "In Dune Messiah she joins the Tleilaxu and Spacing Guild conspiracy against Paul, who has escaped their control. Stilgar eventually executes her against Paul's wishes."
+      },
+      "de": {
+        "n": 12,
+        "title": "Gaius Helen Mohiam",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Wahrsprecherin des Kaisers",
+        "general": "Kaiser Shaddams IV. wichtigste Beraterin und eine mächtige Ehrwürdige Mutter der Bene Gesserit. Kühl und willensstark unterzieht sie Paul auf Caladan der lebensgefährlichen Gom-Jabbar-Prüfung.",
+        "nuances": "Romane des erweiterten Universums nennen sie als Lady Jessicas leibliche Mutter. Bei Paul prüft sie, ob er seinen Instinkt durch bewusste Selbstbeherrschung überwinden kann.",
+        "note": "In Der Herr des Wüstenplaneten beteiligt sie sich an der Verschwörung der Tleilaxu und der Raumgilde gegen Paul, der ihrer Kontrolle entglitten ist. Schließlich lässt Stilgar sie gegen Pauls Willen hinrichten."
+      }
+    },
+    "irulan": {
+      "en": {
+        "n": 13,
+        "title": "Princess Irulan",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Corrino · Emperor's eldest daughter",
+        "general": "The eldest daughter of Emperor Shaddam IV, a sharp-minded historian and writer trained by the Bene Gesserit. Many epigraphs at the beginning of chapters in Dune come from her writings.",
+        "nuances": "Raised as a political chess piece, she experiences bitterness and loneliness when her marriage to Paul never becomes a true marital relationship.",
+        "note": "Paul marries her to legitimise his accession. In Dune Messiah she secretly administers contraceptives to Chani under the pressure of jealousy and conspiracy, contributing to the complications leading to Chani's death. Later remorseful, she raises Paul's orphaned twins Leto II and Ghanima."
+      },
+      "de": {
+        "n": 13,
+        "title": "Princess Irulan",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Corrino · Älteste Tochter des Kaisers",
+        "general": "Die älteste Tochter Kaiser Shaddams IV., eine scharfsinnige Historikerin und Schriftstellerin mit Bene-Gesserit-Ausbildung. Viele Kapitelzitate in Der Wüstenplanet stammen aus ihren Schriften.",
+        "nuances": "Als politische Schachfigur erzogen, erlebt sie Verbitterung und Einsamkeit, weil ihre Ehe mit Paul nie zu einer wirklichen ehelichen Beziehung wird.",
+        "note": "Paul heiratet sie, um seine Thronbesteigung zu legitimieren. In Der Herr des Wüstenplaneten verabreicht sie Chani aus Eifersucht und unter dem Druck der Verschwörung heimlich Verhütungsmittel, die zu den Komplikationen vor Chanis Tod beitragen. Später bereut sie dies und zieht Pauls verwaiste Zwillinge Leto II. und Ghanima auf."
+      }
+    },
+    "shaddam-iv": {
+      "en": {
+        "n": 14,
+        "title": "Emperor Shaddam IV",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "House Corrino · 81st Padishah Emperor",
+        "general": "The proud Padishah Emperor of the ten-thousand-year-old Corrino dynasty, ruling the known universe. Fearing Duke Leto's popularity among the Landsraad nobles and his disciplined army, he collaborates with the Harkonnens.",
+        "nuances": "He relies on the formidable Sardaukar and his CHOAM interests, but his lack of a son is a major political vulnerability.",
+        "note": "When Paul's Fremen defeat the Sardaukar and Paul threatens to destroy the spice, Shaddam is forced to yield. He gives his daughter in marriage to Paul, loses the throne and is exiled to Salusa Secundus."
+      },
+      "de": {
+        "n": 14,
+        "title": "Emperor Shaddam IV",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Haus Corrino · 81. Padischah-Imperator",
+        "general": "Der stolze Padischah-Imperator der zehntausendjährigen Corrino-Dynastie, der das bekannte Universum beherrscht. Aus Furcht vor Herzog Letos Beliebtheit bei den Landsraad-Adligen und seinem disziplinierten Heer arbeitet er mit den Harkonnen zusammen.",
+        "nuances": "Er stützt sich auf die gefürchteten Sardaukar und seine CHOAM-Anteile. Dass er keinen Sohn hat, ist jedoch eine erhebliche politische Schwäche.",
+        "note": "Als Pauls Fremen die Sardaukar besiegen und Paul mit der Vernichtung des Gewürzes droht, muss Shaddam nachgeben. Er gibt Paul seine Tochter zur Frau, verliert den Thron und wird nach Salusa Secundus verbannt."
+      }
+    },
+    "character-alia-atreides": {
+      "en": {
+        "n": 15,
+        "title": "Alia Atreides",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Saint Alia of the Knife",
+        "general": "Paul's sister, born in the desert. Because Jessica drinks the Water of Life while pregnant, Alia is pre-born, awakened to millennia of ancestral memories before birth.",
+        "nuances": "Her adult intelligence and speech while still a toddler fascinate and terrify the Fremen. The Bene Gesserit fearfully call her an Abomination.",
+        "note": "After Paul walks into the desert, she rules as regent. In Children of Dune her ancestral personalities, particularly Baron Vladimir Harkonnen, overwhelm her. She ends her life rather than remain under his control."
+      },
+      "de": {
+        "n": 15,
+        "title": "Alia Atreides",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Heilige Alia des Messers",
+        "general": "Pauls in der Wüste geborene Schwester. Weil Jessica während der Schwangerschaft das Wasser des Lebens trinkt, ist Alia vorgeboren: Jahrtausende von Ahnenerinnerungen erwachen in ihr bereits vor der Geburt.",
+        "nuances": "Ihre erwachsene Intelligenz und Sprache faszinieren und erschrecken die Fremen schon im Kleinkindalter. Die Bene Gesserit fürchten sie als Abscheulichkeit.",
+        "note": "Nachdem Paul in die Wüste gegangen ist, herrscht sie als Regentin. In Die Kinder des Wüstenplaneten gewinnen ihre Ahnenpersönlichkeiten, insbesondere Baron Wladimir Harkonnen, die Kontrolle über sie. Sie beendet ihr Leben, statt unter seiner Kontrolle zu bleiben."
+      }
+    },
+    "character-dr-wellington-yueh": {
+      "en": {
+        "n": 16,
+        "title": "Dr. Wellington Yueh",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Suk physician · Atreides doctor",
+        "general": "The respected Atreides physician, recognisable by his diamond forehead tattoo and Imperial Conditioning against harming patients. A Suk doctor's betrayal was regarded as impossible.",
+        "nuances": "The breaking of his conditioning makes him a tragic figure. To ease his guilt, he arranges the means for Paul and Jessica to escape.",
+        "note": "With his wife Wanna held and tortured by the Harkonnens, he lowers the Atreides shields and betrays Duke Leto. He gives Leto a poison tooth intended to kill the Baron, who has Yueh killed once his task is complete."
+      },
+      "de": {
+        "n": 16,
+        "title": "Dr. Wellington Yueh",
+        "set": 1,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Suk-Arzt · Leibarzt der Atreides",
+        "general": "Der angesehene Leibarzt der Atreides, erkennbar am Rautenzeichen auf der Stirn und durch kaiserliche Konditionierung daran gehindert, Patienten zu schaden. Der Verrat eines Suk-Arztes galt als unmöglich.",
+        "nuances": "Die Überwindung seiner Konditionierung macht ihn zu einer tragischen Figur. Um seine Schuld zu lindern, bereitet er Pauls und Jessicas Flucht vor.",
+        "note": "Weil die Harkonnen seine Frau Wanna gefangen halten und foltern, senkt er die Schutzschilde der Atreides und verrät Herzog Leto. Er gibt Leto einen Giftzahn zur Tötung des Barons, der Yueh nach Erfüllung seiner Aufgabe töten lässt."
+      }
+    }
   }
 }
