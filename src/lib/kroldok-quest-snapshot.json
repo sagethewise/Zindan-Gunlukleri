@@ -1,0 +1,467 @@
+[
+  {
+    "id": 94879,
+    "name": "Scraps of Knowledge",
+    "level": 36,
+    "starts": [
+      {
+        "name": "Ashe Amberhall",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 66.7,
+          "y": 81.1
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Ashe Amberhall",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 66.7,
+          "y": 81.1
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Twilight Page",
+        "count": 5,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": []
+  },
+  {
+    "id": 94886,
+    "name": "The Western Front",
+    "level": 38,
+    "starts": [
+      {
+        "name": "Demar Brant",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 66.7,
+          "y": 81.1
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "objectives": [],
+    "previous": [
+      {
+        "id": 94879,
+        "name": "Scraps of Knowledge",
+        "source": "Classic data (CMaNGOS)",
+        "relation": "Complete first"
+      },
+      {
+        "id": 95066,
+        "name": "The Rog'mar Situation",
+        "source": "seen in WoW Forever",
+        "relation": "Offered after"
+      }
+    ]
+  },
+  {
+    "id": 94888,
+    "name": "No Soldier Left Behind",
+    "level": 38,
+    "starts": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Farholde Scouts rescued",
+        "count": 5,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": [
+      {
+        "id": 94886,
+        "name": "The Western Front",
+        "source": "Classic data (CMaNGOS)",
+        "relation": "Complete first"
+      }
+    ]
+  },
+  {
+    "id": 94889,
+    "name": "Carving a Path",
+    "level": 38,
+    "starts": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Twilight Fanatic slain",
+        "count": 8,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      },
+      {
+        "name": "Twilight Corrupter slain",
+        "count": 8,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      },
+      {
+        "name": "Twilight Champion slain",
+        "count": 8,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": [
+      {
+        "id": 94886,
+        "name": "The Western Front",
+        "source": "Classic data (CMaNGOS)",
+        "relation": "Complete first"
+      }
+    ]
+  },
+  {
+    "id": 94890,
+    "name": "Bring Me His Head",
+    "level": 38,
+    "starts": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Kilgar's Head",
+        "count": 1,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": [
+      {
+        "id": 94888,
+        "name": "No Soldier Left Behind",
+        "source": "Classic data (CMaNGOS)",
+        "relation": "Complete first"
+      },
+      {
+        "id": 94889,
+        "name": "Carving a Path",
+        "source": "Classic data (CMaNGOS)",
+        "relation": "Complete first"
+      },
+      {
+        "id": 96015,
+        "name": "A Miner Problem",
+        "source": "seen in WoW Forever",
+        "relation": "Offered after"
+      }
+    ]
+  },
+  {
+    "id": 94924,
+    "name": "Hunting the Hunters",
+    "level": 36,
+    "starts": [
+      {
+        "name": "Watcher Cornelius",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 59.5,
+          "y": 63.9
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Watcher Cornelius",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 59.5,
+          "y": 63.9
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Rog'mar Poacher slain",
+        "count": 12,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": []
+  },
+  {
+    "id": 94983,
+    "name": "Twilight Mementos",
+    "level": 38,
+    "starts": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Twilight Bangle",
+        "count": 8,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": [
+      {
+        "id": 94890,
+        "name": "Bring Me His Head",
+        "source": "seen in WoW Forever",
+        "relation": "Complete first"
+      }
+    ]
+  },
+  {
+    "id": 95064,
+    "name": "Preventative Measures",
+    "level": 36,
+    "starts": [
+      {
+        "name": "Watcher Cornelius",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 59.5,
+          "y": 63.9
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Watcher Cornelius",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 59.5,
+          "y": 63.9
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "slain",
+        "count": 12,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": [
+      {
+        "id": 94924,
+        "name": "Hunting the Hunters",
+        "source": "seen in WoW Forever",
+        "relation": "Complete first"
+      }
+    ]
+  },
+  {
+    "id": 95066,
+    "name": "The Rog'mar Situation",
+    "level": 36,
+    "starts": [
+      {
+        "name": "Watcher Cornelius",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 59.5,
+          "y": 63.9
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Demar Brant",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 66.6,
+          "y": 81
+        }
+      }
+    ],
+    "objectives": [],
+    "previous": [
+      {
+        "id": 95064,
+        "name": "Preventative Measures",
+        "source": "Classic data (CMaNGOS)",
+        "relation": "Complete first"
+      },
+      {
+        "id": 95426,
+        "name": "Rog'mar Supplies",
+        "source": "Classic data (CMaNGOS)",
+        "relation": "Complete first"
+      }
+    ]
+  },
+  {
+    "id": 95426,
+    "name": "Rog'mar Supplies",
+    "level": 36,
+    "starts": [
+      {
+        "name": "Watcher Cornelius",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 59.5,
+          "y": 63.9
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Watcher Cornelius",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 59.5,
+          "y": 63.9
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "Rog'mar Supply Crate",
+        "count": 8,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": [
+      {
+        "id": 94924,
+        "name": "Hunting the Hunters",
+        "source": "seen in WoW Forever",
+        "relation": "Complete first"
+      }
+    ]
+  },
+  {
+    "id": 96015,
+    "name": "A Miner Problem",
+    "level": 38,
+    "starts": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "ends": [
+      {
+        "name": "Sergeant Riftan",
+        "zone": "Riverglades",
+        "coordinates": {
+          "x": 30.7,
+          "y": 49.1
+        }
+      }
+    ],
+    "objectives": [
+      {
+        "name": "slain",
+        "count": 5,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      },
+      {
+        "name": "slain",
+        "count": 5,
+        "countSource": "seen in WoW Forever",
+        "countClassic": null
+      }
+    ],
+    "previous": [
+      {
+        "id": 94886,
+        "name": "The Western Front",
+        "source": "seen in WoW Forever",
+        "relation": "Complete first"
+      }
+    ]
+  }
+]
