@@ -955,6 +955,66 @@
     "character-esmar-tuek": {
       "en": "An experienced smuggler leader on Arrakis.",
       "de": "Ein erfahrener Schmugglerführer auf Arrakis."
+    },
+    "character-siona-atreides": {
+      "en": "A descendant of House Atreides.",
+      "de": "Eine Nachfahrin des Hauses Atreides."
+    },
+    "character-moneo-atreides": {
+      "en": "A figure from a later generation of the Atreides.",
+      "de": "Eine Gestalt aus einer späteren Generation der Atreides."
+    },
+    "character-hwi-noree": {
+      "en": "A mysterious character associated with Ix.",
+      "de": "Eine geheimnisvolle Gestalt mit Verbindung zu Ix."
+    },
+    "character-miles-teg": {
+      "en": "An experienced military strategist of the Bene Gesserit.",
+      "de": "Ein erfahrener Militärstratege der Bene Gesserit."
+    },
+    "character-darwi-odrade": {
+      "en": "A respected and gifted member of the Bene Gesserit.",
+      "de": "Ein angesehenes und begabtes Mitglied der Bene Gesserit."
+    },
+    "character-sheeana": {
+      "en": "A young character from the planet Rakis.",
+      "de": "Eine junge Gestalt vom Planeten Rakis."
+    },
+    "character-murbella": {
+      "en": "A warrior of the later Dune eras.",
+      "de": "Eine Kriegerin aus späteren Epochen der Dune-Saga."
+    },
+    "character-edric": {
+      "en": "A mysterious Navigator of the Spacing Guild.",
+      "de": "Ein geheimnisvoller Navigator der Raumgilde."
+    },
+    "character-tylwyth-waff": {
+      "en": "An important representative of the Bene Tleilax.",
+      "de": "Ein bedeutender Vertreter der Bene Tleilax."
+    },
+    "character-sardaukar-commander": {
+      "en": "A commander of the Imperium's Sardaukar.",
+      "de": "Ein Befehlshaber der Sardaukar des Imperiums."
+    },
+    "character-fedaykin-commando": {
+      "en": "One of the Fremen's elite warrior units.",
+      "de": "Eine der Eliteeinheiten der Fremen."
+    },
+    "character-alma-mavis-taraza": {
+      "en": "An experienced leader of the Bene Gesserit.",
+      "de": "Eine erfahrene Führerin der Bene Gesserit."
+    },
+    "character-nayla": {
+      "en": "A warrior associated with the Fish Speakers.",
+      "de": "Eine Kriegerin, die mit den Fischsprecherinnen verbunden ist."
+    },
+    "character-shai-hulud": {
+      "en": "The giant sandworm of Arrakis.",
+      "de": "Der riesige Sandwurm von Arrakis."
+    },
+    "character-muad-dib-mouse": {
+      "en": "A small, hardy desert mouse of Arrakis.",
+      "de": "Eine kleine, widerstandsfähige Wüstenmaus von Arrakis."
     }
   }
 }

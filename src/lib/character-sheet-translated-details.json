@@ -5835,6 +5835,366 @@
         "nuances": "Im Roman führt er bei dem Bankett, bei dem Wasser und Sicherheit eine Rolle spielen, einen kurzen, einprägsamen diplomatischen Austausch mit Herzog Leto. Die Szene fehlt im Film von 2021.",
         "note": "Er kommt während des Harkonnen-Angriffs ums Leben. Sein Sohn Staban übernimmt die Führung der Schmuggler und gewährt Gurney Halleck Zuflucht."
       }
+    },
+    "character-siona-atreides": {
+      "en": {
+        "n": 34,
+        "title": "Siona Atreides",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Rebel leader",
+        "general": "The rebellious, passionate daughter of Leto II's loyal steward Moneo. She leads an underground resistance sworn to overthrow the God Emperor's oppressive regime.",
+        "nuances": "Unlike her father, she initially fails to understand Leto's true purpose. She is the intended result of his millennia-long selective breeding programme.",
+        "note": "She carries a gene that makes her invisible to prescient sight. By helping bring about Leto's death at the bridge, she completes a crucial condition of the Golden Path and allows future humanity to escape prescient surveillance."
+      },
+      "de": {
+        "n": 34,
+        "title": "Siona Atreides",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Anführerin der Rebellen",
+        "general": "Die rebellische, leidenschaftliche Tochter von Letos II. treuem Verwalter Moneo. Sie führt eine Untergrundbewegung an, die sich dem Sturz der Unterdrückung durch den Gottkaiser verschrieben hat.",
+        "nuances": "Anders als ihr Vater versteht sie Letos wahres Ziel zunächst nicht. Sie ist das angestrebte Ergebnis seines jahrtausendelangen Zuchtprogramms.",
+        "note": "Sie trägt ein Gen, das sie für hellseherische Wahrnehmung unsichtbar macht. Indem sie an Letos Tod an der Brücke mitwirkt, erfüllt sie eine entscheidende Voraussetzung des Goldenen Pfades und ermöglicht der künftigen Menschheit, sich hellseherischer Überwachung zu entziehen."
+      }
+    },
+    "character-moneo-atreides": {
+      "en": {
+        "n": 35,
+        "title": "Moneo Atreides",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Chief steward of the God Emperor",
+        "general": "A vigorous Atreides descendant over a hundred years old, Leto II's trusted chief adviser and Siona's father.",
+        "nuances": "He is frightened by Leto's sudden outbursts of the Worm, yet caught between his daughter and the Emperor, making him a tragic and deeply human figure.",
+        "note": "He dies when the bridge collapses during the plot organised by Siona and Nayla against Leto II."
+      },
+      "de": {
+        "n": 35,
+        "title": "Moneo Atreides",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Atreides · Oberster Verwalter des Gottkaisers",
+        "general": "Ein über hundert Jahre alter, dennoch rüstiger Atreides-Nachfahre, Letos II. vertrauter Hauptberater und Sionas Vater.",
+        "nuances": "Er fürchtet Letos plötzliche Ausbrüche des Wurms und gerät zugleich zwischen seine Tochter und den Kaiser. Das macht ihn zu einer tragischen, zutiefst menschlichen Figur.",
+        "note": "Beim von Siona und Nayla organisierten Anschlag auf Leto II. stirbt er, als die Brücke einstürzt."
+      }
+    },
+    "character-hwi-noree": {
+      "en": {
+        "n": 36,
+        "title": "Hwi Noree",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ixian · Ambassador",
+        "general": "A kind, compassionate and highly intelligent ambassador created on Ix in a concealed no-chamber to appeal to Leto II's vulnerabilities. Her origins are genetically linked to Malky.",
+        "nuances": "She awakens Leto's capacity for romantic love after millennia of isolation, reminding him of his remaining humanity.",
+        "note": "On the way to their wedding at Tuono village, she dies when Siona and Nayla destroy the bridge before Leto's eyes."
+      },
+      "de": {
+        "n": 36,
+        "title": "Hwi Noree",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ixianerin · Botschafterin",
+        "general": "Eine freundliche, mitfühlende und hochintelligente Botschafterin, die auf Ix in einer verborgenen Nichtkammer geschaffen wird, um Letos II. Schwächen anzusprechen. Ihre Herkunft ist genetisch mit Malky verbunden.",
+        "nuances": "Nach Jahrtausenden der Isolation weckt sie in Leto die Fähigkeit zur romantischen Liebe und erinnert ihn an seine verbleibende Menschlichkeit.",
+        "note": "Auf dem Weg zu ihrer Hochzeit im Dorf Tuono stirbt sie, als Siona und Nayla vor Letos Augen die Brücke zerstören."
+      }
+    },
+    "character-miles-teg": {
+      "en": {
+        "n": 37,
+        "title": "Miles Teg",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Legendary Bashar",
+        "general": "An Atreides descendant resembling Duke Leto, a brilliant Mentat general and military strategist of the Bene Gesserit. He is Darwi Odrade's father.",
+        "nuances": "Under torture, he awakens extraordinary abilities: superhuman speed and an unusual capacity to perceive concealed ships.",
+        "note": "In Heretics of Dune he sacrifices himself on Rakis. In Chapterhouse: Dune he returns as a ghola, regains his memories while still young with Sheeana's help and resumes military command."
+      },
+      "de": {
+        "n": 37,
+        "title": "Miles Teg",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Legendärer Bashar",
+        "general": "Ein Atreides-Nachfahre, der Herzog Leto ähnelt, ein brillanter Mentat-General und Militärstratege der Bene Gesserit. Er ist Darwi Odrades Vater.",
+        "nuances": "Unter Folter erwachen außergewöhnliche Fähigkeiten: übermenschliche Geschwindigkeit und die ungewöhnliche Fähigkeit, verborgene Schiffe wahrzunehmen.",
+        "note": "In Die Ketzer des Wüstenplaneten opfert er sich auf Rakis. In Die Ordensburg des Wüstenplaneten kehrt er als Ghola zurück, erlangt mit Sheeanas Hilfe schon in jungen Jahren seine Erinnerungen wieder und übernimmt erneut das militärische Kommando."
+      }
+    },
+    "character-darwi-odrade": {
+      "en": {
+        "n": 38,
+        "title": "Darwi Odrade",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Mother Superior",
+        "general": "Miles Teg's daughter and Sheeana's mentor, one of the order's most innovative leaders, rediscovering the importance of human affection. She is Taraza's chosen successor.",
+        "nuances": "Despite the order's strict emotional discipline, her capacity for affection and reflections on the need for love distinguish her from other sisters.",
+        "note": "She realises that the conflict with the Honored Matres can be resolved through integration. She dies in the final confrontation, enabling Murbella to succeed her."
+      },
+      "de": {
+        "n": 38,
+        "title": "Darwi Odrade",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Mutter Oberin",
+        "general": "Miles Tegs Tochter und Sheeanas Mentorin, eine der innovativsten Führerinnen des Ordens, die die Bedeutung menschlicher Zuneigung wiederentdeckt. Sie ist Tarazas auserwählte Nachfolgerin.",
+        "nuances": "Trotz der strengen emotionalen Disziplin des Ordens unterscheiden sie ihre Fähigkeit zur Zuneigung und ihre Gedanken über das Bedürfnis nach Liebe von anderen Schwestern.",
+        "note": "Sie erkennt, dass der Konflikt mit den Geehrten Matres durch Vereinigung gelöst werden kann. In der letzten Auseinandersetzung stirbt sie und ermöglicht Murbella die Nachfolge."
+      }
+    },
+    "character-sheeana": {
+      "en": {
+        "n": 39,
+        "title": "Sheeana",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Rakis native · Worm rider and sister",
+        "general": "A mysterious girl raised on Rakis who can command giant sandworms. Her arrival is associated with the ancient prophecies of Leto II and the promise of a new age.",
+        "nuances": "The worms contain a remnant of Leto II's awareness. Her ability to communicate with them is associated with the legacy of the Golden Path.",
+        "note": "A sandworm is rescued from Rakis and brought to Chapterhouse, enabling the establishment of a new desert ecosystem. At the end of the original series Sheeana escapes into unknown space with Duncan and Miles Teg."
+      },
+      "de": {
+        "n": 39,
+        "title": "Sheeana",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bewohnerin von Rakis · Wurmreiterin und Schwester",
+        "general": "Ein geheimnisvolles Mädchen, das auf Rakis aufwächst und riesige Sandwürmer befehligen kann. Ihr Auftreten wird mit Letos II. alten Prophezeiungen und der Verheißung eines neuen Zeitalters verbunden.",
+        "nuances": "Die Würmer tragen einen Rest von Letos II. Bewusstsein in sich. Ihre Fähigkeit, mit ihnen zu kommunizieren, steht mit dem Vermächtnis des Goldenen Pfades in Verbindung.",
+        "note": "Ein Sandwurm wird von Rakis gerettet und nach Chapterhouse gebracht, wodurch ein neues Wüstenökosystem entstehen kann. Am Ende der ursprünglichen Reihe entkommt Sheeana mit Duncan und Miles Teg in unbekannte Regionen des Alls."
+      }
+    },
+    "character-murbella": {
+      "en": {
+        "n": 40,
+        "title": "Murbella",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Honored Matre / Bene Gesserit · Leader",
+        "general": "Initially a fierce Honored Matre trained in sexual domination, she is captured after Duncan Idaho overcomes her. She receives training in both traditions.",
+        "nuances": "She becomes a pivotal bridge between the rival women's orders, the Bene Gesserit and Honored Matres.",
+        "note": "She develops a deep love for Duncan Idaho and has children with him. After Darwi Odrade's death she becomes the leader who unites both orders as the New Sisterhood."
+      },
+      "de": {
+        "n": 40,
+        "title": "Murbella",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Geehrte Matre / Bene Gesserit · Anführerin",
+        "general": "Zunächst eine wilde, in sexueller Beherrschung geschulte Geehrte Matre, wird sie nach ihrer Niederlage gegen Duncan Idaho gefangen genommen. Sie wird in beiden Traditionen ausgebildet.",
+        "nuances": "Sie wird zum entscheidenden Bindeglied zwischen den rivalisierenden Frauenorden, den Bene Gesserit und den Geehrten Matres.",
+        "note": "Sie entwickelt eine tiefe Liebe zu Duncan Idaho und bekommt Kinder mit ihm. Nach Darwi Odrades Tod vereint sie beide Orden als Anführerin der Neuen Schwesternschaft."
+      }
+    },
+    "character-edric": {
+      "en": {
+        "n": 41,
+        "title": "Edric",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Spacing Guild · Navigator",
+        "general": "A third-stage Guild Navigator with webbed limbs and a fish-like face, floating in a tank filled with concentrated spice gas. His prescience enables safe interstellar travel.",
+        "nuances": "His limited prescience acts as a shield, obscuring conspiracies in which he participates from Paul's own prescient vision.",
+        "note": "In Dune Messiah he joins the plot to overthrow Paul. Once the conspiracy collapses, he is arrested."
+      },
+      "de": {
+        "n": 41,
+        "title": "Edric",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Raumgilde · Navigator",
+        "general": "Ein Gildennavigator der dritten Stufe mit Schwimmhäuten und fischähnlichem Gesicht, der in einem Tank mit konzentriertem Gewürzgas schwebt. Seine Hellsicht ermöglicht sichere interstellare Reisen.",
+        "nuances": "Seine begrenzte Hellsicht wirkt als Schleier und verbirgt Verschwörungen, an denen er beteiligt ist, vor Pauls eigener hellseherischer Wahrnehmung.",
+        "note": "In Der Herr des Wüstenplaneten schließt er sich dem Komplott zum Sturz Pauls an. Nach dem Scheitern der Verschwörung wird er festgenommen."
+      }
+    },
+    "character-tylwyth-waff": {
+      "en": {
+        "n": 42,
+        "title": "Tylwyth Waff",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Tleilax · Master",
+        "general": "The short, religiously zealous and deceptively cunning Tleilaxu leader in Heretics of Dune. He adheres to their secret Zensunni and Islamic-derived Great Belief.",
+        "nuances": "He is versed in cloning through axlotl tanks and synthetic spice technology. Faced with the threat of the Honored Matres, he reluctantly allies with the Bene Gesserit.",
+        "note": "His legacy continues through the Tleilaxu practice of preserving identities and memories in gholas after death."
+      },
+      "de": {
+        "n": 42,
+        "title": "Tylwyth Waff",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Tleilax · Meister",
+        "general": "Der kleine, religiös fanatische und trügerisch listige Tleilaxu-Anführer in Die Ketzer des Wüstenplaneten. Er hängt ihrem geheimen, zensunnitisch und islamisch geprägten Großen Glauben an.",
+        "nuances": "Er beherrscht das Klonen mithilfe von Axolotl-Tanks und die Herstellung synthetischen Gewürzes. Angesichts der Bedrohung durch die Geehrten Matres verbündet er sich widerwillig mit den Bene Gesserit.",
+        "note": "Sein Vermächtnis setzt sich durch die Praxis der Tleilaxu fort, Identitäten und Erinnerungen nach dem Tod in Gholas zu bewahren."
+      }
+    },
+    "character-sardaukar-commander": {
+      "en": {
+        "n": 43,
+        "title": "Sardaukar Commander",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Corrino army · Elite warrior",
+        "general": "A representative commander of the feared elite military forces raised on the Emperor's brutal prison planet Salusa Secundus. They have served as the imperial throne's principal weapon for centuries.",
+        "nuances": "Their formidable close combat training and distinctive uniforms are legendary, but warriors from the similarly harsh Arrakis challenge their reputation for invincibility.",
+        "note": "Paul's Fremen defeat the Sardaukar during the assault on Arrakeen, ending the Corrino dynasty's hold on imperial power."
+      },
+      "de": {
+        "n": 43,
+        "title": "Sardaukar Commander",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Corrino-Armee · Elitekrieger",
+        "general": "Ein exemplarischer Befehlshaber der gefürchteten Elitetruppen, die auf dem grausamen Gefängnisplaneten Salusa Secundus des Kaisers ausgebildet werden. Seit Jahrhunderten sind sie die wichtigste militärische Stütze des Kaiserthrons.",
+        "nuances": "Ihre beeindruckende Nahkampfausbildung und charakteristischen Uniformen sind legendär. Doch die Krieger des ähnlich lebensfeindlichen Arrakis erschüttern ihren Ruf der Unbesiegbarkeit.",
+        "note": "Beim Angriff auf Arrakeen besiegen Pauls Fremen die Sardaukar und beenden die Herrschaft der Corrino-Dynastie über das Imperium."
+      }
+    },
+    "character-fedaykin-commando": {
+      "en": {
+        "n": 44,
+        "title": "Fedaykin Commando",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Paul's death commandos",
+        "general": "Elite Fremen commandos and guards trained by Paul Atreides, Muad'Dib, in the Weirding Way and advanced martial arts.",
+        "nuances": "The term draws on the Arabic word associated with self-sacrificing warriors. Raised in the harsh conditions of the desert, they surpass even the Sardaukar in combat.",
+        "note": "They spearhead the jihad following Paul's accession. Some former Fedaykin grow disillusioned with his religious regime and become involved in conspiracies."
+      },
+      "de": {
+        "n": 44,
+        "title": "Fedaykin Commando",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fremen · Pauls Todeskommandos",
+        "general": "Elitekommandos und Leibwächter der Fremen, die Paul Atreides, Muad'Dib, im Seltsamen Weg und in fortgeschrittenen Kampfkünsten ausbildet.",
+        "nuances": "Der Begriff ist von einem arabischen Wort für opferbereite Kämpfer inspiriert. Unter den harten Bedingungen der Wüste aufgewachsen, übertreffen sie im Kampf sogar die Sardaukar.",
+        "note": "Sie bilden die Speerspitze des Dschihad nach Pauls Thronbesteigung. Einige ehemalige Fedaykin verlieren das Vertrauen in sein religiöses Regime und beteiligen sich an Verschwörungen."
+      }
+    },
+    "character-alma-mavis-taraza": {
+      "en": {
+        "n": 45,
+        "title": "Alma Mavis Taraza",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Mother Superior",
+        "general": "Leader of the Bene Gesserit roughly 1,500 years after Leto II in Heretics of Dune. Ruthlessly pragmatic and intelligent, she takes a bold gamble against the Honored Matres.",
+        "nuances": "She recognises that the destruction of old Arrakis could finally free humanity from Leto's lingering influence.",
+        "note": "She dies in an attack while implementing a plan that indirectly triggers the destruction of Rakis. Darwi Odrade succeeds her as leader."
+      },
+      "de": {
+        "n": 45,
+        "title": "Alma Mavis Taraza",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Bene Gesserit · Mutter Oberin",
+        "general": "Anführerin der Bene Gesserit rund 1.500 Jahre nach Leto II. in Die Ketzer des Wüstenplaneten. Schonungslos pragmatisch und klug, wagt sie ein kühnes Spiel gegen die Geehrten Matres.",
+        "nuances": "Sie erkennt, dass die Zerstörung des alten Arrakis die Menschheit endgültig von Letos fortdauerndem Einfluss befreien könnte.",
+        "note": "Bei der Umsetzung eines Plans, der indirekt die Vernichtung von Rakis auslöst, stirbt sie bei einem Angriff. Darwi Odrade tritt ihre Nachfolge an."
+      }
+    },
+    "character-nayla": {
+      "en": {
+        "n": 46,
+        "title": "Nayla",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fish Speaker · Siona's guard",
+        "general": "A powerfully built, fanatically devout Fish Speaker who worships God Emperor Leto II. He secretly assigns her to Siona Atreides' rebel group.",
+        "nuances": "Nayla is conditioned to obey Leto absolutely, even if he commands an action that leads to his own death.",
+        "note": "She destroys the bridge used by Hwi Noree and Leto, sending the Emperor into the water and causing his death. She is subsequently killed."
+      },
+      "de": {
+        "n": 46,
+        "title": "Nayla",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Fischsprecherin · Sionas Wache",
+        "general": "Eine kräftige, fanatisch gläubige Fischsprecherin, die Gottkaiser Leto II. verehrt. Heimlich weist er sie Siona Atreides' Rebellengruppe zu.",
+        "nuances": "Nayla ist darauf ausgerichtet, Leto unbedingt zu gehorchen, selbst wenn er eine Handlung befiehlt, die zu seinem eigenen Tod führt.",
+        "note": "Sie zerstört die Brücke, die Hwi Noree und Leto benutzen, wodurch der Kaiser ins Wasser stürzt und stirbt. Anschließend wird sie selbst getötet."
+      }
+    },
+    "character-shai-hulud": {
+      "en": {
+        "n": 47,
+        "title": "Shai-Hulud",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Arrakis ecosystem · Giant sandworm",
+        "general": "The sacred desert creatures of Arrakis, reaching hundreds of metres in length and known as the Old Father of the Desert or the Maker. Their life cycle, including sandtrout, is the natural source of spice melange.",
+        "nuances": "They respond to rhythmic vibrations and water is deadly to them. Fremen ride them across the desert using maker hooks.",
+        "note": "Their population nearly vanishes as Arrakis becomes green. After Leto II's death, the sandtrout from his body spread again. Later a worm is transported to Chapterhouse."
+      },
+      "de": {
+        "n": 47,
+        "title": "Shai-Hulud",
+        "set": 3,
+        "sourceSpoiler": true,
+        "variants": [],
+        "role": "Ökosystem von Arrakis · Riesiger Sandwurm",
+        "general": "Die heiligen Wüstenwesen von Arrakis, die Hunderte Meter lang werden können und als Alter Vater der Wüste oder Schöpfer bekannt sind. Ihr Lebenszyklus einschließlich der Sandforellen ist die natürliche Quelle des Gewürzes Melange.",
+        "nuances": "Sie reagieren auf rhythmische Schwingungen, und Wasser ist für sie tödlich. Fremen reiten mithilfe von Schöpferhaken auf ihnen durch die Wüste.",
+        "note": "Als Arrakis begrünt wird, verschwindet ihre Population beinahe. Nach Letos II. Tod breiten sich die Sandforellen aus seinem Körper wieder aus. Später wird ein Wurm nach Chapterhouse gebracht."
+      }
+    },
+    "character-muad-dib-mouse": {
+      "en": {
+        "n": 48,
+        "title": "Muad'Dib Mouse",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Arrakis ecosystem · Desert mouse",
+        "general": "A small kangaroo-like desert rodent that survives Arrakis's harsh conditions by conserving and recycling water. Fremen respect its desert wisdom.",
+        "nuances": "When choosing his Fremen name, Paul takes the mouse's name, Muad'Dib, associated with the shadow visible on Arrakis's second moon.",
+        "note": "This humble name becomes the symbol of an emperor and a bloody jihad that shakes the known universe."
+      },
+      "de": {
+        "n": 48,
+        "title": "Muad'Dib Mouse",
+        "set": 3,
+        "sourceSpoiler": false,
+        "variants": [],
+        "role": "Ökosystem von Arrakis · Wüstenmaus",
+        "general": "Ein kleines, känguruartiges Wüstennagetier, das die harten Bedingungen von Arrakis durch Wassersparen und Wiederverwertung überlebt. Die Fremen schätzen seine Weisheit in der Wüste.",
+        "nuances": "Bei der Wahl seines Fremen-Namens übernimmt Paul den Namen der Maus, Muad'Dib, der mit dem Schatten auf Arrakis' zweitem Mond verbunden ist.",
+        "note": "Dieser bescheidene Name wird zum Symbol eines Kaisers und eines blutigen Dschihad, der das bekannte Universum erschüttert."
+      }
     }
   }
 }
