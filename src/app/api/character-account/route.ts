@@ -28,7 +28,7 @@ export async function PUT(req:Request){
  let input;try{input=await boundedJson(req,1500000)}catch{return error(req,400)}
  let payload;try{payload=validateSnapshot(input?.snapshot)}catch{return error(req,400)}
  const expected=input?.expectedRevision;
- if(expected!==null&&(!Number.isInteger(expected)||expected<1||expected>=2147483647))return error(req,400);
+ if(expected!==null&&(typeof expected!=="number"||!Number.isInteger(expected)||expected<1||expected>=2147483647))return error(req,400);
  try{
   const auth=await authorize();if(!auth)return error(req,401);
   const {db,user}=auth;if(input?.account!==user.id)return error(req,409);
@@ -44,7 +44,7 @@ export async function PUT(req:Request){
 export async function DELETE(req:Request){
  if(!allowedOrigin(req))return error(req,403);
  let input;try{input=await boundedJson(req,4096)}catch{return error(req,400)}
- if(!validProfile(input?.profile)||!Number.isInteger(input?.expectedRevision)||input.expectedRevision<1)return error(req,400);
+ if(!validProfile(input?.profile)||typeof input?.expectedRevision!=="number"||!Number.isInteger(input.expectedRevision)||input.expectedRevision<1)return error(req,400);
  try{
   const auth=await authorize();if(!auth)return error(req,401);
   const {db,user}=auth;if(input.account!==user.id)return error(req,409);

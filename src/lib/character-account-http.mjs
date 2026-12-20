@@ -14,5 +14,5 @@ export async function boundedJson(req,limit){
  const len=Number(req.headers.get("content-length"));if(len>limit)throw Error("Request too large");
  const reader=req.body?.getReader();if(!reader)throw Error("Missing body");
  const decoder=new TextDecoder("utf-8",{fatal:true});let length=0,raw="";
- try{while(true){const {done,value}=await reader.read();if(done)break;length+=value.byteLength;if(length>limit)throw Error("Request too large");raw+=decoder.decode(value,{stream:true})}raw+=decoder.decode();return JSON.parse(raw)}finally{await reader.cancel().catch(()=>{});reader.releaseLock()}
+ try{while(true){const {done,value}=await reader.read();if(done)break;length+=value.byteLength;if(length>limit)throw Error("Request too large");raw+=decoder.decode(value,{stream:true})}raw+=decoder.decode();const parsed=JSON.parse(raw);if(!parsed||typeof parsed!=="object"||Array.isArray(parsed))throw Error("Invalid JSON object");return parsed}finally{await reader.cancel().catch(()=>{});reader.releaseLock()}
 }
