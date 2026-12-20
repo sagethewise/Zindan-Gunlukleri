@@ -1,9 +1,10 @@
+import wings from "./forever/instance-wings.json";
 // Editorial starter catalog; recommended levels, not minimum entry requirements.
 // New dungeon announcement and community reference, checked 2026-12-05.
 // Wings are separate entries where the reference lists them separately.
 export type DungeonEntry={id:string;name:string;min:number;max:number;zone:string;faction:string;kind:"new"|"classic";group:number;story?:readonly string[];access?:readonly string[];bosses?:readonly string[];questRewards?:readonly string[]};
 export const dungeonSources={official:"https://worldofwarcraft.blizzard.com/en-us/news/24301455/",mirror:"https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455",overview:"https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",quests:"https://www.wowhead.com/forever/guide/dungeons/every-dungeon-quest-location",client:"https://senseos.gg/guides/wow-forever/dungeons-and-raids/"} as const;
-export const dungeons:DungeonEntry[]=[
+const editorialDungeons:DungeonEntry[]=[
   {
     "id": "hall-of-thanes",
     "name": "Hall of Thanes",
@@ -819,3 +820,7 @@ export const dungeons:DungeonEntry[]=[
     ]
   }
 ];
+
+// Keep old parent links addressable but show separate wing cards in the catalogue.
+export const allDungeonDefinitions:DungeonEntry[]=[...editorialDungeons,...["scarlet-monastery","maraudon"].filter(p=>!editorialDungeons.some(d=>d.id===p)).map(p=>{const rows=wings.filter(w=>w.parentSlug===p);return {id:p,name:rows[0].parentName,min:Math.min(...rows.map(w=>w.min)),max:Math.max(...rows.map(w=>w.max)),zone:rows[0].zone,faction:"",kind:"classic" as const,group:rows[0].group}}),...wings.filter(w=>!editorialDungeons.some(d=>d.id===w.slug)).map(w=>({id:w.slug,name:w.name,min:w.min,max:w.max,zone:w.zone,faction:"",kind:"classic" as const,group:w.group}))];
+export const dungeons=allDungeonDefinitions.filter(d=>!wings.some(w=>w.parentSlug===d.id));

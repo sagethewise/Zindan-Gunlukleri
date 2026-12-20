@@ -1,3 +1,4 @@
+import {wingDefinition} from "./forever/instance-model";
 import {classicDungeonDetails} from "./classic-dungeon-details";
 import {auditedQuests} from "./dungeon-quest-improvements";
 import {auditedEncounters} from "./dungeon-encounter-audit";
@@ -5743,9 +5744,15 @@ export const dungeonDetails:DungeonDetail[]=[
   }
 ];
 export function getDungeonDetail(id:string){
- const d=[...dungeonDetails,...classicDungeonDetails].find(d=>d.id===(id.startsWith("sm-")?"scarlet-monastery":id.startsWith("maraudon-")?"maraudon":id));
+ const wing=wingDefinition(id);
+ const d=[...dungeonDetails,...classicDungeonDetails].find(d=>d.id===(wing?.guideSlug??id));
  if(!d)return undefined;
+ if(wing?.wing){
+  const reviewed=auditedEncounters(d),bosses=reviewed.bosses.filter(b=>b.wing===wing.wing),names=new Set(bosses.map(b=>b.name));
+  // Parent-only quest, entrance, prep and generic loot data are not wing-specific.
+  return {...reviewed,id,name:wing.name,min:wing.min,max:wing.max,bosses,loot:reviewed.loot.filter(l=>names.has(l.boss)),quests:[],totalQuests:null,entry:null,clear:null,coords:"",prep:[],extra:[],note:["Kanat bazlı editoryal kayıtlar. Ana zindan rehberi ayrıca erişilebilir.","Wing-specific editorial records. The parent guide remains separately accessible.","Flügelspezifische redaktionelle Einträge. Der Hauptguide bleibt separat verfügbar."]};
+ }
  const quests=auditedQuests(id,d.quests);
  return auditedEncounters(quests===d.quests?d:{...d,quests,totalQuests:null});
 }
-export function dungeonWing(id:string){return ({"sm-graveyard":"Graveyard","sm-library":"Library","sm-armory":"Armory","sm-cathedral":"Cathedral","maraudon-foulspore":"Orange","maraudon-wicked":"Purple","maraudon-earth":"Earth Song Falls"} as Record<string,string>)[id]??""}
+export function dungeonWing(id:string){return wingDefinition(id)?.wing??""}
