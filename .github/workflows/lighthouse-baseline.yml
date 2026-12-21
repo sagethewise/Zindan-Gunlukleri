@@ -1,0 +1,57 @@
+name: Lighthouse performance baseline
+on:
+  workflow_dispatch:
+  deployment_status:
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master') ||
+      (github.event_name == 'deployment_status' && github.event.deployment_status.state == 'success' &&
+      (github.event.deployment.production_environment == true || github.event.deployment.environment == 'Production'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    concurrency:
+      group: dungeon-diaries-performance
+      cancel-in-progress: true
+    steps:
+      - name: Install pinned Lighthouse CLI
+        run: npm install --prefix "$RUNNER_TEMP/lighthouse" --no-audit --no-fund lighthouse@13.6.0
+      - name: Measure mobile and desktop
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          set -euo pipefail
+          mkdir -p lighthouse-reports
+          lh="$RUNNER_TEMP/lighthouse/node_modules/.bin/lighthouse"
+          for page in home article hub; do
+            case "$page" in
+              home) path="/" ;;
+              article) path="/oyun/diablo-4" ;;
+              hub) path="/oyun/hub/diablo-iv" ;;
+            esac
+            for device in mobile desktop; do
+              flags=()
+              if [ "$device" = desktop ]; then flags+=(--preset=desktop); fi
+              "$lh" "https://zindangunlukleri.com$path" "${flags[@]}" \
+                --only-categories=performance --chrome-flags="--headless" \
+                --output=json --output-path="lighthouse-reports/$page-$device.json" --quiet
+            done
+          done
+      - name: Publish lab metrics to job summary
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from "node:fs";
+          const lines = ["## Dungeon Diaries — Lighthouse lab baseline", "", "| Page / device | Performance | LCP (ms) | CLS | TBT (ms) | FCP (ms) |", "|---|---:|---:|---:|---:|---:|"];
+          for (const file of fs.readdirSync("lighthouse-reports").sort()) {
+            const r = JSON.parse(fs.readFileSync("lighthouse-reports/"+file,"utf8"));
+            if (r.runtimeError) throw new Error(file+": "+r.runtimeError.message);
+            if (new URL(r.finalDisplayedUrl ?? r.finalUrl).origin !== "https://zindangunlukleri.com") throw new Error("Unexpected final origin: "+file);
+            const metric = id => r.audits[id]?.numericValue;
+            const round = v => Number.isFinite(v) ? Math.round(v) : "n/a";
+            lines.push("| "+file.replace(".json","")+" | "+round(r.categories.performance.score*100)+" | "+round(metric("largest-contentful-paint"))+" | "+(metric("cumulative-layout-shift")?.toFixed(3)??"n/a")+" | "+round(metric("total-blocking-time"))+" | "+round(metric("first-contentful-paint"))+" |");
+          }
+          lines.push("", "Lab data only. TBT is not real-user INP. This baseline is informational, not a release-blocking budget.");
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join("\n")+"\n");
+          NODE
