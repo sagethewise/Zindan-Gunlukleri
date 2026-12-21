@@ -5,6 +5,8 @@ import Spoiler from "./Spoiler";
 import {hogwartsEmblems} from "@/lib/hogwarts-media";
 import HogwartsHouseGrid from "./HogwartsHouseGrid";
 import RealmArchive from "./RealmArchive";
+import EditorialNewsDates from "./EditorialNewsDates";
+import {newestEditorialFirst,type EditorialDates} from "@/lib/dune-review-news";
 import RealmIntro from "./RealmIntro";
 import {middleEarthPack} from "@/lib/middle-earth-pack";
 import {realmSections} from "@/lib/realm-sections";
@@ -34,7 +36,7 @@ import Discover from "./DuneDiscover";
 import type {Locale} from "@/lib/i18n";
 import {metadataFor,storyTypes} from "./dune-registry";
 
-type Row={title:string;body:string;group:number;id:number;href:string;image:string};
+type Row={title:string;body:string;group:number;id:number;href:string;image:string}&EditorialDates;
 function guideOrder(world:string,locale:Locale){
  if(world==="harry-potter")return ["buyu-sistemi","hogwarts","sihirli-yaratiklar","kronoloji","karakterler"];
  if(world==="lord-of-the-rings")return middleEarthPack(locale).articles.map(a=>a.slug);
@@ -97,6 +99,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide,c
  const normalize=(s:string)=>s.toLocaleLowerCase(locale).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
  const matches=pool.filter(r=>normalize(r.title+" "+r.body+" "+kind(r)).includes(normalize(q.trim())));
  if(guide&&index===lore&&sort==="default"){const seq=guideOrder(guideWorld,locale);const rank=(r:Row)=>{const n=seq.indexOf(r.href.split("/").pop()??"");return n<0?seq.length:n};matches.sort((a,b)=>rank(a)-rank(b))}
+ if(dune&&index===news&&sort==="default")matches.sort(newestEditorialFirst);
  const resultCount=matches.length;
  useEffect(()=>{if(!q.trim())return;const timer=window.setTimeout(()=>trackEditorial("site_search",{search_area:"universe_catalog",result_count:resultCount},1000),700);return()=>window.clearTimeout(timer)},[q,resultCount]);
  if(sort!=="default")matches.sort((a,b)=>(sort==="az"?1:-1)*a.title.localeCompare(b.title,locale));
@@ -120,7 +123,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide,c
  <div className={styles.editorialCards+" "+(index===news&&sort==="default"&&matches.length>1&&matches.length<=4?styles.featureFeed:"")}>{matches.map((r,i)=><Link key={r.href} href={r.href} className={styles.storyCard}>
  <div className={styles.storyArt}><Image src={r.image} alt="" fill sizes="(max-width:760px) 95vw, 42vw" className="object-cover"/></div>
  <div className={styles.storyText}><small>{dune&&index>=3&&sort==="default"?String(pool.indexOf(r)+1).padStart(2,"0")+" · "+orderLabel:kind(r)} <ArrowUpRight size={15}/></small>
- {isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}<h3>{r.title}</h3>{!isSpoiler(r.href)&&(index!==news||i===0||sort!=="default")&&<p>{r.body}</p>}</div></Link>)}</div>
+ {isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}<h3>{r.title}</h3>{!isSpoiler(r.href)&&(index!==news||i===0||sort!=="default")&&<p>{r.body}</p>}{dune&&r.group===news&&r.publishedAt&&<EditorialNewsDates locale={locale} publishedAt={r.publishedAt} updatedAt={r.updatedAt}/>}</div></Link>)}</div>
 
 
 

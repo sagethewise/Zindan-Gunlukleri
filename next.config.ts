@@ -43,6 +43,8 @@ const nextConfig: NextConfig = {
   images: {
     
     remotePatterns: [
+      {protocol:"https",hostname:"www.dunemovie.com",pathname:"/assets/images/fullbanner.jpg",search:""},
+      {protocol:"https",hostname:"cdn.moviefone.com",pathname:"/admin-uploads/highlights/images/dune-part-three-official-poster_1783537689.webp",search:""},
       {protocol:"https",hostname:"img.youtube.com"},
       {protocol:"https",hostname:"sabqnocmojsvqchufplj.supabase.co",pathname:"/storage/v1/object/public/universes/harry-potter/great-hall.webp",search:"?v=20261215-125231"},
       {protocol:"https", hostname:"sabqnocmojsvqchufplj.supabase.co", pathname:"/storage/v1/object/public/universes/**",search:""},

@@ -20,6 +20,8 @@ import GuideReaderNav from "./GuideReaderNav";
 import Breadcrumbs from "./Breadcrumbs";
 import {duneSections} from "./dune-content";
 import DuneTabs from "./DuneTabs";
+import DuneReviewArticle,{reviewNewsInfo} from "./DuneReviewArticle";
+import {reviewSlug,reviewCopy,reviewDates,reviewArt,legacyDuneNewsDate} from "@/lib/dune-review-news";
 
 
 const extra=[
@@ -121,7 +123,7 @@ const extra=[
 ];
 import {profiles,articleSlugs,metadataFor,sources,storyTypes} from "./dune-registry";
 import {biography} from "./dune-bios";
-export const duneSlugs=(locale:Locale)=>[...new Set([...articleSlugs,...profiles(locale).map(p=>p.slug),...sheetProfilesForLocale("dune",locale).map(p=>p.slug)])];
+export const duneSlugs=(locale:Locale)=>[...new Set([...articleSlugs,reviewSlug,...profiles(locale).map(p=>p.slug),...sheetProfilesForLocale("dune",locale).map(p=>p.slug)])];
 export const slugs=duneSlugs("tr");
 function reference(locale:Locale,slug:string){
  return profiles(locale).find(p=>p.slug===slug);
@@ -149,13 +151,14 @@ function Cards({items,locale}:{items:Story[];locale:Locale}){
  <span className="dd-text-link">{designText[locale].read}<ArrowUpRight size={15}/></span></div></Link>)}</div>
 }
 export function DuneHub({locale}:{locale:Locale}){
- const all=catalog(locale),sections=duneSections(locale);
+ const all=catalog(locale),sections=duneSections(locale),review=reviewCopy[locale];
  return <>
  <section className={s.cinematicHero} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{{tr:"Dune Evreni",en:"The Dune Universe",de:"Das Dune-Universum"}[locale]}</h1><p>{{tr:"Baharat, güç ve insanlığın geleceği üzerine kurulu epik bir evren.",en:"An epic universe of spice, power and humanity’s future.",de:"Ein episches Universum voller Gewürz, Macht und der Zukunft der Menschheit."}[locale]}</p></section>
- <DuneTabs locale={locale} labels={sections.map(s=>s.label)} keysList={groups} rows={all.map(a=>({title:a.title,body:a.body,group:a.group,href:base(locale)+"/"+a.slug,image:cover(a.i),id:a.i}))} characterCards={characterCardsFor("dune",locale,base(locale),profiles(locale))}/>
+ <DuneTabs locale={locale} labels={sections.map(s=>s.label)} keysList={groups} rows={[...all.map(a=>({title:a.title,body:a.body,group:a.group,href:base(locale)+"/"+a.slug,image:cover(a.i),id:a.i,...(a.group===1?{publishedAt:legacyDuneNewsDate}:{})})),{title:review.title,body:review.summary,group:1,href:base(locale)+"/"+reviewSlug,image:reviewArt.cover,id:all.length,...reviewDates}]} characterCards={characterCardsFor("dune",locale,base(locale),profiles(locale))}/>
  </>
 }
 export function storyInfo(locale:Locale,slug:string){
+ if(slug===reviewSlug)return reviewNewsInfo(locale);
  const sheet=sheetProfile("dune",slug);
  if(sheet&&sheetLanguages("dune",slug).includes(locale))return pageMetadata({title:sheet.title+" | Dune",description:shortCharacterSummary("dune",slug,locale),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries(sheetLanguages("dune",slug).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)});
  const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
@@ -163,6 +166,7 @@ export function storyInfo(locale:Locale,slug:string){
  return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?({tr:"Hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
+ if(slug===reviewSlug)return <DuneReviewArticle locale={locale}/>;
  const all=catalog(locale);
  const p=profiles(locale).find(x=>x.slug===slug);
  if(hasSheetDetails("dune",slug,locale)){const members=profiles(locale),bio=p?biography(slug,locale):undefined;return <CharacterSheetReader world="dune" slug={slug} hub={base(locale)} locale={locale} related={[...(p?.links??[]).flatMap(id=>members.filter(m=>m.slug===id).map(m=>({href:base(locale)+"/"+m.slug,title:m.title}))),...(p?.books??[]).flatMap(i=>all[i]?[{href:base(locale)+"/"+all[i].slug,title:all[i].title}]:[])]} legacy={p?[p.body,bio?.story??"",bio?.spoiler??""]:[]}/>;}

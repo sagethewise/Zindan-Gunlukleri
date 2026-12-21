@@ -3,6 +3,7 @@ import Image from "next/image";
 import {trackEditorial} from "@/lib/editorial-analytics";
 import RealmIntro from "./RealmIntro";
 import RealmGuidePreview from "./RealmGuidePreview";
+import {newestEditorialFirst,type EditorialDates} from "@/lib/dune-review-news";
 import WorldTimeline,{SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import Spoiler from "./Spoiler";
@@ -17,7 +18,7 @@ import s from "./DuneDiscover.module.css";
 const duneStorage="https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/universes/dune/";
 const duneUploaded=new Set(["ecaz","buzzell","caladan","chapterhouse","giedi-prime","ginaz","ix","junction","kaitain","lampadas","lankiveil","poritrin","richese","rossak","synchrony","tleilax","wallach-ix"]);
 function planetBackground(name:string,i:number){const slug=name.toLowerCase().replace(/\s+/g,"-");const fallback=i<5?`url(/images/dune/atlas-${i}.webp)`:`radial-gradient(circle at 43% 42%,hsl(${(i*47)%360} 32% 64%) 0%,hsl(${(i*47)%360} 35% 32%) 24%,#0d1928 26%,#080f1a 70%)`;return "linear-gradient(0deg,#080b0ded,transparent 75%),"+(duneUploaded.has(slug)?`url(${duneStorage}${slug}.webp),`:"")+fallback}
-type Item={group:number;title:string;href:string;image:string};
+type Item={group:number;title:string;href:string;image:string}&EditorialDates;
 import {Droplets,Orbit as Planet,Sun,Mountain,Wind,Eye,BookOpen as Tome,Brain,Crown as Throne,Landmark,Scale,Coins,Compass,Feather,Dna,Users} from "lucide-react";
 import {entries,geography} from "./dune-registry";
 const glyphs=[Sun,Planet,Droplets,Wind,Mountain,Droplets,Users,Mountain,Feather,Eye,Sun,Tome,Brain,Wind,Eye,Tome,Droplets,Landmark,Coins,Compass,Scale,Throne,Brain,Dna,Wind,Users];
@@ -43,7 +44,7 @@ export default function Discover({locale,rows,jump,view=''}:{view?:string;locale
  [t("Oynamak istiyorum","Play Dune","Dune spielen"),t("Önerilen oynama sırası","Suggested play order","Empfohlene Spielreihenfolge")]
  ];
  const {houses,factions,planetDetails,planets}=geography(locale);
- const news=rows.filter(r=>r.group===1).slice(0,3);
+ const news=rows.filter(r=>r.group===1).sort(newestEditorialFirst).slice(0,3);
 
  const [query,setQuery]=useState("");
  const people=view==="characters",directory=people||view==="encyclopedia";
