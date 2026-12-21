@@ -2,6 +2,7 @@ import type {QuestRow} from "./catalogue-model";
 import type {InstanceDetail,LootRow} from "./instance-model";
 import type {DungeonDetail} from "../dungeon-details";
 
+import {guideQuestIdentities} from "./instance-quest-identities";
 import {isChainOnly,normalizeName} from "./instance-quest-scope";
 export {isChainOnly,normalizeName,followupsFor} from "./instance-quest-scope";
 type GuideQuest=DungeonDetail["quests"][number];
@@ -10,7 +11,11 @@ const side=(s:string|null)=>s?.toLowerCase()??"";
 export function mergeInstanceQuests(slug:string,editorial:GuideQuest[],mapped:QuestRow[]):GuideQuest[]{
  // Only exact instance links returned by the instance endpoint; never follow graph edges.
  const valid=mapped.filter(q=>q.evidence==="editorial-reference"&&!isChainOnly(slug,q));
- const retained=editorial.filter(q=>!isChainOnly(slug,q));
+ const retained=editorial.filter(q=>!isChainOnly(slug,q)).flatMap(q=>{
+  if(q.id!=null)return [q];
+  const identities=guideQuestIdentities(slug,q.name,q.faction);
+  return identities.length?identities.map(x=>({...q,id:x.id,faction:identities.length>1?(x.side==="alliance"?"Alliance":x.side==="horde"?"Horde":q.faction):q.faction} as GuideQuest)):[q];
+ });
  const used=new Set<number>();
  const merged=retained.map(q=>{
   const candidates=valid.filter(v=>q.id!=null?v.id===q.id:normalizeName(v.name)===normalizeName(q.name)&&(!v.side||["both","neutral","unknown"].includes(side(q.faction))||side(v.side)===side(q.faction)));

@@ -1,3 +1,4 @@
+import {wingQuestNames} from "./forever/instance-quest-identities";
 import {wingDefinition} from "./forever/instance-model";
 import {classicDungeonDetails} from "./classic-dungeon-details";
 import {auditedQuests} from "./dungeon-quest-improvements";
@@ -5750,7 +5751,7 @@ export function getDungeonDetail(id:string):DungeonDetail|undefined{
  if(wing?.wing){
   const reviewed=auditedEncounters(d),bosses=reviewed.bosses.filter(b=>b.wing===wing.wing),names=new Set(bosses.map(b=>b.name));
   // Parent-only quest, entrance, prep and generic loot data are not wing-specific.
-  return {...reviewed,id,name:wing.name,min:wing.min,max:wing.max,bosses,loot:reviewed.loot.filter(l=>names.has(l.boss)),quests:[],totalQuests:null,entry:null,clear:null,coords:"",prep:[],extra:[],note:["Kanat bazlı editoryal kayıtlar. Ana zindan rehberi ayrıca erişilebilir.","Wing-specific editorial records. The parent guide remains separately accessible.","Flügelspezifische redaktionelle Einträge. Der Hauptguide bleibt separat verfügbar."]};
+  return {...reviewed,id,name:wing.name,min:wing.min,max:wing.max,bosses,loot:reviewed.loot.filter(l=>names.has(l.boss)),quests:auditedQuests(d.id,d.quests).filter(q=>wingQuestNames(id).includes(q.name)),totalQuests:null,entry:null,clear:null,coords:"",prep:[],extra:[],note:["Kanat bazlı editoryal kayıtlar. Ana zindan rehberi ayrıca erişilebilir.","Wing-specific editorial records. The parent guide remains separately accessible.","Flügelspezifische redaktionelle Einträge. Der Hauptguide bleibt separat verfügbar."]};
  }
  const quests=auditedQuests(id,d.quests);
  return auditedEncounters(quests===d.quests?d:{...d,quests,totalQuests:null});

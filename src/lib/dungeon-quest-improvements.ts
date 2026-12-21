@@ -290,7 +290,7 @@ const metadata:Record<string,Record<string,Meta>>={
  "Get to the Roots of It|Alliance":{id:92344,phase:P,prerequisite:"Beneath Nordrassil"},
  "Get to the Roots of It|Horde":{id:92343,phase:P,prerequisite:"Beneath Nordrassil"},
  "Blackmaw Magic|Alliance":{id:97173,phase:P},"Blackmaw Magic|Horde":{id:97198,phase:P},
- "Claws that Rend, Tusks that Gore":{id:92069,phase:P},"Blackmaw Pouches":{id:96246,phase:P},
+ "Claws that Rend, Tusks that Gore":{id:92069,phase:P},"Blackmaw Pouches":{id:97327,phase:P},
  "A Lost Memento":{id:92070,phase:I},"The Twin Bears":{id:92066,phase:P},"Blackmaw Reclamation":{id:92065,phase:P,prerequisite:"The Legashi Threat → Report to Rageroar; Timbermaw Neutral"}
  },
  "shapers-terrace":{
