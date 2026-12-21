@@ -5743,7 +5743,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "prep": []
   }
 ];
-export function getDungeonDetail(id:string){
+export function getDungeonDetail(id:string):DungeonDetail|undefined{
  const wing=wingDefinition(id);
  const d=[...dungeonDetails,...classicDungeonDetails].find(d=>d.id===(wing?.guideSlug??id));
  if(!d)return undefined;

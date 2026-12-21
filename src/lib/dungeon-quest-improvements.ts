@@ -268,9 +268,9 @@ const metadata:Record<string,Record<string,Meta>>={
  },
  "kroldok-stronghold":{
  "Vengeance of the Highborne":{phase:P,npc:"Ranath Nightstride"},
- "Twilight Mementos":{phase:P,prerequisite:"Curious Trinkets → Scraps of Knowledge → Saving Sunnyglade"},
- "Lingering Essence":{phase:P,prerequisite:"Twilight Mementos"},
- "Curios of Curiosity":{phase:P,prerequisite:"Twilight Mementos chain"},
+ "Twilight Mementos":{id:94983,phase:P,prerequisite:"Curious Trinkets → Scraps of Knowledge → Saving Sunnyglade"},
+ "Lingering Essence":{id:94997,phase:P,prerequisite:"Twilight Mementos"},
+ "Curios of Curiosity":{id:94998,phase:P,prerequisite:"Twilight Mementos chain"},
  "Tome of Twilight|Alliance":{phase:P,prerequisite:"Curious Trinkets → Scraps of Knowledge → Saving Sunnyglade"},
  "Eye of Mugg|Alliance":{phase:P,prerequisite:"Curious Trinkets → Scraps of Knowledge → Saving Sunnyglade"},
  "A Token of Vengeance":{phase:P,prerequisite:"The Wayward Warrior chain"},
@@ -279,12 +279,12 @@ const metadata:Record<string,Record<string,Meta>>={
  "Krol'dok Moulding":{phase:I},"Key Ingredients":{phase:P,prerequisite:"Krol'dok Moulding"}
  },
  "alcaz-prison":{
- "The Dragon's Journal":{phase:P},"A Bit of Wet Work":{phase:P,prerequisite:"Our Man in Theramore"},"The Secret Prison":{phase:P,prerequisite:"Our Man in Theramore"},
+ "The Dragon's Journal":{phase:P},"A Bit of Wet Work":{phase:P,prerequisite:"Our Man in Theramore"},"The Secret Prison":{id:95262,phase:P,prerequisite:"Our Man in Theramore"},
  "A Little Payback":{phase:P,npc:"Sergeant Ulka",where:"Alcaz Island",prerequisite:"The Missing Kor'kron"},
  "Blood Red Bandanas":{phase:P,npc:"Sergeant Ulka",where:"Alcaz Island",prerequisite:"The Missing Kor'kron",rewards:["Bloodsplattered Bandana"]},
- "No Orc Left Behind":{phase:P,npc:"Sergeant Ulka",where:"Alcaz Island",prerequisite:"The Missing Kor'kron"},
+ "No Orc Left Behind":{id:95309,phase:P,npc:"Sergeant Ulka",where:"Alcaz Island",prerequisite:"The Missing Kor'kron"},
  "The Man in the Iron Chains":{phase:I},"More Valuable Than Gold":{phase:I,prerequisite:"The Man in the Iron Chains"},
- "Somber News":{phase:P,prerequisite:"A Bit of Wet Work chain"},"Shaw Needs To Know":{phase:P,rewards:["Fatebound Buckler","Courier's Clasp","Dustwallow Dirk"]}
+ "Somber News":{id:95263,phase:P,prerequisite:"A Bit of Wet Work chain"},"Shaw Needs To Know":{id:95264,phase:P,rewards:["Fatebound Buckler","Courier's Clasp","Dustwallow Dirk"]}
  },
  "blackmaw-hold":{
  "Get to the Roots of It|Alliance":{id:92344,phase:P,prerequisite:"Beneath Nordrassil"},
