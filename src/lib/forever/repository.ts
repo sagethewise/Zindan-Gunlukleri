@@ -18,6 +18,7 @@ export function createForeverRepository(env=process.env,send=fetch){
  const rpc=(name:string,body:object,timeout=6000)=>read("/rest/v1/rpc/"+name,secret,body,timeout);
  return {
   instanceAccess:(slug:string)=>rpc("everpath_instance_access",{p_slug:slug}),
+  instanceMap:(slug:string)=>{if(!/^[a-z0-9-]{1,80}$/.test(slug))throw new ArchiveUnavailable("Invalid slug");const params=new URLSearchParams({select:"slug,payload",slug:"eq."+slug,game_scope:"eq.forever",limit:"1"});return read("/rest/v1/forever_instance_catalogue?"+params,pub)},
   instanceCatalogue:()=>rpc("everpath_read_provider_payload",{p_path:"dungeons",p_params:{limit:100,offset:0}}),
   instanceDetail:(id:number)=>{if(!Number.isSafeInteger(id)||id<=0||id>100000000)throw new ArchiveUnavailable("Invalid instance");return rpc("everpath_read_provider_payload",{p_path:"dungeons/"+id,p_params:{loot:"full"}})},
   guide:(slug:string)=>{if(!/^[a-z0-9-]{1,80}$/.test(slug))throw new ArchiveUnavailable("Invalid slug");const params=new URLSearchParams({select:"slug,name,kind,payload,updated_at",slug:"eq."+slug,published:"eq.true",limit:"1"});return read("/rest/v1/forever_instance_guides?"+params,pub)},

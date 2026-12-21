@@ -1604,7 +1604,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "max": 20,
     "entry": null,
     "zone": "Ironforge",
-    "coords": "77, 51",
+    "coords": "≈43.5, 52",
     "flight": "Ironforge (Alliance)",
     "clear": "34 min · n=9",
     "totalQuests": null,
