@@ -1,0 +1,14 @@
+"use client";
+import {useEffect,useState} from "react";
+import type {Locale} from "@/lib/i18n";
+import type {ItemAcquisition} from "@/lib/forever/catalogue-model";
+const labels={
+ tr:{title:"Nereden bulunur?",loading:"Kaynaklar okunuyor…",error:"Kaynaklar okunamadı.",empty:"Kayıtlı edinme referansı yok.",vendor:"Satıcılar",gathering:"Toplama",addon:"Addon gözlemleri",vendor_listing:"Kayıtlı satıcı listesi; stok doğrulanmadı.",gathering_reference:"Toplama referansı; kesin spawn değil.",catch_observation:"Balık tutma gözlemi.",loot_window_context:"Loot penceresi gözlemi; edinme doğrulanmadı."},
+ en:{title:"Where to find",loading:"Reading sources…",error:"Sources unavailable.",empty:"No saved acquisition references.",vendor:"Vendors",gathering:"Gathering",addon:"Addon observations",vendor_listing:"Saved vendor listing; stock not confirmed.",gathering_reference:"Gathering reference; not a verified spawn.",catch_observation:"Catch observation.",loot_window_context:"Loot-window context; acquisition not verified."},
+ de:{title:"Bezugsorte",loading:"Quellen werden geladen…",error:"Quellen nicht verfügbar.",empty:"Keine gespeicherten Bezugsreferenzen.",vendor:"Händler",gathering:"Sammeln",addon:"Addon-Beobachtungen",vendor_listing:"Gespeichertes Händlerangebot; Bestand nicht bestätigt.",gathering_reference:"Sammelreferenz; kein bestätigter Spawn.",catch_observation:"Fangbeobachtung.",loot_window_context:"Beutefenster-Kontext; Erwerb nicht bestätigt."}
+};
+export default function ForeverItemAcquisition({id,locale}:{id:number;locale:Locale}){
+ const t=labels[locale], [open,setOpen]=useState(false),[data,setData]=useState<ItemAcquisition[]|null>(null),[error,setError]=useState(false);
+ useEffect(()=>{if(!open)return;const ac=new AbortController();setData(null);setError(false);fetch("/api/forever/items?id="+id+"&sources=1",{signal:ac.signal}).then(async r=>{if(!r.ok)throw Error();return r.json()}).then(r=>{if(ac.signal.aborted)return;if(r.source!=="supabase-archive"||r.item!==null&&r.item?.id!==id||!Array.isArray(r.sources))throw Error();setData(r.sources)}).catch(()=>{if(!ac.signal.aborted)setError(true)});return()=>ac.abort()},[open,id]);
+ return <details onToggle={e=>setOpen(e.currentTarget.open)}><summary>{t.title}</summary>{open&&(error?<p role="alert">{t.error}</p>:data===null?<p role="status">{t.loading}</p>:!data.length?<p>{t.empty}</p>:<div>{(["vendor","gathering","addon"] as const).map(kind=>{const rows=data.filter(s=>s.kind===kind);return rows.length>0&&<details key={kind} open={kind!=="addon"}><summary>{t[kind]} ({rows.length})</summary><ul>{rows.map((s,i)=><li key={i}><strong>{s.name}</strong> · {s.zone}{s.kind==="vendor"&&s.sourceId!==null&&<> · <a href={"https://everpath.zindangunlukleri.com/#/dungeons?"+new URLSearchParams({npc:String(s.sourceId),name:s.name})}>NPC #{s.sourceId}</a></>}<br/><small>{t[s.evidence as keyof typeof t]}</small></li>)}</ul></details>})}</div>)}</details>
+}

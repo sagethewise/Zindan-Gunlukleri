@@ -1,0 +1,9 @@
+export type QuestRow={id:number;name:string;zone:string|null;side:string|null;level:number|null;requiredLevel:number|null;status:string;evidence?:string};
+export type QuestLink={id:number;name:string|null;relation:string;source:string|null};
+export type QuestLocation={id:number|null;name:string;zone:string|null;instance:string|null;type:string|null;x:number|null;y:number|null;source:string|null};
+export type QuestDetail=QuestRow&{chain:{previous:QuestLink[];next:QuestLink[]};starts:QuestLocation[];ends:QuestLocation[];detailAvailable:boolean};
+export type ItemRow={id:number;name:string;quality:string|null;category:string|null;detailed:boolean};
+export type ItemRecipeLink={id:number;name:string;profession:string;role:"output"|"reagent";quantity:number|null};
+export type ItemAcquisition={kind:"vendor"|"gathering"|"addon";name:string;zone:string;evidence:string;profession:string|null;sourceId:number|null};
+export type ItemDetail=ItemRow&{subclass:string|null;itemLevel:number|null;requiredLevel:number|null;armor:number|null;speed:number|null;slot:string|null;stats:{name:string;value:number}[];spells:{id:number;trigger:string|null}[];quests:{id:number;name:string}[];recipes:ItemRecipeLink[];recipeCount:number;creatures:{id:number;name:string}[];statsAvailable:boolean;build:string|null};
+export type Page<T>={source:"supabase-archive";rows:T[];nextAfter:number|null};

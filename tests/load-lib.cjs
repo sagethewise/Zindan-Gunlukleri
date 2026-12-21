@@ -9,7 +9,7 @@ function load(name) {
   if (cache.has(filename)) return cache.get(filename).exports;
   const runtime = new Module(filename, module);
   cache.set(filename, runtime);
-  runtime.require = id => id.startsWith('./') ? load(path.relative(path.resolve(__dirname, '../src/lib'), path.resolve(path.dirname(filename), id))) : require(id);
+  runtime.require = id => id.startsWith('./') && id.endsWith('.json') ? require(path.resolve(path.dirname(filename), id)) : id.startsWith('./') ? load(path.relative(path.resolve(__dirname, '../src/lib'), path.resolve(path.dirname(filename), id))) : require(id);
   runtime._compile(ts.transpileModule(fs.readFileSync(filename, 'utf8'), {compilerOptions: {module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true}}).outputText, filename);
   return runtime.exports;
 }

@@ -35,7 +35,7 @@ export function middleware(req: NextRequest) {
   headers.set("x-dd-locale", localeFromPath(path));
   headers.set("x-dd-path",path);
   const response=NextResponse.next({request:{headers}});
-  if(/^\/(?:en\/|de\/)?(?:login|admin|auth|giris)(?:\/|$)/i.test(path)){
+  if(/^\/(?:en\/|de\/)?(?:login|admin|auth|giris|character-account)(?:\/|$)/i.test(path)){
     response.headers.set("X-Robots-Tag","noindex, nofollow");
     response.headers.set("Cache-Control","private, no-store");
   }
