@@ -19,8 +19,9 @@ export default function DalaranGuide({locale,tab}:{locale:Locale;tab:number}){
  type DalaranLootRow={boss:number;name:string;slot:string;type:string;level:number|string;seen:number;kills:number;itemId?:number;archiveSource?:string};
  const records=archivedLoot.map(r=>({boss:bossId(r.boss),name:r.name,slot:r.slot??"—",type:"—",level:r.requiredLevel??"—",seen:r.timesSeen??0,kills:r.dropChanceKills??0,itemId:r.id,archiveSource:r.source}));
  const loot:DalaranLootRow[]=[...editorialLoot.map(r=>{const match=records.find(a=>a.boss===r.boss&&normalizeName(a.name)===normalizeName(r.name));return match?{...r,itemId:match.itemId,archiveSource:match.archiveSource}:r}),...records.filter(r=>!editorialLoot.some(e=>e.boss===r.boss&&normalizeName(e.name)===normalizeName(r.name)))];
- const allQuests=mergeInstanceQuests("city-of-dalaran",editorialQuests.map(q=>({name:q.name,faction:q.faction,npc:q.npc,where:q.zone,goal:[...q.goal] as [string,string,string],level:33,turnIn:q.turnIn})),mapped);
- const quests=allQuests.map(q=>{const e=editorialQuests.find(x=>x.name===q.name&&x.faction===q.faction);return {...q,id:e?.id??String(q.id),questId:q.id,zone:e?.zone??q.where,coords:e?.coords??"—"}});
+ const anchors:Record<string,{id:number;faction:"Alliance"|"Horde"}>={green:{id:92456,faction:"Alliance"},heart:{id:92458,faction:"Alliance"},"heart-horde":{id:96984,faction:"Horde"},education:{id:96987,faction:"Horde"},power:{id:92489,faction:"Alliance"},source:{id:96988,faction:"Horde"},starving:{id:92457,faction:"Alliance"},grave:{id:96986,faction:"Horde"}};
+ const allQuests=mergeInstanceQuests("city-of-dalaran",editorialQuests.map(q=>({name:q.name,faction:anchors[q.id]?.faction??q.faction,id:anchors[q.id]?.id,npc:q.npc,where:q.zone,goal:[...q.goal] as [string,string,string],level:33,turnIn:q.turnIn})),mapped);
+ const quests=allQuests.map(q=>{const e=editorialQuests.find(x=>anchors[x.id]?.id===q.id||x.name===q.name&&x.faction===q.faction);return {...q,id:e?.id??String(q.id),questId:q.id,zone:e?.zone??q.where,coords:e?.coords??"—"}});
  const toggle=<T,>(list:T[],id:T)=>list.includes(id)?list.filter(x=>x!==id):[...list,id];
  const ft=filterCopy[locale];
  const questPool=quests.filter(q=>faction==="All"||q.faction===faction||q.faction==="Neutral");
