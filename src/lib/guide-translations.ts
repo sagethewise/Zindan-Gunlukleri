@@ -1,6 +1,7 @@
 import type { Locale } from "./i18n";
 import type { PostSummary } from "./types";
 const translations: Record<string, {en:[string,string];de:[string,string]}> = {
+"wow-eclipse-worldsoul-saga-forever-december-2026": {"en":["WoW Eclipse delayed: What’s next for The Last Titan and Forever?","Midnight 12.2 is now targeted for mid-February, with news about The Last Titan and a major Forever update to follow."],"de":["WoW Eclipse verschoben: Ausblick auf The Last Titan und Forever","Midnight 12.2 soll Mitte Februar erscheinen; Neuigkeiten zu The Last Titan und einem großen Forever-Update folgen."]},
 "wow-forever-raid-hotfix-december-16-2026": {"en":["WoW Forever: December 16 raid hotfixes","Raid tuning and encounter adjustments."],"de":["WoW Forever: Raid-Hotfixes vom 16. Dezember","Raid-Anpassungen und Änderungen an Bosskämpfen."]},
 "wow-forever-hardcore-february-2027": {"en":["WoW Forever: Hardcore announcement","Hardcore launch and permanent death rules."],"de":["WoW Forever: Hardcore-Ankündigung","Hardcore-Start und Regeln zum permanenten Tod."]},
 "wow-forever-warrior-paladin-hotfix-december-2026": {"en":["WoW Forever: Warrior and healer class tuning","Warrior, Paladin, Priest and Shaman adjustments."],"de":["WoW Forever: Anpassungen für Krieger und Heiler","Änderungen für Krieger, Paladine, Priester und Schamanen."]},

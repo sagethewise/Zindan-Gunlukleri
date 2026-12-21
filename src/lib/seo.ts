@@ -75,6 +75,7 @@ const articleSeoTitles: Record<string, Record<Locale, string>> = {
   "wow-forever-legacy-system-guide": {"tr":"WoW Forever Legacy rehberi: Puanlar ve ödüller","en":"WoW Forever Legacy guide: Points and rewards","de":"WoW Forever: Vermächtnispunkte und Belohnungen"},
   "wow-forever-pouch-violet-dust-december-2026": {"tr":"Pouch of Violet Dust: Kullanım süresi sona eriyor","en":"Pouch of Violet Dust: Usage period ending","de":"Beutel mit violettem Staub: Nutzungszeit endet bald"},
   "wow-forever-ptr-battle-net-2026": {"tr":"WoW Forever PTR, Battle.net’te göründü","en":"WoW Forever PTR appears in Battle.net","de":"WoW Forever ÖTR erscheint im Battle.net-Launcher"},
+  "wow-eclipse-worldsoul-saga-forever-december-2026": {"tr":"WoW Eclipse ertelendi: The Last Titan ve Forever","en":"WoW Eclipse delay: The Last Titan and Forever","de":"WoW Eclipse verschoben: The Last Titan und Forever"},
   "wow-midnight-echoes-worldcore-december-2026": {"tr":"WoW Midnight: Echoes of the Worldcore","en":"WoW Midnight: Echoes of the Worldcore","de":"WoW Midnight: Echos des Weltenkerns"},
   "wow-new-executive-producer-ion-hazzikostas-2026": {"tr":"WoW: Ion Hazzikostas yeni executive producer","en":"WoW: Ion Hazzikostas becomes executive producer","de":"WoW: Ion Hazzikostas wird ausführender Produzent"},
 };

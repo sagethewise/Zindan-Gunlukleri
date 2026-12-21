@@ -176,3 +176,20 @@ test('Retail lore library uses the lore shelf, correct hub, localized bodies and
     }
   }
 });
+
+test('Eclipse update is a single cross-edition news article with localized coverage', () => {
+  const slug = 'wow-eclipse-worldsoul-saga-forever-december-2026';
+  const {findHub,hubForGuide} = load('game-hubs');
+  const {guideTranslation} = load('guide-translations');
+  const {getTranslatedContent} = load('translated-content');
+  const post = posts.find(p => p.slug === slug);
+  assert.ok(post && kind.isNews(post) && !kind.isGossip(post));
+  for (const id of ['world-of-warcraft','world-of-warcraft-retail','world-of-warcraft-forever']) assert.ok(findHub(id).slugs.includes(slug));
+  assert.ok(!findHub('world-of-warcraft-classic').slugs.includes(slug));
+  assert.equal(hubForGuide(slug).id,'world-of-warcraft');
+  for (const locale of ['tr','en','de']) {
+    const body = locale === 'tr' ? post.content : getTranslatedContent(locale,slug);
+    assert.ok(body.includes('24317870') && body.includes('The Last Titan') && body.includes('Forever'));
+    assert.ok(guideTranslation(post,locale).title && guideTranslation(post,locale).summary);
+  }
+});
