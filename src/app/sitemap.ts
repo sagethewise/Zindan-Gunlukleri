@@ -11,6 +11,7 @@ import {categories,pairs} from "@/lib/universe-catalog";
 import {guide,worlds} from "@/lib/world-guide";
 import {starCatalog} from "@/lib/star-catalog";
 import {slugs as duneSlugs} from "@/components/DuneHub";
+import {reviewSlug,reviewDates,editorialUpdate} from "@/lib/dune-review-news";
 const origin="https://zindangunlukleri.com";
 function alternateUrls(available: readonly (typeof locales)[number][], section: Section, suffix = "") {
  const languages = Object.fromEntries(available.map(l => [l, origin + localizedPath(l, section, suffix)]));
@@ -39,7 +40,7 @@ export default function sitemap():MetadataRoute.Sitemap{
   const parts=suffix.split("/");const sheet=sheetProfile(parts[parts.length-2],parts[parts.length-1]);
   const available=sheet?sheetLanguages(parts[parts.length-2],parts[parts.length-1]):suffix.startsWith("/hub/fantastik/harry-potter/")&&hogwartsNewSlugs.some(slug=>suffix.endsWith("/"+slug))?locales.filter(l=>l==="tr"):locales;
   const languages={...Object.fromEntries(available.map(l=>[l,origin+universePaths[l]+suffix])),"x-default":origin+universePaths.tr+suffix};
-  for(const l of available)pages.push({url:origin+universePaths[l]+suffix,alternates:{languages}});
+  for(const l of available)pages.push({url:origin+universePaths[l]+suffix,...(suffix==="/hub/bilimkurgu/dune/"+reviewSlug?{lastModified:editorialUpdate(reviewDates)??reviewDates.publishedAt}:{}),alternates:{languages}});
  }
  return Array.from(new Map(pages.map(page=>[page.url,page] as const)).values());
 }

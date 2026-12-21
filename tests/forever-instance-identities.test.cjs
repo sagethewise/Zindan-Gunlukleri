@@ -13,3 +13,16 @@ test("legacy dungeon cards have verified anchors even when the db instance endpo
  assert.ok(kr.some(q=>q.id===94983));assert.ok(!kr.some(q=>[94997,94998].includes(q.id)));
  assert.deepEqual(kr.filter(q=>q.name==="Key Ingredients").map(q=>q.faction).sort(),["Alliance","Horde"]);
 });
+test("wing pages select their own bosses, not other wings' encounters",()=>{
+ for(const w of wings.filter(w=>w.wing)){
+  const d=getDungeonDetail(w.slug),p=getDungeonDetail(w.guideSlug);
+  assert.ok(d && p,w.slug);
+  assert.equal(d.id,w.slug);
+  assert.deepEqual(d.bosses,p.bosses.filter(b=>b.wing===w.wing),w.slug);
+ }
+});
+test("dungeon guide derives wing from the page identity without a redundant selector",()=>{
+ const source=require("node:fs").readFileSync("src/components/StandardDungeonGuide.tsx","utf8");
+ assert.match(source,/const wing=dungeonWing\(id\)/);
+ assert.doesNotMatch(source,/setWing|<select value=\{wing\}|wingNote/);
+});

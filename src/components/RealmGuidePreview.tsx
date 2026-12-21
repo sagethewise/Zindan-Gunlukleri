@@ -5,7 +5,9 @@ import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import type {Locale} from "@/lib/i18n";
 import s from "./DuneDiscover.module.css";
-type Item={href:string;title:string;image:string};
+import EditorialNewsDates from "./EditorialNewsDates";
+import type {EditorialDates} from "@/lib/dune-review-news";
+type Item={href:string;title:string;image:string}&EditorialDates;
 export default function RealmGuidePreview({locale,rows,newsRows=[],title,world}:{locale:Locale;rows:Item[];newsRows?:Item[];title?:string;world?:string}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  if(!rows.length&&!newsRows.length)return null;
@@ -16,7 +18,7 @@ export default function RealmGuidePreview({locale,rows,newsRows=[],title,world}:
  <div className={s.panelHeading}><h2><HeadingIcon size={23}/><span>{heading}</span></h2><a className={s.editorialViewAll} href={href}>{t("Tümünü gör","View all","Alle anzeigen")} <ArrowUpRight size={14} aria-hidden/></a></div>
  <div className={s.editorialList}>{items.slice(0,limit).map(r=><Link key={r.href} href={r.href} className={s.editorialRow}>
  <div className={s.editorialThumb}><Image src={r.image} fill sizes="(max-width:620px) 100px, 160px" alt="" className="object-cover"/></div>
- <div className={s.editorialCopy}><strong>{r.title}</strong>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div>
+ <div className={s.editorialCopy}><strong>{r.title}</strong>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>} {r.publishedAt&&<EditorialNewsDates locale={locale} publishedAt={r.publishedAt} updatedAt={r.updatedAt}/>}</div>
  <ArrowRight className={s.editorialArrow} size={18} aria-hidden/>
  </Link>)}</div>
  </section>;

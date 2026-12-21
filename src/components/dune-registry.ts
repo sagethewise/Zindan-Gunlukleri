@@ -76,7 +76,7 @@ const screen:Meta={topics:[16],sources:[2]};
 const game:Meta={topics:[17],sources:[3]};
 const taxonomy:Record<string,Meta>={
  arrakis:{topics:[1,3,6,8],sources:[0],story:3},
- "part-three":screen,"blood-and-ice":game,
+ "part-three":screen,"dune-part-three-first-reviews":screen,"blood-and-ice":game,
  spice:{topics:[1,8,9,13],sources:[0],story:1},
  fremen:{topics:[9,12,18],sources:[0,5]},
  "bene-gesserit":{topics:[1,7,10],sources:[0],story:1},
