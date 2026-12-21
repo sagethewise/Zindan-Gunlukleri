@@ -1,5 +1,4 @@
 "use client";
-import QuestRoutePanel from "./QuestRoutePanel";
 import {useEffect,useMemo,useState} from "react";
 import type {Locale} from "@/lib/i18n";
 type Node={id:number;name:string;status:"indexed"|"detailed"|"reference"|"not-implemented";side:string|null;requiredLevel:number|null;previousDepth:number|null;nextDepth:number|null;classes:string[]};
@@ -13,14 +12,14 @@ const words={
 const relations:Record<string,[string,string,string]>={"Complete first":["Önce tamamla","Complete first","Zuerst abschließen"],"One of these first":["Önce bunlardan biri","One of these first","Zuerst eine davon"],"Must be active":["Aktif olmalı","Must be active","Muss aktiv sein"],"Next quest":["Sonraki görev","Next quest","Nächste Quest"],"Offered after":["Sonrasında sunulur","Offered after","Danach verfügbar"],"Quest line":["Görev dizisi","Quest line","Questreihe"],"Chain link":["Zincir bağlantısı","Chain link","Kettenverknüpfung"]};
 export default function QuestGraphPanel({id,locale}:{id:number;locale:Locale}){
  const t=words[locale],lang=locale==="tr"?0:locale==="en"?1:2;
- const [open,setOpen]=useState(false),[graph,setGraph]=useState<Graph|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0),[direction,setDirection]=useState<"all"|"previous"|"next">("all"),[limit,setLimit]=useState(20);
+ const [open,setOpen]=useState(false),[graph,setGraph]=useState<Graph|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0),[direction,setDirection]=useState<"previous"|"next">("previous"),[limit,setLimit]=useState(20);
  useEffect(()=>{if(!open)return;const ac=new AbortController();setGraph(null);setError(false);
  fetch("/api/forever/quests?id="+id+"&graph=1",{signal:ac.signal}).then(async r=>{if(!r.ok)throw Error();return r.json()}).then(r=>{if(ac.signal.aborted)return;if(r.source!=="supabase-archive"||r.rootId!==id||!Array.isArray(r.nodes)||!Array.isArray(r.edges))throw Error();setGraph(r)}).catch(()=>{if(!ac.signal.aborted)setError(true)});return()=>ac.abort()
  },[id,open,retry]);
  const nodes=useMemo(()=>new Map((graph?.nodes??[]).map(n=>[n.id,n])),[graph]);
  const groups=useMemo(()=>{
   const grouped=new Map<string,Edge[]>();
-  for(const e of graph?.edges??[]){if(direction!=="all"&&e.direction!==direction)continue;
+  for(const e of graph?.edges??[]){if(e.direction!==direction)continue;
    const k=e.relation==="One of these first"?JSON.stringify([e.direction,"alt",e.toId,e.source]):e.direction+":"+e.reportedBy+":"+e.relation;
    const group=grouped.get(k)??[];group.push(e);grouped.set(k,group)
   }
@@ -32,10 +31,10 @@ export default function QuestGraphPanel({id,locale}:{id:number;locale:Locale}){
   const label=n.name+" · #"+n.id,active=n.status==="detailed"||n.status==="indexed";
   return <span>{active?<a href={"https://everpath.zindangunlukleri.com/#/quests/"+n.id}>{label}</a>:<strong>{label}</strong>}{n.id===id&&" ★"}{n.side&&" · "+n.side}{n.requiredLevel!==null&&" · "+t.level+" "+n.requiredLevel}{n.status!=="detailed"&&<small> · {n.status==="indexed"?t.indexed:n.status==="reference"?t.reference:t.notImplemented}</small>}{n.classes.length>0&&<small> · {t.classRef}: {n.classes.join(" / ")}</small>}</span>;
  };
- return <details className="dd-quest-chain-fold" onToggle={e=>setOpen(e.currentTarget.open)}><summary>{t.title}</summary>{open&&(error?<p role="alert">{t.error} <button type="button" onClick={()=>setRetry(n=>n+1)}>{t.retry}</button></p>:!graph?<p role="status">{t.loading}</p>:!graph.exists?<p>{t.missing}</p>:<div><QuestRoutePanel key={id} graph={graph} id={id} locale={locale} base="https://everpath.zindangunlukleri.com/"/>{!graph.edges.length&&<p>{t.empty}</p>}
+ return <details className="dd-quest-chain-fold" onToggle={e=>setOpen(e.currentTarget.open)}><summary>{t.title}</summary>{open&&(error?<p role="alert">{t.error} <button type="button" onClick={()=>setRetry(n=>n+1)}>{t.retry}</button></p>:!graph?<p role="status">{t.loading}</p>:!graph.exists?<p>{t.missing}</p>:<div>{!graph.edges.length&&<p>{t.empty}</p>}
  <p><small>{t.notice}</small></p><p><strong>{nodes.get(id)?.name}</strong> · {graph.nodes.length} {t.nodes} · {graph.edges.length} {t.edges}</p>
  {graph.truncated&&<p role="status">{t.partial}</p>}{graph.referenceCount>0&&<p><small>{graph.referenceCount} · {t.ref}</small></p>}{graph.indexedCount>0&&<p><small>{graph.indexedCount} · {t.indexed}</small></p>}
- <label>{t.relation} <select value={direction} onChange={e=>{setDirection(e.target.value as typeof direction);setLimit(20)}}><option value="all">{t.all}</option><option value="previous">{t.previous}</option><option value="next">{t.next}</option></select></label>
+ <div className="quest-chain-directions" role="group" aria-label={t.relation}>{(["previous","next"] as const).map(d=><button type="button" key={d} aria-pressed={direction===d} onClick={()=>{setDirection(d);setLimit(20)}}>{t[d]} · {new Set(graph.edges.filter(e=>e.direction===d).map(e=>d==="previous"?e.fromId:e.toId)).size}</button>)}</div>
  {groups.slice(0,limit).map(([key,rows])=>{const first=rows[0],alt=first.relation==="One of these first";return <section key={key} className="dd-dalaran"><h5>{alt?t.alternatives:relations[first.relation]?.[lang]??first.relation} · {t[first.direction]}</h5>{alt?<><p>{t.to}: {node(first.toId)}</p><ul>{rows.map((e,i)=><li key={i}>{node(e.fromId)}{e.source&&<small> · {e.source}</small>}</li>)}</ul></>:<ul>{rows.map((e,i)=><li key={i}>{node(e.fromId)} <span aria-label={t.to}>→</span> {node(e.toId)}{e.source&&<small> · {e.source}</small>}</li>)}</ul>}</section>})}
  {!groups.length&&<p>{t.noFilter}</p>}{groups.length>limit&&<button type="button" onClick={()=>setLimit(n=>n+20)}>{t.more} · {limit}/{groups.length}</button>}
  </div>)}</details>
