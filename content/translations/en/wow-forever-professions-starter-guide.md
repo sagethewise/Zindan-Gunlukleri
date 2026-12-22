@@ -48,7 +48,7 @@ Open the staged 1–300 plan for each profession. These are first-pass preparati
 
 ## Rogue class skill
 
-[Lockpicking 1–300](/en/games/wow-forever-lockpicking-guide)
+[Lockpicking 1–300](/en/games/wow-forever-lockpicking-guide) · [Poisons 1–300](/en/games/wow-forever-poisons-guide)
 
 ## Sources
 

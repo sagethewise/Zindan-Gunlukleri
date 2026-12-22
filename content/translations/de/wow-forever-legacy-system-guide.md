@@ -48,7 +48,7 @@ Die Tabelle zeigt Effekte und Maximalränge der drei Bäume. Voraussetzungen im 
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 Sek./Rang; außerhalb Dungeons, Raids, BGs. |
 | Adventure | Field Guide | 3 | Lagerobjekt-Abklingzeit etwa −8/17/25 %. |
 | Adventure | High Alert | 2 | Effektive Verstohlenheitserkennung +1 Stufe/Rang; außerhalb BGs. |
-| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien; Lagermaterialeffekt je nach Quelle unterschiedlich. |
+| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien; Lagermaterialeffekt je nach Quelle unterschiedlich. Laut Spielern steigt [Poisons](/de/spiele/wow-forever-poisons-guide) danach nicht mehr (21. Dezember 2026). |
 | Resourcefulness | Gourmand | 3 | Essensbuffdauer +33/67/100 %. |
 | Resourcefulness | Diplomat | 5 | Rufgewinn +2 %/Rang (+10 %). |
 | Resourcefulness | The Quick and the Dead | 2 | Geisttempo +5 %/Rang; hilfreiche Fähigkeiten nach Wiederbelebung 1/2 Min. oder bis Kampf kostenlos. |

@@ -48,7 +48,7 @@ Für jeden Beruf gibt es einen stufenweisen Plan von 1–300. Exakte Herstellung
 
 ## Schurkenfertigkeit
 
-[Lockpicking 1–300](/de/spiele/wow-forever-lockpicking-guide)
+[Lockpicking 1–300](/de/spiele/wow-forever-lockpicking-guide) · [Poisons 1–300](/de/spiele/wow-forever-poisons-guide)
 
 ## Quellen
 

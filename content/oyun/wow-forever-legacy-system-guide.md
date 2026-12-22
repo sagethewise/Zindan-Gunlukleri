@@ -59,7 +59,7 @@ Başlangıçta bir karakter ağaçlarda toplam **16 puan** harcayabiliyor. Hesap
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 sn/rank; dungeon, raid, BG dışında. |
 | Adventure | Field Guide | 3 | Kamp özelliği cooldown'u yaklaşık −%8/17/25. |
 | Adventure | High Alert | 2 | Stealth tespitinde efektif seviye +1/rank; BG dışında. |
-| Resourcefulness | Reagent Economy | 1 | Satıcı class reagent'ları gerekmez; kamp malzemesi etkisi kaynaklarda farklıdır. |
+| Resourcefulness | Reagent Economy | 1 | Satıcı class reagent'ları gerekmez; kamp malzemesi etkisi kaynaklarda farklıdır. Alındıktan sonra [Poisons](/oyun/wow-forever-poisons-guide) skill'inin artmadığı bildiriliyor (21 Aralık 2026). |
 | Resourcefulness | Gourmand | 3 | Yemek buff süresi +%33/67/100. |
 | Resourcefulness | Diplomat | 5 | Reputation kazancı +%2/rank (+%10). |
 | Resourcefulness | The Quick and the Dead | 2 | Ruh hızı +%5/rank; dirilme sonrası destek yetenekleri 1/2 dk veya combat'a kadar ücretsiz. |

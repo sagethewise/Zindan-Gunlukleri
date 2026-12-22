@@ -48,7 +48,7 @@ The table lists perk effects and maximum ranks across the three trees. Use the c
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 sec/rank; outside dungeons, raids, BGs. |
 | Adventure | Field Guide | 3 | Camp feature cooldown about −8/17/25%. |
 | Adventure | High Alert | 2 | Effective stealth detection level +1/rank; outside BGs. |
-| Resourcefulness | Reagent Economy | 1 | No vendor class reagents; camp material effects differ by source. |
+| Resourcefulness | Reagent Economy | 1 | No vendor class reagents; camp material effects differ by source. Players report no [Poisons](/en/games/wow-forever-poisons-guide) skill gains after taking it (December 21, 2026). |
 | Resourcefulness | Gourmand | 3 | Food buff duration +33/67/100%. |
 | Resourcefulness | Diplomat | 5 | Reputation gain +2%/rank (+10%). |
 | Resourcefulness | The Quick and the Dead | 2 | Ghost speed +5%/rank; free helpful abilities for 1/2 min after resurrection or until combat. |

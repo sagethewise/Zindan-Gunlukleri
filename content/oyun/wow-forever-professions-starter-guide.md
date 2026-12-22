@@ -59,7 +59,7 @@ Her mesleğe özel 1–300 aşama planını aç. Bunlar ilk sürüm hazırlık r
 
 ## Rogue sınıf becerisi
 
-[Lockpicking 1–300](/oyun/wow-forever-lockpicking-guide)
+[Lockpicking 1–300](/oyun/wow-forever-lockpicking-guide) · [Poisons 1–300](/oyun/wow-forever-poisons-guide)
 
 ## Kaynaklar
 
