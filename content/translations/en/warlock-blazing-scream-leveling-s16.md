@@ -8,15 +8,6 @@ At level 15, Orbital Scream enables mobile damage. The Abodian setup can functio
 |---|---|---|
 | Warlock | Blazing Scream | Wrath |
 
-## Community comparison
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Core skills | Dread Claws / Molten Bomb / Blazing Scream: Orbital Scream / Summon Abodian | Command Fallen / Blazing Scream: Orbital Scream / Nether Step / Dark Prison / Terror Swarm |
-| Class | Orbital Scream + Abodian | Orbital Scream + Impact Velocity |
-
-No required aspect in the baseline. D4Guides gear is an alternative optimization. Unique targets from earlier endgame research; drops and compatibility need verification.
-
 ## Strengths and weaknesses
 
 | Strength | Weakness |

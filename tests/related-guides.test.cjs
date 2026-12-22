@@ -56,19 +56,3 @@ test('editorial destinations exist and have full EN/DE translations', () => {
   }
   assert.equal(guideTool('spiritborn-stinger-leveling-s16', 'tr'), null);
 });
-
-test('all published comparisons keep two sources and localized interactive sections', () => {
-  const {getBuildComparison} = load('build-comparisons');
-  const comparisons = posts.map(post => getBuildComparison(post.slug)).filter(Boolean);
-  assert.ok(comparisons.length >= 9);
-  for (const guide of comparisons) {
-    assert.equal(guide.sources.length, 2);
-    assert.ok(guide.sections.length > 0);
-    assert.equal(guide.note.length, 3);
-    for (const section of guide.sections) {
-      assert.equal(section.title.length, 3);
-      for (const row of section.rows) assert.equal(row.values.length, guide.sources.length);
-    }
-  }
-  assert.equal(getBuildComparison('wow-forever-camping-guide'), undefined);
-});

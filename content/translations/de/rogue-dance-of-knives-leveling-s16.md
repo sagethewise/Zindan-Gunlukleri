@@ -8,14 +8,7 @@ Poison und Shadow bieten verschiedene Ansätze für zähe Ziele und Gruppen. Ene
 |---|---|---|
 | Rogue | Dance of Knives | Energy |
 
-## Community-Vergleich
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Hauptfertigkeiten | Blade Shift / Dance of Knives / Poison Imbuement / Dark Shroud / Concealment / Dash | Puncture / Dance of Knives / Shadow Imbuement / Dark Shroud / Concealment / Dash |
-| Class | Poison Imbuement | Shadow Imbuement / Inner Sight |
-
-Poison und Shadow sind getrennte Imbuements. Hauptausrüstung aus Cache, Alternative aus Saison-16-Text. Alte Werte im Spiel prüfen.
+Poison und Shadow sind getrennte Imbuements; mische sie nicht in einem Aufbau.
 
 ## Stärken und Schwächen
 

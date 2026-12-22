@@ -8,14 +8,7 @@ Use Service and Sacrifice on Skeletal Warriors and fuel the corpse loop with Bon
 |---|---|---|
 | Necromancer | Minion | Corpse / Essence |
 
-## Community comparison
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Core skills | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Sever | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Decrepify |
-| Class | Skirmishers / Shadow Mages / Bone Golem | Skirmishers / Cold Mages / Blood Golem |
-
-Do not sacrifice your core minion in Book of the Dead. Reaper Uniques are not direct Skirmisher upgrades. Baseline cached; alternative current. Minion attack-speed inheritance not tested.
+Do not sacrifice your core minion in Book of the Dead. Uniques made for Reapers are not direct Skirmisher upgrades.
 
 ## Strengths and weaknesses
 

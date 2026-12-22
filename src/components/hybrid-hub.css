@@ -230,11 +230,9 @@
 .hp-history .dd-tuning-badge:not(.dd-tuning-buff,.dd-tuning-nerf){background:#33475c;color:#eef4fa}
 .hp-history li p{margin:6px 0 0;font-size:16px;line-height:1.6;color:#e4e9ee}
 .hp-history .dd-text-link{display:inline;white-space:nowrap}
-.hp-comparison{margin-bottom:40px}
-.hp-comparison-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin-top:20px}
 .hp-reader .hp-table{border:0;border-radius:12px}
 @media(max-width:900px){.hp-reader .dd-reader-layout{row-gap:20px}.hp-reader .dd-reader-layout>:is(.dd-reader-head,.dd-reader-nav,.dd-reader-body){grid-column:1;grid-row:auto}.hp-reader .dd-reader-nav{padding:0;border-block:1px solid #ffffff24!important}.hp-reader .dd-reader-head .dd-reader-cover{margin-top:16px}}
-@media(max-width:560px){.hp-comparison-sources{grid-template-columns:minmax(0,1fr)}.hp-history{padding:14px 16px}}
+@media(max-width:560px){.hp-history{padding:14px 16px}}
 /* Text sits straight on the page here, so the page glow is dimmed for contrast. */
 body:has(.hp-reader){background-image:radial-gradient(at 10% 4%,#3e729038,transparent 576px),radial-gradient(at 91% 20%,#68508936,transparent 608px),radial-gradient(at 24% 70%,#2f67672e,transparent 672px)}
 .hp-reader>.dd-breadcrumbs,.hp-reader>.hp-related{box-sizing:border-box;width:100%;max-width:1180px;margin-inline:auto}

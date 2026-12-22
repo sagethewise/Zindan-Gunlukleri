@@ -22,18 +22,7 @@ Stingerborn, zehir temalı yakın dövüşü hareketlilik ve kaynak yönetimiyle
 
 > Season 16 · Mobalytics S Tier (önceki kaynak incelemesi) · Başlangıç için zorunlu Unique yok. Patch 3.3.0 hedefli editoryal taslak; değişen oyun verilerini canlıya almadan tekrar kontrol edeceğiz.
 
-## Kaynak karşılaştırması
-
-| Karar | Mobalytics | D4Guides |
-|---|---|---|
-| Basic Skill | Withering Fist | Thrash |
-| Ana saldırı | Stinger | Stinger |
-| Spirit Hall yaklaşımı | Eagle / Jaguar | Centipede ağırlıklı |
-| Primary Mercenary | Varyana | Subo |
-| Reinforcement | Raheir | Aldkin |
-| Oyun tarzı | Hareket ve saldırı temposu | Kontrol ve zehir sinerjisi |
-
-**Dungeon Diaries önerisi:** Ana leveling yapısını koru; alternatif yaklaşımı bütünüyle değerlendir. Farklı varyantlardan seçilen yetenekler, Aspect ve kaynak mekanikleri otomatik olarak uyumlu değildir. D4Builds tier listesini meta karşılaştırması için kullanıyoruz; planner ayrıntılarını henüz doğrulamadık.
+Seçtiğin kurulumu bütünüyle uygula. Farklı kurulumlardan alınan yetenekler, Aspect'ler ve kaynak mekanikleri birbiriyle uyumlu olmayabilir.
 
 ## Artılar ve eksiler
 

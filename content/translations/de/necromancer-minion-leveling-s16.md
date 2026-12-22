@@ -8,14 +8,7 @@ Service and Sacrifice für Skeletal Warriors nutzen und den Corpse-Kreislauf mit
 |---|---|---|
 | Necromancer | Minion | Corpse / Essence |
 
-## Community-Vergleich
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Hauptfertigkeiten | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Sever | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Decrepify |
-| Class | Skirmishers / Shadow Mages / Bone Golem | Skirmishers / Cold Mages / Blood Golem |
-
-Hauptminion im Book of the Dead nicht opfern. Reaper-Uniques nicht direkt auf Skirmisher übertragen. Haupttabelle Cache, Alternative aktuell; Angriffstempo-Vererbung nicht getestet.
+Opfere den Hauptminion im Book of the Dead nicht. Uniques für Reaper lassen sich nicht direkt auf Skirmisher übertragen.
 
 ## Stärken und Schwächen
 

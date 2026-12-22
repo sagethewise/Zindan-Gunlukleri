@@ -8,14 +8,7 @@ Switch to Shock and Lightning area damage once Static Field is unlocked. Mobalyt
 |---|---|---|
 | Sorcerer | Static Field Blizzard | Mana |
 
-## Community comparison
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Core skills | Fire Bolt / Blizzard: Static Field / Ice Armor / Frost Nova / Teleport / Unstable Currents | Blizzard: Static Field / Hydra / Familiar / Inferno / Teleport / Ice Armor |
-| Class | Frozen Orb enchantment / Shock | Fireball enchantment / Shock |
-
-D4Guides gives level 38 for Static Field; around 30 is not a guaranteed threshold. Baseline gear is cached Season 14; alternative is Season 16. Old FAQ runes excluded.
+Static Field unlocks at level 38; level with the fire setup until then.
 
 ## Strengths and weaknesses
 

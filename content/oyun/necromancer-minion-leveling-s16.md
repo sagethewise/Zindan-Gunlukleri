@@ -22,14 +22,7 @@ Skeletal Warriors'ın Service and Sacrifice geliştirmesiyle hasar üret ve Bone
 |---|---|---|
 | Necromancer | Minion | Corpse / Essence |
 
-## Kaynak karşılaştırması
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Ana yetenekler | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Sever | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Decrepify |
-| Class | Skirmishers / Shadow Mages / Bone Golem | Skirmishers / Cold Mages / Blood Golem |
-
-Book of the Dead'de ana minion'ı Sacrifice etme. Reaper Unique'leri Skirmisher'a doğrudan takma. Ana ekipman tablosu önbellek, alternatif güncel sezon metni; minion'a Attack Speed aktarımı test edilmedi.
+Book of the Dead'de ana minion'ını Sacrifice etme. Reaper için olan Unique'leri Skirmisher'a doğrudan takma.
 
 ## Artıları ve eksileri
 

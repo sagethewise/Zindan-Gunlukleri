@@ -22,14 +22,7 @@ Poison varyantı dayanıklı hedefler, Shadow varyantı grup temizliği için fa
 |---|---|---|
 | Rogue | Dance of Knives | Energy |
 
-## Kaynak karşılaştırması
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Ana yetenekler | Blade Shift / Dance of Knives / Poison Imbuement / Dark Shroud / Concealment / Dash | Puncture / Dance of Knives / Shadow Imbuement / Dark Shroud / Concealment / Dash |
-| Class | Poison Imbuement | Shadow Imbuement / Inner Sight |
-
-Poison ve Shadow ayrı Imbuement seçimleridir. Ana ekipman tablosu eski önbellekten, alternatif tablo güncel Season 16 metninden; eski tabloyu güncel oyunla kontrol et.
+Poison ve Shadow ayrı Imbuement seçimleridir; ikisini tek kurulumda karıştırma.
 
 ## Artıları ve eksileri
 

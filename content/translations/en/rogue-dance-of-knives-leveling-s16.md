@@ -8,14 +8,7 @@ Poison and Shadow variants offer different approaches to tough targets and pack 
 |---|---|---|
 | Rogue | Dance of Knives | Energy |
 
-## Community comparison
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Core skills | Blade Shift / Dance of Knives / Poison Imbuement / Dark Shroud / Concealment / Dash | Puncture / Dance of Knives / Shadow Imbuement / Dark Shroud / Concealment / Dash |
-| Class | Poison Imbuement | Shadow Imbuement / Inner Sight |
-
-Poison and Shadow are separate Imbuement choices. The baseline gear is cached; the alternate table is from Season 16 text. Recheck old values in game.
+Poison and Shadow are separate Imbuement choices; do not mix them in one setup.
 
 ## Strengths and weaknesses
 

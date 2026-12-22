@@ -22,14 +22,7 @@ Blizzard: Static Field yeteneği açıldığında Shock ve Lightning odaklı ala
 |---|---|---|
 | Sorcerer | Static Field Blizzard | Mana |
 
-## Kaynak karşılaştırması
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Ana yetenekler | Fire Bolt / Blizzard: Static Field / Ice Armor / Frost Nova / Teleport / Unstable Currents | Blizzard: Static Field / Hydra / Familiar / Inferno / Teleport / Ice Armor |
-| Class | Frozen Orb enchantment / Shock | Fireball enchantment / Shock |
-
-D4Guides 38. seviyede Static Field açılımı veriyor; yaklaşık 30 önerisi kesin eşik değil. Ana ekipman tablosu Season 14 önbelleği, alternatif güncel Season 16. Eski FAQ Rune verileri kullanılmadı.
+Static Field 38. seviyede açılır; o zamana kadar ateş kurulumuyla ilerle.
 
 ## Artıları ve eksileri
 

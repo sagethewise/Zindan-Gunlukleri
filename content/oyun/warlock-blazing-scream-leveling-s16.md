@@ -22,15 +22,6 @@ category: "Diablo IV"
 |---|---|---|
 | Warlock | Blazing Scream | Wrath |
 
-## Kaynak karşılaştırması
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Ana yetenekler | Dread Claws / Molten Bomb / Blazing Scream: Orbital Scream / Summon Abodian | Command Fallen / Blazing Scream: Orbital Scream / Nether Step / Dark Prison / Terror Swarm |
-| Class | Orbital Scream + Abodian | Orbital Scream + Impact Velocity |
-
-Ana build'de zorunlu Aspect yok. D4Guides ekipman tablosu alternatif optimizasyondur. Unique hedefleri önceki endgame incelemesinden; güncel düşüş/uyumluluk doğrulanmalı.
-
 ## Artıları ve eksileri
 
 | Artı | Eksi |

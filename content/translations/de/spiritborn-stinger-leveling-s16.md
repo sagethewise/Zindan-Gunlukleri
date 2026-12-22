@@ -8,18 +8,7 @@ Stingerborn verbindet giftbasierten Nahkampf mit Mobilität und Vigor-Management
 
 > Saison 16 · Mobalytics S-Tier (frühere Quellenprüfung) · Kein Pflicht-Unique zum Einstieg. Redaktionelle Vorschau für Patch 3.3.0; Spieldaten werden vor Veröffentlichung erneut geprüft.
 
-## Community-Build-Vergleich
-
-| Entscheidung | Mobalytics | D4Guides |
-|---|---|---|
-| Basisfertigkeit | Withering Fist | Thrash |
-| Hauptfertigkeit | Stinger | Stinger |
-| Spirit Hall | Eagle / Jaguar | Centipede-Fokus |
-| Hauptsöldner | Varyana | Subo |
-| Verstärkung | Raheir | Aldkin |
-| Spielstil | Mobilität und Angriffstempo | Kontrolle und Giftsynergie |
-
-**Dungeon Diaries empfiehlt:** Varianten als zusammenhängende Builds betrachten. Fertigkeiten und Aspekte nicht unkritisch mischen. D4Builds dient als Meta-Referenz; detaillierte Planner-Werte sind noch nicht verifiziert.
+Spiele jede Variante als Ganzes. Fertigkeiten, Aspekte und Ressourcenmechaniken verschiedener Varianten passen nicht automatisch zusammen.
 
 ## Stärken und Schwächen
 

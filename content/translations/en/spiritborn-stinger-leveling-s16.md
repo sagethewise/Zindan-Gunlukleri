@@ -8,18 +8,7 @@ Stingerborn combines poison-themed melee combat with mobility and Vigor manageme
 
 > Season 16 · Mobalytics S Tier (earlier source review) · No required starting Unique. Editorial preview targeting patch 3.3.0; game data will be checked before release.
 
-## Community build comparison
-
-| Decision | Mobalytics | D4Guides |
-|---|---|---|
-| Basic skill | Withering Fist | Thrash |
-| Core skill | Stinger | Stinger |
-| Spirit Hall | Eagle / Jaguar | Centipede-focused |
-| Primary mercenary | Varyana | Subo |
-| Reinforcement | Raheir | Aldkin |
-| Approach | Mobility and attack tempo | Control and poison synergy |
-
-**Dungeon Diaries recommendation:** Keep each variant coherent. Do not assume skills and aspects from different setups are interchangeable. D4Builds is a meta reference; detailed planner values have not been verified.
+Keep each setup coherent. Skills, aspects and resource mechanics from different setups are not automatically interchangeable.
 
 ## Strengths and weaknesses
 

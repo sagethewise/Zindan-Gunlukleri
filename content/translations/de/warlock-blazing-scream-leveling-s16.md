@@ -8,15 +8,6 @@ Auf Stufe 15 ermöglicht Orbital Scream mobilen Schaden. Der Abodian-Aufbau funk
 |---|---|---|
 | Warlock | Blazing Scream | Wrath |
 
-## Community-Vergleich
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Hauptfertigkeiten | Dread Claws / Molten Bomb / Blazing Scream: Orbital Scream / Summon Abodian | Command Fallen / Blazing Scream: Orbital Scream / Nether Step / Dark Prison / Terror Swarm |
-| Class | Orbital Scream + Abodian | Orbital Scream + Impact Velocity |
-
-Kein Pflichtaspekt im Hauptbuild. D4Guides-Ausrüstung ist eine Alternative. Unique-Ziele aus früherer Endgame-Recherche; Drops und Synergien prüfen.
-
 ## Stärken und Schwächen
 
 | Stärke | Schwäche |

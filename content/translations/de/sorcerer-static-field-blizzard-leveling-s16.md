@@ -8,14 +8,7 @@ Nach Freischaltung von Static Field auf Shock- und Blitz-Flächenschaden wechsel
 |---|---|---|
 | Sorcerer | Static Field Blizzard | Mana |
 
-## Community-Vergleich
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Hauptfertigkeiten | Fire Bolt / Blizzard: Static Field / Ice Armor / Frost Nova / Teleport / Unstable Currents | Blizzard: Static Field / Hydra / Familiar / Inferno / Teleport / Ice Armor |
-| Class | Frozen Orb enchantment / Shock | Fireball enchantment / Shock |
-
-D4Guides nennt Stufe 38 für Static Field; etwa 30 ist keine feste Schwelle. Hauptausrüstung Saison-14-Cache, Alternative Saison 16. Alte FAQ-Runen ausgeschlossen.
+Static Field wird auf Stufe 38 freigeschaltet; bis dahin mit dem Feuer-Aufbau leveln.
 
 ## Stärken und Schwächen
 
