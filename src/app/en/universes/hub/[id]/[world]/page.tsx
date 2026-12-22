@@ -1,3 +1,4 @@
+import {pathMetadata} from "@/lib/route-metadata";
 import {middleEarthPack} from "@/lib/middle-earth-pack";
 import {animeHub} from "@/lib/anime/hubs";
 import {pageMetadata} from "@/lib/seo";
@@ -18,7 +19,7 @@ export async function generateMetadata({params}:Props){
   const suffix="/hub/anime/"+world;
   return {...pageMetadata({title:info.seo,description:info.description,locale:"en",path:universePaths.en+suffix,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+suffix])),image:"/images/universes/"+world+(world==="frieren"?".svg":".webp")}),title:{absolute:info.seo}};
  }
- return {title:worldTitle("en",world,pairs.find(p=>p.id===id&&p.world===world)?.name??"")+" | Dungeon Diaries"};
+ return {...pathMetadata("en","/en/universes/hub/"+id+"/"+world),title:worldTitle("en",world,pairs.find(p=>p.id===id&&p.world===world)?.name??"")+" | Dungeon Diaries"};
 }
 export default async function Page({params}:Props){
  const {id,world}=await params;

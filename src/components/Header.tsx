@@ -1,18 +1,21 @@
 "use client";
 import {trackEditorial} from "@/lib/editorial-analytics";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import BrandMark from "./BrandMark";
 import { usePathname } from "next/navigation";
 import { Menu, X, House, Gamepad2, Orbit, ScrollText, Mail, Compass, ArrowUpRight } from "lucide-react";
 import { localeFromPath, localizedPath, switchLocale, switchLocaleLocation, messages, locales, universeLabels, universePaths } from "@/lib/i18n";
 import LanguageSuggestion from "./LanguageSuggestion";
-import { dismissLanguageSuggestion, rememberLanguageChoice } from "@/lib/language-preference";
+import { browserSuggestedLanguage, dismissLanguageSuggestion, rememberLanguageChoice } from "@/lib/language-preference";
 import styles from "./Universe.module.css";
 const sections = [["home",House],["games",Gamepad2],["about",ScrollText],["contact",Mail]] as const;
-export default function Header({ suggestedLocale = null }: { suggestedLocale?: "en" | "de" | null }) {
+export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [suggestionDismissed, setSuggestionDismissed] = useState(false);
+  // Read in the browser: a server read would make every page uncacheable.
+  const [suggestedLocale, setSuggestedLocale] = useState<"en" | "de" | null>(null);
+  useEffect(() => setSuggestedLocale(browserSuggestedLanguage()), []);
   const pathname = usePathname();
   const locale = localeFromPath(pathname);
   const m = messages[locale];

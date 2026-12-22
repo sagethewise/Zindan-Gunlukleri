@@ -9,7 +9,7 @@ body{padding-bottom:var(--dd-consent-offset,0px)}
 .dd-consent-copy h2 svg{color:var(--dd-gold,#d7b67b);flex-shrink:0}
 .dd-consent-copy p{color:var(--dd-muted,#c5cdd7);font-size:12.5px;line-height:1.4;margin:0;max-width:84ch}
 .dd-consent-copy a{color:var(--dd-gold,#d7b67b);text-decoration:underline;text-underline-offset:3px}
-.dd-consent-copy .dd-consent-note{font-size:11px;margin-top:3px}
+.dd-consent-copy .dd-consent-note{font-size:12px;margin-top:3px}
 .dd-consent-actions{display:flex;align-items:center;gap:9px;flex:0 0 auto}
 .dd-consent-actions button,.dd-consent-details>button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;border:1px solid #ffffff30;border-radius:var(--ds-radius-lg,12px);background:#ffffff0b;color:inherit;font:inherit;font-size:12px;font-weight:600;white-space:nowrap;padding:6px 13px;cursor:pointer;transition:background .2s,border-color .2s}
 .dd-consent-actions button:hover,.dd-consent-details>button:hover{background:#ffffff1c;border-color:#ffffff60}

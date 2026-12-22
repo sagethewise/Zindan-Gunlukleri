@@ -55,7 +55,7 @@ export default function SkillsListClient({ skills }: Props) {
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white/80 px-3 py-2 text-xs">
         <div className="flex gap-2">
           <select
-            className="rounded-md border border-slate-200 px-2 py-1 text-[11px]"
+            className="rounded-md border border-slate-200 px-2 py-1 text-[12px]"
             value={classFilter}
             onChange={(e) => setClassFilter(e.target.value)}
           >
@@ -70,7 +70,7 @@ export default function SkillsListClient({ skills }: Props) {
         <input
           type="text"
           placeholder="Skill ara…"
-          className="min-w-[160px] flex-1 rounded-md border border-slate-200 px-2 py-1 text-[11px]"
+          className="min-w-[160px] flex-1 rounded-md border border-slate-200 px-2 py-1 text-[12px]"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
         />
@@ -93,12 +93,12 @@ export default function SkillsListClient({ skills }: Props) {
                   {displayName}
                 </span>
                 {s.class_key && (
-                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] text-slate-600">
+                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[12px] text-slate-600">
                     {s.class_key}
                   </span>
                 )}
               </div>
-              <div className="flex items-center justify-between text-[10px] text-slate-500">
+              <div className="flex items-center justify-between text-[12px] text-slate-500">
                 <span>
                   {s.fury_generate != null ? `Fury: ${s.fury_generate}` : "—"}
                 </span>
@@ -111,7 +111,7 @@ export default function SkillsListClient({ skills }: Props) {
                   {s.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full bg-slate-100 px-2 py-0.5 text-[9px] text-slate-600"
+                      className="rounded-full bg-slate-100 px-2 py-0.5 text-[12px] text-slate-600"
                     >
                       {tag}
                     </span>

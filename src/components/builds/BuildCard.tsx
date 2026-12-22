@@ -37,7 +37,7 @@ export default function BuildCard({ build, classes }: BuildCardProps) {
           </div>
           <div>
             <div className="text-xs font-semibold">{build.title}</div>
-            <div className="text-[10px] text-slate-500">
+            <div className="text-[12px] text-slate-500">
               Season {build.season}
             </div>
           </div>
@@ -45,7 +45,7 @@ export default function BuildCard({ build, classes }: BuildCardProps) {
 
         <div className="flex items-center gap-3">
           {build.pitLevel && typeof build.pitLevel !== 'object' ? (
-            <div className="rounded-md bg-slate-800 px-2 py-1 text-[10px] text-slate-100">
+            <div className="rounded-md bg-slate-800 px-2 py-1 text-[12px] text-slate-100">
               Pit {String(build.pitLevel)}
             </div>
           ) : null}
@@ -86,7 +86,7 @@ export default function BuildCard({ build, classes }: BuildCardProps) {
             {build.tags.map((t: string) => (
               <span
               key={t}
-              className="rounded bg-slate-900 px-2 py-0.5 text-[10px] text-slate-100"
+              className="rounded bg-slate-900 px-2 py-0.5 text-[12px] text-slate-100"
               >
               {t}
               </span>

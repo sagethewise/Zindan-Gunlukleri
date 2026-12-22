@@ -5,7 +5,7 @@
 .scorePanel{display:grid;grid-template-columns:minmax(110px,190px) minmax(0,1fr);gap:clamp(14px,2vw,24px);align-items:center}
 .poster{margin:0!important;min-width:0}
 .posterImage{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;border-radius:10px;display:block}
-.poster figcaption{font-size:11px;line-height:1.45;margin-top:8px;opacity:.75}
+.poster figcaption{font-size:12px;line-height:1.45;margin-top:8px;opacity:.75}
 .scoreMain{min-width:0}
 .scoreMain h3{margin:0 0 6px!important}
 .facts{font-size:14px;margin:0 0 14px!important}

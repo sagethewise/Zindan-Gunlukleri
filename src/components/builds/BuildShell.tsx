@@ -245,7 +245,7 @@ export default function BuildShell() {
               >
                 <div className="flex items-start justify-between gap-3">
                   <h3 className="text-lg font-semibold">{b.title}</h3>
-                  <span className="text-[10px] uppercase tracking-wider px-2 py-1 rounded bg-gray-100">
+                  <span className="text-[12px] uppercase tracking-wider px-2 py-1 rounded bg-gray-100">
                     {b.class_key}
                   </span>
                 </div>

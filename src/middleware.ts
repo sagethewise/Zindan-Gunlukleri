@@ -31,10 +31,7 @@ export function middleware(req: NextRequest) {
   if (path === "/gundem" || path.startsWith("/gundem/")) {
     return new NextResponse("Bu bölüm yayından kaldırılmıştır.", {status:410, headers:{"Content-Type":"text/plain; charset=utf-8","X-Robots-Tag":"noindex"}});
   }
-  const headers = new Headers(req.headers);
-  headers.set("x-dd-locale", localeFromPath(path));
-  headers.set("x-dd-path",path);
-  const response=NextResponse.next({request:{headers}});
+  const response=NextResponse.next();
   if(/^\/(?:en\/|de\/)?(?:login|admin|auth|giris|character-account)(?:\/|$)/i.test(path)){
     response.headers.set("X-Robots-Tag","noindex, nofollow");
     response.headers.set("Cache-Control","private, no-store");

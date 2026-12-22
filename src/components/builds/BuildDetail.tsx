@@ -230,7 +230,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
             <h1 className="text-sm font-semibold text-slate-800 md:text-base">
               {buildTitleLine}
             </h1>
-            <p className="text-[11px] text-slate-500">
+            <p className="text-[12px] text-slate-500">
               {build.classId.charAt(0).toUpperCase() +
                 build.classId.slice(1)}{" "}
               Build
@@ -240,7 +240,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
       </div>
 
       {/* TAB MENÜSÜ */}
-      <div className="flex items-center gap-4 border-b border-stone-100 text-[11px] font-medium">
+      <div className="flex items-center gap-4 border-b border-stone-100 text-[12px] font-medium">
         {(["gear", "skills", "paragon", "mercs", "notes"] as DetailTab[]).map(
           (key) => (
             <button
@@ -272,7 +272,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
             </h2>
 
             {loadingGear && (
-              <p className="text-[11px] text-slate-400">{t.loading}</p>
+              <p className="text-[12px] text-slate-400">{t.loading}</p>
             )}
 
             {!loadingGear &&
@@ -303,7 +303,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
                       <span className="text-xs font-semibold text-green-600">
                         {displayName}
                       </span>
-                      <span className="text-[11px] text-slate-500">
+                      <span className="text-[12px] text-slate-500">
                         {gearLabel(locale,slotKey)}
                       </span>
                     </div>
@@ -315,7 +315,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
           {/* ORTA KOLON – Chaos Perks + Runes + Skills */}
           <div className="space-y-4 rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-stone-100">
             {/* Season badge */}
-            <div className="mb-2 flex items-center justify-between text-[11px]">
+            <div className="mb-2 flex items-center justify-between text-[12px]">
               <span className="text-slate-500">{messages[locale].season}</span>
               <span className="rounded-full bg-stone-100 px-3 py-1 text-xs font-semibold text-stone-800">
                 {messages[locale].season} {build.season}
@@ -334,12 +334,12 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
               </h3>
               <div className="flex flex-wrap gap-3">
                 {loadingRunes && (
-                  <span className="text-[11px] text-slate-400">
+                  <span className="text-[12px] text-slate-400">
                     {t.loading}
                   </span>
                 )}
                 {!loadingRunes && runes.length === 0 && (
-                  <span className="text-[11px] text-slate-400">
+                  <span className="text-[12px] text-slate-400">
                     {t.noRunes}
                   </span>
                 )}
@@ -347,7 +347,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
                   runes.map((rune) => (
                     <div
                       key={rune.name}
-                      className="flex flex-col items-center gap-1 text-[10px]"
+                      className="flex flex-col items-center gap-1 text-[12px]"
                     >
                       <div className="flex h-9 w-9 items-center justify-center rounded bg-slate-900/90">
                         <Image
@@ -373,7 +373,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
             </h2>
 
             {loadingGear && (
-              <p className="text-[11px] text-slate-400">{t.loading}</p>
+              <p className="text-[12px] text-slate-400">{t.loading}</p>
             )}
 
             {!loadingGear &&
@@ -404,7 +404,7 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
                       <span className="text-xs font-semibold text-green-600">
                         {displayName}
                       </span>
-                      <span className="text-[11px] text-slate-500">
+                      <span className="text-[12px] text-slate-500">
                         {gearLabel(locale,slotKey)}
                       </span>
                     </div>
@@ -417,22 +417,22 @@ export default function BuildDetail({ build,locale="tr" }: BuildDetailProps) {
 
       {/* DİĞER TABLAR – şimdilik placeholder */}
       {tab === "skills" && (
-        <div className="rounded-2xl bg-white/80 p-4 text-[11px] text-slate-700 shadow-sm ring-1 ring-stone-100">
+        <div className="rounded-2xl bg-white/80 p-4 text-[12px] text-slate-700 shadow-sm ring-1 ring-stone-100">
           {t.unavailable}
         </div>
       )}
       {tab === "paragon" && (
-        <div className="rounded-2xl bg-white/80 p-4 text-[11px] text-slate-700 shadow-sm ring-1 ring-stone-100">
+        <div className="rounded-2xl bg-white/80 p-4 text-[12px] text-slate-700 shadow-sm ring-1 ring-stone-100">
           {t.unavailable}
         </div>
       )}
       {tab === "mercs" && (
-        <div className="rounded-2xl bg-white/80 p-4 text-[11px] text-slate-700 shadow-sm ring-1 ring-stone-100">
+        <div className="rounded-2xl bg-white/80 p-4 text-[12px] text-slate-700 shadow-sm ring-1 ring-stone-100">
           {t.unavailable}
         </div>
       )}
       {tab === "notes" && (
-        <div className="rounded-2xl bg-white/80 p-4 text-[11px] text-slate-700 shadow-sm ring-1 ring-stone-100">
+        <div className="rounded-2xl bg-white/80 p-4 text-[12px] text-slate-700 shadow-sm ring-1 ring-stone-100">
           {t.unavailable}
         </div>
       )}

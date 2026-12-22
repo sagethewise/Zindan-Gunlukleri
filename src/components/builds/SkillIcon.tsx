@@ -49,11 +49,11 @@ export default function SkillIcon({ skill, size = 40 }: SkillIconProps) {
       >
         <div className="mb-1 font-semibold text-slate-50">{title}</div>
         {skill.class_en && (
-          <div className="mb-1 text-[10px] uppercase tracking-wide text-emerald-400">
+          <div className="mb-1 text-[12px] uppercase tracking-wide text-emerald-400">
             {skill.class_en}
           </div>
         )}
-        <div className="whitespace-pre-line text-[11px] leading-snug text-slate-200">
+        <div className="whitespace-pre-line text-[12px] leading-snug text-slate-200">
           {rawDescription}
         </div>
       </div>
