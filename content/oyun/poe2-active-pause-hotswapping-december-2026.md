@@ -21,8 +21,3 @@ Escape veya kontrolcüdeki karşılığıyla oyunu duraklattığında eşya aç�
 Kontrolcüyle savaşırken envanter ve crafting için fareye geçiş yapabileceksin. Arayüz kullanılan giriş yöntemine uyum sağlayacak. Bu, özellikle farklı kontrol yöntemlerini birlikte kullanan oyuncular için faydalı.
 
 Her iki özellik de 1.0 için duyuruldu; henüz canlı sürümde test edilmiş kabul edilmemeli.
-
-## Kaynaklar
-
-- [GGG – Steam announcements, December 3](https://store.steampowered.com/news/app/2694490/view/698783137904198435)
-- [GGG – Active Pause video](https://www.youtube.com/watch?v=8bxlHscVJLk)

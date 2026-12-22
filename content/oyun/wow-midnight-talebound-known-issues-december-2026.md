@@ -34,5 +34,4 @@ Forever istemcisiyle Midnight/Talebound problemlerini birbirine karıştırmayı
 
 - [Blizzard — 12.1.7 known issues](https://us.forums.blizzard.com/en/wow/t/midnight-1217-known-issues-and-information-updated-december-2/2435304/1)
 - [Player report — random disconnects](https://us.forums.blizzard.com/en/wow/t/random-disconnectsdesync/2437923)
-- [Blizzard Watch — December 3 UI bug report](https://blizzardwatch.com/2026/12/03/wow-patch-12-1-7-talebound-ui-bug/)
 - [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://news.blizzard.com/en-us/article/24302576/tales-take-a-dark-turn-in-midnights-talebound)

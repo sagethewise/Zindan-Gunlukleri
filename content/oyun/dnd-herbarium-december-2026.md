@@ -21,7 +21,3 @@ Crow & Crown tarafından hazırlanan Herbarium, D&D Beyond'un 15 Aralık 2026 pa
 ## Kampanyaya nasıl oturur?
 
 Doğayı keşfetmek, kaynak toplamak ve yerel efsaneleri araştırmak isteyen gruplar için savaşa alternatif macera fikirleri sunuyor. Bu bir 5.5e partner içeriği; çıkış tarihi planlanan tarihtir ve değişebilir.
-
-## Kaynaklar
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2235-q4-2026-partnered-content-release-schedule)

@@ -379,9 +379,9 @@ export const dungeonDetails:DungeonDetail[]=[
     "totalQuests": 14,
     "classic": false,
     "note": [
-      "Blizzard: 24–29; grup bulucu: 26–33. Dun Algaz çıkışından batıya dön, meeting stone yakınındaki yokuşu takip et. Koordinat kaynakta tahmini olarak işaretlenmiş.",
-      "Blizzard: 24–29; group finder: 26–33. From Dun Algaz turn west and follow the uphill path near the meeting stone. The source marks the entrance coordinates as speculative.",
-      "Blizzard: 24–29; Gruppensuche: 26–33. Ab Dun Algaz nach Westen und nahe dem Versammlungsstein bergauf gehen. Die Quelle kennzeichnet die Koordinaten als vorläufig."
+      "Blizzard: 24–29; grup bulucu: 26–33. Dun Algaz çıkışından batıya dön, meeting stone yakınındaki yokuşu takip et. Giriş koordinatı tahminidir.",
+      "Blizzard: 24–29; group finder: 26–33. From Dun Algaz turn west and follow the uphill path near the meeting stone. Entrance coordinates are approximate.",
+      "Blizzard: 24–29; Gruppensuche: 26–33. Ab Dun Algaz nach Westen und nahe dem Versammlungsstein bergauf gehen. Die Koordinaten sind ungefähr."
     ],
     "bosses": [
       {
@@ -881,9 +881,9 @@ export const dungeonDetails:DungeonDetail[]=[
         "name": "Geilhast",
         "wing": "",
         "tip": [
-          "Odayı tamamen temizledikten sonra boss'u çek. Tank ağla sabitlenirse diğerleri yeni düşman çekmeden pozisyonunu korusun. Oyun kaynaklarında Gelihast yazımı da kullanılır.",
-          "Clear the room before pulling. If the tank is rooted by Net, maintain positions without pulling extras. Also spelled Gelihast in guides.",
-          "Raum vor dem Pull räumen. Bei Net keine weiteren Gegner ziehen. In Guides auch als Gelihast geführt."
+          "Odayı tamamen temizledikten sonra boss'u çek. Tank ağla sabitlenirse diğerleri yeni düşman çekmeden pozisyonunu korusun. Gelihast yazımı da kullanılır.",
+          "Clear the room before pulling. If the tank is rooted by Net, maintain positions without pulling extras. Also spelled Gelihast.",
+          "Raum vor dem Pull räumen. Bei Net keine weiteren Gegner ziehen. Auch Gelihast geschrieben."
         ],
         "abilities": "Net"
       },
@@ -2076,9 +2076,9 @@ export const dungeonDetails:DungeonDetail[]=[
     "totalQuests": 13,
     "classic": false,
     "note": [
-      "Blizzard 15–20; istemci 15–22. Undercity üst avlusunun doğu/kuzeydoğu tarafındaki portalı ara. Önceki koordinat kaydıyla Mobalytics (71.6, 11.4) uyuşmuyor; oyun içi haritayı kontrol et. Captain nadir, Viktor ve The Abandoned çağrılan etkinliklerdir.",
-      "Blizzard 15–20; client 15–22. Look for the portal on the east/northeast side of the courtyard above Undercity. Previous coordinates differ from Mobalytics (71.6, 11.4); check in-game map. Captain is rare; Viktor and The Abandoned are triggered events.",
-      "Blizzard 15–20; Client 15–22. Portal im Ost-/Nordosthof über Undercity suchen. Frühere Koordinaten weichen von Mobalytics (71.6, 11.4) ab; Spielkarte prüfen. Captain selten; Viktor und The Abandoned werden ausgelöst."
+      "Blizzard 15–20; istemci 15–22. Undercity üst avlusunun doğu/kuzeydoğu tarafındaki portalı ara. Koordinat yaklaşık 71.6, 11.4; oyun içi haritayı kontrol et. Captain nadir, Viktor ve The Abandoned çağrılan etkinliklerdir.",
+      "Blizzard 15–20; client 15–22. Look for the portal on the east/northeast side of the courtyard above Undercity. Coordinates are roughly 71.6, 11.4; check the in-game map. Captain is rare; Viktor and The Abandoned are triggered events.",
+      "Blizzard 15–20; Client 15–22. Portal im Ost-/Nordosthof über Undercity suchen. Koordinaten etwa 71.6, 11.4; Spielkarte prüfen. Captain selten; Viktor und The Abandoned werden ausgelöst."
     ],
     "bosses": [
       {
@@ -3726,8 +3726,8 @@ export const dungeonDetails:DungeonDetail[]=[
         "npc": "Loremaster Dibbs",
         "where": "Southshore · 50.6, 57.0",
         "goal": [
-          "I'lalai Fetish topla; kaynaklarda adet farklı, görev günlüğünü kontrol et.",
-          "Collect I'lalai Fetish; sources disagree on quantity, check your log.",
+          "I'lalai Fetish topla; adet için görev günlüğünü kontrol et.",
+          "Collect I'lalai Fetish; check your log for the quantity.",
           "I'lalai Fetish sammeln; Anzahl im Questlog prüfen."
         ],
         "rewards": []

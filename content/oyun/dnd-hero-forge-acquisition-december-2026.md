@@ -21,8 +21,3 @@ Tarayıcı üzerinden üç boyutlu minyatür tasarlamayı sağlayan araç; masa�
 D&D'nin dijital karakter araçlarıyla minyatür tasarımı arasında daha yakın bağlantılar kurulması ilgi çekici bir olasılık. Ancak bunu duyurulmuş bir entegrasyon olarak yorumlamamak gerekiyor. Fiyatlar, diğer oyun sistemlerine erişim ve yeni özellikler hakkında kesin sonuç çıkarmak için ek açıklamalar gerekli.
 
 Masaüstü RPG oyuncuları açısından önemli olan, mevcut yaratıcı seçeneklerin nasıl korunacağı. Kapak görseli D&D'yi temsil ediyor; satın alımın görseli değil.
-
-## Kaynaklar
-
-- [D&D Beyond – official announcement](https://www.dndbeyond.com/posts/2289-hero-forge-is-joining-the-wizards-of-the-coast)
-- [Wizards – acquisition announcement](https://www.dungeonsanddragons.com/news/hero-forge-wizards-of-the-coast/)

@@ -7,7 +7,3 @@ Rosewater examines the relationship between mechanics, interpersonal psychology 
 ## Dungeon Diaries take
 
 At a Commander table, strategy can be as much about understanding players' intentions as playing strong cards. Card design is therefore also social design. This is an interesting read for fans of tabletop role-playing and cooperative gaming culture.
-
-## Sources
-
-- [Wizards of the Coast](https://magic.wizards.com/en/news/making-magic/the-joy-of-others)

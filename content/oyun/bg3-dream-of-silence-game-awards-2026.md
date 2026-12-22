@@ -15,7 +15,3 @@ category: "BG3"
 ## Mod topluluğu için önemi
 
 Ödül, ana oyunun ötesinde oyuncuların yarattığı içeriklerin görünürlüğünü artırıyor. Bu bir Larian DLC duyurusu değil. Modu denemeden önce sürüm, platform ve kayıt dosyası uyumluluğunu kontrol etmek gerekiyor.
-
-## Kaynak
-
-[Duyuru](https://thegameawards.com/categories/best-user-creation?nid=cG9zdDoxODk3)

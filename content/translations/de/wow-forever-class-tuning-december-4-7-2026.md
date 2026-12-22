@@ -32,9 +32,7 @@ Versehntlich zugängliche frühe Jäger- und Priestertalente wurden entfernt und
 ## Quellen
 
 - [Blizzard — Class Tuning Incoming, December 4 & 7](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)
-- [MaxDPS — client hotfix comparison](https://maxdps.com/forever/patch-notes/2026-12-04)
-- [Blizzard Blue Post analysis](https://wow-forever.gg/news/2026-12-04-class-tuning-incoming-december-4-7/)
 - [Blizzard — December 4 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
 
 - [Blizzard — December 7 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026)
-- [Bildnachweis für das Titelbild (Symbolbild, keine bestätigte Aufnahme aus dem neuen Patch oder Raid)](https://us.millenium.gg/guide/2862.html)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24301145)

@@ -1,4 +1,4 @@
-Eine Änderung im Battle.net-Launcher deutet auf eine neue Testphase für WoW Forever hin. [Laut Wowhead](https://www.wowhead.com/forever/news/wow-forever-ptr-added-to-battle-net-launcher-384019) ersetzt **WoW: Forever PTR** die bisherige Option Forever Beta. Zum Zeitpunkt des Berichts waren die Testserver noch nicht aktualisiert.
+Eine Änderung im Battle.net-Launcher deutet auf eine neue Testphase für WoW Forever hin. **WoW: Forever PTR** ersetzt die bisherige Option Forever Beta. Als die Änderung auffiel, waren die Testserver noch nicht aktualisiert.
 
 Informationsstand: **1. Dezember 2026**. Wir behandeln die Meldung als Änderung im Launcher und setzen keinen bereits spielbaren Test voraus.
 
@@ -22,6 +22,5 @@ Der nächste hilfreiche Schritt sind konkrete Zugangsinformationen und Testnotiz
 
 ## Quellen
 
-- [Wowhead: PTR im Launcher](https://www.wowhead.com/forever/news/wow-forever-ptr-added-to-battle-net-launcher-384019)
 - [Blizzard: Start der ersten Raids](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement)
 - [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

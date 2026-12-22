@@ -2,20 +2,13 @@
 
 Poison and Shadow variants offer different approaches to tough targets and pack clearing. Sustaining Energy while moving is their shared challenge.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Energy
+> Season 16 · Level 1–70 · S Tier · Energy
 
 | Class | Skill | Resource |
 |---|---|---|
 | Rogue | Dance of Knives | Energy |
 
-## Community comparison
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Core skills | Blade Shift / Dance of Knives / Poison Imbuement / Dark Shroud / Concealment / Dash | Puncture / Dance of Knives / Shadow Imbuement / Dark Shroud / Concealment / Dash |
-| Class | Poison Imbuement | Shadow Imbuement / Inner Sight |
-
-Poison and Shadow are separate Imbuement choices. The baseline gear is cached; the alternate table is from Season 16 text. Recheck old values in game.
+Poison and Shadow are separate Imbuement choices; do not mix them in one setup.
 
 ## Strengths and weaknesses
 
@@ -25,7 +18,7 @@ Poison and Shadow are separate Imbuement choices. The baseline gear is cached; t
 
 ## Skill bar and class mechanics
 
-| Mobalytics | D4Guides |
+| Main setup | Alternative setup |
 |---|---|
 | Blade Shift | Puncture |
 | Dance of Knives | Dance of Knives |
@@ -38,7 +31,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 ## Skill leveling path
 
-| Level | Mobalytics | D4Guides |
+| Level | Main setup | Alternative setup |
 |---|---|---|
 | 1–7 | Blade Shift → Dance of Knives → Dash | Puncture → Dance of Knives (3) → Dash (4) |
 | 8–13 | Dark Shroud / Poison Imbuement | Dark Shroud + Concealment (8) / Shadow Imbuement (13) |
@@ -50,7 +43,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 ## Equipment and aspect layout
 
-### Mobalytics – accessible cached layout (not current)
+### Main setup (from an earlier version, check in game)
 
 | Equipment slot | Aspect | Purpose | Farm / Codex |
 |---|---|---|---|
@@ -66,7 +59,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 | **Off-hand** | Aspect of Elemental Fate | Elemental damage support. | Legendary → Codex |
 | **Ranged weapon** | Aspect of Channeling | Damage during channeling. | Legendary → Codex |
 
-### D4Guides – Season 16 alternative layout
+### Alternative setup (Season 16)
 
 | Equipment slot | Aspect | Purpose | Farm / Codex |
 |---|---|---|---|
@@ -106,19 +99,19 @@ Use gems to address defensive/resource gaps. Exact gem and slot-specific temperi
 
 ## Mercenary and reinforcement
 
-| Role | D4Guides |
+| Role | Recommendation |
 |---|---|
 | Primary | Subo – Wire Trap / Cover Fire |
 | Reinforcement | Varyana – Bloodthirst |
 | Trigger | Dance of Knives |
 
-D4Guides written recommendation is used rather than the Raheir/Raheir summary. The two roles must use different companions.
+The primary and reinforcement mercenary must be different characters.
 
 ## Talisman and Paragon
 
-Practiced Technique is an alternative source recommendation for XP and mobility. Match Paragon targets to the variant.
+Practiced Technique is a good leveling option for XP and mobility. Match Paragon targets to your setup.
 
-**D4Guides:** Eldritch Bounty → Leyrana's Instinct → Danse Macabre → Exploit Weakness; Chip / Pride
+**Paragon (alternative setup):** Eldritch Bounty → Leyrana's Instinct → Danse Macabre → Exploit Weakness; Chip / Pride
 
 ## Gameplay rotation
 
@@ -134,14 +127,8 @@ Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
 
 At 70, check weapon DPS, resource uptime and defenses; transition gradually to Unique and endgame gear. Boss and difficulty targets are not guarantees.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives)
+## Official information and last check
 
-## Sources and verification
-
-- [Mobalytics – M1PY](https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/rogue-dance-of-knives-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://www.icy-veins.com/d4/guides/dance-of-knives-rogue-leveling-build/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Editorial preview · 2 December 2026. Exact point order, Mythic targets, drops, tempering, gems and in-game tests remain incomplete. — = unverified.
+Last checked: 2 December 2026. Exact point order, Mythic targets, drops, tempering and gem values are unverified, and the guide has not been tested in game.

@@ -20,7 +20,3 @@ Yeni subclass seçenekleri, feat'ler, Battle Master manevraları ve Goblin tür�
 Genişlemenin tamamı otomatik olarak kabul edilmiş değil. Organize oyunlara katılmadan önce ilgili kampanyanın izin verdiği seçenekleri kontrol edin.
 
 WoW dünyasını masaüstü rol yapmaya taşımak isteyenler için heyecan verici bir bağlantı.
-
-## Kaynaklar
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2279-organized-play-update-dungeons-dragons-world-of)

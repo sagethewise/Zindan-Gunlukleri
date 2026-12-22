@@ -1,6 +1,6 @@
 ## Build-Übersicht
 
-Seid gegrüßt, Hüter der Natur! **Leap (Trample) Druide** ist ein S-Tier-Endgame-Build in Saison 16 mit Mobilität, Flächenschaden und Widerstand. NeverMind erreichte Tower 143 auf dem PTR mit Standard; die finalen Verbesserungen von Trample und Song of the Old Mountain machen Tower 150 zum Ziel, nicht zur Garantie.
+Seid gegrüßt, Hüter der Natur! **Leap (Trample) Druide** ist ein S-Tier-Endgame-Build in Saison 16 mit Mobilität, Flächenschaden und Widerstand. Auf dem PTR wurde Tower 143 mit der Standard-Variante geschafft; die finalen Verbesserungen von Trample und Song of the Old Mountain machen Tower 150 zum Ziel, nicht zur Garantie.
 
 ## Kernmechanik — Fünf-Sekunden-Regel
 
@@ -126,7 +126,4 @@ Raheir für Tower/Push. In der offenen Welt Subo (Critical Strike Damage) mit Ra
 
 Viel Erfolg in Sanktuario!
 
-## Quellen
-
-- [NeverMind / Mobalytics – Leap Druid](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leapdruid-nevermind)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24267729)

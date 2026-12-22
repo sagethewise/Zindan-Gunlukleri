@@ -28,6 +28,4 @@ Korsan teması tek başına Bloodsail Buccaneers, Plunder Isle veya belirli bir 
 
 ## Kaynaklar
 
-- [Archon — Podcast episode 9](https://www.archon.gg/wow-forever/articles/news/wow-forever-podcast-raiding)
-- [Warcraft Tavern — Pirate raid teaser](https://www.warcrafttavern.com/news/future-pirate-themed-10-player-raid-teased-for-wow-forever/)
 - [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://news.blizzard.com/de-de/world-of-warcraft/24056987/der-selber-finden-modus-von-wow-hardcore-ist-jetzt-verfugbar)

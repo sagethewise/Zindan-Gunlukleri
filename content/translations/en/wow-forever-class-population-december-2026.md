@@ -1,6 +1,6 @@
 WoW Forever launched on November 4, 2026. As its first month draws to a close, the most common class overall is not the level 60 leader. Rather than a tier list, we compare three measures: character popularity, max-level counts and the max-level share within each class.
 
-**Snapshot: December 2, 2026.** We recorded the displayed AOTC live census figures, covering approximately 8.3 million tracked characters. These are not official Blizzard player totals.
+**Snapshot: December 2, 2026.** We recorded figures from a live community census covering approximately 8.3 million tracked characters. These are not official Blizzard player totals.
 
 ## Nine classes, three measures
 
@@ -24,7 +24,7 @@ Paladin and Druid can cover different group roles. Warrior and Shaman can also m
 
 ## What do other censuses show?
 
-On December 2, 60.tools' launch observations cover 7.44 million characters, with Hunter at 15.4% and Rogue at 8.6%. Its separate level-10-and-up sample contains 2,474,133 characters, of whom 192,026 are level 60. Raider.IO reports 8,556,524 characters at 14:15 UTC and excludes levels below 10. We do not merge these datasets because their scope and collection methods differ.
+On December 2, a second community census covers 7.44 million characters observed since launch, with Hunter at 15.4% and Rogue at 8.6%. Its separate level-10-and-up sample contains 2,474,133 characters, of whom 192,026 are level 60. A third census reports 8,556,524 characters at 14:15 UTC and excludes levels below 10. We do not merge these datasets because their scope and collection methods differ.
 
 ## What would establish class strength?
 
@@ -37,10 +37,6 @@ Our Dungeon Diaries recommendation is to choose for the experience you want, not
 - [WoW Forever: Are Rogue, Mage and Warlock falling behind?](/en/games/wow-forever-rogue-mage-warlock-analysis)
 - [WoW Forever Hunter paradox: most popular, lowest level 60 share](/en/games/wow-forever-hunter-level-60-paradox)
 
-
 ## Sources
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [60.tools — Population and methodology](https://www.60.tools/population)
-- [Raider.IO — Population](https://forever.raiderio.com/population/all/)
 - [Blizzard — What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)

@@ -24,4 +24,4 @@ Liste mit bestätigten Hotfixes aktualisieren. Eine Forenmeldung bedeutet nicht,
 - [Blizzard forums — PC bug reports](https://us.forums.blizzard.com/en/d4/c/bug-report/7)
 - [Blizzard forums — latest reports](https://us.forums.blizzard.com/en/d4/latest?page=1)
 - [Blizzard — official patch notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
-- [Bildnachweis für das Titelbild (Symbolbild, keine bestätigte Aufnahme aus dem neuen Patch oder Raid)](https://gamewave.fr/diablo-iv/diablo-4-lord-of-hatred-va-amener-un-endgame-totalement-inedit-les-details-des-nouveautes/)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24316979)

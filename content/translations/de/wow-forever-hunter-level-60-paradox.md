@@ -1,6 +1,6 @@
 Jäger sprechen in WoW Forever ein breites Publikum an. Die Möglichkeit, Azeroth mit tierischen Begleitern zu erkunden und Quests im eigenen Tempo abzuschließen, könnte die Beliebtheit der Klasse erklären. Die Censusdaten zeigen jedoch einen interessanten Unterschied.
 
-**Datenstand: 2. Dezember 2026; AOTC-Live-Census.**
+**Datenstand: 2. Dezember 2026; laufende Community-Zählung.**
 
 ## Jäger in verschiedenen Ranglisten
 
@@ -36,10 +36,6 @@ Für Dungeon Diaries zählt nicht allein Geschwindigkeit. Auch das Sammeln von B
 - [WoW Forever: Klassenstatistik nach dem ersten Monat](/de/spiele/wow-forever-class-population-december-2026)
 - [WoW Forever: Fallen Schurke, Magier und Hexenmeister zurück?](/de/spiele/wow-forever-rogue-mage-warlock-analysis)
 
-
 ## Quellen
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [WoW Builds Forever — Leveling class assessment (12 Nov)](https://wowbuildsforever.com/leveling/best-class)
-- [Reddit — Reroll discussion (23 Nov)](https://www.reddit.com/r/wowforever/comments/1y3vhwv/how_many_of_you_have_rerolled/)
-- [Titelbild](https://www.buffed.de/World-of-Warcraft-Spiel-42971/Specials/WoW-Classic-Schwarzer-Tag-fuer-Sauercrowd-Gilde-verliert-mehrere-Highlevel-Chars-1491300/)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24303862)

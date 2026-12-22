@@ -16,7 +16,7 @@ Der Spielleiter leitet das Spiel, erzählt die Geschichte, erweckt die Welt zum 
 
 ### B. Erstelle einen Charakter
 
-Jeder Spieler erstellt eine Figur und legt Geschlecht, Abstammung, Klasse und Eigenschaften fest. Für D&D 5e kannst du auf [D&D Beyond](https://www.dndbeyond.com/) einen Charakter erstellen.
+Jeder Spieler erstellt eine Figur und legt Geschlecht, Abstammung, Klasse und Eigenschaften fest. Für D&D 5e kannst du auf D&D Beyond einen Charakter erstellen.
 
 ### C. Würfle
 

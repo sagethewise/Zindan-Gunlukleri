@@ -5,13 +5,13 @@ featured: false
 summary: "Hunter’ın yüksek popülerliğini ve düşük sınıf içi level 60 oranını farklı paydalarla inceliyoruz."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-hunter-level-60-paradox"
-coverImage: "https://www.buffed.de/screenshots/1280x1024/2024/02/WoW-Classic-Hardcore-buffed.jpg"
+coverImage: "/images/covers/wow-forever-horde-party.webp"
 category: "World of Warcraft"
 ---
 
 Hunter, WoW Forever'da geniş bir kitleye hitap ediyor. Pet'lerle keşif yapmak ve görevleri kendi hızında tamamlamak bu class'ın çekiciliğini açıklayabilecek mekaniklerden. Ancak census'un gösterdiği ilginç bir fark var.
 
-**Veri kesiti: 2 Aralık 2026; AOTC canlı census.**
+**Veri kesiti: 2 Aralık 2026; topluluk sayımı (census).**
 
 ## Hunter iki farklı sıralamada
 
@@ -47,11 +47,6 @@ Dungeon Diaries açısından Hunter'ın değeri sadece hız değil. Pet toplamak
 - [WoW Forever'ın ilk ayı: En çok oynanan class'lar ve level 60 istatistikleri](/oyun/wow-forever-class-population-december-2026)
 - [WoW Forever'da Rogue, Mage ve Warlock gerçekten gözden mi düştü?](/oyun/wow-forever-rogue-mage-warlock-analysis)
 
-
 ## Kaynaklar
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [WoW Builds Forever — Leveling class assessment (12 Nov)](https://wowbuildsforever.com/leveling/best-class)
-- [Reddit — Reroll discussion (23 Nov)](https://www.reddit.com/r/wowforever/comments/1y3vhwv/how_many_of_you_have_rerolled/)
-
-- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://www.buffed.de/World-of-Warcraft-Spiel-42971/Specials/WoW-Classic-Schwarzer-Tag-fuer-Sauercrowd-Gilde-verliert-mehrere-Highlevel-Chars-1491300/)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24303862)

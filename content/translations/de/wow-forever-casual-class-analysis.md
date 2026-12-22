@@ -30,10 +30,9 @@ Jäger für Begleiter, Druide für flexible Erkundung und Paladin für defensive
 
 ## Quellen und verwandte Analysen
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [Klassenstatistik vom 2. Dezember](/de/spiele/wow-forever-class-population-december-2026)
 - [WoW Forever 1–60: Mit welchen Klassen levelt es sich leichter?](/de/spiele/wow-forever-leveling-class-analysis)
 - [Welche Hybridklasse ist in WoW Forever die beste?](/de/spiele/wow-forever-hybrid-class-comparison)
 - [WoW Forever Endgame: Ausblick auf Tanks, Heiler und DPS vor dem Raidstart](/de/spiele/wow-forever-endgame-class-outlook)
-- [Bildnachweis für das Titelbild](https://www.moddb.com/downloads/patch-1-12-to-1-12-1-uk)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24303862)

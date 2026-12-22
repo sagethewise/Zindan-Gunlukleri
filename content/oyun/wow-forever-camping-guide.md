@@ -11,7 +11,7 @@ category: "World of Warcraft"
 
 Yol kenarındaki bir mola; üretim, hazırlık ve diğer oyuncularla karşılaşma noktasına dönüşebiliyor. Camping sistemini kullanırken kapasiteyi, bekleme süresini ve buff çakışmalarını bilmek gerekiyor.
 
-**Son kontrol: 2 Aralık 2026.** Temel kurallar Blizzard’ın resmî rehberine, belirtilen eşya ayrıntıları ForeverDB.net’in istemci kayıtlarına dayanıyor.
+**Son kontrol: 2 Aralık 2026.** Temel kurallar Blizzard’ın resmî rehberine, belirtilen eşya ayrıntıları oyunun istemci verilerine dayanıyor.
 
 ## Kampı kullanmanın temel kuralları
 
@@ -38,7 +38,7 @@ Bizim önerimiz, katkıyı yerleştirdikten sonra buff simgesinin oluştuğunu k
 | First Aid | First Aid Kit | 20 | Stamina |
 | Fishing | Fish Bowl | 20 | Nitelik artışı |
 
-Eşleştirmeler [ForeverDB.net’in meslek rehberinden](https://foreverdb.net/guide/professions) kontrol edildi. Bazı buff değerleri karakter seviyesine göre değişiyor.
+Bazı buff değerleri karakter seviyesine göre değişiyor.
 
 Resmî tabloda **Fish Bowl %8 nitelik**, **Camp Chair %2 kritik şansı** sağlıyor. Enchanted Lute için seviyeye bağlı **28–260 Armor, 0–13 tüm nitelikler ve 0–22 tüm dirençler** listeleniyor.
 
@@ -59,13 +59,13 @@ Bu eşleşmeler [resmî Camping tablosunda](https://news.blizzard.com/en-gb/arti
 
 ## Mining katkısı gerçekten var mı?
 
-Blizzard’ın örnek tablosunda Mining satırı bulunmamasına rağmen [ForeverDB.net’in güncel Lodestone kaydı](https://foreverdb.net/item/279960-lodestone) mevcut. Mining ile üretilen eşya, seviyeye göre melee Attack Power sağlıyor ve **Blessing of Might ile birikmiyor**. Bu kayıt, 1 Aralık’ta çıkarılmış **1.60.1.71139** istemci verisine dayanıyor.
+Blizzard’ın örnek tablosunda Mining satırı bulunmamasına rağmen istemci verisinde Lodestone kaydı mevcut. Mining ile üretilen eşya, seviyeye göre melee Attack Power sağlıyor ve **Blessing of Might ile birikmiyor**. Bu kayıt, 1 Aralık’ta çıkarılmış **1.60.1.71139** istemci verisine dayanıyor.
 
 Örnek bir tanıtım tablosundaki eksik satırı, mesleğin katkısının kaldırıldığı şeklinde yorumlamamak gerekiyor.
 
 ## Camp Tent ve Rested XP sınırı
 
-[Güncel Camp Tent açıklaması](https://foreverdb.net/item/279978-camp-tent), Rested experience miktarını bir level’ın **%5’ine kadar** tamamladığını belirtiyor. Mevcut Rested miktarı bu değeri aşıyorsa etkisi bulunmuyor.
+Güncel Camp Tent açıklaması, Rested experience miktarını bir level’ın **%5’ine kadar** tamamladığını belirtiyor. Mevcut Rested miktarı bu değeri aşıyorsa etkisi bulunmuyor.
 
 Bu mekanik, çadırı her kullandığınızda doğrudan %5 level almanız anlamına gelmiyor. Rested birikimi ile doğrudan deneyim kazanımını ayrı okumak gerekiyor. Kendi kullanımınızı değerlendirirken deneyim çubuğundaki Rested miktarına bakmanızı öneriyoruz.
 
@@ -95,6 +95,3 @@ Geçici kamp ateşi oyuncağı için [Pouch of Violet Dust yazımız](https://zi
 
 - [Blizzard: Camping rehberi](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
 - [Blizzard: Deep Dive ve kapak görseli](https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap)
-- [ForeverDB.net: Mesleklerin kamp katkıları](https://foreverdb.net/guide/professions)
-- [ForeverDB.net: Camp Tent](https://foreverdb.net/item/279978-camp-tent)
-- [ForeverDB.net: Lodestone](https://foreverdb.net/item/279960-lodestone)

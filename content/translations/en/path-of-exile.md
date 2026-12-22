@@ -23,7 +23,7 @@ Leagues generally start every three months, introduce new mechanics and rewards,
 - Isometric camera; mouse and keyboard controls.
 - Defeat enemies, collect items and develop your character.
 - Rarities: Normal (white), Magic (blue), Rare (yellow), Unique (orange).
-- Use a customised loot filter through [FilterBlade](https://filterblade.xyz).
+- Use a customised loot filter through FilterBlade.
 
 ## 🔍 3. Character classes
 
@@ -57,7 +57,7 @@ Socket colours: red = STR, green = DEX, blue = INT. Linked sockets matter; suppo
 - Items may have affixes such as “+1 to socketed gems.”
 - Quality is expressed as a percentage for armour, evasion and gems.
 - Five flask slots offer health, mana, speed and defensive flasks; they can be reused after refilling.
-- Trading historically uses currency items rather than gold. Chaos Orb is a common currency. [Official trade site](https://www.pathofexile.com/trade).
+- Trading historically uses currency items rather than gold. Chaos Orb is a common currency. The game has an official trade site.
 
 ## 🧱 7. Leagues
 Leagues are seasonal game modes, generally lasting three months and introducing a new mechanic.
@@ -78,10 +78,9 @@ The endgame revolves around maps opened with the Map Device.
 Dying is easy; survival takes care. Aim for 75% elemental resistance, build Chaos Resistance for the endgame, keep track of flasks and use movement skills such as Flame Dash and Dash.
 
 ## 🛠️ 10. Tools and resources
-- [Path of Building](https://pathofbuilding.community)
-- [PoE Ninja](https://poe.ninja)
-- [FilterBlade](https://filterblade.xyz)
-- [PoE Wiki](https://www.poewiki.net)
+- Path of Building
+- PoE Ninja
+- FilterBlade
 
 YouTube: **Zizaran** (beginner guides), **Mathil** (experimental builds), **Palsteron** (league starters).
 

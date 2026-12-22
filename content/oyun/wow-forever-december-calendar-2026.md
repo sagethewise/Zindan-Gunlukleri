@@ -15,7 +15,7 @@ WoW Forever'da Aralık ayı panayır ziyaretini, ilk raid'leri ve kış kutlamal
 
 | Tarih | İçerik | Bilginin durumu |
 | --- | --- | --- |
-| 7 Aralık 2026 | Darkmoon Faire, Mulgore | Wowhead'in Forever rehberindeki takvim; oyun içinden kontrol edilmeli |
+| 7 Aralık 2026 | Darkmoon Faire, Mulgore | Beklenen tarih; oyun içinden kontrol edilmeli |
 | 9 Aralık 2026 | Barrow Deeps, Hyjal Summit ve Onyxia's Lair | Blizzard tarafından duyuruldu |
 | 15 Aralık 2026 – 2 Ocak 2027 | Feast of Winter Veil | Toplulukların oyun takvimi verilerine dayandırdığı beklenti; Forever'a özel resmî teyit bekleniyor |
 
@@ -23,7 +23,7 @@ Kontrol tarihi **1 Aralık 2026**. Kesinleşmemiş başlangıç saatlerini Türk
 
 ## 7 Aralık: Darkmoon Faire ve leveling buff ayrımı
 
-[Wowhead'in Forever rehberi](https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide), Aralık ziyaretini Mulgore için 7–13 Aralık olarak listeliyor. Sayge'nin sunduğu stat ve hasar bonusları açık dünya maceralarında yardımcı olabilir.
+Aralık ziyaretinin Mulgore’da 7–13 Aralık arasında olması bekleniyor. Sayge'nin sunduğu stat ve hasar bonusları açık dünya maceralarında yardımcı olabilir.
 
 Ancak **Forever için doğrudan yüzde 10 XP buff iddiasını doğrulayamadık**. Blizzard'ın [modern WoW panayır yazısındaki](https://news.blizzard.com/en-us/article/23785338/the-darkmoon-faire-returns) WHEE! ve Darkmoon Top Hat deneyim bonuslarını Forever'a otomatik olarak taşımamak gerekiyor.
 
@@ -43,7 +43,7 @@ Onyxia için attunement zincirini tamamlayıp **Drakefire Amulet'i çantanızda 
 
 ## 15 Aralık: Winter Veil beklentisi
 
-[WoWCalc takvimi](https://wowcalc.net/en/forever/wiki/calendar?day=2026-12-01) ile [Forever istemci verilerine dayanan Winter Veil sayfası](https://www.tbc-rep-calculator.com/calendar/winter-veil-2026/), 15 Aralık–2 Ocak aralığını gösteriyor. Kontrolümüzde bunu Forever için ayrıca kesinleştiren bir Blizzard duyurusu bulamadık; bu yüzden haberde beklenen tarih olarak yer veriyoruz.
+Oyunun istemci verisi 15 Aralık–2 Ocak aralığını gösteriyor. Kontrolümüzde bunu Forever için ayrıca kesinleştiren bir Blizzard duyurusu bulamadık; bu yüzden haberde beklenen tarih olarak yer veriyoruz.
 
 ## Gold hazırlığı için küçük bir liste
 
@@ -59,8 +59,5 @@ Roleplay ve keşif odaklı oynayanlar da rotalarına panayır molası ekleyebili
 
 - [Blizzard: Forever raid açılışı ve giriş koşulları](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement)
 - [Blizzard: 23 Kasım world buff düzeltmeleri](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/15)
-- [Wowhead: Forever Darkmoon Faire rehberi](https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide)
 - [Blizzard: Modern WoW Darkmoon Faire bonusları](https://news.blizzard.com/en-us/article/23785338/the-darkmoon-faire-returns)
-- [WoWCalc: Forever oyun takvimi](https://wowcalc.net/en/forever/wiki/calendar?day=2026-12-01)
-- [WoW Forever Tools: Winter Veil istemci verisi açıklaması](https://www.tbc-rep-calculator.com/calendar/winter-veil-2026/)
 - [Kapak görseli: Blizzard — BlizzCon 2026](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

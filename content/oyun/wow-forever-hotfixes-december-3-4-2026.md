@@ -6,7 +6,7 @@ featured: true
 summary: "Dire Maul buff’ları, Rogue ve Paladin talent’ları, Hawk hasarı ve Secondary Talents arayüzü."
 tags: ["World of Warcraft","News","Forever"]
 slug: "wow-forever-hotfixes-december-3-4-2026"
-coverImage: "https://static1-us.millenium.gg/articles/0/49/50/%40/55929-engineer-article_cover_bd-1.jpg"
+coverImage: "/images/covers/wow-forever-talents.webp"
 category: "World of Warcraft"
 ---
 
@@ -35,5 +35,4 @@ Bunlar seçilmiş düzeltmelerdir; tüm talent değişiklikleri için ayrı clas
 ## Kaynaklar
 
 - [Blizzard — December 4 hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
-- [Blue Tracker — December 4 hotfixes](https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-4-2026/)
-- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://us.millenium.gg/guide/4950.html)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24310968)

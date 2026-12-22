@@ -44,7 +44,7 @@ If practice boxes become gray early, check your cap first. If several attempts g
 
 ## 250–300 and dungeon doors
 
-Reports disagree on Blackrock Depths lock thresholds and upper skill limits (Shadowforge Lock through 265, other doors from 280). Do not treat BRD as a guaranteed 250–300 route. Use Heavy Junkboxes and Scarlet Footlockers at Tyr's Hand; beware elite enemies. Use Pick Lock rather than a Shadowforge Key if training skill, and check whether skill increases. Remember the hourly instance limit. [Blackrock Depths guide](/en/games/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+Blackrock Depths lock thresholds are not settled yet (roughly Shadowforge Lock through 265, other doors from 280). Do not treat BRD as a guaranteed 250–300 route. Use Heavy Junkboxes and Scarlet Footlockers at Tyr's Hand; beware elite enemies. Use Pick Lock rather than a Shadowforge Key if training skill, and check whether skill increases. Remember the hourly instance limit. [Blackrock Depths guide](/en/games/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
 
 ## Junkbox and lockbox requirements
 
@@ -68,11 +68,3 @@ Junkboxes come from Pick Pocket; lockboxes are ordinary loot. These values are C
 Ask the other player to put the locked box in the trade window's Will not be traded slot. Use Pick Lock on the box and complete the trade. Ownership need not change. Appropriate locks can also give skill points.
 
 [All profession guides](/en/games/wow-forever-professions-starter-guide) · [Legacy](/en/games/wow-forever-legacy-system-guide#legacy-calculator)
-
-## Sources
-
-- [Zockify — Lockpicking](https://www.zockify.com/forever/rogue/lockpicking/)
-- [Warcraft Tavern — Lockpicking](https://www.warcrafttavern.com/forever/guides/lockpicking/)
-- [Kickegg — Footlocker and box reference](https://wowforever.kickegg.net/articles/forever-rogue-lockpicking-guide)
-- [WoW Professions — Lockpicking](https://www.wow-professions.com/forever/lockpicking-leveling-guide)
-- [Wowhead — Classic lockpicking reference](https://www.wowhead.com/classic/guide/classic-pickpocketing-and-lockpicking)

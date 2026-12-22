@@ -7,7 +7,7 @@ featured: true
 summary: "Hunter nerf’leri ve Rogue, Druid, Paladin, Priest, Shaman düzenlemeleri raid hazırlığını nasıl etkileyebilir?"
 tags: ["World of Warcraft","News","Forever"]
 slug: "wow-forever-class-tuning-december-4-7-2026"
-coverImage: "https://static1-us.millenium.gg/articles/2/28/62/%40/30882-1043895-rhokdelar-orig-1-article_cover_bd-1.jpg"
+coverImage: "/images/covers/wow-forever-alliance-party.webp"
 category: "World of Warcraft"
 ---
 
@@ -45,9 +45,7 @@ Erken geliştirme döneminden yanlışlıkla erişilebilen Hunter ve Priest tale
 ## Kaynaklar
 
 - [Blizzard — Class Tuning Incoming, December 4 & 7](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)
-- [MaxDPS — client hotfix comparison](https://maxdps.com/forever/patch-notes/2026-12-04)
-- [Blizzard Blue Post analysis](https://wow-forever.gg/news/2026-12-04-class-tuning-incoming-december-4-7/)
-- [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://us.millenium.gg/guide/2862.html)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24301145)
 - [Blizzard — December 4 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
 
 - [Blizzard — December 7 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026)

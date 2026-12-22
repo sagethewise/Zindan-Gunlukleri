@@ -46,13 +46,5 @@ World buff'ların raid girişinde kaldırıldığını unutmayın. İlk EU reset
 
 ## Kaynaklar
 
-- [Reddit — Progression and consumable costs](https://www.reddit.com/r/wowforever/comments/1yhbd7i/im_all_for_progging_difficult_raids_but_the/)
-- [Reddit — Raid balance reality check](https://www.reddit.com/r/wowforever/comments/1yha16z/raid_balance_reality_check/)
-- [PC Gamer — December 1 health tuning context](https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/)
-
 - [Blizzard — Raid launch and reset schedule](https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9)
 - [Blizzard — December 9 hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-9-2026)
-- [Reddit — Difficulty discussion](https://www.reddit.com/r/wowforever/comments/1yh7fgs/so_whats_the_early_assessment_of_raid_difficulty/)
-- [Reddit — Keep the difficulty](https://www.reddit.com/r/wowforever/comments/1yh6uwx/dont_nerf_the_raids_this_is_awesome/)
-- [Reddit — Barrow Deeps bear tank feedback](https://www.reddit.com/r/wowforever/comments/1yhbm27/barrow_deeps_feedback_from_a_bear_tank_loved_the/)
-- [Reddit — Consumable discussion](https://www.reddit.com/r/wowforever/comments/1yhan3y/the_people_defending_raid_difficulty_after/)

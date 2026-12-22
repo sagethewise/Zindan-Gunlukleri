@@ -15,7 +15,3 @@ Skyrim, first released November 11, 2011, is celebrating its fifteenth anniversa
 The bundle is available through the in-game Creations menu on PC, Xbox and PlayStation through December 12, according to Bethesda. These are Verified Creator releases rather than a new official Skyrim expansion.
 
 A fresh reason to return with a different character.
-
-## Sources
-
-- [Bethesda](https://elderscrolls.bethesda.net/en-US/news/skyrim-15-anniversary-creation-bundle)

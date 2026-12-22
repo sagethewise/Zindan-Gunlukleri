@@ -5,11 +5,11 @@ featured: true
 summary: "Swen Vincke, yeni RPG'nin önceki Larian oyunlarının deneyimi üzerine kurulduğunu ancak geliştirme aşamasında olduğunu belirtti."
 tags: ["BG3","News","Divinity"]
 slug: "bg3-larian-divinity-development-november-2026"
-coverImage: "https://media.nichegamer.com/wp-content/uploads/2025/12/divinity-12-11-25-2.jpg"
+coverImage: "/images/covers/divinity-town.webp"
 category: "BG3"
 ---
 
-Baldur’s Gate 3 ve Divinity: Original Sin 2'nin PC Gamer listesinde üst sıralarda yer almasının ardından Larian CEO'su Swen Vincke yeni Divinity projesi hakkında konuştu.
+Baldur’s Gate 3 ve Divinity: Original Sin 2'nin yılın en iyi PC oyunları sıralamasında üst sıralarda yer almasının ardından Larian CEO'su Swen Vincke yeni Divinity projesi hakkında konuştu.
 
 ## Larian'ın RPG mirası
 
@@ -21,6 +21,4 @@ Hayır. Vincke'nin 4 Kasım'da aktarılan açıklaması, tamamlanması gereken c
 
 Bizim için en heyecan verici soru, Larian'ın seçim özgürlüğünü ve birlikte oynama deneyimini sonraki evrenine nasıl taşıyacağı. Bu proje Baldur’s Gate 4 değil, ayrı bir Divinity oyunu.
 
-## Kaynaklar
-
-- [GamesRadar+](https://www.gamesradar.com/games/rpg/baldurs-gate-3-boss-says-theres-still-a-lot-of-work-to-do-on-divinity-but-assures-its-being-built-on-the-shoulders-of-larians-most-loved-rpgs/)
+*Kapak görseli: Larian Studios*

@@ -26,7 +26,6 @@ Rufanzeige und Händleranforderungen im Spiel prüfen. Siehe [Legacy-Guide](/de/
 
 ## Quellen
 
-- [Zockify: Forever Reputation](https://www.zockify.com/forever/reputation/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
 Quellenprüfung: 6. Dezember 2026. Einstiegsguide, kein vollständiger Farm- oder Händlerkatalog.

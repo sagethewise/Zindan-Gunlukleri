@@ -9,4 +9,3 @@ Everpath und unsere Raid-Guides behalten bestehende Werte bis zur Live-Prüfung.
 ## Quellen
 
 - [Quelle](https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1)
-- [Weitere Quelle](https://clancamp.gg/wow/forever/news/wow-forever-raid-loot-update-december-14)

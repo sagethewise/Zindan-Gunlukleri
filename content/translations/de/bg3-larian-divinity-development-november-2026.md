@@ -8,6 +8,4 @@ Das Projekt baut laut Vincke auf beiden früheren Rollenspielen auf. Erfahrene E
 
 Ein konkreter Termin wurde in der Berichterstattung vom 4. November nicht genannt. Es bleibt noch viel Entwicklungsarbeit. Besonders gespannt sind wir auf Entscheidungsfreiheit und Koop-Möglichkeiten. Das Projekt ist ein eigenständiges Divinity-Spiel und kein Baldur’s Gate 4.
 
-## Quellen
-
-- [GamesRadar+](https://www.gamesradar.com/games/rpg/baldurs-gate-3-boss-says-theres-still-a-lot-of-work-to-do-on-divinity-but-assures-its-being-built-on-the-shoulders-of-larians-most-loved-rpgs/)
+*Titelbild: Larian Studios*

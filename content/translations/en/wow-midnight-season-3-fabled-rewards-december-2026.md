@@ -20,5 +20,4 @@ Do not dismantle current gear or spend bonus-roll resources based on an assumed 
 ## Sources
 
 - [Blizzard — Reflecting on Midnight Season 2 Rewards](https://news.blizzard.com/en-gb/article/24316984/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes)
-- [December 4 weekly recap](https://seramate.com/forever/news/2026/12/04/weekly-recap-talebound-forever-podcast-e56066c0)
-- [Cover image source (illustration, not necessarily footage from the new patch or raid)](https://www.wowhead.com/news/is-mythic-loot-devaluing-heroic-raiding-in-midnight-381276)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24316984)

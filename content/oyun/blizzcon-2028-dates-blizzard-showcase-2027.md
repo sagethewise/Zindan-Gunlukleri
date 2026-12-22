@@ -23,6 +23,5 @@ Warcraft ve Diablo dünyalarını takip edenler için asıl yakın tarihli takip
 ## Kaynaklar
 
 - [Blizzard — 2026 yıl sonu açıklaması](https://news.blizzard.com/en-gb/article/24315747/celebrating-2026-thank-you-for-an-incredible-year)
-- [Resmî yıl sonu videosu](https://www.youtube.com/watch?v=xT4l30ptgx0)
 
 Bilgi kontrolü: **8 Aralık 2026**. Kapak: Blizzard’ın resmî videosu.

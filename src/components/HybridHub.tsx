@@ -25,7 +25,7 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  const world=wow?"Azeroth":d4?"Sanctuary":"Faerûn";
  const tabs=[[t("Genel Bakış","Overview","Überblick"),root+"#overview"],[news,view("news")],[d4?"Builds":guides,d4?"#builds":view("guides")],...(wow?[["Dungeon",view("dungeon-guides")],["Raid",view("raid-guides")],[t("İncelemeler","Insights","Einblicke"),view("class-insights")],["Analytics",analytics]]:[...(d4?[[t("Sezonlar","Seasons","Saisons"),"#season"]]:[]),...(bg?[["Lore",view("lore")]]:[])])];
  const latest=[...posts.filter(isNews),...posts.filter(p=>!isNews(p))].slice(0,3);
- const classes=["Barbarian","Druid","Rogue","Sorcerer","Necromancer","Spiritborn","Warlock"];
+ const classes=["Barbarian","Druid","Rogue","Sorcerer","Necromancer","Spiritborn","Paladin","Warlock"];
  const incompatible=query.view==="news"||query.view==="lore";
  const chosen=incompatible?undefined:classes.find(c=>c===query.class);
  const builds=posts.filter(p=>/-s16$/.test(p.slug));

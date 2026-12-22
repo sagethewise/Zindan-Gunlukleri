@@ -11,6 +11,5 @@ Für Warcraft- und Diablo-Fans sind diese Präsentationen die nächsten Anlaufst
 ## Quellen
 
 - [Blizzards Jahresrückblick 2026](https://news.blizzard.com/en-gb/article/24315747/celebrating-2026-thank-you-for-an-incredible-year)
-- [Offizielles Jahresrückblick-Video](https://www.youtube.com/watch?v=xT4l30ptgx0)
 
 Stand: **8. Dezember 2026**. Titelbild: offizielles Blizzard-Video.

@@ -1,6 +1,6 @@
 ## Build-Übersicht
 
-Seid gegrüßt, Hüter der Natur! **Lightning Storm Claw** ist ein S-Tier-Starter in Saison 16 für den späteren Wechsel zum Leap-Druiden (Trample). NeverMinds Build konzentriert sich auf schnellen Flächenschaden in Helltides und beim Maggot-Farmen.
+Seid gegrüßt, Hüter der Natur! **Lightning Storm Claw** ist ein S-Tier-Starter in Saison 16 für den späteren Wechsel zum Leap-Druiden (Trample). Der Build konzentriert sich auf schnellen Flächenschaden in Helltides und beim Maggot-Farmen.
 
 > Warte nicht auf perfekte Endgame-Ausrüstung. Erreiche Stufe 60–70, sammle Lair Keys und bereite Uniques wie Insatiable Fury, The Basilisk, Accord of the Wilds, Waxing Gibbous oder Ifeh's Dire Totem vor.
 
@@ -112,8 +112,4 @@ Nach Schritt 28 Lightning Claw durch Dash ersetzen; nach Schritt 30 Omnibolt zur
 
 Sammle um Stufe 60–70 Greater Lair Keys und die benötigten Uniques; wechsle dann zum [Leap-(Trample)-Druiden-Endgame-Guide](/de/spiele/druid-leap-trample-endgame-s16).
 
-## Quellen
-
-- [NeverMind / Mobalytics – Lightning Storm Leveling](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leveling)
-- [NeverMind / Mobalytics – Leap Druid](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leapdruid-nevermind)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24267729)

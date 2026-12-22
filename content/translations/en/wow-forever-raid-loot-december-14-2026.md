@@ -9,4 +9,3 @@ Everpath and our raid loot guides will retain existing values until live data ca
 ## Sources
 
 - [Source](https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1)
-- [Additional source](https://clancamp.gg/wow/forever/news/wow-forever-raid-loot-update-december-14)

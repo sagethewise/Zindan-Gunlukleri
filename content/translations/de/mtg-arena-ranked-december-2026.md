@@ -16,7 +16,3 @@ Ab Gold gibt es den Stil Command Subadjunct, ab Platin zusätzlich Engineered Ex
 ## Wettbewerb und Draft
 
 Die besten 250 Mythic-Spieler können sich für das Qualifier Weekend des nächsten Monats qualifizieren. Im Dezember rotieren Kaldheim, Phyrexia: All Will Be One, Dominaria und Wilds of Eldraine im Premier Draft. Alle Termine stehen im offiziellen Zeitplan.
-
-## Quellen
-
-- [Wizards of the Coast](https://magic.wizards.com/en/news/mtg-arena/ranked-season)

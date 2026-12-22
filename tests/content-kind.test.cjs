@@ -65,7 +65,7 @@ test('Gossip article has full localized text, sources and ordinary clean canonic
     const t = translate(gossip, locale);
     assert.ok(body && body.includes('2025') && body.includes('2028') && body.includes('2029'));
     assert.match(body, /https:\/\/news\.blizzard\.com/);
-    assert.match(body, /https:\/\/www\.pcgamer\.com/);
+    assert.doesNotMatch(body, /pcgamer|icy-veins|reddit/i);
     assert.ok(t.title && t.summary && kind.contentLabel(gossip, locale) === kind.contentText[locale].gossip);
     assert.ok(kind.contentText[locale].notice.length > 80);
     const article = seo.articleSchema({post:gossip,title:t.title,description:t.summary,locale,path:'/example',breadcrumbs:[]})['@graph'][0];
@@ -103,7 +103,7 @@ test('Class Insights is a distinct localized shelf with complete articles', () =
     assert.ok(post && kind.contentKind(post) === 'class-insights' && !kind.isNews(post) && !kind.isGuide(post));
     for (const locale of ['tr','en','de']) {
       const body = locale === 'tr' ? post.content : content(locale, slug);
-      assert.ok(body && body.includes('https://www.aotc.gg/forever/population/live'));
+      assert.ok(body && !/aotc|reddit|60\.tools|raider\.io/i.test(body));
       assert.ok(translate(post,locale).summary && kind.contentLabel(post,locale) === kind.contentText[locale]['class-insights']);
     }
   }

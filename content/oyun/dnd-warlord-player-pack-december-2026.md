@@ -18,7 +18,3 @@ Tactician, Paragon, Chieftain, Dancer, Noble, Packleader, Commander ve Dreadlord
 ## Hangi kurallar?
 
 Paket 5e uyumlu üçüncü taraf içeriği olarak duyuruldu. 1 Aralık planlanan tarihtir; mağazadaki yayına giriş henüz doğrulanmadı. Masanızda kullanmadan önce DM'inizle kuralları konuşun.
-
-## Kaynaklar
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2235-q4-2026-partnered-content-release-schedule)

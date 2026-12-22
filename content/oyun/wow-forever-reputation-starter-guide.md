@@ -37,7 +37,6 @@ Neutral'dan Exalted'a 42.000 puan gerekir. Başlangıç seviyen faction'a göre 
 
 ## Kaynaklar
 
-- [Zockify: Forever Reputation](https://www.zockify.com/forever/reputation/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
 Kaynak kontrolü: 6 Aralık 2026. Bu bir başlangıç rehberidir; bütün faction'ların tam farm ve vendor kataloğu değildir.

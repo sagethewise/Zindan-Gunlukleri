@@ -32,7 +32,7 @@ Oyunu yöneten kişidir. Hikâyeyi anlatır, dünyayı canlandırır, NPC’leri
 
 Oyuncular birer karakter yaratır: cinsiyet, ırk, sınıf, özellikler belirlenir.
 
-D&D 5e için [D&D Beyond](https://www.dndbeyond.com/) üzerinden karakter oluşturulabilir.
+D&D 5e için D&D Beyond üzerinden karakter oluşturulabilir.
 
 ### C. Zarlarla Oynanır
 

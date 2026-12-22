@@ -14,8 +14,3 @@ Ein Todesfall in der Oberstadt führt Shadowheart zu Ermittlungen im Umfeld ihre
 | Formate | Print, E-Book, Hörbuch |
 
 Ein interessanter Termin für Fans der Forgotten Realms und fantastischer Literatur. Es handelt sich um einen Roman, nicht um eine Spielerweiterung.
-
-## Quellen
-
-- [Penguin Random House](https://www.penguinrandomhouse.com/books/812740/baldurs-gate-3-shadowheart-by-tasha-suri/)
-- [Tasha Suri](https://tashasuri.beehiiv.com/p/baldur-s-gate-iii-you-say)

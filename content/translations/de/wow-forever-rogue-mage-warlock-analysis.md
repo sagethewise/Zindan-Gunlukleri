@@ -1,6 +1,6 @@
 Eine selten gespielte Klasse ist nicht zwangsläufig schlecht gestaltet. Dennoch verdienen Schurke, Magier und Hexenmeister im ersten Monat von WoW Forever einen genaueren Blick.
 
-**Datenstand: 2. Dezember 2026.** Wir vergleichen AOTC-Censusdaten mit Community-Diskussionen vom 19. November bis 2. Dezember. Reddit-Kommentare sind keine repräsentative Zufriedenheitsbefragung.
+**Datenstand: 2. Dezember 2026.** Wir vergleichen Daten einer Community-Zählung mit Community-Diskussionen vom 19. November bis 2. Dezember. Forenkommentare sind keine repräsentative Zufriedenheitsbefragung.
 
 ## Warum fallen diese drei Klassen auf?
 
@@ -33,12 +33,7 @@ Es fehlen repräsentative Daten zur Spielerzufriedenheit, zur Häufigkeit von Kl
 - [WoW Forever: Klassenstatistik nach dem ersten Monat](/de/spiele/wow-forever-class-population-december-2026)
 - [WoW Forever: Das Jäger-Paradox auf Stufe 60](/de/spiele/wow-forever-hunter-level-60-paradox)
 
-
 ## Quellen
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [Reddit — Class distribution (29 Nov)](https://www.reddit.com/r/wowforever/comments/1y8g070/mage_and_warlock_being_the_two_least_played/)
-- [Reddit — The most boring class (26 Nov)](https://www.reddit.com/r/wowforever/comments/1y6b1fb/the_most_boring_class/)
-- [Reddit — Why no mages? (19 Nov)](https://www.reddit.com/r/wowforever/comments/1y080ch/why_no_mages/)
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
-- [Titelbild](https://us.millenium.gg/guide/2022.html)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24303862)

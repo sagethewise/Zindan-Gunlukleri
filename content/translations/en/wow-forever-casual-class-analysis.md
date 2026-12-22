@@ -30,10 +30,9 @@ Try Hunter for pet collections, Druid for exploration flexibility and Paladin fo
 
 ## Sources and related analysis
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [December 2 class statistics](/en/games/wow-forever-class-population-december-2026)
 - [WoW Forever 1–60: Which classes offer easier leveling?](/en/games/wow-forever-leveling-class-analysis)
 - [Which hybrid class is best in WoW Forever?](/en/games/wow-forever-hybrid-class-comparison)
 - [WoW Forever endgame: pre-raid tank, healer and DPS outlook](/en/games/wow-forever-endgame-class-outlook)
-- [Cover image source](https://www.moddb.com/downloads/patch-1-12-to-1-12-1-uk)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

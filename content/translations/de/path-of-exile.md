@@ -23,7 +23,7 @@ Ligen beginnen gewöhnlich alle drei Monate, bringen neue Mechaniken und Belohnu
 - Isometrische Kamera; Steuerung mit Maus und Tastatur.
 - Besiege Gegner, sammle Gegenstände und entwickle deinen Charakter.
 - Seltenheiten: Normal (weiß), Magisch (blau), Selten (gelb), Einzigartig (orange).
-- Verwende einen angepassten Beutefilter von [FilterBlade](https://filterblade.xyz).
+- Verwende einen angepassten Beutefilter von FilterBlade.
 
 ## 🔍 3. Charakterklassen
 
@@ -57,7 +57,7 @@ Fassungsfarben: Rot = Stärke, Grün = Geschicklichkeit, Blau = Intelligenz. Ver
 - Gegenstände können Affixe wie „+1 to socketed gems“ besitzen.
 - Qualität wird bei Rüstung, Ausweichen und Gemmen in Prozent angegeben.
 - Fünf Fläschchenplätze bieten Heilung, Mana, Geschwindigkeit und Verteidigung. Fläschchen können nach dem Auffüllen erneut verwendet werden.
-- Historisch erfolgt der Handel mit Währungsgegenständen statt Gold. Chaos Orbs sind eine gängige Währung. [Offizielle Handelsseite](https://www.pathofexile.com/trade).
+- Historisch erfolgt der Handel mit Währungsgegenständen statt Gold. Chaos Orbs sind eine gängige Währung. Das Spiel hat eine offizielle Handelsseite.
 
 ## 🧱 7. Ligen
 Ligen sind saisonale Spielmodi, die gewöhnlich drei Monate dauern und eine neue Mechanik einführen.
@@ -77,11 +77,10 @@ Das Endgame dreht sich um Karten, die mit dem Map Device geöffnet werden.
 ## 🛡️ 9. Überlebensstrategien
 Sterben ist leicht, Überleben erfordert Aufmerksamkeit. Strebe 75 % Elementarwiderstand an, erhöhe den Chaoswiderstand fürs Endgame, achte auf Fläschchen und nutze Bewegungsfertigkeiten wie Flame Dash und Dash.
 
-## 🛠️ 10. Werkzeuge und Quellen
-- [Path of Building](https://pathofbuilding.community)
-- [PoE Ninja](https://poe.ninja)
-- [FilterBlade](https://filterblade.xyz)
-- [PoE Wiki](https://www.poewiki.net)
+## 🛠️ 10. Werkzeuge
+- Path of Building
+- PoE Ninja
+- FilterBlade
 
 YouTube: **Zizaran** (Einsteigerguides), **Mathil** (experimentelle Builds), **Palsteron** (Liga-Start-Builds).
 

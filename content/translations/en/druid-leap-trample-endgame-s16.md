@@ -1,6 +1,6 @@
 ## Build overview
 
-Greetings, guardians of nature! **Leap (Trample) Druid** is an S-tier Season 16 endgame option combining speed, area damage and durability. NeverMind cleared Tower 143 on the PTR with the Standard setup; final Trample and Song of the Old Mountain buffs make Tower 150 a target, not a guaranteed clear.
+Greetings, guardians of nature! **Leap (Trample) Druid** is an S-tier Season 16 endgame option combining speed, area damage and durability. The Standard setup cleared Tower 143 on the PTR; final Trample and Song of the Old Mountain buffs make Tower 150 a target, not a guaranteed clear.
 
 ## Critical mechanic — five-second rule
 
@@ -126,7 +126,4 @@ Use Raheir for Tower/Push. In open world, choose Subo (Critical Strike Damage pa
 
 Good luck in Sanctuary!
 
-## Sources
-
-- [NeverMind / Mobalytics – Leap Druid](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leapdruid-nevermind)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24267729)

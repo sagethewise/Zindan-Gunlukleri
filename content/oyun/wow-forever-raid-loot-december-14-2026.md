@@ -21,4 +21,3 @@ Everpath ve raid loot rehberlerimizde kesin değerleri canlı verilerle doğrula
 ## Kaynaklar
 
 - [Kaynak](https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1)
-- [Ek kaynak](https://clancamp.gg/wow/forever/news/wow-forever-raid-loot-update-december-14)

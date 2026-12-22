@@ -5,7 +5,7 @@ featured: true
 summary: "Azeroth’un kadim geçmişinden Horde ve Alliance’ın doğuşuna, üç büyük savaştan World of Warcraft’a: oyunlar, kitaplar, film ve Forever için bir lore başlangıcı."
 tags: ["World of Warcraft", "Lore", "Warcraft", "Azeroth", "Books"]
 slug: "azeroth-warcraft-universe-lore-guide"
-coverImage: "/images/wow-world-map.webp"
+coverImage: "/images/covers/azeroth-map-art.webp"
 category: "World of Warcraft"
 ---
 
@@ -35,7 +35,7 @@ Richard A. Knaak’ın **War of the Ancients** üçlemesi — *The Well of Etern
 
 Orklar Azeroth’un yerlisi değildir. Onların geçmişi, Draenor’un klanlarına ve draenei ile komşuluklarına uzanır. Burning Legion’ın müdahalesi, Kil’jaeden’ın planları ve Gul’dan’ın yükselişi, klanları yıkıcı bir savaş gücüne dönüştüren sürecin içindedir. **Dark Portal** bu tarihin Azeroth’un tarihiyle birleştiği eşiktir.
 
-Christie Golden’ın **Rise of the Horde** romanı, bu dönüşümü anlamak için temel duraklardan biridir. [Yazarın tanıtımı](https://www.christiegolden.com/warcraft), Draenor’daki yaşamdan Legion’ın etkisine uzanan çerçeveyi verir. Böylece Horde’u yalnızca bir oyun fraksiyonu olarak değil, geçmişiyle hesaplaşan toplulukların bir araya gelişi olarak okumaya başlayabiliriz.
+Christie Golden’ın **Rise of the Horde** romanı, bu dönüşümü anlamak için temel duraklardan biridir. Roman, Draenor’daki yaşamdan Legion’ın etkisine uzanan çerçeveyi verir. Böylece Horde’u yalnızca bir oyun fraksiyonu olarak değil, geçmişiyle hesaplaşan toplulukların bir araya gelişi olarak okumaya başlayabiliriz.
 
 Burada hatırlanması gereken nokta şu: İlk savaşların Horde’u ile Thrall’ın daha sonra kurduğu Horde aynı siyasi ve ahlaki yapıya sahip değildir. Aynı adın sürmesi, kurumların ve amaçların değişmediği anlamına gelmez.
 
@@ -53,7 +53,7 @@ Thrall’ın geçmişi için **Lord of the Clans**, Arthas için **Arthas: Rise 
 
 ## Warcraft filmi bu anlatının neresinde?
 
-Duncan Jones’un yönettiği **Warcraft (2016)**, insanların ve orkların karşılaşmasına sinemadan giriş yapmayı sağlar. Lothar ve Durotan üzerinden iki tarafın dünyasına yaklaşır; [Universal’ın film sayfasında](https://www.universalpicturesathome.com/movies/warcraft) tanıtım ve fragman bulunur.
+Duncan Jones’un yönettiği **Warcraft (2016)**, insanların ve orkların karşılaşmasına sinemadan giriş yapmayı sağlar. Lothar ve Durotan üzerinden iki tarafın dünyasına yaklaşır.
 
 Film, oyunların tarihini bire bir izlemez; **ayrı bir uyarlama sürekliliği** olarak ele alınmalıdır. *Warcraft: Durotan* ve filmin resmî roman uyarlaması da bu kola aittir. Karakterleri ve atmosferi tanımak için izlenebilir; oyun kronolojisindeki ayrıntıları doğrularken filmdeki olayları doğrudan kaynak kabul etmiyoruz.
 
@@ -83,7 +83,7 @@ Genişlemeler Azeroth’un hikâyesini yeni coğrafyalara ve çatışmalara taş
 
 Tablodaki kitapların hepsi, yanına yazılan genişleme sırasında geçen romanlar değildir. *Shadows Rising* bir ön hikâyedir; *War of the Scaleborn* ise Dragonflight’ı anlamlandıran kadim olaylara döner. *Warlords of Draenor*’daki alternatif Draenor seferi de ana oyun anlatısının parçasıdır; film uyarlamasıyla aynı türden ayrı bir süreklilik olarak sınıflandırılmaz.
 
-**Midnight** tarafında Quel’Thalas, Sunwell ve elf halklarının geçmişi yeniden önem kazanır. [Blizzard’ın Burning Crusade’den Midnight’a uzanan yazısı](https://news.blizzard.com/en-us/article/24264003/explore-the-lands-legends-and-legacy-of-the-burning-crusade-to-midnight), eski yerler ile yeni anlatı arasındaki bağı kurar. [Blood Ties](https://www.penguinrandomhouse.com/books/538376/blood-ties-world-of-warcraft-midnight-by-christie-golden/) ise Alleria, Turalyon ve Arator üzerinden bu döneme bir aile hikâyesiyle yaklaşır.
+**Midnight** tarafında Quel’Thalas, Sunwell ve elf halklarının geçmişi yeniden önem kazanır. [Blizzard’ın Burning Crusade’den Midnight’a uzanan yazısı](https://news.blizzard.com/en-us/article/24264003/explore-the-lands-legends-and-legacy-of-the-burning-crusade-to-midnight), eski yerler ile yeni anlatı arasındaki bağı kurar. Blood Ties ise Alleria, Turalyon ve Arator üzerinden bu döneme bir aile hikâyesiyle yaklaşır.
 
 ## Forever: Vanilla döneminde açılan ayrı yol
 
@@ -101,12 +101,9 @@ Bu girişin üzerine kuracağımız ayrıntılı yazılarda altı ana hat izleye
 
 ## Kaynaklar ve okuma notları
 
-Metindeki bağlantılar ilgili olayların veya eserlerin kaynaklarına gider. Kitap adlarını baskı ve çeviri farklılıkları arasında bulunabilmeleri için özgün adlarıyla kullandık. Ek başvuru noktaları:
+Kitap adlarını baskı ve çeviri farklılıkları arasında bulunabilmeleri için özgün adlarıyla kullandık. Blizzard’ın resmî sayfaları:
 
-- [Dark Horse — Chronicle ciltleri ve kapsamları](https://www.darkhorsedirect.com/products/world-of-warcraft-chronicle-hardcover-volumes)
 - [Warcraft III — orijinal oyun kılavuzu](https://ftp.blizzard.com/pub/misc/Warcraft%20III%20Manual.pdf): dönemin tarih anlatımı; sonraki eserlerin eklemeleri ve değişiklikleriyle birlikte okunmalı.
-- [Warcraft Wiki — roman rehberi](https://warcraft.wiki.gg/wiki/Novel_guide): kitapların dönemlerini karşılaştırmak için topluluk kaynağı.
-- [Warcraft Wiki — film evreni](https://warcraft.wiki.gg/wiki/WFU): uyarlama ile oyun sürekliliği arasındaki ayrım.
 - [Blizzard — Shadows Rising](https://news.blizzard.com/en-us/article/23317721/shadows-rising-now-available), [War of the Scaleborn](https://news.blizzard.com/en-us/article/23987094/world-of-warcraft-war-of-the-scaleborn-novel-now-available) ve [Before the Storm](https://news.blizzard.com/en-gb/article/21788098/before-the-storm-excerpt-one): ilgili romanların resmî tanıtımları.
 
-Kaynak kontrolü: **2 Aralık 2026**. Açıklamalar ve okuma önerileri Dungeon Diaries’in özgün derlemesidir. Temsili kapak haritası: [Mamytwink — Azeroth ve Eastern Kingdoms haritaları](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth).
+Kaynak kontrolü: **2 Aralık 2026**. Açıklamalar ve okuma önerileri Dungeon Diaries’in özgün derlemesidir. [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24304071).

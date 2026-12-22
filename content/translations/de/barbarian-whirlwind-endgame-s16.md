@@ -97,7 +97,4 @@ Die Tabelle zeigt die Zielausrüstung für Selig; andere Varianten benötigen ni
 
 Möge dein Wirbelwind niemals enden!
 
-## Quellen
-
-- [Cliptis / Mobalytics – Whirlwind Endgame](https://mobalytics.gg/diablo-4/builds/barbarian-whirl-wind-barb)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24077223)

@@ -6,7 +6,7 @@ featured: true
 summary: "3 Aralık geliştirici belgeselinde seçimler, çevresel etkileşimler ve karanlık fantastik atmosfer."
 tags: ["Divinity","News"]
 slug: "divinity-elemental-combat-character-creation-december-2026"
-coverImage: "https://media.nichegamer.com/wp-content/uploads/2025/12/divinity-12-11-25-2.jpg"
+coverImage: "/images/covers/divinity-burning-idol.webp"
 category: "Divinity"
 ---
 
@@ -26,8 +26,4 @@ Yazar ekibi folk horror etkilerinden bahsediyor. Bu bir tasarım yönü; oyunun 
 
 Divinity, Baldur's Gate 4 değil. Kesin çıkış tarihi henüz doğrulanmadı. Kapak önceki tanıtımı temsil ediyor.
 
-## Kaynaklar
-
-- [PC Gamer – elemental interactions](https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/)
-- [PC Gamer – character customization](https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/)
-- [PC Gamer – Divinity overview](https://www.pcgamer.com/games/rpg/divinity-guide/)
+*Kapak görseli: Larian Studios*

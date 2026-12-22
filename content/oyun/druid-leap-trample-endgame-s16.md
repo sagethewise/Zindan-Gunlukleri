@@ -8,13 +8,13 @@ featured: true
 summary: "S-tier Druid: Tower 150 hedefi, Trample döngüsü, ekipman, breakpoint ve yetenek dağılımı."
 tags: ["Diablo IV","Season 16","Druid","Endgame","S Tier","Trample"]
 slug: "druid-leap-trample-endgame-s16"
-coverImage: "https://wow.zamimg.com/uploads/blog/images/48681-too-much-complexity-means-players-arent-playing-state-of-druids-in-diablo-4.jpg"
+coverImage: "/images/covers/diablo-iv-bear-companions.webp"
 category: "Diablo IV"
 ---
 
 ## Build özeti
 
-Selamlar doğanın koruyucuları! **Leap (Trample) Druid**, Sezon 16'da yüksek hareketlilik, alan hasarı ve dayanıklılığı bir araya getiren S-tier endgame seçeneği. NeverMind'ın PTR'da Standard varyantıyla Tower 143 temizlediği build, final yamadaki Trample ve Song of the Old Mountain güçlendirmeleriyle Tower 150 hedefliyor. Bu hedef garantili bir clear değildir; ekipman ve uygulama belirleyicidir.
+Selamlar doğanın koruyucuları! **Leap (Trample) Druid**, Sezon 16'da yüksek hareketlilik, alan hasarı ve dayanıklılığı bir araya getiren S-tier endgame seçeneği. PTR'da Standard varyantıyla Tower 143 temizlendi; final yamadaki Trample ve Song of the Old Mountain güçlendirmeleriyle hedef Tower 150. Bu hedef garantili bir clear değildir; ekipman ve uygulama belirleyicidir.
 
 ## Kritik mekanik — 5 saniye kuralı
 
@@ -140,7 +140,4 @@ Tower/Push için Raheir; açık dünyada Subo (Critical Strike Damage yolu) ve R
 
 Sanctuary'de bol şans; zıplaman hiç kesilmesin!
 
-## Kaynaklar
-
-- [NeverMind / Mobalytics – Leap Druid](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leapdruid-nevermind)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267729)

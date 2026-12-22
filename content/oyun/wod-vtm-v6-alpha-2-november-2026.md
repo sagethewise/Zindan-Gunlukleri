@@ -37,9 +37,3 @@ Tzimisce klanı ile Vicissitude ve Tellurgy disiplinleri ekleniyor. Yeni Lifepat
 Demiplane'deki açık alfa üzerinden yeni sistemi deneyebilirsiniz. V5 evren bilgisi büyük ölçüde geçerliliğini korusa da yeni mekaniklerle tam geriye dönük uyumluluk beklenmemeli. Kasım alfa günlüğü, yaz aylarındaki ilk V6 açıklamalarının bazılarını değiştirdi; bu yüzden en güncel test belgesini esas alın.
 
 Bizim için asıl soru, kişisel korku ve politik entrikanın yeni mekaniklerle masada ne kadar etkili hissedileceği.
-
-## Kaynaklar
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/vtm-sixth-edition-alpha2-now-live)
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/vtm-sixth-edition-faq)
-- [V5 Rules Reference](https://vampirolife.com/en/rules/hunger-dice)

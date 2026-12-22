@@ -33,4 +33,3 @@ Yama canlıya geçtikten sonra [Blazing Scream Warlock](/oyun/warlock-blazing-sc
 ## Kaynaklar
 
 - [Blizzard – Resmi yama notları](https://news.blizzard.com/es-es/article/24316980/notas-del-parche-de-diablo-iv)
-- [Blizzard duyurusu – İngilizce Blue Tracker](https://www.wowhead.com/diablo-4/blue-tracker/news/eu/diablo-iv-patch-notes-diablo-iv-blizzard-news-24316980)

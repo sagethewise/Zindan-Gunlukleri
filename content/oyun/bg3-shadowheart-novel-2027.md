@@ -25,8 +25,3 @@ Baldur’s Gate'in yeraltındaki Shar cemaatinden bir kişinin Yukarı Şehir'de
 | Format | Basılı kitap, e-kitap, sesli kitap |
 
 Fantastik edebiyat ve Forgotten Realms lore'u sevenler için takvimimize eklemeye değer. Bu bir oyun genişlemesi değil, bağımsız bir roman.
-
-## Kaynaklar
-
-- [Penguin Random House](https://www.penguinrandomhouse.com/books/812740/baldurs-gate-3-shadowheart-by-tasha-suri/)
-- [Tasha Suri](https://tashasuri.beehiiv.com/p/baldur-s-gate-iii-you-say)

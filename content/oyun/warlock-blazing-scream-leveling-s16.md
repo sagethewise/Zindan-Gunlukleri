@@ -5,7 +5,7 @@ updatedAt: "2026-12-09"
 patchHistory:
   - {"patch":"3.3.0","date":"2026-12-01","kind":"rebalanced","summary":{"tr":"Blazing Scream temel hasarı %130 → %115; Abyssal Oppression %227 → %259. Rehber Orbital Scream kullanır; diğer varyantın artışı doğrudan bu build'e uygulanmaz.","en":"Blazing Scream base damage: 130% → 115%; Abyssal Oppression: 227% → 259%. This guide uses Orbital Scream; the other variant's buff does not directly apply.","de":"Blazing Scream: Grundschaden 130 % → 115 %; Abyssal Oppression 227 % → 259 %. Dieser Guide nutzt Orbital Scream; der Buff der anderen Variante gilt nicht direkt."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
-summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
+summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune ve Mercenary seçimleri."
 tags: ["Diablo IV", "Season 16", "Warlock", "Leveling", "Blazing Scream"]
 slug: "warlock-blazing-scream-leveling-s16"
 coverImage: "/images/builds/warlock-blazing-scream-leveling-s16.webp"
@@ -14,22 +14,13 @@ category: "Diablo IV"
 
 ## Build özeti
 
-15. seviyede Orbital Scream ile hareketli hasara geç. Abodian ile dolaşırken kaynak gerektirmeyen ana mekanik, ekipmansız başlangıcın güçlü tarafıdır. Chrix'in Nether Step ve Dark Prison düzeni ayrı bir seçenek sunar.
+15\. seviyede Orbital Scream ile hareketli hasara geç. Abodian ile dolaşırken kaynak gerektirmeyen ana mekanik, ekipmansız başlangıcın güçlü tarafıdır. Nether Step ve Dark Prison düzeni ayrı bir seçenektir.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Wrath
+> Season 16 · Level 1–70 · S Tier · Wrath
 
 | Class | Skill | Resource |
 |---|---|---|
 | Warlock | Blazing Scream | Wrath |
-
-## Kaynak karşılaştırması
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Ana yetenekler | Dread Claws / Molten Bomb / Blazing Scream: Orbital Scream / Summon Abodian | Command Fallen / Blazing Scream: Orbital Scream / Nether Step / Dark Prison / Terror Swarm |
-| Class | Orbital Scream + Abodian | Orbital Scream + Impact Velocity |
-
-Ana build'de zorunlu Aspect yok. D4Guides ekipman tablosu alternatif optimizasyondur. Unique hedefleri önceki endgame incelemesinden; güncel düşüş/uyumluluk doğrulanmalı.
 
 ## Artıları ve eksileri
 
@@ -39,7 +30,7 @@ Ana build'de zorunlu Aspect yok. D4Guides ekipman tablosu alternatif optimizasyo
 
 ## Skill Bar ve sınıf mekaniği
 
-| Mobalytics | D4Guides |
+| Ana kurulum | Alternatif kurulum |
 |---|---|
 | Dread Claws | Command Fallen |
 | Molten Bomb | Blazing Scream: Orbital Scream |
@@ -51,7 +42,7 @@ Orbital Scream + Abodian / Orbital Scream + Impact Velocity
 
 ## Skill Leveling Path
 
-| Seviye | Mobalytics | D4Guides |
+| Seviye | Ana kurulum | Alternatif kurulum |
 |---|---|---|
 | 1–14 | Dread Claws / Molten Bomb | Command Fallen → Blazing Scream (3) → Nether Step / Dark Prison (4) |
 | 15 | Orbital Scream + Summon Abodian | Orbital Scream + Impact Velocity |
@@ -63,9 +54,9 @@ Orbital Scream + Abodian / Orbital Scream + Impact Velocity
 
 ## Ekipman ve Aspect dizilimi
 
-Mobalytics ana yapısı herhangi bir Aspect zorunlu kılmıyor; bütün yuvalarda güncel DPS ve savunma eşyası kullanılabilir.
+Ana kurulumda zorunlu Aspect yok; bütün yuvalarda güncel DPS ve savunma eşyası kullanılabilir.
 
-### D4Guides – Season 16 alternatif dizilim
+### Alternatif kurulum (Season 16)
 
 | Eşya yuvası | Aspect | Ne işe yarar? | Farm / Codex |
 |---|---|---|---|
@@ -106,19 +97,19 @@ Gem seçiminde Armor/Resistance ve kaynak açıklarına göre ilerle. Kesin Gem 
 
 ## Mercenary ve Reinforcement
 
-| Role | D4Guides |
+| Rol | Öneri |
 |---|---|
 | Primary | Subo – Wire Trap / Trip Mines |
 | Reinforcement | Raheir – Bastion |
 | Trigger | Injured |
 
-D4Guides açıklama metni esas alındı; Raheir/Raheir özetine güvenilmedi. İki rol farklı karakter olmalı.
+Primary ve Reinforcement farklı karakterler olmalı.
 
 ## Talisman ve Paragon
 
-Practiced Technique, deneyim ve mobilite için alternatif kaynak önerisi. Paragon hedeflerini yalnızca ilgili varyanta uygula.
+Practiced Technique, leveling sırasında deneyim ve mobilite için iyi bir seçenektir. Paragon hedeflerini seçtiğin kuruluma göre uygula.
 
-**D4Guides:** Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter
+**Paragon (alternatif kurulum):** Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter
 
 ## Oynanış rotasyonu
 
@@ -128,20 +119,14 @@ Orbital Scream → Summon Abodian → next pack
 
 ### Elite ve Boss
 
-Blazing Scream → Terror Swarm (D4Guides variant) → Nether Step / Dark Prison (alternative)
+Blazing Scream → Terror Swarm (alternatif) → Nether Step / Dark Prison (alternative)
 
 ## Level 70 ve Endgame
 
-70. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
+70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream)
+## Resmi bilgi ve son kontrol
 
-## Kaynaklar ve doğrulama
-
-- [Mobalytics – AceOfSpades](https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/warlock-blazing-scream-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://infinitybuilds.gg/en/builds/i4YEjYETRw)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Editoryal preview · 2 Aralık 2026. Tam skill point sırası, Mythic hedefleri, kesin drop/Tempering/Gem değerleri ve oyun içi test tamamlanmadı. — = doğrulanmamış.
+Son kontrol: 2 Aralık 2026. Tam skill point sırası, Mythic hedefleri, kesin drop, Tempering ve Gem değerleri doğrulanmadı; rehber oyun içinde test edilmedi.

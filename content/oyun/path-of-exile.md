@@ -29,7 +29,6 @@ Path of Exile (PoE), ücretsiz bir aksiyon RPG oyunudur. Diablo benzeri mekanikl
 
 📜 *Yeni başlayanlar için detaylı PoE rehberinin ilk bölümü.*
 
-
 ## 🎮 1. Oyun Hakkında Genel Bilgi
 
 **Path of Exile**, Grinding Gear Games tarafından geliştirilen ve yayınlanan, ücretsiz olarak oynanabilen bir aksiyon RPG oyunudur. Oyun Diablo II tarzında, oldukça derin ve detaylı sistemlere sahip bir yapıdadır.
@@ -61,7 +60,7 @@ Path of Exile (PoE), ücretsiz bir aksiyon RPG oyunudur. Diablo benzeri mekanikl
 - **Unique (Turuncu)**
 
 ### Loot Filter:
-Mutlaka [FilterBlade](https://filterblade.xyz) ile kişiselleştirilmiş filtre kullan.
+Mutlaka FilterBlade ile kişiselleştirilmiş filtre kullan.
 
 ---
 
@@ -129,7 +128,7 @@ Bağlantılı soketlerde support gem kullanarak yetenekleri güçlendirebilirsin
 ### Ticaret:
 - Oyunda gold yoktur. Her şey currency item ile yapılır.
 - Para birimi: **Chaos Orb**
-- Ticaret siteleri: [https://www.pathofexile.com/trade](https://www.pathofexile.com/trade)
+- Ticaret için oyunun resmî ticaret sitesini kullanabilirsin.
 
 ---
 
@@ -168,13 +167,12 @@ PoE’de ölmek kolay, yaşamak zordur.
 
 ---
 
-## 🛠️ 10. Yardımcı Araçlar ve Kaynaklar
+## 🛠️ 10. Yardımcı Araçlar
 
 ### Araçlar:
-- [Path of Building](https://pathofbuilding.community)
-- [PoE Ninja](https://poe.ninja)
-- [FilterBlade](https://filterblade.xyz)
-- [PoE Wiki](https://www.poewiki.net)
+- Path of Building
+- PoE Ninja
+- FilterBlade
 
 ### YouTube Kanalları:
 - **Zizaran** – Başlangıç rehberleri

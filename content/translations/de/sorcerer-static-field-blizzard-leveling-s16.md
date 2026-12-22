@@ -1,21 +1,14 @@
 ## Build-Übersicht
 
-Nach Freischaltung von Static Field auf Shock- und Blitz-Flächenschaden wechseln. Mobalytics beginnt mit Incinerate/Hydra, D4Guides mit Fireball.
+Nach Freischaltung von Static Field auf Shock- und Blitz-Flächenschaden wechseln. Zum Einstieg eignen sich Incinerate/Hydra oder Fireball.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Mana
+> Season 16 · Level 1–70 · S Tier · Mana
 
 | Class | Skill | Resource |
 |---|---|---|
 | Sorcerer | Static Field Blizzard | Mana |
 
-## Community-Vergleich
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Hauptfertigkeiten | Fire Bolt / Blizzard: Static Field / Ice Armor / Frost Nova / Teleport / Unstable Currents | Blizzard: Static Field / Hydra / Familiar / Inferno / Teleport / Ice Armor |
-| Class | Frozen Orb enchantment / Shock | Fireball enchantment / Shock |
-
-D4Guides nennt Stufe 38 für Static Field; etwa 30 ist keine feste Schwelle. Hauptausrüstung Saison-14-Cache, Alternative Saison 16. Alte FAQ-Runen ausgeschlossen.
+Static Field wird auf Stufe 38 freigeschaltet; bis dahin mit dem Feuer-Aufbau leveln.
 
 ## Stärken und Schwächen
 
@@ -25,7 +18,7 @@ D4Guides nennt Stufe 38 für Static Field; etwa 30 ist keine feste Schwelle. Hau
 
 ## Fertigkeiten und Klassenmechanik
 
-| Mobalytics | D4Guides |
+| Hauptvariante | Alternative |
 |---|---|
 | Fire Bolt | Blizzard: Static Field |
 | Blizzard: Static Field | Hydra |
@@ -38,7 +31,7 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 
 ## Skill-Leveling-Pfad
 
-| Stufe | Mobalytics | D4Guides |
+| Stufe | Hauptvariante | Alternative |
 |---|---|---|
 | 1–7 | Incinerate / Hydra (when available) | Frost Bolt → Fireball (3) → Ice Armor / Teleport (4) |
 | 8–14 | Incinerate / Hydra | Hydra / Familiar (8) → Blizzard (13) |
@@ -46,11 +39,11 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 | 26–38 | Static Field when unlocked | Blaze (34) / Frigid Hydra (36) / Static Field (38) |
 | 39–70 | Lightning / Frost Nova / Unstable Currents | Blizzard / Fireball enchantment / Ice Armor / Inferno |
 
-**Sichtbare Rangziele (keine vollständige Punktreihenfolge):** Mobalytics (cached): Blizzard 15 · Ice Armor 15 · Frost Nova 15 · Unstable Currents 15 · Fire Bolt 1 · Teleport 1 · Frozen Orb 1 (enchantment)
+**Sichtbare Rangziele (keine vollständige Punktreihenfolge):** Blizzard 15 · Ice Armor 15 · Frost Nova 15 · Unstable Currents 15 · Fire Bolt 1 · Teleport 1 · Frozen Orb 1 (enchantment)
 
 ## Ausrüstung und Aspektbelegung
 
-### Mobalytics – zugänglicher Cache (nicht aktuell)
+### Hauptvariante (aus einer früheren Version, im Spiel prüfen)
 
 | Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
 |---|---|---|---|
@@ -64,7 +57,7 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 | **Ring 2** | Aspect of Voracious Rage | Ressourcen bei Core-Kills; begrenzt gegen Bosse. | Hallowed Ossuary · Fractured Peaks |
 | **Waffe** | Aspect of Splintering Energy | Shock-Bonus sinkt bei wiederholten Treffern. | Legendary → Codex |
 
-### D4Guides – Saison-16-Alternative
+### Alternative (Saison 16)
 
 | Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
 |---|---|---|---|
@@ -102,19 +95,19 @@ Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und
 
 ## Söldner und Verstärkung
 
-| Role | D4Guides |
+| Rolle | Empfehlung |
 |---|---|
 | Primary | Subo – Wire Trap / Cover Fire |
 | Reinforcement | Aldkin – Field of Languish |
 | Trigger | Skill Cast |
 
-D4Guides-Guide-Text statt Raheir/Raheir-Zusammenfassung. Beide Rollen benötigen unterschiedliche Begleiter.
+Hauptsöldner und Verstärkung müssen verschiedene Begleiter sein.
 
 ## Talisman und Paragon
 
-Practiced Technique ist eine Quellenempfehlung für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
+Practiced Technique ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
 
-**D4Guides:** Static Surge → Enchantment Master → Frigid Fate → Ceaseless Conduit; Elementalist / Unleash
+**Paragon (Alternative):** Static Surge → Enchantment Master → Frigid Fate → Ceaseless Conduit; Elementalist / Unleash
 
 ## Spielrotation
 
@@ -130,14 +123,8 @@ Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt i
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf Unique- und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/sorcerer-blizzard)
+## Offizielle Informationen und letzte Prüfung
 
-## Quellen und Prüfung
-
-- [Mobalytics – hellomischa](https://mobalytics.gg/diablo-4/builds/sorcerer-blizzard-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/sorcerer-blizzard-static-field-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://www.icy-veins.com/d4/guides/blizzard-sorcerer-leveling-build/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Redaktionelle Vorschau · 2. Dezember 2026. Punktreihenfolge, Mythic-Ziele, Drops, Tempering, Edelsteine und Spieltests noch offen. — = nicht verifiziert.
+Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythic-Ziele, Drops, Tempering- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.

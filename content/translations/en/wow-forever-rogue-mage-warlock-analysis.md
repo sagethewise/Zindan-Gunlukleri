@@ -1,6 +1,6 @@
 Low popularity alone says little about class design. In WoW Forever’s first month, Rogues, Mages and Warlocks stand out for different reasons.
 
-**Snapshot: December 2, 2026.** We compare the AOTC census with community discussions dated November 19–December 2. Reddit comments are not a representative satisfaction survey.
+**Snapshot: December 2, 2026.** We compare a community census with community discussions dated November 19–December 2. Forum comments are not a representative satisfaction survey.
 
 ## Why do these three classes stand out?
 
@@ -33,12 +33,7 @@ We lack representative satisfaction data, class-switching rates and hours played
 - [WoW Forever class population: the first month and level 60](/en/games/wow-forever-class-population-december-2026)
 - [WoW Forever Hunter paradox: most popular, lowest level 60 share](/en/games/wow-forever-hunter-level-60-paradox)
 
-
 ## Sources
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [Reddit — Class distribution (29 Nov)](https://www.reddit.com/r/wowforever/comments/1y8g070/mage_and_warlock_being_the_two_least_played/)
-- [Reddit — The most boring class (26 Nov)](https://www.reddit.com/r/wowforever/comments/1y6b1fb/the_most_boring_class/)
-- [Reddit — Why no mages? (19 Nov)](https://www.reddit.com/r/wowforever/comments/1y080ch/why_no_mages/)
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
-- [Cover artwork](https://us.millenium.gg/guide/2022.html)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

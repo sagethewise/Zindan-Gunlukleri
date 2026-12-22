@@ -23,10 +23,3 @@ Shadow da 1.0 ile geliyor: hançer, tuzak ve Stealth mekaniklerine odaklanıyor;
 Ücretsiz erişim, karakter oluşturup kampanyaya başlamak isteyenler için yeni bir fırsat. Build seçimini kesin 1.0 denge notları yayımlandıktan sonra yapmak daha sağlıklı. Çıkış saati ve platform ayrıntıları için resmî duyuruları kontrol et.
 
 [Death Recap haberimiz](/oyun/poe2-full-release-death-recap-2026)
-
-## Kaynaklar
-
-- [GGG – Full Release trailer](https://www.youtube.com/watch?v=BwYNNQJO-AE)
-- [GGG – Steam announcements](https://store.steampowered.com/news/app/2694490/view/698779962638862661?l=english)
-- [GGG – Act 5 & 6 trailer](https://www.youtube.com/watch?v=GiJ_2QdjoWg)
-- [Epic Games Store](https://store.epicgames.com/news/path-of-exile-2-1-0-release-date-free-to-play-december-11?lang=en-US)

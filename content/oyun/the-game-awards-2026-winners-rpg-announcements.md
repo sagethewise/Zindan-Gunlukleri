@@ -49,10 +49,3 @@ Tales of the Abyss de modern bir yeniden yorumla 2027 için duyuruldu. Bu geliş
 ## Zindan Günlükleri değerlendirmesi
 
 Ödüller 2026'nın sonuçlarını özetliyor; yeni fragmanlar ise 2027 ve 2028 için beklentileri şekillendiriyor. Bizim takip listemizin başında The Witcher IV ve KOTOR Remake var. Soulframe'i de birlikte keşfedilebilecek fantastik dünyalar açısından takip edeceğiz. Duyurulmuş hedef yılları kesin çıkış tarihi olarak değerlendirmiyoruz.
-
-## Kaynaklar
-
-- [The Game Awards – official broadcast](https://www.youtube.com/watch?v=2BzzL39yxYU)
-- [Epic Games Store – winners](https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list?lang=fi)
-- [PlayStation Blog – announcement roundup](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
-- [VGC – announcement roundup](https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/)

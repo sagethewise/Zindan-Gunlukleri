@@ -16,7 +16,7 @@ The game master runs the game, tells the story, brings the world to life and con
 
 ### B. Create a character
 
-Each player creates a character, choosing gender, ancestry, class and attributes. For D&D 5e, you can create a character on [D&D Beyond](https://www.dndbeyond.com/).
+Each player creates a character, choosing gender, ancestry, class and attributes. For D&D 5e, you can create a character on D&D Beyond.
 
 ### C. Roll the dice
 

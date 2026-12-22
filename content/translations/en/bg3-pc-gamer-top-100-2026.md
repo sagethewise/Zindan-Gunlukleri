@@ -13,7 +13,3 @@ Released in 2023, Baldur’s Gate 3 has returned to first place in PC Gamer’s 
 ## Why we keep returning
 
 For us, BG3's appeal is how different characters and co-op choices can reshape the same adventure. This is an editorial ranking, not sales data, but it illustrates the game's enduring appeal.
-
-## Sources
-
-- [PC Gamer](https://www.pcgamer.com/games/the-top-100-pc-games-2026/)

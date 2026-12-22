@@ -8,13 +8,13 @@ featured: true
 summary: "S-tier Druid: Lightning Storm Claw, 1–70 leveling, Spirit Boons ve Leap Druid geçişi."
 tags: ["Diablo IV","Season 16","Druid","Leveling","S Tier","Lightning Storm"]
 slug: "druid-lightning-storm-claw-leveling-s16"
-coverImage: "https://static.inven.co.kr/column/2024/02/16/news/i8253980140.jpg"
+coverImage: "/images/covers/diablo-iv-werebear-storm.webp"
 category: "Diablo IV"
 ---
 
 ## Build özeti
 
-Selamlar doğanın koruyucuları! **Lightning Storm Claw**, Sezon 16'da hızlı level kasıp Leap Druid (Trample) endgame'e geçmek isteyenler için S-tier bir seçenek. NeverMind'ın rehberinden yola çıkarak Helltide ve Maggot farmında geniş alan hasarına odaklanıyoruz.
+Selamlar doğanın koruyucuları! **Lightning Storm Claw**, Sezon 16'da hızlı level kasıp Leap Druid (Trample) endgame'e geçmek isteyenler için S-tier bir seçenek. Helltide ve Maggot farmında geniş alan hasarına odaklanıyoruz.
 
 > Nihai Unique eşyaları birebir düşürmeyi bekleme. Hedef 60–70 bandına ulaşmak, Lair Key toplamak ve Insatiable Fury, The Basilisk, Accord of the Wilds, Waxing Gibbous veya Ifeh's Dire Totem gibi build açıcı eşyalar için hazırlanmaktır.
 
@@ -93,7 +93,7 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 | 79 | **Spirit Howl** | Blood Howl | +1 |
 | 80–84 | **Blood Howl** | — | +5 |
 
-28. adımdan sonra Lightning Claw → Dash; 30. adımdan sonra Omnibolt puanını Cataclysm'e aktar. 76. adımda Omnibolt tekrar seçilir. Bu dağılım Omnibolt varyantını gösterir; Hero of the Storm, alan farmı için ayrı bir yetenek tercihidir.
+28\. adımdan sonra Lightning Claw → Dash; 30. adımdan sonra Omnibolt puanını Cataclysm'e aktar. 76. adımda Omnibolt tekrar seçilir. Bu dağılım Omnibolt varyantını gösterir; Hero of the Storm, alan farmı için ayrı bir yetenek tercihidir.
 
 ## Ekipman ve Aspect dizilimi
 
@@ -126,8 +126,4 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 
 60–70 bandında Greater Lair Key ve gerekli Unique parçaları topla; ardından [Leap (Trample) Druid Endgame rehberine](/oyun/druid-leap-trample-endgame-s16) geç.
 
-## Kaynaklar
-
-- [NeverMind / Mobalytics – Lightning Storm Leveling](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leveling)
-- [NeverMind / Mobalytics – Leap Druid](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leapdruid-nevermind)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267729)

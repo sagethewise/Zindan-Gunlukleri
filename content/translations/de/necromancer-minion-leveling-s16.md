@@ -1,21 +1,14 @@
 ## Build-Übersicht
 
-Service and Sacrifice für Skeletal Warriors nutzen und den Corpse-Kreislauf mit Bone Golem stützen. D4Guides bietet Blood Golem / Cold Mage als Alternative.
+Service and Sacrifice für Skeletal Warriors nutzen und den Corpse-Kreislauf mit Bone Golem stützen. Blood Golem / Cold Mage ist eine eigene Alternative.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Corpse / Essence
+> Season 16 · Level 1–70 · S Tier · Corpse / Essence
 
 | Class | Skill | Resource |
 |---|---|---|
 | Necromancer | Minion | Corpse / Essence |
 
-## Community-Vergleich
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Hauptfertigkeiten | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Sever | Skeletal Warriors / Skeletal Mages / Golem / Army of the Dead / Decrepify |
-| Class | Skirmishers / Shadow Mages / Bone Golem | Skirmishers / Cold Mages / Blood Golem |
-
-Hauptminion im Book of the Dead nicht opfern. Reaper-Uniques nicht direkt auf Skirmisher übertragen. Haupttabelle Cache, Alternative aktuell; Angriffstempo-Vererbung nicht getestet.
+Opfere den Hauptminion im Book of the Dead nicht. Uniques für Reaper lassen sich nicht direkt auf Skirmisher übertragen.
 
 ## Stärken und Schwächen
 
@@ -25,7 +18,7 @@ Hauptminion im Book of the Dead nicht opfern. Reaper-Uniques nicht direkt auf Sk
 
 ## Fertigkeiten und Klassenmechanik
 
-| Mobalytics | D4Guides |
+| Hauptvariante | Alternative |
 |---|---|
 | Skeletal Warriors | Skeletal Warriors |
 | Skeletal Mages | Skeletal Mages |
@@ -37,7 +30,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 ## Skill-Leveling-Pfad
 
-| Stufe | Mobalytics | D4Guides |
+| Stufe | Hauptvariante | Alternative |
 |---|---|---|
 | 1–15 | Shadow Mages | Early minions |
 | 16–24 | Service and Sacrifice / Skirmishers | Skirmishers / Cold Mages |
@@ -48,7 +41,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 ## Ausrüstung und Aspektbelegung
 
-### Mobalytics – zugänglicher Cache (nicht aktuell)
+### Hauptvariante (aus einer früheren Version, im Spiel prüfen)
 
 | Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
 |---|---|---|---|
@@ -62,7 +55,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 | **Ring 2** | Aspect of Inner Calm | Positionsabhängiger Schaden. | Legendary → Codex |
 | **Waffe** | Hellbent Commander Aspect | Unterstützt Summon-Schaden. | Legendary → Codex |
 
-### D4Guides – Saison-16-Alternative
+### Alternative (Saison 16)
 
 | Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
 |---|---|---|---|
@@ -100,19 +93,19 @@ Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und
 
 ## Söldner und Verstärkung
 
-| Role | D4Guides |
+| Rolle | Empfehlung |
 |---|---|
 | Primary | Subo |
 | Reinforcement | Varyana – Bloodthirst |
 | Trigger | Skill Cast |
 
-D4Guides-Guide-Text statt Raheir/Raheir-Zusammenfassung. Beide Rollen benötigen unterschiedliche Begleiter.
+Hauptsöldner und Verstärkung müssen verschiedene Begleiter sein.
 
 ## Talisman und Paragon
 
-Practiced Technique ist eine Quellenempfehlung für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
+Practiced Technique ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
 
-**D4Guides:** Cult Leader / Hulking Monstrosity / Scent of Death / Frailty
+**Paragon (Alternative):** Cult Leader / Hulking Monstrosity / Scent of Death / Frailty
 
 ## Spielrotation
 
@@ -128,14 +121,8 @@ Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf Unique- und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/minion-necromancer-endgame-build-guide)
+## Offizielle Informationen und letzte Prüfung
 
-## Quellen und Prüfung
-
-- [Mobalytics – Kay](https://mobalytics.gg/diablo-4/builds/necromancer-minion-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/necromancer-minionmancer-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://www.icy-veins.com/d4/guides/summoner-necromancer-leveling-build/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Redaktionelle Vorschau · 2. Dezember 2026. Punktreihenfolge, Mythic-Ziele, Drops, Tempering, Edelsteine und Spieltests noch offen. — = nicht verifiziert.
+Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythic-Ziele, Drops, Tempering- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.

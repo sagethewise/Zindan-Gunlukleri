@@ -18,9 +18,3 @@ New Life döneminde yeni ve geri dönen koleksiyon ürünleri mağazaya gelecek.
 ## Koleksiyoncular için not
 
 Crown Store ürünleri ile oyun içi etkinlik ödülleri aynı şey değil. Satın alınabilir ürünleri ücretsiz kazanılabilir ödüllerle karıştırmayın. Belirli ürünlerin satış günleri ve etkinlik saatlerini güncel resmî takvimden kontrol edin; ayrıntılı makaleler yaş doğrulaması istediği için burada kesin tarihler vermiyoruz.
-
-## Kaynaklar
-
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/news/post/70675)
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/news/post/70673)
-- [The Elder Scrolls Online](https://forums.elderscrollsonline.com/en/discussion/701303/official-discussion-thread-for-crown-store-showcase-december-2026)

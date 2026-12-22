@@ -5,7 +5,7 @@ featured: false
 summary: "Paladin, Druid ve Shaman'ı esneklik, grup rolleri ve leveling açısından karşılaştırıyoruz."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-hybrid-class-comparison"
-coverImage: "https://static1-us.millenium.gg/articles/6/21/96/%40/21885-1037040-holy-orig-1-article_cover_bd-1.jpg"
+coverImage: "/images/covers/wow-forever-three-heroes.webp"
 category: "World of Warcraft"
 ---
 
@@ -40,11 +40,10 @@ En esnek keşif profili için Druid'i, savunma odaklı profil için Paladin'i, d
 
 ## Kaynaklar ve ilgili analizler
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [2 Aralık sınıf istatistikleri](/oyun/wow-forever-class-population-december-2026)
 - [WoW Forever 1–60: Hangi class ile leveling daha rahat?](/oyun/wow-forever-leveling-class-analysis)
 - [Casual oyuncular için en iyi WoW Forever class'ları](/oyun/wow-forever-casual-class-analysis)
 - [WoW Forever endgame: Raid öncesi tank, healer ve DPS görünümü](/oyun/wow-forever-endgame-class-outlook)
 
-- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://us.millenium.gg/guide/2196.html)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24303862)

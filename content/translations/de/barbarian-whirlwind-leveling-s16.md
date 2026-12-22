@@ -150,7 +150,4 @@ Prüfe auf Stufe 70 Fury-Versorgung, Leben, Rüstung und Widerstände. Folge dan
 
 Viel gute Beute in Sanktuario!
 
-## Quellen
-
-- [Cliptis / Mobalytics – Whirlwind Leveling](https://mobalytics.gg/diablo-4/builds/barbarian-whirlwind-leveling-barb)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/23938288)

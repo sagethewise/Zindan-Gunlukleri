@@ -8,7 +8,7 @@ featured: true
 summary: "S-tier Endgame: Selig eşikleri, 12 ekipman yuvası, rotasyon, Arsenal, Talisman ve Fury yönetimi."
 tags: ["Diablo IV", "Season 16", "Barbarian", "Endgame", "S Tier", "Whirlwind"]
 slug: "barbarian-whirlwind-endgame-s16"
-coverImage: "https://diablo.4fansites.de/bilder/diablo-4/guides/builds/diablo-4-season-13-whirlwind-barbarian-build/diablo-4-season-13-whirlwind-barbarian-build-guide.webp"
+coverImage: "/images/covers/diablo-iv-barbarian-battle.webp"
 category: "Diablo IV"
 ---
 
@@ -111,7 +111,4 @@ Aşağıdaki tablo Selig varyantının hedef ekipmanıdır. Diğer varyantlarda 
 
 Kasırgan hiç durmasın, Sanctuary'de bol şans!
 
-## Kaynaklar
-
-- [Cliptis / Mobalytics – Whirlwind Endgame](https://mobalytics.gg/diablo-4/builds/barbarian-whirl-wind-barb)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24077223)

@@ -384,7 +384,7 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:var(--ds-font-body)
 .dd-warcraft-hub{--wc-gold:#d5b16e;--wc-edge:#715b3d;--wc-ink:#f4efe4;--wc-muted:#b8c5d3;isolation:isolate;max-width:1300px;background:#0b121b;color:var(--wc-ink);padding-top:22px;padding-bottom:50px;border-radius:0 0 14px 14px;box-shadow:0 18px 50px #0a101a2b}
 .dd-warcraft-hub .dd-warcraft-back{color:#dbc58e;margin-bottom:12px}
 .dd-warcraft-hero{position:relative;isolation:isolate;overflow:hidden;min-height:224px;display:grid;place-items:center;border:1px solid #766044;border-bottom:0;border-radius:14px 14px 0 0;background:#111b2b;box-shadow:inset 0 0 0 2px #bb965320}
-.dd-warcraft-hero-scene{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#0c203199 0%,#0c1728a8 45%,#21151b99 100%),url('/images/wow-world-map.webp') center 45%/cover no-repeat}
+.dd-warcraft-hero-scene{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#0c203199 0%,#0c1728a8 45%,#21151b99 100%),url('/images/covers/wow-world-map-blizzard.webp') center 45%/cover no-repeat}
 .dd-warcraft-hero-scene:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b131e 0%,transparent 60%),radial-gradient(ellipse at 50% 40%,#08101caa,transparent 70%)}
 .dd-warcraft-faction{position:absolute;top:0;bottom:0;width:42%;background-image:url('/images/games/wow1.webp');background-repeat:no-repeat;background-size:cover;opacity:.72}
 .dd-warcraft-faction.alliance{left:0;background-position:left center;filter:saturate(1.05) hue-rotate(7deg);mask-image:linear-gradient(90deg,#000 20%,transparent)}
@@ -807,6 +807,7 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
 .dd-dungeon-reference-footer[open]>summary:after,.dd-dungeon-player-notes[open]>summary:after{content:"▴"}
 .dd-dungeon-reference-footer>summary small{margin-left:auto;color:#91ab9d;font-weight:400;font-size:12px}
 .dd-dungeon-reference-footer p,.dd-dungeon-player-notes p{font-size:12px;line-height:1.65;margin:8px 0;color:#b2c6ba}
+.dd-dungeon-reference-footer{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}.dd-dungeon-reference-footer>span{display:inline-flex;gap:8px;align-items:center;color:#c0d4c7;font-weight:600}.dd-dungeon-reference-footer>a{display:inline-flex;gap:5px;align-items:center;min-height:28px;color:#a2cbb4}
 .dd-dungeon-reference-group{border-top:1px solid #344a42;margin-top:8px;padding-top:8px}
 .dd-dungeon-reference-group>div{display:flex;flex-wrap:wrap;gap:6px 14px;padding:7px 0}.dd-dungeon-reference-group a{display:inline-flex;gap:5px;align-items:center;color:#a2cbb4;font-size:12px;overflow-wrap:anywhere}
 .dd-dungeon-player-notes h4{display:flex;align-items:center;gap:7px;color:#e5d2a4;font-weight:650;font-size:13px;margin:6px 0}.dd-dungeon-player-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:10px}.dd-dungeon-player-body>p{grid-column:1/-1}.dd-dungeon-item-effect{display:block;color:#a9cdb5!important;font-size:12px;line-height:1.5;margin-top:4px}

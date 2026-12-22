@@ -13,7 +13,7 @@ This is not a verified ranking of every specialization. Abilities, encounters an
 
 ## What does the level 60 population tell us?
 
-Our December 2 AOTC snapshot tracked 475,268 max-level characters. Paladin led with 68,262, followed by Druid (61,574) and Warrior (59,001). These figures describe a potential player pool, not actual raid roles or success.
+The December 2 community census tracked 475,268 max-level characters. Paladin led with 68,262, followed by Druid (61,574) and Warrior (59,001). These figures describe a potential player pool, not actual raid roles or success.
 
 ## What should raid analysis measure?
 
@@ -29,10 +29,9 @@ Prepare a character suited to your role and group. After raids open, this framew
 
 ## Sources and related analysis
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [December 2 class statistics](/en/games/wow-forever-class-population-december-2026)
 - [WoW Forever 1–60: Which classes offer easier leveling?](/en/games/wow-forever-leveling-class-analysis)
 - [Best WoW Forever classes for casual players](/en/games/wow-forever-casual-class-analysis)
 - [Which hybrid class is best in WoW Forever?](/en/games/wow-forever-hybrid-class-comparison)
-- [Cover image source](https://www.alza.cz/world-of-warcraft-classic-info)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303009)

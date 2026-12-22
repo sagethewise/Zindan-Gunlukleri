@@ -150,7 +150,4 @@ At level 70, review Fury sustain, life, armor and resistances. Then follow the [
 
 Good loot in Sanctuary!
 
-## Sources
-
-- [Cliptis / Mobalytics – Whirlwind Leveling](https://mobalytics.gg/diablo-4/builds/barbarian-whirlwind-leveling-barb)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/23938288)

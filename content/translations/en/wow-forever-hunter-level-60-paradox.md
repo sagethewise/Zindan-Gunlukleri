@@ -1,6 +1,6 @@
 Hunter appeals to a broad audience in WoW Forever. Exploring with pets and questing at your own pace may help explain that appeal. The census, however, shows an intriguing difference.
 
-**Snapshot: December 2, 2026; AOTC live census.**
+**Snapshot: December 2, 2026; live community census.**
 
 ## Hunter in different rankings
 
@@ -36,10 +36,6 @@ For us at Dungeon Diaries, the appeal of playing a Hunter goes beyond speed. Col
 - [WoW Forever class population: the first month and level 60](/en/games/wow-forever-class-population-december-2026)
 - [WoW Forever: Are Rogue, Mage and Warlock falling behind?](/en/games/wow-forever-rogue-mage-warlock-analysis)
 
-
 ## Sources
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [WoW Builds Forever — Leveling class assessment (12 Nov)](https://wowbuildsforever.com/leveling/best-class)
-- [Reddit — Reroll discussion (23 Nov)](https://www.reddit.com/r/wowforever/comments/1y3vhwv/how_many_of_you_have_rerolled/)
-- [Cover artwork](https://www.buffed.de/World-of-Warcraft-Spiel-42971/Specials/WoW-Classic-Schwarzer-Tag-fuer-Sauercrowd-Gilde-verliert-mehrere-Highlevel-Chars-1491300/)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

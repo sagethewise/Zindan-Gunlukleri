@@ -9,7 +9,3 @@ New subclass options, feats, Battle Master maneuvers and the goblin species ente
 Not all expansion material is automatically approved. Check the rules for your particular campaign before joining a session.
 
 An exciting bridge between Azeroth and tabletop roleplaying.
-
-## Sources
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2279-organized-play-update-dungeons-dragons-world-of)

@@ -59,15 +59,13 @@ Her mesleğe özel 1–300 aşama planını aç. Bunlar ilk sürüm hazırlık r
 
 ## Rogue sınıf becerisi
 
-[Lockpicking 1–300](/oyun/wow-forever-lockpicking-guide)
+[Lockpicking 1–300](/oyun/wow-forever-lockpicking-guide) · [Poisons 1–300](/oyun/wow-forever-poisons-guide)
 
 ## Kaynaklar
 
 - [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
 - [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
 
-
-- [Zockify: Forever Professions](https://www.zockify.com/forever/professions/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
 Bilgi kontrolü: 6 Aralık 2026. Bu rehber oyun içi kişisel test veya canlı AH hesabı değildir.

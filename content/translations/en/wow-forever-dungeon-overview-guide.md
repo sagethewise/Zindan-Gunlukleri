@@ -40,7 +40,4 @@ Finish the final-boss objectives in Novice, Experienced and Master Spelunker gro
 
 ## Sources
 
-- [RaidDex: Dungeon guide](https://raiddex.com/en/wow-forever/guides/dungeon-guide)
 - [Blizzard: November 20 hotfixes](https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-13-2026)
-- [Forever Outpost: Guide updates](https://www.wofwforever.com/en/updates/)
-- [Forever Guides: Dungeon rules](https://theforeverguides.com/dungeons/group-finder/)

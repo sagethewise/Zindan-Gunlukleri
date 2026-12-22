@@ -25,6 +25,4 @@ Plan around the shorter first lockout, assign encounter priorities and complete 
 ## Sources
 
 - [Blizzard — Raid launch and reset schedule](https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9)
-- [Archon — Raid podcast](https://www.archon.gg/wow-forever/articles/news/wow-forever-podcast-raiding)
-- [Legends of Azeroth — Episode 9](https://legendsofazeroth.com/podcast/wow-forever-podcast-episode-9-get-ready-for-raiding)
 - [Cover image source (illustration, not necessarily footage from the new patch or raid)](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

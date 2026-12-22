@@ -29,10 +29,9 @@ Try Druid for flexible exploration, Paladin for defense and Shaman for elemental
 
 ## Sources and related analysis
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [December 2 class statistics](/en/games/wow-forever-class-population-december-2026)
 - [WoW Forever 1–60: Which classes offer easier leveling?](/en/games/wow-forever-leveling-class-analysis)
 - [Best WoW Forever classes for casual players](/en/games/wow-forever-casual-class-analysis)
 - [WoW Forever endgame: pre-raid tank, healer and DPS outlook](/en/games/wow-forever-endgame-class-outlook)
-- [Cover image source](https://us.millenium.gg/guide/2196.html)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

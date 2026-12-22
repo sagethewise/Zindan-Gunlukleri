@@ -15,7 +15,3 @@ category: "Diablo"
 ## Build açısından önemi
 
 Seal of the Diamond Mind hedefleyen oyuncuların endgame planlarını garanti bir düşüş süresine bağlamaması gerekiyor. Forumlardaki bireysel deneyimler kesin olasılık hesabı değildir. Mevcut rehberlerde alternatif ekipman seçeneklerini korumak önemli.
-
-## Kaynak
-
-[Duyuru / kaynak](https://www.bluetracker.gg/diablo4/topic/us-en/273990-seal-of-the-diamond-mind-issue/)

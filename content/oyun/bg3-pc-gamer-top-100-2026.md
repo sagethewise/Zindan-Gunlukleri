@@ -24,7 +24,3 @@ category: "BG3"
 ## Neden hâlâ dönüyoruz?
 
 Bizim için BG3'ün en cazip yanı, aynı maceranın farklı karakterlerle veya iki kişi oynandığında bambaşka bir hikâyeye dönüşebilmesi. Bu liste bir satış sıralaması değil, PC Gamer'ın editoryal tercihi; yine de oyunun kalıcı etkisine güzel bir örnek.
-
-## Kaynaklar
-
-- [PC Gamer](https://www.pcgamer.com/games/the-top-100-pc-games-2026/)

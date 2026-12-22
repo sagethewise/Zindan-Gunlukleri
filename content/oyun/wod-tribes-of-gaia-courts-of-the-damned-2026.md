@@ -19,7 +19,3 @@ Month of Darkness etkinliğinin 20. gününde iki yeni fiziksel kaynak kitabın�
 İlk kitap Garou topluluklarına, ikincisi vampir toplumu ve güç ilişkilerine ilgi duyan gruplar için yeni materyal sunuyor. Bu kitaplar Renegade'in mevcut WoD yayıncılık döneminin son ürünleri arasında yer alıyor.
 
 Yeni V6 alfasıyla karıştırmayın: Vampire kitabı mevcut edisyon çizgisinin bir parçası.
-
-## Kaynaklar
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/month-of-darkness-2026-day-20)

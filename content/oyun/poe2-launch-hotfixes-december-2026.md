@@ -15,8 +15,3 @@ Path of Exile 2, 11 Aralık'ta 1.0 sürümüne geçti. 13 Aralık tarihli yama a
 ## Oyuncular neye dikkat etmeli?
 
 Güncel istemciyle giriş yapmak ve devam eden sorunları resmi GGG kanallarına bildirmek önemli. Bu haber seçili düzeltmeleri özetliyor; tüm yedi hotfix'in eksiksiz listesi değildir. Resmi forum metinlerini doğrudan açamadığımız için beceri hasarı yüzdeleri vermiyoruz.
-
-## Kaynaklar
-
-- [Kaynak](https://poepatchnotes.com/poe2)
-- [Ek kaynak](https://poexile.com/news/2026-12-12-official-live-updates-hotfixes/)

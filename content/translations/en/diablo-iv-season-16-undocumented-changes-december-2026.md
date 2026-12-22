@@ -21,7 +21,5 @@ We will base guide changes on official notes and live tests, not publish unverif
 
 ## Sources
 
-- [Community tracking — December 3](https://diablo4.evergamer.com/season-16-changes-not-in-the-patch-notes)
-- [Player discussion — undocumented changes](https://www.reddit.com/r/diablo4/comments/1ybh5ob/biggest_undocumented_changes_in_season_16/)
 - [Blizzard — Patch 3.3.0](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
-- [Cover image source (illustration, not necessarily footage from the new patch or raid)](https://dotesports.com/diablo/news/diablo-4-season-4-blood-maiden-anidia)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24316979)

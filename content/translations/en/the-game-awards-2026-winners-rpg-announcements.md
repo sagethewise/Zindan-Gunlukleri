@@ -37,10 +37,3 @@ Tales of the Abyss is also returning in a modern reimagining planned for 2027, o
 ## The Dungeon Diaries perspective
 
 The awards reflect the achievements of 2026, while the trailers shape expectations for 2027 and 2028. The Witcher IV and KOTOR Remake are at the top of our watchlist, with Soulframe also interesting from a shared exploration perspective. Announced release windows remain subject to change.
-
-## Sources
-
-- [The Game Awards – official broadcast](https://www.youtube.com/watch?v=2BzzL39yxYU)
-- [Epic Games Store – winners](https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list?lang=fi)
-- [PlayStation Blog – announcement roundup](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
-- [VGC – announcement roundup](https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/)

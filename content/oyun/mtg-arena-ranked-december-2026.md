@@ -27,7 +27,3 @@ Gold seviyesinden itibaren Command Subadjunct, Platinum'dan itibaren Engineered 
 ## Rekabet ve draft
 
 Mythic ilk 250 oyuncu bir sonraki ayın Qualifier Weekend'ine katılmaya hak kazanabilir. Aralık Premier Draft programında Kaldheim, Phyrexia: All Will Be One, Dominaria ve Wilds of Eldraine dönüşümlü olarak yer alıyor. Tam takvim için resmî sayfayı kontrol et.
-
-## Kaynaklar
-
-- [Wizards of the Coast](https://magic.wizards.com/en/news/mtg-arena/ranked-season)

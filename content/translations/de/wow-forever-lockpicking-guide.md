@@ -44,7 +44,7 @@ Bei früh grauen Übungskisten zuerst das Limit prüfen. Ohne Fortschritt einen 
 
 ## 250–300 und Dungeontüren
 
-Angaben zu den Schlössern in Blackrock Depths widersprechen sich (Shadowforge Lock bis 265, andere Türen ab 280). BRD ist daher keine garantierte Route bis 300. Heavy Junkboxes und Scarlet Footlockers in Tyr's Hand nutzen; Elitegegner beachten. Zum Üben Pick Lock statt Shadowforge Key nutzen und Fertigkeitsanstiege prüfen. Stündliches Instanzlimit beachten. [Blackrock-Depths-Guide](/de/spiele/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+Die Schwellen der Schlösser in Blackrock Depths stehen noch nicht fest (ungefähr Shadowforge Lock bis 265, andere Türen ab 280). BRD ist daher keine garantierte Route bis 300. Heavy Junkboxes und Scarlet Footlockers in Tyr's Hand nutzen; Elitegegner beachten. Zum Üben Pick Lock statt Shadowforge Key nutzen und Fertigkeitsanstiege prüfen. Stündliches Instanzlimit beachten. [Blackrock-Depths-Guide](/de/spiele/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
 
 ## Junkbox- und Lockbox-Anforderungen
 
@@ -68,11 +68,3 @@ Junkboxes stammen aus Pick Pocket, Lockboxes aus normaler Beute. Die Classic-kom
 Die andere Person legt die Kiste in das nicht handelbare Feld des Handelsfensters. Pick Lock anwenden und den Handel abschließen. Der Besitz muss nicht wechseln. Passende Schlösser können Fertigkeitspunkte geben.
 
 [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Legacy](/de/spiele/wow-forever-legacy-system-guide#legacy-calculator)
-
-## Quellen
-
-- [Zockify — Lockpicking](https://www.zockify.com/forever/rogue/lockpicking/)
-- [Warcraft Tavern — Lockpicking](https://www.warcrafttavern.com/forever/guides/lockpicking/)
-- [Kickegg — Footlocker and box reference](https://wowforever.kickegg.net/articles/forever-rogue-lockpicking-guide)
-- [WoW Professions — Lockpicking](https://www.wow-professions.com/forever/lockpicking-leveling-guide)
-- [Wowhead — Classic lockpicking reference](https://www.wowhead.com/classic/guide/classic-pickpocketing-and-lockpicking)

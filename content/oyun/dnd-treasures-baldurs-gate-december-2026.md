@@ -15,7 +15,3 @@ D&D Beyond değişiklik günlüğü, 4 Aralık'ta Treasures of Baldur’s Gate i
 ## Masaüstü maceraları için
 
 Bu iki ekleme, Baldur’s Gate çevresinde masaüstü oyunlarına yeni materyal arayan grupların ilgisini çekebilir. İçerik erişimi ve kullanım şartları için ilgili D&D Beyond kayıtlarını kontrol etmek gerekiyor; bunlar Baldur’s Gate 3 video oyunu için bir yama değildir.
-
-## Kaynak
-
-[Duyuru / kaynak](https://www.dndbeyond.com/changelog)

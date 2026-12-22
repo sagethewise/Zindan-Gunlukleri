@@ -22,9 +22,3 @@ Path of Exile 2'de karakter geliştirirken hasar kadar hayatta kalma da önemli.
 ## Ne zaman geliyor?
 
 GGG'nin açıklamasına göre özellik **11 Aralık 2026 (PST)** tarihinde planlanan tam sürümle gelecek. Bu bir ön duyuru; özellik henüz canlıya geçmiş kabul edilmemeli.
-
-[Death Recap'in resmî tanıtım videosunu izle](https://www.youtube.com/watch?v=mqC-WetT0Yo).
-
-## Kaynaklar
-
-- [Grinding Gear Games — Path of Exile 2 Full Release: Death Recap](https://www.pathofexile.com/forum/view-thread/4021629)

@@ -5,7 +5,7 @@ updatedAt: "2026-12-09"
 patchHistory:
   - {"patch":"3.3.0","date":"2026-12-01","kind":"rebalanced","summary":{"tr":"Erken Incinerate artık maksimum Intensity bonusunu kanal sonrasında 4 saniye korur; iyileştirme yalnızca Injured iken, kanal sırasında %15 hasar azaltma vardır. Teleport Movement Speed geliştirmesi Unstoppable verir. Inferno Pull temel beceriye taşındı; eski upgrade %20 hasar verir. Static Field için doğrudan hasar değişimi belirtilmedi.","en":"Early Incinerate retains maximum Intensity for 4 seconds after channeling; healing is restricted to Injured and channeling grants 15% damage reduction. Teleport Movement Speed upgrade grants Unstoppable. Inferno Pull is baseline; the former upgrade grants 20% damage. No direct Static Field damage change is listed.","de":"Incinerate behält maximale Intensity nach dem Kanalisieren 4 Sekunden; Heilung nur bei Injured, beim Kanalisieren 15 % Schadensreduktion. Teleport Movement Speed gewährt Unstoppable. Inferno Pull ist Basiseffekt; das alte Upgrade gibt 20 % Schaden. Keine direkte Static-Field-Schadensänderung angegeben."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
-summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
+summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune ve Mercenary seçimleri."
 tags: ["Diablo IV", "Season 16", "Sorcerer", "Leveling", "Static Field Blizzard"]
 slug: "sorcerer-static-field-blizzard-leveling-s16"
 coverImage: "/images/builds/sorcerer-static-field-blizzard-leveling-s16.webp"
@@ -14,22 +14,15 @@ category: "Diablo IV"
 
 ## Build özeti
 
-Blizzard: Static Field yeteneği açıldığında Shock ve Lightning odaklı alansal hasara geçilir. Mobalytics Incinerate/Hydra başlangıcını, D4Guides Fireball başlangıcını öneriyor.
+Blizzard: Static Field yeteneği açıldığında Shock ve Lightning odaklı alansal hasara geçilir. Başlangıçta Incinerate/Hydra veya Fireball ile ilerleyebilirsin.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Mana
+> Season 16 · Level 1–70 · S Tier · Mana
 
 | Class | Skill | Resource |
 |---|---|---|
 | Sorcerer | Static Field Blizzard | Mana |
 
-## Kaynak karşılaştırması
-
-|  | Mobalytics | D4Guides |
-|---|---|---|
-| Ana yetenekler | Fire Bolt / Blizzard: Static Field / Ice Armor / Frost Nova / Teleport / Unstable Currents | Blizzard: Static Field / Hydra / Familiar / Inferno / Teleport / Ice Armor |
-| Class | Frozen Orb enchantment / Shock | Fireball enchantment / Shock |
-
-D4Guides 38. seviyede Static Field açılımı veriyor; yaklaşık 30 önerisi kesin eşik değil. Ana ekipman tablosu Season 14 önbelleği, alternatif güncel Season 16. Eski FAQ Rune verileri kullanılmadı.
+Static Field 38. seviyede açılır; o zamana kadar ateş kurulumuyla ilerle.
 
 ## Artıları ve eksileri
 
@@ -39,7 +32,7 @@ D4Guides 38. seviyede Static Field açılımı veriyor; yaklaşık 30 önerisi k
 
 ## Skill Bar ve sınıf mekaniği
 
-| Mobalytics | D4Guides |
+| Ana kurulum | Alternatif kurulum |
 |---|---|
 | Fire Bolt | Blizzard: Static Field |
 | Blizzard: Static Field | Hydra |
@@ -52,7 +45,7 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 
 ## Skill Leveling Path
 
-| Seviye | Mobalytics | D4Guides |
+| Seviye | Ana kurulum | Alternatif kurulum |
 |---|---|---|
 | 1–7 | Incinerate / Hydra (when available) | Frost Bolt → Fireball (3) → Ice Armor / Teleport (4) |
 | 8–14 | Incinerate / Hydra | Hydra / Familiar (8) → Blizzard (13) |
@@ -60,11 +53,11 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 | 26–38 | Static Field when unlocked | Blaze (34) / Frigid Hydra (36) / Static Field (38) |
 | 39–70 | Lightning / Frost Nova / Unstable Currents | Blizzard / Fireball enchantment / Ice Armor / Inferno |
 
-**Görülebilen rank hedefleri (tam puan sırası değil):** Mobalytics (cached): Blizzard 15 · Ice Armor 15 · Frost Nova 15 · Unstable Currents 15 · Fire Bolt 1 · Teleport 1 · Frozen Orb 1 (enchantment)
+**Görülebilen rank hedefleri (tam puan sırası değil):** Blizzard 15 · Ice Armor 15 · Frost Nova 15 · Unstable Currents 15 · Fire Bolt 1 · Teleport 1 · Frozen Orb 1 (enchantment)
 
 ## Ekipman ve Aspect dizilimi
 
-### Mobalytics – erişilebilir önbellek (güncel değil)
+### Ana kurulum (önceki bir sürümden, oyunda kontrol et)
 
 | Eşya yuvası | Aspect | Ne işe yarar? | Farm / Codex |
 |---|---|---|---|
@@ -78,7 +71,7 @@ Frozen Orb enchantment / Shock / Fireball enchantment / Shock
 | **Yüzük 2** | Aspect of Voracious Rage | Core Skill öldürmelerinden kaynak desteği; boss'ta sınırlı. | Hallowed Ossuary · Fractured Peaks |
 | **Silah** | Aspect of Splintering Energy | Shock hasarını güçlendirir; tekrar eden vuruşlarda bonus azalır. | Legendary → Codex |
 
-### D4Guides – Season 16 alternatif dizilim
+### Alternatif kurulum (Season 16)
 
 | Eşya yuvası | Aspect | Ne işe yarar? | Farm / Codex |
 |---|---|---|---|
@@ -116,19 +109,19 @@ Gem seçiminde Armor/Resistance ve kaynak açıklarına göre ilerle. Kesin Gem 
 
 ## Mercenary ve Reinforcement
 
-| Role | D4Guides |
+| Rol | Öneri |
 |---|---|
 | Primary | Subo – Wire Trap / Cover Fire |
 | Reinforcement | Aldkin – Field of Languish |
 | Trigger | Skill Cast |
 
-D4Guides açıklama metni esas alındı; Raheir/Raheir özetine güvenilmedi. İki rol farklı karakter olmalı.
+Primary ve Reinforcement farklı karakterler olmalı.
 
 ## Talisman ve Paragon
 
-Practiced Technique, deneyim ve mobilite için alternatif kaynak önerisi. Paragon hedeflerini yalnızca ilgili varyanta uygula.
+Practiced Technique, leveling sırasında deneyim ve mobilite için iyi bir seçenektir. Paragon hedeflerini seçtiğin kuruluma göre uygula.
 
-**D4Guides:** Static Surge → Enchantment Master → Frigid Fate → Ceaseless Conduit; Elementalist / Unleash
+**Paragon (alternatif kurulum):** Static Surge → Enchantment Master → Frigid Fate → Ceaseless Conduit; Elementalist / Unleash
 
 ## Oynanış rotasyonu
 
@@ -142,16 +135,10 @@ Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt i
 
 ## Level 70 ve Endgame
 
-70. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
+70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/sorcerer-blizzard)
+## Resmi bilgi ve son kontrol
 
-## Kaynaklar ve doğrulama
-
-- [Mobalytics – hellomischa](https://mobalytics.gg/diablo-4/builds/sorcerer-blizzard-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/sorcerer-blizzard-static-field-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://www.icy-veins.com/d4/guides/blizzard-sorcerer-leveling-build/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Editoryal preview · 2 Aralık 2026. Tam skill point sırası, Mythic hedefleri, kesin drop/Tempering/Gem değerleri ve oyun içi test tamamlanmadı. — = doğrulanmamış.
+Son kontrol: 2 Aralık 2026. Tam skill point sırası, Mythic hedefleri, kesin drop, Tempering ve Gem değerleri doğrulanmadı; rehber oyun içinde test edilmedi.

@@ -1,4 +1,4 @@
-**Snapshot: December 2, 2026.** A max-level share is not a completion time. We use the AOTC snapshot from our earlier article and distinguish it from our editorial assessment of class mechanics.
+**Snapshot: December 2, 2026.** A max-level share is not a completion time. We use the community census snapshot from our earlier article and distinguish it from our editorial assessment of class mechanics.
 
 ## Census and leveling trade-offs
 
@@ -35,10 +35,9 @@ Shaman leads the within-class census, while Paladin leads the absolute level 60 
 
 ## Sources and related analysis
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [December 2 class statistics](/en/games/wow-forever-class-population-december-2026)
 - [Best WoW Forever classes for casual players](/en/games/wow-forever-casual-class-analysis)
 - [Which hybrid class is best in WoW Forever?](/en/games/wow-forever-hybrid-class-comparison)
 - [WoW Forever endgame: pre-raid tank, healer and DPS outlook](/en/games/wow-forever-endgame-class-outlook)
-- [Cover image source](https://www.millenium.org/guide/361179.html)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

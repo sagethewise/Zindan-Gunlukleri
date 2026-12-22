@@ -15,7 +15,3 @@ Wizards'ın 7 Aralık Arena duyurusu, Aralık etkinlikleri ve ranked sezonuyla i
 ## Ranked oyuncuları için
 
 İlgili formatta sezon ödülü kazanmak için en az bir ranked karşılaşması oynamak gerekiyor. Sezon ödülleriyle kazanılan qualifier token'ları Arena gelen kutusuna gönderiliyor. Etkinliklerin tam tarihleri ve saat dilimleri için resmi takvimi kontrol edin; erişemediğimiz tarihleri burada kesinleştirmiyoruz.
-
-## Kaynaklar
-
-- [Kaynak](https://magic.wizards.com/en/news/mtg-arena/announcements-december-7-2026)

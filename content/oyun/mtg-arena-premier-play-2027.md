@@ -15,7 +15,3 @@ Wizards of the Coast, 11 Aralık duyurusunda 2027 Premier Play planını açıkl
 ## Rekabetçi oyuncular için
 
 Katılım koşullarını, formatları ve eleme tarihlerini resmi duyurulardan takip etmek gerekiyor. Yeni seri, bütün ranked oyuncularının otomatik olarak Pro Tour'a katılacağı anlamına gelmiyor. Aralık Qualifier Weekend sonrasında ek takvim ayrıntıları bekleniyor.
-
-## Kaynaklar
-
-- [Kaynak](https://www.magic.wizards.com/en/news/mtg-arena/premier-play-2027)
