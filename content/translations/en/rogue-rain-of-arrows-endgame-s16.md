@@ -14,69 +14,99 @@ Rain of Arrows Rogue uses an Ultimate as its main attack. **Beastfall Boots**, *
 
 ## How the build works
 
-The loop rests on three numbers: **225 Maximum Energy**, about **63% Cooldown Reduction** (Rain of Arrows drops to 15 seconds) and **25 ranks in Rain of Arrows**. The last one assumes a maximum-roll Aspect of Aftermath; a minimum roll needs 40 ranks. Poison Imbuement deals most of the damage, and Spellbound Steel brings in the other imbuements by itself.
+Aftermath returns Energy for each rank of Rain of Arrows; the goal is 200 Energy, and Beastfall Boots cover the other 25. The Sightless set triggers through Concealment and takes 6 seconds off the cooldown per cast. The Narrow Eye set triggers Puncture on its own.
+
+| Target | Minimum | Comfortable loop |
+|---|---|---|
+| Maximum Energy | 225 | 300 |
+| Rain of Arrows ranks | 26 | 30 |
+| Rain of Arrows cooldown | 21 s or less | 20 s or less |
+| Resource Regeneration | 15% or more | 20% or more |
+
+The minimum assumes a 7.0 roll on Aspect of Aftermath. The lowest roll needs 40 ranks.
 
 ## Skills and upgrades
 
-| Skill | Upgrades |
-|---|---|
-| **Rain of Arrows** | Cooldown |
-| **Poison Imbuement** | — |
-| **Shadow Step** | Artifice |
-| **Concealment** | — |
-| **Dark Shroud** | — |
-| **Smoke Grenade** | — |
+| Skill | Rank | Upgrades |
+|---|---|---|
+| **Rain of Arrows** | 15 | Crashing Waves, Cooldown, Ferocity |
+| **Concealment** | 15 | Calculation |
+| **Dark Shroud** | 15 | Shadow Dancer, Critical Strike, Consume Chance |
+| **Cold Imbuement** | 15 | Buffered Battery, Cooldown, Resolve |
+| **Puncture** | 1 | Blight Burst, Crowd Control, Pierce |
+| **Barrage** | 1 | Multishot, Energy Cost Reduction, Cast Speed |
 
-**Specialization:** Preparation. Bring Rain of Arrows to 25 ranks first; the table lists only the upgrades that define the build.
+**Specialization:** Preparation. **Skills off the bar (ranks):** Dash 1 (Echo).
 
 ## Rotation
 
-1. Shadow Step towards the pack.
-2. Use Poison Imbuement and Dark Shroud whenever they are ready.
-3. Trigger the Sightless set with Concealment.
-4. Throw Smoke Grenade at Elites and bosses.
-5. Cast Rain of Arrows back to back.
+1. Use Dark Shroud and Cold Imbuement whenever they are ready.
+2. Trigger the Sightless set with Concealment.
+3. Drop Rain of Arrows on the pack.
+4. Alternate Concealment and Rain of Arrows as the cooldown returns.
+5. Against scattered packs, keep your range instead of walking in.
 
-**Boss:** Throw Smoke Grenade first so its Critical Strike Chance bonus covers the whole storm. Reposition with Shadow Step instead of walking to keep your Inner Calm stacks.
+**Boss:** Place the storm where the boss will stand. Concealment also covers missing Critical Strike Chance, so cast it right before Rain of Arrows.
 
 ## Gear, affixes and tempers
 
-| Slot | Item or aspect | Affix priority |
-|---|---|---|
-| **Helm** | Cowl of the Nameless | Cooldown Reduction, Maximum Energy |
-| **Chest** | Aspect of Debilitating Toxins | Maximum Energy |
-| **Gloves** | Vehement Brawler's Aspect | Cooldown Reduction |
-| **Pants** | Shrouded Gift | — |
-| **Boots** | Beastfall Boots | Maximum Energy |
-| **Amulet** | Aspect of Inner Calm | Cooldown Reduction, Maximum Energy |
-| **Ring 1** | Aspect of Aftermath | Cooldown Reduction |
-| **Ring 2** | Aspect of Imitated Imbuement | Cooldown Reduction |
-| **One-hand weapon 1** | Etna's Lost Dagger | — |
-| **One-hand weapon 2** | Neurotoxic Aspect | — |
-| **Ranged weapon** | Crushing Aspect | — |
+| Slot | Item or aspect | Affix priority | Temper · Socket |
+|---|---|---|---|
+| **Helm** | Crown of Lucion | Dexterity, Resource Generation, Cooldown Reduction, Maximum Resource | Maximum Life · 2× Grand Emerald |
+| **Chest** | Aspect of Debilitating Toxins | Dexterity, Armor, Maximum Life, Maximum Resource | Maximum Life · Poc + Vex |
+| **Gloves** | Gladiator’s Triumph | Vulnerable Damage Multiplier, Critical Strike Chance, Critical Strike Damage Multiplier, Cooldown Reduction | Critical Strike Damage |
+| **Pants** | Shrouded Gift | Dexterity, Movement Speed, Maximum Life, Resistance to All Elements | Maximum Life · Zan + Que |
+| **Boots** | Beastfall Boots | Dexterity, Maximum Resource, Maximum Life, Movement Speed | Movement Speed |
+| **Amulet** | Ferocious Aspect | Ranks to All Skills, Critical Strike Chance, Vulnerable Damage Multiplier, Critical Strike Damage Multiplier | Cooldown Reduction · Grand Emerald |
+| **Ring 1** | Aspect of Aftermath | Vulnerable Damage Multiplier, Resource Generation, Critical Strike Damage Multiplier, Critical Strike Chance | Cooldown Reduction · Grand Ruby |
+| **Ring 2** | Aspect of the Expectant | Resource Generation, Vulnerable Damage Multiplier, Critical Strike Damage Multiplier, Critical Strike Chance | Cooldown Reduction · Grand Sapphire |
+| **Ranged weapon** | Aspect of Frozen Memories | Dexterity, Maximum Life, Critical Strike Damage Multiplier, Cold Damage Multiplier | Critical Strike Chance · 2× Grand Sapphire |
+| **One-hand weapon 1** | Etna’s Lost Dagger | Critical Strike Damage Multiplier, Ranks to Imbuement Skills, Dexterity, Maximum Life | Critical Strike Chance · Grand Sapphire |
+| **One-hand weapon 2** | Aspect of Imitated Imbuement | Dexterity, Maximum Life, Critical Strike Damage Multiplier, All Damage Multiplier | Critical Strike Chance · Grand Sapphire |
 
-The table shows the affixes you need for the breakpoints. On helm, gloves, rings and amulet, look for Cooldown Reduction both as an affix and as a Temper. Fill the rest with Maximum Life, resistances and Dexterity. Unique priority: Beastfall Boots, Etna’s Lost Dagger, Cowl of the Nameless, Shrouded Gift.
+Affixes are listed in order of priority.
+
+**Transfigure:** Amulet: Earthstriker’s Aspect.
+
+**Horadric affixes:** Chest: Legacy of the Sightless: Maximum Energy; Amulet: +1 Legacy of the Sightless; Ring 1, Ring 2: +1 Nilfur’s Narrow Eye; Ranged weapon: Legacy of the Sightless: Ranks to Ultimate Skills; One-hand weapon 2: Legacy of the Sightless: Ultimate Skill Damage.
+
+If you want more damage and do not need Shadow Step, High Velocity Aspect can replace Aftermath.
 
 ## Talisman and sets
 
-With Seal of the Diamond Mind, four pieces of Spellbound Steel and four of Legacy of the Sightless unlock both 5-piece bonuses; Horadric jewelry counts towards that number. Add Hellfire Torch and Stone of Jordan. Until you find the seal, cover Poison Resistance with charms and Emeralds.
+Fill the seal with these charms: 3× Legacy of the Sightless, 1× Nilfur’s Narrow Eye and Scoundrel’s Kiss, Hellfire Torch. Set pieces including Horadric jewelry: **Legacy of the Sightless: 4**; **Nilfur’s Narrow Eye: 3**. The final goal is to run both 5-piece bonuses with Seal of the Diamond Mind. Without that seal, complete five pieces of your main set first.
+
+## Runes and gems
+
+| Combination | What it does |
+|---|---|
+| **Poc + Vex** | You build Offering by spending your resource. When it triggers, all Skills gain +1 Rank for 10 seconds. |
+| **Zan + Que** | You build Offering by casting an Ultimate Skill. When it triggers, Earthen Bulwark grants a Barrier. |
 
 ## Paragon and glyph order
 
-Glyph priority: **Versatility → Ambush → Grenadier → Explosive → Canny**. On the boards, reach Legendary Nodes and glyph sockets first, then take Maximum Life and nearby damage nodes.
+| Order | Board | Glyph |
+|---|---|---|
+| 1 | Starter | Versatility |
+| 2 | Exploit Weakness | Combat |
+| 3 | Cheap Shot | Assassin |
+| 4 | No Witnesses | Devious |
+| 5 | Eldritch Bounty | Canny |
+
+On every board, reach the Legendary Node and the glyph socket first, then take nearby damage and Maximum Life nodes.
 
 ## Mercenaries
 
-**Subo** reveals enemies on the map with Seeker and keeps targets under the storm with Wire Trap and Cover Fire. **Aldkin** reinforces with the slow from Field of Languish.
+**Subo** is the main companion and pins enemies down from range. **Aldkin** reinforces with Field of Languish, which slows and weakens enemies.
 
 ## Next step
 
-Until the breakpoints are met, farming with [Flurry Dance of Knives](/en/games/rogue-flurry-dance-of-knives-endgame-s16) is easier; both builds share Spellbound Steel, Sightless and Etna’s Lost Dagger. For leveling, use [Dance of Knives](/en/games/rogue-dance-of-knives-leveling-s16).
+Until the breakpoints are met, farming with [Flurry Dance of Knives](/en/games/rogue-flurry-dance-of-knives-endgame-s16) is easier. For leveling, use [Dance of Knives](/en/games/rogue-dance-of-knives-leveling-s16).
 
 ## Common mistakes
 
-- Switching before you reach 225 Energy and the Cooldown Reduction target.
-- Assuming 25 ranks are enough with a low-roll Aftermath.
+- Switching before you reach 225 Energy and the cooldown target.
+- Assuming 26 ranks are enough with a low-roll Aftermath.
 - Using Concealment only to escape: the set bonus drops.
 
 ## Official patch notes

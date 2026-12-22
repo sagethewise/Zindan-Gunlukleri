@@ -29,6 +29,10 @@ Der Incinerate-Zauberer wird früh stark: Die Hauptfertigkeit kommt auf Stufe 3,
 
 **Enchantments:** Fireball auf Stufe 15, Fire Bolt auf Stufe 30.
 
+### Hydra-Variante
+
+Wenn neben dem Strahl noch etwas von selbst Schaden machen soll, ersetzt du Fire Bolt und Familiar durch **Spark** (Overcharged, Additional Hits) und **Hydra** (Bathed in Flame, Healing). Spark füllt Mana auf, Hydra steht seitlich neben der Gruppe, während du Incinerate kanalisierst, und Inferno hebst du für Elite-Gegner und Bosse auf. Als Enchantments passen hier **Familiar** und **Teleport**; Punkte gehen zuerst in Incinerate, dann in Inferno und Ice Armor. Bei der Waffe zählt der höchste Schaden, nicht ein geprägter Aspekt.
+
 ## Skill-Leveling-Pfad
 
 Die Tabelle zeigt, ab welcher Stufe eine Fertigkeit verfügbar ist. Übrige Punkte gehen in deine Hauptschadensfertigkeit.

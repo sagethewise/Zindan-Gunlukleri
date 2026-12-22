@@ -27,69 +27,99 @@ Rain of Arrows Rogue, bir Ultimate’ı ana saldırı gibi kullanır. **Beastfal
 
 ## Build nasıl çalışıyor?
 
-Döngü üç sayıya bağlıdır: **225 Maximum Energy**, yaklaşık **%63 Cooldown Reduction** (Rain of Arrows 15 saniyeye iner) ve **Rain of Arrows için 25 rank**. Son sayı, en yüksek değerli Aspect of Aftermath içindir; en düşük değerlide 40 rank gerekir. Hasarın büyük kısmını Poison Imbuement verir, Spellbound Steel ise öteki imbuement’ları da kendiliğinden devreye sokar.
+Aftermath, Rain of Arrows rank’in kadar Energy geri verir; hedef 200 Energy’dir, Beastfall Boots kalan 25’i tamamlar. Sightless seti Concealment ile tetiklenir ve her kullanımda bekleme süresinden 6 saniye düşürür. Narrow Eye seti Puncture’ı kendiliğinden devreye sokar.
+
+| Hedef | Başlangıç | Rahat döngü |
+|---|---|---|
+| Maximum Energy | 225 | 300 |
+| Rain of Arrows rank | 26 | 30 |
+| Rain of Arrows bekleme süresi | en çok 21 sn | en çok 20 sn |
+| Resource Regeneration | en az %15 | en az %20 |
+
+Başlangıç değerleri 7,0 değerinde bir Aspect of Aftermath içindir. En düşük değerde 40 rank gerekir.
 
 ## Yetenekler ve geliştirmeler
 
-| Yetenek | Geliştirmeler |
-|---|---|
-| **Rain of Arrows** | Cooldown |
-| **Poison Imbuement** | — |
-| **Shadow Step** | Artifice |
-| **Concealment** | — |
-| **Dark Shroud** | — |
-| **Smoke Grenade** | — |
+| Yetenek | Rank | Geliştirmeler |
+|---|---|---|
+| **Rain of Arrows** | 15 | Crashing Waves, Cooldown, Ferocity |
+| **Concealment** | 15 | Calculation |
+| **Dark Shroud** | 15 | Shadow Dancer, Critical Strike, Consume Chance |
+| **Cold Imbuement** | 15 | Buffered Battery, Cooldown, Resolve |
+| **Puncture** | 1 | Blight Burst, Crowd Control, Pierce |
+| **Barrage** | 1 | Multishot, Energy Cost Reduction, Cast Speed |
 
-**Uzmanlık:** Preparation. Önce Rain of Arrows’u 25 rank’e taşı; tabloda yalnızca build’i belirleyen geliştirmeler var.
+**Uzmanlık:** Preparation. **Barda olmayan yetenekler (rank):** Dash 1 (Echo).
 
 ## Rotasyon
 
-1. Shadow Step ile gruba yaklaş.
-2. Poison Imbuement ve Dark Shroud’u hazır oldukça kullan.
-3. Concealment ile Sightless setini tetikle.
-4. Elite ve boss’lara Smoke Grenade at.
-5. Rain of Arrows’u arka arkaya kullan.
+1. Dark Shroud ve Cold Imbuement’ı hazır oldukça kullan.
+2. Concealment ile Sightless setini tetikle.
+3. Rain of Arrows’u grubun üzerine bırak.
+4. Bekleme süresi döndükçe Concealment ve Rain of Arrows’u sırayla kullan.
+5. Dağınık gruplarda Dash yerine yürüyerek menzilini koru.
 
-**Boss:** Smoke Grenade’i önce at; Critical Strike Chance bonusu yağmurun tamamına işler. Yer değiştirirken yürüme, Shadow Step kullan: Inner Calm yükleri korunur.
+**Boss:** Fırtınayı boss’un duracağı yere bırak. Concealment, Critical Strike Chance eksiğini de kapatır; Rain of Arrows’tan hemen önce kullan.
 
 ## Ekipman, affix ve Temper
 
-| Yuva | Eşya veya Aspect | Affix önceliği |
-|---|---|---|
-| **Kask** | Cowl of the Nameless | Cooldown Reduction, Maximum Energy |
-| **Zırh** | Aspect of Debilitating Toxins | Maximum Energy |
-| **Eldiven** | Vehement Brawler's Aspect | Cooldown Reduction |
-| **Pantolon** | Shrouded Gift | — |
-| **Çizme** | Beastfall Boots | Maximum Energy |
-| **Kolye** | Aspect of Inner Calm | Cooldown Reduction, Maximum Energy |
-| **Yüzük 1** | Aspect of Aftermath | Cooldown Reduction |
-| **Yüzük 2** | Aspect of Imitated Imbuement | Cooldown Reduction |
-| **Tek el silah 1** | Etna's Lost Dagger | — |
-| **Tek el silah 2** | Neurotoxic Aspect | — |
-| **Menzilli silah** | Crushing Aspect | — |
+| Yuva | Eşya veya Aspect | Affix önceliği | Temper · Yuva taşı |
+|---|---|---|---|
+| **Kask** | Crown of Lucion | Dexterity, Resource Generation, Cooldown Reduction, Maximum Resource | Maximum Life · 2× Grand Emerald |
+| **Zırh** | Aspect of Debilitating Toxins | Dexterity, Armor, Maximum Life, Maximum Resource | Maximum Life · Poc + Vex |
+| **Eldiven** | Gladiator’s Triumph | Vulnerable Damage Multiplier, Critical Strike Chance, Critical Strike Damage Multiplier, Cooldown Reduction | Critical Strike Damage |
+| **Pantolon** | Shrouded Gift | Dexterity, Movement Speed, Maximum Life, Resistance to All Elements | Maximum Life · Zan + Que |
+| **Çizme** | Beastfall Boots | Dexterity, Maximum Resource, Maximum Life, Movement Speed | Movement Speed |
+| **Kolye** | Ferocious Aspect | Ranks to All Skills, Critical Strike Chance, Vulnerable Damage Multiplier, Critical Strike Damage Multiplier | Cooldown Reduction · Grand Emerald |
+| **Yüzük 1** | Aspect of Aftermath | Vulnerable Damage Multiplier, Resource Generation, Critical Strike Damage Multiplier, Critical Strike Chance | Cooldown Reduction · Grand Ruby |
+| **Yüzük 2** | Aspect of the Expectant | Resource Generation, Vulnerable Damage Multiplier, Critical Strike Damage Multiplier, Critical Strike Chance | Cooldown Reduction · Grand Sapphire |
+| **Menzilli silah** | Aspect of Frozen Memories | Dexterity, Maximum Life, Critical Strike Damage Multiplier, Cold Damage Multiplier | Critical Strike Chance · 2× Grand Sapphire |
+| **Tek el silah 1** | Etna’s Lost Dagger | Critical Strike Damage Multiplier, Ranks to Imbuement Skills, Dexterity, Maximum Life | Critical Strike Chance · Grand Sapphire |
+| **Tek el silah 2** | Aspect of Imitated Imbuement | Dexterity, Maximum Life, Critical Strike Damage Multiplier, All Damage Multiplier | Critical Strike Chance · Grand Sapphire |
 
-Tablo, eşikler için zorunlu affix’leri gösterir. Kask, eldiven, yüzük ve kolyede Cooldown Reduction’ı hem affix hem Temper olarak ara. Kalan yerleri Maximum Life, dirençler ve Dexterity ile doldur. Unique önceliği: Beastfall Boots, Etna’s Lost Dagger, Cowl of the Nameless, Shrouded Gift.
+Affix’ler öncelik sırasıyla yazılıdır.
+
+**Transfigure:** Kolye: Earthstriker’s Aspect.
+
+**Horadric affix’leri:** Zırh: Legacy of the Sightless: Maximum Energy; Kolye: +1 Legacy of the Sightless; Yüzük 1, Yüzük 2: +1 Nilfur’s Narrow Eye; Menzilli silah: Legacy of the Sightless: Ranks to Ultimate Skills; Tek el silah 2: Legacy of the Sightless: Ultimate Skill Damage.
+
+Fazla hasar istersen ve Shadow Step’e gerek duymuyorsan Aftermath yerine High Velocity Aspect kullanabilirsin.
 
 ## Talisman ve setler
 
-Seal of the Diamond Mind ile 4 Spellbound Steel ve 4 Legacy of the Sightless parçası, iki 5 parça bonusunu birden açar; Horadric takılar bu sayıya dahildir. Yanına Hellfire Torch ve Stone of Jordan koy. Seal’i bulana kadar Zehir direncini charm ve Emerald ile tamamla.
+Seal içine şu charm’ları yerleştir: 3× Legacy of the Sightless, 1× Nilfur’s Narrow Eye ve Scoundrel’s Kiss, Hellfire Torch. Horadric takılarla set parçası sayısı: **Legacy of the Sightless: 4**; **Nilfur’s Narrow Eye: 3**. Son hedef, Seal of the Diamond Mind ile iki setin 5 parça bonusunu birden açmaktır. Bu Seal yoksa önce ana setini beş parçaya tamamla.
+
+## Rune ve Gem
+
+| Kombinasyon | Ne yapar? |
+|---|---|
+| **Poc + Vex** | Kaynak harcamak Offering kazandırır. Dolduğunda bütün yeteneklere 10 saniye +1 Rank verir. |
+| **Zan + Que** | Ultimate kullanmak Offering kazandırır. Dolduğunda Earthen Bulwark bariyeri verir. |
 
 ## Paragon ve Glyph sırası
 
-Glyph önceliği: **Versatility → Ambush → Grenadier → Explosive → Canny**. Board’larda önce Legendary Node ve Glyph yuvalarına ulaş, sonra Maximum Life ve yakındaki hasar düğümlerini al.
+| Sıra | Board | Glyph |
+|---|---|---|
+| 1 | Starter | Versatility |
+| 2 | Exploit Weakness | Combat |
+| 3 | Cheap Shot | Assassin |
+| 4 | No Witnesses | Devious |
+| 5 | Eldritch Bounty | Canny |
+
+Her board’da önce Legendary Node ve Glyph yuvasına ulaş, sonra yakındaki hasar ve Maximum Life düğümlerini al.
 
 ## Mercenary
 
-**Subo** Seeker ile haritadaki düşmanları gösterir, Wire Trap ve Cover Fire ile hedefi ok yağmurunun altında tutar. **Aldkin** takviyede Field of Languish ile yavaşlatır.
+**Subo** ana yoldaş olarak düşmanları uzaktan sabitler. **Aldkin** takviyede Field of Languish ile düşmanları yavaşlatır ve zayıflatır.
 
 ## Sonraki adım
 
-Eşikler tamamlanana kadar [Flurry Dance of Knives](/oyun/rogue-flurry-dance-of-knives-endgame-s16) ile farm yapmak daha kolaydır; iki build Spellbound Steel, Sightless ve Etna’s Lost Dagger’ı paylaşır. Seviye için [Dance of Knives](/oyun/rogue-dance-of-knives-leveling-s16) kullan.
+Eşikler tamamlanana kadar [Flurry Dance of Knives](/oyun/rogue-flurry-dance-of-knives-endgame-s16) ile farm yapmak daha kolaydır. Seviye için [Dance of Knives](/oyun/rogue-dance-of-knives-leveling-s16) kullan.
 
 ## Sık yapılan hatalar
 
-- 225 Energy ve Cooldown Reduction eşiğinden önce geçmek.
-- Düşük değerli Aftermath ile 25 rank’i yeterli sanmak.
+- 225 Energy ve bekleme süresi hedefinden önce geçmek.
+- Düşük değerli Aftermath ile 26 rank’i yeterli sanmak.
 - Concealment’ı yalnızca kaçış için kullanmak: set bonusu kesilir.
 
 ## Resmi yama notları

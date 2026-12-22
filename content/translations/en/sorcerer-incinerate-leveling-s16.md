@@ -29,6 +29,10 @@ Incinerate Sorcerer gets strong early: you take the main skill at level 3 and fi
 
 **Enchantments:** Fireball at level 15, Fire Bolt at level 30.
 
+### Hydra variant
+
+If you want a source of damage that works next to the beam, replace Fire Bolt and Familiar with **Spark** (Overcharged, Additional Hits) and **Hydra** (Bathed in Flame, Healing). Spark refills Mana, Hydra goes to the side of the pack while you channel Incinerate, and Inferno is saved for Elites and bosses. Use **Familiar** and **Teleport** as Enchantments here, and put points into Incinerate first, then Inferno and Ice Armor. For your weapon, take the highest damage instead of imprinting an Aspect.
+
 ## Skill leveling path
 
 The table shows the level at which each skill opens. Put the points in between into your main damage skill.

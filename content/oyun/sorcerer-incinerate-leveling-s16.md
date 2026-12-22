@@ -42,6 +42,10 @@ Incinerate Sorcerer erken güçlenir: 3. seviyede ana yeteneğini alır, 25. sev
 
 **Enchantment:** 15. seviyede Fireball, 30. seviyede Fire Bolt.
 
+### Hydra varyantı
+
+Işının yanında kendi başına vuran bir kaynak istersen Fire Bolt ve Familiar yerine **Spark** (Overcharged, Additional Hits) ve **Hydra** (Bathed in Flame, Healing) kullan. Spark Mana doldurur, Hydra’yı düşmanın yanına bırakıp Incinerate ile kanal yaparsın, Inferno’yu elite ve boss’lara saklarsın. Bu düzende Enchantment olarak **Familiar** ve **Teleport** tak; puanları önce Incinerate, sonra Inferno ve Ice Armor’a ver. Silahta Aspect basmak yerine hasarı en yüksek olanı tak.
+
 ## Skill leveling yolu
 
 Tablo yeteneklerin açıldığı seviyeleri gösterir. Arada kalan puanları ana hasar yeteneğine ver.
