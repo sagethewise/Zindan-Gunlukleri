@@ -7,7 +7,7 @@ featured: false
 summary: "Uzaktan gölge yükleyen Rapid Fire: Dash ve Evade ile patlama, Sightless ve Spellbound setleri, ekipman."
 tags: ["Diablo IV", "Season 16", "Rogue", "Endgame", "A Tier", "Rapid Fire"]
 slug: "rogue-rapid-fire-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/rogue-rapid-fire-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -112,3 +112,5 @@ Tower’da üst katları hedefliyorsan [Rain of Arrows](/oyun/rogue-rain-of-arro
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/23938288)

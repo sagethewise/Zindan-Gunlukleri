@@ -7,7 +7,7 @@ featured: false
 summary: "Bütün Essence’ı tek atışta patlatan ruh: Astral Projection, Vengeful Sinew, Bone Storm ve Paragon."
 tags: ["Diablo IV", "Season 16", "Necromancer", "Endgame", "A Tier", "Bone Spirit"]
 slug: "necromancer-bone-spirit-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/necromancer-bone-spirit-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

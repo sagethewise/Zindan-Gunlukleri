@@ -7,7 +7,7 @@ featured: false
 summary: "Grubun ortasında durmadan sallanan çift silah: 100 Fury eşiği, Berserking, Shout’lar, ekipman ve Paragon."
 tags: ["Diablo IV", "Season 16", "Barbarian", "Endgame", "A Tier", "Double Swing"]
 slug: "barbarian-double-swing-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/barbarian-double-swing-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -117,3 +117,5 @@ Aynı setlerle daha hareketli oynamak için [Whirlwind](/oyun/barbarian-whirlwin
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24077223)

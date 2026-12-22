@@ -7,7 +7,7 @@ featured: false
 summary: "Mana ve Overpower ile büyüyen Meteor yağmuru: Starfall Coronet, setler, rotasyon ve Paragon."
 tags: ["Diablo IV", "Season 16", "Sorcerer", "Endgame", "S Tier", "Meteor"]
 slug: "sorcerer-meteor-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/sorcerer-meteor-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

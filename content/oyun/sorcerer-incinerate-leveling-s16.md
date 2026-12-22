@@ -7,7 +7,7 @@ featured: false
 summary: "1–70 Sorcerer: Incinerate ışını, 25. seviyede tamamlanan yetenek sırası, Enchantment ve Aspect’ler."
 tags: ["Diablo IV", "Season 16", "Sorcerer", "Leveling", "S Tier", "Incinerate"]
 slug: "sorcerer-incinerate-leveling-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/sorcerer-incinerate-leveling-s16.webp"
 category: "Diablo IV"
 ---
 

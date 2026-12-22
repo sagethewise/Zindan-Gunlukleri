@@ -104,3 +104,5 @@ Mehr Bewegung bietet [Whirlwind](/de/spiele/barbarian-whirlwind-endgame-s16), fÃ
 ## Offizielle Patchnotes
 
 - [Blizzard â€“ Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24077223)

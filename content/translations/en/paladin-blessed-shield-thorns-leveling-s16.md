@@ -111,3 +111,5 @@ At level 70, keep most of your skill tree and move to the set and gear from the 
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24244399)

@@ -7,7 +7,7 @@ featured: false
 summary: "Hareket ederken etrafında dönen küreler: yetenekler, ekipman, Paragon ve endgame geçişi."
 tags: ["Diablo IV", "Season 16", "Sorcerer", "Endgame", "S Tier", "Ball Lightning"]
 slug: "sorcerer-ball-lightning-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/sorcerer-ball-lightning-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

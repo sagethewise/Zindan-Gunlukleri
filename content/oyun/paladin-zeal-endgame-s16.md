@@ -7,7 +7,7 @@ featured: false
 summary: "Life harcayan hızlı kılıç: Red Sermon, Death or Glory, Zealot Oath, Dauntless Faith ve Paragon."
 tags: ["Diablo IV", "Season 16", "Paladin", "Endgame", "A Tier", "Zeal"]
 slug: "paladin-zeal-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/paladin-zeal-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -114,3 +114,5 @@ Daha güvenli bir tek hedef build’i için [Divine Lance](/oyun/paladin-divine-
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24244399)

@@ -98,3 +98,5 @@ For the same Thorns idea from range, switch to [Blessed Shield Thorns](/en/games
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24247511)

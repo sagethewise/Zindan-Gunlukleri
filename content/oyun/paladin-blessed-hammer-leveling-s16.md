@@ -5,7 +5,7 @@ featured: false
 summary: "1–70 Paladin: çevrende dönen çekiçler, Arbiter formu, Disciple Oath, ekipman ve endgame seçimi."
 tags: ["Diablo IV", "Season 16", "Paladin", "Leveling", "A Tier", "Blessed Hammer"]
 slug: "paladin-blessed-hammer-leveling-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/paladin-blessed-hammer-leveling-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -103,3 +103,5 @@ Hammerdin endgame’de bu sezon geride kalıyor. 70. seviyede [Blessed Shield Th
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24244399)

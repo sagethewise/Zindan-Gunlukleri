@@ -107,3 +107,5 @@ Während du die Schwellen sammelst, farmst du mit [Shadow Dance of Knives](/de/s
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/23938288)

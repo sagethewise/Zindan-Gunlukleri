@@ -7,7 +7,7 @@ featured: false
 summary: "Patlayan cesetler: Shrapnel, Howl from Below, ceset üretimi, Desecration ve Rathma setleri, Paragon."
 tags: ["Diablo IV", "Season 16", "Necromancer", "Endgame", "A Tier", "Corpse Explosion"]
 slug: "necromancer-corpse-explosion-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/necromancer-corpse-explosion-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

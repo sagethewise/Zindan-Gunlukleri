@@ -102,3 +102,5 @@ Mit dem Großteil dieser Ausrüstung kannst du zu [Double Swing](/de/spiele/barb
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24077223)

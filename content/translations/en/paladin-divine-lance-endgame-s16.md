@@ -102,3 +102,5 @@ With the same sets, [Advance](/en/games/paladin-advance-endgame-s16) plays more 
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24244399)

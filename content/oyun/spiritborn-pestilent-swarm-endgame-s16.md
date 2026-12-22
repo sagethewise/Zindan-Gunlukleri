@@ -7,7 +7,7 @@ featured: false
 summary: "Çevrende uçuşan zehir sürüsü: Counterattack of the Swarm, Ring of Writhing Moon, Ferocity eşiği ve Paragon."
 tags: ["Diablo IV", "Season 16", "Spiritborn", "Endgame", "A Tier", "Pestilent Swarm"]
 slug: "spiritborn-pestilent-swarm-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/spiritborn-pestilent-swarm-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

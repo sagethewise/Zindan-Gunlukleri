@@ -5,7 +5,7 @@ featured: false
 summary: "1–70 Warlock: Dread Claws, Rampage ve Metamorphosis ile seviye sırası, Aspect’ler ve endgame geçişi."
 tags: ["Diablo IV", "Season 16", "Warlock", "Leveling", "S Tier", "Dread Claws"]
 slug: "warlock-dread-claws-leveling-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/warlock-dread-claws-leveling-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -123,3 +123,5 @@ Practiced Technique setini kullan: 2 parça Attack Speed ve Movement Speed, 3 pa
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267728)

@@ -98,3 +98,5 @@ Dieselbe Thorns-Idee aus der Distanz bietet [Blessed Shield Thorns](/de/spiele/p
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24247511)

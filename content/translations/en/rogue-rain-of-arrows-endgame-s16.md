@@ -112,3 +112,5 @@ Until the breakpoints are met, farming with [Flurry Dance of Knives](/en/games/r
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24077223)

@@ -5,7 +5,7 @@ featured: false
 summary: "1–70 Spiritborn: Gorilla, Thorns ve bariyerle dayanıklı leveling; seviye sırası, Aspect’ler ve Rune."
 tags: ["Diablo IV", "Season 16", "Spiritborn", "Leveling", "S Tier", "Rock Splitter"]
 slug: "spiritborn-rock-splitter-leveling-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/spiritborn-rock-splitter-leveling-s16.webp"
 category: "Diablo IV"
 ---
 

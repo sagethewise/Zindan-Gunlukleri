@@ -97,3 +97,5 @@ Leiste und Paragon bleiben gleich; dazu kommen Seal of the Diamond Mind, Hellfir
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24267728)

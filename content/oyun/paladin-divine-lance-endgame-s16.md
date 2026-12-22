@@ -7,7 +7,7 @@ featured: false
 summary: "Matkap gibi saplanan mızrak: Zealous Joust, Zealot Oath, iki Aura, Arcadia ve Paragon."
 tags: ["Diablo IV", "Season 16", "Paladin", "Endgame", "A Tier", "Divine Lance"]
 slug: "paladin-divine-lance-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/paladin-divine-lance-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -115,3 +115,5 @@ Aynı setlerle daha hareketli bir oyun için [Advance](/oyun/paladin-advance-end
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24244399)

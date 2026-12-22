@@ -7,7 +7,7 @@ featured: false
 summary: "Arch-Mage ordusu: The Undercrown, The Hand of Naz, Singularity, Rathma ve Black Shroud setleri."
 tags: ["Diablo IV", "Season 16", "Necromancer", "Endgame", "A Tier", "Minion"]
 slug: "necromancer-minion-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/necromancer-minion-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -112,3 +112,5 @@ Tek dev bir minion istersen [Golem](/oyun/necromancer-golem-endgame-s16) The Und
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/23816540)

@@ -7,7 +7,7 @@ featured: false
 summary: "Çevrende dönen bıçak kanatlar: Flock of Feathers, Ferocity, Rezoka’s Rage, Harmony of Ebewaka ve Paragon."
 tags: ["Diablo IV", "Season 16", "Spiritborn", "Endgame", "A Tier", "Razor Wings"]
 slug: "spiritborn-razor-wings-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/spiritborn-razor-wings-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

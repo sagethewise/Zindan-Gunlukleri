@@ -100,3 +100,5 @@ For the highest tiers, [Leap Trample](/en/games/druid-leap-trample-endgame-s16) 
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/23189677)

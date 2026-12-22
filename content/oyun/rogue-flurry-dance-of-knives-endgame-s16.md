@@ -5,7 +5,7 @@ featured: false
 summary: "Zehirli bıçaklar ve gölge klonları: Flurry, Dance of Knives, Spellbound Steel, ekipman ve Paragon."
 tags: ["Diablo IV", "Season 16", "Rogue", "Endgame", "S Tier", "Flurry Dance of Knives"]
 slug: "rogue-flurry-dance-of-knives-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/rogue-flurry-dance-of-knives-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

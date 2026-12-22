@@ -7,7 +7,7 @@ featured: false
 summary: "Overpower ile patlayan zincirler: Valloch, sigil sırası, Horazon seti, ekipman ve Paragon."
 tags: ["Diablo IV", "Season 16", "Warlock", "Endgame", "S Tier", "Umbral Chains"]
 slug: "warlock-umbral-chains-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/warlock-umbral-chains-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -110,3 +110,5 @@ Yetenek barını ve Paragon’u değiştirmeden Seal of the Diamond Mind, Hellfi
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267728)

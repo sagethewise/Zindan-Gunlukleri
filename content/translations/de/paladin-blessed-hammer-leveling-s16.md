@@ -92,3 +92,5 @@ Im Endgame fällt der Hammerdin diese Saison zurück. Wechsle auf Stufe 70 zu [B
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24244399)

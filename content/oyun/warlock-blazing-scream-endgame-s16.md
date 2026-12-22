@@ -7,7 +7,7 @@ featured: false
 summary: "Çevrende dönen alevli kafatası: Orbital Scream, Elegy, Temerity, Demonform, Abaddon seti ve Paragon."
 tags: ["Diablo IV", "Season 16", "Warlock", "Endgame", "A Tier", "Blazing Scream"]
 slug: "warlock-blazing-scream-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/warlock-blazing-scream-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

@@ -95,3 +95,5 @@ Im Endgame stärken Seal of the Diamond Mind und Hellfire Torch beide Sets. Neu 
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24244399)

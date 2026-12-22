@@ -7,7 +7,7 @@ featured: false
 summary: "Evade ile tüy bırak, ateş fırtınasını taşı: Sunbird’s Gorget, Eagle, setler, rotasyon ve Paragon."
 tags: ["Diablo IV", "Season 16", "Spiritborn", "Endgame", "S Tier", "Evade"]
 slug: "spiritborn-evade-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/spiritborn-evade-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -108,3 +108,5 @@ Seal of the Diamond Mind set gereksinimini düşürür; Hellfire Torch ile hem R
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24128995)

@@ -97,3 +97,5 @@ Seal of the Diamond Mind ermöglicht zwei 5-Teile-Boni; danach wird jedes legend
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24267728)

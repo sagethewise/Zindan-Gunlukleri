@@ -112,3 +112,5 @@ At level 70, once you find Litany of Sable and Footfalls of the Waning World, mo
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24267728)

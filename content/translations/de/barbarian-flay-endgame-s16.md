@@ -95,3 +95,5 @@ Im Endgame ersetzt Shattered Vow Arioc’s Needle, und Seal of the Diamond Mind 
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24292852)

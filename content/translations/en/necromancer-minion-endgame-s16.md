@@ -99,3 +99,5 @@ If you prefer one giant minion, [Golem](/en/games/necromancer-golem-endgame-s16)
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/23816540)

@@ -7,7 +7,7 @@ featured: false
 summary: "Arka arkaya atılan ok yağmuru: Aftermath eşikleri, Energy ve bekleme süresi hedefleri, setler ve Glyph sırası."
 tags: ["Diablo IV", "Season 16", "Rogue", "Endgame", "S Tier", "Rain of Arrows"]
 slug: "rogue-rain-of-arrows-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/rogue-rain-of-arrows-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -125,3 +125,5 @@ Eşikler tamamlanana kadar [Flurry Dance of Knives](/oyun/rogue-flurry-dance-of-
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24077223)

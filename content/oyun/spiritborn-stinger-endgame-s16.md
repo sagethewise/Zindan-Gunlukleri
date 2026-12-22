@@ -7,7 +7,7 @@ featured: false
 summary: "Bedava ve garantili kritik vuran akrep: Rod of Kepeleke, Nimbostratal Strike, The Protector ve Paragon."
 tags: ["Diablo IV", "Season 16", "Spiritborn", "Endgame", "A Tier", "Stinger"]
 slug: "spiritborn-stinger-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/spiritborn-stinger-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

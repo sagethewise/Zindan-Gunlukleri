@@ -7,7 +7,7 @@ featured: false
 summary: "Fırtına kurtları sürüsü: Werewolf Pack, Storm’s Companion, Nafain’s Bestiary, Grizzly Rage ve Paragon."
 tags: ["Diablo IV", "Season 16", "Druid", "Endgame", "A Tier", "Companion"]
 slug: "druid-companion-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/druid-companion-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -113,3 +113,5 @@ En üst katlar için [Leap Trample](/oyun/druid-leap-trample-endgame-s16) daha g
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/23189677)

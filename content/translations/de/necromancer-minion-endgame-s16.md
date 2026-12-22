@@ -99,3 +99,5 @@ Lieber ein einziger Riese? [Golem](/de/spiele/necromancer-golem-endgame-s16) nut
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/23816540)

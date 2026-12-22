@@ -96,3 +96,5 @@ Mit Seal of the Diamond Mind und Hellfire Torch laufen Harash 5 und Nameless 3 z
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24322563)

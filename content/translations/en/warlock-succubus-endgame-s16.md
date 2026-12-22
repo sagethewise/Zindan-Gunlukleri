@@ -96,3 +96,5 @@ With Seal of the Diamond Mind and Hellfire Torch, Harash 5 and Nameless 3 run to
 ## Official patch notes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24322563)

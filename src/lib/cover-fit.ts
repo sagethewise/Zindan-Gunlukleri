@@ -25,8 +25,12 @@ export function coverFit(src:string):{whole:boolean;position:string}{
  return {whole:whole.some(k=>src.includes(k)),position:"50% "+(key?focus[key]:40)+"%"};
 }
 
-/** Profession banners carry their name as lettering; the alt text repeats it. */
+const titleCase=(slug:string)=>slug.split("-").map(w=>w==="of"?w:w[0].toUpperCase()+w.slice(1)).join(" ");
+
+/** Profession and Diablo build banners carry their name as lettering; the alt text repeats it. */
 export function bannerLettering(src:string):string|undefined{
- const name=src.match(/\/profession-([a-z-]+)-cover\.webp$/)?.[1];
- return name?.split("-").map(w=>w[0].toUpperCase()+w.slice(1)).join(" ");
+ const profession=src.match(/\/profession-([a-z-]+)-cover\.webp$/)?.[1];
+ if(profession)return titleCase(profession);
+ const build=src.match(/\/builds\/covers\/([a-z]+)-([a-z-]+)-(endgame|leveling)-s\d+\.webp$/);
+ return build?`${titleCase(build[2])}, ${titleCase(build[1])}, ${titleCase(build[3])}`:undefined;
 }

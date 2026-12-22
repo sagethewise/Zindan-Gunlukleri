@@ -7,7 +7,7 @@ featured: false
 summary: "Dikenlerini kalkanla fırlatan Paladin: Resolve, Fortress, aura’lar, setler, ekipman ve Paragon."
 tags: ["Diablo IV", "Season 16", "Paladin", "Endgame", "S Tier", "Blessed Shield Thorns"]
 slug: "paladin-blessed-shield-thorns-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/paladin-blessed-shield-thorns-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -108,3 +108,5 @@ Endgame’de Seal of the Diamond Mind ve Hellfire Torch iki seti birden güçlen
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24244399)

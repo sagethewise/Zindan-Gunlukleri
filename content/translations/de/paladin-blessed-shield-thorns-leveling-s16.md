@@ -111,3 +111,5 @@ Auf Stufe 70 behältst du den Fertigkeitsbaum weitgehend und wechselst zu Set un
 ## Offizielle Patchnotes
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24244399)

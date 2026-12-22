@@ -5,7 +5,7 @@ featured: false
 summary: "Üst üste binen buz fırtınaları: Hailstorm, Ice Spike, Tal Rasha ve Frozen Sea setleri, Paragon."
 tags: ["Diablo IV", "Season 16", "Sorcerer", "Endgame", "A Tier", "Blizzard"]
 slug: "sorcerer-blizzard-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/sorcerer-blizzard-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

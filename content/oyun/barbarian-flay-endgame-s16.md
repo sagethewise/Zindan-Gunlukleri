@@ -5,7 +5,7 @@ featured: false
 summary: "Kanama hasarıyla boss eriten Barbarian: Bloodletter’s Flow, silah dizilimi, Fury dengesi ve Paragon."
 tags: ["Diablo IV", "Season 16", "Barbarian", "Endgame", "S Tier", "Flay"]
 slug: "barbarian-flay-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/barbarian-flay-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -106,3 +106,5 @@ Endgame’de Shattered Vow, Arioc’s Needle’ın yerini alır; Seal of the Dia
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24292852)

@@ -7,7 +7,7 @@ featured: false
 summary: "Kesintisiz ateş ışını: Disintegration, Flamescar, Unstable Currents, Wild Lightning seti ve Paragon."
 tags: ["Diablo IV", "Season 16", "Sorcerer", "Endgame", "A Tier", "Incinerate"]
 slug: "sorcerer-incinerate-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/sorcerer-incinerate-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

@@ -7,7 +7,7 @@ featured: false
 summary: "Dev bir Abyss iblisi: Fiend of Abaddon, Gauntlets of Sheol, Nameless ve Harash setleri, Paragon."
 tags: ["Diablo IV", "Season 16", "Warlock", "Endgame", "A Tier", "Abyssal Colossus"]
 slug: "warlock-abyssal-colossus-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/warlock-abyssal-colossus-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -113,3 +113,5 @@ Harash parçaların [Dread Claws](/oyun/warlock-dread-claws-endgame-s16) gibi g�
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267728)

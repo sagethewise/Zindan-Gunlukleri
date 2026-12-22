@@ -7,7 +7,7 @@ featured: false
 summary: "Dönerken gölge yayan Rogue: Endemic Shadow Imbuement, Dash sıfırlamaları, ekipman ve Paragon."
 tags: ["Diablo IV", "Season 16", "Rogue", "Endgame", "A Tier", "Shadow Dance of Knives"]
 slug: "rogue-shadow-dance-of-knives-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/rogue-shadow-dance-of-knives-endgame-s16.webp"
 category: "Diablo IV"
 ---
 

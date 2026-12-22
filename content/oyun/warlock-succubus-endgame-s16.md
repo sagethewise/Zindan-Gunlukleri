@@ -7,7 +7,7 @@ featured: false
 summary: "Hasarı şeytanların verdiği Warlock: Sigil of Summons, Domination, Fecund Seal, setler ve Paragon."
 tags: ["Diablo IV", "Season 16", "Warlock", "Endgame", "S Tier", "Succubus"]
 slug: "warlock-succubus-endgame-s16"
-coverImage: "/images/diablo-iv-age-of-hatred.webp"
+coverImage: "/images/builds/covers/warlock-succubus-endgame-s16.webp"
 category: "Diablo IV"
 ---
 
@@ -109,3 +109,5 @@ Seal of the Diamond Mind ve Hellfire Torch ile Harash 5 ve Nameless 3 aynı anda
 ## Resmi yama notları
 
 - [Blizzard – Diablo IV Patch Notes](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24322563)
