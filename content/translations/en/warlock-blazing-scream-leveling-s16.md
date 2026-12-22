@@ -1,8 +1,8 @@
 ## Build overview
 
-At level 15, Orbital Scream enables mobile damage. The Abodian setup can function without mandatory gear. Chrix offers a separate Nether Step and Dark Prison configuration.
+At level 15, Orbital Scream enables mobile damage. The Abodian setup can function without mandatory gear. Nether Step and Dark Prison form a separate option.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Wrath
+> Season 16 · Level 1–70 · S Tier · Wrath
 
 | Class | Skill | Resource |
 |---|---|---|
@@ -16,7 +16,7 @@ At level 15, Orbital Scream enables mobile damage. The Abodian setup can functio
 
 ## Skill bar and class mechanics
 
-| Mobalytics | D4Guides |
+| Main setup | Alternative setup |
 |---|---|
 | Dread Claws | Command Fallen |
 | Molten Bomb | Blazing Scream: Orbital Scream |
@@ -28,7 +28,7 @@ Orbital Scream + Abodian / Orbital Scream + Impact Velocity
 
 ## Skill leveling path
 
-| Level | Mobalytics | D4Guides |
+| Level | Main setup | Alternative setup |
 |---|---|---|
 | 1–14 | Dread Claws / Molten Bomb | Command Fallen → Blazing Scream (3) → Nether Step / Dark Prison (4) |
 | 15 | Orbital Scream + Summon Abodian | Orbital Scream + Impact Velocity |
@@ -40,9 +40,9 @@ Orbital Scream + Abodian / Orbital Scream + Impact Velocity
 
 ## Equipment and aspect layout
 
-Mobalytics requires no aspect for its baseline; use current DPS and defensive gear in every slot.
+The main setup requires no aspect; use current DPS and defensive gear in every slot.
 
-### D4Guides – Season 16 alternative layout
+### Alternative setup (Season 16)
 
 | Equipment slot | Aspect | Purpose | Farm / Codex |
 |---|---|---|---|
@@ -83,19 +83,19 @@ Use gems to address defensive/resource gaps. Exact gem and slot-specific temperi
 
 ## Mercenary and reinforcement
 
-| Role | D4Guides |
+| Role | Recommendation |
 |---|---|
 | Primary | Subo – Wire Trap / Trip Mines |
 | Reinforcement | Raheir – Bastion |
 | Trigger | Injured |
 
-D4Guides written recommendation is used rather than the Raheir/Raheir summary. The two roles must use different companions.
+The primary and reinforcement mercenary must be different characters.
 
 ## Talisman and Paragon
 
-Practiced Technique is an alternative source recommendation for XP and mobility. Match Paragon targets to the variant.
+Practiced Technique is a good leveling option for XP and mobility. Match Paragon targets to your setup.
 
-**D4Guides:** Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter
+**Paragon (alternative setup):** Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter
 
 ## Gameplay rotation
 
@@ -105,20 +105,14 @@ Orbital Scream → Summon Abodian → next pack
 
 ### Elites and bosses
 
-Blazing Scream → Terror Swarm (D4Guides variant) → Nether Step / Dark Prison (alternative)
+Blazing Scream → Terror Swarm (alternative) → Nether Step / Dark Prison (alternative)
 
 ## Level 70 and endgame
 
 At 70, check weapon DPS, resource uptime and defenses; transition gradually to Unique and endgame gear. Boss and difficulty targets are not guarantees.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream)
+## Official information and last check
 
-## Sources and verification
-
-- [Mobalytics – AceOfSpades](https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/warlock-blazing-scream-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://infinitybuilds.gg/en/builds/i4YEjYETRw)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Editorial preview · 2 December 2026. Exact point order, Mythic targets, drops, tempering, gems and in-game tests remain incomplete. — = unverified.
+Last checked: 2 December 2026. Exact point order, Mythic targets, drops, tempering and gem values are unverified, and the guide has not been tested in game.

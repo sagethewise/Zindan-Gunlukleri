@@ -96,8 +96,3 @@ Die Tabelle zeigt die Zielausrüstung für Selig; andere Varianten benötigen ni
 - Wähle defensive Paragon-Knoten zuerst und warte mit hohen Torment-Stufen, bis die Selig-Schwellen erfüllt sind.
 
 Möge dein Wirbelwind niemals enden!
-
-## Quellen
-
-- [Cliptis / Mobalytics – Whirlwind Endgame](https://mobalytics.gg/diablo-4/builds/barbarian-whirl-wind-barb)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)

@@ -2,7 +2,7 @@
 
 Poison und Shadow bieten verschiedene Ansätze für zähe Ziele und Gruppen. Energy bei Bewegung aufrechtzuerhalten ist die gemeinsame Aufgabe.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Energy
+> Season 16 · Level 1–70 · S Tier · Energy
 
 | Class | Skill | Resource |
 |---|---|---|
@@ -18,7 +18,7 @@ Poison und Shadow sind getrennte Imbuements; mische sie nicht in einem Aufbau.
 
 ## Fertigkeiten und Klassenmechanik
 
-| Mobalytics | D4Guides |
+| Hauptvariante | Alternative |
 |---|---|
 | Blade Shift | Puncture |
 | Dance of Knives | Dance of Knives |
@@ -31,7 +31,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 ## Skill-Leveling-Pfad
 
-| Stufe | Mobalytics | D4Guides |
+| Stufe | Hauptvariante | Alternative |
 |---|---|---|
 | 1–7 | Blade Shift → Dance of Knives → Dash | Puncture → Dance of Knives (3) → Dash (4) |
 | 8–13 | Dark Shroud / Poison Imbuement | Dark Shroud + Concealment (8) / Shadow Imbuement (13) |
@@ -43,7 +43,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 ## Ausrüstung und Aspektbelegung
 
-### Mobalytics – zugänglicher Cache (nicht aktuell)
+### Hauptvariante (aus einer früheren Version, im Spiel prüfen)
 
 | Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
 |---|---|---|---|
@@ -59,7 +59,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 | **Nebenhand** | Aspect of Elemental Fate | Elementschaden-Unterstützung. | Legendary → Codex |
 | **Fernkampfwaffe** | Aspect of Channeling | Schaden beim Channeling. | Legendary → Codex |
 
-### D4Guides – Saison-16-Alternative
+### Alternative (Saison 16)
 
 | Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
 |---|---|---|---|
@@ -99,19 +99,19 @@ Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und
 
 ## Söldner und Verstärkung
 
-| Role | D4Guides |
+| Rolle | Empfehlung |
 |---|---|
 | Primary | Subo – Wire Trap / Cover Fire |
 | Reinforcement | Varyana – Bloodthirst |
 | Trigger | Dance of Knives |
 
-D4Guides-Guide-Text statt Raheir/Raheir-Zusammenfassung. Beide Rollen benötigen unterschiedliche Begleiter.
+Hauptsöldner und Verstärkung müssen verschiedene Begleiter sein.
 
 ## Talisman und Paragon
 
-Practiced Technique ist eine Quellenempfehlung für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
+Practiced Technique ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
 
-**D4Guides:** Eldritch Bounty → Leyrana's Instinct → Danse Macabre → Exploit Weakness; Chip / Pride
+**Paragon (Alternative):** Eldritch Bounty → Leyrana's Instinct → Danse Macabre → Exploit Weakness; Chip / Pride
 
 ## Spielrotation
 
@@ -127,14 +127,8 @@ Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf Unique- und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives)
+## Offizielle Informationen und letzte Prüfung
 
-## Quellen und Prüfung
-
-- [Mobalytics – M1PY](https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/rogue-dance-of-knives-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://www.icy-veins.com/d4/guides/dance-of-knives-rogue-leveling-build/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Redaktionelle Vorschau · 2. Dezember 2026. Punktreihenfolge, Mythic-Ziele, Drops, Tempering, Edelsteine und Spieltests noch offen. — = nicht verifiziert.
+Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythic-Ziele, Drops, Tempering- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.

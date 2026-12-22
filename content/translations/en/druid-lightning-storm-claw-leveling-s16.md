@@ -1,6 +1,6 @@
 ## Build overview
 
-Greetings, guardians of nature! **Lightning Storm Claw** is an S-tier Season 16 starter for fast leveling into a Leap Druid (Trample) endgame setup. NeverMind's build focuses on rapid area clearing in Helltides and Maggot farming.
+Greetings, guardians of nature! **Lightning Storm Claw** is an S-tier Season 16 starter for fast leveling into a Leap Druid (Trample) endgame setup. It focuses on rapid area clearing in Helltides and Maggot farming.
 
 > Do not wait for perfect endgame equipment. Aim for levels 60–70, collect Lair Keys and prepare for build-enabling uniques such as Insatiable Fury, The Basilisk, Accord of the Wilds, Waxing Gibbous or Ifeh's Dire Totem.
 
@@ -111,9 +111,3 @@ After step 28 switch Lightning Claw to Dash; after step 30 refund Omnibolt and a
 ## Transition to endgame
 
 Collect Greater Lair Keys and the necessary uniques around levels 60–70, then follow the [Leap (Trample) Druid Endgame guide](/en/games/druid-leap-trample-endgame-s16).
-
-## Sources
-
-- [NeverMind / Mobalytics – Lightning Storm Leveling](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leveling)
-- [NeverMind / Mobalytics – Leap Druid](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leapdruid-nevermind)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)

@@ -1,8 +1,8 @@
 ## Build-Übersicht
 
-Auf Stufe 15 ermöglicht Orbital Scream mobilen Schaden. Der Abodian-Aufbau funktioniert ohne Pflichtausrüstung. Chrix bietet Nether Step und Dark Prison als Alternative.
+Auf Stufe 15 ermöglicht Orbital Scream mobilen Schaden. Der Abodian-Aufbau funktioniert ohne Pflichtausrüstung. Nether Step und Dark Prison sind eine eigene Alternative.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Wrath
+> Season 16 · Level 1–70 · S Tier · Wrath
 
 | Class | Skill | Resource |
 |---|---|---|
@@ -16,7 +16,7 @@ Auf Stufe 15 ermöglicht Orbital Scream mobilen Schaden. Der Abodian-Aufbau funk
 
 ## Fertigkeiten und Klassenmechanik
 
-| Mobalytics | D4Guides |
+| Hauptvariante | Alternative |
 |---|---|
 | Dread Claws | Command Fallen |
 | Molten Bomb | Blazing Scream: Orbital Scream |
@@ -28,7 +28,7 @@ Orbital Scream + Abodian / Orbital Scream + Impact Velocity
 
 ## Skill-Leveling-Pfad
 
-| Stufe | Mobalytics | D4Guides |
+| Stufe | Hauptvariante | Alternative |
 |---|---|---|
 | 1–14 | Dread Claws / Molten Bomb | Command Fallen → Blazing Scream (3) → Nether Step / Dark Prison (4) |
 | 15 | Orbital Scream + Summon Abodian | Orbital Scream + Impact Velocity |
@@ -40,9 +40,9 @@ Orbital Scream + Abodian / Orbital Scream + Impact Velocity
 
 ## Ausrüstung und Aspektbelegung
 
-Mobalytics benötigt im Hauptbuild keinen Pflichtaspekt; aktuelle DPS- und Defensivausrüstung nutzen.
+Die Hauptvariante benötigt keinen Pflichtaspekt; aktuelle DPS- und Defensivausrüstung nutzen.
 
-### D4Guides – Saison-16-Alternative
+### Alternative (Saison 16)
 
 | Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
 |---|---|---|---|
@@ -83,19 +83,19 @@ Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und
 
 ## Söldner und Verstärkung
 
-| Role | D4Guides |
+| Rolle | Empfehlung |
 |---|---|
 | Primary | Subo – Wire Trap / Trip Mines |
 | Reinforcement | Raheir – Bastion |
 | Trigger | Injured |
 
-D4Guides-Guide-Text statt Raheir/Raheir-Zusammenfassung. Beide Rollen benötigen unterschiedliche Begleiter.
+Hauptsöldner und Verstärkung müssen verschiedene Begleiter sein.
 
 ## Talisman und Paragon
 
-Practiced Technique ist eine Quellenempfehlung für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
+Practiced Technique ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
 
-**D4Guides:** Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter
+**Paragon (Alternative):** Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter
 
 ## Spielrotation
 
@@ -105,20 +105,14 @@ Orbital Scream → Summon Abodian → next pack
 
 ### Elite und Bosse
 
-Blazing Scream → Terror Swarm (D4Guides variant) → Nether Step / Dark Prison (alternative)
+Blazing Scream → Terror Swarm (Alternative) → Nether Step / Dark Prison (alternative)
 
 ## Stufe 70 und Endgame
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf Unique- und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream)
+## Offizielle Informationen und letzte Prüfung
 
-## Quellen und Prüfung
-
-- [Mobalytics – AceOfSpades](https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/warlock-blazing-scream-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://infinitybuilds.gg/en/builds/i4YEjYETRw)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Redaktionelle Vorschau · 2. Dezember 2026. Punktreihenfolge, Mythic-Ziele, Drops, Tempering, Edelsteine und Spieltests noch offen. — = nicht verifiziert.
+Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythic-Ziele, Drops, Tempering- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.

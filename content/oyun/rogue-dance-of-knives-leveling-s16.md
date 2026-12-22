@@ -5,7 +5,7 @@ updatedAt: "2026-12-09"
 patchHistory:
   - {"patch":"3.3.0","date":"2026-12-01","kind":"updatedBadge","summary":{"tr":"Shadow Imbuement yeniden uygulandığında süre yenilemek yerine hasar için birikir; bu değişiklik alternatif Shadow varyantını etkiler. Corruption bonusu Imitated Imbuement ile oluşturulan Shadow Clone ve Shade'lere de uygulanır. Grenadier düzeltmesi yalnızca Grenade etiketi varsa geçerlidir.","en":"Shadow Imbuement reapplications stack damage rather than refresh; this affects the alternate Shadow setup. Corruption potency also affects clones and shades created by Imitated Imbuement. The Grenadier fix applies only with the Grenade tag.","de":"Shadow Imbuement stapelt Schaden statt die Dauer zu erneuern; dies betrifft die alternative Shadow-Variante. Corruption wirkt auch auf Klone und Shades von Imitated Imbuement. Die Grenadier-Korrektur gilt nur mit Grenade-Tag."},"source":"https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes"}
 featured: true
-summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune, Mercenary ve kaynak karşılaştırmaları."
+summary: "Level 1–70: skill path, slot bazlı Aspect, Unique, Rune ve Mercenary seçimleri."
 tags: ["Diablo IV", "Season 16", "Rogue", "Leveling", "Dance of Knives"]
 slug: "rogue-dance-of-knives-leveling-s16"
 coverImage: "/images/builds/rogue-dance-of-knives-leveling-s16.webp"
@@ -16,7 +16,7 @@ category: "Diablo IV"
 
 Poison varyantı dayanıklı hedefler, Shadow varyantı grup temizliği için farklı seçenekler sunar. Energy sürekliliği ve hareket ederek saldırma bu iki yaklaşımın ortak noktasıdır.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Energy
+> Season 16 · Level 1–70 · S Tier · Energy
 
 | Class | Skill | Resource |
 |---|---|---|
@@ -32,7 +32,7 @@ Poison ve Shadow ayrı Imbuement seçimleridir; ikisini tek kurulumda karıştı
 
 ## Skill Bar ve sınıf mekaniği
 
-| Mobalytics | D4Guides |
+| Ana kurulum | Alternatif kurulum |
 |---|---|
 | Blade Shift | Puncture |
 | Dance of Knives | Dance of Knives |
@@ -45,7 +45,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 ## Skill Leveling Path
 
-| Seviye | Mobalytics | D4Guides |
+| Seviye | Ana kurulum | Alternatif kurulum |
 |---|---|---|
 | 1–7 | Blade Shift → Dance of Knives → Dash | Puncture → Dance of Knives (3) → Dash (4) |
 | 8–13 | Dark Shroud / Poison Imbuement | Dark Shroud + Concealment (8) / Shadow Imbuement (13) |
@@ -57,7 +57,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 
 ## Ekipman ve Aspect dizilimi
 
-### Mobalytics – erişilebilir önbellek (güncel değil)
+### Ana kurulum (önceki bir sürümden, oyunda kontrol et)
 
 | Eşya yuvası | Aspect | Ne işe yarar? | Farm / Codex |
 |---|---|---|---|
@@ -73,7 +73,7 @@ Poison Imbuement / Shadow Imbuement / Inner Sight
 | **İkinci el silah** | Aspect of Elemental Fate | Element hasarı desteği. | Legendary → Codex |
 | **Menzilli silah** | Aspect of Channeling | Channel sırasında hasar desteği. | Legendary → Codex |
 
-### D4Guides – Season 16 alternatif dizilim
+### Alternatif kurulum (Season 16)
 
 | Eşya yuvası | Aspect | Ne işe yarar? | Farm / Codex |
 |---|---|---|---|
@@ -113,19 +113,19 @@ Gem seçiminde Armor/Resistance ve kaynak açıklarına göre ilerle. Kesin Gem 
 
 ## Mercenary ve Reinforcement
 
-| Role | D4Guides |
+| Rol | Öneri |
 |---|---|
 | Primary | Subo – Wire Trap / Cover Fire |
 | Reinforcement | Varyana – Bloodthirst |
 | Trigger | Dance of Knives |
 
-D4Guides açıklama metni esas alındı; Raheir/Raheir özetine güvenilmedi. İki rol farklı karakter olmalı.
+Primary ve Reinforcement farklı karakterler olmalı.
 
 ## Talisman ve Paragon
 
-Practiced Technique, deneyim ve mobilite için alternatif kaynak önerisi. Paragon hedeflerini yalnızca ilgili varyanta uygula.
+Practiced Technique, leveling sırasında deneyim ve mobilite için iyi bir seçenektir. Paragon hedeflerini seçtiğin kuruluma göre uygula.
 
-**D4Guides:** Eldritch Bounty → Leyrana's Instinct → Danse Macabre → Exploit Weakness; Chip / Pride
+**Paragon (alternatif kurulum):** Eldritch Bounty → Leyrana's Instinct → Danse Macabre → Exploit Weakness; Chip / Pride
 
 ## Oynanış rotasyonu
 
@@ -141,14 +141,8 @@ Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
 
 70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives)
+## Resmi bilgi ve son kontrol
 
-## Kaynaklar ve doğrulama
-
-- [Mobalytics – M1PY](https://mobalytics.gg/diablo-4/builds/rogue-dance-of-knives-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/rogue-dance-of-knives-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://www.icy-veins.com/d4/guides/dance-of-knives-rogue-leveling-build/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Editoryal preview · 2 Aralık 2026. Tam skill point sırası, Mythic hedefleri, kesin drop/Tempering/Gem değerleri ve oyun içi test tamamlanmadı. — = doğrulanmamış.
+Son kontrol: 2 Aralık 2026. Tam skill point sırası, Mythic hedefleri, kesin drop, Tempering ve Gem değerleri doğrulanmadı; rehber oyun içinde test edilmedi.

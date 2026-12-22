@@ -110,8 +110,3 @@ Aşağıdaki tablo Selig varyantının hedef ekipmanıdır. Diğer varyantlarda 
 - Paragon savunma düğümlerine öncelik ver; Selig eşikleri sağlanmadan yüksek Torment'e geçme.
 
 Kasırgan hiç durmasın, Sanctuary'de bol şans!
-
-## Kaynaklar
-
-- [Cliptis / Mobalytics – Whirlwind Endgame](https://mobalytics.gg/diablo-4/builds/barbarian-whirl-wind-barb)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)

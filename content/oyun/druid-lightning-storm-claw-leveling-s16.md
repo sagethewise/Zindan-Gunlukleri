@@ -14,7 +14,7 @@ category: "Diablo IV"
 
 ## Build özeti
 
-Selamlar doğanın koruyucuları! **Lightning Storm Claw**, Sezon 16'da hızlı level kasıp Leap Druid (Trample) endgame'e geçmek isteyenler için S-tier bir seçenek. NeverMind'ın rehberinden yola çıkarak Helltide ve Maggot farmında geniş alan hasarına odaklanıyoruz.
+Selamlar doğanın koruyucuları! **Lightning Storm Claw**, Sezon 16'da hızlı level kasıp Leap Druid (Trample) endgame'e geçmek isteyenler için S-tier bir seçenek. Helltide ve Maggot farmında geniş alan hasarına odaklanıyoruz.
 
 > Nihai Unique eşyaları birebir düşürmeyi bekleme. Hedef 60–70 bandına ulaşmak, Lair Key toplamak ve Insatiable Fury, The Basilisk, Accord of the Wilds, Waxing Gibbous veya Ifeh's Dire Totem gibi build açıcı eşyalar için hazırlanmaktır.
 
@@ -125,9 +125,3 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 ## Endgame'e geçiş
 
 60–70 bandında Greater Lair Key ve gerekli Unique parçaları topla; ardından [Leap (Trample) Druid Endgame rehberine](/oyun/druid-leap-trample-endgame-s16) geç.
-
-## Kaynaklar
-
-- [NeverMind / Mobalytics – Lightning Storm Leveling](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leveling)
-- [NeverMind / Mobalytics – Leap Druid](https://mobalytics.gg/diablo-4/profile/nevermind/builds/leapdruid-nevermind)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)

@@ -149,8 +149,3 @@ Ab Stufe 10 kannst du Tempering für die Ressourcenversorgung einsetzen. Mit pas
 Prüfe auf Stufe 70 Fury-Versorgung, Leben, Rüstung und Widerstände. Folge danach dem [S-Tier Whirlwind-Endgame-Guide](/de/spiele/barbarian-whirlwind-endgame-s16) mit Legendary-, Unique-, Mythic- und Selig-Varianten.
 
 Viel gute Beute in Sanktuario!
-
-## Quellen
-
-- [Cliptis / Mobalytics – Whirlwind Leveling](https://mobalytics.gg/diablo-4/builds/barbarian-whirlwind-leveling-barb)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)

@@ -1,12 +1,12 @@
 ## Build-Übersicht
 
-Stingerborn verbindet giftbasierten Nahkampf mit Mobilität und Vigor-Management. Grundlage ist Imortilize' Mobalytics-Build; Chrix' D4Guides-Variante bleibt eine separate Alternative. Die Gegenüberstellung ist redaktionell, kein gemessener Spieltest.
+Stingerborn verbindet giftbasierten Nahkampf mit Mobilität und Vigor-Management. Die Hauptvariante setzt auf Mobilität und Angriffstempo, die Alternative auf Kontrolle und Giftsynergie. Die Empfehlungen wurden nicht im Spiel getestet.
 
 | Klasse | Stufen | Hauptfertigkeit | Ressource |
 |---|---|---|---|
 | Spiritborn | 1–70 | Stinger | Vigor |
 
-> Saison 16 · Mobalytics S-Tier (frühere Quellenprüfung) · Kein Pflicht-Unique zum Einstieg. Redaktionelle Vorschau für Patch 3.3.0; Spieldaten werden vor Veröffentlichung erneut geprüft.
+> Saison 16 · S-Tier · Kein Pflicht-Unique zum Einstieg. Für Patch 3.3.0 geschrieben.
 
 Spiele jede Variante als Ganzes. Fertigkeiten, Aspekte und Ressourcenmechaniken verschiedener Varianten passen nicht automatisch zusammen.
 
@@ -35,13 +35,13 @@ Spiele jede Variante als Ganzes. Fertigkeiten, Aspekte und Ressourcenmechaniken 
 | 15–29 | Spirit Hall und Unterstützungsfertigkeiten freischalten |
 | 30–70 | Eagle / Jaguar; Stinger und Ressourcenkreislauf verbessern |
 
-D4Guides nutzt Thrash und Touch of Death als Alternative. Dies ist eine Prioritätenliste, keine vollständig verifizierte Punkteverteilung.
+Die Alternative nutzt Thrash und Touch of Death. Dies ist eine Prioritätenliste, keine vollständig verifizierte Punkteverteilung.
 
 ## Ausrüstung und Aspektbelegung
 
-### Hauptvariante – Mobalytics (Startaufbau Stufe 1–14)
+### Hauptvariante (Stufe 1–14)
 
-Diese neun Plätze folgen dem zugänglichen Aufbau für Stufe 1–14 aus Imortilize' Saison-16-Guide vom 24. November. Waffen und Aspekte beim Leveln verbessern; die Belegung ist nicht automatisch optimal für Stufe 15–29 oder 30–70.
+Diese neun Plätze gelten für Stufe 1–14. Waffen und Aspekte beim Leveln verbessern; die Belegung ist nicht automatisch optimal für Stufe 15–29 oder 30–70.
 
 | Ausrüstungsplatz | Aspekt | Zweck |
 |---|---|---|
@@ -55,9 +55,9 @@ Diese neun Plätze folgen dem zugänglichen Aufbau für Stufe 1–14 aus Imortil
 | **Ring 2** | Neurotoxic Aspect | Verstärkt nichtphysischen Schaden gegen Hindered- oder Weakened-Ziele. |
 | **Waffe** | Insatiable Aspect | Verstärkt Centipede-Schaden, besonders gegen kontrollierte Ziele. |
 
-### Alternative – D4Guides (Centipede / Jaguar)
+### Alternative (Centipede / Jaguar)
 
-Chrix' Saison-16-Aufbau mit Thrash und Centipede ist eine eigenständige Variante. Beide Belegungen nicht ohne Synergieprüfung mischen.
+Dieser Aufbau mit Thrash und Centipede ist eine eigenständige Variante. Beide Belegungen nicht ohne Synergieprüfung mischen.
 
 | Ausrüstungsplatz | Aspekt | Zweck |
 |---|---|---|
@@ -74,15 +74,13 @@ Chrix' Saison-16-Aufbau mit Thrash und Centipede ist eine eigenständige Variant
 ### Aspekte farmen und Ausrüstung wechseln
 
 - **Insatiable Aspect:** Durch Zerlegen eines passenden legendären Gegenstands freischalten. Centipede- und Kontrollsynergie beachten.
-- **Aspect of Disobedience:** Halls of the Damned, Kehjistan (D4Guides).
-- **Aspect of Might:** Dark Ravine, Dry Steppes (D4Guides).
+- **Aspect of Disobedience:** Halls of the Damned, Kehjistan.
+- **Aspect of Might:** Dark Ravine, Dry Steppes.
 - **Weitere Aspekte:** Plätze und Bezugsquellen im Kodex prüfen. Eine deutlich schwächere Waffe nicht allein wegen ihres Aspekts behalten.
 
 ### Affix-Prioritäten
 
 Zuerst Waffen-DPS, dann maximales Leben, Dexterity, Rüstung/Widerstände, Vigor-Verfügbarkeit, Bewegungs- und Angriffstempo. Gift, Vulnerable und Fertigkeitsränge passend zur Variante wählen. Genaue platzbezogene Affixe und Tempering sind noch nicht verifiziert.
-
-Quellen: [Mobalytics – Season 16](https://mobalytics.gg/diablo-4/builds/spiritborn-stinger-leveling-build-guide) · [D4Guides – Stinger](https://d4guides.gg/en/build/spiritborn-stinger-leveling) · [Insatiable Aspect](https://d4guides.gg/en/database/aspects/insatiable-aspect) · [Aspect of Supremacy](https://d4guides.gg/en/database/aspects/aspect-of-supremacy) · [Neurotoxic Aspect](https://d4guides.gg/en/database/aspects/neurotoxic-aspect)
 
 ## Optionale Unique-Gegenstände
 
@@ -99,17 +97,17 @@ Vor dem Wechsel zu Kepeleke und Midnight Sun die aktuellen Ressourcenbedingungen
 
 ## Runen und Edelsteine
 
-| Kombination | Zweck | Quelle |
+| Kombination | Zweck | Variante |
 |---|---|---|
-| Moni + Tzic | Resolve / Defensive | Mobalytics |
-| Cir + Kry | Gegner sammeln | Mobalytics |
-| Cir + Qua | Mobilität | Mobalytics |
-| Poc + Qua | Mobilität bei Ressourcenverbrauch | D4Guides |
-| Cir + Ceh | Spirit-Wolf-Unterstützung | D4Guides |
+| Moni + Tzic | Resolve / Defensive | Hauptvariante |
+| Cir + Kry | Gegner sammeln | Hauptvariante |
+| Cir + Qua | Mobilität | Hauptvariante |
+| Poc + Qua | Mobilität bei Ressourcenverbrauch | Alternative |
+| Cir + Ceh | Spirit-Wolf-Unterstützung | Alternative |
 
 Runen nach Auslösebedingungen auswählen; dies sind Alternativen. Edelsteine für defensive Lücken nutzen. Genaue Offering- und Edelsteinwerte sind noch offen.
 
-## Söldnervergleich
+## Söldnerwahl
 
 | Rolle | Tempo-Variante | Kontrollalternative |
 |---|---|---|
@@ -117,11 +115,10 @@ Runen nach Auslösebedingungen auswählen; dies sind Alternativen. Edelsteine f�
 | Verstärkung | Raheir | Aldkin |
 | Auslöser | Injured | Skill Cast |
 | Fokus | Tempo und Notfallverteidigung | Erkundung und Kontrolle |
-| Quelle | Mobalytics | D4Guides-Guide-Text |
 
 Bastion oder Field of Languish sind mögliche Verstärkungsfertigkeiten; die aktuelle Auswahl im Spiel prüfen.
 
-**Quellenhinweis:** Die zuvor zugängliche D4Guides-Zusammenfassung zeigte zweimal Raheir, der Guide-Text dagegen Subo/Aldkin. Blizzard verlangt unterschiedliche Begleiter. Wir nutzen den Guide-Text; der interaktive Planner ist nicht verifiziert.
+Hauptsöldner und Verstärkung müssen verschiedene Begleiter sein.
 
 ## Spielrotation
 
@@ -141,17 +138,14 @@ Bastion oder Field of Languish sind mögliche Verstärkungsfertigkeiten; die akt
 
 ## Talisman und Paragon
 
-Practiced Technique ist eine Leveling-Option. Der alternative D4Guides-Plan enthält Menagerist, Prodigy's Tempo, Convergence und Drive. Tafeln mit der gewählten Variante abstimmen.
+Practiced Technique ist eine Leveling-Option. Der alternative Plan enthält Menagerist, Prodigy's Tempo, Convergence und Drive. Tafeln mit der gewählten Variante abstimmen.
 
 ## Stufe 70 und Endgame
 
 Waffenschaden, Vigor-Verfügbarkeit und Defensive prüfen. Bedingte Unique-Kombinationen erst mit erfüllten Anforderungen einsetzen. Schwierigkeit nur erhöhen, wenn die Kämpfe weiterhin zügig bleiben.
 
-## Quellen und Prüfung
+## Offizielle Informationen und letzte Prüfung
 
-- [Mobalytics – Imortilize](https://mobalytics.gg/diablo-4/builds/spiritborn-stinger-leveling-build-guide)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/spiritborn-stinger-leveling)
-- [D4Builds – Leveling Tier List](https://d4builds.gg/tierlist/leveling/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Redaktionelle Vorschau · 2. Dezember 2026. Vollständige Skill-Punkte, Tempering, Edelsteine, Drop-Bedingungen und Spieltests stehen noch aus.
+Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythic-Ziele, Drops, Tempering- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.

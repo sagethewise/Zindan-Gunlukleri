@@ -1,8 +1,8 @@
 ## Build overview
 
-Use Service and Sacrifice on Skeletal Warriors and fuel the corpse loop with Bone Golem. D4Guides offers a separate Blood Golem / Cold Mage alternative.
+Use Service and Sacrifice on Skeletal Warriors and fuel the corpse loop with Bone Golem. Blood Golem / Cold Mage is a separate alternative.
 
-> Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Corpse / Essence
+> Season 16 · Level 1–70 · S Tier · Corpse / Essence
 
 | Class | Skill | Resource |
 |---|---|---|
@@ -18,7 +18,7 @@ Do not sacrifice your core minion in Book of the Dead. Uniques made for Reapers 
 
 ## Skill bar and class mechanics
 
-| Mobalytics | D4Guides |
+| Main setup | Alternative setup |
 |---|---|
 | Skeletal Warriors | Skeletal Warriors |
 | Skeletal Mages | Skeletal Mages |
@@ -30,7 +30,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 ## Skill leveling path
 
-| Level | Mobalytics | D4Guides |
+| Level | Main setup | Alternative setup |
 |---|---|---|
 | 1–15 | Shadow Mages | Early minions |
 | 16–24 | Service and Sacrifice / Skirmishers | Skirmishers / Cold Mages |
@@ -41,7 +41,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 ## Equipment and aspect layout
 
-### Mobalytics – accessible cached layout (not current)
+### Main setup (from an earlier version, check in game)
 
 | Equipment slot | Aspect | Purpose | Farm / Codex |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 | **Ring 2** | Aspect of Inner Calm | Position-based damage support. | Legendary → Codex |
 | **Weapon** | Hellbent Commander Aspect | Supports summon damage. | Legendary → Codex |
 
-### D4Guides – Season 16 alternative layout
+### Alternative setup (Season 16)
 
 | Equipment slot | Aspect | Purpose | Farm / Codex |
 |---|---|---|---|
@@ -93,19 +93,19 @@ Use gems to address defensive/resource gaps. Exact gem and slot-specific temperi
 
 ## Mercenary and reinforcement
 
-| Role | D4Guides |
+| Role | Recommendation |
 |---|---|
 | Primary | Subo |
 | Reinforcement | Varyana – Bloodthirst |
 | Trigger | Skill Cast |
 
-D4Guides written recommendation is used rather than the Raheir/Raheir summary. The two roles must use different companions.
+The primary and reinforcement mercenary must be different characters.
 
 ## Talisman and Paragon
 
-Practiced Technique is an alternative source recommendation for XP and mobility. Match Paragon targets to the variant.
+Practiced Technique is a good leveling option for XP and mobility. Match Paragon targets to your setup.
 
-**D4Guides:** Cult Leader / Hulking Monstrosity / Scent of Death / Frailty
+**Paragon (alternative setup):** Cult Leader / Hulking Monstrosity / Scent of Death / Frailty
 
 ## Gameplay rotation
 
@@ -121,14 +121,8 @@ Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
 
 At 70, check weapon DPS, resource uptime and defenses; transition gradually to Unique and endgame gear. Boss and difficulty targets are not guarantees.
 
-[Endgame source](https://mobalytics.gg/diablo-4/builds/minion-necromancer-endgame-build-guide)
+## Official information and last check
 
-## Sources and verification
-
-- [Mobalytics – Kay](https://mobalytics.gg/diablo-4/builds/necromancer-minion-leveling)
-- [D4Guides – Chrix](https://d4guides.gg/en/build/necromancer-minionmancer-leveling)
-- [Mobalytics Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)
-- [Additional reference](https://www.icy-veins.com/d4/guides/summoner-necromancer-leveling-build/)
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Editorial preview · 2 December 2026. Exact point order, Mythic targets, drops, tempering, gems and in-game tests remain incomplete. — = unverified.
+Last checked: 2 December 2026. Exact point order, Mythic targets, drops, tempering and gem values are unverified, and the guide has not been tested in game.

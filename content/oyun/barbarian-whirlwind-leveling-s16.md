@@ -165,8 +165,3 @@ Bu parçaları düştükçe biriktir; tam seti bulmayı beklemeden seviye kasmay
 70\. seviyeye ulaştığında Fury sürekliliğini, canını, zırhını ve dirençlerini gözden geçir. Ardından [Whirlwind Endgame (S-tier) rehberine](/oyun/barbarian-whirlwind-endgame-s16) geçerek Legendary, Unique, Mythic ve Selig varyantlarına hazırlanabilirsin.
 
 Sanctuary'de bol ganimetler!
-
-## Kaynaklar
-
-- [Cliptis / Mobalytics – Whirlwind Leveling](https://mobalytics.gg/diablo-4/builds/barbarian-whirlwind-leveling-barb)
-- [Season 16 Leveling Tier List](https://mobalytics.gg/diablo-4/tier-list/leveling)

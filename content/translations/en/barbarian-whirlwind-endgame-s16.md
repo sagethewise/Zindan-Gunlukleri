@@ -96,8 +96,3 @@ This table describes the Selig target setup. Other variants do not require every
 - Take defensive Paragon nodes first and do not rush high Torment until Selig thresholds are met.
 
 May your whirlwind never stop!
-
-## Sources
-
-- [Cliptis / Mobalytics – Whirlwind Endgame](https://mobalytics.gg/diablo-4/builds/barbarian-whirl-wind-barb)
-- [Season 16 Endgame Tier List](https://mobalytics.gg/diablo-4/tier-list)
