@@ -142,7 +142,7 @@ Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt i
 
 ## Level 70 ve Endgame
 
-70. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
+70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
 [Endgame source](https://mobalytics.gg/diablo-4/builds/sorcerer-blizzard)
 

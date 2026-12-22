@@ -93,7 +93,7 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 | 79 | **Spirit Howl** | Blood Howl | +1 |
 | 80–84 | **Blood Howl** | — | +5 |
 
-28. adımdan sonra Lightning Claw → Dash; 30. adımdan sonra Omnibolt puanını Cataclysm'e aktar. 76. adımda Omnibolt tekrar seçilir. Bu dağılım Omnibolt varyantını gösterir; Hero of the Storm, alan farmı için ayrı bir yetenek tercihidir.
+28\. adımdan sonra Lightning Claw → Dash; 30. adımdan sonra Omnibolt puanını Cataclysm'e aktar. 76. adımda Omnibolt tekrar seçilir. Bu dağılım Omnibolt varyantını gösterir; Hero of the Storm, alan farmı için ayrı bir yetenek tercihidir.
 
 ## Ekipman ve Aspect dizilimi
 

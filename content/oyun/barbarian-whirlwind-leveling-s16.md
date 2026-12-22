@@ -145,7 +145,7 @@ Bu parçaları düştükçe biriktir; tam seti bulmayı beklemeden seviye kasmay
 
 ## Fury yönetimi
 
-10. seviyeden itibaren Tempering ile kaynak sorunlarını azaltmaya başlayabilirsin. Yaklaşık 15. seviyeden itibaren doğru statlar bulunduğunda çok daha akıcı bir Whirlwind döngüsü mümkün olur.
+10\. seviyeden itibaren Tempering ile kaynak sorunlarını azaltmaya başlayabilirsin. Yaklaşık 15. seviyeden itibaren doğru statlar bulunduğunda çok daha akıcı bir Whirlwind döngüsü mümkün olur.
 
 | Ekipman | Stat / Temper önceliği |
 |---|---|
@@ -162,7 +162,7 @@ Bu parçaları düştükçe biriktir; tam seti bulmayı beklemeden seviye kasmay
 
 ## Endgame'e geçiş
 
-70. seviyeye ulaştığında Fury sürekliliğini, canını, zırhını ve dirençlerini gözden geçir. Ardından [Whirlwind Endgame (S-tier) rehberine](/oyun/barbarian-whirlwind-endgame-s16) geçerek Legendary, Unique, Mythic ve Selig varyantlarına hazırlanabilirsin.
+70\. seviyeye ulaştığında Fury sürekliliğini, canını, zırhını ve dirençlerini gözden geçir. Ardından [Whirlwind Endgame (S-tier) rehberine](/oyun/barbarian-whirlwind-endgame-s16) geçerek Legendary, Unique, Mythic ve Selig varyantlarına hazırlanabilirsin.
 
 Sanctuary'de bol ganimetler!
 

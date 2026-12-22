@@ -14,7 +14,7 @@ category: "Diablo IV"
 
 ## Build özeti
 
-15. seviyede Orbital Scream ile hareketli hasara geç. Abodian ile dolaşırken kaynak gerektirmeyen ana mekanik, ekipmansız başlangıcın güçlü tarafıdır. Chrix'in Nether Step ve Dark Prison düzeni ayrı bir seçenek sunar.
+15\. seviyede Orbital Scream ile hareketli hasara geç. Abodian ile dolaşırken kaynak gerektirmeyen ana mekanik, ekipmansız başlangıcın güçlü tarafıdır. Chrix'in Nether Step ve Dark Prison düzeni ayrı bir seçenek sunar.
 
 > Season 16 · Level 1–70 · S Tier (Mobalytics tier list) · Wrath
 
@@ -132,7 +132,7 @@ Blazing Scream → Terror Swarm (D4Guides variant) → Nether Step / Dark Prison
 
 ## Level 70 ve Endgame
 
-70. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
+70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
 [Endgame source](https://mobalytics.gg/diablo-4/builds/warlock-blazing-scream)
 

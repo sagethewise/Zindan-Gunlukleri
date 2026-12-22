@@ -140,7 +140,7 @@ Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
 
 ## Level 70 ve Endgame
 
-70. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
+70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
 [Endgame source](https://mobalytics.gg/diablo-4/builds/minion-necromancer-endgame-build-guide)
 
