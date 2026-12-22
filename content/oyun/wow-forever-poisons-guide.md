@@ -5,7 +5,7 @@ featured: false
 summary: "Poisons becerisini açma, 299 üretimlik 1–300 rotası, bütün rank'ların etkisi ve silaha göre zehir seçimi."
 tags: ["World of Warcraft","Forever","Guide","Class","Rogue","Professions","Poisons"]
 slug: "wow-forever-poisons-guide"
-coverImage: "/images/wow-forever-cover.webp"
+coverImage: "/images/professions/profession-poisons-cover.webp"
 category: "World of Warcraft"
 ---
 
