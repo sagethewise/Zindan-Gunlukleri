@@ -1,6 +1,6 @@
 WoW Forever startete am 4. November 2026. Gegen Ende des ersten Monats ist die beliebteste Klasse nicht zugleich die Klasse mit den meisten Charakteren auf Stufe 60. Statt einer Tierliste vergleichen wir drei Kennzahlen: Klassenbeliebtheit, absolute Stufe-60-Zahl und Anteil auf Stufe 60 innerhalb der jeweiligen Klasse.
 
-**Datenstand: 2. Dezember 2026.** Wir haben die angezeigten Werte des AOTC-Live-Census mit rund 8,3 Millionen erfassten Charakteren festgehalten. Es handelt sich nicht um offizielle Spielerzahlen von Blizzard.
+**Datenstand: 2. Dezember 2026.** Wir haben die Werte einer laufenden Community-Zählung mit rund 8,3 Millionen erfassten Charakteren festgehalten. Es handelt sich nicht um offizielle Spielerzahlen von Blizzard.
 
 ## Neun Klassen, drei Kennzahlen
 
@@ -24,7 +24,7 @@ Paladine und Druiden können verschiedene Gruppenrollen übernehmen. Auch Kriege
 
 ## Was zeigen andere Erhebungen?
 
-Am 2. Dezember umfasst die Launch-Erhebung von 60.tools 7,44 Millionen beobachtete Charaktere: Jäger 15,4 %, Schurke 8,6 %. Die separate Stichprobe ab Stufe 10 enthält 2.474.133 Charaktere, davon 192.026 auf Stufe 60. Raider.IO meldet mit Datenstand 14:15 UTC 8.556.524 Charaktere und zählt Stufen unter 10 nicht mit. Wegen unterschiedlicher Erfassungsbereiche und -methoden führen wir diese Zahlen nicht zusammen.
+Am 2. Dezember umfasst eine zweite Community-Zählung seit dem Launch 7,44 Millionen beobachtete Charaktere: Jäger 15,4 %, Schurke 8,6 %. Die separate Stichprobe ab Stufe 10 enthält 2.474.133 Charaktere, davon 192.026 auf Stufe 60. Eine dritte Zählung meldet mit Datenstand 14:15 UTC 8.556.524 Charaktere und zählt Stufen unter 10 nicht mit. Wegen unterschiedlicher Erfassungsbereiche und -methoden führen wir diese Zahlen nicht zusammen.
 
 ## Was sagt das über die Klassenstärke?
 
@@ -37,10 +37,6 @@ Unsere Empfehlung: Die Beliebtheit allein sollte nicht über die Klassenwahl ent
 - [WoW Forever: Fallen Schurke, Magier und Hexenmeister zurück?](/de/spiele/wow-forever-rogue-mage-warlock-analysis)
 - [WoW Forever: Das Jäger-Paradox auf Stufe 60](/de/spiele/wow-forever-hunter-level-60-paradox)
 
-
 ## Quellen
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [60.tools — Population and methodology](https://www.60.tools/population)
-- [Raider.IO — Population](https://forever.raiderio.com/population/all/)
 - [Blizzard — What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)

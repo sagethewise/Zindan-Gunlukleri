@@ -11,10 +11,3 @@ Auch Shadow kommt mit 1.0: Dolche, Fallen und Stealth stehen im Fokus; Assassin 
 Der kostenlose Zugang eröffnet neuen Spielern die Kampagne. Für die endgültige Build-Wahl sollten die finalen Balance-Notizen abgewartet werden. Genaue Startzeit und Plattformdetails in den offiziellen Ankündigungen prüfen.
 
 [Unser Death-Recap-Artikel](/de/spiele/poe2-full-release-death-recap-2026)
-
-## Quellen
-
-- [GGG – Full Release trailer](https://www.youtube.com/watch?v=BwYNNQJO-AE)
-- [GGG – Steam announcements](https://store.steampowered.com/news/app/2694490/view/698779962638862661?l=english)
-- [GGG – Act 5 & 6 trailer](https://www.youtube.com/watch?v=GiJ_2QdjoWg)
-- [Epic Games Store](https://store.epicgames.com/news/path-of-exile-2-1-0-release-date-free-to-play-december-11?lang=en-US)

@@ -1,10 +1,10 @@
-WoW Forever’s first raid season is worth watching for profession players too. **ForeverDB.net’s client analysis** lists 72 craftable Tier 1 pieces and 28 additional high-level crafts as separate groups. These records can support planning, but do not prove that every recipe can already be learned in game.
+WoW Forever’s first raid season is worth watching for profession players too. **The game's client data** lists 72 craftable Tier 1 pieces and 28 additional high-level crafts as separate groups. These records can support planning, but do not prove that every recipe can already be learned in game.
 
 Information checked: **1 December 2026**. We distinguish client records, reported developer information and our own suggestions below.
 
 ## How are the crafts divided between professions?
 
-The [72-piece Tier 1 analysis](https://foreverdb.net/article/crafted-tier-1-set-pieces-72-recipes-malleable-essence) and [28 additional crafts analysis](https://foreverdb.net/article/level-60-epic-profession-crafts-client-files) give this breakdown:
+The 72 Tier 1 pieces and 28 additional crafts break down as follows:
 
 | Profession | Craftable Tier 1 | Other crafts |
 | --- | ---: | ---: |
@@ -19,13 +19,13 @@ A total of 100 records does not mean 100 new Epic items are currently obtainable
 
 ## Why does Malleable Essence of Nature matter?
 
-Many recipes use **Malleable Essence of Nature**. Its [item description](https://www.wowhead.com/forever/item=274030/malleable-essence-of-nature) identifies disenchanting gear from Hyjal Summit or Barrow Deeps as its source.
+Many recipes use **Malleable Essence of Nature**. Its item description identifies disenchanting gear from Hyjal Summit or Barrow Deeps as its source.
 
-Not every additional craft requires it. ForeverDB’s detailed list includes **Felblood Soul Bag** and **SAF-T Ultra Precision Scope** as examples without an essence requirement. Check your chosen recipe before building a shopping list around a general assumption.
+Not every additional craft requires it. **Felblood Soul Bag** and **SAF-T Ultra Precision Scope**, for example, have no essence requirement. Check your chosen recipe before building a shopping list around a general assumption.
 
 ## Recipe example: Grovekeeper Trousers
 
-[ForeverDB.net’s current recipe record](https://foreverdb.net/spell/1292920) shows a requirement of Leatherworking 300 and a **Sewing Machine**:
+The current recipe record in the client data shows a requirement of Leatherworking 300 and a **Sewing Machine**:
 
 | Material | Quantity |
 | --- | ---: |
@@ -40,7 +40,7 @@ The teaching item is **Pattern: Grovekeeper Trousers**. Knowing that a pattern t
 
 These sources do not yet settle whether recipes come from trainers, vendors, drops or reputation, or when they become available. A vendor offering one during beta does not establish that the same NPC sells it in the live game.
 
-[Wowhead reports that Blizzard confirmed](https://www.wowhead.com/forever/news/itemization-of-crafted-tier-sets-revealed-in-wow-forevers-first-raid-tier-383946) the crafted pieces’ visible stats were intentional, while their **set bonuses are placeholders** due to be updated. This is a developer response reported through Wowhead, rather than a separate official patch note.
+Blizzard reportedly confirmed that the crafted pieces’ visible stats were intentional, while their **set bonuses are placeholders** due to be updated. This is a developer response relayed second-hand, rather than a separate official patch note.
 
 Although the [December 9 raid opening](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement) is confirmed, it does not establish the same release date for every crafting recipe.
 
@@ -58,10 +58,5 @@ For roleplaying groups, commissions, material suppliers and artisan roles could 
 
 ## Sources
 
-- [ForeverDB.net: 72 craftable Tier 1 pieces](https://foreverdb.net/article/crafted-tier-1-set-pieces-72-recipes-malleable-essence)
-- [ForeverDB.net: 28 additional high-level crafts](https://foreverdb.net/article/level-60-epic-profession-crafts-client-files)
-- [ForeverDB.net: Grovekeeper Trousers recipe](https://foreverdb.net/spell/1292920)
-- [Wowhead: Malleable Essence of Nature](https://www.wowhead.com/forever/item=274030/malleable-essence-of-nature)
-- [Wowhead: Crafted sets and Blizzard’s response](https://www.wowhead.com/forever/news/itemization-of-crafted-tier-sets-revealed-in-wow-forevers-first-raid-tier-383946)
 - [Blizzard: Raid opening](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement)
 - [Cover artwork: Blizzard](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

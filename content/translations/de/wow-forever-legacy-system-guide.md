@@ -48,7 +48,7 @@ Die Tabelle zeigt Effekte und Maximalränge der drei Bäume. Voraussetzungen im 
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 Sek./Rang; außerhalb Dungeons, Raids, BGs. |
 | Adventure | Field Guide | 3 | Lagerobjekt-Abklingzeit etwa −8/17/25 %. |
 | Adventure | High Alert | 2 | Effektive Verstohlenheitserkennung +1 Stufe/Rang; außerhalb BGs. |
-| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien; Lagermaterialeffekt je nach Quelle unterschiedlich. Laut Spielern steigt [Poisons](/de/spiele/wow-forever-poisons-guide) danach nicht mehr (21. Dezember 2026). |
+| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien; Lagermaterialeffekt im Spiel prüfen. Laut Spielern steigt [Poisons](/de/spiele/wow-forever-poisons-guide) danach nicht mehr (21. Dezember 2026). |
 | Resourcefulness | Gourmand | 3 | Essensbuffdauer +33/67/100 %. |
 | Resourcefulness | Diplomat | 5 | Rufgewinn +2 %/Rang (+10 %). |
 | Resourcefulness | The Quick and the Dead | 2 | Geisttempo +5 %/Rang; hilfreiche Fähigkeiten nach Wiederbelebung 1/2 Min. oder bis Kampf kostenlos. |
@@ -76,7 +76,7 @@ So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzte
 
 | Insgesamt verdiente Vermächtnispunkte | Belohnung |
 | --- | --- |
-| 15 / 10 (Quellenabweichung) | Nachbildung: Luftgewehr von Eisenschmiede |
+| 15 / 10 (im Spiel prüfen) | Nachbildung: Luftgewehr von Eisenschmiede |
 | 25 | Spektralbärenjunges – Haustier |
 | 40 | Spektralbären-Wappenrock |
 | 55 | Zügel des Spektralbären – Reittier |
@@ -150,11 +150,3 @@ Siehe auch: [Ruf-Einstiegsguide](/de/spiele/wow-forever-reputation-starter-guide
 
 - [Blizzard: Vermächtnissystem](https://worldofwarcraft.blizzard.com/de-de/news/24307383)
 - [Blizzard: Deep Dive und Titelbild](https://worldofwarcraft.blizzard.com/de-de/news/24303313)
-- [ForeverDB.net: Vermächtnisboni und Belohnungspfad](https://foreverdb.net/legacy)
-- [ForeverDB.net: Zügel des Spektralbären](https://foreverdb.net/item/277718-reins-of-the-spectral-bear)
-
-- [Icy Veins: Legacy System](https://www.icy-veins.com/wow-forever/legacy-system)
-- [Mobalytics: Legacy System](https://mobalytics.gg/wow-forever/guides/legacy-system-guide)
-- [Zockify: Legacy System](https://www.zockify.com/forever/legacy-system/)
-- [Warcraft Tavern: Legacy reward thresholds](https://www.warcrafttavern.com/forever/guides/legacy)
-- [The Forever Era: Challenge reference](https://theforeverera.com/en/legacy/)

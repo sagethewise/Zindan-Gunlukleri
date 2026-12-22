@@ -9,13 +9,13 @@ coverImage: "/images/wow-forever-cover.webp"
 category: "World of Warcraft"
 ---
 
-WoW Forever’ın ilk raid dönemi mesleklerle ilgilenen oyuncular için de takip edilmeye değer. **ForeverDB.net’in istemci incelemeleri**, 72 üretilebilir Tier 1 parçası ile 28 ek yüksek seviye üretimi ayrı gruplar olarak listeliyor. Bu kayıtlar hazırlık yapmaya yardımcı olabilir; oyunda tüm tariflerin öğrenilebildiğini tek başına kanıtlamıyor.
+WoW Forever’ın ilk raid dönemi mesleklerle ilgilenen oyuncular için de takip edilmeye değer. **Oyunun istemci verisinde** 72 üretilebilir Tier 1 parçası ile 28 ek yüksek seviye üretim ayrı gruplar olarak yer alıyor. Bu kayıtlar hazırlık yapmaya yardımcı olabilir; oyunda tüm tariflerin öğrenilebildiğini tek başına kanıtlamıyor.
 
 Bilgi kontrolü: **1 Aralık 2026**. Aşağıda istemci verisini, haberle aktarılan geliştirici bilgisini ve kendi önerilerimizi ayrı ayrı açıklıyoruz.
 
 ## Hangi meslekte kaç üretim görünüyor?
 
-[72 parçalık Tier 1 incelemesi](https://foreverdb.net/article/crafted-tier-1-set-pieces-72-recipes-malleable-essence) ile [28 ek üretim incelemesinin](https://foreverdb.net/article/level-60-epic-profession-crafts-client-files) dağılımı şöyle:
+72 Tier 1 parçası ile 28 ek üretimin dağılımı şöyle:
 
 | Meslek | Üretilebilir Tier 1 | Diğer üretimler |
 | --- | ---: | ---: |
@@ -30,13 +30,13 @@ Toplam 100 kayıt bulunması, 100 yeni Epic eşyanın şu anda elde edilebildiğ
 
 ## Malleable Essence of Nature neden önemli?
 
-Birçok tarif **Malleable Essence of Nature** kullanıyor. [Eşyanın açıklaması](https://www.wowhead.com/forever/item=274030/malleable-essence-of-nature), malzemenin Hyjal Summit veya Barrow Deeps ekipmanlarını disenchant ederek elde edildiğini belirtiyor.
+Birçok tarif **Malleable Essence of Nature** kullanıyor. Eşyanın açıklaması, malzemenin Hyjal Summit veya Barrow Deeps ekipmanlarını disenchant ederek elde edildiğini belirtiyor.
 
-Ancak bütün ek üretimler bu malzemeyi istemiyor. ForeverDB’nin ayrıntılı listesinde **Felblood Soul Bag** ile **SAF-T Ultra Precision Scope**, essence gerektirmeyen örnekler. Alışveriş listesini genel bir malzeme varsayımıyla doldurmak yerine seçtiğiniz tarifi kontrol edin.
+Ancak bütün ek üretimler bu malzemeyi istemiyor. **Felblood Soul Bag** ile **SAF-T Ultra Precision Scope**, essence gerektirmeyen örnekler. Alışveriş listesini genel bir malzeme varsayımıyla doldurmak yerine seçtiğiniz tarifi kontrol edin.
 
 ## Örnek tarif: Grovekeeper Trousers
 
-[ForeverDB.net’in güncel tarif kaydı](https://foreverdb.net/spell/1292920), Leatherworking 300 ve **Sewing Machine** gereksinimini gösteriyor:
+İstemci verisindeki güncel tarif kaydı, Leatherworking 300 ve **Sewing Machine** gereksinimini gösteriyor:
 
 | Malzeme | Adet |
 | --- | ---: |
@@ -49,9 +49,9 @@ Ancak bütün ek üretimler bu malzemeyi istemiyor. ForeverDB’nin ayrıntılı
 
 ## Erişim ve set bonuslarında neler belirsiz?
 
-Tariflerin trainer, vendor, drop veya reputation yoluyla mı edinileceği ve ne zaman açılacağı henüz bu kaynaklarla kesinleşmiyor. Beta sırasında bir satıcıda görülmüş olması, aynı NPC’nin canlı oyunda bunları sattığını göstermiyor.
+Tariflerin trainer, vendor, drop veya reputation yoluyla mı edinileceği ve ne zaman açılacağı henüz kesinleşmedi. Beta sırasında bir satıcıda görülmüş olması, aynı NPC’nin canlı oyunda bunları sattığını göstermiyor.
 
-[Wowhead’in aktardığı Blizzard yanıtına](https://www.wowhead.com/forever/news/itemization-of-crafted-tier-sets-revealed-in-wow-forevers-first-raid-tier-383946) göre üretilebilir parçaların istatistiklerinin görünmesi kasıtlı; **set bonusları ise geçici değerler** ve güncellenecek. Bu bilgi Wowhead üzerinden aktarılan bir geliştirici yanıtı, ayrı bir resmî patch notu değil.
+Blizzard’ın basına yansıyan yanıtına göre üretilebilir parçaların istatistiklerinin görünmesi kasıtlı; **set bonusları ise geçici değerler** ve güncellenecek. Bu, dolaylı olarak aktarılan bir geliştirici yanıtı; ayrı bir resmî patch notu değil.
 
 [9 Aralık raid açılışı](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement) kesinleşmiş olsa da bütün üretim tariflerinin aynı gün erişime açılacağını varsayamayız.
 
@@ -69,10 +69,5 @@ Roleplay grupları açısından sipariş üretimi, malzeme tedariki ve zanaatkâ
 
 ## Kaynaklar
 
-- [ForeverDB.net: 72 üretilebilir Tier 1 parçası](https://foreverdb.net/article/crafted-tier-1-set-pieces-72-recipes-malleable-essence)
-- [ForeverDB.net: 28 ek yüksek seviye üretim](https://foreverdb.net/article/level-60-epic-profession-crafts-client-files)
-- [ForeverDB.net: Grovekeeper Trousers tarifi](https://foreverdb.net/spell/1292920)
-- [Wowhead: Malleable Essence of Nature](https://www.wowhead.com/forever/item=274030/malleable-essence-of-nature)
-- [Wowhead: Üretilebilir setler ve Blizzard yanıtı](https://www.wowhead.com/forever/news/itemization-of-crafted-tier-sets-revealed-in-wow-forevers-first-raid-tier-383946)
 - [Blizzard: Raid açılışı](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement)
 - [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

@@ -30,7 +30,3 @@ Greymoor ve Markarth, temel oyun kapsamına ekleniyor. Western Skyrim, The Reach
 Yeni Tamriel Tome ücretsiz ve premium ödül seçenekleri sunuyor. Temel oyun güncellemesiyle ev dekorasyonu limitleri, minimap ve Companion özelleştirmeleri de geliştiriliyor.
 
 Rekabet yerine keşfe ve kendi temposunda ilerlemeye odaklanan oyuncular için özellikle güzel bir dönem.
-
-## Kaynaklar
-
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/seasontwo)

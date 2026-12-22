@@ -18,8 +18,3 @@ Skyrim oyuncularının tanıdığı bu bölge, ESO'nun İkinci Çağ atmosferind
 ## Şimdilik bildiklerimiz
 
 Bölgenin üçüncü sezonda geleceği doğrulandı. Kesin çıkış günü, görev dizileri ve ayrıntılı içerik listesi henüz bu duyuruyla doğrulanmış değil. Yeni bilgiler yayımlandıkça takip edeceğiz.
-
-## Kaynaklar
-
-- [Bethesda](https://elderscrolls.bethesda.net/en-US/news)
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/news/post/70643)

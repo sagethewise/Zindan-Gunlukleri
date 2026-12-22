@@ -11,9 +11,3 @@ Die Übersicht gliedert erlittenen Schaden nach Schadensarten und zeigt, welchen
 ## Wann erscheint die Funktion?
 
 Laut GGG ist die Funktion für den geplanten Vollrelease am **11. Dezember 2026 (PST)** vorgesehen. Es handelt sich um eine Vorabankündigung, nicht um eine Bestätigung der aktuellen Verfügbarkeit.
-
-[Offizielle Death-Recap-Demonstration ansehen](https://www.youtube.com/watch?v=mqC-WetT0Yo).
-
-## Quellen
-
-- [Grinding Gear Games — Path of Exile 2 Full Release: Death Recap](https://www.pathofexile.com/forum/view-thread/4021629)

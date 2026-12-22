@@ -13,7 +13,7 @@ Dies ist keine verifizierte Rangliste aller Spezialisierungen. Fähigkeiten, Enc
 
 ## Was verrät die Population auf Stufe 60?
 
-Der AOTC-Datenstand vom 2. Dezember umfasst 475.268 Charaktere auf Maximalstufe. Paladin führt mit 68.262 vor Druide (61.574) und Krieger (59.001). Das zeigt den potenziellen Spielerpool, nicht die tatsächliche Raidrolle oder den Erfolg.
+Die Community-Zählung vom 2. Dezember umfasst 475.268 Charaktere auf Maximalstufe. Paladin führt mit 68.262 vor Druide (61.574) und Krieger (59.001). Das zeigt den potenziellen Spielerpool, nicht die tatsächliche Raidrolle oder den Erfolg.
 
 ## Was sollte eine Raidanalyse messen?
 
@@ -29,7 +29,6 @@ Bereite eine Klasse passend zu deiner Rolle und Gruppe vor. Nach der Raidöffnun
 
 ## Quellen und verwandte Analysen
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [Klassenstatistik vom 2. Dezember](/de/spiele/wow-forever-class-population-december-2026)
 - [WoW Forever 1–60: Mit welchen Klassen levelt es sich leichter?](/de/spiele/wow-forever-leveling-class-analysis)

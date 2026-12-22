@@ -10,8 +10,3 @@ White Wolf and Renegade Game Studios announced on September 30 that their partne
 ## The new chapter
 
 Vampire: The Masquerade V6 is the first major project of this transition. Further details about other game lines remain to be announced; new editions should not be assumed.
-
-## Sources
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/thank-you-renegade-game-studios)
-- [Renegade Game Studios](https://renegadegamestudios.com/blog/an-update-on-renegade-and-world-of-darkness/)

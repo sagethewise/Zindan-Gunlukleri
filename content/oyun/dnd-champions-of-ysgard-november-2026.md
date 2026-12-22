@@ -20,7 +20,3 @@ Dread Linnorm ve Valkyrie gibi yaratıklar ile Yukarı Düzlemlerden haritalar, 
 Bariaur türü, Planar Pact feat'leri ve yeni silahlar karakter yaratımına farklı olanaklar katıyor.
 
 DDB Drops içerikleri aboneliğiniz devam ettiği sürece erişilebilir. Mitolojik ve düzlemler arası maceralar hazırlayan gruplar için güzel bir kaynak.
-
-## Kaynaklar
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2282-d-d-beyonds-november-drop-champions-of-ysgard)

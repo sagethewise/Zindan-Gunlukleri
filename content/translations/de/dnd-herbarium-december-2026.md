@@ -10,7 +10,3 @@ Crow & Crowns Herbarium ist im Partner-Zeitplan von D&D Beyond für den 15. Deze
 ## Kampagnenideen
 
 Erkundung, Sammeln und lokale Legenden bieten Abenteuer abseits des Kampfes. Es handelt sich um 5.5e-Partnerinhalte; der geplante Termin kann sich ändern.
-
-## Quellen
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2235-q4-2026-partnered-content-release-schedule)

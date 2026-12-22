@@ -35,6 +35,5 @@ Waylaid Crates füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshä
 
 ## Quellen
 
-- [WoW Professions — Fishing](https://www.wow-professions.com/forever/fishing-leveling-guide)
 - [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
 - [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)

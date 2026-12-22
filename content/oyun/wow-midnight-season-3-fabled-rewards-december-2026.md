@@ -32,5 +32,4 @@ Fabled stat örnekleri haste tetiklemeleri ve savunma/iyileştirme etkileri içe
 ## Kaynaklar
 
 - [Blizzard — Reflecting on Midnight Season 2 Rewards](https://news.blizzard.com/en-gb/article/24316984/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes)
-- [December 4 weekly recap](https://seramate.com/forever/news/2026/12/04/weekly-recap-talebound-forever-podcast-e56066c0)
 - [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://www.wowhead.com/news/is-mythic-loot-devaluing-heroic-raiding-in-midnight-381276)

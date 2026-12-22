@@ -7,7 +7,3 @@ Tactician, Paragon, Chieftain, Dancer, Noble, Packleader, Commander und Dreadlor
 ## Regeln und Verfügbarkeit
 
 Es handelt sich um 5e-kompatible Partnerinhalte. Der 1. Dezember ist der geplante Termin; die Verfügbarkeit im Shop ist noch nicht bestätigt. Besprecht den Einsatz mit eurem DM.
-
-## Quellen
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2235-q4-2026-partnered-content-release-schedule)

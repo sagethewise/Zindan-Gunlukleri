@@ -15,7 +15,3 @@ From December 1, adding and removing friends will temporarily be unavailable. Ex
 | Qualifier Weekend | December 19–20 |
 
 Four Star Trek Brawl decks and three Starter Decks are also in the store. Check the client for current event times and eligibility.
-
-## Sources
-
-- [Wizards of the Coast](https://www.magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026)

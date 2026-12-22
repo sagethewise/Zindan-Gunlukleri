@@ -31,5 +31,4 @@ Leveling rotanızı bu takılara bağımlı kurmayın; sınıf rehberlerimizdeki
 ## Kaynaklar
 
 - [Blizzard — official blocklist PSA](https://us.forums.blizzard.com/en/d4/t/psa-ring-of-misfortune-ring-of-the-jinx-and-amulet-of-dark-omens-blocklisted/273228)
-- [GamesRadar — December 2 coverage](https://www.gamesradar.com/games/diablo/blizzard-kicks-off-diablo-4-season-16-by-disabling-a-popular-leveling-exploit/)
 - [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://diablo4.life/guides/purveyor-of-curiosities-new)

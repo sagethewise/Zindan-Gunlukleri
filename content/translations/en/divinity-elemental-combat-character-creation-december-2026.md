@@ -13,9 +13,3 @@ The team is working on extensive character customization across races. Large con
 The writing team described folk-horror influences. This is a creative direction, not a complete story or launch schedule.
 
 Divinity is not Baldur's Gate 4. No confirmed release date was established. The cover represents earlier promotional material.
-
-## Sources
-
-- [PC Gamer – elemental interactions](https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/)
-- [PC Gamer – character customization](https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/)
-- [PC Gamer – Divinity overview](https://www.pcgamer.com/games/rpg/divinity-guide/)

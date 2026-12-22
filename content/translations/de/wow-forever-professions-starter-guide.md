@@ -55,8 +55,6 @@ Für jeden Beruf gibt es einen stufenweisen Plan von 1–300. Exakte Herstellung
 - [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
 - [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
 
-
-- [Zockify: Forever Professions](https://www.zockify.com/forever/professions/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
 Informationsstand: 6. Dezember 2026. Die Angaben wurden nicht durch eigene Live-Tests überprüft; eine Berechnung der Auktionshauskosten liegt nicht vor.

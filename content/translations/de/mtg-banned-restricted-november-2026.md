@@ -16,7 +16,3 @@ Wizards of the Coast veröffentlichte das letzte Formatupdate des Jahres 2026 mi
 Prüfe Pioneer- und Modern-Decks anhand der aktuellen Liste. Eine Restriktion unterscheidet sich von einem Verbot; die Competitive-Brawl-Entscheidung betrifft die Commander-Rolle.
 
 Die nächste Ankündigung wird Anfang 2027 erwartet. Prüfe die offizielle Liste vor Turnieren.
-
-## Quellen
-
-- [Wizards of the Coast](https://www.magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026)

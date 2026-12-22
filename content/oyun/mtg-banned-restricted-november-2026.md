@@ -27,7 +27,3 @@ Wizards of the Coast, 30 Kasım 2026 itibarıyla geçerli olan yılın son forma
 Pioneer ve Modern destelerini güncel yasak listesiyle karşılaştır. Bir kartın yasaklanması veya sadece kısıtlanması farklı kurallardır; Competitive Brawl kararının yalnızca commander kullanımına ilişkin olduğunu unutma.
 
 Bir sonraki açıklama 2027 başında bekleniyor. Etkinlik öncesinde resmî format listesini kontrol et.
-
-## Kaynaklar
-
-- [Wizards of the Coast](https://www.magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026)

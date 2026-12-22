@@ -16,7 +16,3 @@ Titan Comics ve White Wolf'un Wake in Hate serisinin ilk sayısı 10 Kasım'da �
 Şehirde huzursuzluk artarken gizemli ölümler vampir dünyasının dikkatini çekiyor. The Dutchman barının sahibi Silky, olayların arkasındaki gerçeği araştırmakla görevlendiriliyor.
 
 Masaüstü RPG ve Bloodlines 2 dünyasından beslenen seri, politik gerilim ve kişisel korkuyu çizgi roman formatına taşıyor. Bu bir oyun güncellemesi değil, ayrı bir çizgi roman yayını.
-
-## Kaynaklar
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/wake-in-hate-1)

@@ -11,9 +11,3 @@ Survivability is an important part of character progression. Death Recap can hel
 ## When is it coming?
 
 GGG says the feature will arrive with the planned **December 11, 2026 (PST)** full release. This is a pre-release announcement, not confirmation that the feature is available now.
-
-[Watch the official Death Recap demonstration](https://www.youtube.com/watch?v=mqC-WetT0Yo).
-
-## Sources
-
-- [Grinding Gear Games — Path of Exile 2 Full Release: Death Recap](https://www.pathofexile.com/forum/view-thread/4021629)

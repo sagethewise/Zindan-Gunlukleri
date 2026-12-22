@@ -1,4 +1,4 @@
-**Datenstand: 2. Dezember 2026.** Der Anteil auf Maximalstufe ist keine gemessene Levelzeit. Wir verwenden den AOTC-Datenstand aus unserem vorherigen Beitrag und trennen ihn von unserer redaktionellen Einschätzung der Klassenmechaniken.
+**Datenstand: 2. Dezember 2026.** Der Anteil auf Maximalstufe ist keine gemessene Levelzeit. Wir verwenden den Stand der Community-Zählung aus unserem vorherigen Beitrag und trennen ihn von unserer redaktionellen Einschätzung der Klassenmechaniken.
 
 ## Census und Level-Erlebnis
 
@@ -35,7 +35,6 @@ Der Schamane führt beim klasseninternen Anteil, der Paladin bei der absoluten A
 
 ## Quellen und verwandte Analysen
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [Klassenstatistik vom 2. Dezember](/de/spiele/wow-forever-class-population-december-2026)
 - [Die besten WoW Forever-Klassen für Gelegenheitsspieler](/de/spiele/wow-forever-casual-class-analysis)

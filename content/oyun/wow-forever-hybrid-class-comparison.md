@@ -40,7 +40,6 @@ En esnek keşif profili için Druid'i, savunma odaklı profil için Paladin'i, d
 
 ## Kaynaklar ve ilgili analizler
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [2 Aralık sınıf istatistikleri](/oyun/wow-forever-class-population-december-2026)
 - [WoW Forever 1–60: Hangi class ile leveling daha rahat?](/oyun/wow-forever-leveling-class-analysis)

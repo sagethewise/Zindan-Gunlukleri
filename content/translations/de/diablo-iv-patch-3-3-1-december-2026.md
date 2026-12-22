@@ -21,4 +21,3 @@ Nach Veröffentlichung des Patches werden die Empfehlungen für Gegenstände und
 ## Quellen
 
 - [Blizzard – Offizielle Patchnotes](https://news.blizzard.com/es-es/article/24316980/notas-del-parche-de-diablo-iv)
-- [Blizzard-Ankündigung – englischer Blue Tracker](https://www.wowhead.com/diablo-4/blue-tracker/news/eu/diablo-iv-patch-notes-diablo-iv-blizzard-news-24316980)

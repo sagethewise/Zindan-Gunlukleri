@@ -55,11 +55,11 @@ Başlangıç sandıkları erken gri olursa önce mevcut skill sınırına bak. B
 
 ## 250–300 ve dungeon kapıları
 
-Blackrock Depths içindeki kilitler için kaynaklar farklı skill eşikleri ve üst sınırlar bildiriyor (Shadowforge Lock için 265'e kadar ilerleme; başka kapılar için 280'den sonra rota). Bu nedenle BRD'yi kesin 250–300 rotası olarak önermiyoruz. Heavy Junkbox'ları ve Tyr's Hand'deki Scarlet Footlocker'ları değerlendir; elite mob gruplarına dikkat et. Dungeon girişinde kilit açarken Shadowforge Key yerine Pick Lock kullan; skill artışını kontrol et. Saatlik instance sınırını unutma. [Blackrock Depths rehberi](/oyun/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+Blackrock Depths içindeki kilitler için skill eşikleri henüz kesin değil (Shadowforge Lock yaklaşık 265'e kadar, diğer kapılar 280'den sonra skill verebilir). Bu nedenle BRD'yi kesin 250–300 rotası olarak önermiyoruz. Heavy Junkbox'ları ve Tyr's Hand'deki Scarlet Footlocker'ları değerlendir; elite mob gruplarına dikkat et. Dungeon girişinde kilit açarken Shadowforge Key yerine Pick Lock kullan; skill artışını kontrol et. Saatlik instance sınırını unutma. [Blackrock Depths rehberi](/oyun/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
 
 ## Junkbox ve Lockbox eşikleri
 
-Junkbox'lar Pick Pocket'tan, Lockbox'lar normal loot'tan gelir. Aşağıdaki değerler Classic referansıyla uyumlu kaynaklardan alınmıştır; Forever'daki tüm kutuların canlı oyun testi değildir.
+Junkbox'lar Pick Pocket'tan, Lockbox'lar normal loot'tan gelir. Aşağıdaki değerler Classic ile uyumlu referans değerleridir; Forever'daki tüm kutuların canlı oyun testi değildir.
 
 | Kutu | Minimum skill (referans) |
 | --- | --- |
@@ -79,11 +79,3 @@ Junkbox'lar Pick Pocket'tan, Lockbox'lar normal loot'tan gelir. Aşağıdaki de�
 Başka oyuncu kilitli kutuyu trade penceresinin 'Will not be traded' alanına koyar. Pick Lock'u kutuya uygula, trade işlemini tamamla. Kutuyu kendine transfer etmen gerekmez. Skill aralığı uygunsa bu şekilde de puan kazanabilirsin.
 
 [Tüm meslek rehberleri](/oyun/wow-forever-professions-starter-guide) · [Legacy](/oyun/wow-forever-legacy-system-guide#legacy-calculator)
-
-## Kaynaklar
-
-- [Zockify — Lockpicking](https://www.zockify.com/forever/rogue/lockpicking/)
-- [Warcraft Tavern — Lockpicking](https://www.warcrafttavern.com/forever/guides/lockpicking/)
-- [Kickegg — Footlocker and box reference](https://wowforever.kickegg.net/articles/forever-rogue-lockpicking-guide)
-- [WoW Professions — Lockpicking](https://www.wow-professions.com/forever/lockpicking-leveling-guide)
-- [Wowhead — Classic lockpicking reference](https://www.wowhead.com/classic/guide/classic-pickpocketing-and-lockpicking)

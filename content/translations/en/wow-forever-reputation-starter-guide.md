@@ -26,7 +26,6 @@ Check your in-game Reputation panel and vendor requirements. See our [Legacy gui
 
 ## Sources
 
-- [Zockify: Forever Reputation](https://www.zockify.com/forever/reputation/)
 - [Blizzard: Legacy System](https://news.blizzard.com/en-us/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 
 Source review: December 6, 2026. This is a starter guide, not an exhaustive faction farming or vendor catalog.

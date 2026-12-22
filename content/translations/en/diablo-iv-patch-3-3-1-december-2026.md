@@ -21,4 +21,3 @@ Once the patch goes live, we’ll revisit the item and set recommendations in ou
 ## Sources
 
 - [Blizzard – Official patch notes](https://news.blizzard.com/es-es/article/24316980/notas-del-parche-de-diablo-iv)
-- [Blizzard announcement – English Blue Tracker](https://www.wowhead.com/diablo-4/blue-tracker/news/eu/diablo-iv-patch-notes-diablo-iv-blizzard-news-24316980)

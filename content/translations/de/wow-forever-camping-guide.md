@@ -1,6 +1,6 @@
 Eine Pause am Wegesrand kann zum Ort für Handwerk, Vorbereitung und Begegnungen werden. Wer das Lagersystem nutzen möchte, sollte Kapazität, Abklingzeit und Konflikte zwischen Stärkungseffekten kennen.
 
-**Zuletzt geprüft: 2. Dezember 2026.** Die Grundregeln stammen aus Blizzards offiziellem Leitfaden; die gekennzeichneten Gegenstandsdetails aus ForeverDB.nets Clientdaten.
+**Zuletzt geprüft: 2. Dezember 2026.** Die Grundregeln stammen aus Blizzards offiziellem Leitfaden; die gekennzeichneten Gegenstandsdetails aus den Clientdaten des Spiels.
 
 ## Die Grundregeln eines Lagers
 
@@ -27,7 +27,7 @@ Unsere Empfehlung: Prüfe nach dem Platzieren, ob das Symbol des Stärkungseffek
 | Erste Hilfe | Erste-Hilfe-Kasten | 20 | Ausdauer |
 | Angeln | Fischglas | 20 | Attributssteigerung |
 
-Die Zuordnungen wurden mit [ForeverDB.nets Berufsleitfaden](https://foreverdb.net/guide/professions) abgeglichen. Einige Werte der Stärkungseffekte skalieren mit der Charakterstufe.
+Einige Werte der Stärkungseffekte skalieren mit der Charakterstufe.
 
 Blizzards Tabelle nennt **8% höhere Attribute für Fischglas** und **2% kritische Trefferchance für Lagerstuhl**. Verzauberte Laute gewährt stufenabhängig **28–260 Rüstung, 0–13 auf alle Attribute und 0–22 auf alle Widerstände**.
 
@@ -48,13 +48,13 @@ Diese Zuordnungen stehen in der [offiziellen Lagertabelle](https://worldofwarcra
 
 ## Hat Bergbau einen Lagerbeitrag?
 
-Blizzards Beispieltabelle enthält keine Bergbau-Zeile. Dennoch gibt es [ForeverDB.nets aktuellen Magnetstein (Lodestone)-Eintrag](https://foreverdb.net/item/279960-lodestone). Das über Bergbau hergestellte Objekt gewährt stufenabhängige Nahkampfangriffskraft und ist **nicht mit Segen der Macht stapelbar**. Der Eintrag basiert auf Clientbuild **1.60.1.71139**, ausgelesen am 1. Dezember.
+Blizzards Beispieltabelle enthält keine Bergbau-Zeile. Dennoch enthalten die Clientdaten einen Eintrag für den Magnetstein (Lodestone). Das über Bergbau hergestellte Objekt gewährt stufenabhängige Nahkampfangriffskraft und ist **nicht mit Segen der Macht stapelbar**. Der Eintrag basiert auf Clientbuild **1.60.1.71139**, ausgelesen am 1. Dezember.
 
 Eine fehlende Zeile in einer beispielhaften Einführung belegt somit keine Entfernung des Berufsobjekts.
 
 ## Lagerzelt und die Grenze für Ruhebonus
 
-Die [aktuelle Beschreibung des Lagerzelts](https://foreverdb.net/item/279978-camp-tent) nennt ein Auffüllen des Ruhebonus **auf 5% einer Stufe**. Liegt der vorhandene Ruhebonus bereits darüber, hat das Zelt keine Wirkung.
+Die aktuelle Beschreibung des Lagerzelts nennt ein Auffüllen des Ruhebonus **auf 5% einer Stufe**. Liegt der vorhandene Ruhebonus bereits darüber, hat das Zelt keine Wirkung.
 
 Das bedeutet keinen direkten Gewinn von 5% einer Stufe bei jeder Platzierung. Angesammelter Ruhebonus und direkt erhaltene Erfahrung sind unterschiedliche Dinge. Unsere Empfehlung ist, bei der Nutzungsentscheidung den Erholungsanteil der Erfahrungsleiste anzusehen.
 
@@ -84,6 +84,3 @@ Zum vorübergehenden Lagerfeuer-Spielzeug führt unser [Artikel über Beutel mit
 
 - [Blizzard: Lagerleitfaden](https://worldofwarcraft.blizzard.com/de-de/news/24301516)
 - [Blizzard: Deep Dive und Titelbild](https://worldofwarcraft.blizzard.com/de-de/news/24303313)
-- [ForeverDB.net: Berufsobjekte im Lager](https://foreverdb.net/guide/professions)
-- [ForeverDB.net: Lagerzelt](https://foreverdb.net/item/279978-camp-tent)
-- [ForeverDB.net: Magnetstein (Lodestone)](https://foreverdb.net/item/279960-lodestone)

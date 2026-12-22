@@ -24,9 +24,3 @@ Tzimisce, Vicissitude und Tellurgy kommen hinzu. Weitere Lifepaths, Merits, Clan
 ## Test und bisherige Bücher
 
 Die offene Alpha ist über Demiplane verfügbar. Vieles aus der V5-Hintergrundgeschichte bleibt relevant, eine vollständige Regelkompatibilität ist jedoch nicht zu erwarten. Das November-Tagebuch ersetzt manche früheren Alpha-Angaben. Entscheidend ist, wie gut persönlicher Horror und politische Intrigen am Tisch funktionieren.
-
-## Quellen
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/vtm-sixth-edition-alpha2-now-live)
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/vtm-sixth-edition-faq)
-- [V5 Rules Reference](https://vampirolife.com/en/rules/hunger-dice)

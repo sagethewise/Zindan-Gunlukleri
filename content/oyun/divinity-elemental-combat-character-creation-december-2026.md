@@ -25,9 +25,3 @@ Ekip farklı ırklara yönelik kapsamlı karakter özelleştirmesi üzerinde ça
 Yazar ekibi folk horror etkilerinden bahsediyor. Bu bir tasarım yönü; oyunun bütün hikâyesi veya çıkış takvimi açıklanmış değil.
 
 Divinity, Baldur's Gate 4 değil. Kesin çıkış tarihi henüz doğrulanmadı. Kapak önceki tanıtımı temsil ediyor.
-
-## Kaynaklar
-
-- [PC Gamer – elemental interactions](https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/)
-- [PC Gamer – character customization](https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/)
-- [PC Gamer – Divinity overview](https://www.pcgamer.com/games/rpg/divinity-guide/)

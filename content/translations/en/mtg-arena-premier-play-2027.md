@@ -3,7 +3,3 @@ On December 11, Wizards of the Coast announced its 2027 Premier Play plans. Aren
 ## For competitive players
 
 Check official announcements for eligibility, formats and qualification dates. The new series does not grant automatic Pro Tour entry to every ranked player. Further calendar details are expected after the December Qualifier Weekend.
-
-## Sources
-
-- [Source](https://www.magic.wizards.com/en/news/mtg-arena/premier-play-2027)

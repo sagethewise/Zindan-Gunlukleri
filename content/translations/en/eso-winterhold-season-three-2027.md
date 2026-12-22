@@ -7,8 +7,3 @@ Familiar to Skyrim players, this region offers a different historical perspectiv
 ## What we know
 
 The region is confirmed for Season Three. The announcement does not establish an exact release day, quest lines or a complete content list. We will follow further updates.
-
-## Sources
-
-- [Bethesda](https://elderscrolls.bethesda.net/en-US/news)
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/news/post/70643)

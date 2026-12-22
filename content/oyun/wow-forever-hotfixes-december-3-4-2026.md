@@ -35,5 +35,4 @@ Bunlar seçilmiş düzeltmelerdir; tüm talent değişiklikleri için ayrı clas
 ## Kaynaklar
 
 - [Blizzard — December 4 hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
-- [Blue Tracker — December 4 hotfixes](https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-4-2026/)
 - [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://us.millenium.gg/guide/4950.html)

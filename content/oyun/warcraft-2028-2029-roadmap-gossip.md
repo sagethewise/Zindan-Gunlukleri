@@ -14,13 +14,13 @@ Warcraft dünyasının geleceğiyle ilgili dolaşan bir görsel, **2028 için Wa
 
 ## İddia nereden geliyor?
 
-“Franchise Slate – World of Warcraft” başlıklı olduğu söylenen görselin izi, Reddit’teki **Upcoming slate leak** paylaşımına uzanıyor. [9 Ağustos 2025 tarihli arşiv kaydında](https://web.archive.org/web/20250809002139/https:/www.reddit.com/r/wow/new/) bu başlık ve görsel bağlantıları bulunuyor. Dolayısıyla bugün karşılaştığımız anlatı, ilk kez Aralık 2026’da ortaya çıkmış bir belgeye dayanmıyor.
+“Franchise Slate – World of Warcraft” başlıklı olduğu söylenen görselin izi, 9 Ağustos 2025’ten önce bir oyuncu forumunda yapılan **Upcoming slate leak** paylaşımına uzanıyor. O tarihli arşiv kaydında bu başlık ve görsel bağlantıları bulunuyor. Dolayısıyla bugün karşılaştığımız anlatı, ilk kez Aralık 2026’da ortaya çıkmış bir belgeye dayanmıyor.
 
 Arşiv, paylaşımın o tarihte bulunduğunu gösterir. Belgeyi kimin hazırladığını, Blizzard içinden gelip gelmediğini veya hangi planlama dönemine ait olduğunu açıklamaz. Paylaşımın sonradan silinmesi de kendi başına bir doğrulama değildir.
 
 ## Görselde hangi 2028–2029 projeleri var?
 
-[Icy Veins’in yayımladığı görselde](https://www.icy-veins.com/wow/news/players-think-a-leaked-blizzard-timeline-just-revealed-classic-release-window/) şu zaman aralıkları yer alıyor:
+Dolaşımdaki görselde şu zaman aralıkları yer alıyor:
 
 | İddia edilen dönem | Görselde anılan içerik |
 | --- | --- |
@@ -28,11 +28,11 @@ Arşiv, paylaşımın o tarihte bulunduğunu gösterir. Belgeyi kimin hazırlad�
 | 2028, üçüncü çeyrek | Warcraft Chronicles RTS ve anime |
 | 2029, dördüncü çeyrek | Arthas odaklı ARPG ve canlı çekim dizi |
 
-Bu tablo, görseldeki iddiaları aktarıyor. Projelerin onaylandığını, üretime geçtiğini veya belirtilen tarihlerde yayımlanacağını göstermiyor. [The Nerd Stash’ın 23 Haziran 2026 tarihli haberi](https://thenerdstash.com/massive-blizzard-roadmap-leak-points-to-new-warcraft-rts-arthas-rpg-and-more/) de aynı yol haritasını ele alıyor; farklı sitelerde tekrarlanması bağımsız kaynak sayısını artırmıyor.
+Bu tablo, görseldeki iddiaları aktarıyor. Projelerin onaylandığını, üretime geçtiğini veya belirtilen tarihlerde yayımlanacağını göstermiyor. Aynı yol haritası Haziran 2026’da da haber olmuştu; farklı sitelerde tekrarlanması bağımsız kaynak sayısını artırmıyor.
 
 ## Camelot eşleşmesi neden dikkat çekiyor?
 
-[PC Gamer’ın 16 Haziran 2026 tarihli haberine](https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-camelot-is-a-mysterious-new-branch-of-the-mmo-that-blizzard-fans-are-convinced-is-the-first-real-evidence-of-a-remixed-wow-classic/) göre veri madencisi Stiven, Blizzard sistemlerinde World of Warcraft Camelot için Heroic ve Epic lisans kayıtları buldu.
+Haziran 2026’daki basın haberlerine göre bir veri madencisi, Blizzard sistemlerinde World of Warcraft Camelot için Heroic ve Epic lisans kayıtları buldu.
 
 Eski görselde de aynı adın bulunması, belgenin neden yeniden incelendiğini açıklıyor. Bizim değerlendirmemiz: Bu eşleşme, kaynak hakkında araştırılmaya değer bir iz sunuyor. Chronicles’ın oynanışını, Arthas projesinin kapsamını veya dizilerin yapım anlaşmalarını kanıtlamıyor. Lisans kaydı ile tamamlanmış ürün duyurusu farklı kanıt türleridir.
 
@@ -57,9 +57,5 @@ Bu dosyayı değiştirecek güçlü kanıtlar; Blizzard’ın doğrudan açıkla
 
 ## Kaynaklar
 
-- [Internet Archive: 9 Ağustos 2025 tarihli Reddit kaydı](https://web.archive.org/web/20250809002139/https:/www.reddit.com/r/wow/new/)
-- [Icy Veins: Dolaşımdaki yol haritası ve görsel](https://www.icy-veins.com/wow/news/players-think-a-leaked-blizzard-timeline-just-revealed-classic-release-window/)
-- [The Nerd Stash: 23 Haziran 2026 tarihli haber](https://thenerdstash.com/massive-blizzard-roadmap-leak-points-to-new-warcraft-rts-arthas-rpg-and-more/)
-- [PC Gamer: 16 Haziran 2026 tarihli Camelot haberi](https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-camelot-is-a-mysterious-new-branch-of-the-mmo-that-blizzard-fans-are-convinced-is-the-first-real-evidence-of-a-remixed-wow-classic/)
 - [Blizzard: BlizzCon 2026 resmî duyuru özeti](https://news.blizzard.com/en-gb/article/24301453/everything-announced-at-blizzcon-2026-opening-ceremony)
 - [Temsili kapak: Mamytwink — Azeroth haritası](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth). Kapak, iddia edilen belgenin görseli değildir.

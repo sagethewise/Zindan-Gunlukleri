@@ -15,7 +15,3 @@ category: "Magic"
 ## Oyuncular için anlamı
 
 Bu, farklı fantastik evrenleri kart oyununun mekanikleriyle buluşturan bir iş birliği. Kart listesi, format uygunluğu ve fiyat gibi ayrıntıları resmi ürün açıklamalarından takip etmek gerekiyor. Şimdilik belirli kartların gücü veya turnuva etkisi hakkında kesin hüküm vermek için erken.
-
-## Kaynak
-
-[Duyuru / kaynak](https://magic.wizards.com/ja/news/announcements/magic-the-gathering-and-star-wars-unite-two-legendary-fandoms)

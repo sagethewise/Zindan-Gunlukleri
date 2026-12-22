@@ -7,7 +7,3 @@ Rosewater untersucht Mechanik, zwischenmenschliche Psychologie und Gruppenverhal
 ## Dungeon-Diaries-Einschätzung
 
 An einem Commander-Tisch geht es nicht nur um starke Karten, sondern auch darum, die Absichten anderer Spieler zu verstehen. Kartendesign prägt somit das soziale Erlebnis. Lesenswert für Fans von Rollenspiel und gemeinschaftlichem Spielen.
-
-## Quellen
-
-- [Wizards of the Coast](https://magic.wizards.com/en/news/making-magic/the-joy-of-others)

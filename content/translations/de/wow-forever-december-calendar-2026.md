@@ -4,7 +4,7 @@ Im Dezember stehen in WoW Forever ein Jahrmarktsbesuch, die ersten Raids und ein
 
 | Datum | Inhalt | Quellenstatus |
 | --- | --- | --- |
-| 7. Dezember 2026 | Dunkelmond-Jahrmarkt in Mulgore | Im Forever-Guide von Wowhead gelistet; im Spielkalender prüfen |
+| 7. Dezember 2026 | Dunkelmond-Jahrmarkt in Mulgore | Erwarteter Termin; im Spielkalender prüfen |
 | 9. Dezember 2026 | Barrow Deeps, Hyjal Summit und Onyxia's Lair | Von Blizzard angekündigt |
 | 15. Dezember 2026 – 2. Januar 2027 | Winterhauchfest | Community-Kalender mit Verweis auf Clientdaten; separate offizielle Forever-Bestätigung steht aus |
 
@@ -12,7 +12,7 @@ Geprüft am **1. Dezember 2026**. Unbestätigte Startzeiten rechnen wir nicht in
 
 ## 7. Dezember: Jahrmarkt und Levelbonus unterscheiden
 
-[Wowheads Forever-Guide](https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide) nennt für den Besuch in Mulgore den 7.–13. Dezember. Sayges Werte- und Schadensboni können Abenteuer in der offenen Welt erleichtern.
+Der Besuch in Mulgore wird für den 7.–13. Dezember erwartet. Sayges Werte- und Schadensboni können Abenteuer in der offenen Welt erleichtern.
 
 Einen **direkten EP-Bonus von 10 Prozent für Forever konnten wir jedoch nicht bestätigen**. Die Erfahrungsboni von WHEE! und dem Dunkelmond-Zylinder aus [Blizzards Artikel zum modernen WoW](https://news.blizzard.com/en-us/article/23785338/the-darkmoon-faire-returns) gelten nicht automatisch auch für Forever.
 
@@ -32,7 +32,7 @@ Für Onyxia musst du die Zugangsquestreihe abschließen und das **Drakefire Amul
 
 ## 15. Dezember: Winterhauchfest erwartet
 
-Der [WoWCalc-Kalender](https://wowcalc.net/en/forever/wiki/calendar?day=2026-12-01) und eine [Winterhauchfest-Seite mit Verweis auf Forever-Clientdaten](https://www.tbc-rep-calculator.com/calendar/winter-veil-2026/) nennen den Zeitraum 15. Dezember bis 2. Januar. Bei unserer Prüfung fanden wir keine separate Blizzard-Ankündigung, die diese Termine für Forever bestätigt. Deshalb führen wir sie als erwartete Daten.
+Die Clientdaten des Spiels nennen den Zeitraum 15. Dezember bis 2. Januar. Bei unserer Prüfung fanden wir keine separate Blizzard-Ankündigung, die diese Termine für Forever bestätigt. Deshalb führen wir sie als erwartete Daten.
 
 ## Eine kleine Checkliste für die Goldplanung
 
@@ -48,8 +48,5 @@ Auch Rollenspieler und Entdecker können einen Jahrmarktsbesuch in ihre Reise ei
 
 - [Blizzard: Raid-Öffnung und Zugangsvoraussetzungen](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement)
 - [Blizzard: Weltbuff-Korrekturen vom 23. November](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/15)
-- [Wowhead: Forever-Guide zum Dunkelmond-Jahrmarkt](https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide)
 - [Blizzard: Jahrmarktsboni im modernen WoW](https://news.blizzard.com/en-us/article/23785338/the-darkmoon-faire-returns)
-- [WoWCalc: Forever-Spielkalender](https://wowcalc.net/en/forever/wiki/calendar?day=2026-12-01)
-- [WoW Forever Tools: Hinweise zu Winterhauchfest-Clientdaten](https://www.tbc-rep-calculator.com/calendar/winter-veil-2026/)
 - [Titelbild: Blizzard — BlizzCon 2026](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

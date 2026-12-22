@@ -70,9 +70,4 @@ To celebrate Patch 8, the original article reported a 20% discount:
 
 ---
 
-## 🔗 Sources
-- [Official Larian announcement](https://baldursgate3.game/news/the-final-patch-new-subclasses-photo-mode-and-cross-play_138)
-- [PC Gamer: Patch 8 review](https://www.pcgamer.com/games/rpg/thank-you-for-ruining-my-life-larian-even-after-900-hours-and-a-dozen-playthroughs-baldurs-gate-3s-patch-8-has-me-obsessed-all-over-again)
-- [Steam page](https://store.steampowered.com/app/1086940/Baldurs_Gate_3/)
-
 > 🧙 *Ready? It's time to return to Faerûn with your new subclass.*

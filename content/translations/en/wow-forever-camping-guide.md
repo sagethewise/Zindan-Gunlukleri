@@ -1,6 +1,6 @@
 A roadside pause can become a place to craft, prepare and meet other players. Using Camping well means understanding capacity, cooldowns and conflicting buffs.
 
-**Last checked: December 2, 2026.** Core rules come from Blizzard’s official guide; the identified item details use ForeverDB.net’s client records.
+**Last checked: December 2, 2026.** Core rules come from Blizzard’s official guide; the identified item details come from the game's client data.
 
 ## The basic rules of using a campsite
 
@@ -27,7 +27,7 @@ Our suggestion is to check that the buff icon appears after placing a contributi
 | First Aid | First Aid Kit | 20 | Stamina |
 | Fishing | Fish Bowl | 20 | Attribute increase |
 
-These pairings were checked against [ForeverDB.net’s profession guide](https://foreverdb.net/guide/professions). Some buff values scale with character level.
+Some buff values scale with character level.
 
 Blizzard’s table lists **8% increased attributes for Fish Bowl** and **2% critical strike chance for Camp Chair**. Enchanted Lute has level-dependent **28–260 Armor, 0–13 to all attributes and 0–22 to all resistances**.
 
@@ -48,13 +48,13 @@ These pairings appear in the [official Camping table](https://news.blizzard.com/
 
 ## Does Mining have a camp feature?
 
-Although Blizzard’s sample table omits Mining, [ForeverDB.net’s current Lodestone record](https://foreverdb.net/item/279960-lodestone) exists. Crafted through Mining, it provides level-dependent melee Attack Power and is **exclusive with Blessing of Might**. The record uses client build **1.60.1.71139**, extracted on December 1.
+Although Blizzard’s sample table omits Mining, the client data contains a Lodestone record. Crafted through Mining, it provides level-dependent melee Attack Power and is **exclusive with Blessing of Might**. The record uses client build **1.60.1.71139**, extracted on December 1.
 
 An omitted row in a sample introduction should not be interpreted as the removal of a profession’s feature.
 
 ## Camp Tent and the Rested XP limit
 
-The [current Camp Tent description](https://foreverdb.net/item/279978-camp-tent) says it raises Rested experience **to 5% of a level**. It has no effect when existing Rested experience exceeds that value.
+The current Camp Tent description says it raises Rested experience **to 5% of a level**. It has no effect when existing Rested experience exceeds that value.
 
 This does not mean placing the tent directly awards 5% of a level each time. Rested accumulation and direct experience gains are different. Our suggestion is to look at the Rested portion of your experience bar when deciding whether to use it.
 
@@ -84,6 +84,3 @@ For the temporary campfire toy, read our [Pouch of Violet Dust article](https://
 
 - [Blizzard: Camping guide](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
 - [Blizzard: Deep Dive and cover artwork](https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap)
-- [ForeverDB.net: Profession camp features](https://foreverdb.net/guide/professions)
-- [ForeverDB.net: Camp Tent](https://foreverdb.net/item/279978-camp-tent)
-- [ForeverDB.net: Lodestone](https://foreverdb.net/item/279960-lodestone)

@@ -24,7 +24,7 @@ Richard A. Knaak’s **War of the Ancients** trilogy — *The Well of Eternity*,
 
 Orcs are not native to Azeroth. Their history begins with Draenor’s clans and their draenei neighbors. The Burning Legion’s interference, Kil’jaeden’s plans and Gul’dan’s rise are part of the process that turns the clans into a destructive war machine. The **Dark Portal** is the threshold where this history joins Azeroth’s own.
 
-Christie Golden’s **Rise of the Horde** is a central reading stop for understanding that transformation. [The author’s introduction](https://www.christiegolden.com/warcraft) outlines the journey from life on Draenor to the Legion’s influence. It opens a way to read the Horde as communities confronting their past, beyond its role as a playable faction.
+Christie Golden’s **Rise of the Horde** is a central reading stop for understanding that transformation. The novel outlines the journey from life on Draenor to the Legion’s influence. It opens a way to read the Horde as communities confronting their past, beyond its role as a playable faction.
 
 Keep one distinction in mind: the Horde of the first wars and the Horde later shaped by Thrall do not have identical political or moral foundations. A surviving name does not mean that its institutions and purposes have remained unchanged.
 
@@ -42,7 +42,7 @@ The **Third War** brings us to *Warcraft III: Reign of Chaos*. The Scourge under
 
 ## Where does the Warcraft film fit?
 
-Directed by Duncan Jones, **Warcraft (2016)** offers a cinematic introduction to the encounter between humans and orcs. Lothar and Durotan bring us into the two sides’ worlds; [Universal’s film page](https://www.universalpicturesathome.com/movies/warcraft) includes a synopsis and trailer.
+Directed by Duncan Jones, **Warcraft (2016)** offers a cinematic introduction to the encounter between humans and orcs. Lothar and Durotan bring us into the two sides’ worlds.
 
 The film does not reproduce the games’ history exactly and belongs to a **separate adaptation continuity**. *Warcraft: Durotan* and the official movie novelization belong to that branch too. It can introduce the characters and atmosphere, but its events should not be used directly to establish details of the games’ chronology.
 
@@ -72,7 +72,7 @@ The expansions carry Azeroth’s story into new places and conflicts. This seque
 
 These books are not all set during the expansion beside them. *Shadows Rising* is a prequel; *War of the Scaleborn* returns to ancient events that inform Dragonflight. The expedition to alternate Draenor in *Warlords of Draenor* also remains part of the main game’s story; it is not classified as a separate adaptation continuity like the film.
 
-For **Midnight**, Quel’Thalas, the Sunwell and the history of the elven peoples become important again. [Blizzard’s journey from The Burning Crusade to Midnight](https://news.blizzard.com/en-us/article/24264003/explore-the-lands-legends-and-legacy-of-the-burning-crusade-to-midnight) connects familiar places with the newer narrative. [Blood Ties](https://www.penguinrandomhouse.com/books/538376/blood-ties-world-of-warcraft-midnight-by-christie-golden/) approaches this period through Alleria, Turalyon and Arator’s family story.
+For **Midnight**, Quel’Thalas, the Sunwell and the history of the elven peoples become important again. [Blizzard’s journey from The Burning Crusade to Midnight](https://news.blizzard.com/en-us/article/24264003/explore-the-lands-legends-and-legacy-of-the-burning-crusade-to-midnight) connects familiar places with the newer narrative. Blood Ties approaches this period through Alleria, Turalyon and Arator’s family story.
 
 ## Forever: a separate path within the Vanilla era
 
@@ -90,12 +90,9 @@ You do not need to arrange every novel before your first reading. For world hist
 
 ## Sources and reading notes
 
-Links throughout the article lead to sources for the relevant events or works. Original book titles are retained to make editions and translations easier to identify. Additional reference points:
+Original book titles are retained to make editions and translations easier to identify. Official Blizzard pages:
 
-- [Dark Horse — Chronicle volumes and their scope](https://www.darkhorsedirect.com/products/world-of-warcraft-chronicle-hardcover-volumes)
 - [Warcraft III — original game manual](https://ftp.blizzard.com/pub/misc/Warcraft%20III%20Manual.pdf): the period’s historical account, to be read alongside later additions and revisions.
-- [Warcraft Wiki — novel guide](https://warcraft.wiki.gg/wiki/Novel_guide): a community reference for comparing the periods covered by books.
-- [Warcraft Wiki — film universe](https://warcraft.wiki.gg/wiki/WFU): the distinction between adaptation and game continuity.
 - Blizzard’s official introductions to [Shadows Rising](https://news.blizzard.com/en-us/article/23317721/shadows-rising-now-available), [War of the Scaleborn](https://news.blizzard.com/en-us/article/23987094/world-of-warcraft-war-of-the-scaleborn-novel-now-available) and [Before the Storm](https://news.blizzard.com/en-gb/article/21788098/before-the-storm-excerpt-one).
 
 Sources checked: **December 2, 2026**. Explanations and reading suggestions are an original Dungeon Diaries compilation. Representative cover map: [Mamytwink — Azeroth and Eastern Kingdoms maps](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth).

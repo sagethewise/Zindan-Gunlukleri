@@ -59,7 +59,7 @@ Başlangıçta bir karakter ağaçlarda toplam **16 puan** harcayabiliyor. Hesap
 | Adventure | Field Medicine | 2 | Recently Bandaged −5 sn/rank; dungeon, raid, BG dışında. |
 | Adventure | Field Guide | 3 | Kamp özelliği cooldown'u yaklaşık −%8/17/25. |
 | Adventure | High Alert | 2 | Stealth tespitinde efektif seviye +1/rank; BG dışında. |
-| Resourcefulness | Reagent Economy | 1 | Satıcı class reagent'ları gerekmez; kamp malzemesi etkisi kaynaklarda farklıdır. Alındıktan sonra [Poisons](/oyun/wow-forever-poisons-guide) skill'inin artmadığı bildiriliyor (21 Aralık 2026). |
+| Resourcefulness | Reagent Economy | 1 | Satıcı class reagent'ları gerekmez; kamp malzemesi etkisini oyunda kontrol et. Alındıktan sonra [Poisons](/oyun/wow-forever-poisons-guide) skill'inin artmadığı bildiriliyor (21 Aralık 2026). |
 | Resourcefulness | Gourmand | 3 | Yemek buff süresi +%33/67/100. |
 | Resourcefulness | Diplomat | 5 | Reputation kazancı +%2/rank (+%10). |
 | Resourcefulness | The Quick and the Dead | 2 | Ruh hızı +%5/rank; dirilme sonrası destek yetenekleri 1/2 dk veya combat'a kadar ücretsiz. |
@@ -87,7 +87,7 @@ Böylece “balıkçılıkla ilgileniyorum” gibi genel bir tercihi gerçekten 
 
 | Kazanılan toplam Legacy Point | Ödül |
 | --- | --- |
-| 15 / 10 (kaynak farkı) | Holstered Replica Ironforge Air Rifle |
+| 15 / 10 (oyunda kontrol et) | Holstered Replica Ironforge Air Rifle |
 | 25 | Spectral Bear Cub — pet |
 | 40 | Spectral Bear Tabard |
 | 55 | Reins of the Spectral Bear — mount |
@@ -161,11 +161,3 @@ Ağaçlarda görülen boş veya gizli slotlar mevcut seçimler değildir. Yeni p
 
 - [Blizzard: Legacy sistemi](https://news.blizzard.com/en-gb/article/24307383/get-to-know-the-world-of-warcraft-forever-legacy-system)
 - [Blizzard: Deep Dive ve kapak görseli](https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap)
-- [ForeverDB.net: Legacy perk’leri ve ödül çizelgesi](https://foreverdb.net/legacy)
-- [ForeverDB.net: Reins of the Spectral Bear](https://foreverdb.net/item/277718-reins-of-the-spectral-bear)
-
-- [Icy Veins: Legacy System](https://www.icy-veins.com/wow-forever/legacy-system)
-- [Mobalytics: Legacy System](https://mobalytics.gg/wow-forever/guides/legacy-system-guide)
-- [Zockify: Legacy System](https://www.zockify.com/forever/legacy-system/)
-- [Warcraft Tavern: Legacy reward thresholds](https://www.warcrafttavern.com/forever/guides/legacy)
-- [The Forever Era: Challenge reference](https://theforeverera.com/en/legacy/)

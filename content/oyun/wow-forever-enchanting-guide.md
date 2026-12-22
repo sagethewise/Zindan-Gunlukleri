@@ -46,6 +46,5 @@ Waylaid Crates doldurup ticaret kampında teslim ederek Merchant’s Favor kazan
 
 ## Kaynaklar
 
-- [WoW Professions — Enchanting](https://www.wow-professions.com/forever/enchanting-leveling-guide)
 - [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
 - [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)

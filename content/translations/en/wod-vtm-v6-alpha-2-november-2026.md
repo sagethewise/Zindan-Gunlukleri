@@ -24,9 +24,3 @@ Tzimisce joins the test with Vicissitude and Tellurgy. New Lifepaths, Merits, Cl
 ## Testing and your existing books
 
 The open alpha is available through Demiplane. Much of V5 lore remains relevant, but full mechanical compatibility should not be assumed. The November diary supersedes some earlier alpha announcements. The real question is how well these changes serve personal horror and political intrigue at the table.
-
-## Sources
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/vtm-sixth-edition-alpha2-now-live)
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/vtm-sixth-edition-faq)
-- [V5 Rules Reference](https://vampirolife.com/en/rules/hunger-dice)

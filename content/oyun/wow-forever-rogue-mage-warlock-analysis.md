@@ -11,7 +11,7 @@ category: "World of Warcraft"
 
 Bir sınıfın az oynanması kötü tasarlandığını kanıtlamaz. Yine de WoW Forever'ın ilk ayındaki Rogue, Mage ve Warlock dağılımı araştırmaya değer.
 
-**Veri kesiti: 2 Aralık 2026.** AOTC census verileri ile 19 Kasım–2 Aralık tarihli topluluk tartışmalarını birlikte değerlendiriyoruz. Reddit yorumları temsilî anket değildir.
+**Veri kesiti: 2 Aralık 2026.** Topluluk sayımı (census) verileri ile 19 Kasım–2 Aralık tarihli topluluk tartışmalarını birlikte değerlendiriyoruz. Forum yorumları temsilî anket değildir.
 
 ## Bu üç sınıf neden dikkat çekiyor?
 
@@ -44,13 +44,8 @@ Sınıf değiştirme oranları, kişi başına oynanan saatler ve oyuncu memnuni
 - [WoW Forever'ın ilk ayı: En çok oynanan sınıflar ve 60. seviye istatistikleri](/oyun/wow-forever-class-population-december-2026)
 - [WoW Forever Hunter paradoksu: En popüler sınıf neden 60. seviyeye ulaşma oranında sonuncu?](/oyun/wow-forever-hunter-level-60-paradox)
 
-
 ## Kaynaklar
 
-- [AOTC — Population census](https://www.aotc.gg/forever/population/live)
-- [Reddit — Class distribution (29 Nov)](https://www.reddit.com/r/wowforever/comments/1y8g070/mage_and_warlock_being_the_two_least_played/)
-- [Reddit — The most boring class (26 Nov)](https://www.reddit.com/r/wowforever/comments/1y6b1fb/the_most_boring_class/)
-- [Reddit — Why no mages? (19 Nov)](https://www.reddit.com/r/wowforever/comments/1y080ch/why_no_mages/)
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
 
 - [Kapak görseli / Cover artwork / Titelbild — kaynak](https://us.millenium.gg/guide/2022.html)

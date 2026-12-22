@@ -19,7 +19,3 @@ Greymoor und Markarth werden Teil des Grundspiels. Westliches Himmelsrand, das R
 Der neue Tamriel Tome bietet kostenlose und Premium-Belohnungen. Verbesserungen des Grundspiels betreffen Einrichtungslimits, Minikarte und Begleiter-Anpassung.
 
 Eine reizvolle Saison für alle, die in ihrem eigenen Tempo erkunden.
-
-## Quellen
-
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/seasontwo)

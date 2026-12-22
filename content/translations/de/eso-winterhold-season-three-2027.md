@@ -7,8 +7,3 @@ Skyrim-Spieler kennen die Region bereits. ESO eröffnet in der Zweiten Ära eine
 ## Was bisher bekannt ist
 
 Die Region ist für Saison drei bestätigt. Ein genauer Veröffentlichungstag, Questreihen und eine vollständige Inhaltsliste sind noch nicht bestätigt. Weitere Ankündigungen bleiben abzuwarten.
-
-## Quellen
-
-- [Bethesda](https://elderscrolls.bethesda.net/en-US/news)
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/news/post/70643)

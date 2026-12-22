@@ -26,7 +26,3 @@ category: "The Elder Scrolls"
 Paket PC, Xbox ve PlayStation'da oyun içi Creations menüsünden erişilebilir. Bethesda'nın duyurusuna göre paket 12 Aralık'a kadar menüde kalacak. Bu içerikler Verified Creator üretimleridir, yeni bir resmî Skyrim genişlemesi değildir.
 
 Skyrim'e farklı bir karakterle yeniden başlamak isteyenlere yeni keşif fırsatları sunuyor.
-
-## Kaynaklar
-
-- [Bethesda](https://elderscrolls.bethesda.net/en-US/news/skyrim-15-anniversary-creation-bundle)

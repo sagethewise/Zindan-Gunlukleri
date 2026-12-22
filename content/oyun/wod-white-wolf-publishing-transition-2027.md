@@ -21,8 +21,3 @@ White Wolf ve Renegade Game Studios, 30 Eylül'de ortaklıklarının yıl sonund
 ## Yeni dönem
 
 Geliştirilmekte olan Vampire: The Masquerade V6 bu geçişin ilk büyük projesi. Werewolf, Hunter ve diğer oyunların gelecekteki edisyonları hakkında yeni duyurular bekleniyor; şimdilik kesinleşmemiş planları olmuş gibi değerlendirmemek gerekiyor.
-
-## Kaynaklar
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/thank-you-renegade-game-studios)
-- [Renegade Game Studios](https://renegadegamestudios.com/blog/an-update-on-renegade-and-world-of-darkness/)

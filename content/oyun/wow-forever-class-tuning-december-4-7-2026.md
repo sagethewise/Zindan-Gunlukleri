@@ -45,8 +45,6 @@ Erken geliştirme döneminden yanlışlıkla erişilebilen Hunter ve Priest tale
 ## Kaynaklar
 
 - [Blizzard — Class Tuning Incoming, December 4 & 7](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)
-- [MaxDPS — client hotfix comparison](https://maxdps.com/forever/patch-notes/2026-12-04)
-- [Blizzard Blue Post analysis](https://wow-forever.gg/news/2026-12-04-class-tuning-incoming-december-4-7/)
 - [Kapak görseli (temsili; yeni yama veya raid görüntüsü olmak zorunda değildir)](https://us.millenium.gg/guide/2862.html)
 - [Blizzard — December 4 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
 

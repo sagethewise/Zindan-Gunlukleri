@@ -9,7 +9,7 @@ coverImage: "https://static1.millenium.org/articles/9/36/11/79/%40/1307091-thral
 category: "World of Warcraft"
 ---
 
-**Veri kesiti: 2 Aralık 2026.** Bir class'ın level 60 oranı, 1–60 süresini göstermez. AOTC census verilerini önceki yazımızdan alıyor, leveling kolaylığını ise mekaniklere dayalı editoryal değerlendirme olarak ayrı tutuyoruz.
+**Veri kesiti: 2 Aralık 2026.** Bir class'ın level 60 oranı, 1–60 süresini göstermez. Topluluk sayımı (census) verilerini önceki yazımızdan alıyor, leveling kolaylığını ise mekaniklere dayalı editoryal değerlendirme olarak ayrı tutuyoruz.
 
 ## Census sıralaması ve leveling deneyimi
 
@@ -46,7 +46,6 @@ Shaman census lideri, Paladin ise mutlak level 60 sayısının lideridir. Hangi 
 
 ## Kaynaklar ve ilgili analizler
 
-- [AOTC — Population census (2 December snapshot)](https://www.aotc.gg/forever/population/live)
 - [Blizzard — Forever What's Next](https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap)
 - [2 Aralık sınıf istatistikleri](/oyun/wow-forever-class-population-december-2026)
 - [Casual oyuncular için en iyi WoW Forever class'ları](/oyun/wow-forever-casual-class-analysis)

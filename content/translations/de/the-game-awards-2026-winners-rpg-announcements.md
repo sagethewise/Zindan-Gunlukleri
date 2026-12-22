@@ -37,10 +37,3 @@ Auch Tales of the Abyss kehrt als moderne Neuinterpretation zurück, die für 20
 ## Unsere Einschätzung
 
 Die Preise würdigen die Erfolge des Jahres 2026, die Trailer prägen dagegen die Erwartungen für 2027 und 2028. The Witcher IV und KOTOR Remake stehen ganz oben auf unserer Beobachtungsliste. Soulframe verfolgen wir auch mit Blick auf gemeinsame Abenteuer. Angekündigte Veröffentlichungszeiträume können sich noch ändern.
-
-## Quellen
-
-- [The Game Awards – official broadcast](https://www.youtube.com/watch?v=2BzzL39yxYU)
-- [Epic Games Store – winners](https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list?lang=fi)
-- [PlayStation Blog – announcement roundup](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
-- [VGC – announcement roundup](https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/)

@@ -15,7 +15,3 @@ ZeniMax, resmi ESO forumlarını emekliye ayırma kararını 30 Kasım'da duyurd
 ## Oyuncular ne yapabilir?
 
 Kendi yazdığınız rehberleri ve ihtiyaç duyduğunuz bağlantıları erişim kapanmadan saklayın. Güncel geri bildirim kanalları için resmi topluluk sayfasını ve Discord duyurularını takip edin. Forumların kapanması, oyunun sunucularının kapanacağı anlamına gelmiyor.
-
-## Kaynak
-
-[Duyuru / kaynak](https://forums.elderscrollsonline.com/en-gb/discussion/701297/retiring-the-official-eso-forums)

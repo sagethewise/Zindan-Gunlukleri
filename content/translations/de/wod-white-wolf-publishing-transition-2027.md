@@ -10,8 +10,3 @@ White Wolf und Renegade Game Studios kündigten am 30. September das Ende ihrer 
 ## Der neue Abschnitt
 
 Vampire: The Masquerade V6 ist das erste große Projekt dieses Übergangs. Weitere Informationen zu anderen Spielreihen stehen noch aus; neue Editionen sind nicht automatisch bestätigt.
-
-## Quellen
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/thank-you-renegade-game-studios)
-- [Renegade Game Studios](https://renegadegamestudios.com/blog/an-update-on-renegade-and-world-of-darkness/)

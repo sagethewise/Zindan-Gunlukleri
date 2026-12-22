@@ -68,9 +68,4 @@ Zum Erscheinen von Patch 8 berichtete der ursprüngliche Artikel von einem Rabat
 
 ---
 
-## 🔗 Quellen
-- [Offizielle Ankündigung von Larian](https://baldursgate3.game/news/the-final-patch-new-subclasses-photo-mode-and-cross-play_138)
-- [PC Gamer: Patch 8 im Test](https://www.pcgamer.com/games/rpg/thank-you-for-ruining-my-life-larian-even-after-900-hours-and-a-dozen-playthroughs-baldurs-gate-3s-patch-8-has-me-obsessed-all-over-again)
-- [Steam-Seite](https://store.steampowered.com/app/1086940/Baldurs_Gate_3/)
-
 > 🧙 *Bereit? Es ist Zeit, mit deiner neuen Unterklasse nach Faerûn zurückzukehren.*

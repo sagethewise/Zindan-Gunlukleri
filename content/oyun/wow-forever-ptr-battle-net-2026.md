@@ -9,7 +9,7 @@ coverImage: "/images/wow-forever-cover.webp"
 category: "World of Warcraft"
 ---
 
-WoW Forever için yeni bir test döneminin işareti Battle.net başlatıcısında ortaya çıktı. [Wowhead’in haberine](https://www.wowhead.com/forever/news/wow-forever-ptr-added-to-battle-net-launcher-384019) göre Forever Beta seçeneğinin yerini **WoW: Forever PTR** aldı. Haberin yayımlandığı sırada test sunucuları henüz güncellenmemişti.
+WoW Forever için yeni bir test döneminin işareti Battle.net başlatıcısında ortaya çıktı. Forever Beta seçeneğinin yerini **WoW: Forever PTR** aldı. Değişiklik fark edildiğinde test sunucuları henüz güncellenmemişti.
 
 Bilgi kontrolü: **1 Aralık 2026**. Bu değişiklik için erişime açık, oynanabilir bir test duyurusu yapılmış gibi hareket etmiyoruz.
 
@@ -33,6 +33,5 @@ Bizim için sıradaki yararlı haber, seçeneğin görünmesinden ziyade erişim
 
 ## Kaynaklar
 
-- [Wowhead: PTR seçeneğinin başlatıcıya eklenmesi](https://www.wowhead.com/forever/news/wow-forever-ptr-added-to-battle-net-launcher-384019)
 - [Blizzard: İlk raid’lerin açılışı](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement)
 - [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)

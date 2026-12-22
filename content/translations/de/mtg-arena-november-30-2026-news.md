@@ -15,7 +15,3 @@ Ab 1. Dezember können vorübergehend keine Freunde hinzugefügt oder entfernt w
 | Qualifier Weekend | 19.–20. Dezember |
 
 Vier Star-Trek-Brawl-Decks und drei Starter-Decks sind ebenfalls im Shop. Prüfe Zeiten und Teilnahmebedingungen im Client.
-
-## Quellen
-
-- [Wizards of the Coast](https://www.magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026)

@@ -26,7 +26,3 @@ MTG Arena'nın 30 Kasım duyurusu, Aralık etkinlikleri dışında sosyal özell
 | Qualifier Weekend | 19–20 Aralık |
 
 Star Trek temalı dört Brawl ve üç Starter Deck de mağazada yer alıyor. Katılım koşullarını ve güncel etkinlik saatlerini oyunda kontrol et.
-
-## Kaynaklar
-
-- [Wizards of the Coast](https://www.magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026)

@@ -352,8 +352,5 @@ Nutzer von PC Game Pass oder Game Pass Ultimate konnten Battle.net über die Xbo
 
 ## 📜 Quellen
 - [Blizzard — The 2.5.0 PTR: What You Need to Know](https://news.blizzard.com/en-us/article/24242857/the-2-5-0-ptr-what-you-need-to-know)
-- [Windows Central — Diablo IV PTR Breakdown](https://www.windowscentral.com/gaming/diablo4-season11-ptr)
-- [PureDiablo — 2.5.0 PTR Changes to Look Out For](https://www.purediablo.com/2-5-0-ptr-changes-to-look-out-for)
-- [BlizzardWatch — Diablo IV Patch 2.5.0 Overview](https://blizzardwatch.com/2025/10/22/diablo-4-patch-2-5-0-changes)
 
 **Schlagwörter:** Diablo IV, Saison 11, PTR, Guide, Dungeon Diaries.

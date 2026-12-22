@@ -9,7 +9,3 @@ Neue Unterklassen, Talente, Battle-Master-Manöver und Goblins können nach den 
 Nicht alle Inhalte sind automatisch zugelassen. Maßgeblich sind die Regeln der jeweiligen Kampagne.
 
 Eine spannende Verbindung zwischen Azeroth und dem Pen-&-Paper-Rollenspiel.
-
-## Quellen
-
-- [D&D Beyond](https://www.dndbeyond.com/posts/2279-organized-play-update-dungeons-dragons-world-of)

@@ -18,7 +18,3 @@ Camarilla için çalışan Alice ile toplumun kenarında kalan Thin-Blood Lenz'i
 V5'ten esinlenen oyun, karakterlere özgü doğaüstü yetenekler, diyalog seçimleri, Hunger ve Masquerade yönetimi sunuyor. Hikâye odaklı oyuncular için World of Darkness'a yeni bir giriş noktası.
 
 Steam, GOG ve Humble Store üzerinden yayımlandı.
-
-## Kaynaklar
-
-- [White Wolf / Paradox Interactive](https://www.paradoxinteractive.com/games/world-of-darkness/news/oaths-and-ashes-out-now)

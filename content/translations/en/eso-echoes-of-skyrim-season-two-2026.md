@@ -19,7 +19,3 @@ Greymoor and Markarth join the base game, opening exploration in Western Skyrim 
 The new Tamriel Tome includes free and premium reward tracks. Base-game improvements also address furnishing limits, the minimap and Companion customization.
 
 An especially appealing season for players who explore at their own pace.
-
-## Sources
-
-- [The Elder Scrolls Online](https://www.elderscrollsonline.com/en-us/seasontwo)

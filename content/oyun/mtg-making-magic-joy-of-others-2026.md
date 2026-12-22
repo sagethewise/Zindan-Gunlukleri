@@ -18,7 +18,3 @@ Rosewater, mekanik etkileşimler, insan ilişkileri ve grup davranışları aras
 ## Dungeon Diaries yorumu
 
 Bir Commander masasında strateji bazen en güçlü kartı oynamaktan ziyade diğer oyuncuların niyetini anlamaktır. Bu nedenle kart tasarımı, sosyal deneyimi de şekillendirir. Masaüstü rol yapma ve birlikte oynama kültürünü sevenler için özellikle okunmaya değer bir yazı.
-
-## Kaynaklar
-
-- [Wizards of the Coast](https://magic.wizards.com/en/news/making-magic/the-joy-of-others)

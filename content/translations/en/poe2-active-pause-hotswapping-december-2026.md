@@ -9,8 +9,3 @@ Pause with Escape or its controller equivalent and inspect item tooltips, charac
 Play combat with a controller and use a mouse for inventory or crafting. The interface adapts to the active input method. This is particularly useful for players who combine control schemes.
 
 Both features are announced for 1.0, not yet tested on the released build.
-
-## Sources
-
-- [GGG – Steam announcements, December 3](https://store.steampowered.com/news/app/2694490/view/698783137904198435)
-- [GGG – Active Pause video](https://www.youtube.com/watch?v=8bxlHscVJLk)
