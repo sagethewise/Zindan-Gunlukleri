@@ -7,3 +7,5 @@ Vincke described the project as building on both earlier RPGs, with returning de
 ## Is there a release date?
 
 No confirmed date was given in the November 4 reporting. Significant development remains. We are particularly curious about how Larian will carry forward its player choice and co-op strengths. This is a separate Divinity game, not Baldur’s Gate 4.
+
+*Cover image: Larian Studios*

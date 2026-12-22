@@ -5,7 +5,7 @@ featured: true
 summary: "Swen Vincke, yeni RPG'nin önceki Larian oyunlarının deneyimi üzerine kurulduğunu ancak geliştirme aşamasında olduğunu belirtti."
 tags: ["BG3","News","Divinity"]
 slug: "bg3-larian-divinity-development-november-2026"
-coverImage: "https://media.nichegamer.com/wp-content/uploads/2025/12/divinity-12-11-25-2.jpg"
+coverImage: "/images/covers/divinity-town.webp"
 category: "BG3"
 ---
 
@@ -20,3 +20,5 @@ Vincke, yeni oyunun iki RPG'nin deneyimlerinden yararlandığını ve deneyimli 
 Hayır. Vincke'nin 4 Kasım'da aktarılan açıklaması, tamamlanması gereken ciddi miktarda iş olduğunu gösteriyor. Şu an için kesin çıkış tarihi açıklanmış değil.
 
 Bizim için en heyecan verici soru, Larian'ın seçim özgürlüğünü ve birlikte oynama deneyimini sonraki evrenine nasıl taşıyacağı. Bu proje Baldur’s Gate 4 değil, ayrı bir Divinity oyunu.
+
+*Kapak görseli: Larian Studios*

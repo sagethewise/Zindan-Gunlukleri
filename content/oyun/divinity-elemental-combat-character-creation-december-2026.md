@@ -6,7 +6,7 @@ featured: true
 summary: "3 Aralık geliştirici belgeselinde seçimler, çevresel etkileşimler ve karanlık fantastik atmosfer."
 tags: ["Divinity","News"]
 slug: "divinity-elemental-combat-character-creation-december-2026"
-coverImage: "https://media.nichegamer.com/wp-content/uploads/2025/12/divinity-12-11-25-2.jpg"
+coverImage: "/images/covers/divinity-burning-idol.webp"
 category: "Divinity"
 ---
 
@@ -25,3 +25,5 @@ Ekip farklı ırklara yönelik kapsamlı karakter özelleştirmesi üzerinde ça
 Yazar ekibi folk horror etkilerinden bahsediyor. Bu bir tasarım yönü; oyunun bütün hikâyesi veya çıkış takvimi açıklanmış değil.
 
 Divinity, Baldur's Gate 4 değil. Kesin çıkış tarihi henüz doğrulanmadı. Kapak önceki tanıtımı temsil ediyor.
+
+*Kapak görseli: Larian Studios*

@@ -13,3 +13,5 @@ The team is working on extensive character customization across races. Large con
 The writing team described folk-horror influences. This is a creative direction, not a complete story or launch schedule.
 
 Divinity is not Baldur's Gate 4. No confirmed release date was established. The cover represents earlier promotional material.
+
+*Cover image: Larian Studios*

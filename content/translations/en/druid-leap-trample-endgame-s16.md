@@ -125,3 +125,5 @@ Use Raheir for Tower/Push. In open world, choose Subo (Critical Strike Damage pa
 - **Trample loop:** Check Insatiable Fury and five-second timing.
 
 Good luck in Sanctuary!
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24267729)

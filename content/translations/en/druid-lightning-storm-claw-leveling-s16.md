@@ -111,3 +111,5 @@ After step 28 switch Lightning Claw to Dash; after step 30 refund Omnibolt and a
 ## Transition to endgame
 
 Collect Greater Lair Keys and the necessary uniques around levels 60–70, then follow the [Leap (Trample) Druid Endgame guide](/en/games/druid-leap-trample-endgame-s16).
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24267729)

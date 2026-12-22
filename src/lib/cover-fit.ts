@@ -11,13 +11,13 @@ const focus:Record<string,number>={
  "/images/builds/warlock-blazing-scream-leveling-s16.webp":12,"/images/oblivion.jpeg":15,"/images/worldofdarkness.webp":90,
  "/images/quill-volley-spiritborn-endgame.jpg":35,"/images/sorcerer.png":15,"/images/wow1.jpeg":35,"/images/wow-forever-raid-night-one.webp":0,
  "G15MK5CTEFNZ1691526628513":60,"6IOXC42AUBHX1789319298469":65,"LTGRRLFRUDS21788460872853":60,
- "zHAEppaqEmNpLUtnSExpdE":5,"diablo-4-season-13-whirlwind-barbarian":50,"b55ba3a732acd8bdc4128c361d688c71":60,"2BzzL39yxYU":50,
+ "b55ba3a732acd8bdc4128c361d688c71":60,"2BzzL39yxYU":50,
  "poe2-launch-hotfixes":20,
- "apps.4974.13550459053619040":12,"48681-too-much":15,
- "/covers/warcraft-iii-battle.webp":25,"/covers/wow-forever-campfire.webp":55,"/covers/wow-forever-alliance-party.webp":38,"/covers/wow-forever-horde-party.webp":50,"/covers/wow-forever-three-heroes.webp":27,"/covers/wow-forever-horde-trio.webp":32,"/covers/wow-midnight-season-rewards.webp":30,"/covers/wow-forever-talents.webp":45,"/covers/diablo-iv-war-against-death.webp":55,
+ "apps.4974.13550459053619040":12,
+ "/covers/warcraft-iii-battle.webp":25,"/covers/diablo-iv-barbarian-battle.webp":50,"/covers/diablo-iv-bear-companions.webp":35,"/covers/diablo-iv-werebear-storm.webp":45,"/covers/divinity-town.webp":30,"/covers/divinity-burning-idol.webp":30,"/covers/divinity-logo.webp":45,"/covers/wow-forever-campfire.webp":55,"/covers/wow-forever-alliance-party.webp":38,"/covers/wow-forever-horde-party.webp":50,"/covers/wow-forever-three-heroes.webp":27,"/covers/wow-forever-horde-trio.webp":32,"/covers/wow-midnight-season-rewards.webp":30,"/covers/wow-forever-talents.webp":45,"/covers/diablo-iv-war-against-death.webp":55,
 };
 const whole=["/images/dnd-cover.jpg","/images/mtg-ranked.webp","/images/oblivion2.jpg","/images/poe2-death-recap.webp","/images/wow-forever-cover.webp",
- "/images/wow-midnight-logo.webp","/images/wow-world-map.webp","/covers/wow-world-map-blizzard.webp","G9O3NIE6LBWG1789320167615","STYGBO236XGJ1789168924426","bfa293e6b05b93e49b8c47c25f278eb9",
+ "/images/wow-midnight-logo.webp","/covers/wow-world-map-blizzard.webp","G9O3NIE6LBWG1789320167615","STYGBO236XGJ1789168924426","bfa293e6b05b93e49b8c47c25f278eb9",
  "bSw8rW7fZ5c","hlsH0ivB-6c","kuB1dkCGJjg","xT4l30ptgx0","9798217298518"];
 
 export function coverFit(src:string):{whole:boolean;position:string}{

@@ -13,3 +13,5 @@ Das Team arbeitet an umfangreichen Anpassungsmöglichkeiten für verschiedene V�
 Das Autorenteam verwies auf Einflüsse des Folk Horror. Das ist eine kreative Ausrichtung, keine vollständige Geschichte oder Release-Planung.
 
 Divinity ist nicht Baldur's Gate 4. Ein bestätigter Erscheinungstermin liegt nicht vor. Das Titelbild zeigt früheres Werbematerial.
+
+*Titelbild: Larian Studios*

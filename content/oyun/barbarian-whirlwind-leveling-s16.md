@@ -8,7 +8,7 @@ featured: true
 summary: "Dönen Kasırga: 1–70 S-tier Barbarian rehberi. Skill Leveling Path, rotasyon, 12 Aspect, Arsenal ve Fury yönetimi."
 tags: ["Diablo IV","Season 16","Barbarian","Leveling","S Tier","Whirlwind"]
 slug: "barbarian-whirlwind-leveling-s16"
-coverImage: "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A320%2Ccw%3A1920%2Cch%3A1440%2Cq%3A80%2Cw%3A1920/zHAEppaqEmNpLUtnSExpdE.jpg"
+coverImage: "/images/covers/diablo-iv-heroes-of-unification.webp"
 category: "Diablo IV"
 ---
 
@@ -165,3 +165,5 @@ Bu parçaları düştükçe biriktir; tam seti bulmayı beklemeden seviye kasmay
 70\. seviyeye ulaştığında Fury sürekliliğini, canını, zırhını ve dirençlerini gözden geçir. Ardından [Whirlwind Endgame (S-tier) rehberine](/oyun/barbarian-whirlwind-endgame-s16) geçerek Legendary, Unique, Mythic ve Selig varyantlarına hazırlanabilirsin.
 
 Sanctuary'de bol ganimetler!
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/23938288)

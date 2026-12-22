@@ -125,3 +125,5 @@ Raheir für Tower/Push. In der offenen Welt Subo (Critical Strike Damage) mit Ra
 - **Trample-Zyklus:** Insatiable Fury und Fünf-Sekunden-Rhythmus prüfen.
 
 Viel Erfolg in Sanktuario!
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24267729)

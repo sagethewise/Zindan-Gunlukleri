@@ -96,3 +96,5 @@ This table describes the Selig target setup. Other variants do not require every
 - Take defensive Paragon nodes first and do not rush high Torment until Selig thresholds are met.
 
 May your whirlwind never stop!
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/24077223)

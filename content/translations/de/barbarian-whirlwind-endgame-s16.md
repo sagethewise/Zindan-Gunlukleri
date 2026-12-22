@@ -96,3 +96,5 @@ Die Tabelle zeigt die Zielausrüstung für Selig; andere Varianten benötigen ni
 - Wähle defensive Paragon-Knoten zuerst und warte mit hohen Torment-Stufen, bis die Selig-Schwellen erfüllt sind.
 
 Möge dein Wirbelwind niemals enden!
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24077223)

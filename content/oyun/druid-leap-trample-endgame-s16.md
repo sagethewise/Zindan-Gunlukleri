@@ -8,7 +8,7 @@ featured: true
 summary: "S-tier Druid: Tower 150 hedefi, Trample döngüsü, ekipman, breakpoint ve yetenek dağılımı."
 tags: ["Diablo IV","Season 16","Druid","Endgame","S Tier","Trample"]
 slug: "druid-leap-trample-endgame-s16"
-coverImage: "https://wow.zamimg.com/uploads/blog/images/48681-too-much-complexity-means-players-arent-playing-state-of-druids-in-diablo-4.jpg"
+coverImage: "/images/covers/diablo-iv-bear-companions.webp"
 category: "Diablo IV"
 ---
 
@@ -139,3 +139,5 @@ Tower/Push için Raheir; açık dünyada Subo (Critical Strike Damage yolu) ve R
 - **Trample döngüsü:** Insatiable Fury ve beş saniye ritmini kontrol et.
 
 Sanctuary'de bol şans; zıplaman hiç kesilmesin!
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267729)

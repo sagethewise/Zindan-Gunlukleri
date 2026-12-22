@@ -149,3 +149,5 @@ Start improving resources with Tempering at level 10. With the right stats, chan
 At level 70, review Fury sustain, life, armor and resistances. Then follow the [S-tier Whirlwind Endgame guide](/en/games/barbarian-whirlwind-endgame-s16) for Legendary, Unique, Mythic and Selig variants.
 
 Good loot in Sanctuary!
+
+[Cover image: Blizzard](https://news.blizzard.com/en-us/article/23938288)

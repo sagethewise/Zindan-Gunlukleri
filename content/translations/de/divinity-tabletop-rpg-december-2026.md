@@ -3,3 +3,5 @@ Laut einem Pressebericht vom 3. Dezember arbeitet Larian neben dem neuen Divinit
 ## Rivellon am Spieltisch
 
 Das Projekt könnte D&D-Spieler interessieren. Bestätigte Details zu Regeln, Veröffentlichung und Preis liegen uns noch nicht vor. Es ist nicht als Videospiel-Erweiterung zu verstehen.
+
+*Titelbild: Larian Studios*

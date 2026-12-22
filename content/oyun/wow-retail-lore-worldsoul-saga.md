@@ -5,7 +5,7 @@ featured: false
 summary: "The War Within’den Midnight’a uzanan hikâye; Radiant Song, Dark Heart, K’aresh ve Worldcore üzerinden Azeroth’un geleceği."
 tags: ["World of Warcraft","Lore","Retail","Expansion Stories"]
 slug: "wow-retail-lore-worldsoul-saga"
-coverImage: "/images/wow-world-map.webp"
+coverImage: "/images/covers/wow-world-map-blizzard.webp"
 category: "World of Warcraft"
 ---
 
@@ -61,3 +61,4 @@ Worldsoul Saga'nın en ilginç tarafı, Azeroth'u kurtarmanın ne anlama geldiğ
 - [Midnight](https://news.blizzard.com/en-us/article/24264417/world-of-warcraft-midnighttm-now-live)
 - [Echoes of the Worldcore](https://news.blizzard.com/en-us/article/24317679/midnight-echoes-of-the-worldcore-arrives-on-december-1)
 - [Eclipse](https://news.blizzard.com/en-us/article/24315285/world-of-warcraft-midnight-eclipse-overview)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24315284)

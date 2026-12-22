@@ -8,7 +8,7 @@ featured: true
 summary: "S-tier Druid: Lightning Storm Claw, 1–70 leveling, Spirit Boons ve Leap Druid geçişi."
 tags: ["Diablo IV","Season 16","Druid","Leveling","S Tier","Lightning Storm"]
 slug: "druid-lightning-storm-claw-leveling-s16"
-coverImage: "https://static.inven.co.kr/column/2024/02/16/news/i8253980140.jpg"
+coverImage: "/images/covers/diablo-iv-werebear-storm.webp"
 category: "Diablo IV"
 ---
 
@@ -125,3 +125,5 @@ Claw: Dash ile düşman gruplarına yaklaş, Cataclysm ve Lightning Storm ile al
 ## Endgame'e geçiş
 
 60–70 bandında Greater Lair Key ve gerekli Unique parçaları topla; ardından [Leap (Trample) Druid Endgame rehberine](/oyun/druid-leap-trample-endgame-s16) geç.
+
+[Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267729)

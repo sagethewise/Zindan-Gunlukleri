@@ -6,7 +6,7 @@ featured: false
 summary: "PC Gaming Show belgeselinde Rivellon için yeni bir masaüstü proje ortaya çıktı."
 tags: ["Divinity","News"]
 slug: "divinity-tabletop-rpg-december-2026"
-coverImage: "https://media.nichegamer.com/wp-content/uploads/2025/12/divinity-12-11-25-2.jpg"
+coverImage: "/images/covers/divinity-logo.webp"
 category: "Divinity"
 ---
 
@@ -15,3 +15,5 @@ category: "Divinity"
 ## Rivellon masaya taşınıyor
 
 Bu proje D&D oyuncuları için ilgi çekici olabilir, ancak henüz kural sistemi, çıkış tarihi ve fiyat konusunda doğrulanmış ayrıntılar elimizde yok. Video oyununun bir genişleme paketi olarak değerlendirilmemeli.
+
+*Kapak görseli: Larian Studios*

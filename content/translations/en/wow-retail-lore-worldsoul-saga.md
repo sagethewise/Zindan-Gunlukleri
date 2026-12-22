@@ -50,3 +50,4 @@ The most compelling question of the Worldsoul Saga is what it actually means to 
 - [Midnight](https://news.blizzard.com/en-us/article/24264417/world-of-warcraft-midnighttm-now-live)
 - [Echoes of the Worldcore](https://news.blizzard.com/en-us/article/24317679/midnight-echoes-of-the-worldcore-arrives-on-december-1)
 - [Eclipse](https://news.blizzard.com/en-us/article/24315285/world-of-warcraft-midnight-eclipse-overview)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24315284)

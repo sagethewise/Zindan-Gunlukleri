@@ -111,3 +111,5 @@ Nach Schritt 28 Lightning Claw durch Dash ersetzen; nach Schritt 30 Omnibolt zur
 ## Übergang ins Endgame
 
 Sammle um Stufe 60–70 Greater Lair Keys und die benötigten Uniques; wechsle dann zum [Leap-(Trample)-Druiden-Endgame-Guide](/de/spiele/druid-leap-trample-endgame-s16).
+
+[Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24267729)
