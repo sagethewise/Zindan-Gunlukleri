@@ -19,4 +19,4 @@ Levelrouten nicht von diesen Items abhängig machen. Normale Ausrüstung und Asp
 ## Quellen
 
 - [Blizzard — official blocklist PSA](https://us.forums.blizzard.com/en/d4/t/psa-ring-of-misfortune-ring-of-the-jinx-and-amulet-of-dark-omens-blocklisted/273228)
-- [Bildnachweis für das Titelbild (Symbolbild, keine bestätigte Aufnahme aus dem neuen Patch oder Raid)](https://diablo4.life/guides/purveyor-of-curiosities-new)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24242857)

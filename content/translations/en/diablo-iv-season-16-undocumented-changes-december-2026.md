@@ -22,4 +22,4 @@ We will base guide changes on official notes and live tests, not publish unverif
 ## Sources
 
 - [Blizzard — Patch 3.3.0](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
-- [Cover image source (illustration, not necessarily footage from the new patch or raid)](https://dotesports.com/diablo/news/diablo-4-season-4-blood-maiden-anidia)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24316979)

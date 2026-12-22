@@ -16,4 +16,4 @@ Die Verschiebung im Retail-Zeitplan bedeutet daher nicht, dass sich auch Forever
 
 - [Blizzard — Eclipse and the Road Ahead for The Worldsoul Saga (Europa)](https://news.blizzard.com/en-gb/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
 - [Blizzard — US-Fassung](https://news.blizzard.com/en-us/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
-- [Titelbild: Mamytwink — Weltkarte von Azeroth](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24315285)

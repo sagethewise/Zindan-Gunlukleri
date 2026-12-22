@@ -34,4 +34,4 @@ Druide für flexible Erkundung, Paladin für Verteidigung und Schamane für elem
 - [WoW Forever 1–60: Mit welchen Klassen levelt es sich leichter?](/de/spiele/wow-forever-leveling-class-analysis)
 - [Die besten WoW Forever-Klassen für Gelegenheitsspieler](/de/spiele/wow-forever-casual-class-analysis)
 - [WoW Forever Endgame: Ausblick auf Tanks, Heiler und DPS vor dem Raidstart](/de/spiele/wow-forever-endgame-class-outlook)
-- [Bildnachweis für das Titelbild](https://us.millenium.gg/guide/2196.html)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24303862)

@@ -16,4 +16,4 @@ The Retail delay should therefore not be interpreted as a delay to Forever.
 
 - [Blizzard — Eclipse and the Road Ahead for The Worldsoul Saga (Europe)](https://news.blizzard.com/en-gb/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
 - [Blizzard — US edition](https://news.blizzard.com/en-us/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
-- [Cover image: Mamytwink — Azeroth world map](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24315285)

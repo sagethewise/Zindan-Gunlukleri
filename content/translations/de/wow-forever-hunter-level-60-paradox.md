@@ -38,4 +38,4 @@ Für Dungeon Diaries zählt nicht allein Geschwindigkeit. Auch das Sammeln von B
 
 ## Quellen
 
-- [Titelbild](https://www.buffed.de/World-of-Warcraft-Spiel-42971/Specials/WoW-Classic-Schwarzer-Tag-fuer-Sauercrowd-Gilde-verliert-mehrere-Highlevel-Chars-1491300/)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24303862)

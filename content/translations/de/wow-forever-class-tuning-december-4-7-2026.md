@@ -35,4 +35,4 @@ Versehntlich zugängliche frühe Jäger- und Priestertalente wurden entfernt und
 - [Blizzard — December 4 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
 
 - [Blizzard — December 7 hotfix confirmation](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026)
-- [Bildnachweis für das Titelbild (Symbolbild, keine bestätigte Aufnahme aus dem neuen Patch oder Raid)](https://us.millenium.gg/guide/2862.html)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24301145)

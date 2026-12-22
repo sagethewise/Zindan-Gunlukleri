@@ -95,4 +95,4 @@ Original book titles are retained to make editions and translations easier to id
 - [Warcraft III — original game manual](https://ftp.blizzard.com/pub/misc/Warcraft%20III%20Manual.pdf): the period’s historical account, to be read alongside later additions and revisions.
 - Blizzard’s official introductions to [Shadows Rising](https://news.blizzard.com/en-us/article/23317721/shadows-rising-now-available), [War of the Scaleborn](https://news.blizzard.com/en-us/article/23987094/world-of-warcraft-war-of-the-scaleborn-novel-now-available) and [Before the Storm](https://news.blizzard.com/en-gb/article/21788098/before-the-storm-excerpt-one).
 
-Sources checked: **December 2, 2026**. Explanations and reading suggestions are an original Dungeon Diaries compilation. Representative cover map: [Mamytwink — Azeroth and Eastern Kingdoms maps](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth).
+Sources checked: **December 2, 2026**. Explanations and reading suggestions are an original Dungeon Diaries compilation. [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24304071).

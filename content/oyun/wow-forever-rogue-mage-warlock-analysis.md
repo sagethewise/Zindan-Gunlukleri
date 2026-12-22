@@ -5,7 +5,7 @@ featured: false
 summary: "Rogue, Mage ve Warlock ne kadar tercih ediliyor? Seviye atlama deneyimini ve oyuncu yorumlarını sınıf dağılımıyla birlikte inceliyoruz."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-rogue-mage-warlock-analysis"
-coverImage: "https://static1-us.millenium.gg/articles/2/20/22/%40/18624-1027203-assa-orig-1-amp_main_media_schema-1.jpg"
+coverImage: "/images/covers/wow-forever-horde-trio.webp"
 category: "World of Warcraft"
 ---
 
@@ -48,4 +48,4 @@ Sınıf değiştirme oranları, kişi başına oynanan saatler ve oyuncu memnuni
 
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
 
-- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://us.millenium.gg/guide/2022.html)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24303862)

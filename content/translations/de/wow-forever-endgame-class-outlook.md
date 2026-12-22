@@ -34,4 +34,4 @@ Bereite eine Klasse passend zu deiner Rolle und Gruppe vor. Nach der Raidöffnun
 - [WoW Forever 1–60: Mit welchen Klassen levelt es sich leichter?](/de/spiele/wow-forever-leveling-class-analysis)
 - [Die besten WoW Forever-Klassen für Gelegenheitsspieler](/de/spiele/wow-forever-casual-class-analysis)
 - [Welche Hybridklasse ist in WoW Forever die beste?](/de/spiele/wow-forever-hybrid-class-comparison)
-- [Bildnachweis für das Titelbild](https://www.alza.cz/world-of-warcraft-classic-info)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24303009)

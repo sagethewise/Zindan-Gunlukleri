@@ -5,7 +5,7 @@ featured: false
 summary: "Hunter’ın yüksek popülerliğini ve düşük sınıf içi level 60 oranını farklı paydalarla inceliyoruz."
 tags: ["World of Warcraft", "Forever", "Class Insights", "Class Analysis"]
 slug: "wow-forever-hunter-level-60-paradox"
-coverImage: "https://www.buffed.de/screenshots/1280x1024/2024/02/WoW-Classic-Hardcore-buffed.jpg"
+coverImage: "/images/covers/wow-forever-horde-party.webp"
 category: "World of Warcraft"
 ---
 
@@ -49,4 +49,4 @@ Dungeon Diaries açısından Hunter'ın değeri sadece hız değil. Pet toplamak
 
 ## Kaynaklar
 
-- [Kapak görseli / Cover artwork / Titelbild — kaynak](https://www.buffed.de/World-of-Warcraft-Spiel-42971/Specials/WoW-Classic-Schwarzer-Tag-fuer-Sauercrowd-Gilde-verliert-mehrere-Highlevel-Chars-1491300/)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24303862)

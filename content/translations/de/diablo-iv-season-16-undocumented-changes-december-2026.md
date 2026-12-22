@@ -22,4 +22,4 @@ Guides anhand offizieller Notizen und Live-Tests aktualisieren. Unbestätigte Fa
 ## Quellen
 
 - [Blizzard — Patch 3.3.0](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
-- [Bildnachweis für das Titelbild (Symbolbild, keine bestätigte Aufnahme aus dem neuen Patch oder Raid)](https://dotesports.com/diablo/news/diablo-4-season-4-blood-maiden-anidia)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24316979)

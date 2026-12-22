@@ -48,4 +48,4 @@ Evidence that would materially change this story includes a direct Blizzard anno
 ## Sources
 
 - [Blizzard: Official BlizzCon 2026 announcement recap](https://news.blizzard.com/en-gb/article/24301453/everything-announced-at-blizzcon-2026-opening-ceremony)
-- [Illustrative cover: Mamytwink — Azeroth map](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth). The cover does not depict the alleged document.
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24301145). The cover does not depict the alleged document.

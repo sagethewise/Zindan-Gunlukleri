@@ -36,4 +36,4 @@ We lack representative satisfaction data, class-switching rates and hours played
 ## Sources
 
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
-- [Cover artwork](https://us.millenium.gg/guide/2022.html)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

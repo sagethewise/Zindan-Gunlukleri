@@ -5,7 +5,7 @@ featured: true
 summary: "Midnight 12.2 için hedef şubat ortası. Blizzard, The Last Titan tanıtımı ve WoW Forever’ın gelecek büyük güncellemesi hakkında da açıklama yaptı."
 tags: ["World of Warcraft", "News", "Retail", "WoW Forever", "Midnight"]
 slug: "wow-eclipse-worldsoul-saga-forever-december-2026"
-coverImage: "/images/wow-world-map.webp"
+coverImage: "/images/covers/wow-midnight-eclipse.webp"
 category: "World of Warcraft"
 ---
 
@@ -27,4 +27,4 @@ Bu nedenle Retail takvimindeki ertelemeyi Forever'ın da ertelendiği şeklinde 
 
 - [Blizzard — Eclipse and the Road Ahead for The Worldsoul Saga (Avrupa)](https://news.blizzard.com/en-gb/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
 - [Blizzard — ABD sürümü](https://news.blizzard.com/en-us/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
-- [Kapak görseli: Mamytwink — Azeroth dünya haritası](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth)
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24315285)

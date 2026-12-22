@@ -4,7 +4,7 @@ date: "2026-12-02T13:32:29Z"
 featured: true
 summary: "Eski bir yol haritası Warcraft Chronicles RTS, bir Arthas RPG’si ve iki dizi iddia ediyor. Camelot eşleşmesinin neyi desteklediğini, kaynakları ve açık kalan soruları inceliyoruz."
 tags: ["World of Warcraft", "News", "Gossip", "Warcraft", "RTS", "Arthas"]
-coverImage: "/images/wow-world-map.webp"
+coverImage: "/images/covers/warcraft-iii-battle.webp"
 category: "World of Warcraft"
 ---
 
@@ -58,4 +58,4 @@ Bu dosyayı değiştirecek güçlü kanıtlar; Blizzard’ın doğrudan açıkla
 ## Kaynaklar
 
 - [Blizzard: BlizzCon 2026 resmî duyuru özeti](https://news.blizzard.com/en-gb/article/24301453/everything-announced-at-blizzcon-2026-opening-ceremony)
-- [Temsili kapak: Mamytwink — Azeroth haritası](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth). Kapak, iddia edilen belgenin görseli değildir.
+- [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24301145). Kapak, iddia edilen belgenin görseli değildir.

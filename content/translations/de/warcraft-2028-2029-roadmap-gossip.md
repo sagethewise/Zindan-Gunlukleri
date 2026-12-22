@@ -48,4 +48,4 @@ Eine direkte Blizzard-Ankündigung, eine Erklärung eines namentlich bekannten P
 ## Quellen
 
 - [Blizzard: Offizielle BlizzCon-Zusammenfassung 2026](https://news.blizzard.com/en-gb/article/24301453/everything-announced-at-blizzcon-2026-opening-ceremony)
-- [Symbolisches Titelbild: Mamytwink — Azeroth-Karte](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth). Das Titelbild zeigt nicht das angebliche Dokument.
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24301145). Das Titelbild zeigt nicht das angebliche Dokument.

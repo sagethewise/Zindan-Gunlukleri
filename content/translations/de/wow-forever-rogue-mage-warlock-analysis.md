@@ -36,4 +36,4 @@ Es fehlen repräsentative Daten zur Spielerzufriedenheit, zur Häufigkeit von Kl
 ## Quellen
 
 - [Blizzard — 1 December hotfixes](https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-1-2026)
-- [Titelbild](https://us.millenium.gg/guide/2022.html)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24303862)

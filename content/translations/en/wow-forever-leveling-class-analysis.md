@@ -40,4 +40,4 @@ Shaman leads the within-class census, while Paladin leads the absolute level 60 
 - [Best WoW Forever classes for casual players](/en/games/wow-forever-casual-class-analysis)
 - [Which hybrid class is best in WoW Forever?](/en/games/wow-forever-hybrid-class-comparison)
 - [WoW Forever endgame: pre-raid tank, healer and DPS outlook](/en/games/wow-forever-endgame-class-outlook)
-- [Cover image source](https://www.millenium.org/guide/361179.html)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

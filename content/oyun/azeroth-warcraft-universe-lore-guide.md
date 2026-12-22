@@ -5,7 +5,7 @@ featured: true
 summary: "Azeroth’un kadim geçmişinden Horde ve Alliance’ın doğuşuna, üç büyük savaştan World of Warcraft’a: oyunlar, kitaplar, film ve Forever için bir lore başlangıcı."
 tags: ["World of Warcraft", "Lore", "Warcraft", "Azeroth", "Books"]
 slug: "azeroth-warcraft-universe-lore-guide"
-coverImage: "/images/wow-world-map.webp"
+coverImage: "/images/covers/azeroth-map-art.webp"
 category: "World of Warcraft"
 ---
 
@@ -106,4 +106,4 @@ Kitap adlarını baskı ve çeviri farklılıkları arasında bulunabilmeleri i�
 - [Warcraft III — orijinal oyun kılavuzu](https://ftp.blizzard.com/pub/misc/Warcraft%20III%20Manual.pdf): dönemin tarih anlatımı; sonraki eserlerin eklemeleri ve değişiklikleriyle birlikte okunmalı.
 - [Blizzard — Shadows Rising](https://news.blizzard.com/en-us/article/23317721/shadows-rising-now-available), [War of the Scaleborn](https://news.blizzard.com/en-us/article/23987094/world-of-warcraft-war-of-the-scaleborn-novel-now-available) ve [Before the Storm](https://news.blizzard.com/en-gb/article/21788098/before-the-storm-excerpt-one): ilgili romanların resmî tanıtımları.
 
-Kaynak kontrolü: **2 Aralık 2026**. Açıklamalar ve okuma önerileri Dungeon Diaries’in özgün derlemesidir. Temsili kapak haritası: [Mamytwink — Azeroth ve Eastern Kingdoms haritaları](https://www.mamytwink.com/actualite/midnight-nouvelles-cartes-des-royaumes-de-lest-et-dazeroth).
+Kaynak kontrolü: **2 Aralık 2026**. Açıklamalar ve okuma önerileri Dungeon Diaries’in özgün derlemesidir. [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24304071).

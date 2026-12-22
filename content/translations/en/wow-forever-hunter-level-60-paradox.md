@@ -38,4 +38,4 @@ For us at Dungeon Diaries, the appeal of playing a Hunter goes beyond speed. Col
 
 ## Sources
 
-- [Cover artwork](https://www.buffed.de/World-of-Warcraft-Spiel-42971/Specials/WoW-Classic-Schwarzer-Tag-fuer-Sauercrowd-Gilde-verliert-mehrere-Highlevel-Chars-1491300/)
+- [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24303862)

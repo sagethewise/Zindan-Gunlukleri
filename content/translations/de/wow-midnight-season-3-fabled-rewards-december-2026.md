@@ -20,4 +20,4 @@ Aktuelle Ausrüstung nicht auf Basis unbestätigter Termine zerlegen. Erwerbsrat
 ## Quellen
 
 - [Blizzard — Reflecting on Midnight Season 2 Rewards](https://news.blizzard.com/en-gb/article/24316984/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes)
-- [Bildnachweis für das Titelbild (Symbolbild, keine bestätigte Aufnahme aus dem neuen Patch oder Raid)](https://www.wowhead.com/news/is-mythic-loot-devaluing-heroic-raiding-in-midnight-381276)
+- [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24316984)
