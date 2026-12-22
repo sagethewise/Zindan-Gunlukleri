@@ -27,18 +27,18 @@ export default function VideoGrid({ videos, locale="tr" }: { videos: VideoItem[]
           </div>
           <div className="dd-guide-info">
             <div className="flex gap-2 mb-1">
-              <span className="dd-theme-raised text-[10px] px-2 py-0.5 rounded-full">
+              <span className="dd-theme-raised text-[12px] px-2 py-0.5 rounded-full">
                 {video.category}
               </span>
-              <span className="bg-red-600 text-white text-[10px] px-2 py-0.5 rounded-full">
+              <span className="bg-red-600 text-white text-[12px] px-2 py-0.5 rounded-full">
                 YouTube
               </span>
             </div>
 <h3 className="line-clamp-2">
   {video.title}
 </h3>
-            <p className="text-[11px] dd-theme-muted flex items-center gap-1">
-              <FaCalendarAlt className="text-[10px]" />
+            <p className="text-[12px] dd-theme-muted flex items-center gap-1">
+              <FaCalendarAlt className="text-[12px]" />
               {new Date(video.date).toLocaleDateString(locale, {
                 year: "numeric",
                 month: "short",

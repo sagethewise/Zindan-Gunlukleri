@@ -64,7 +64,7 @@ export default function BuildClassSidebar({
         })}
       </div>
 
-      <div className="mt-4 rounded-lg border border-slate-300 bg-[#e9e4d6] p-3 text-center text-[11px] text-stone-950">
+      <div className="mt-4 rounded-lg border border-slate-300 bg-[#e9e4d6] p-3 text-center text-[12px] text-stone-950">
         {buildText[locale].ads}
       </div>
     </aside>

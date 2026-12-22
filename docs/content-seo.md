@@ -25,7 +25,7 @@ Run `node --test tests/seo.test.cjs`, the TypeScript check and the production bu
 
 The root URL remains Turkish; `/en` and `/de` retain their own content, canonicals and language alternates. Never redirect a visitor away from an explicit language URL based on their browser language or preference.
 
-On Turkish pages, the server can render a compact English or German suggestion using the highest-priority supported `Accept-Language` entry. This leaves article content and SEO metadata unchanged and avoids adding the suggestion after hydration. A language selection stores a first-party functional preference for one year; dismissing the suggestion suppresses it for 90 days. Both cookies work without analytics, accounts or external requests. Explicit language links continue to work if storage is unavailable.
+On Turkish pages, the browser can show a compact English or German suggestion using the highest-priority supported `navigator.languages` entry. It floats below the header, so article content, layout and SEO metadata stay unchanged. Root layouts must not read request headers or cookies: each language has its own root layout (`src/app/(tr)`, `src/app/en`, `src/app/de`) so pages can be prerendered or cached. Pages without their own full metadata spread `pathMetadata(locale, path)`. A language selection stores a first-party functional preference for one year; dismissing the suggestion suppresses it for 90 days. Both cookies work without analytics, accounts or external requests. Explicit language links continue to work if storage is unavailable.
 
 ## Delivery and related reading
 

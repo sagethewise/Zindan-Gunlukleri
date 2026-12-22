@@ -17,7 +17,7 @@
 .copy h3{font-family:var(--font-outfit,inherit);font-size:16px!important;line-height:21px!important;font-weight:650!important;color:#fffaf2!important}
 .copy p{font-size:12px!important;line-height:18px!important;color:#e1ded8!important}
 .badgeSlot{display:flex;align-items:center;min-width:0}
-.badge{display:inline-flex;align-items:center;gap:4px;padding:3px 6px;font-size:10px;line-height:14px;border:1px solid #e4b87c66;background:#e4b87c0d;color:#f0ce9f;border-radius:6px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:3px 6px;font-size:12px;line-height:14px;border:1px solid #e4b87c66;background:#e4b87c0d;color:#f0ce9f;border-radius:6px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
 .badge svg{flex:none}
 .cta{border-top:1px solid #ffffff22;display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--hub-accent,#e7c18d)!important;font-weight:600;font-size:12px;line-height:1.4}
 .pager{display:flex;justify-content:center;align-items:center;gap:14px;margin:24px 0 0}

@@ -6,7 +6,7 @@
 .story{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:20px 0;position:relative}
 .story:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(transparent,var(--edge) 20% 80%,transparent)}
 .story p{margin:0;color:#dedce4;font-size:clamp(15px,1.1cqw,17px);line-height:1.72;text-wrap:pretty}
-.story p:first-child:first-letter{float:left;font:3.6em/.86 Georgia,serif;padding:5px 8px 0 0;color:var(--ink)}
+.story p:first-child:first-letter{float:left;font:3.6em/.86 var(--ds-font-heading);padding:5px 8px 0 0;color:var(--ink)}
 .facts summary{cursor:pointer;width:fit-content;padding:9px 16px;list-style:none;border:1px solid var(--edge);border-radius:24px;font-size:14px;background:#ffffff05}
 .facts summary::-webkit-details-marker{display:none}
 .facts[open] summary svg:last-child{transform:rotate(180deg)}

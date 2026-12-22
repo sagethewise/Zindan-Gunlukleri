@@ -14,6 +14,12 @@ export function suggestedLanguage(acceptLanguage: string | null, choice?: string
   return preferred === "en" || preferred === "de" ? preferred : null;
 }
 
+/** Browser counterpart: same rule, using navigator.languages and document.cookie. */
+export function browserSuggestedLanguage(): "en" | "de" | null {
+  const cookie = (name: string) => document.cookie.split("; ").find(entry => entry.startsWith(name + "="))?.slice(name.length + 1);
+  return suggestedLanguage(navigator.languages.join(","), cookie(LANGUAGE_CHOICE_COOKIE), cookie(LANGUAGE_DISMISSED_COOKIE));
+}
+
 function rememberCookie(name: string, value: string, days: number) {
   try {
     document.cookie = `${name}=${value}; Max-Age=${days * 86400}; Path=/; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`;

@@ -22,7 +22,7 @@ export default function BuildClassSelectorMobile({
           <button
             key={cls.id}
             onClick={() => onSelectClass(cls.id)}
-            className={`flex h-10 w-10 items-center justify-center rounded-lg border text-[10px] font-semibold tracking-tight
+            className={`flex h-10 w-10 items-center justify-center rounded-lg border text-[12px] font-semibold tracking-tight
               ${
                 isActive
                   ? "border-stone-500 bg-stone-500/10 text-stone-900 shadow shadow-stone-400/40"

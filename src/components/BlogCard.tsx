@@ -36,7 +36,7 @@ const BlogCard = ({ post, index = 0, className = '' }: BlogCardProps) => {
 
       <div className="p-6 flex flex-col flex-1">
         <div className="flex items-center justify-between mb-2 text-xs text-gray-500">
-          <span className="bg-green-50 text-green-700 font-medium px-2 py-0.5 rounded-md uppercase tracking-wide text-[11px]">
+          <span className="bg-green-50 text-green-700 font-medium px-2 py-0.5 rounded-md uppercase tracking-wide text-[12px]">
             {post.metadata.category}
           </span>
           <div className="flex items-center gap-1">

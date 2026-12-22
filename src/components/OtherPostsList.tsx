@@ -73,7 +73,7 @@ export default function OtherPostsList({
                     {p.metadata.tags.slice(0, 2).map((t) => (
                       <span
                         key={t}
-                        className="text-[10px] px-1.5 py-0.5 rounded-full bg-gray-200 text-gray-700"
+                        className="text-[12px] px-1.5 py-0.5 rounded-full bg-gray-200 text-gray-700"
                       >
                         {t}
                       </span>

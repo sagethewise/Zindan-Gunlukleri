@@ -30,7 +30,7 @@ export default function SkillsSection({ skills,locale="tr",exact=false }: Skills
               <span className="text-xs font-medium text-slate-100">
                 {locale==="tr"?skill.name_tr || skill.name_en:skill.name_en || skill.name_tr}
               </span>
-              <span className="text-[10px] uppercase tracking-wide text-slate-500">
+              <span className="text-[12px] uppercase tracking-wide text-slate-500">
                 {skill.class_en}
               </span>
             </div>

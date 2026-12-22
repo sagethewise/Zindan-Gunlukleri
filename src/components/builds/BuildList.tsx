@@ -68,7 +68,7 @@ export default function BuildList({ builds, classes, seasonLabel, locale="tr" }:
 
               <span
                 className="
-                rounded-full bg-slate-100 px-2 py-1 text-[11px]
+                rounded-full bg-slate-100 px-2 py-1 text-[12px]
                 font-medium text-slate-600
               "
               >
@@ -94,7 +94,7 @@ export default function BuildList({ builds, classes, seasonLabel, locale="tr" }:
                     key={`${b.slug}-skill-${idx}`}
                     className="
                       rounded-full bg-slate-200 px-2 py-0.5
-                      text-[11px] font-medium text-slate-700
+                      text-[12px] font-medium text-slate-700
                     "
                   >
                     {s.name}
@@ -102,7 +102,7 @@ export default function BuildList({ builds, classes, seasonLabel, locale="tr" }:
                 ))}
 
                 {skills.length > 3 && (
-                  <span className="text-[11px] text-slate-500">
+                  <span className="text-[12px] text-slate-500">
                     +{skills.length - 3} skill
                   </span>
                 )}
@@ -110,7 +110,7 @@ export default function BuildList({ builds, classes, seasonLabel, locale="tr" }:
             )}
 
             {/* Footer */}
-            <div className="mt-4 flex items-center justify-between text-[11px] text-slate-500">
+            <div className="mt-4 flex items-center justify-between text-[12px] text-slate-500">
               <span>{seasonLabel}</span>
               <span
                 className="
