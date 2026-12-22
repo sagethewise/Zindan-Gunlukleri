@@ -240,3 +240,11 @@ body:has(.hp-reader){background-image:radial-gradient(at 10% 4%,#3e729038,transp
 .hp-reader>.dd-breadcrumbs,.hp-reader>.hp-related{box-sizing:border-box;width:100%;max-width:1180px;margin-inline:auto}
 /* Cards on guide pages and in the games catalog use the banner's 3:1, so its lettering stays whole. */
 .hp-reader .hp-related .dd-guide-card .dd-guide-image,.dd-games-index #articles .dd-guide-card .dd-guide-image{height:auto;flex:none;aspect-ratio:3/1}
+/* Phones: tables up to four columns fit the screen; wider ones scroll sideways with a fading edge as the hint. */
+@media(max-width:620px){
+.hp-reader .hp-table table:not(:has(th:nth-child(5))){table-layout:auto}
+.hp-reader .hp-table table:not(:has(th:nth-child(5))) :is(th,td){min-width:0;padding:10px 8px;overflow-wrap:break-word;hyphens:auto}
+.hp-reader .hp-table table:has(th:nth-child(4)) :is(th,td){font-size:12px}
+.hp-reader .hp-table:has(th:nth-child(5)){background:linear-gradient(90deg,#121b24 30%,transparent),linear-gradient(-90deg,#121b24 30%,transparent) 100% 0,radial-gradient(farthest-side at 100% 50%,#dfbc8066,transparent) 100% 0;background-size:40px 100%,40px 100%,16px 100%;background-repeat:no-repeat;background-attachment:local,local,scroll;background-color:#121b24}
+.hp-reader .markdown-body .hp-table:has(th:nth-child(5)) tr:nth-child(even){background:none}
+}
