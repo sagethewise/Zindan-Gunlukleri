@@ -29,15 +29,15 @@ Ligen beginnen gewöhnlich alle drei Monate, bringen neue Mechaniken und Belohnu
 
 | Klasse | Hauptattribut | Spielweise |
 |---|---|---|
-| Marauder | Stärke | Tank, Nahkampf |
-| Ranger | Geschicklichkeit | Schnell, Fernkampf |
-| Witch | Intelligenz | Magie, Diener |
-| Duelist | Stärke + Geschicklichkeit | Schneller Nahkampf |
-| Templar | Stärke + Intelligenz | Hybride Magie und physischer Schaden |
-| Shadow | Geschicklichkeit + Intelligenz | Fallen, Gift, kritische Treffer |
-| Scion | Alle | Fortgeschrittene Klasse |
+| Marodeur | Stärke | Tank, Nahkampf |
+| Waldläuferin | Geschicklichkeit | Schnell, Fernkampf |
+| Hexe | Intelligenz | Magie, Diener |
+| Duellant | Stärke + Geschicklichkeit | Schneller Nahkampf |
+| Templer | Stärke + Intelligenz | Hybride Magie und physischer Schaden |
+| Schatten | Geschicklichkeit + Intelligenz | Fallen, Gift, kritische Treffer |
+| Adelstochter | Alle | Fortgeschrittene Klasse |
 
-Empfohlene Einstiege: Marauder–Juggernaut, Witch–Necromancer, Ranger–Deadeye.
+Empfohlene Einstiege: Marodeur (Koloss), Hexe (Nekromantin), Waldläuferin (Scharfschützin).
 
 ## 🌳 4. Passiver Fertigkeitsbaum
 - Ein Baum mit über 1.200 Knoten.
@@ -46,10 +46,10 @@ Empfohlene Einstiege: Marauder–Juggernaut, Witch–Necromancer, Ranger–Deade
 - Cluster-Juwelen erweitern den äußeren Ring.
 
 ## 💎 5. Fertigkeitsgemmen und Fassungen
-Aktive Fertigkeiten werden als Gemmen in Ausrüstung eingesetzt. Skill Gems verleihen aktive Fähigkeiten, Support Gems verstärken sie.
+Aktive Fertigkeiten werden als Gemmen in Ausrüstung eingesetzt. Fertigkeitengemmen verleihen aktive Fähigkeiten, Unterstützungsgemmen verstärken sie.
 
 Fassungsfarben: Rot = Stärke, Grün = Geschicklichkeit, Blau = Intelligenz. Verbindungen sind wichtig; Unterstützungsgemmen verstärken kompatible Fertigkeiten:
-- Fireball (blau) + Spell Echo Support (blau)
+- Feuerball (blau) + Unterstützungsgemme Zauberecho (blau)
 - Cleave (rot) + Melee Physical Damage Support (rot)
 
 ## ⚙️ 6. Gegenstände und Handel

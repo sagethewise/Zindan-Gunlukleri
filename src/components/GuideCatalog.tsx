@@ -31,7 +31,7 @@ type GuideTopic=typeof guideTopics[number];
 const topicLabels={
  tr:{title:"Hızlı Rehberler",label:"Rehber kategorisi",all:"Tümü",legacy:"Legacy",reputation:"Reputation",professions:"Profession",class:"Class",camping:"Camping",dungeons:"Dungeon"},
  en:{title:"Quick Guides",label:"Guide category",all:"All",legacy:"Legacy",reputation:"Reputation",professions:"Professions",class:"Class",camping:"Camping",dungeons:"Dungeon"},
- de:{title:"Schnell-Guides",label:"Guide-Kategorie",all:"Alle",legacy:"Legacy",reputation:"Ruf",professions:"Berufe",class:"Klassen",camping:"Camping",dungeons:"Dungeons"}
+ de:{title:"Schnell-Guides",label:"Guide-Kategorie",all:"Alle",legacy:"Vermächtnis",reputation:"Ruf",professions:"Berufe",class:"Klassen",camping:"Camping",dungeons:"Dungeons"}
 } as const;
 const topicTags:Record<Exclude<GuideTopic,"all">,string[]>={legacy:["legacy","legacy system"],reputation:["reputation"],professions:["professions","profession","crafting"],class:["class","classes","class insights","class analysis","build","builds","leveling","druid","hunter","mage","paladin","priest","rogue","shaman","warlock","warrior"],camping:["camping","camp"],dungeons:["dungeon","dungeons"]};
 function inGuideTopic(p:PostSummary,topic:GuideTopic){return topic==="all"||(p.metadata.tags??[]).some(tag=>topicTags[topic].includes(tag.toLowerCase()))}

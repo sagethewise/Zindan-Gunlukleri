@@ -51,14 +51,14 @@ const articleSeoTitles: Record<string, Record<Locale, string>> = {
   "dnd-herbarium-december-2026": {"tr":"D&D Herbarium: Doğa temalı maceralar","en":"D&D Herbarium: Nature-themed adventures","de":"D&D Herbarium: Naturbezogene Abenteuer"},
   "dnd-warlord-player-pack-december-2026": {"tr":"D&D 5e: Warlord Player Pack","en":"D&D 5e: Warlord Player Pack","de":"D&D 5e: Warlord Player Pack"},
   "dnd-wow-organized-play-november-2026": {"tr":"World of Warcraft, D&D Organized Play’de","en":"World of Warcraft joins D&D Organized Play","de":"World of Warcraft im D&D Organized Play"},
-  "druid-lightning-storm-claw-leveling-s16": {"tr":"Diablo IV S16: Lightning Storm Claw Druid Leveling","en":"Diablo IV S16: Lightning Storm Claw Druid Leveling","de":"Diablo IV S16: Lightning Storm Claw Druide Leveling"},
+  "druid-lightning-storm-claw-leveling-s16": {"tr":"Diablo IV S16: Lightning Storm Claw Druid Leveling","en":"Diablo IV S16: Lightning Storm Claw Druid Leveling","de":"Gewittersturm und Klaue: Druiden-Leveling, Diablo 4 S16"},
   "eso-december-2026-events-collectibles": {"tr":"ESO Aralık 2026: New Life ve koleksiyonlar","en":"ESO December 2026: New Life and collectibles","de":"ESO Dezember 2026: New Life und Sammlerstücke"},
   "eso-winterhold-season-three-2027": {"tr":"ESO 2027: Winterhold ve Skyrim’in geçmişi","en":"ESO 2027: Winterhold and Skyrim’s past","de":"ESO 2027: Winterhold und Skyrims Vergangenheit"},
   "mtg-arena-november-30-2026-news": {"tr":"MTG Arena: Discord ve Aralık etkinlikleri","en":"MTG Arena: Discord and December events","de":"MTG Arena: Discord und Dezember-Events"},
   "mtg-making-magic-joy-of-others-2026": {"tr":"Making Magic: Çok oyunculu oyun tasarımı","en":"Making Magic: Multiplayer game design","de":"Making Magic: Mehrspieler-Design"},
   "poe2-full-release-death-recap-2026": {"tr":"Path of Exile 2: Tam sürümde Death Recap","en":"Path of Exile 2: Death Recap at full release","de":"Path of Exile 2: Death Recap zum Vollrelease"},
-  "sorcerer-static-field-blizzard-leveling-s16": {"tr":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","en":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","de":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling"},
-  "spiritborn-quill-volley-endgame": {"tr":"Spiritborn Quill Volley: Endgame ve Paragon","en":"Spiritborn Quill Volley: Endgame and Paragon","de":"Spiritborn Quill Volley: Endgame und Paragon"},
+  "sorcerer-static-field-blizzard-leveling-s16": {"tr":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","en":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","de":"Statisches Feld: Zauberer-Leveling, Diablo 4 S16"},
+  "spiritborn-quill-volley-endgame": {"tr":"Spiritborn Quill Volley: Endgame ve Paragon","en":"Spiritborn Quill Volley: Endgame and Paragon","de":"Stachelsalve (Quill Volley): Endgame und Paragon"},
   "warcraft-2028-2029-roadmap-gossip": {"tr":"Warcraft 2028–2029: RTS ve Arthas RPG söylentileri","en":"Warcraft 2028–2029: RTS and Arthas RPG rumors","de":"Warcraft 2028–2029: RTS- und Arthas-RPG-Gerüchte"},
   "wod-oaths-and-ashes-release-2026": {"tr":"Oaths & Ashes: Berlin’de iki vampir","en":"Oaths & Ashes: Two vampires in Berlin","de":"Oaths & Ashes: Zwei Vampire in Berlin"},
   "wod-tribes-of-gaia-courts-of-the-damned-2026": {"tr":"Tribes of Gaia ve Courts of the Damned: Basılı sürüm","en":"Tribes of Gaia and Courts of the Damned in print","de":"Tribes of Gaia und Courts of the Damned: Print"},
@@ -79,6 +79,20 @@ const articleSeoTitles: Record<string, Record<Locale, string>> = {
   "wow-midnight-echoes-worldcore-december-2026": {"tr":"WoW Midnight: Echoes of the Worldcore","en":"WoW Midnight: Echoes of the Worldcore","de":"WoW Midnight: Echos des Weltenkerns"},
   "wow-new-executive-producer-ion-hazzikostas-2026": {"tr":"WoW: Ion Hazzikostas yeni executive producer","en":"WoW: Ion Hazzikostas becomes executive producer","de":"WoW: Ion Hazzikostas wird ausführender Produzent"},
 };
+
+/** German build titles carry the official and the English skill name, so they
+ * outgrow the search title limit. Keep build, class and purpose instead. */
+export function germanBuildSearchTitle(title: string): string {
+  const [, className, build, purpose] = title.match(/^Diablo IV Saison (?:\d+): (.+?)-Build (.+) – (Endgame|Leveling)/) ?? [];
+  if (!build || title.length <= 60) return title;
+  const season = title.match(/Saison (\d+)/)![1];
+  const options = [build, build.replace(/ \([^)]*\)/g, "")].flatMap(name => [
+    `${name}: ${className}-Build ${purpose}, Diablo 4 S${season}`,
+    `${name}: ${className}-${purpose}, Diablo 4 S${season}`,
+    `${name}: ${className}-${purpose}, Diablo 4`,
+  ]);
+  return options.find(option => option.length <= 60) ?? title;
+}
 
 export function searchTitle(title: string): string {
   const clean = title.replace(/\s+/g, " ").trim();
@@ -112,7 +126,7 @@ export function articleMetadata(args: PageSeo & { post: Post; authorPath: string
   const dates = articleDates(args.post.metadata);
   return {
     ...base,
-    title: searchTitle(articleSeoTitles[args.post.slug]?.[args.locale] ?? args.title),
+    title: searchTitle(articleSeoTitles[args.post.slug]?.[args.locale] ?? (args.locale === "de" ? germanBuildSearchTitle(args.title) : args.title)),
     authors: [{ name: SITE_NAME, url: absoluteUrl(args.authorPath) }],
     openGraph: {
       type: "article", siteName: SITE_NAME, title: args.title, description: args.description,

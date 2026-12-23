@@ -1,4 +1,4 @@
-ESO veröffentlichte am 30. November den Survival Guide und die Crown Store Showcase für Dezember.
+ESO veröffentlichte am 30. November den Survival Guide und die Kronen-Shop-Vorschau für Dezember.
 
 ## Winterfeierlichkeiten
 

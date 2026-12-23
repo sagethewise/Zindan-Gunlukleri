@@ -14,6 +14,7 @@ import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
 import {contentKind,contentText,contentViews} from "@/lib/content-kind";
 import {isGuide,isNews,foreverNewsPriority,type CatalogQuery} from "@/lib/content-kind";
+import {wowName} from "@/lib/wow-names-de";
 import {dungeons} from "@/lib/forever-dungeons";
 import HomeMotion from "./HomeMotion";
 import ConceptDCarousel from "./ConceptDCarousel";
@@ -103,7 +104,7 @@ function EditionSharedLinks({locale}:{locale:Locale}){
 }
 function ClassicReferences({locale}:{locale:Locale}){
  const t=editionCopy[locale],forever=localizedPath(locale,"games","hub/world-of-warcraft-forever");
- return <section id="articles" className="dd-section dd-classic-reference"><div className="dd-section-head"><h2>{t.classicTitle}</h2></div><p className="dd-classic-note">{t.classicNote}</p><div className="dd-classic-grid">{dungeons.filter(d=>d.kind==="classic").sort((a,b)=>a.min-b.min||a.name.localeCompare(b.name)).map(d=><Link key={d.id} href={forever+"?view=dungeon-guides&dungeon="+encodeURIComponent(d.id)+"#articles"} className="dd-classic-card"><span className="dd-kicker">{d.zone}</span><h3>{d.name}</h3><p>{t.level}: {d.min}–{d.max}</p><span className="dd-edition-cta">{t.openReference}<ArrowUpRight size={15}/></span></Link>)}</div></section>;
+ return <section id="articles" className="dd-section dd-classic-reference"><div className="dd-section-head"><h2>{t.classicTitle}</h2></div><p className="dd-classic-note">{t.classicNote}</p><div className="dd-classic-grid">{dungeons.filter(d=>d.kind==="classic").sort((a,b)=>a.min-b.min||a.name.localeCompare(b.name)).map(d=><Link key={d.id} href={forever+"?view=dungeon-guides&dungeon="+encodeURIComponent(d.id)+"#articles"} className="dd-classic-card"><span className="dd-kicker">{wowName(d.zone,locale)}</span><h3>{wowName(d.name,locale)}</h3><p>{t.level}: {d.min}–{d.max}</p><span className="dd-edition-cta">{t.openReference}<ArrowUpRight size={15}/></span></Link>)}</div></section>;
 }
 
 export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query?:CatalogQuery}){

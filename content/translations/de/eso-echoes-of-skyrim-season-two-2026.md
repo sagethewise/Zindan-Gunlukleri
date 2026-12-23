@@ -2,7 +2,7 @@ Echoes of Skyrim begann am 21. Oktober 2026 und läuft bis zum 27. Januar 2027.
 
 ## Höhepunkte
 
-Greymoor und Markarth werden Teil des Grundspiels. Westliches Himmelsrand, das Reik und Antiquitäten laden zur Erkundung ein. Moon Hunter Keep und March of Sacrifices erhalten neu gestaltete Solo-Versionen.
+Greymoor und Markarth werden Teil des Grundspiels. Westliches Himmelsrand, das Reik und Antiquitäten laden zur Erkundung ein. Die Mondjägerfestung und der Marsch der Aufopferung erhalten neu gestaltete Solo-Versionen.
 
 ## Kalender
 

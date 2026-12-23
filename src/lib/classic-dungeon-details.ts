@@ -521,7 +521,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
     "note": [
       "Güney Barrens girişinden ilerle. Belnistrasz'a eşlik etme görevi isteğe bağlı; spiral yolda undead mob gruplarını ayrı çek.",
       "Enter from southern Barrens. Belnistrasz escort is optional; separate undead packs on the spiral.",
-      "Südlicher Barrens-Eingang. Belnistrasz-Eskorte optional; Untoten-Gruppen auf der Spirale trennen."
+      "Eingang im südlichen Brachland. Belnistrasz-Eskorte optional; Untoten-Gruppen auf der Spirale trennen."
     ],
     "bosses": [
       {
@@ -2863,7 +2863,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
       [
         "Tribute için Frost Oil, Thorium Widget ve ogre suit malzemelerini kontrol et.",
         "Check Frost Oil, Thorium Widget and ogre suit materials for Tribute.",
-        "Frost Oil, Thorium Widget und Ogeranzugmaterialien für Tribute prüfen."
+        "Frostöl, Thoriumapparat und Ogeranzugmaterialien für Tribute prüfen."
       ]
     ]
   },
@@ -3152,7 +3152,7 @@ export const classicDungeonDetails:DungeonDetail[]=[
     "note": [
       "Living ana giriş, Undead service gate (48.3, 21.8); Classic Key to the City Barthilas'tan alınır. Baron için üç zigguratın acolyte'larını temizle, abomination ve Ramstein dalgalarını tamamla.",
       "Living main entrance; Undead service gate (48.3, 21.8). Classic Key to the City from Barthilas. For Baron clear all three ziggurat acolytes, abominations and Ramstein waves.",
-      "Living-Haupteingang; Undead-Diensttor (48.3, 21.8). Classic Key to the City von Barthilas. Für Baron drei Ziggurats, Abominations und Ramstein-Wellen räumen."
+      "Living-Haupteingang; Undead-Diensttor (48.3, 21.8). Der Classic-Schlüssel zur Stadt von Barthilas. Für Baron drei Ziggurats, Abominations und Ramstein-Wellen räumen."
     ],
     "bosses": [
       {

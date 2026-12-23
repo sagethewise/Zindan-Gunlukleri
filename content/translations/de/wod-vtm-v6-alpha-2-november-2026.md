@@ -7,15 +7,15 @@ White Wolf startete am 9. November die zweite offene Alpha der sechsten Edition.
 | Mechanik | V5 | V6 Alpha 2.0 |
 | --- | --- | --- |
 | Ressourcen | Hunger und Rouse Checks | Eigenständige Vitae; Ausgaben erzeugen Hungerwürfel |
-| Gesundheit | Separater Health-Tracker | Health und Vitae wieder getrennt |
+| Gesundheit | Separate Gesundheitsleiste | Gesundheit und Vitae wieder getrennt |
 | Würfel | Hungerwürfel im Pool | Hungerwürfel kehren zurück; Schwierigkeit entfernt keine Würfel mehr |
-| Humanity | Zehn Felder | Zehn Felder und Paths of Enlightenment |
-| Storyteller | NSC-Proben und Schwierigkeiten | NSC-Würfe und optionales Taking Half |
+| Menschlichkeit (Humanity) | Zehn Felder | Zehn Felder und Pfade der Erleuchtung |
+| Erzähler (Storyteller) | NSC-Proben und Schwierigkeiten | NSC-Würfe und optionales Taking Half |
 | Maskerade | Erzählerische Folgen einer Enttarnung | Eigener Masquerade Tracker |
 
 ## Persönlicher Horror im Mittelpunkt
 
-Die kombinierte Ressource aus Alpha 1.0 hielt Spieler vom Einsatz ihrer Disziplinen ab. Alpha 2.0 trennt beide Werte. Drama und Quickening entfallen; Komplikationen und Beast’s Bargain gehen vom Storyteller aus. Soziale Konflikte werden auf kurze Proben in spannenden Momenten reduziert.
+Die kombinierte Ressource aus Alpha 1.0 hielt Spieler vom Einsatz ihrer Disziplinen ab. Alpha 2.0 trennt beide Werte. Drama und Quickening entfallen; Komplikationen und Beast’s Bargain gehen vom Erzähler aus. Soziale Konflikte werden auf kurze Proben in spannenden Momenten reduziert.
 
 ## Charakteroptionen
 
