@@ -3,7 +3,7 @@ details.box>summary{display:flex;align-items:center;gap:10px;list-style:none;pad
 .box summary::-webkit-details-marker{display:none}
 .box summary>svg{flex:none}
 .box summary:hover,.box summary:focus-visible{background:#ffbc7512}
-.box summary>span{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+.box summary>span{flex:none;white-space:nowrap;margin-left:auto;text-decoration:underline;text-underline-offset:3px}
 .box[open] .show,.box:not([open]) .hide{display:none}
 .box>div{padding:0 16px 10px;min-width:0}
 

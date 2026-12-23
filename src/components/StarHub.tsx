@@ -4,6 +4,7 @@ import Spoiler from "./Spoiler";
 import LorePager from "./LorePager";
 import RealmPerson from "./RealmPerson";
 import RealmScreen from "./DuneScreen";
+import {spoilerSafeDescription} from "@/lib/universe-seo";
 import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
 import {starDepth} from "@/lib/star-depth";
@@ -36,7 +37,7 @@ function getStory(locale:Locale,slug:string){
 }
 export function starInfo(locale:Locale,slug:string){
  const a=getStory(locale,slug);
- return pageMetadata({title:a.title+" | Star Wars",description:isSpoiler(a.href)?({tr:"Spoiler içeren hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,starBase(l)+"/"+slug])),image:a.image});
+ return pageMetadata({title:a.title+" | Star Wars",description:isSpoiler(a.href)?spoilerSafeDescription(a.title,"Star Wars",locale):a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,starBase(l)+"/"+slug])),image:a.image});
 }
 export function StarReader({locale,slug}:{locale:Locale;slug:string}){
  const a=getStory(locale,slug),root=universePaths[locale],labels=universeLabels[locale],hub=starBase(locale),back=hub+"#"+keys[a.group];

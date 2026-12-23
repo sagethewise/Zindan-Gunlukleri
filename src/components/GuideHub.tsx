@@ -19,6 +19,7 @@ import {FrierenArticle} from "./FrierenLore";
 import {books} from "@/lib/frieren-tr";
 import RealmPerson from "./RealmPerson";
 import RealmScreen from "./DuneScreen";
+import {characterSeo,spoilerSafeDescription} from "@/lib/universe-seo";
 import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
 import {SpoilerAlert} from "./WorldTimeline";
@@ -66,15 +67,15 @@ function story(locale:Locale,world:string,slug:string){
 export function guideInfo(locale:Locale,world:string,slug:string){
  const a=story(locale,world,slug);
  const sheet=sheetProfile(world,slug);
- if(sheet)return pageMetadata({title:(characterDisplayTitle(world,slug,locale)??sheet.title)+" | "+guide(world,locale).name,description:shortCharacterSummary(world,slug,locale),locale,path:a.href,languages:Object.fromEntries(sheetLanguages(world,slug).map(l=>[l,guide(world,l).base+"/"+slug])),image:portraitFor(world,slug)});
+ if(sheet)return pageMetadata({...characterSeo({world,slug,name:characterDisplayTitle(world,slug,locale)??sheet.title,worldName:guide(world,locale).name,summary:shortCharacterSummary(world,slug,locale),locale}),locale,path:a.href,languages:Object.fromEntries(sheetLanguages(world,slug).map(l=>[l,guide(world,l).base+"/"+slug])),image:portraitFor(world,slug)});
  const middle=world==="lord-of-the-rings"?middleEarthArticle(locale,slug):undefined;
- if(middle)return {...pageMetadata({title:middle.seo,description:isSpoiler(a.href)?({tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):middle.description,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/fantastik/lord-of-the-rings/"+slug])),image:a.image}),title:{absolute:middle.seo}};
+ if(middle)return {...pageMetadata({title:middle.seo,description:isSpoiler(a.href)?spoilerSafeDescription(a.title,guide(world,locale).name,locale):middle.description,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/fantastik/lord-of-the-rings/"+slug])),image:a.image}),title:{absolute:middle.seo}};
  const hp=world==="harry-potter"&&locale==="tr"?hogwartsArticle(slug):undefined;
  if(hp){
   const available=hogwartsNewSlugs.includes(slug)?(["tr"] as const):(["tr","en","de"] as const);
-  return {...pageMetadata({title:hp.seo,description:isSpoiler(a.href)?({tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):hp.metaDescription,locale,path:a.href,languages:Object.fromEntries(available.map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image}),title:{absolute:hp.seo}};
+  return {...pageMetadata({title:hp.seo,description:isSpoiler(a.href)?spoilerSafeDescription(a.title,guide(world,locale).name,locale):hp.metaDescription,locale,path:a.href,languages:Object.fromEntries(available.map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image}),title:{absolute:hp.seo}};
  }
- if(isSpoiler(a.href))a.body={tr:"Hikâye ayrıntıları isteğe bağlı olarak açılabilir.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale];
+ if(isSpoiler(a.href))a.body=spoilerSafeDescription(a.title,guide(world,locale).name,locale);
  if((world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&slug.startsWith("character-"))a.body={tr:"Karakterin hikâyesi, yetenekleri ve bağlantıları. Spoiler içeren bilgileri kendin açabilirsin.",en:"Character story, abilities and connections. Reveal spoilers on demand.",de:"Geschichte, Fähigkeiten und Beziehungen. Du kannst Spoiler selbst einblenden."}[locale];
  if((world==="frieren"||world==="black-clover"||world==="delicious-in-dungeon")){
  const b=(locale!=="tr"?localizedBooks(world,locale):world==="delicious-in-dungeon"?meshiBooks:world==="black-clover"?cloverBooks:books).find(r=>r.slug===slug);

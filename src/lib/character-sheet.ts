@@ -76,6 +76,10 @@ export function shortCharacterSummary(world:string,slug:string,locale:Locale){co
 
 // Editorial display titles only; canonical slugs and source metadata remain unchanged.
 const localizedDisplayTitles:Record<string,Record<string,[string,string,string]>>={
+  "dune": {
+    "leto-atreides": ["Dük Leto Atreides","Duke Leto Atreides","Herzog Leto Atreides"],
+    "vladimir-harkonnen": ["Baron Vladimir Harkonnen","Baron Vladimir Harkonnen","Baron Vladimir Harkonnen"]
+  },
   "black-clover": {
     "character-sister-lily": [
       "Rahibe Lily",

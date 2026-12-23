@@ -46,7 +46,7 @@ export const trilogyRatings = [
 
 export const reviewCopy = {
  tr:{
-  title:"Dune: Part Three vizyonda: İlk eleştiriler ve izleyici puanları",
+  title:"Dune: Part Three vizyonda: İlk eleştiriler ve puanlar",
   summary:"Denis Villeneuve’ün üçlemesinin finali eleştirmenlerden daha temkinli, izleyicilerden ise güçlü bir karşılık aldı. İlk hafta sonunun puanları ve üç filmin karşılaştırması.",
   seo:"Dune: Part Three’ün ilk Rotten Tomatoes, IMDb, Metacritic ve CinemaScore sonuçları; Dune üçlemesinin karşılaştırması ve spoilersız eleştiri özeti.",
   intro:"18 Aralık 2026’da Kuzey Amerika’da vizyona giren Dune: Part Three, Denis Villeneuve’ün üçlemesini tamamlıyor. Frank Herbert’in Dune Messiah romanından hareket eden film, kahramanlık anlatısının ardındaki iktidar, inanç ve sorumluluk meselelerine yöneliyor. Bu haber hikâyenin sürprizlerini açıklamadan ilk değerlendirmeleri inceliyor.",
