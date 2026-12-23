@@ -1,3 +1,5 @@
+import {realmIntro} from "./realm-intros";
+import {leadSentences} from "./universe-seo";
 import type {Metadata} from "next";
 import {localizedPath,locales,messages,universePaths,type Locale,type Section} from "./i18n";
 import {BRAND_ICON,HOME_TITLE,SITE_NAME,pageMetadata} from "./seo";
@@ -21,5 +23,6 @@ export function pathMetadata(locale:Locale,path:string):Metadata{
  const base=universePaths[locale];
  const suffix=path===base||path.startsWith(base+"/")?path.slice(base.length):null;
  const languages=suffix!==null?Object.fromEntries(locales.map(l=>[l,universePaths[l]+suffix])):section?Object.fromEntries(locales.map(l=>[l,localizedPath(l,section)])):undefined;
- return pageMetadata({title:section==="home"?HOME_TITLE:SITE_NAME,description:messages[locale].description,locale,path,languages});
+ const intro=suffix===null?undefined:realmIntro(suffix===""?undefined:suffix.replace(/^\/hub\//,""),locale);
+ return pageMetadata({title:section==="home"?HOME_TITLE:SITE_NAME,description:intro?leadSentences(intro.lead):messages[locale].description,locale,path,languages});
 }

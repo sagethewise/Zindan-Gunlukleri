@@ -8,6 +8,8 @@ import {spoilerSafeDescription} from "@/lib/universe-seo";
 import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
 import {starDepth} from "@/lib/star-depth";
+import {characterDepth} from "@/lib/character-depth";
+import {leadSentences} from "@/lib/universe-seo";
 import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import s from "./DuneDiscover.module.css";
@@ -37,7 +39,8 @@ function getStory(locale:Locale,slug:string){
 }
 export function starInfo(locale:Locale,slug:string){
  const a=getStory(locale,slug);
- return pageMetadata({title:a.title+" | Star Wars",description:isSpoiler(a.href)?spoilerSafeDescription(a.title,"Star Wars",locale):a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,starBase(l)+"/"+slug])),image:a.image});
+ const open=characterDepth("star-wars",slug,locale)?.intro;
+ return pageMetadata({title:open?{tr:a.title+" kimdir? Star Wars’taki hikâyesi",en:"Who is "+a.title+" in Star Wars? Story and films",de:"Wer ist "+a.title+" in Star Wars? Rolle und Filme"}[locale]:a.title+" | Star Wars",description:open?leadSentences(open):isSpoiler(a.href)?spoilerSafeDescription(a.title,"Star Wars",locale):a.body,locale,path:a.href,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,starBase(l)+"/"+slug])),image:a.image});
 }
 export function StarReader({locale,slug}:{locale:Locale;slug:string}){
  const a=getStory(locale,slug),root=universePaths[locale],labels=universeLabels[locale],hub=starBase(locale),back=hub+"#"+keys[a.group];

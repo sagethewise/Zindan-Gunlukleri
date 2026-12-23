@@ -28,3 +28,11 @@ export function characterSeo({world,slug,name,worldName,summary,locale,actor}:{w
 export function spoilerSafeDescription(title:string,worldName:string,locale:Locale):string{
  return title+" · "+worldName+pick(locale,": olaylar, arka plan ve karakterler. Spoiler içeren bölümler sen açana kadar gizli kalır.",": events, background and characters. Spoiler sections stay hidden until you open them.",": Ereignisse, Hintergründe und Figuren. Abschnitte mit Spoilern bleiben verdeckt, bis du sie öffnest.");
 }
+
+/** Opening sentences of a text, whole sentences only, for a search description. */
+export function leadSentences(text:string,limit=165):string{
+ const parts=text.split(/(?<=\p{L}{2}[.!?])\s+(?=\p{Lu})/u);
+ let out=parts[0];
+ for(const part of parts.slice(1)){if(out.length>=90&&(out+" "+part).length>limit)break;out+=" "+part;}
+ return out;
+}
