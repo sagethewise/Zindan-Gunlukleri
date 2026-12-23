@@ -10,6 +10,7 @@ import {getAllPostsByType} from "@/lib/posts";
 import HybridHub from "./HybridHub";
 import GamesDiscovery from "./GamesDiscovery";
 import GuideCatalog from "./GuideCatalog";
+import AllPages from "./AllPages";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
 import {contentKind,contentText,contentViews} from "@/lib/content-kind";
@@ -87,7 +88,7 @@ export async function DungeonHome({locale}:{locale:Locale}){
   <EverpathFeature locale={locale}/>
  </div>
 }
-export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><GamesDiscovery locale={locale} analytics={foreverAnalyticsPath(locale)}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
+export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><GamesDiscovery locale={locale} analytics={foreverAnalyticsPath(locale)}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/><AllPages locale={locale} items={getAllPostsByType("oyun").map(p=>({href:localizedPath(locale,"games",p.slug),title:guideTranslation(p,locale).title}))}/></div>}
 
 const editionCopy={
  tr:{choose:"Azeroth deneyimini seç",back:"World of Warcraft merkezine dön",explore:"Keşfet",news:"Haberler",guides:"Rehberler",dungeons:"Dungeon rehberleri",raids:"Raid rehberleri",analytics:"Forever analizleri",insights:"Forever incelemeleri",lore:"Ortak Warcraft Lore",classicTitle:"Classic dungeon referansları",classicNote:"Aşağıdaki liste klasik zindanların ortak referansıdır. Rehberlerdeki Forever'a özgü değişiklikler, loot verileri ve önerilen seviyeler Classic için doğrulanmış sayılmaz.",openReference:"Ortak rehbere git",level:"Referans seviye",retailNote:"Midnight haberleri ve güncellemeleri. Housing, koleksiyonlar ve diğer rehberler hazır oldukça bu alana eklenecek.",common:"Ortak Warcraft içerikleri"},
@@ -143,5 +144,6 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  {classic&&!posts.length?<ClassicReferences locale={locale}/>:posts.length>0&&<div className={special?"hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever":"dd-games-index hp-list"}>
  <GuideCatalog key={view} posts={summaries} locale={locale} hubId={hub.id} embedded={special} compactHub={!special} query={query}/></div>}
  {edition&&<EditionSharedLinks locale={locale}/>}
+ <AllPages locale={locale} items={summaries.map(p=>({href:localizedPath(locale,"games",p.slug),title:guideTranslation(p,locale).title}))}/>
  </div>
 }

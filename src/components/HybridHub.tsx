@@ -9,6 +9,7 @@ import {guideTranslation} from "@/lib/guide-translations";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 import HubDock from "./HubDock";
 import GuideCatalog from "./GuideCatalog";
+import AllPages from "./AllPages";
 import DungeonTimer from "./DungeonTimer";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import "./hybrid-hub.css";
@@ -62,5 +63,6 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  {wow&&<section>{head(t("Azeroth yolculuğunun araçları","Tools for Azeroth","Tools für Azeroth"),t("Raid takvimi ve oyuncu araçları.","Raid calendar and player tools.","Raidkalender und Spielhilfen."))}<DungeonTimer locale={locale} initialNow={Date.now()}/><div className="hp-promos">{[["Forever Class Analytics",analytics,"wow-forever-class-population-december-2026"],["Everpath",ever,"wow-forever-dungeon-overview-guide"]].map(([name,url,slug])=><Link key={name} href={url}><div><small>{open}</small><h3>{name}</h3><em>→</em></div><span>{art(posts.find(p=>p.slug===slug)?.metadata.coverImage||hub.image)}</span></Link>)}</div></section>}
  {d4&&<section id="builds">{head(t("Sınıfına göre keşfet","Explore by class","Nach Klasse entdecken"),season+" · Leveling & Endgame")}<div className="hp-classes">{["",...classes].map(c=><Link key={c} aria-current={(chosen||"")===c?"page":undefined} href={root+(c?"?class="+c:"")+"#articles"}>{c||messages[locale].all}</Link>)}</div></section>}
  <div className="dd-games-index">{d4&&!incompatible&&(chosen||query.build)&&<div className="hp-reset"><b>{chosen||({season,archive:t("Sezon arşivi","Season archive","Saisonarchiv"),leveling:"Leveling",endgame:"Endgame"}[String(query.build) as "season"|"archive"|"leveling"|"endgame"])}</b><Link href={root+"#articles"}>{t("Filtreleri temizle","Clear filters","Filter zurücksetzen")} ×</Link></div>}<GuideCatalog key={String(query.class)+String(query.build)} compactHub posts={pool} locale={locale} query={query}/></div></>}
+ <AllPages locale={locale} items={posts.map(p=>({href:localizedPath(locale,"games",p.slug),title:guideTranslation(p,locale).title}))}/>
  </div>
 }
