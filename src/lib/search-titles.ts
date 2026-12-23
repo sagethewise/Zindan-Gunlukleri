@@ -32,6 +32,7 @@ const articles:Record<string,Partial<Record<Locale,string>>>={
  "wow-forever-rogue-mage-warlock-analysis":{tr:"WoW Forever: Rogue, Mage ve Warlock gözden mi düştü?"},
  "wow-forever-warrior-paladin-hotfix-december-2026":{tr:"WoW Forever 15–18 Aralık hotfix: Warrior, Mage ve healer",en:"WoW Forever December 15–18 hotfixes: Warrior and Mage",de:"WoW Forever Hotfixes 15.–18. Dezember: Krieger, Magier"},
  "wow-midnight-hotfixes-december-7-2026":{tr:"WoW Midnight 7 Aralık hotfix: Hunter ve Mythic raid",en:"WoW Midnight December 7 hotfix: Hunter and Mythic raid",de:"WoW Midnight Hotfix vom 7. Dezember: Jäger und Raids"},
+ "wow-midnight-hotfixes-december-21-2026":{tr:"WoW Midnight 21 Aralık hotfix: Voidcache ve Catalyst",en:"WoW Midnight December 21 hotfix: Voidcache and Catalyst",de:"WoW Midnight Hotfixes vom 21. Dezember: Leerenvorräte"},
  "wow-midnight-season-3-fabled-rewards-december-2026":{tr:"WoW Midnight Sezon 3: Fabled eşyalar ve ödüller"},
  "wow-midnight-talebound-known-issues-december-2026":{tr:"WoW Midnight Talebound: Bilinen sorunlar",de:"WoW Midnight: Bekannte Fehler bei Ruf der Legenden"},
 };

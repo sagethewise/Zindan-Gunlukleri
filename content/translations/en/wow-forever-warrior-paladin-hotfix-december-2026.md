@@ -21,10 +21,20 @@ Iron Will became a 3-point talent on December 15 and should reduce durations by 
 ### Other fixes
 
 - Camping buffs are no longer lost when you receive a similar buff; they resume when the other one ends.
-- Paladins and Warlocks who finished the level 40 class quest without receiving the riding skill can now get the training for free from certain NPCs.
 - Shadowshard Fragments in Mauraudon and the quest item for "The Reliquary of Tyr" in Blackmaw Hold can now be looted by the other party members too.
 
-The December 17–18 raid fixes are in our [raid hotfix article](/en/games/wow-forever-raid-hotfix-december-16-2026).
+### Missing riding skill
+
+Paladins and Warlocks who finished the level 40 class quest but lack Apprentice Riding can now get the training for free.
+
+| Class | NPC |
+| --- | --- |
+| Forsaken Paladin | Danitha Morr, Bandarion Keep |
+| Alliance Paladin | Lord Grayson Shadowbreaker, Stormwind Cathedral |
+| Horde Warlock | Zevrost, Cleft of Shadow in Orgrimmar |
+| Alliance Warlock | Ursula Deline, Slaughtered Lamb in Stormwind |
+
+The Fire and Arcane buffs of December 22–23 are in our [Mage article](/en/games/wow-forever-mage-tuning-december-22-2026). The December 17–18 raid fixes are in our [raid hotfix article](/en/games/wow-forever-raid-hotfix-december-16-2026).
 
 ## December 15–16 class changes
 

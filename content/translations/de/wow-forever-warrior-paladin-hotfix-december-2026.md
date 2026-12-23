@@ -21,10 +21,20 @@ Eiserner Wille ist seit dem 15. Dezember ein Talent mit 3 Punkten und soll die D
 ### Weitere Korrekturen
 
 - Camping-Stärkungseffekte gehen durch einen ähnlichen Effekt nicht mehr verloren. Sie wirken weiter, sobald der andere endet.
-- Paladine und Hexenmeister, denen nach der Klassenquest auf Stufe 40 die Reitfertigkeit fehlt, erhalten die Ausbildung bei bestimmten NSCs kostenlos.
 - Shadowshard Fragments in Maraudon und der Questgegenstand für „The Reliquary of Tyr“ in Schwarzschlundfeste können nun auch von den anderen Gruppenmitgliedern geplündert werden.
 
-Die Raid-Korrekturen vom 17.–18. Dezember stehen in unserem [Raid-Hotfix-Artikel](/de/spiele/wow-forever-raid-hotfix-december-16-2026).
+### Fehlende Reitfertigkeit
+
+Paladine und Hexenmeister, denen nach der Klassenquest auf Stufe 40 die Reitfertigkeit fehlt, erhalten die Ausbildung nun kostenlos.
+
+| Klasse | NSC |
+| --- | --- |
+| Paladin der Verlassenen | Danitha Morr, Bandarion Keep |
+| Paladin der Allianz | Lord Grayson Shadowbreaker, Kathedrale von Sturmwind |
+| Hexenmeister der Horde | Zevrost, Kluft der Schatten in Orgrimmar |
+| Hexenmeister der Allianz | Ursula Deline, Zum geschlachteten Lamm in Sturmwind |
+
+Die Verstärkungen für Feuer und Arkan vom 22.–23. Dezember stehen in unserem [Magier-Artikel](/de/spiele/wow-forever-mage-tuning-december-22-2026). Die Raid-Korrekturen vom 17.–18. Dezember stehen in unserem [Raid-Hotfix-Artikel](/de/spiele/wow-forever-raid-hotfix-december-16-2026).
 
 ## Klassenänderungen vom 15.–16. Dezember
 

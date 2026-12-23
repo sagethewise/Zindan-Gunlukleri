@@ -35,10 +35,20 @@ Iron Will, 15 Aralık’ta 3 puanlık talent’a dönüşmüştü ve %5/10/15 s�
 ### Diğer düzeltmeler
 
 - Camping buff’ları benzer bir buff alındığında kaybolmuyor; güçlü ya da zayıf diğer buff bitince yeniden devreye giriyor.
-- Level 40 sınıf görevini bitirip binicilik becerisini alamayan Paladin ve Warlock’lar, eğitimi belirli NPC’lerden ücretsiz alabiliyor.
 - Mauraudon’da Shadowshard Fragments, Blackmaw Hold’da “The Reliquary of Tyr” görev eşyası gruptaki diğer oyuncular tarafından da alınabiliyor.
 
-17–18 Aralık raid düzeltmeleri [raid hotfix yazımızda](/oyun/wow-forever-raid-hotfix-december-16-2026).
+### Eksik binicilik becerisi
+
+Level 40 sınıf görevini bitirdiği hâlde Apprentice Riding becerisi eksik olan Paladin ve Warlock’lar, eğitimi ücretsiz alabiliyor.
+
+| Sınıf | NPC |
+| --- | --- |
+| Forsaken Paladin | Danitha Morr, Bandarion Keep |
+| Alliance Paladin | Lord Grayson Shadowbreaker, Stormwind Cathedral |
+| Horde Warlock | Zevrost, Orgrimmar Cleft of Shadow |
+| Alliance Warlock | Ursula Deline, Stormwind Slaughtered Lamb |
+
+22–23 Aralık bakımıyla gelen Fire ve Arcane güçlendirmeleri [Mage yazımızda](/oyun/wow-forever-mage-tuning-december-22-2026). 17–18 Aralık raid düzeltmeleri [raid hotfix yazımızda](/oyun/wow-forever-raid-hotfix-december-16-2026).
 
 ## 15–16 Aralık sınıf değişiklikleri
 
