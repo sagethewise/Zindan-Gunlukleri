@@ -1,14 +1,30 @@
 ---
-title: "WoW Forever: 16 Aralık raid hotfix ile yeni denge değişiklikleri"
+title: "WoW Forever 16–18 Aralık raid hotfix: Barrow Deeps ve Hyjal"
 date: "2026-12-17"
+updatedAt: "2026-12-23"
 eventDate: "2026-12-16"
 featured: false
-summary: "Barrow Deeps ve Hyjal Summit karşılaşmalarında hasar, can ve mekanik düzenlemeleri; Fury Warrior için Enrage düzeltmesi."
+summary: "Güncellendi: The Wild King’in düzeltilen can değeri, Nythus, Sonya Darkhallow ve Council of Thorns düzeltmeleri ile 16 Aralık nerf’leri."
 tags: ["WoW Forever","News","Hotfix","Nerf"]
 slug: "wow-forever-raid-hotfix-december-16-2026"
 coverImage: "https://sabqnocmojsvqchufplj.supabase.co/storage/v1/object/public/dungeon-diaries-media/wow-forever-raid-tuning-december-10-2026.webp"
 category: "WoW"
 ---
+
+## 17–18 Aralık güncellemesi
+
+**Son güncelleme: 23 Aralık 2026.**
+
+- **The Wild King:** Can azaltımı %60 değil %40. Blizzard 16 Aralık notundaki sayının yazım hatası olduğunu açıkladı.
+- **Nythus:** Crushing Brambles hasarındaki 16 Aralık değişikliği beklendiği gibi çalışmadığı için geri alındı.
+- **Elder Minderel:** Ala’ro’yu iyileştirmek artık karşılaşmayı başlatıyor.
+- **Council of Thorns ve Anara Chillwind:** Kendi alanlarından ayrılınca karşılaşma sıfırlanıyor.
+- **Sonya Darkhallow:** Oyuncular Seat of the Raven içinde savaşta takılı kalmıyor. Cache of the Wardens kilitsiz geliyor ve karşılaşmaya katılan herkes alabiliyor.
+- **Barrow Deeps:** Raid içinde ölenler, Winterspring girişindeki hayalet Fallen Warden ile konuşup Mount Hyjal girişine ışınlanabiliyor. Conquerer of the Deeps başarımı da artık doğru veriliyor; eksik Legacy Point bir sonraki başarılı bitirişte geliyor.
+
+## 16 Aralık raid hotfix
+
+15 Aralık’ta iki raidde de boss dışındaki düşmanların canı %15 düşmüştü. 16 Aralık listesi yeni bir tur.
 
 Blizzard'ın 16 Aralık tarihli canlı hotfix notları, Forever raid gruplarının karşılaştığı hasar ve zaman baskısını azaltan yeni düzenlemeler içeriyor.
 
@@ -36,4 +52,4 @@ Fury Warrior Enrage talent'ının alınan kritik darbelerle ilgili hasar artış
 
 ## Kaynak
 
-[Blizzard — 16 Aralık Forever hotfix notları](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-16-2026)
+[Blizzard — 16–18 Aralık Forever hotfix notları](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026)
