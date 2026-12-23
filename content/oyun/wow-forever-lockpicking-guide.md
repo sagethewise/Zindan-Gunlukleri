@@ -67,7 +67,7 @@ Başlangıç sandıkları erken gri olursa önce mevcut skill sınırına bak. B
 
 The Slag Pit’in üst katındaki ve Lost Rigger Cove’daki Dented Footlocker’lar 300’e kadar puan verebiliyor. 290’dan sonra yeşile döndükleri için son 10 puan yavaşlar. Elite düşmanlarla uğraşmak istemiyorsan güvenli seçenek bu. Tyr’s Hand’deki Scarlet Footlocker’lar yaklaşık 265 skill’den sonra işe yarar ama bölge tek başına çok tehlikelidir.
 
-Blackrock Depths içindeki kilitler için skill eşikleri henüz kesin değil (Shadowforge Lock yaklaşık 265'e kadar, diğer kapılar 280'den sonra skill verebilir). Bu nedenle BRD'yi kesin 250–300 rotası olarak önermiyoruz. Heavy Junkbox'ları ve Tyr's Hand'deki Scarlet Footlocker'ları değerlendir; elite mob gruplarına dikkat et. Dungeon girişinde kilit açarken Shadowforge Key yerine Pick Lock kullan; skill artışını kontrol et. Saatlik instance sınırını unutma. [Blackrock Depths rehberi](/oyun/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+Blackrock Depths içindeki kilitler için skill eşikleri henüz kesin değil (Shadowforge Lock yaklaşık 265'e kadar, diğer kapılar 280'den sonra skill verebilir). Bu nedenle BRD'yi kesin 250–300 rotası olarak önermiyoruz. Heavy Junkbox'ları ve Tyr's Hand'deki Scarlet Footlocker'ları değerlendir; elite mob gruplarına dikkat et. Dungeon girişinde kilit açarken Shadowforge Key yerine Pick Lock kullan; skill artışını kontrol et. Saatlik instance sınırını unutma. [Blackrock Depths rehberi](/oyun/hub/world-of-warcraft-forever/dungeon/blackrock-depths).
 
 ## Junkbox ve Lockbox eşikleri
 

@@ -55,7 +55,7 @@ If practice boxes become gray early, check your cap first. If several attempts g
 
 The Dented Footlockers in the upper Slag Pit and at Lost Rigger Cove can give points up to 300. They turn green at about 290, so the last 10 points are slower. This is the safer option if you want to avoid elites. The Scarlet Footlockers at Tyr's Hand become useful from about 265 skill, but the area is very dangerous alone.
 
-Blackrock Depths lock thresholds are not settled yet (roughly Shadowforge Lock through 265, other doors from 280). Do not treat BRD as a guaranteed 250–300 route. Use Heavy Junkboxes and Scarlet Footlockers at Tyr's Hand; beware elite enemies. Use Pick Lock rather than a Shadowforge Key if training skill, and check whether skill increases. Remember the hourly instance limit. [Blackrock Depths guide](/en/games/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+Blackrock Depths lock thresholds are not settled yet (roughly Shadowforge Lock through 265, other doors from 280). Do not treat BRD as a guaranteed 250–300 route. Use Heavy Junkboxes and Scarlet Footlockers at Tyr's Hand; beware elite enemies. Use Pick Lock rather than a Shadowforge Key if training skill, and check whether skill increases. Remember the hourly instance limit. [Blackrock Depths guide](/en/games/hub/world-of-warcraft-forever/dungeon/blackrock-depths).
 
 ## Junkbox and lockbox requirements
 

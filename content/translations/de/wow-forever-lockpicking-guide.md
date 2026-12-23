@@ -55,7 +55,7 @@ Bei früh grauen Übungskisten zuerst das Limit prüfen. Ohne Fortschritt ein Ü
 
 Die Dented Footlockers in der oberen Schlackengrube und in der Lost-Rigger-Bucht können bis 300 Punkte geben. Ab etwa 290 werden sie grün, die letzten 10 Punkte dauern daher länger. Das ist der sichere Weg ohne Elitegegner. Die Scarlet Footlockers in Tyrs Hand lohnen sich ab etwa 265 Fertigkeit, allein ist das Gebiet aber sehr gefährlich.
 
-Die Schwellen der Schlösser in den Schwarzfelstiefen stehen noch nicht fest (ungefähr Shadowforge Lock bis 265, andere Türen ab 280). BRD ist daher keine garantierte Route bis 300. Schwere Plunderkisten und Scarlet Footlockers in Tyrs Hand nutzen; Elitegegner beachten. Zum Üben Schloss knacken statt Shadowforge Key nutzen und Fertigkeitsanstiege prüfen. Stündliches Instanzlimit beachten. [Schwarzfelstiefen-Guide](/de/spiele/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+Die Schwellen der Schlösser in den Schwarzfelstiefen stehen noch nicht fest (ungefähr Shadowforge Lock bis 265, andere Türen ab 280). BRD ist daher keine garantierte Route bis 300. Schwere Plunderkisten und Scarlet Footlockers in Tyrs Hand nutzen; Elitegegner beachten. Zum Üben Schloss knacken statt Shadowforge Key nutzen und Fertigkeitsanstiege prüfen. Stündliches Instanzlimit beachten. [Schwarzfelstiefen-Guide](/de/spiele/hub/world-of-warcraft-forever/dungeon/blackrock-depths).
 
 ## Junkbox- und Lockbox-Anforderungen
 

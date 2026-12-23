@@ -19,7 +19,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  const person=characters(world,locale).find(p=>p.slug===slug);
  const sheet=sheetProfile(world,slug);
  const depth=characterDepth(world,slug,locale);
- if(sheet&&hasSheetDetails(world,slug,locale)){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} locale={locale} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}>{depth&&<><CharacterIntro depth={depth} locale={locale}/><Spoiler locale={locale} label={t("Hikâyedeki yolu","Path through the story","Weg durch die Geschichte")}><CharacterStory depth={depth}/></Spoiler></>}</CharacterSheetReader>;}
+ if(sheet&&hasSheetDetails(world,slug,locale)){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} locale={locale} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}>{depth&&<><CharacterIntro depth={depth} locale={locale}/><Spoiler locale={locale} label={t("Hikâyedeki yolu","Path through the story","Weg durch die Geschichte")}><CharacterStory depth={depth} locale={locale}/></Spoiler></>}</CharacterSheetReader>;}
  if(!person)return null;
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
  const protect=isSpoiler(hub+"/"+slug);
@@ -39,7 +39,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  <Spoiler key={slug} enabled={protect} locale={locale} label={world==="delicious-in-dungeon"&&slug==="character-marcille"?t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1"):undefined}>
  {protect&&<strong>{person.affiliation}</strong>}
  <p>{person.body}</p>{person.more&&<><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2>{slug==="character-guneyin-kahramani"?<details><summary>{t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1")}</summary><p>{person.more}</p></details>:<p>{person.more}</p>}</>}
- {depth&&<CharacterStory depth={depth}/>}
+ {depth&&<CharacterStory depth={depth} locale={locale}/>}
  {protect&&linked.map(r=><p key={r.href}><Link href={r.href}>{r.title} ↗</Link></p>)}
  </Spoiler>
  <h2>{t("Hikâyeyi takip et","Follow the story","Der Geschichte folgen")}</h2>

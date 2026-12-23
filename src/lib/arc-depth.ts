@@ -5,7 +5,7 @@ type Arc={intro:L;story:L;meaning:L;people:string[]};
 const arcs:Record<string,Arc>={
  "frieren/arc-farewell":{
   intro:[
-   "Dizi, çoğu fantastik hikâyenin bittiği yerde başlar: İblis Kral yenilmiş, Kahraman Partisi başkente dönmüştür. İlk dört bölüm, bin yıldan uzun yaşayan elf büyücü Frieren’in insanlarla geçirdiği kısa zamanı nasıl fark ettiğini anlatır. Diziye başlamak için önceden bir şey bilmen gerekmez. Tempo sakindir ve yıllar birkaç sahnede geçebilir, bu yüzden tarih yazılarına dikkat et.",
+   "Anime, çoğu fantastik hikâyenin bittiği yerde başlar: İblis Kral yenilmiş, Kahraman Partisi başkente dönmüştür. İlk dört bölüm, bin yıldan uzun yaşayan elf büyücü Frieren’in insanlarla geçirdiği kısa zamanı nasıl fark ettiğini anlatır. Animeye başlamak için önceden bir şey bilmen gerekmez. Tempo sakindir ve yıllar birkaç sahnede geçebilir, bu yüzden tarih yazılarına dikkat et.",
    "The series opens where most fantasy stories end: the Demon King is defeated and the hero’s party has returned to the capital. The first four episodes show how Frieren, an elf mage who counts her life in centuries, comes to notice how little time she shared with humans. No prior knowledge is needed. The pace is calm and years can pass within a few scenes, so watch the captions that mark the time.",
    "Die Serie beginnt dort, wo die meisten Fantasygeschichten enden: Der Dämonenkönig ist besiegt, die Heldengruppe zurück in der Hauptstadt. Die ersten vier Folgen zeigen, wie der Elfenmagierin Frieren bewusst wird, wie wenig Zeit sie mit den Menschen verbracht hat. Vorwissen ist nicht nötig. Das Tempo ist ruhig, und zwischen zwei Szenen können Jahre liegen. Achte deshalb auf die eingeblendeten Zeitangaben."],
   story:[
@@ -33,7 +33,7 @@ const arcs:Record<string,Arc>={
   people:["stark","fern","frieren","eisen"]},
  "frieren/arc-aura":{
   intro:[
-   "Dizinin ilk uzun çatışması. Dört bölüm boyunca iblislerin insan dilini neden kullandığı, mananın nasıl gizlendiği ve Frieren’in lakabının nereden geldiği anlatılır. Aksiyonu bol olsa da asıl gerilim konuşmalardadır. Dizinin dünyasını anlamak için atlanmaması gereken bölümler bunlardır.",
+   "Animenin ilk uzun çatışması. Dört bölüm boyunca iblislerin insan dilini neden kullandığı, mananın nasıl gizlendiği ve Frieren’in lakabının nereden geldiği anlatılır. Aksiyonu bol olsa da asıl gerilim konuşmalardadır. Bu dünyayı anlamak için atlanmaması gereken bölümler bunlardır.",
    "This is the first long conflict of the series. Over four episodes it explains why demons use human speech, how mana can be concealed and where Frieren’s nickname comes from. There is plenty of action, but the real tension lies in the conversations. If you want to understand this world, do not skip these episodes.",
    "Der erste längere Konflikt der Serie. In vier Folgen geht es darum, warum Dämonen die Sprache der Menschen benutzen, wie sich Mana verbergen lässt und woher Frierens Beiname stammt. Es gibt viel Action, die eigentliche Spannung liegt jedoch in den Gesprächen. Wer diese Welt verstehen will, sollte die Folgen nicht überspringen."],
   story:[
@@ -47,7 +47,7 @@ const arcs:Record<string,Arc>={
   people:["aura","lugner","linie","draht","count-granat","flamme","frieren"]},
  "frieren/arc-village":{
   intro:[
-   "Büyük çatışmadan sonra dizi yeniden yavaşlar. Ekip kışın ortasında dağlara sıkışır, yaşlı bir elf savaşçıyla tanışır ve Himmel’in efsanesinin anlatıldığı bir köye uğrar. Kendi başına izlenebilecek iki sakin bölümdür, ama Himmel’in nasıl biri olduğunu en iyi anlatan sahnelerden bazıları buradadır.",
+   "Büyük çatışmadan sonra anime yeniden yavaşlar. Ekip kışın ortasında dağlara sıkışır, yaşlı bir elf savaşçıyla tanışır ve Himmel’in efsanesinin anlatıldığı bir köye uğrar. Kendi başına izlenebilecek iki sakin bölümdür, ama Himmel’in nasıl biri olduğunu en iyi anlatan sahnelerden bazıları buradadır.",
    "After the big conflict the series slows down again. The party is trapped in the mountains by winter, meets an ancient elf warrior and visits a village that tells Himmel’s legend. The two quiet episodes work well on their own, yet they contain some of the best scenes for understanding who Himmel was.",
    "Nach dem großen Konflikt wird die Serie wieder ruhiger. Der Winter hält die Gruppe in den Bergen fest, sie begegnet einem uralten Elfenkrieger und besucht ein Dorf, das Himmels Legende bewahrt. Die beiden stillen Folgen funktionieren auch für sich, enthalten aber einige der besten Szenen über Himmels Wesen."],
   story:[
@@ -55,13 +55,13 @@ const arcs:Record<string,Arc>={
    "In a hut where they shelter from a snowstorm they meet Kraft, an elf who has lived as long as Frieren and whose heroic deeds nobody remembers. They part when winter ends. In a village in the Schwer Mountains the party then sees the sword only a true hero is said to be able to draw. According to legend Himmel took it, yet it is still in place. He could not pull it out and saved the world anyway.",
    "In einer Hütte, in der sie vor einem Schneesturm Schutz suchen, treffen sie Kraft. Der Elf lebt so lange wie Frieren, und an seine Heldentaten erinnert sich niemand mehr. Nach dem Winter trennen sich ihre Wege. In einem Dorf im Schwer-Gebirge sieht die Gruppe später das Schwert, das nur ein wahrer Held ziehen können soll. Der Legende nach nahm Himmel es mit, doch es steckt noch immer dort. Er konnte es nicht herausziehen und rettete die Welt trotzdem."],
   meaning:[
-   "Kraft, unutulmanın nasıl bir şey olduğunu gösterir; Himmel’in heykelleri ise neden yaptırıldığını açıklar. İki bölüm yan yana durduğunda dizinin sorusu netleşir: Bir insanı kahraman yapan efsanesi mi, yoksa kimse bakmazken yaptıkları mı?",
+   "Kraft, unutulmanın nasıl bir şey olduğunu gösterir; Himmel’in heykelleri ise neden yaptırıldığını açıklar. İki bölüm yan yana durduğunda serinin sorusu netleşir: Bir insanı kahraman yapan efsanesi mi, yoksa kimse bakmazken yaptıkları mı?",
    "Kraft shows what being forgotten looks like, and that casts light on why Himmel had so many statues made. Side by side, the two episodes sharpen the question the series asks: is a hero made by the legend, or by what was done when nobody was looking?",
    "Kraft zeigt, was es heißt, vergessen zu werden, und das erklärt, warum Himmel so viele Statuen anfertigen ließ. Nebeneinander schärfen beide Folgen die Frage der Serie: Macht die Legende einen Helden aus oder das, was er tat, als niemand hinsah?"],
   people:["kraft","himmel","sword-village-chief","stark","frieren"]},
  "frieren/arc-sein":{
   intro:[
-   "Ekibe geçici olarak bir rahip katılır. Beş bölüm, birbirinden bağımsız küçük duraklardan oluşur: bir köydeki zehirli yılanlar, ilk hediye telaşı, bir soylunun balosu ve yaşlı bir cücenin nöbeti. Büyük savaşlardan çok ekip üyelerinin birbirine nasıl alıştığını izlemek isteyenler için dizinin en sıcak kısmıdır.",
+   "Ekibe geçici olarak bir rahip katılır. Beş bölüm, birbirinden bağımsız küçük duraklardan oluşur: bir köydeki zehirli yılanlar, ilk hediye telaşı, bir soylunun balosu ve yaşlı bir cücenin nöbeti. Büyük savaşlardan çok ekip üyelerinin birbirine nasıl alıştığını izlemek isteyenler için animenin en sıcak kısmıdır.",
    "A priest joins the party for a while. The five episodes are made up of small, separate stops: venomous snakes near a village, worries over a first gift, a nobleman’s ball and an old dwarf’s long watch. If you enjoy seeing the companions grow used to each other more than large battles, this is the warmest stretch of the series.",
    "Ein Priester schließt sich der Gruppe für eine Weile an. Die fünf Folgen bestehen aus kleinen, eigenständigen Stationen: Giftschlangen bei einem Dorf, Aufregung um ein erstes Geschenk, der Ball eines Adligen und die lange Wache eines alten Zwergs. Wer lieber zusieht, wie die Gefährten zusammenwachsen, als großen Schlachten zu folgen, findet hier den wärmsten Teil der Serie."],
   story:[
@@ -69,7 +69,7 @@ const arcs:Record<string,Arc>={
    "Sein has regretted for ten years that he did not leave with his childhood friend, Warrior Gorilla. Frieren recognises her own lateness in him and persuades him to go. On the way Stark attends a ball in place of Lord Orden’s fallen son and dances with Fern. The dwarf Voll, an old acquaintance of the hero’s party, still guards the village his late wife loved. When they learn that Gorilla went to Tür, Sein leaves the group and chooses his own road.",
    "Sein bereut seit zehn Jahren, dass er nicht mit seinem Jugendfreund, dem Krieger Gorilla, aufgebrochen ist. Frieren erkennt in ihm ihr eigenes Zögern und überredet ihn zur Reise. Unterwegs vertritt Stark auf einem Ball den gefallenen Sohn von Lord Orden und tanzt mit Fern. Der Zwerg Voll, ein alter Bekannter der Heldengruppe, bewacht noch immer das Dorf, das seine verstorbene Frau liebte. Als sich zeigt, dass Gorilla nach Tür gezogen ist, verlässt Sein die Gruppe und geht seinen eigenen Weg."],
   meaning:[
-   "Sein, bir yetişkinin gözünden Fern ile Stark’ın farkında olmadığı yakınlığı da görünür kılar. Ayrılığı üzücüdür, ama dizinin fikrine uyar: Frieren’in elli yıl beklediği yerde Sein beklememeyi seçer.",
+   "Sein, bir yetişkinin gözünden Fern ile Stark’ın farkında olmadığı yakınlığı da görünür kılar. Ayrılığı üzücüdür, ama serinin fikrine uyar: Frieren’in elli yıl beklediği yerde Sein beklememeyi seçer.",
    "Through the eyes of an adult, Sein also makes visible how close Fern and Stark have become without noticing. His departure is sad but fits the series: where Frieren once waited fifty years, Sein decides not to wait.",
    "Mit den Augen eines Erwachsenen macht Sein außerdem sichtbar, wie nah sich Fern und Stark gekommen sind, ohne es zu merken. Sein Abschied ist traurig, passt aber zur Serie: Wo Frieren einst fünfzig Jahre wartete, entscheidet er sich, nicht länger zu warten."],
   people:["sein","gorilla-warrior","voll","lord-orden","fern","stark"]},
@@ -313,7 +313,7 @@ const arcs:Record<string,Arc>={
   people:["marcille","falin","namari","chilchuck","senshi","kelpie","undine","tansu"]},
  "delicious-in-dungeon/arc-red-dragon":{
   intro:[
-   "İlk on bölümün hazırladığı karşılaşma. Üç bölümde komedi geri çekilir; hazırlık, dövüş ve sonrasında verilen karar serinin yönünü değiştirir. Bu bölümler, dizinin yalnızca yemek üzerine olmadığını gösterir. Yaralanma sahneleri öncekilerden daha serttir.",
+   "İlk on bölümün hazırladığı karşılaşma. Üç bölümde komedi geri çekilir; hazırlık, dövüş ve sonrasında verilen karar serinin yönünü değiştirir. Bu bölümler, animenin yalnızca yemek üzerine olmadığını gösterir. Yaralanma sahneleri öncekilerden daha serttir.",
    "This is the encounter the first ten episodes have been leading up to. For three episodes the comedy steps back; the preparation, the fight and the decision that follows change the direction of the series. They prove that it is not only about food. Injuries are shown more harshly than before.",
    "Die Begegnung, auf die die ersten zehn Folgen hinarbeiten. Drei Folgen lang tritt die Komik zurück. Vorbereitung, Kampf und die Entscheidung danach ändern die Richtung der Serie und beweisen, dass es nicht nur ums Essen geht. Verletzungen werden härter gezeigt als zuvor."],
   story:[
