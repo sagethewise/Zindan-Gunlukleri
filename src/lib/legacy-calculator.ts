@@ -68,7 +68,7 @@ export const PERKS:Perk[]=[
     "effect": [
       "Crate tesliminde çift Merchant’s Favor ihtimali %{v}.",
       "{v}% chance of double Merchant’s Favor from crates.",
-      "{v} % Chance auf doppeltes Merchant’s Favor aus Kisten."
+      "{v} % Chance auf doppeltes Händlerwohlwollen aus Kisten."
     ]
   },
   {

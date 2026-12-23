@@ -1,15 +1,15 @@
 Erste Hilfe: Fertigkeitsstufen, Material- und Rezeptziele, Lehrer und Forever-Boni.
 
-**Passender Beruf:** Tailoring / Herbalism. Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
+**Passender Beruf:** Schneiderei / Kräuterkunde. Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
 
 ## Fertigkeitsplan 1–300
 
 | Fertigkeit | Materialien / Rezept- oder Gebietsziele |
 | --- | --- |
-| 1–75 | Linen Cloth · Linen Bandage / Heavy Linen Bandage |
-| 75–150 | Wool Cloth, Silk Cloth · Wool / Silk Bandages |
-| 150–225 | Silk Cloth, Mageweave Cloth · Heavy Silk / Mageweave Bandages |
-| 225–300 | Mageweave Cloth, Runecloth · Heavy Mageweave / Runecloth Bandages; healing potions |
+| 1–75 | Leinenstoff · Leinenverband / Schwerer Leinenverband |
+| 75–150 | Wollstoff, Seidenstoff · Woll- / Seidenverbände |
+| 150–225 | Seidenstoff, Magiestoff · Schwere Seidenverbände / Magiestoffverbände |
+| 225–300 | Magiestoff, Runenstoff · Schwere Magiestoffverbände / Runenstoffverbände; Heiltränke |
 
 Dies ist ein stufenweiser Vorbereitungsplan, keine lückenlose optimierte Herstellungsroute. Rezeptanforderungen und Farben prüfen; gelbe und grüne Rezepte benötigen gegebenenfalls Wiederholungen.
 
@@ -21,19 +21,19 @@ Dies ist ein stufenweiser Vorbereitungsplan, keine lückenlose optimierte Herste
 
 Materialien abschnittsweise sammeln und Rezept- sowie Stationsanforderungen unter Berufe (K) prüfen. Mengen hängen von Rezeptfarben, Steigerungschancen und Realm-Preisen ab. Exakte Einkaufsmengen wurden noch nicht berechnet.
 
-## Legacy und Camping
+## Vermächtnis und Lager
 
-Die Meilensteine 150/225/300 dieses Berufs geben keine Legacy-Punkte; passende Boni helfen dennoch.
+Die Meilensteine 150/225/300 dieses Berufs geben keine Vermächtnispunkte; passende Boni helfen dennoch.
 
-**Lagerbeitrag:** First Aid Kit · Ausdauer. [Legacy-Rechner](/de/spiele/wow-forever-legacy-system-guide#legacy-calculator) · [Camping-Guide](/de/spiele/wow-forever-camping-guide).
+**Lagerbeitrag:** Erste-Hilfe-Kasten · Ausdauer. [Vermächtnisrechner](/de/spiele/wow-forever-legacy-system-guide#legacy-calculator) · [Lager-Guide](/de/spiele/wow-forever-camping-guide).
 
-## Merchant’s Favor
+## Händlerwohlwollen
 
-Waylaid Crates füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshändler prüfen; Craftsman's Writs steigern Ruf.
+Abgefangene Kisten füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshändler prüfen; Handwerksverfügungen steigern Ruf.
 
 [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Everpath](https://everpath.zindangunlukleri.com/)
 
 ## Quellen
 
-- [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
-- [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
+- [Blizzard — Lagersystem and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
+- [Blizzard — Hotfixes im Dezember](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)

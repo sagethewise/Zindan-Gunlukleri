@@ -22,7 +22,7 @@ const editorialDungeons:DungeonEntry[]=[
     "access": [
       "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron mob gruplarını önceden temizle.",
       "Blizzard recommends 13–18; client 13–20. Descend into Old Ironforge from the left of the throne room. Coordinates are rounded. Second boss: Infurnus in client, Magmatus in player guides. Clear Dark Iron packs before the final fear encounter.",
-      "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Old Ironforge hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dark-Iron-Gruppen vor dem Endkampf räumen."
+      "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Alt-Eisenschmiede hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dunkeleisen-Gruppen vor dem Endkampf räumen."
     ],
     "bosses": [
       "Faldrim Anvilmar",
@@ -49,7 +49,7 @@ const editorialDungeons:DungeonEntry[]=[
     "access": [
       "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg gruplarını ve büyü kullanan Searing Blade mob'larını ayrı ayrı çek; healer için mana molası ver.",
       "Enter in the Cleft of Shadow. Horde have easy city access; Alliance must cross hostile territory. Separate trogg and cultist caster packs and stop for mana.",
-      "Eingang in der Cleft of Shadow. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
+      "Eingang in der Kluft der Schatten. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
     ],
     "bosses": [
       "Oggleflint",
@@ -75,7 +75,7 @@ const editorialDungeons:DungeonEntry[]=[
     "access": [
       "Blizzard 15–20; istemci 15–22. Undercity üzerindeki avluya gir, sol taraftaki portalı bul. Alliance düşman bölgesinde dikkatli ilerlesin. 2 Kasım notlarına göre dungeon görevleri minimum 15; 6 Kasım Unending Torment düzeltmesi de bunu destekliyor. Captain nadir karşılaşmadır, Viktor isteğe bağlı dalga etkinliğidir.",
       "Blizzard 15–20; client 15–22. Find the portal on the left of the ruined courtyard above Undercity. Alliance should plan for hostile territory. Nov 2 notes set dungeon quests to minimum 15; Nov 6 fixes Unending Torment. Captain is a rare encounter; Viktor is an optional wave event.",
-      "Blizzard 15–20; Client 15–22. Portal links im Hof oberhalb Undercity. Allianz sollte feindliches Gebiet einplanen. Laut 2. Nov. Quests ab Stufe 15, Unending Torment am 6. Nov. korrigiert. Captain selten, Viktor optionales Wellenereignis."
+      "Blizzard 15–20; Client 15–22. Portal links im Hof oberhalb von Unterstadt. Allianz sollte feindliches Gebiet einplanen. Laut 2. Nov. Quests ab Stufe 15, Unending Torment am 6. Nov. korrigiert. Captain selten, Viktor optionales Wellenereignis."
     ],
     "bosses": [
       "Witherfang",
@@ -196,7 +196,7 @@ const editorialDungeons:DungeonEntry[]=[
     "access": [
       "Mage Quarter yakınındaki kanal girişine git; alternatif harita koordinatı Elwynn Forest 19.8, 35.5. Alliance görevlerini önceden topla. Hücreleri tek tek çek, kaçan Defias ve Fear nedeniyle zincir pull yapma. Kaynağın eski beta level cap uyarısı güncel erişim bilgisi olarak kullanılmadı.",
       "Enter near the Mage Quarter canal; alternate map coordinates Elwynn Forest 19.8, 35.5. Collect Alliance quests first. Pull cells individually and prevent runner/fear chain pulls. Old beta-cap warning is not treated as current access status.",
-      "Eingang am Kanal nahe Mage Quarter; alternative Kartenkoordinaten Elwynn Forest 19.8, 35.5. Allianz-Quests vorher sammeln. Zellen einzeln ziehen und Kettenpulls durch Flucht/Fear vermeiden. Alte Beta-Levelgrenze nicht als aktuell übernommen."
+      "Eingang am Kanal nahe dem Magierviertel; alternative Kartenkoordinaten im Wald von Elwynn 19.8, 35.5. Allianz-Quests vorher sammeln. Zellen einzeln ziehen und Kettenpulls durch Flucht/Furcht vermeiden. Alte Beta-Levelgrenze nicht als aktuell übernommen."
     ],
     "bosses": [
       "Targorr the Dread",
@@ -249,7 +249,7 @@ const editorialDungeons:DungeonEntry[]=[
     "access": [
       "Attunement gerekli. Alliance: Southshore, Emissary Jacques — An Alarming Request. Horde: Tarren Mill, Magus Wordeen Voidglare — Key to the City / Prison Break-In. Giriş kanalizasyondan.",
       "Attunement required. Alliance: Emissary Jacques in Southshore, An Alarming Request. Horde: Magus Wordeen Voidglare in Tarren Mill, Key to the City / Prison Break-In. Sewer entrance.",
-      "Zugangskette erforderlich. Allianz: Emissary Jacques in Southshore, An Alarming Request. Horde: Magus Wordeen Voidglare in Tarren Mill, Key to the City / Prison Break-In. Eingang durch die Kanalisation."
+      "Zugangskette erforderlich. Allianz: Emissary Jacques in Süderstade, Eine beunruhigende Bitte. Horde: Magus Wordeen Leermacht in Tarrens Mühle, Der Schlüssel zur Stadt / Einbruch ins Gefängnis. Eingang durch die Kanalisation."
     ]
   },
   {
@@ -382,7 +382,7 @@ const editorialDungeons:DungeonEntry[]=[
     "access": [
       "Güney Barrens girişinden ilerle. Belnistrasz'a eşlik etme görevi isteğe bağlı; spiral yolda undead mob gruplarını ayrı çek.",
       "Enter from southern Barrens. Belnistrasz escort is optional; separate undead packs on the spiral.",
-      "Südlicher Barrens-Eingang. Belnistrasz-Eskorte optional; Untoten-Gruppen auf der Spirale trennen."
+      "Eingang im südlichen Brachland. Belnistrasz-Eskorte optional; Untoten-Gruppen auf der Spirale trennen."
     ]
   },
   {
@@ -771,7 +771,7 @@ const editorialDungeons:DungeonEntry[]=[
     "access": [
       "Living ana giriş, Undead service gate (48.3, 21.8); Classic Key to the City Barthilas'tan alınır. Baron için üç zigguratın acolyte'larını temizle, abomination ve Ramstein dalgalarını tamamla.",
       "Living main entrance; Undead service gate (48.3, 21.8). Classic Key to the City from Barthilas. For Baron clear all three ziggurat acolytes, abominations and Ramstein waves.",
-      "Living-Haupteingang; Undead-Diensttor (48.3, 21.8). Classic Key to the City von Barthilas. Für Baron drei Ziggurats, Abominations und Ramstein-Wellen räumen."
+      "Living-Haupteingang; Undead-Diensttor (48.3, 21.8). Der Classic-Schlüssel zur Stadt von Barthilas. Für Baron drei Ziggurats, Abominations und Ramstein-Wellen räumen."
     ],
     "bosses": [
       "Skul (Rare)",

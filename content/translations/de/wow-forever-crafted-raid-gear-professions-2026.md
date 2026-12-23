@@ -19,7 +19,7 @@ Insgesamt 100 Datensätze bedeuten nicht, dass gerade 100 neue epische Gegenstä
 
 ## Welche Rolle spielt Malleable Essence of Nature?
 
-Viele Rezepte benötigen **Malleable Essence of Nature**. Die Gegenstandsbeschreibung nennt das Entzaubern von Ausrüstung aus Hyjal Summit oder Barrow Deeps als Quelle.
+Viele Rezepte benötigen **Malleable Essence of Nature**. Die Gegenstandsbeschreibung nennt das Entzaubern von Ausrüstung vom Hyjalgipfel oder aus den Tiefengrabhügeln als Quelle.
 
 Allerdings braucht nicht jede weitere Herstellung dieses Material. **Felblood Soul Bag** und **SAF-T Ultra Precision Scope** kommen zum Beispiel ohne Essence aus. Prüfe das konkrete Rezept, bevor du deine Einkaufsliste auf einer pauschalen Annahme aufbaust.
 
@@ -30,9 +30,9 @@ Der aktuelle Rezepteintrag in den Clientdaten verlangt Lederverarbeitung 300 und
 | Material | Menge |
 | --- | ---: |
 | Malleable Essence of Nature | 5 |
-| Cured Rugged Hide | 4 |
-| Fel Leather | 24 |
-| Rune Thread | 8 |
+| Geschmeidiger unverwüstlicher Balg | 4 |
+| Teufelsleder | 24 |
+| Runenfaden | 8 |
 
 Zum Erlernen dient **Pattern: Grovekeeper Trousers**. Das beantwortet noch nicht, wer das Muster verkauft oder welcher Gegner es fallen lässt. Der Beispieleintrag beruht auf Clientbuild **1.60.1.71139**, ausgelesen am 1. Dezember.
 

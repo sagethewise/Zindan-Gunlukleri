@@ -10,7 +10,7 @@ Die Elfen waren nicht allein. Die Amani-Trolle gehören zu den älteren Bewohner
 
 ## Die Geißel und die Sin'dorei
 
-Arthas' Angriff mit der Geißel markierte einen katastrophalen Wendepunkt. Silbermond wurde schwer verwüstet, Sylvanas Windrunner fiel bei der Verteidigung ihrer Heimat und der Sonnenbrunnen wurde verderbt. Die Todesschneise im Immersangwald bewahrte die Erinnerung an den Krieg in der Landschaft.
+Arthas' Angriff mit der Geißel markierte einen katastrophalen Wendepunkt. Silbermond wurde schwer verwüstet, Sylvanas Windläufer fiel bei der Verteidigung ihrer Heimat und der Sonnenbrunnen wurde verderbt. Die Todesschneise im Immersangwald bewahrte die Erinnerung an den Krieg in der Landschaft.
 
 Kael'thas zerstörte den verderbten Sonnenbrunnen. Die Überlebenden verloren nicht nur Angehörige und Siedlungen, sondern auch eine Quelle der Magie, die ihr Leben seit Generationen geprägt hatte. Der Name Sin'dorei, Blutelfen, drückte eine neue Identität aus, die aus diesem Verlust entstand.
 
@@ -26,7 +26,7 @@ Die Wiederherstellung des Sonnenbrunnens eröffnete eine andere Zukunft. Seine B
 
 Alleria Windrunners Verbindung zur Leere macht die Verwundbarkeit des Sonnenbrunnens sichtbar. Magister Umbric und seine Anhänger erforschten diese Macht und gerieten in Konflikt mit den Sicherheitsvorstellungen, die Rommath vertrat. Die Entstehung der Leerenelfen zeigt, dass eine gemeinsame Vergangenheit keine gemeinsame politische oder magische Zukunft garantiert.
 
-Der Midnight-Prolog The Warning bietet mit Lehrensucher Cho eine Lorewalking-Geschichte, in der Spieler diese Entwicklung im Spiel nachvollziehen können. Es geht nicht nur um die Wahl einer Magie, sondern darum, wie viel Raum eine Gesellschaft unterschiedlichen Entscheidungen geben kann, während sie sich selbst schützt.
+Der Midnight-Prolog The Warning bietet mit Lehrensucher Cho eine Lehrensuche-Geschichte, in der Spieler diese Entwicklung im Spiel nachvollziehen können. Es geht nicht nur um die Wahl einer Magie, sondern darum, wie viel Raum eine Gesellschaft unterschiedlichen Entscheidungen geben kann, während sie sich selbst schützt.
 
 ## Midnight: dasselbe Licht verteidigen
 
@@ -49,6 +49,6 @@ Die Schönheit des heutigen Quel'Thalas bedeutet nicht, dass seine Katastrophen 
 
 - [The Burning Crusade to Midnight](https://news.blizzard.com/en-us/article/24264003/explore-the-lands-legends-and-legacy-of-the-burning-crusade-to-midnight)
 - [The Burning Crusade story](https://news.blizzard.com/en-gb/article/23679744/burning-crusade-classic-the-story-so-far)
-- [Eversong Woods](https://news.blizzard.com/en-us/article/24263349/explore-the-zones-of-midnight-eversong-woods)
+- [Immersangwald](https://news.blizzard.com/en-us/article/24263349/explore-the-zones-of-midnight-eversong-woods)
 - [The Warning: Elves of Quel’Thalas](https://news.blizzard.com/en-us/article/24244442/the-warning-content-update-notes)
 - [Midnight](https://news.blizzard.com/en-us/article/24264417/world-of-warcraft-midnighttm-now-live)

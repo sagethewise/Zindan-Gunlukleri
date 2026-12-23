@@ -1,9 +1,11 @@
-import {characterCardsFor,sheetProfilesForLocale,sheetProfile,shortCharacterSummary,hasSheetDetails,sheetLanguages} from "@/lib/character-sheet";
+import {characterCardsFor,characterDisplayTitle,sheetProfilesForLocale,sheetProfile,shortCharacterSummary,hasSheetDetails,sheetLanguages} from "@/lib/character-sheet";
 import CharacterSheetReader from "./CharacterSheetReader";
 import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
 import LorePager from "./LorePager";
-import DuneScreen from "./DuneScreen";
+import DuneScreen,{duneScreenRoles} from "./DuneScreen";
+import DuneCharacterFacts from "./DuneCharacterFacts";
+import {characterSeo,spoilerSafeDescription} from "@/lib/universe-seo";
 import s from "./DuneDiscover.module.css";
 import {pageMetadata} from "@/lib/seo";
 import {duneDepth} from "@/lib/dune-depth";
@@ -160,16 +162,16 @@ export function DuneHub({locale}:{locale:Locale}){
 export function storyInfo(locale:Locale,slug:string){
  if(slug===reviewSlug)return reviewNewsInfo(locale);
  const sheet=sheetProfile("dune",slug);
- if(sheet&&sheetLanguages("dune",slug).includes(locale))return pageMetadata({title:sheet.title+" | Dune",description:shortCharacterSummary("dune",slug,locale),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries(sheetLanguages("dune",slug).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)});
+ if(sheet&&sheetLanguages("dune",slug).includes(locale))return pageMetadata({...characterSeo({world:"dune",slug,name:characterDisplayTitle("dune",slug,locale)??sheet.title,worldName:"Dune",summary:shortCharacterSummary("dune",slug,locale),locale,actor:duneScreenRoles(slug)[0]?.actor}),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries(sheetLanguages("dune",slug).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)});
  const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
- return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?({tr:"Hikâye ayrıntıları isteğe bağlı açılır.",en:"Story details can be revealed on demand.",de:"Handlungsdetails lassen sich bei Bedarf einblenden."}[locale]):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
+ return pageMetadata({title:a.title+" | Dune",description:isSpoiler(base(locale)+"/"+slug)?spoilerSafeDescription(a.title,"Dune",locale):a.body.slice(0,158),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  if(slug===reviewSlug)return <DuneReviewArticle locale={locale}/>;
  const all=catalog(locale);
  const p=profiles(locale).find(x=>x.slug===slug);
- if(hasSheetDetails("dune",slug,locale)){const members=profiles(locale),bio=p?biography(slug,locale):undefined;return <CharacterSheetReader world="dune" slug={slug} hub={base(locale)} locale={locale} related={[...(p?.links??[]).flatMap(id=>members.filter(m=>m.slug===id).map(m=>({href:base(locale)+"/"+m.slug,title:m.title}))),...(p?.books??[]).flatMap(i=>all[i]?[{href:base(locale)+"/"+all[i].slug,title:all[i].title}]:[])]} legacy={p?[p.body,bio?.story??"",bio?.spoiler??""]:[]}/>;}
+ if(hasSheetDetails("dune",slug,locale)){const members=profiles(locale),bio=p?biography(slug,locale):undefined;return <CharacterSheetReader world="dune" slug={slug} hub={base(locale)} locale={locale} related={[...(p?.links??[]).flatMap(id=>members.filter(m=>m.slug===id).map(m=>({href:base(locale)+"/"+m.slug,title:m.title}))),...(p?.books??[]).flatMap(i=>all[i]?[{href:base(locale)+"/"+all[i].slug,title:all[i].title}]:[])]} legacy={p?[p.body,bio?.story??"",bio?.spoiler??""]:[]}><DuneCharacterFacts slug={slug} name={characterDisplayTitle("dune",slug,locale)??slug} locale={locale} hub={base(locale)}/></CharacterSheetReader>;}
  if(p){
  const hub=base(locale),t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const members=profiles(locale),bio=biography(slug,locale);

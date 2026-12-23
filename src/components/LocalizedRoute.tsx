@@ -7,6 +7,7 @@ import {getAllPostsByType} from "@/lib/posts";
 import {getTranslatedContent} from "@/lib/translated-content";
 import {guideTranslation} from "@/lib/guide-translations";
 import {findHub} from "@/lib/game-hubs";
+import {hubSearchTitle} from "@/lib/search-titles";
 import {DungeonHome,GameIndex,GameHub} from "@/components/DungeonExperience";
 import {DungeonAbout,DungeonContact} from "@/components/DungeonPages";
 import GuideReader from "@/components/GuideReader";
@@ -30,7 +31,7 @@ export function localizedMetadata(lang:Locale,parts:string[]=[]):Metadata{
  const {locale,section,suffix}=resolve(lang,parts);const m=messages[locale];const path=localizedPath(locale,section,suffix.join("/"));
  const languages=Object.fromEntries(locales.map(l=>[l,localizedPath(l,section,suffix.map((s,i)=>section==="forge"&&i===0&&suffix.length===2?(l==="de"?"saison":"season"):s).join("/"))]));
  if(section==="games"&&!suffix.length)return gamesIndexMetadata(locale);
- if(section==="games"&&suffix.length===2){const hub=findHub(suffix[1]);if(!hub)notFound();return pageMetadata({title:hub.name,description:hub.text[locale],locale,path,languages,image:hub.image})}
+ if(section==="games"&&suffix.length===2){const hub=findHub(suffix[1]);if(!hub)notFound();return pageMetadata({title:hubSearchTitle(hub.id,hub.name,locale),description:hub.text[locale],locale,path,languages,image:hub.image})}
  if(section==="games"&&suffix.length===1){const post=getAllPostsByType("oyun").find(p=>p.slug===suffix[0]);if(!post)notFound();const translated=getTranslatedContent(locale,post.slug);const t=guideTranslation(post,locale);const metadata=articleMetadata({post,title:t.title,description:t.summary,locale,path:translated?path:localizedPath("tr","games",post.slug),authorPath:localizedPath(locale,"about"),languages:Object.fromEntries(locales.filter(l=>l==="tr"||getTranslatedContent(l,post.slug)).map(l=>[l,localizedPath(l,"games",post.slug)]))});return translated?metadata:{...metadata,robots:{index:false,follow:true},alternates:{canonical:localizedPath("tr","games",post.slug)}}}
  return pageMetadata({title:section==="home"?HOME_TITLE:m[section],description:m.description,locale,path,languages});
 }

@@ -4,12 +4,13 @@ import {UserRound} from "lucide-react";
 import {sheetProfile,shortCharacterSummary,characterDisplayTitle} from "@/lib/character-sheet";
 import {sheetDetails} from "@/lib/character-sheet-details";
 import {portraitFor,protectedPortraitFor,storageImageUrl} from "@/lib/universe-media";
+import type {ReactNode} from "react";
 import type {Locale} from "@/lib/i18n";
 import Spoiler from "./Spoiler";
 import {SpoilerAlert} from "./WorldTimeline";
 import s from "./DuneDiscover.module.css";
 type Related={href:string;title:string};
-export default function CharacterSheetReader({world,slug,hub,locale="tr",related=[],legacy=[]}:{world:string;slug:string;hub:string;locale?:Locale;related?:Related[];legacy?:string[]}){
+export default function CharacterSheetReader({world,slug,hub,locale="tr",related=[],legacy=[],children}:{world:string;slug:string;hub:string;locale?:Locale;related?:Related[];legacy?:string[];children?:ReactNode}){
  const profile=sheetProfile(world,slug),detail=sheetDetails(world,slug,locale);
  if(!profile||!detail)return null;
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
@@ -20,6 +21,7 @@ export default function CharacterSheetReader({world,slug,hub,locale="tr",related
  <div className={"dd-reader-body "+s.bio}><article className="markdown-body">
  {legacy.some(Boolean)&&<section className={s.characterIntroduction}><h2>{t("Karakter tanıtımı","Character introduction","Figurenvorstellung")}</h2>{legacy.filter(Boolean).map((p,i)=><p key={i}>{p}</p>)}</section>}
  <h2>{t("Genel bakış","Overview","Überblick")}</h2><p>{summary}</p>
+ {children}
  {protectedImage&&<Spoiler locale={locale} label={t("Spoiler içeren portre","Portrait contains spoilers","Porträt enthält Spoiler")}><div className={s.protectedPortrait}><Image src={protectedImage} fill sizes="280px" alt="" className="object-contain"/></div></Spoiler>}
  <Spoiler locale={locale} label={t("Karakterin konumu ve hikâye ayrıntıları","Character background and story details","Hintergrund und Handlungsdetails")}><p>{detail.role}</p><p>{detail.general}</p><h2>{t("Öne çıkan nüanslar","Key details","Wichtige Einzelheiten")}</h2><p>{detail.nuances}</p></Spoiler>
  <Spoiler locale={locale} label={detail.sourceSpoiler?t("İleri safha bilgileri","Later story details","Spätere Handlungsdetails"):t("Ek kanonik not · Spoiler içerir","Additional canon note · Spoilers","Ergänzende Kanonnotiz · Spoiler")}><p>{detail.note}</p></Spoiler>

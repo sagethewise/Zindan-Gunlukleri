@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Zeal-Paladin schlägt mit dem zweihändigen **Red Sermon** sehr schnell zu. Das Schwert gibt Zeal den Effekt Death or Glory: Jeder Hieb kostet Life statt Faith, und nach Life-Verlust triffst du härter. Das wirkt riskant, doch Zealot Oath und Arcadia gleichen es aus.
+Der Feuereifer-Paladin schlägt mit dem zweihändigen **Rote Predigt** sehr schnell zu. Das Schwert gibt Feuereifer den Effekt Tod oder Ruhm: Jeder Hieb kostet Leben statt Glaube, und nach Lebensverlust triffst du härter. Das wirkt riskant, doch Eid des Fanatikers und Arkadien gleichen es aus.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -8,81 +8,81 @@ Der Zeal-Paladin schlägt mit dem zweihändigen **Red Sermon** sehr schnell zu. 
 
 | Stärken | Schwächen |
 |---|---|
-| Breite, schnelle Hiebe | Funktioniert nicht ohne Red Sermon |
-| Dauntless Faith erreicht allein 5 Teile | Jeder Hieb kostet Life |
-| Leichter Stellungswechsel mit Arbiter | Kein Schild |
+| Breite, schnelle Hiebe | Funktioniert nicht ohne Rote Predigt |
+| Cathans furchtloser Glaube erreicht allein 5 Teile | Jeder Hieb kostet Leben |
+| Leichter Stellungswechsel mit Gebieter | Kein Schild |
 
 ## So funktioniert der Build
 
-**Zealot Oath** baut mit jeder Zealot-Fertigkeit Fervor auf und wiederholt kritische Treffer je Stapel. **Cathan’s Dauntless Faith** stärkt dieselben Fertigkeiten und wirkt Rally von selbst; du musst Rally also nicht von Hand wirken.
+**Eid des Fanatikers** baut mit jeder Fanatikerfertigkeit Inbrunst auf und wiederholt kritische Treffer je Stapel. **Cathans furchtloser Glaube** stärkt dieselben Fertigkeiten und wirkt Sammeln von selbst; du musst Sammeln also nicht von Hand wirken.
 
-Wähle Death or Glory nicht im Fertigkeitenbaum; **Red Sermon** gibt den Effekt bereits. Nimm dort **Zealot’s Legacy**. **Aspect of Jacques’ Fervor** erhöht den Schaden je Fervor, verbrennt aber Faith, darum zählt Faith Regeneration auf der Ausrüstung. **Seraph’s Wings** von Arbiter of Justice trägt dich zwischen den Gruppen.
+Wähle Tod oder Ruhm nicht im Fertigkeitenbaum; **Rote Predigt** gibt den Effekt bereits. Nimm dort **Zealot's Legacy**. **Aspekt der Inbrunst Jacques'** erhöht den Schaden je Inbrunst, verbrennt aber Glaube, darum zählt Glaubensregeneration auf der Ausrüstung. **Seraph's Wings** von Gebieter der Gerechtigkeit trägt dich zwischen den Gruppen.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Zeal** | 15 | Zealot's Legacy, Additional Strikes, Weaken |
-| **Fanaticism Aura** | 15 | Rite of Vengeance, Extra Passive Stack, Potency |
-| **Defiance Aura** | 15 | Rite of Might, Maximum Life, Potency |
-| **Arbiter of Justice** | 10 | Seraph's Wings, Cooldown Reduction, Duration |
-| **Aegis** | 9 | Stay Resolute, Block Damage Reduction, Unstoppable |
-| **Rally** | 1 | Words of Rejuvenation, Critical Strike Chance, Cost Reduction |
+| **Feuereifer** | 15 | Zealot's Legacy, Zusätzliche Schläge, Schwächen |
+| **Aura des Fanatismus** | 15 | Ritus der Vergeltung, Extra Passive Stack, Potenz |
+| **Aura des Trotzes** | 15 | Rite of Might, Maximales Leben, Potenz |
+| **Gebieter der Gerechtigkeit** | 10 | Seraph's Wings, Abklingzeitreduktion, Dauer |
+| **Aegis** | 9 | Stay Resolute, Schadensreduktion beim Blocken, Unaufhaltsam |
+| **Sammeln** | 1 | Words of Rejuvenation, Kritische Trefferchance, Kostenreduktion |
 
-**Oath:** Zealot.
+**Eid:** Fanatiker.
 
 ## Rotation
 
-1. Aktiviere Fanaticism Aura und Defiance Aura.
-2. Lande mit Arbiter of Justice in der Gruppe.
-3. Halte Zeal gedrückt und Fervor hoch.
-4. Nutze Aegis, wenn Life schnell sinkt.
+1. Aktiviere Aura des Fanatismus und Aura des Trotzes.
+2. Lande mit Gebieter der Gerechtigkeit in der Gruppe.
+3. Halte Feuereifer gedrückt und Inbrunst hoch.
+4. Nutze Aegis, wenn Leben schnell sinkt.
 5. Erneuere die Auren auf dem Weg zur nächsten Gruppe.
 
-**Boss:** Bleib nah dran und schlag weiter; ohne Fervor sinken Schaden und Damage Reduction.
+**Boss:** Bleib nah dran und schlag weiter; ohne Inbrunst sinken Schaden und Schadensreduktion.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Crown of Lucion | Strength, Maximum Life, Resistance to All Elements, Cooldown Reduction | Maximum Life · 2× Grand Ruby |
-| **Brust** | Aspect of Heavenly Strength | Strength, Maximum Life, Faith Regeneration, Resistance to All Elements | Maximum Life · Cir + Gar |
-| **Handschuhe** | Aspect of Redirected Force | Critical Strike Chance, Physical Damage Multiplier, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Fanaticism Aura Potency |
-| **Hose** | Arcadia | Strength, Maximum Life, Faith Regeneration, Resistance to All Elements | Maximum Life · Cem + Mot |
-| **Stiefel** | Aspect of the Arbiter’s Zephyr | Strength, Maximum Life, Movement Speed, Resistance to All Elements | Movement Speed |
-| **Amulett** | Aspect of Jacques’ Fervor | Vulnerable Damage Multiplier, Ranks to All Skills, Critical Strike Damage Multiplier | Maximum Resolve Stacks · Grand Ruby |
-| **Ring 1** | Aspect of the Juggernaut’s Covenant | All Damage Multiplier, Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Cooldown Reduction · Grand Topaz |
-| **Ring 2** | Argent Veil | Strength, Ranks to Core Skills, Vulnerable Damage Multiplier, Critical Strike Damage Multiplier | Cooldown Reduction · Grand Skull |
-| **Waffe** | Red Sermon | Strength, Ranks to Zeal, Critical Strike Damage Multiplier, Maximum Life | Critical Strike Chance · 2× Grand Skull |
+| **Helm** | Krone von Lucion | Stärke, Maximales Leben, Widerstand gegen alle Schadensarten, Abklingzeitreduktion | Maximales Leben · 2× Großer Rubin |
+| **Brust** | Aspekt der himmlischen Stärke | Stärke, Maximales Leben, Glaubensregeneration, Widerstand gegen alle Schadensarten | Maximales Leben · Cir + Gar |
+| **Handschuhe** | Aspekt der umgelenkten Macht | Kritische Trefferchance, Physischer-Schaden-Multiplikator, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Potenz von Aura des Fanatismus |
+| **Hose** | Arkadien | Stärke, Maximales Leben, Glaubensregeneration, Widerstand gegen alle Schadensarten | Maximales Leben · Cem + Mot |
+| **Stiefel** | Aspect of the Arbiter's Zephyr | Stärke, Maximales Leben, Bewegungsgeschwindigkeit, Widerstand gegen alle Schadensarten | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspekt der Inbrunst Jacques' | Schadensmultiplikator gegen verwundbare Ziele, Ranks to All Fertigkeiten, Kritischer Trefferschaden-Multiplikator | Maximale Entschlossenheitsstapel · Großer Rubin |
+| **Ring 1** | Aspect of the Juggernaut's Covenant | Multiplikator für jeglichen Schaden, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Abklingzeitreduktion · Großer Topas |
+| **Ring 2** | Silberschleier | Stärke, Ränge für Kernfertigkeiten Fertigkeiten, Schadensmultiplikator gegen verwundbare Ziele, Kritischer Trefferschaden-Multiplikator | Abklingzeitreduktion · Großer Schädel |
+| **Waffe** | Rote Predigt | Stärke, Ränge für Feuereifer, Kritischer Trefferschaden-Multiplikator, Maximales Leben | Kritische Trefferchance · 2× Großer Schädel |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Aspect of Interdiction.
+**Transfigurieren:** Amulett: Aspect of Interdiction.
 
-**Horadric-Affixe:** Amulett, Ring 1: +1 Cathan’s Dauntless Faith.
+**Horadrische Affixe:** Amulett, Ring 1: +1 Cathans furchtloser Glaube.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 3× Cathan’s Dauntless Faith und Griswold’s Opus, Fists of Fate, Blood-Mad Idol. Set-Teile inklusive Horadric-Schmuck: **Cathan’s Dauntless Faith: 5**.
+In das Siegel kommen diese Zauber: 3× Cathans furchtloser Glaube und Griswolds Opus, Fäuste des Schicksals, Blutrünstiger Götze. Set-Teile inklusive horadrischem Schmuck: **Cathans furchtloser Glaube: 5**.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Cir + Gar** | Offering entsteht durch: fünf Zauber. Beim Auslösen gilt: du erhältst bis zu 10 % Critical Strike Chance. |
-| **Cem + Mot** | Offering entsteht durch: Evade. Beim Auslösen gilt: du erhältst einen Dark-Shroud-Schatten, der Schaden senkt. |
+| **Cir + Gar** | Opfergabe entsteht durch: fünf Zauber. Beim Auslösen gilt: du erhältst bis zu 10 % kritische Trefferchance. |
+| **Cem + Mot** | Opfergabe entsteht durch: Entrinnen. Beim Auslösen gilt: du erhältst einen Dunkler-Schleier-Schatten, der Schaden senkt. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Spirit |
-| 2 | Castle | Exploit |
-| 3 | Fervent | Feverous |
-| 4 | Relentless | Resplendence |
-| 5 | Beacon | Chip |
+| 1 | Starttafel | Geisteskraft |
+| 2 | Schloss | Ausbeuten |
+| 3 | Inbrünstig | Feverous |
+| 4 | Erbarmungslos | Resplendence |
+| 5 | Leuchtfeuer | Splitter |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
@@ -90,13 +90,13 @@ Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe K
 
 ## Nächster Schritt
 
-Sicherer gegen Einzelziele ist [Divine Lance](/de/spiele/paladin-divine-lance-endgame-s16) mit Schild. Bleib bei [Blessed Hammer](/de/spiele/paladin-blessed-hammer-leveling-s16), bis Red Sermon fällt.
+Sicherer gegen Einzelziele ist [Göttliche Lanze](/de/spiele/paladin-divine-lance-endgame-s16) mit Schild. Bleib bei [Gesegneter Hammer](/de/spiele/paladin-blessed-hammer-leveling-s16), bis Rote Predigt fällt.
 
 ## Häufige Fehler
 
-- Im Baum eine Variante an Death or Glory verschwenden.
-- Rally von Hand wirken und Faith verschwenden.
-- Maximum Life vernachlässigen, obwohl jeder Hieb Life kostet.
+- Im Baum eine Variante an Tod oder Ruhm verschwenden.
+- Sammeln von Hand wirken und Glaube verschwenden.
+- Maximales Leben vernachlässigen, obwohl jeder Hieb Leben kostet.
 
 ## Offizielle Patchnotes
 

@@ -123,7 +123,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "note": [
       "Dört kanat ortak giriş kullanır. Classic referansında Armory ve Cathedral için Scarlet Key gerekir; Forever'da kapı gerekliliğini kontrol et. Kanat seviyeleri Classic referansıdır.",
       "Four wings share the entrance. Classic Armory and Cathedral require the Scarlet Key; check Forever's current door requirements. Wing level ranges are Classic references.",
-      "Vier Flügel mit gemeinsamem Eingang. In Classic benötigen Armory und Cathedral den Scarlet Key; Zugang in Forever prüfen. Flügelstufen sind Classic-Referenzen."
+      "Vier Flügel mit gemeinsamem Eingang. In Classic benötigen die Waffenkammer und die Kathedrale den Scarlet Key; Zugang in Forever prüfen. Flügelstufen sind Classic-Referenzen."
     ],
     "bosses": [
       {
@@ -1064,7 +1064,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "note": [
       "Cleft of Shadow'daki girişe git. Horde için şehir içi erişim kolay; Alliance için düşman başkenti riski var. Trogg gruplarını ve büyü kullanan Searing Blade mob'larını ayrı ayrı çek; healer için mana molası ver.",
       "Enter in the Cleft of Shadow. Horde have easy city access; Alliance must cross hostile territory. Separate trogg and cultist caster packs and stop for mana.",
-      "Eingang in der Cleft of Shadow. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
+      "Eingang in der Kluft der Schatten. Horde hat einfachen Zugang, Allianz muss feindliches Gebiet durchqueren. Trogg- und Kultisten-Zauberer getrennt ziehen; Manapausen einlegen."
     ],
     "bosses": [
       {
@@ -1612,7 +1612,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "note": [
       "Blizzard önerisi 13–18, istemci 13–20. Taht odasının solundan Old Ironforge'a in. Koordinat yuvarlanmıştır. İkinci boss istemcide Infurnus, oyuncu rehberlerinde Magmatus. Son odada Fear nedeniyle çevredeki Dark Iron mob gruplarını önceden temizle.",
       "Blizzard recommends 13–18; client 13–20. Descend into Old Ironforge from the left of the throne room. Coordinates are rounded. Second boss: Infurnus in client, Magmatus in player guides. Clear Dark Iron packs before the final fear encounter.",
-      "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Old Ironforge hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dark-Iron-Gruppen vor dem Endkampf räumen."
+      "Blizzard empfiehlt 13–18, Client 13–20. Links vom Thronsaal nach Alt-Eisenschmiede hinabgehen. Koordinaten gerundet. Zweiter Boss: Infurnus im Client, Magmatus in Spielerguides. Dunkeleisen-Gruppen vor dem Endkampf räumen."
     ],
     "bosses": [
       {
@@ -2078,7 +2078,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "note": [
       "Blizzard 15–20; istemci 15–22. Undercity üst avlusunun doğu/kuzeydoğu tarafındaki portalı ara. Koordinat yaklaşık 71.6, 11.4; oyun içi haritayı kontrol et. Captain nadir, Viktor ve The Abandoned çağrılan etkinliklerdir.",
       "Blizzard 15–20; client 15–22. Look for the portal on the east/northeast side of the courtyard above Undercity. Coordinates are roughly 71.6, 11.4; check the in-game map. Captain is rare; Viktor and The Abandoned are triggered events.",
-      "Blizzard 15–20; Client 15–22. Portal im Ost-/Nordosthof über Undercity suchen. Koordinaten etwa 71.6, 11.4; Spielkarte prüfen. Captain selten; Viktor und The Abandoned werden ausgelöst."
+      "Blizzard 15–20; Client 15–22. Portal im Ost-/Nordosthof über Unterstadt suchen. Koordinaten etwa 71.6, 11.4; Spielkarte prüfen. Captain selten; Viktor und The Abandoned werden ausgelöst."
     ],
     "bosses": [
       {
@@ -2656,7 +2656,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "goal": [
           "Toxic Skullcap, Blisterweed ve Essence of Agony topla.",
           "Gather Toxic Skullcap, Blisterweed and Essence of Agony.",
-          "Toxic Skullcap, Blisterweed und Essence of Agony sammeln."
+          "Toxic Skullcap, Blisterweed und Essenz der Pein sammeln."
         ],
         "minLevel": 15,
         "turnIn": "Master Apothecary Faranell"
@@ -2850,7 +2850,7 @@ export const dungeonDetails:DungeonDetail[]=[
     "note": [
       "Mage Quarter yakınındaki kanal girişine git; alternatif harita koordinatı Elwynn Forest 19.8, 35.5. Alliance görevlerini önceden topla. Hücreleri tek tek çek, kaçan Defias ve Fear nedeniyle zincir pull yapma. Kaynağın eski beta level cap uyarısı güncel erişim bilgisi olarak kullanılmadı.",
       "Enter near the Mage Quarter canal; alternate map coordinates Elwynn Forest 19.8, 35.5. Collect Alliance quests first. Pull cells individually and prevent runner/fear chain pulls. Old beta-cap warning is not treated as current access status.",
-      "Eingang am Kanal nahe Mage Quarter; alternative Kartenkoordinaten Elwynn Forest 19.8, 35.5. Allianz-Quests vorher sammeln. Zellen einzeln ziehen und Kettenpulls durch Flucht/Fear vermeiden. Alte Beta-Levelgrenze nicht als aktuell übernommen."
+      "Eingang am Kanal nahe dem Magierviertel; alternative Kartenkoordinaten im Wald von Elwynn 19.8, 35.5. Allianz-Quests vorher sammeln. Zellen einzeln ziehen und Kettenpulls durch Flucht/Furcht vermeiden. Alte Beta-Levelgrenze nicht als aktuell übernommen."
     ],
     "bosses": [
       {
@@ -2880,7 +2880,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "tip": [
           "Chain Lightning'i kes, birbirinden aralıklı dur. Bloodlust sırasında tankın hasarı artar; boss'a odaklan.",
           "Interrupt Chain Lightning and spread. Focus Hamhock; tank takes heavier damage during Bloodlust.",
-          "Chain Lightning unterbrechen und verteilen. Hamhock fokussieren; mehr Tankschaden bei Bloodlust."
+          "Kettenblitzschlag unterbrechen und verteilen. Hamhock fokussieren; mehr Tankschaden bei Bloodlust."
         ]
       },
       {
@@ -4214,7 +4214,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "goal": [
           "4 Thick Leather ve 12 Iron Bar getir.",
           "Bring four Thick Leather and twelve Iron Bars.",
-          "Vier Thick Leather und zwölf Iron Bars bringen."
+          "Vier Stück Dickes Leder und zwölf Eisenbarren bringen."
         ],
         "rewards": [
           "Krol'dok Compound Key"
@@ -4241,7 +4241,7 @@ export const dungeonDetails:DungeonDetail[]=[
       [
         "Anahtar görevi için 4 Thick Leather + 12 Iron Bar hazırla.",
         "Prepare 4 Thick Leather + 12 Iron Bars for the key.",
-        "4 Thick Leather + 12 Iron Bars für den Schlüssel vorbereiten."
+        "4× Dickes Leder + 12 Eisenbarren für den Schlüssel vorbereiten."
       ]
     ]
   },

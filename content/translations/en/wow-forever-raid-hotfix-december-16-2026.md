@@ -1,3 +1,18 @@
+## December 17–18 update
+
+**Last updated: December 23, 2026.**
+
+- **The Wild King:** The health reduction is 40%, not 60%. Blizzard said the figure in the December 16 notes was a typo.
+- **Nythus:** The December 16 change to Crushing Brambles damage was reverted because it did not work as intended.
+- **Elder Minderel:** Healing Ala'ro now begins the encounter.
+- **Council of Thorns and Anara Chillwind:** Both now reset when they leave their encounter space.
+- **Sonya Darkhallow:** Players no longer get stuck in combat inside the Seat of the Raven. Cache of the Wardens is no longer locked, and everyone who took part can loot it.
+- **Barrow Deeps:** If you die in the raid, a ghostly Fallen Warden near the Winterspring entrance can teleport your spirit to the Mount Hyjal entrance. Conquerer of the Deeps credit is now granted correctly; a missing Legacy Point arrives with your next successful completion.
+
+## December 16 raid hotfix
+
+On December 15, non-boss enemies in both raids had already lost 15% health. The December 16 list is a further round.
+
 Blizzard's December 16 live hotfix reduces pressure in Forever raids.
 
 ## Barrow Deeps
@@ -22,4 +37,4 @@ Tank and healer pressure may ease, but positioning and mechanics remain importan
 
 Fury Warrior's Enrage damage bonus triggered by incoming critical strikes was corrected; no numerical DPS gain was announced.
 
-[Official Blizzard hotfix notes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-16-2026)
+[Official Blizzard hotfix notes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026)

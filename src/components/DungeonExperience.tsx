@@ -1,3 +1,4 @@
+import {instancePath} from "@/lib/instance-pages";
 import Image from "next/image";
 import {type CSSProperties} from "react";
 import Link from "next/link";
@@ -10,10 +11,12 @@ import {getAllPostsByType} from "@/lib/posts";
 import HybridHub from "./HybridHub";
 import GamesDiscovery from "./GamesDiscovery";
 import GuideCatalog from "./GuideCatalog";
+import AllPages from "./AllPages";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
 import {contentKind,contentText,contentViews} from "@/lib/content-kind";
 import {isGuide,isNews,foreverNewsPriority,type CatalogQuery} from "@/lib/content-kind";
+import {wowName} from "@/lib/wow-names-de";
 import {dungeons} from "@/lib/forever-dungeons";
 import HomeMotion from "./HomeMotion";
 import ConceptDCarousel from "./ConceptDCarousel";
@@ -86,7 +89,7 @@ export async function DungeonHome({locale}:{locale:Locale}){
   <EverpathFeature locale={locale}/>
  </div>
 }
-export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><GamesDiscovery locale={locale} analytics={foreverAnalyticsPath(locale)}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/></div>}
+export function GameIndex({locale,query={}}:{locale:Locale;query?:CatalogQuery}){return <div className="dd-shell dd-games-index"><Breadcrumbs locale={locale} items={gameBreadcrumbs(locale)}/><GamesDiscovery locale={locale} analytics={foreverAnalyticsPath(locale)}/><GuideCatalog posts={getAllPostsByType("oyun").map(({slug,metadata})=>({slug,metadata}))} locale={locale} query={query}/><AllPages locale={locale} items={getAllPostsByType("oyun").map(p=>({href:localizedPath(locale,"games",p.slug),title:guideTranslation(p,locale).title}))}/></div>}
 
 const editionCopy={
  tr:{choose:"Azeroth deneyimini seç",back:"World of Warcraft merkezine dön",explore:"Keşfet",news:"Haberler",guides:"Rehberler",dungeons:"Dungeon rehberleri",raids:"Raid rehberleri",analytics:"Forever analizleri",insights:"Forever incelemeleri",lore:"Ortak Warcraft Lore",classicTitle:"Classic dungeon referansları",classicNote:"Aşağıdaki liste klasik zindanların ortak referansıdır. Rehberlerdeki Forever'a özgü değişiklikler, loot verileri ve önerilen seviyeler Classic için doğrulanmış sayılmaz.",openReference:"Ortak rehbere git",level:"Referans seviye",retailNote:"Midnight haberleri ve güncellemeleri. Housing, koleksiyonlar ve diğer rehberler hazır oldukça bu alana eklenecek.",common:"Ortak Warcraft içerikleri"},
@@ -102,8 +105,8 @@ function EditionSharedLinks({locale}:{locale:Locale}){
  return <nav className="dd-edition-shared-links" aria-label={t.explore}><Link href={parent+"?view=lore#articles"}>{t.lore}<ArrowRight size={14} aria-hidden="true"/></Link><Link href={parent+"?view=news#articles"}>{t.common}<ArrowRight size={14} aria-hidden="true"/></Link></nav>;
 }
 function ClassicReferences({locale}:{locale:Locale}){
- const t=editionCopy[locale],forever=localizedPath(locale,"games","hub/world-of-warcraft-forever");
- return <section id="articles" className="dd-section dd-classic-reference"><div className="dd-section-head"><h2>{t.classicTitle}</h2></div><p className="dd-classic-note">{t.classicNote}</p><div className="dd-classic-grid">{dungeons.filter(d=>d.kind==="classic").sort((a,b)=>a.min-b.min||a.name.localeCompare(b.name)).map(d=><Link key={d.id} href={forever+"?view=dungeon-guides&dungeon="+encodeURIComponent(d.id)+"#articles"} className="dd-classic-card"><span className="dd-kicker">{d.zone}</span><h3>{d.name}</h3><p>{t.level}: {d.min}–{d.max}</p><span className="dd-edition-cta">{t.openReference}<ArrowUpRight size={15}/></span></Link>)}</div></section>;
+ const t=editionCopy[locale];
+ return <section id="articles" className="dd-section dd-classic-reference"><div className="dd-section-head"><h2>{t.classicTitle}</h2></div><p className="dd-classic-note">{t.classicNote}</p><div className="dd-classic-grid">{dungeons.filter(d=>d.kind==="classic").sort((a,b)=>a.min-b.min||a.name.localeCompare(b.name)).map(d=><Link key={d.id} href={instancePath(locale,"dungeon",d.id)} className="dd-classic-card"><span className="dd-kicker">{wowName(d.zone,locale)}</span><h3>{wowName(d.name,locale)}</h3><p>{t.level}: {d.min}–{d.max}</p><span className="dd-edition-cta">{t.openReference}<ArrowUpRight size={15}/></span></Link>)}</div></section>;
 }
 
 export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query?:CatalogQuery}){
@@ -142,5 +145,6 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  {classic&&!posts.length?<ClassicReferences locale={locale}/>:posts.length>0&&<div className={special?"hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever":"dd-games-index hp-list"}>
  <GuideCatalog key={view} posts={summaries} locale={locale} hubId={hub.id} embedded={special} compactHub={!special} query={query}/></div>}
  {edition&&<EditionSharedLinks locale={locale}/>}
+ <AllPages locale={locale} items={summaries.map(p=>({href:localizedPath(locale,"games",p.slug),title:guideTranslation(p,locale).title}))}/>
  </div>
 }

@@ -1,4 +1,4 @@
-Blizzards angekündigter Plan betrifft einen großen Teil der Beute aus Barrow Deeps und Hyjal Summit. Die Arbeiten sollen am Montag, dem 14. Dezember, abgeschlossen werden. Stand 13. Dezember ist dies noch kein bestätigtes Live-Update.
+Blizzards angekündigter Plan betrifft einen großen Teil der Beute aus den Tiefengrabhügeln und vom Hyjalgipfel. Die Arbeiten sollen am Montag, dem 14. Dezember, abgeschlossen werden. Stand 13. Dezember ist dies noch kein bestätigtes Live-Update.
 
 ## Was ändert sich für Spieler?
 

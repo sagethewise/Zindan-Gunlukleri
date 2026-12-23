@@ -9,10 +9,18 @@ import {guideTranslation} from "@/lib/guide-translations";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 import HubDock from "./HubDock";
 import GuideCatalog from "./GuideCatalog";
+import AllPages from "./AllPages";
+import {dungeonPages,foreverHubId,instancePageName,instancePath,raidPages} from "@/lib/instance-pages";
 import DungeonTimer from "./DungeonTimer";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import "./hybrid-hub.css";
 
+/** Tabs of the WoW Forever hub; also shown on dungeon and raid pages. */
+export function foreverTabs(locale:Locale):string[][]{
+ const t=(tr:string,en:string,de:string)=>({tr,en,de}[locale]);
+ const root=localizedPath(locale,"games","hub/"+foreverHubId),view=(v:string)=>root+"?view="+v+"#articles";
+ return [[t("Genel Bakış","Overview","Überblick"),root+"#overview"],[t("Haberler","News","Neuigkeiten"),view("news")],[t("Rehberler","Guides","Guides"),view("guides")],["Dungeon",view("dungeon-guides")],["Raid",view("raid-guides")],[t("İncelemeler","Insights","Einblicke"),view("class-insights")],["Analytics",foreverAnalyticsPath(locale)]];
+}
 export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Locale;posts:PostSummary[];query:CatalogQuery}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de}[locale]);
  const wow=hub.id==="world-of-warcraft-forever",d4=hub.id==="diablo-iv",bg=!wow&&!d4;
@@ -23,7 +31,7 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  const analytics=foreverAnalyticsPath(locale),ever="https://everpath.zindangunlukleri.com/";
  const guides=t("Rehberler","Guides","Guides"),news=t("Haberler","News","Neuigkeiten"),open=t("Keşfet","Explore","Entdecken");
  const world=wow?"Azeroth":d4?"Sanctuary":"Faerûn";
- const tabs=[[t("Genel Bakış","Overview","Überblick"),root+"#overview"],[news,view("news")],[d4?"Builds":guides,d4?"#builds":view("guides")],...(wow?[["Dungeon",view("dungeon-guides")],["Raid",view("raid-guides")],[t("İncelemeler","Insights","Einblicke"),view("class-insights")],["Analytics",analytics]]:[...(d4?[[t("Sezonlar","Seasons","Saisons"),"#season"]]:[]),...(bg?[["Lore",view("lore")]]:[])])];
+ const tabs=wow?foreverTabs(locale):[[t("Genel Bakış","Overview","Überblick"),root+"#overview"],[news,view("news")],[d4?"Builds":guides,d4?"#builds":view("guides")],...(d4?[[t("Sezonlar","Seasons","Saisons"),"#season"]]:[]),...(bg?[["Lore",view("lore")]]:[])];
  const latest=[...posts.filter(isNews),...posts.filter(p=>!isNews(p))].slice(0,3);
  const classes=["Barbarian","Druid","Rogue","Sorcerer","Necromancer","Spiritborn","Paladin","Warlock"];
  const incompatible=query.view==="news"||query.view==="lore";
@@ -62,5 +70,6 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  {wow&&<section>{head(t("Azeroth yolculuğunun araçları","Tools for Azeroth","Tools für Azeroth"),t("Raid takvimi ve oyuncu araçları.","Raid calendar and player tools.","Raidkalender und Spielhilfen."))}<DungeonTimer locale={locale} initialNow={Date.now()}/><div className="hp-promos">{[["Forever Class Analytics",analytics,"wow-forever-class-population-december-2026"],["Everpath",ever,"wow-forever-dungeon-overview-guide"]].map(([name,url,slug])=><Link key={name} href={url}><div><small>{open}</small><h3>{name}</h3><em>→</em></div><span>{art(posts.find(p=>p.slug===slug)?.metadata.coverImage||hub.image)}</span></Link>)}</div></section>}
  {d4&&<section id="builds">{head(t("Sınıfına göre keşfet","Explore by class","Nach Klasse entdecken"),season+" · Leveling & Endgame")}<div className="hp-classes">{["",...classes].map(c=><Link key={c} aria-current={(chosen||"")===c?"page":undefined} href={root+(c?"?class="+c:"")+"#articles"}>{c||messages[locale].all}</Link>)}</div></section>}
  <div className="dd-games-index">{d4&&!incompatible&&(chosen||query.build)&&<div className="hp-reset"><b>{chosen||({season,archive:t("Sezon arşivi","Season archive","Saisonarchiv"),leveling:"Leveling",endgame:"Endgame"}[String(query.build) as "season"|"archive"|"leveling"|"endgame"])}</b><Link href={root+"#articles"}>{t("Filtreleri temizle","Clear filters","Filter zurücksetzen")} ×</Link></div>}<GuideCatalog key={String(query.class)+String(query.build)} compactHub posts={pool} locale={locale} query={query}/></div></>}
+ <AllPages locale={locale} items={[...posts.map(p=>({href:localizedPath(locale,"games",p.slug),title:guideTranslation(p,locale).title})),...(wow?[...dungeonPages.map(d=>({href:instancePath(locale,"dungeon",d.id),title:instancePageName(locale,"dungeon",d.id)!})),...raidPages.map(r=>({href:instancePath(locale,"raid",r.slug),title:instancePageName(locale,"raid",r.slug)!}))]:[])]}/>
  </div>
 }

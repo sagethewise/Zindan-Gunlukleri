@@ -1,4 +1,4 @@
-Am 7. Dezember veröffentlichte Blizzard eine vertonte Fassung von **The Road to Eternity**. Die WoW-Forever-Kurzgeschichte spielt am Hyjal und dreht sich um Wildkönig Blackthorne und seine Anhänger.
+Am 7. Dezember veröffentlichte Blizzard eine vertonte Fassung von **Der Weg zur Ewigkeit**. Die WoW-Forever-Kurzgeschichte spielt am Hyjal und dreht sich um Wildkönig Blackthorne und seine Anhänger.
 
 ## Der Preis der Macht
 
@@ -8,7 +8,7 @@ Jonathan Maberry schrieb die Geschichte, Surfside 3D lieferte die Illustrationen
 
 ## Vor dem Raid
 
-Kurz vor der Öffnung von Hyjal Summit bietet die Geschichte einen Einblick in die Atmosphäre der Region. Sie kündigt keine Bossmechaniken, Belohnungen oder Zugangsvoraussetzungen an.
+Kurz vor der Öffnung des Hyjalgipfels bietet die Geschichte einen Einblick in die Atmosphäre der Region. Sie kündigt keine Bossmechaniken, Belohnungen oder Zugangsvoraussetzungen an.
 
 ## Ansehen und lesen
 

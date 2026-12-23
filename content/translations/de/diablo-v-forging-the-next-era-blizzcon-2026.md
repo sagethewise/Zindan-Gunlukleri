@@ -1,8 +1,8 @@
 Das Panel Forging the Next Era auf der BlizzCon 2026 gewährte einen ersten Einblick in Diablo V. Funktionen können sich bis zur Veröffentlichung ändern.
 
-## Erbe von Westmarch
+## Erbe von Westmark
 
-Als Erbe von Westmarch erkundet man ein gefallenes Königreich. Diablo beeinflusst die Welt von Beginn an. Orte, Begegnungen und Belohnungen können sich zwischen Besuchen verändern.
+Als Erbe von Westmark erkundet man ein gefallenes Königreich. Diablo beeinflusst die Welt von Beginn an. Orte, Begegnungen und Belohnungen können sich zwischen Besuchen verändern.
 
 ## Die Karawane als Zuhause
 
@@ -14,7 +14,7 @@ Eine reisende Gemeinschaft tritt an die Stelle fester Siedlungen. Begleiter biet
 | --- | --- |
 | Dämonenjäger | Zwei Armbrüste, Fernkampf und Mobilität |
 | Mönch | Kampfkunst und heilige Kräfte |
-| Plague Knight | Übernatürlicher Krieger mit Verfallsthema |
+| Pestritter | Übernatürlicher Krieger mit Verfallsthema |
 
 Dies sind die ersten angekündigten Klassen, nicht die vollständige Auswahl.
 

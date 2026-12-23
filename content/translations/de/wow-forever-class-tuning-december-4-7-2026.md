@@ -6,14 +6,14 @@ Blizzard kündigte zwei Anpassungswellen auf Basis von Stufe-60-Daten an. Jäger
 
 | Klasse | Auswirkung | Angekündigte Änderung |
 | --- | --- | --- |
-| Jäger | **NERF** | Arcane Shot: etwa 30% weniger Schaden; Hunter’s Mark 143 → 90 RAP; Trueshot Aura 100 → 90 RAP; Lone Wolf 20% → 15%; Hawk-Schaden etwa 25% geringer. |
-| Druide | **BUFF** | Natural Reaction Ausweichen 5% → 10%; Thick Hide Rüstung erhöht; Lacerate-Schaden pro Stapel 10% → 20%. |
-| Druide | **NERF** | Maul-Bedrohungsmultiplikator 1,75 → 1,2; Lacerate 3,33 → 1,5. |
-| Paladin | **BUFF** | Righteous Fury Bedrohungsbonus 33% → 80%; Improved Righteous Fury Schadensreduktion 9% → 12%; Holy Shock Grundheilung +20%. |
-| Paladin | **NERF** | Seal of Fury, Judgement of Fury und Holy Shield etwa 18% weniger Schaden. |
-| Schurke | **BUFF** | Aggression auf höchstem Rang Eviscerate-/Sinister-Strike-Bonus 15% → 30%; Hemorrhage Waffenschaden 100% → 145%; mit Dolch 145% → 210%. |
-| Priester | **BUFF** | Shadow Weaving pro Stapel 2% → 3%; Improved Mind Flay Bonus nachfolgender Ticks 10%/20% → 18%/25%. |
-| Schamane | **BUFF** | Call of Thunder halbiert Manakosten für Lightning Bolt/Chain Lightning; Lightning Mastery Abklingzeit 3 → 2 Min.; Maelstrom Weapon erhöht Zaubertrefferchance und Lightning-Bolt-Schaden. |
+| Jäger | **SCHWÄCHER** | Arkaner Schuss: etwa 30% weniger Schaden; Mal des Jägers 143 → 90 RAP; Aura des Volltreffers 100 → 90 RAP; Einsamer Wolf 20% → 15%; Hawk-Schaden etwa 25% geringer. |
+| Druide | **STÄRKER** | Natürliche Reaktion Ausweichen 5% → 10%; Dickes Fell Rüstung erhöht; Aufschlitzen-Schaden pro Stapel 10% → 20%. |
+| Druide | **SCHWÄCHER** | Maul-Bedrohungsmultiplikator 1,75 → 1,2; Aufschlitzen 3,33 → 1,5. |
+| Paladin | **STÄRKER** | Zorn der Gerechtigkeit Bedrohungsbonus 33% → 80%; Verbesserter Zorn der Gerechtigkeit Schadensreduktion 9% → 12%; Heiliger Schock Grundheilung +20%. |
+| Paladin | **SCHWÄCHER** | Siegel des Furors, Richturteil des Furors und Heiliger Schild etwa 18% weniger Schaden. |
+| Schurke | **STÄRKER** | Aggression auf höchstem Rang Ausweiden-/Finsterer-Stoß-Bonus 15% → 30%; Blutsturz Waffenschaden 100% → 145%; mit Dolch 145% → 210%. |
+| Priester | **STÄRKER** | Schattenwirken pro Stapel 2% → 3%; Verbessertes Gedankenschinden Bonus nachfolgender Ticks 10%/20% → 18%/25%. |
+| Schamane | **STÄRKER** | Ruf des Donners halbiert Manakosten für Blitzschlag/Kettenblitzschlag; Blitzmeisterschaft Abklingzeit 3 → 2 Min.; Waffe des Mahlstroms erhöht Zaubertrefferchance und Blitzschlag-Schaden. |
 
 Jäger-Änderungen stehen in den Hotfixes vom 4. Dezember. Die übrigen Änderungen wurden am 7. Dezember offiziell als umgesetzt bestätigt. Druide und Paladin erhalten Buffs und Nerfs. Die Tabelle zeigt ausgewählte Fähigkeiten, keine Rangliste der Klassenleistung.
 

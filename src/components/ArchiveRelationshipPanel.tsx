@@ -2,7 +2,8 @@
 import {useEffect,useState} from "react";
 import {allDungeonDefinitions} from "@/lib/forever-dungeons";
 import wingDefinitions from "@/lib/forever/instance-wings.json";
-import {localizedPath,type Locale} from "@/lib/i18n";
+import type {Locale} from "@/lib/i18n";
+import {instancePath} from "@/lib/instance-pages";
 type Loot={instance_id:string;instance_name:string;kind:string;scope:"boss"|"trash"|"notable";boss:string|null;encounter_id:string|null;creature:string|null;evidence:string|null;wing_slug:string|null;wing_status:"wing"|"parent-unassigned"|"instance"};
 type SpellRef={spellId:number;spellName:string;spellStatus:"matched"|"pending";trigger:string|null;triggerId:string|null;recipes:{profession:string;name:string}[];classes:string[]};
 type Reward={id:string;name:string;kind:string|null;evidence:string|null;spellRefs?:SpellRef[]};
@@ -22,7 +23,7 @@ export default function ArchiveRelationshipPanel({id,kind,locale}:{id:number;kin
  const journal=(name:string)=>"https://everpath.zindangunlukleri.com/"+"#/dungeons?"+new URLSearchParams({instance:name});
  const spell=(id:number)=>"https://everpath.zindangunlukleri.com/#/spells/"+id;
  const item=(id:string)=>"https://everpath.zindangunlukleri.com/"+"#/items/"+id;
- const wingLink=(slug:string)=>localizedPath(locale,"games","hub/world-of-warcraft-forever")+"?view=dungeon-guides&dungeon="+encodeURIComponent(slug)+"#articles";
+ const wingLink=(slug:string)=>instancePath(locale,"dungeon",slug);
  const rows=result?.rows??[],rewards=result?.rewards??[],instances=result?.instances??[];
  return <details className="dd-quest-chain-fold" onToggle={e=>setOpen(e.currentTarget.open)}><summary>{t[kind]}</summary>{open&&(error?<p role="alert">{t.error}</p>:!result?<p role="status">{t.loading}</p>:<div>
  {!rows.length&&!rewards.length&&!instances.length?<><p>{t.empty}</p>{kind==="quest"&&result.directRewardDetailsIncluded===false&&<p><small>{t.direct}</small></p>}</>:<><p><small>{t.partial}</small></p>

@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Umbral Chains kettet Gegner aneinander und sprengt sie mit Overpower-Stapeln. Der Build braucht mehr Vorbereitung als Dread Claws, trifft dafür in einem Fenster viel härter. Kernstücke sind **Scourge of Duriel** und **The Hemat Stone**; ohne beide fehlt der Großteil des Schadens.
+Schattenketten kettet Gegner aneinander und sprengt sie mit Stapeln Überwältigen. Der Build braucht mehr Vorbereitung als Grauensklauen, trifft dafür in einem Fenster viel härter. Kernstücke sind **Geißel von Duriel** und **Der Hämatstein**; ohne beide fehlt der Großteil des Schadens.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -10,62 +10,62 @@ Umbral Chains kettet Gegner aneinander und sprengt sie mit Overpower-Stapeln. De
 |---|---|
 | Fernkampf mit sehr hohem Burst | Völlig abhängig von zwei Gegenständen |
 | Midgame und Endgame nutzen dieselben Fertigkeiten | Viele Tasten in der richtigen Reihenfolge |
-| Tortured Wretch fängt Schaden ab | Farmt langsamer als Dread Claws |
+| Gequälter Wicht fängt Schaden ab | Farmt langsamer als Grauensklauen |
 
 ## So funktioniert der Build
 
-**Chain Burst** sprengt die Ketten, Valloch liefert die Overpower-Stapel für die größere Explosion. Die Sigils wirken Hex und starten das Nameless-Ritual; endet es, sind deine Fertigkeiten durch Power Within kurz kostenlos. Fünf Horazon-Teile geben nach jeder Soul-Shard-Fertigkeit 20 Sekunden lang mehr Schaden.
+**Chain Burst** sprengt die Ketten, Valloch liefert die Stapel Überwältigen für die größere Explosion. Die Siegel wirken Verhexung und starten das Ritual des Namenlosen; endet es, sind deine Fertigkeiten durch Power Within kurz kostenlos. Fünf Horazon-Teile geben nach jeder Seelensplitterfertigkeit 20 Sekunden lang mehr Schaden.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Umbral Chains** | 15 | Chain Burst, Heavy Harpoon, Capture Damage |
-| **Sigil of Subversion** | 15 | Seekers, Blood Ritual, Slow |
-| **Sigil of Summons** | 15 | Feeding Frenzy, Blood Ritual, Cooldown |
-| **Metamorphosis** | 15 | Terror Demon, Damage Scaling, Dominance |
-| **Tortured Wretch** | 7 | Punching Bag, Cost Reduction, Duration |
-| **Summon Valloch** | 1 | — |
+| **Schattenketten** | 15 | Chain Burst, Heavy Harpoon, Capture Damage |
+| **Siegel der Zersetzung** | 15 | Sucher, Blood Ritual, Verlangsamung |
+| **Siegel der Herbeirufungen** | 15 | Feeding Frenzy, Blood Ritual, Abklingzeit |
+| **Metamorphose** | 15 | Terrordämon, Schadensskalierung, Dominanz |
+| **Gequälter Wicht** | 7 | Punching Bag, Kostenreduktion, Dauer |
+| **Valloch herbeirufen** | 1 | — |
 
 ## Rotation
 
-1. Leg Sigil of Subversion auf die Gruppe; es zieht Gegner in die Fläche zurück.
-2. Ergänze Sigil of Summons.
+1. Leg Siegel der Zersetzung auf die Gruppe; es zieht Gegner in die Fläche zurück.
+2. Ergänze Siegel der Herbeirufungen.
 3. Beschwöre Valloch.
-4. Wechsle mit Metamorphosis in die Form Terror Demon.
-5. Wirke Umbral Chains, bis der Wrath leer ist.
-6. Stell Tortured Wretch auf, bevor ein großer Treffer kommt.
+4. Wechsle mit Metamorphose in die Form Terrordämon.
+5. Wirke Schattenketten, bis der Zorn leer ist.
+6. Stell Gequälter Wicht auf, bevor ein großer Treffer kommt.
 
-**Boss:** Leg die Sigils unter den Boss und halte die Ketten, bis Overpower voll ist. Während Power Within wirkst du Valloch mehrfach.
+**Boss:** Leg die Siegel unter den Boss und halte die Ketten, bis Überwältigen voll ist. Während Power Within wirkst du Valloch mehrfach.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Rictus of Terror | **Maximum Life**, Ranks to Demonology Skills | Maximum Life · 2× Grand Sapphire |
-| **Brust** | Aspect of Rallying Reversal | **Maximum Life**, Willpower, Armor, Resistance to All Elements | Maximum Life · Nagu + Que |
-| **Handschuhe** | Hand of Apotheosis | **Critical Strike Damage**, Vulnerable Damage | Damage per Overpower Stack |
-| **Hose** | Bane-Link Aspect | **Maximum Life**, Willpower, Armor, Resistance to All Elements | Maximum Life · Noc + Kry |
-| **Stiefel** | Footfalls of the Waning World | **Maximum Life**, Attacks Reduce Evade's Cooldown | Movement Speed |
-| **Amulett** | The Hemat Stone | **Critical Strike Damage**, All Damage | Damage per Overpower Stack · Grand Ruby |
-| **Ring 1** | Overwhelming Aspect | **Critical Strike Damage**, Vulnerable Damage, Willpower, All Damage | Damage per Overpower Stack · Grand Topaz |
-| **Ring 2** | Aspect of Calamity | **Critical Strike Damage**, Vulnerable Damage, Willpower, All Damage | Damage per Overpower Stack · Grand Skull |
-| **Waffe** | Scourge of Duriel | **Ranks to Umbral Chains**, Critical Strike Damage, Willpower | Critical Strike Chance · Grand Amethyst |
-| **Nebenhand** | Malicious Aspect | **Critical Strike Damage**, All Damage, Willpower, Maximum Life | Critical Strike Chance · Grand Amethyst |
+| **Helm** | Grimasse des Schreckens | **Maximales Leben**, Ranks to Demonology Fertigkeiten | Maximales Leben · 2× Großer Saphir |
+| **Brust** | Aspekt des sammelnden Konters | **Maximales Leben**, Willenskraft, Rüstung, Widerstand gegen alle Schadensarten | Maximales Leben · Nagu + Que |
+| **Handschuhe** | Hand der Vergötterung | **Kritischer Trefferschaden**, Schaden gegen verwundbare Ziele | Schaden pro Stapel Überwältigen |
+| **Hose** | Aspekt der Bann-Verknüpfung | **Maximales Leben**, Willenskraft, Rüstung, Widerstand gegen alle Schadensarten | Maximales Leben · Noc + Kry |
+| **Stiefel** | Tritt der schwindenden Welt | **Maximales Leben**, Angriffe verringern die Abklingzeit von Entrinnen | Bewegungsgeschwindigkeit |
+| **Amulett** | Der Hämatstein | **Kritischer Trefferschaden**, Jeglicher Schaden | Schaden pro Stapel Überwältigen · Großer Rubin |
+| **Ring 1** | Überwältigender Aspekt | **Kritischer Trefferschaden**, Schaden gegen verwundbare Ziele, Willenskraft, Jeglicher Schaden | Schaden pro Stapel Überwältigen · Großer Topas |
+| **Ring 2** | Aspect of Calamity | **Kritischer Trefferschaden**, Schaden gegen verwundbare Ziele, Willenskraft, Jeglicher Schaden | Schaden pro Stapel Überwältigen · Großer Schädel |
+| **Waffe** | Geißel von Duriel | **Ränge für Schattenketten**, Kritischer Trefferschaden, Willenskraft | Kritische Trefferchance · Großer Amethyst |
+| **Nebenhand** | Malicious Aspect | **Kritischer Trefferschaden**, Jeglicher Schaden, Willenskraft, Maximales Leben | Kritische Trefferchance · Großer Amethyst |
 
-Der fett markierte Affix ist das erste Ziel für Greater Affix und Masterworking.
+Das fett markierte Affix ist das erste Ziel für ein großes Affix und Vollendung.
 
-Scourge of Duriel gibt es bei Duriel, The Hemat Stone bei Bartuc.
+Geißel von Duriel gibt es bei Duriel, Der Hämatstein bei Bartuc.
 
 ## Talisman und Sets
 
-Ancestral Horadric Seal: vier Chains of Horazon, ein Rite of the Nameless und Anathema of the Primes. Horadric-Ring 1 bringt Horazon auf fünf, Ring 2 Nameless auf zwei Teile.
+Horadrisches Siegel der Ahnen: vier Ketten von Horazon, ein Ritus des Namenlosen und Anathema der Großen Übel. Horadrischer Ring 1 bringt Horazon auf fünf, Ring 2 Namenloser auf zwei Teile.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Nagu + Que** | Gibt eine Earthen-Bulwark-Barriere, solange Beschwörungen bei dir sind. |
+| **Nagu + Que** | Gibt eine Irdenes-Bollwerk-Barriere, solange Beschwörungen bei dir sind. |
 | **Noc + Kry** | Kontrolleffekte ziehen Gegner zusammen. |
 
 Im Endgame ersetzt Ohm die Rune Que und Igni die Rune Noc.
@@ -74,24 +74,24 @@ Im Endgame ersetzt Ohm die Rune Que und Igni die Rune Noc.
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Demonologist |
-| 2 | Fathomless | Unbound |
-| 3 | Demonic Spicules | Abyssal |
-| 4 | Overmind | Eldritch Sight |
-| 5 | Ritualism | Empowered |
+| 1 | Starttafel | Dämonologe |
+| 2 | Aspekt der unergründlichen Dunkelheit | Entfesselt |
+| 3 | Dämonische Nadeln | Abyssal |
+| 4 | Überdenken | Eldritch Sight |
+| 5 | Ritualismus | Ermächtigt |
 
 ## Söldner
 
-**Raheir** ist der Hauptbegleiter: Ground Slam und Bastion binden Gegner, Aegis erhöht deine Resistenzen. **Varyana** kommt beim Wirken von Valloch als Verstärkung und gibt mit Bloodthirst Angriffstempo.
+**Raheir** ist der Hauptbegleiter: Bodenschmettern und Bollwerk binden Gegner, Aegis erhöht deine Resistenzen. **Varyana** kommt beim Wirken von Valloch als Verstärkung und gibt mit Blutdurst Angriffstempo.
 
 ## Nächster Schritt
 
-Leiste und Paragon bleiben gleich; dazu kommen Seal of the Diamond Mind, Hellfire Torch und legendäre Runen. Zum schnellen Farmen ist [Dread Claws](/de/spiele/warlock-dread-claws-endgame-s16) die bessere Zweitvariante.
+Leiste und Paragon bleiben gleich; dazu kommen Siegel des diamantenen Geistes, Höllenfeuerfackel und legendäre Runen. Zum schnellen Farmen ist [Grauensklauen](/de/spiele/warlock-dread-claws-endgame-s16) die bessere Zweitvariante.
 
 ## Häufige Fehler
 
-- Ketten ohne Overpower-Stapel werfen.
-- Valloch vor den Sigils beschwören.
+- Ketten ohne Stapel Überwältigen werfen.
+- Valloch vor den Siegel beschwören.
 - Ohne die beiden Kernstücke umsteigen.
 
 ## Offizielle Patchnotes

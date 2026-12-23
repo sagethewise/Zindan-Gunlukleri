@@ -1,41 +1,41 @@
 ## Build-Übersicht
 
-Service and Sacrifice für Skeletal Warriors nutzen und den Corpse-Kreislauf mit Bone Golem stützen. Blood Golem / Cold Mage ist eine eigene Alternative.
+Aspekt des Dienstes und der Opfer für Skelettkrieger nutzen und den Leichenkreislauf mit Knochengolem stützen. Blutgolem / Kältemagier ist eine eigene Alternative.
 
-> Season 16 · Level 1–70 · S Tier · Corpse / Essence
+> Saison 16 · Level 1–70 · S Tier · Leiche / Essenz
 
-| Class | Skill | Resource |
+| Klasse | Skill | Ressource |
 |---|---|---|
-| Necromancer | Minion | Corpse / Essence |
+| Totenbeschwörer | Diener | Leiche / Essenz |
 
-Opfere den Hauptminion im Book of the Dead nicht. Uniques für Reaper lassen sich nicht direkt auf Skirmisher übertragen.
+Opfere den Hauptminion im Buch der Toten nicht. Einzigartige Gegenstände für Schnitter lassen sich nicht direkt auf Plänkler übertragen.
 
 ## Stärken und Schwächen
 
 | Stärke | Schwäche |
 |---|---|
-| Geringe Ausrüstungsabhängigkeit; Minions an der Front. | Abhängig von Corpse-Erzeugung und Minion-Positionierung. |
+| Geringe Ausrüstungsabhängigkeit; Minions an der Front. | Abhängig von Leichenerzeugung und Dienerpositionierung. |
 
 ## Fertigkeiten und Klassenmechanik
 
 | Hauptvariante | Alternative |
 |---|---|
-| Skeletal Warriors | Skeletal Warriors |
-| Skeletal Mages | Skeletal Mages |
+| Skelettkrieger | Skelettkrieger |
+| Skelettmagier | Skelettmagier |
 | Golem | Golem |
-| Army of the Dead | Army of the Dead |
-| Sever | Decrepify |
+| Armee der Toten | Armee der Toten |
+| Schnitter | Altern |
 
-Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
+Plänkler / Schattenmagier / Knochengolem / Plänkler / Kältemagier / Blutgolem
 
-## Skill-Leveling-Pfad
+## Fertigkeitspfad beim Leveln
 
 | Stufe | Hauptvariante | Alternative |
 |---|---|---|
-| 1–15 | Shadow Mages | Early minions |
-| 16–24 | Service and Sacrifice / Skirmishers | Skirmishers / Cold Mages |
-| 25–40 | Army of the Dead: Unyielding Commander | Army of the Dead / Decrepify |
-| 41–70 | Skeletal Warriors → Golem → Mages | Summon ranks / defense |
+| 1–15 | Schattenmagier | Frühe Diener |
+| 16–24 | Aspekt des Dienstes und der Opfer / Plänkler | Plänkler / Kältemagier |
+| 25–40 | Armee der Toten: Aspekt des Totengenerals | Armee der Toten / Altern |
+| 41–70 | Skelettkrieger → Golem → Magier | Herbeirufungsränge / Verteidigung |
 
 **Sichtbare Rangziele (keine vollständige Punktreihenfolge):** —
 
@@ -43,86 +43,86 @@ Skirmishers / Shadow Mages / Bone Golem / Skirmishers / Cold Mages / Blood Golem
 
 ### Hauptvariante (aus einer früheren Version, im Spiel prüfen)
 
-| Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
+| Ausrüstungsplatz | Aspekt | Zweck | Farm / Kodex |
 |---|---|---|---|
-| **Helm** | Aspect of Heavenly Strength | Defensive mit Zweihandwaffe. | Legendary → Codex |
-| **Brust** | Aspect of Death's Defense | 30–50 % Bonus auf maximales Leben. | Legendary → Codex |
-| **Handschuhe** | Aspect of Frenzied Onslaught | Angriffstempo der Summons. | Legendary → Codex |
-| **Hose** | Juggernaut's Aspect | Rüstung auf Kosten der Evade-Abklingzeit. | Legendary → Codex |
-| **Stiefel** | Aspect of the Unholy Confederate | Mobilität durch Minions. | Legendary → Codex |
-| **Amulett** | Aspect of Reanimation | Schaden überlebender Minions. | Aldurwood · Scosglen |
-| **Ring 1** | Cadaverous Aspect | Schadenssynergie durch Corpse-Nutzung. | Legendary → Codex |
-| **Ring 2** | Aspect of Inner Calm | Positionsabhängiger Schaden. | Legendary → Codex |
-| **Waffe** | Hellbent Commander Aspect | Unterstützt Summon-Schaden. | Legendary → Codex |
+| **Helm** | Aspekt der himmlischen Stärke | Defensive mit Zweihandwaffe. | Legendär → Kodex der Macht |
+| **Brust** | Aspekt des Widerstands des Todes | 30–50 % Bonus auf maximales Leben. | Legendär → Kodex der Macht |
+| **Handschuhe** | Aspect of Frenzied Onslaught | Angriffstempo der Herbeirufungen. | Legendär → Kodex der Macht |
+| **Hose** | Aspekt des Molochs | Rüstung auf Kosten der Abklingzeit von Entrinnen. | Legendär → Kodex der Macht |
+| **Stiefel** | Aspect of the Unholy Confederate | Mobilität durch Minions. | Legendär → Kodex der Macht |
+| **Amulett** | Aspekt der Reanimation | Schaden überlebender Minions. | Aldurwald · Scosglen |
+| **Ring 1** | Leichenhafter Aspekt | Schadenssynergie durch Leichennutzung. | Legendär → Kodex der Macht |
+| **Ring 2** | Aspect of Inner Calm | Positionsabhängiger Schaden. | Legendär → Kodex der Macht |
+| **Waffe** | Aspekt „Versessener Kommandant“ | Unterstützt Schaden durch Herbeirufungen. | Legendär → Kodex der Macht |
 
 ### Alternative (Saison 16)
 
-| Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
+| Ausrüstungsplatz | Aspekt | Zweck | Farm / Kodex |
 |---|---|---|---|
-| **Helm** | Aspect of Heavenly Strength | Defensive mit Zweihandwaffe. | Legendary → Codex |
-| **Brust** | Aspect of Hardened Bones | 25–35 % Schadensreduktion. | Legendary → Codex |
-| **Handschuhe** | Aspect of Frenzied Onslaught | Angriffstempo der Summons. | Legendary → Codex |
-| **Hose** | Aspect of Death's Defense | 30–50 % Bonus auf maximales Leben. | Legendary → Codex |
-| **Stiefel** | Aspect of Creeping Cadaver | Corpse-Skill-Synergie in Bewegung. | Legendary → Codex |
-| **Amulett** | Aspect of Reanimation | Schaden überlebender Minions. | Aldurwood · Scosglen |
-| **Ring 1** | Vehement Brawler's Aspect | Schaden nach Ultimate. | Legendary → Codex |
-| **Ring 2** | Aspect of Amplified Damage | Schaden gegen verfluchte Ziele. | Legendary → Codex |
-| **Waffe** | Hellbent Commander Aspect | Unterstützt Summon-Schaden. | Legendary → Codex |
+| **Helm** | Aspekt der himmlischen Stärke | Defensive mit Zweihandwaffe. | Legendär → Kodex der Macht |
+| **Brust** | Aspekt der gehärteten Knochen | 25–35 % Schadensreduktion. | Legendär → Kodex der Macht |
+| **Handschuhe** | Aspect of Frenzied Onslaught | Angriffstempo der Herbeirufungen. | Legendär → Kodex der Macht |
+| **Hose** | Aspekt des Widerstands des Todes | 30–50 % Bonus auf maximales Leben. | Legendär → Kodex der Macht |
+| **Stiefel** | Aspect of Creeping Cadaver | Leichensynergie in Bewegung. | Legendär → Kodex der Macht |
+| **Amulett** | Aspekt der Reanimation | Schaden überlebender Minions. | Aldurwald · Scosglen |
+| **Ring 1** | Aspekt „Keilender“ | Schaden nach ultimative Fertigkeit. | Legendär → Kodex der Macht |
+| **Ring 2** | Aspect of Amplified Damage | Schaden gegen verfluchte Ziele. | Legendär → Kodex der Macht |
+| **Waffe** | Aspekt „Versessener Kommandant“ | Unterstützt Schaden durch Herbeirufungen. | Legendär → Kodex der Macht |
 
-## Affixe und Tempering
+## Affixe und Härtung
 
-Maximum Life → Rüstung/Widerstände → Waffen-DPS → Intelligence → Minion-Ränge/Schaden/Angriffstempo. Eigene Defensive beachten.
+Maximales Leben → Rüstung/Widerstände → Waffen-DPS → Intelligenz → Dienerränge/Schaden/Angriffstempo. Eigene Defensive beachten.
 
-## Optionale Unique-Gegenstände
+## Optionale einzigartige Gegenstände
 
 | Gegenstand | Phase |
 |---|---|
-| Deathgrip | Reaper variant only |
-| Bloodless Scream | Reaper variant only |
+| Griff des Todes | Reaper variant only |
+| Blutloser Schrei | Reaper variant only |
 
-Kein Pflicht-Unique. Ziele für 70+; Drop-Bedingungen noch offen.
+Kein unverzichtbarer einzigartiger Gegenstand. Ziele für 70+; Drop-Bedingungen noch offen.
 
 ## Runen und Edelsteine
 
 | Rune | Zweck |
 |---|---|
 | Cir + Qua | Mobilitätsunterstützung. |
-| Ur + Ceh | Spirit-Wolf-Unterstützung. |
+| Ur + Ceh | Geisteskraft-Wolf-Unterstützung. |
 
-Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Tempering-Werte noch nicht verifiziert.
+Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Härtungswerte noch nicht verifiziert.
 
 ## Söldner und Verstärkung
 
 | Rolle | Empfehlung |
 |---|---|
-| Primary | Subo |
-| Reinforcement | Varyana – Bloodthirst |
-| Trigger | Skill Cast |
+| Haupt | Subo |
+| Verstärkung | Varyana – Blutdurst |
+| Auslöser | Fertigkeitseinsatz |
 
 Hauptsöldner und Verstärkung müssen verschiedene Begleiter sein.
 
 ## Talisman und Paragon
 
-Practiced Technique ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
+Versierte Technik ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
 
-**Paragon (Alternative):** Cult Leader / Hulking Monstrosity / Scent of Death / Frailty
+**Paragon (Alternative):** Kultanführer / Hünenhafte Monstrosität / Geruch des Todes / Gebrechlichkeit
 
 ## Spielrotation
 
 ### Normale Gegner
 
-Golem → Skeletal Warriors → Corpse loop → Sever (baseline)
+Golem → Skelettkrieger → Leichenkreislauf → Schnitter (Basis)
 
 ### Elite und Bosse
 
-Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
+Golem → Armee der Toten → Krieger neu beschwören → Altern (Alternative)
 
 ## Stufe 70 und Endgame
 
-Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf Unique- und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
+Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf einzigartige und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
 ## Offizielle Informationen und letzte Prüfung
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythic-Ziele, Drops, Tempering- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.
+Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythische Ziele, Drops, Härtungs- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.

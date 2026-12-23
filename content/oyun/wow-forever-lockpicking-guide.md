@@ -1,8 +1,9 @@
 ---
 title: "WoW Forever Lockpicking: Rogue için 1–300 kilit açma rehberi"
 date: "2026-12-06T10:00:00Z"
+updatedAt: "2026-12-23"
 featured: false
-summary: "Rogue kilit açma becerisi, faction başlangıç bölgeleri ve 300 skill rotası."
+summary: "Lockpicking’i 1’den 300’e çıkar: trainer’lar, Alliance ve Horde rotaları, kutuların skill şartları ve son 50 puan için öneriler."
 tags: ["World of Warcraft","Forever","Guide","Class","Rogue","Professions","Lockpicking"]
 slug: "wow-forever-lockpicking-guide"
 coverImage: "/images/professions/profession-lockpicking-cover.webp"
@@ -11,7 +12,16 @@ category: "World of Warcraft"
 
 Lockpicking, Rogue'a özgü bir beceridir ve primary meslek hakkını kullanmaz. Level 16'da Rogue trainer'dan **Pick Lock** öğren. Çantanda Thieves' Tools bulunmalı; alet her kullanımda tüketilmez. Spellbook'taki Pick Lock'u action bar'a taşı, yeteneği kullanıp kilitli sandığı, kapıyı veya çantandaki kutuyu seç. Skill artışı kilidi açarken gerçekleşir, loot alırken değil.
 
-Bilgi kontrolü: 6 Aralık 2026. Rota önerileri ve yaklaşık konumlar; spawn ve skill-up sonuçları garanti değildir.
+## Kısa özet
+
+- **Ne zaman başlar:** Level 16, Rogue trainer’dan.
+- **Gerekenler:** Pick Lock yeteneği ve Thieves’ Tools. Alet başlangıç görevinden gelir, Shady Dealer’lardan da alınabilir.
+- **Skill sınırı:** Karakter seviyesi × 5. Level 20’de 100, level 60’ta 300.
+- **İlk 80 puan:** Alliance için Alther’s Mill, Horde için Tide Razor gemisi.
+- **100–225:** Durnholde Keep, Angor Fortress ve The Slag Pit.
+- **225–300:** The Slag Pit üst katı veya Lost Rigger Cove; elite bölgeye girebiliyorsan Tyr’s Hand.
+
+Bilgi kontrolü: 23 Aralık 2026. Rota önerileri ve yaklaşık konumlar; spawn ve skill-up sonuçları garanti değildir.
 
 ## Karakter seviyesine göre skill sınırı
 
@@ -55,7 +65,9 @@ Başlangıç sandıkları erken gri olursa önce mevcut skill sınırına bak. B
 
 ## 250–300 ve dungeon kapıları
 
-Blackrock Depths içindeki kilitler için skill eşikleri henüz kesin değil (Shadowforge Lock yaklaşık 265'e kadar, diğer kapılar 280'den sonra skill verebilir). Bu nedenle BRD'yi kesin 250–300 rotası olarak önermiyoruz. Heavy Junkbox'ları ve Tyr's Hand'deki Scarlet Footlocker'ları değerlendir; elite mob gruplarına dikkat et. Dungeon girişinde kilit açarken Shadowforge Key yerine Pick Lock kullan; skill artışını kontrol et. Saatlik instance sınırını unutma. [Blackrock Depths rehberi](/oyun/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+The Slag Pit’in üst katındaki ve Lost Rigger Cove’daki Dented Footlocker’lar 300’e kadar puan verebiliyor. 290’dan sonra yeşile döndükleri için son 10 puan yavaşlar. Elite düşmanlarla uğraşmak istemiyorsan güvenli seçenek bu. Tyr’s Hand’deki Scarlet Footlocker’lar yaklaşık 265 skill’den sonra işe yarar ama bölge tek başına çok tehlikelidir.
+
+Blackrock Depths içindeki kilitler için skill eşikleri henüz kesin değil (Shadowforge Lock yaklaşık 265'e kadar, diğer kapılar 280'den sonra skill verebilir). Bu nedenle BRD'yi kesin 250–300 rotası olarak önermiyoruz. Heavy Junkbox'ları ve Tyr's Hand'deki Scarlet Footlocker'ları değerlendir; elite mob gruplarına dikkat et. Dungeon girişinde kilit açarken Shadowforge Key yerine Pick Lock kullan; skill artışını kontrol et. Saatlik instance sınırını unutma. [Blackrock Depths rehberi](/oyun/hub/world-of-warcraft-forever/dungeon/blackrock-depths).
 
 ## Junkbox ve Lockbox eşikleri
 
@@ -77,5 +89,23 @@ Junkbox'lar Pick Pocket'tan, Lockbox'lar normal loot'tan gelir. Aşağıdaki de�
 ## Diğer oyuncuların kutularını açmak
 
 Başka oyuncu kilitli kutuyu trade penceresinin 'Will not be traded' alanına koyar. Pick Lock'u kutuya uygula, trade işlemini tamamla. Kutuyu kendine transfer etmen gerekmez. Skill aralığı uygunsa bu şekilde de puan kazanabilirsin.
+
+## Sık sorulan sorular
+
+### Skill neden artmıyor?
+
+Önce sınırına bak: skill, karakter seviyenin beş katını geçemez. Sınırda değilsen kutu gri olmuştur; tablodaki bir sonraki bölgeye geç.
+
+### Lockpicking meslek hakkı harcar mı?
+
+Hayır. Rogue’a özel bir beceridir ve iki ana mesleğinin yanında gelişir.
+
+### Poison görevi için kaç Lockpicking gerekir?
+
+Level 20’deki poison görevinden önce 80 skill hedefle. Görevin tamamı ve zehirlerin 1–300 rotası [Poisons rehberinde](/oyun/wow-forever-poisons-guide).
+
+### Su altındaki kutular için ne gerekir?
+
+Zoram Strand ve Desolace’ta Waterlogged Footlocker’ların bir bölümü su altında. Yanına Draught of Water Breathing alırsan daha uzun kalabilirsin.
 
 [Tüm meslek rehberleri](/oyun/wow-forever-professions-starter-guide) · [Legacy](/oyun/wow-forever-legacy-system-guide#legacy-calculator)

@@ -68,7 +68,7 @@ Die Erweiterungen führen Azeroths Geschichte an neue Orte und in neue Konflikte
 | Legion → Battle for Azeroth | Der Kampf gegen die Legion und erneut wachsende Fraktionsspannungen | Christie Golden — *Before the Storm* |
 | Shadowlands | Die Reise in die Reiche des Todes | Madeleine Roux — *Shadows Rising* |
 | Dragonflight | Die Vergangenheit der Drachen und die Dracheninseln | Courtney Alameda — *War of the Scaleborn* |
-| The War Within → Midnight | Die Worldsoul Saga und die Fortsetzung in Richtung Quel’Thalas | Christie Golden — *Blood Ties* |
+| The War Within → Midnight | Die Weltenseelen-Saga und die Fortsetzung in Richtung Quel’Thalas | Christie Golden — *Blood Ties* |
 
 Diese Bücher spielen nicht alle während der jeweils genannten Erweiterung. *Shadows Rising* ist eine Vorgeschichte; *War of the Scaleborn* kehrt zu alten Ereignissen zurück, die Dragonflight verständlicher machen. Auch der Feldzug ins alternative Draenor in *Warlords of Draenor* bleibt Teil der Hauptgeschichte der Spiele. Er ist keine eigene Adaptionskontinuität wie der Film.
 
@@ -80,7 +80,7 @@ Für **Midnight** gewinnen Quel’Thalas, der Sonnenbrunnen und die Vergangenhei
 
 Dass Forever am Ende dieses Beitrags steht, ordnet es zeitlich nicht hinter allen Erweiterungen ein. Ein eigener Abschnitt bewahrt den Kontext der gespielten Version. Was wir aus der Zukunft des modernen WoW kennen, muss eine Forever-Figur nicht selbst erlebt haben oder wissen.
 
-Diesen Erzählstrang vertieft unser [Beitrag zu Al’Aketh Rising](/de/spiele/wow-forever-al-aketh-rising-2026). Er enthält auch Links zum Video und zur PDF-Ausgabe des offiziellen Comics.
+Diesen Erzählstrang vertieft unser [Beitrag zu Al'Aketh erhebt sich](/de/spiele/wow-forever-al-aketh-rising-2026). Er enthält auch Links zum Video und zur PDF-Ausgabe des offiziellen Comics.
 
 ## Welche Geschichten bauen auf diesem Einstieg auf?
 

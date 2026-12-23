@@ -8,6 +8,8 @@ import Link from "next/link";
 import Image from "next/image";
 import type {Locale} from "@/lib/i18n";
 import {characters} from "@/lib/realm-characters";
+import {characterDepth} from "@/lib/character-depth";
+import {CharacterIntro,CharacterStory} from "./CharacterDepth";
 import {RealmLabels} from "./RealmLabels";
 import s from "./DuneDiscover.module.css";
 
@@ -16,7 +18,8 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  const person=characters(world,locale).find(p=>p.slug===slug);
  const sheet=sheetProfile(world,slug);
- if(sheet&&hasSheetDetails(world,slug,locale)){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} locale={locale} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}/>;}
+ const depth=characterDepth(world,slug,locale);
+ if(sheet&&hasSheetDetails(world,slug,locale)){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} locale={locale} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}>{depth&&<><CharacterIntro depth={depth} locale={locale}/><Spoiler locale={locale} label={t("Hikâyedeki yolu","Path through the story","Weg durch die Geschichte")}><CharacterStory depth={depth} locale={locale}/></Spoiler></>}</CharacterSheetReader>;}
  if(!person)return null;
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
  const protect=isSpoiler(hub+"/"+slug);
@@ -31,10 +34,12 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  <div className={s.idBadges}><RealmLabels world={world} locale={locale} section="characters" slug={slug}/>{protect&&<SpoilerAlert locale={locale}/>}</div>
  {!protect&&<div className={s.idLinks}><small>{t("Bağlantılı karakterler","Related characters","Verbundene Figuren")}</small>{linked.map(r=><Link key={r.slug} href={r.href}>{r.title} ↗</Link>)}</div>}
  </aside><div className={"dd-reader-body "+s.bio}><article className="markdown-body">
+ {depth&&<CharacterIntro depth={depth} locale={locale}/>}
  {protectedPortrait&&<Spoiler key={slug+"-portrait"} locale={locale} label={t("Spoiler içeren portreyi göster","Reveal spoiler portrait","Spoilerporträt anzeigen")}><div className={s.protectedPortrait}><Image src={protectedPortrait} fill sizes="280px" alt="" className="object-contain"/></div></Spoiler>}
  <Spoiler key={slug} enabled={protect} locale={locale} label={world==="delicious-in-dungeon"&&slug==="character-marcille"?t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1"):undefined}>
  {protect&&<strong>{person.affiliation}</strong>}
  <p>{person.body}</p>{person.more&&<><h2>{t("Hikâyedeki yeri","Role in the story","Rolle in der Geschichte")}</h2>{slug==="character-guneyin-kahramani"?<details><summary>{t("İlk sezon sonrası spoiler","Spoilers beyond season one","Spoiler nach Staffel 1")}</summary><p>{person.more}</p></details>:<p>{person.more}</p>}</>}
+ {depth&&<CharacterStory depth={depth} locale={locale}/>}
  {protect&&linked.map(r=><p key={r.href}><Link href={r.href}>{r.title} ↗</Link></p>)}
  </Spoiler>
  <h2>{t("Hikâyeyi takip et","Follow the story","Der Geschichte folgen")}</h2>

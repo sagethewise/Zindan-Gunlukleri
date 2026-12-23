@@ -2,7 +2,7 @@ Blizzards Hotfix-Übersicht vom 11. Dezember enthält Anpassungen zur Entlastung
 
 ## Auswirkungen auf Guides
 
-Ältere Materiallisten sollten mit aktuellen Rezepten im Spiel verglichen werden. Die Wartezeit auf Twilight Artifact in der Quest Release Them im Searing Gorge wurde verkürzt. Die Interaktion mit Carved Figurine in Wet Job wurde für Gamepads verbessert.
+Ältere Materiallisten sollten mit aktuellen Rezepten im Spiel verglichen werden. Die Wartezeit auf Twilight Artifact in der Quest Release Them in der Sengenden Schlucht wurde verkürzt. Die Interaktion mit Carved Figurine in Wet Job wurde für Gamepads verbessert.
 
 Der Artikel behandelt ausgewählte Korrekturen. Genaue Klassenwerte veröffentlichen wir erst nach Prüfung der vollständigen Notizen. Raid-Schwierigkeit wird separat behandelt.
 

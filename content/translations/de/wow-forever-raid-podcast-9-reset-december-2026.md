@@ -14,7 +14,7 @@ Der erste EU-Reset erfolgt am 16. Dezember um 05:00 MEZ (07:00 Türkei-Zeit). Da
 
 ## Drei Raids, unterschiedliche Vorbereitung
 
-Barrow Deeps (10), Hyjal Summit (20) und Onyxia’s Lair (40) haben wöchentliche Lockouts. Der letzte Abschnitt von Barrow Deeps ist an Watchers-Ruf gebunden; laut Entwickler dürfte es länger als eine Woche dauern, ohne festes Datum. Onyxia ist keine identische Classic-Neuauflage und erfordert das Drakefire Amulet.
+Tiefengrabhügel (10), Hyjalgipfel (20) und Onyxias Hort (40) haben wöchentliche Lockouts. Der letzte Abschnitt der Tiefengrabhügel ist an Watchers-Ruf gebunden; laut Entwickler dürfte es länger als eine Woche dauern, ohne festes Datum. Onyxia ist keine identische Classic-Neuauflage und erfordert das Drachenfeueramulett.
 
 Taldramir, the Whispering Wood wurde als legendärer Heilerstab vorgestellt; der vollständige Erwerbsweg bleibt offen.
 

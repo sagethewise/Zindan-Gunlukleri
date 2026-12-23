@@ -1,4 +1,4 @@
-In einer Stunde Spielzeit zählt oft der Spaß mehr als die Raidleis­tung. Erkundung, Legacy und Camping gehören zu den offiziellen Designzielen von Forever. Unser Vergleich bewertet Spielstile, nicht gemessenen Schaden.
+In einer Stunde Spielzeit zählt oft der Spaß mehr als die Raidleis­tung. Erkundung, Vermächtnis und Lager gehören zu den offiziellen Designzielen von Forever. Unser Vergleich bewertet Spielstile, nicht gemessenen Schaden.
 
 ## Spielprofile
 

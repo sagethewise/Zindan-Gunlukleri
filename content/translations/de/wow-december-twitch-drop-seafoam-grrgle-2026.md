@@ -1,4 +1,4 @@
-Für WoW-Sammler und Housing-Fans gibt es einen neuen Twitch-Drop: **Cuddly Seafoam Grrgle**. Vom 1. bis 29. Dezember können geeignete World-of-Warcraft-Streams dafür angesehen werden.
+Für WoW-Sammler und Housing-Fans gibt es einen neuen Twitch-Drop: **Kuscheliger meerschaumfarbener Grrgle**. Vom 1. bis 29. Dezember können geeignete World-of-Warcraft-Streams dafür angesehen werden.
 
 ## Veranstaltungsdetails
 
@@ -7,7 +7,7 @@ Für WoW-Sammler und Housing-Fans gibt es einen neuen Twitch-Drop: **Cuddly Seaf
 | Beginn | 1. Dezember, 19:00 MEZ (10:00 PST) |
 | Ende | 29. Dezember, 19:00 MEZ |
 | Zuschauerzeit | 4 Stunden |
-| Belohnung | Cuddly Seafoam Grrgle Housing-Deko |
+| Belohnung | Kuscheliger meerschaumfarbener Grrgle (Housing-Deko) |
 
 ## Belohnung erhalten
 
@@ -18,4 +18,4 @@ Weitere Exemplare lassen sich nach dem Erhalt bei teilnehmenden Stadthändlern e
 ## Quellen
 
 - [Blizzard – December Twitch Drop](https://news.blizzard.com/en-us/article/24316570/twitch-drop-get-the-cuddly-seafoam-grrgle-housing-decor-item-december-1)
-- [Titelbild: Blizzard — Cuddly Seafoam Grrgle](https://worldofwarcraft.blizzard.com/en-gb/news/24316570)
+- [Titelbild: Blizzard — Kuscheliger meerschaumfarbener Grrgle](https://worldofwarcraft.blizzard.com/en-gb/news/24316570)

@@ -95,6 +95,12 @@ const films:Record<string,Production[]>={
  prophecy:[{title:"Dune: Prophecy (2024)",id:"tt10466872",ratings:[7.3,"tv/dune_prophecy",64,63],cast:"Emily Watson|Valya Harkonnen;Olivia Williams|Tula Harkonnen;Travis Fimmel|Desmond Hart;Jodhi May|Natalya;Mark Strong|Javicco Corrino;Sarah-Sofie Boussnina|Ynez;Chloe Lea|Lila;Josh Heuston|Constantine Corrino"}],
  "part-three":[{title:"Dune: Part Three (2026)",id:"tt31378509",cast:"Timothée Chalamet|Paul Atreides;Zendaya|Chani;Jason Momoa|Hayt;Florence Pugh|Irulan;Rebecca Ferguson|Jessica;Anya Taylor-Joy|Alia Atreides;Robert Pattinson|Scytale;Josh Brolin|Gurney Halleck;Javier Bardem|Stilgar;Charlotte Rampling|Gaius Helen Mohiam"}]
 };
+const duneRoleNames:Record<string,string>={"paul-atreides":"Paul Atreides",jessica:"Jessica","leto-atreides":"Leto Atreides","duncan-idaho":"Duncan Idaho","gurney-halleck":"Gurney Halleck",chani:"Chani",stilgar:"Stilgar","liet-kynes":"Liet-Kynes","vladimir-harkonnen":"Vladimir Harkonnen","feyd-rautha":"Feyd-Rautha","shaddam-iv":"Shaddam IV",irulan:"Irulan","leto-ii":"Leto II"};
+/** Who plays a Dune character, newest production first. */
+export function duneScreenRoles(slug:string):{title:string;actor:string}[]{
+ const role=duneRoleNames[slug];if(!role)return [];
+ return [...films["part-three"],...films.villeneuve.toReversed(),...films.adaptations.toReversed()].flatMap(({title,cast})=>cast.split(";").map(pair=>pair.split("|")).filter(([,name])=>name===role).map(([actor])=>({title,actor})));
+}
 export default function RealmScreen({slug,locale,world}:{slug:string;locale:Locale;world?:string}){
  const page=screenPages.find(p=>p.world===world&&p.slug===slug);
  const records=page?[productions[page.id]]:films[world?world+'/'+slug:slug];if(!records)return null;

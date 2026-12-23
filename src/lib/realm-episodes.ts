@@ -313,7 +313,7 @@ export const screenPages=[
    "Black Clover: Sword of the Wizard King (2023)"
   ],
   "copy": [
-   "Conrad Leto’nun dönüşü Asta’yı aynı unvanın bambaşka bir yorumuyla karşılaştırır. Film, geçmişin büyücü krallarını ana diziden bağımsız bir macerada bir araya getirir.",
+   "Conrad Leto’nun dönüşü Asta’yı aynı unvanın bambaşka bir yorumuyla karşılaştırır. Film, geçmişin büyücü krallarını ana anime serisinden bağımsız bir macerada bir araya getirir.",
    "Conrad Leto’s return confronts Asta with another vision of what a Wizard King should be. The film brings former rulers together in a self-contained adventure.",
    "Conrad Letos Rückkehr konfrontiert Asta mit einer anderen Vorstellung vom Amt des Königs der Magier. Der Film vereint frühere Herrscher in einem eigenständigen Abenteuer."
   ],

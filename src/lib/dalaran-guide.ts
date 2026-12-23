@@ -540,7 +540,7 @@ export const dalaranQuests=[
     "goal": [
       "Arcane Mote'u Tarren Mill'e götür; kendi faction görevini kontrol et.",
       "Deliver the Arcane Mote to Tarren Mill; check your faction variant.",
-      "Arcane Mote nach Tarren Mill bringen; Fraktionsvariante prüfen."
+      "Arcane Mote nach Tarrens Mühle bringen; Fraktionsvariante prüfen."
     ]
   },
   {

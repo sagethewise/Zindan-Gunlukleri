@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Dieser Schurken-Build verbindet zwei Nahkampffertigkeiten: Dance of Knives räumt im Laufen auf, bei dichten Gruppen und Bossen übernimmt Flurry. Der Schaden kommt vom Gift, und **Shadow Clone** kopiert jede Imbuement. Stark gegen Gruppen und Einzelziele.
+Dieser Jäger-Build verbindet zwei Nahkampffertigkeiten: Tanz der Messer räumt im Laufen auf, bei dichten Gruppen und Bossen übernimmt Klingensturm. Der Schaden kommt vom Gift, und **Schattenklon** kopiert jede Infusion. Stark gegen Gruppen und Einzelziele.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -9,90 +9,90 @@ Dieser Schurken-Build verbindet zwei Nahkampffertigkeiten: Dance of Knives räum
 | Stärken | Schwächen |
 |---|---|
 | Sehr hoher Schaden an Gruppen und Bossen | Ohne Klone fällt der Schaden deutlich |
-| Spellbound Steel stellt Leben her | Braucht mehrere Uniques |
-| Klone kopieren Imbuements und Angriffe | Blood-Mad Idol setzt dich in Brand |
+| Verzauberter Stahl stellt Leben her | Braucht mehrere einzigartige Gegenstände |
+| Klone kopieren Infusionen und Angriffe | Blutrünstiger Götze setzt dich in Brand |
 
 ## So funktioniert der Build
 
-**Toxic Touch** verstärkt dein Gift; Shadow Clone kopiert es und verursacht Vulnerable. Mit der Spezialisierung **Preparation** verkürzt verbrauchte Energie die Abklingzeit von Shadow Clone, und der Klon setzt andere Fertigkeiten zurück. Gift trifft nicht kritisch: Sammle Damage over Time und Vulnerable Damage statt Critical Strike Chance.
+**Giftgriff** verstärkt dein Gift; Schattenklon kopiert es und macht Gegner verwundbar. Mit der Spezialisierung **Vorbereitung** verkürzt verbrauchte Energie die Abklingzeit von Schattenklon, und der Klon setzt andere Fertigkeiten zurück. Gift trifft nicht kritisch: Sammle Schaden über Zeit und Schaden gegen verwundbare Ziele statt kritischer Trefferchance.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Flurry** | 15 | Encircling Blades, Cast Speed, Damage Increase |
-| **Dance of Knives** | 15 | Fan of Knives, Energy Cost Reduction, Lucky Hit |
-| **Poison Imbuement** | 15 | Toxic Touch, Cooldown, Duration |
-| **Concealment** | 15 | Recuperate, Ferocity, Energy |
-| **Dark Shroud** | 4 | Shadow Dancer, Movement Speed, Consume Chance |
-| **Shadow Clone** | 1 | Sentry, Cooldown, Weaken & Vulnerable |
+| **Klingensturm** | 15 | Umkreisende Klingen, Wirkgeschwindigkeit, Schadenserhöhung |
+| **Tanz der Messer** | 15 | Fan of Knives, Energiekostenreduktion, Glückstreffer |
+| **Giftinfusion** | 15 | Giftgriff, Abklingzeit, Dauer |
+| **Verschleierung** | 15 | Gesundung, Wildheit, Energie |
+| **Dunkler Schleier** | 4 | Shadow Dancer, Bewegungsgeschwindigkeit, Consume Chance |
+| **Schattenklon** | 1 | Geschützturm, Abklingzeit, Schwächen & verwundbar |
 
-**Spezialisierung:** Preparation.
+**Spezialisierung:** Vorbereitung.
 
 ## Rotation
 
-1. Wirke Shadow Clone; Sentry hinterlässt bis zu drei Klone.
-2. Aktiviere Poison Imbuement.
-3. Halte Dance of Knives und lauf durch die Gruppe.
-4. Nutze Flurry, wenn Gegner dicht stehen.
-5. Nach jedem Klon folgt Concealment; halte Dark Shroud aktiv.
+1. Wirke Schattenklon; Geschützturm hinterlässt bis zu drei Klone.
+2. Aktiviere Giftinfusion.
+3. Halte Tanz der Messer und lauf durch die Gruppe.
+4. Nutze Klingensturm, wenn Gegner dicht stehen.
+5. Nach jedem Klon folgt Verschleierung; halte Dunkler Schleier aktiv.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Godslayer Crown | **Ranks to Poison Imbuement**, Maximum Life | Maximum Life · 2× Grand Emerald |
-| **Brust** | Aspect of Debilitating Toxins | **Dexterity**, Maximum Life, Armor, Resistance to All Elements | Maximum Life · Zan + Que |
-| **Handschuhe** | Fist of the Iron Rose | **Vulnerable Damage**, Damage over Time | Imbuement Potency |
-| **Hose** | Aspect of Disobedience | **Maximum Life**, Dexterity, Armor, Resistance to All Elements | Maximum Life · Poc + Mot |
-| **Stiefel** | Aspect of Siphoning Strikes | **Dexterity**, Maximum Life, Movement Speed, Resistance to All Elements | Movement Speed |
-| **Amulett** | Aspect of Corruption | **Vulnerable Damage**, Damage over Time, Ranks to All Skills, Dexterity | Imbuement Potency · Grand Ruby |
-| **Ring 1** | Aspect of Imitated Imbuement | **Vulnerable Damage**, Damage over Time, Attack Speed, Dexterity | Imbuement Potency · Grand Emerald |
-| **Ring 2** | Aspect of Malice | **Vulnerable Damage**, Damage over Time, Attack Speed, Dexterity | Imbuement Potency · Grand Diamond |
-| **Einhandwaffe 1** | Etna's Lost Dagger | **Damage over Time**, Dexterity | Damage over Time · Grand Emerald |
-| **Einhandwaffe 2** | Asheara's Khanjar | **Damage over Time**, Dexterity | Damage over Time · Grand Emerald |
-| **Fernkampfwaffe** | Writhing Aspect | **Damage over Time**, Dexterity, Poison Damage, Maximum Life | Imbuement Potency · 2× Grand Emerald |
+| **Helm** | Gottestöterkrone | **Ränge für Giftinfusion**, Maximales Leben | Maximales Leben · 2× Großer Smaragd |
+| **Brust** | Aspect of Debilitating Toxins | **Geschicklichkeit**, Maximales Leben, Rüstung, Widerstand gegen alle Schadensarten | Maximales Leben · Zan + Que |
+| **Handschuhe** | Faust der Eisernen Rose | **Schaden gegen verwundbare Ziele**, Schaden über Zeit | Infusionspotenz |
+| **Hose** | Aspect of Disobedience | **Maximales Leben**, Geschicklichkeit, Rüstung, Widerstand gegen alle Schadensarten | Maximales Leben · Poc + Mot |
+| **Stiefel** | Aspect of Siphoning Strikes | **Geschicklichkeit**, Maximales Leben, Bewegungsgeschwindigkeit, Widerstand gegen alle Schadensarten | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspekt der Verderbnis | **Schaden gegen verwundbare Ziele**, Schaden über Zeit, Ranks to All Fertigkeiten, Geschicklichkeit | Infusionspotenz · Großer Rubin |
+| **Ring 1** | Aspekt der imitierten Infusion | **Schaden gegen verwundbare Ziele**, Schaden über Zeit, Angriffsgeschwindigkeit, Geschicklichkeit | Infusionspotenz · Großer Smaragd |
+| **Ring 2** | Aspect of Malice | **Schaden gegen verwundbare Ziele**, Schaden über Zeit, Angriffsgeschwindigkeit, Geschicklichkeit | Infusionspotenz · Großer Diamant |
+| **Einhandwaffe 1** | Etnas verlorener Dolch | **Schaden über Zeit**, Geschicklichkeit | Schaden über Zeit · Großer Smaragd |
+| **Einhandwaffe 2** | Asharas Khanjar | **Schaden über Zeit**, Geschicklichkeit | Schaden über Zeit · Großer Smaragd |
+| **Fernkampfwaffe** | Immerwindender Aspekt | **Schaden über Zeit**, Geschicklichkeit, Giftschaden, Maximales Leben | Infusionspotenz · 2× Großer Smaragd |
 
-Der fett markierte Affix ist das erste Ziel für Greater Affix und Masterworking.
+Das fett markierte Affix ist das erste Ziel für ein großes Affix und Vollendung.
 
-Etna’s Lost Dagger braucht zwei nichtphysische Schadensarten; die von Spellbound Steel freigeschalteten Imbuements liefern sie.
+Etnas verlorener Dolch braucht zwei nichtphysische Schadensarten; die von Verzauberter Stahl freigeschalteten Infusionen liefern sie.
 
 ## Talisman und Sets
 
-Ancestral Horadric Seal: drei Spellbound Steel, zwei Legacy of the Sightless und Blood-Mad Idol. Horadric-Amulett und Ring 1 bringen Spellbound Steel auf fünf, Ring 2 Sightless auf drei Teile. Fünf Teile Spellbound Steel geben deinen Imbuements alle Aufwertungen.
+Horadrisches Siegel der Ahnen: drei Verzauberter Stahl, zwei Vermächtnis der Verborgenen und Blutrünstiger Götze. Horadrisches Amulett und Ring 1 bringen Verzauberter Stahl auf fünf, Ring 2 Vermächtnis der Verborgenen auf drei Teile. Fünf Teile Verzauberter Stahl geben deinen Infusionen alle Aufwertungen.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Zan + Que** | Gibt beim Wirken von Shadow Clone eine Earthen-Bulwark-Barriere. |
+| **Zan + Que** | Gibt beim Wirken von Schattenklon eine Irdenes-Bollwerk-Barriere. |
 | **Poc + Mot** | Ressourcenverbrauch erzeugt Schatten, die Schaden abfangen. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Assassin |
-| 2 | Leyrana's Instinct | Versatility |
-| 3 | Cheap Shot | Efficacy |
-| 4 | Exploit Weakness | Tracker |
-| 5 | Eldritch Bounty | Bane |
+| 1 | Starttafel | Assassine |
+| 2 | Leyranas Instinkt | Vielseitigkeit |
+| 3 | Unter die Gürtellinie | Effizienz |
+| 4 | Schwäche ausnutzen | Verfolger |
+| 5 | Unheimliches Kopfgeld | Verderben |
 
-Stufe zuerst Bane und Tracker auf. Assassin und Bane brauchen 25 Strength, Efficacy und Tracker 25 Intelligence, Versatility 40 Dexterity.
+Stufe zuerst Verderben und Verfolger auf. Assassine und Verderben brauchen 25 Stärke, Effizienz und Tracker 25 Intelligenz, Versatility 40 Geschicklichkeit.
 
 ## Söldner
 
-**Subo** ergänzt Flächenschaden mit Molotov und Scorched Earth. **Raheir** fängt mit Bastion den tödlichen Treffer ab, wenn du Injured bist.
+**Subo** ergänzt Flächenschaden mit Molotov und Scorched Earth. **Raheir** fängt mit Bollwerk den tödlichen Treffer ab, wenn du verletzt bist.
 
 ## Nächster Schritt
 
-Im Endgame bringen Seal of the Diamond Mind und Hellfire Torch beide Sets auf fünf Teile; fünf Teile Sightless geben einen dauerhaften Klon. Zum Leveln passt der [Dance-of-Knives-Guide](/de/spiele/rogue-dance-of-knives-leveling-s16).
+Im Endgame bringen Siegel des diamantenen Geistes und Höllenfeuerfackel beide Sets auf fünf Teile; fünf Teile Vermächtnis der Verborgenen geben einen dauerhaften Klon. Zum Leveln passt der [Tanz-der-Messer-Guide](/de/spiele/rogue-dance-of-knives-leveling-s16).
 
 ## Häufige Fehler
 
 - In kritische Affixe investieren.
-- Concealment verbrauchen, während der Klon abklingt.
-- Am Einzelziel bei Dance of Knives bleiben: Flurry trifft härter.
+- Verschleierung verbrauchen, während der Klon abklingt.
+- Am Einzelziel bei Tanz der Messer bleiben: Klingensturm trifft härter.
 
 ## Offizielle Patchnotes
 

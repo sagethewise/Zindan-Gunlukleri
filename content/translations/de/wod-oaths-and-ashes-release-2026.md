@@ -2,7 +2,7 @@ Vampire: The Masquerade — Oaths & Ashes erschien am 10. November als Visual No
 
 ## Zwei Perspektiven
 
-Camarilla-Agentin Alice trifft auf den Thin-Blood Lenz. Ihr zerbrechliches Bündnis wird im Machtkampf fünf verschiedener Vampirfraktionen auf die Probe gestellt.
+Camarilla-Agentin Alice trifft auf den Dünnblütigen Lenz. Ihr zerbrechliches Bündnis wird im Machtkampf fünf verschiedener Vampirfraktionen auf die Probe gestellt.
 
 Die von V5 beeinflusste Geschichte bietet übernatürliche Fähigkeiten, Dialogentscheidungen sowie Hunger- und Maskerade-Management. Ein neuer Einstieg für Fans erzählerischer Spiele.
 

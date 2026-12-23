@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Golem-Nekromant steckt alles in einen einzigen Riesen. **Gravebloom** macht den Golem zur Darkness-Fertigkeit, **Mace of King Leoric** und das Desecration-Set machen ihn zur Hauptschadensquelle. Statt einer Armee lenkst du nur einen Körper, das bleibt übersichtlich.
+Der Golem-Nekromant steckt alles in einen einzigen Riesen. **Grabesblüte** macht den Golem zur Dunkelheitsfertigkeit, **Streitkolben von König Leoric** und das Schändung-Set machen ihn zur Hauptschadensquelle. Statt einer Armee lenkst du nur einen Körper, das bleibt übersichtlich.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -14,74 +14,74 @@ Der Golem-Nekromant steckt alles in einen einzigen Riesen. **Gravebloom** macht 
 
 ## So funktioniert der Build
 
-Vier Teile ergänzen sich: **Mace of King Leoric** stärkt den Golem, **Bloodless Scream** friert Gegner durch Darkness-Schaden ein, **Blood Moon Breeches** tragen deine Flüche und **Lidless Wall** vervielfacht Bone Storm. Bone Storm gibt außerdem Critical Strike Chance und Schutz und ist so wichtig wie der Golem. Desecration erzeugt Leichen nur beim Basis-Einsatz einer Ultimate, also nutze Bone Storm, sobald er bereit ist.
+Vier Teile ergänzen sich: **Streitkolben von König Leoric** stärkt den Golem, **Blutloser Schrei** friert Gegner durch Dunkelheitsschaden ein, **Blutmondbeinlinge** tragen deine Flüche und **Lidlose Wand** vervielfacht Knochensturm. Knochensturm gibt außerdem kritische Trefferchance und Schutz und ist so wichtig wie der Golem. Schändung erzeugt Leichen nur beim Basis-Einsatz einer ultimativen Fertigkeit, also nutze Knochensturm, sobald er bereit ist.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Skeleton Warrior** | 15 | Litany of Death, Healing, Vulnerable |
-| **Bone Storm** | 15 | Roll the Bones, Damage Reduction, Barrier |
-| **Golem** | 15 | Gravebloom, Damage Bonus, Resolve, Overpower, or Ferocity |
-| **Sever** | 1 | Inexorable Reaper, Cost Reduction, Crowd Control and Corpse Generation |
-| **Bone Prison** | 1 | Plunging Darkness, Vulnerable, Cooldown Reduction |
-| **Corpse Tendrils** | 1 | Jaws of Death, Critical Strike Chance, Vulnerable |
+| **Skelettkrieger** | 15 | Litany of Death, Heilung, Verwundbar |
+| **Knochensturm** | 15 | Rollende Knochen, Schadensreduktion, Barriere |
+| **Golem** | 15 | Grabesblüte, Schadensbonus, Entschlossenheit, Überwältigen oder Wildheit |
+| **Schnitter** | 1 | Aspekt des Ewigschnitters, Kostenreduktion, Kontrollverlust und Leichenerzeugung |
+| **Knochengefängnis** | 1 | Plunging Darkness, Verwundbar, Abklingzeitreduktion |
+| **Leichenranken** | 1 | Jaws of Death, Kritische Trefferchance, Verwundbar |
 
-**Book of the Dead:** Sacrifice für Skirmishers und Bone-Magier; der Iron Golem bleibt aktiv. **Fertigkeiten außerhalb der Leiste (Rang):** Decrepify 10 (Life Tap), Iron Maiden 1 (Blood Maiden).
+**Buch der Toten:** Opferung für Plänkler und Knochenmagier; der Eisengolem bleibt aktiv. **Fertigkeiten außerhalb der Leiste (Rang):** Altern 10 (Aderlass), Eiserne Jungfrau 1 (Blutjungfrau).
 
 ## Rotation
 
-1. Starte Bone Storm.
-2. Zieh Gegner mit Corpse Tendrils heran.
-3. Schick Golem und Skeleton Warriors in die Gruppe.
-4. Nutze Bone Prison, sobald es bereit ist.
-5. Mit Sever zur nächsten Gruppe.
+1. Starte Knochensturm.
+2. Zieh Gegner mit Leichenranken heran.
+3. Schick Golem und Skelettkrieger in die Gruppe.
+4. Nutze Knochengefängnis, sobald es bereit ist.
+5. Mit Schnitter zur nächsten Gruppe.
 
-**Boss:** Schick den Golem auf den Boss und halte Bone Storm ohne Lücken aktiv.
+**Boss:** Schick den Golem auf den Boss und halte Knochensturm ohne Lücken aktiv.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | The Undercrown | Intelligence, Ranks to Minion Skills, Armor, Maximum Life | Maximum Life · 2× Grand Topaz |
-| **Brust** | Aspect of Disobedience | Intelligence, Ranks to Macabre Skills, Maximum Life, Armor | Maximum Life · Igni + Thul |
-| **Handschuhe** | Sacrificial Aspect | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Intelligence | Critical Strike Damage |
-| **Hose** | Blood Moon Breeches | Intelligence, Critical Strike Damage Multiplier, Maximum Life, Resistance to All Elements | Maximum Life · Nagu + Que |
-| **Stiefel** | Aspect of the Void | Intelligence, Maximum Life, Armor, Movement Speed | Movement Speed |
-| **Amulett** | Aspect of Reanimation | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Cooldown Reduction, Intelligence | Cooldown Reduction · Grand Ruby |
-| **Ring 1** | Hellbent Commander Aspect | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Cooldown Reduction, Intelligence | Cooldown Reduction · Grand Topaz |
-| **Ring 2** | Aspect of Gloom | Intelligence, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Cooldown Reduction | Cooldown Reduction · Grand Emerald |
-| **Waffe** | Mace of King Leoric | Weapon Damage, Ranks to Golem, Critical Strike Damage Multiplier, Intelligence | Critical Strike Chance · Grand Amethyst + Grand Skull |
-| **Nebenhand** | Lidless Wall | Intelligence, Critical Strike Chance, Damage Reduction, Cooldown Reduction | Critical Strike Chance · Grand Topaz |
+| **Helm** | Die Unterkrone | Intelligenz, Ranks to Diener Fertigkeiten, Rüstung, Maximales Leben | Maximales Leben · 2× Großer Topas |
+| **Brust** | Aspect of Disobedience | Intelligenz, Ranks to Macabre Fertigkeiten, Maximales Leben, Rüstung | Maximales Leben · Igni + Thul |
+| **Handschuhe** | Aspekt des Opfers | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Intelligenz | Kritischer Trefferschaden |
+| **Hose** | Blutmondbeinlinge | Intelligenz, Kritischer Trefferschaden-Multiplikator, Maximales Leben, Widerstand gegen alle Schadensarten | Maximales Leben · Nagu + Que |
+| **Stiefel** | Aspect of the Void | Intelligenz, Maximales Leben, Rüstung, Bewegungsgeschwindigkeit | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspekt der Reanimation | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion, Intelligenz | Abklingzeitreduktion · Großer Rubin |
+| **Ring 1** | Aspekt „Versessener Kommandant“ | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion, Intelligenz | Abklingzeitreduktion · Großer Topas |
+| **Ring 2** | Aspekt der Schwermut | Intelligenz, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion | Abklingzeitreduktion · Großer Smaragd |
+| **Waffe** | Streitkolben von König Leoric | Waffenschaden, Ränge für Golem, Kritischer Trefferschaden-Multiplikator, Intelligenz | Kritische Trefferchance · Großer Amethyst + Großer Schädel |
+| **Nebenhand** | Lidlose Wand | Intelligenz, Kritische Trefferchance, Schadensreduktion, Abklingzeitreduktion | Kritische Trefferchance · Großer Topas |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Exploiter’s Aspect.
+**Transfigurieren:** Amulett: Ausbeutender Aspekt.
 
-**Horadric-Affixe:** Amulett, Ring 1: +1 Radament’s Desecration; Ring 2: +1 Peace of the Black Shroud.
+**Horadrische Affixe:** Amulett, Ring 1: +1 Radaments Schändung; Ring 2: +1 Frieden des Schwarzen Schleiers.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 2× Radament’s Desecration, 2× Peace of the Black Shroud und Bloodless Scream, Hellfire Torch. Set-Teile inklusive Horadric-Schmuck: **Radament’s Desecration: 4**; **Peace of the Black Shroud: 3**. Endziel ist, mit Seal of the Diamond Mind beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Seal vervollständigst du zuerst fünf Teile des Hauptsets.
+In das Siegel kommen diese Zauber: 2× Radaments Schändung, 2× Frieden des Schwarzen Schleiers und Blutloser Schrei, Höllenfeuerfackel. Set-Teile inklusive horadrischem Schmuck: **Radaments Schändung: 4**; **Frieden des Schwarzen Schleiers: 3**. Endziel ist, mit Siegel des diamantenen Geistes beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Siegel vervollständigst du zuerst fünf Teile des Hauptsets.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Igni + Thul** | Offering entsteht durch: eine Nicht-Basic-Fertigkeit nach kurzer Pause. Beim Auslösen gilt: Frost Nova friert Gegner ein und macht sie Vulnerable. |
-| **Nagu + Que** | Offering entsteht durch: das Halten aktiver Summons. Beim Auslösen gilt: Earthen Bulwark gibt eine Barriere. |
+| **Igni + Thul** | Opfergabe entsteht durch: eine Nicht-Basisfertigkeit nach kurzer Pause. Beim Auslösen gilt: Frostnova friert Gegner ein und macht sie verwundbar. |
+| **Nagu + Que** | Opfergabe entsteht durch: das Halten aktiver Herbeirufungen. Beim Auslösen gilt: Irdenes Bollwerk gibt eine Barriere. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Essence |
-| 2 | Hulking Monstrosity | Abyssal |
-| 3 | Frailty | Golem |
-| 4 | Cult Leader | Deadraiser |
-| 5 | Wither | Amplify |
+| 1 | Starttafel | Essenz |
+| 2 | Hünenhafte Monstrosität | Abyssal |
+| 3 | Gebrechlichkeit | Golem |
+| 4 | Kultanführer | Totenbeleber |
+| 5 | Verkümmern | Amplify |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
@@ -89,13 +89,13 @@ Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe K
 
 ## Nächster Schritt
 
-Wer eine Armee will, wechselt zu [Minion](/de/spiele/necromancer-minion-endgame-s16). Zum Leveln passt [der Diener-Guide](/de/spiele/necromancer-minion-leveling-s16).
+Wer eine Armee will, wechselt zu [Diener](/de/spiele/necromancer-minion-endgame-s16). Zum Leveln passt [der Diener-Guide](/de/spiele/necromancer-minion-leveling-s16).
 
 ## Häufige Fehler
 
-- Ohne Mace of King Leoric beginnen.
-- Bone Storm nur für Bosse aufheben.
-- Sever für Schaden nutzen: Es dient Bewegung und Leichen.
+- Ohne Streitkolben von König Leoric beginnen.
+- Knochensturm nur für Bosse aufheben.
+- Schnitter für Schaden nutzen: Es dient Bewegung und Leichen.
 
 ## Offizielle Patchnotes
 

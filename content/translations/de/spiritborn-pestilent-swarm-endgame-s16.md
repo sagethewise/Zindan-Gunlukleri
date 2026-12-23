@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Pestilent-Swarm-Geistgeborene schlägt nicht einzeln zu, sondern trägt eine Giftwolke um sich. **Counterattack of the Swarm** erzeugt den Schwarm fortlaufend, während du mit Rushing Claw und Evade über die Karte jagst. Gut für schnelles Farmen mit wenig Zielen.
+Der Pestilent-Swarm-Geistgeborene schlägt nicht einzeln zu, sondern trägt eine Giftwolke um sich. **Gegenangriff des Schwarms** erzeugt den Schwarm fortlaufend, während du mit Rasende Klaue und Entrinnen über die Karte jagst. Gut für schnelles Farmen mit wenig Zielen.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -10,81 +10,81 @@ Der Pestilent-Swarm-Geistgeborene schlägt nicht einzeln zu, sondern trägt eine
 |---|---|
 | Automatischer Schaden im Laufen | Schaden über Zeit, wenig Burst |
 | Sehr beweglich | Braucht 15 zusätzliche Ränge |
-| Robust durch Resolve | Benötigt Ring of Writhing Moon |
+| Robust durch Entschlossenheit | Benötigt Ring des windenden Mondes |
 
 ## So funktioniert der Build
 
-**Counterattack of the Swarm** erzeugt den Giftschwarm, **Ring of Writhing Moon** hält ihn am Leben. Der Schaden wächst mit deinen Resolve-Stapeln, darum suchst du auf Helm, Brust, Hose und Amulett den Temper **Maximum Resolve Stacks**.
+**Gegenangriff des Schwarms** erzeugt den Giftschwarm, **Ring des windenden Mondes** hält ihn am Leben. Der Schaden wächst mit deinen Stapeln Entschlossenheit, darum suchst du auf Helm, Brust, Hose und Amulett die Härtung **Maximale Entschlossenheitsstapel**.
 
-**Ziel:** mindestens **4 Ferocity**. Dafür brauchst du insgesamt **+15** Ränge aus Ravager, Gorilla, Eagle, Focus, Jaguar oder Incarnate; am leichtesten kommen sie von Charms, Stiefel und Amulett helfen mit. Wirke Scourge alle zehn Sekunden für das Set **Balazan’s Bite**. **Aspect of Kinetic Suppression** gehört per Transfigure auf das Amulett.
+**Ziel:** mindestens **4 Wildheit**. Dafür brauchst du insgesamt **+15** Ränge aus Verwüster, Gorilla, Adler, Focus, Jaguar oder Incarnate; am leichtesten kommen sie von Zaubern, Stiefel und Amulett helfen mit. Wirke Geißel alle zehn Sekunden für das Set **Balazans Biss**. **Aspect of Kinetic Suppression** gehört per Transfiguration auf das Amulett.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Toxic Skin** | 15 | Skuttle Bug, Healing |
-| **Counterattack** | 15 | Counterattack of the Swarm, Cooldown Reduction, Damage Bonus |
-| **Scourge** | 15 | Hive Mind, Weaken, Vulnerable |
-| **Ravager** | 12 | Flurry of Claws, Duration Increase, Ferocity Maximum |
-| **Rushing Claw** | 1 | Evolving Claws, Charge Increase, Incarnate Duration |
-| **The Devourer** | 1 | Spew Putrefaction, Poisoning Duration, Healing |
+| **Gifthaut** | 15 | Huschkäfer, Heilung |
+| **Gegenangriff** | 15 | Gegenangriff des Schwarms, Abklingzeitreduktion, Schadensbonus |
+| **Geißel** | 15 | Hive Mind, Schwächen, Verwundbar |
+| **Verwüster** | 12 | Flurry of Claws, Verlängerung der Effektdauer, Maximale Wildheit |
+| **Rasende Klaue** | 1 | Weiterentwickelte Klauen, Aufladungsgewinn, Incarnate Duration |
+| **Der Verschlinger** | 1 | Spew Putrefaction, Poisoning Duration, Heilung |
 
-**Spirit Hall:** Gorilla primär, Eagle sekundär. **Fertigkeiten außerhalb der Leiste (Rang):** Vortex 1 (1000 Year Storm), Concussive Stomp 1 (Debilitate).
+**Geisterhalle:** Gorilla primär, Adler sekundär. **Fertigkeiten außerhalb der Leiste (Rang):** Vortex 1 (1000 Year Storm), Erschütterndes Aufstampfen 1 (Debilitate).
 
 ## Rotation
 
-1. Halte The Devourer, Counterattack, Ravager und Toxic Skin aktiv.
-2. Wirke Scourge alle zehn Sekunden.
-3. Zieh mit Rushing Claw durch die Gruppen.
-4. Überbrücke Lücken mit Evade.
+1. Halte Der Verschlinger, Gegenangriff, Verwüster und Gifthaut aktiv.
+2. Wirke Geißel alle zehn Sekunden.
+3. Zieh mit Rasende Klaue durch die Gruppen.
+4. Überbrücke Lücken mit Entrinnen.
 5. Bleib in Bewegung, während das Gift wirkt.
 
-**Boss:** Der Schwarm trifft nur aus der Nähe; lauf kleine Kreise um den Boss und halte Resolve am Maximum.
+**Boss:** Der Schwarm trifft nur aus der Nähe; lauf kleine Kreise um den Boss und halte Entschlossenheit am Maximum.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Harmony of Ebewaka | Dexterity, Maximum Life, Cooldown Reduction, Resistance to All Elements | Maximum Resolve Stacks · Moni + Kry |
-| **Brust** | Aspect of Glynn’s Anvil | Dexterity, Maximum Life, Armor, Ranks to Counterattack | Maximum Resolve Stacks · Yul + Tzic |
-| **Handschuhe** | Writhing Aspect | Damage Over Time Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Dexterity | Damage Over Time |
-| **Hose** | Exploiter’s Aspect | Dexterity, Maximum Life, Armor, Ranks to Basic Skills | Maximum Resolve Stacks · 2× Grand Emerald |
-| **Stiefel** | Aspect of Apprehension | Maximum Life, Dexterity, Movement Speed, Ranks to Ravager | Movement Speed |
-| **Amulett** | Aspect of Supremacy | Damage Over Time Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Dexterity | Maximum Resolve Stacks · Grand Ruby |
-| **Ring 1** | Insatiable Aspect | Dexterity, All Damage Multiplier, Vulnerable Damage Multiplier, Damage Over Time Multiplier | Cooldown Reduction · Grand Emerald |
-| **Ring 2** | Aspect of Pestilence | Damage Over Time Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Dexterity | Cooldown Reduction · Grand Topaz |
-| **Waffe** | Aspect of Infestation | Maximum Life, All Damage Multiplier, Dexterity, Damage Over Time Multiplier | Damage Over Time · 2× Grand Emerald |
+| **Helm** | Harmonie von Ebeweka | Geschicklichkeit, Maximales Leben, Abklingzeitreduktion, Widerstand gegen alle Schadensarten | Maximale Entschlossenheitsstapel · Moni + Kry |
+| **Brust** | Aspekt von Glynns Amboss | Geschicklichkeit, Maximales Leben, Rüstung, Ränge für Gegenangriff | Maximale Entschlossenheitsstapel · Yul + Tzic |
+| **Handschuhe** | Immerwindender Aspekt | Multiplikator für Schaden über Zeit, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Geschicklichkeit | Schaden über Zeit |
+| **Hose** | Ausbeutender Aspekt | Geschicklichkeit, Maximales Leben, Rüstung, Ranks to Basic Fertigkeiten | Maximale Entschlossenheitsstapel · 2× Großer Smaragd |
+| **Stiefel** | Aspekt der fesselnden Furcht | Maximales Leben, Geschicklichkeit, Bewegungsgeschwindigkeit, Ränge für Verwüster | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspekt der Vorherrschaft | Multiplikator für Schaden über Zeit, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Geschicklichkeit | Maximale Entschlossenheitsstapel · Großer Rubin |
+| **Ring 1** | Insatiable Aspect | Geschicklichkeit, Multiplikator für jeglichen Schaden, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für Schaden über Zeit | Abklingzeitreduktion · Großer Smaragd |
+| **Ring 2** | Aspekt der Pestilenz | Multiplikator für Schaden über Zeit, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Geschicklichkeit | Abklingzeitreduktion · Großer Topas |
+| **Waffe** | Aspekt des Befalls | Maximales Leben, Multiplikator für jeglichen Schaden, Geschicklichkeit, Multiplikator für Schaden über Zeit | Schaden über Zeit · 2× Großer Smaragd |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Aspect of Kinetic Suppression.
+**Transfigurieren:** Amulett: Aspect of Kinetic Suppression.
 
-**Horadric-Affixe:** Amulett, Ring 1: +1 Kwatli’s Grace; Ring 2: +1 Balazan’s Bite.
+**Horadrische Affixe:** Amulett, Ring 1: +1 Kwatlis Gnade; Ring 2: +1 Balazans Biss.
 
-Zum schnellen Farmen kannst du Shattered Vow als Waffe testen, für hohe Stufen Arioc’s Needle als Charm.
+Zum schnellen Farmen kannst du Zerbrochener Schwur als Waffe testen, für hohe Stufen Ariocs Nadel als Zauber.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 2× Kwatli’s Grace, 2× Balazan’s Bite und Ring of Writhing Moon, Hellfire Torch. Set-Teile inklusive Horadric-Schmuck: **Kwatli’s Grace: 4**; **Balazan’s Bite: 3**. Endziel ist, mit Seal of the Diamond Mind beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Seal vervollständigst du zuerst fünf Teile des Hauptsets.
+In das Siegel kommen diese Zauber: 2× Kwatlis Gnade, 2× Balazans Biss und Ring des windenden Mondes, Höllenfeuerfackel. Set-Teile inklusive horadrischem Schmuck: **Kwatlis Gnade: 4**; **Balazans Biss: 3**. Endziel ist, mit Siegel des diamantenen Geistes beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Siegel vervollständigst du zuerst fünf Teile des Hauptsets.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Moni + Kry** | Offering entsteht durch: zwei Mobility- oder Macabre-Fertigkeiten. Beim Auslösen gilt: Vortex zieht Gegner zusammen. |
-| **Yul + Tzic** | Offering entsteht durch: Fertigkeiten mit Abklingzeit. Beim Auslösen gilt: Concussive Stomp wirft Gegner nieder. |
+| **Moni + Kry** | Opfergabe entsteht durch: zwei Mobilitäts- oder Makabre Fertigkeiten. Beim Auslösen gilt: Vortex zieht Gegner zusammen. |
+| **Yul + Tzic** | Opfergabe entsteht durch: Fertigkeiten mit Abklingzeit. Beim Auslösen gilt: Erschütterndes Aufstampfen wirft Gegner nieder. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Menagerist |
-| 2 | Revealing | Canny |
-| 3 | Drive | Bane |
-| 4 | Convergence | Colossal |
-| 5 | Prodigy’s Tempo | Consumption |
+| 1 | Starttafel | Menagerist |
+| 2 | Offenbarend | Besonnen |
+| 3 | Antrieb | Verderben |
+| 4 | Konvergenz | Kolossal |
+| 5 | Tempo des Wunderkinds | Consumption |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
@@ -92,13 +92,13 @@ Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe K
 
 ## Nächster Schritt
 
-Deine Kwatli-Teile passen auch zu [Razor Wings](/de/spiele/spiritborn-razor-wings-endgame-s16). Weiter im Tower kommst du mit [Evade](/de/spiele/spiritborn-evade-endgame-s16); zum Leveln passt [Stinger](/de/spiele/spiritborn-stinger-leveling-s16).
+Deine Kwatli-Teile passen auch zu [Schneidschwingen](/de/spiele/spiritborn-razor-wings-endgame-s16). Weiter im Turm kommst du mit [Entrinnen](/de/spiele/spiritborn-evade-endgame-s16); zum Leveln passt [Stachel](/de/spiele/spiritborn-stinger-leveling-s16).
 
 ## Häufige Fehler
 
 - In kritische Affixe investieren: Das hier ist Schaden über Zeit.
-- Scourge vergessen.
-- Vor 4 Ferocity umsteigen.
+- Geißel vergessen.
+- Vor 4 Wildheit umsteigen.
 
 ## Offizielle Patchnotes
 

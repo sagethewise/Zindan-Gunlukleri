@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "./i18n";
 import {tagLabel} from "./tag-translations";
+import {articleSearchTitle} from "./search-titles";
 import type { Post } from "./types";
 
 export const SITE_URL = "https://zindangunlukleri.com";
@@ -51,14 +52,14 @@ const articleSeoTitles: Record<string, Record<Locale, string>> = {
   "dnd-herbarium-december-2026": {"tr":"D&D Herbarium: Doğa temalı maceralar","en":"D&D Herbarium: Nature-themed adventures","de":"D&D Herbarium: Naturbezogene Abenteuer"},
   "dnd-warlord-player-pack-december-2026": {"tr":"D&D 5e: Warlord Player Pack","en":"D&D 5e: Warlord Player Pack","de":"D&D 5e: Warlord Player Pack"},
   "dnd-wow-organized-play-november-2026": {"tr":"World of Warcraft, D&D Organized Play’de","en":"World of Warcraft joins D&D Organized Play","de":"World of Warcraft im D&D Organized Play"},
-  "druid-lightning-storm-claw-leveling-s16": {"tr":"Diablo IV S16: Lightning Storm Claw Druid Leveling","en":"Diablo IV S16: Lightning Storm Claw Druid Leveling","de":"Diablo IV S16: Lightning Storm Claw Druide Leveling"},
-  "eso-december-2026-events-collectibles": {"tr":"ESO Aralık 2026: New Life ve koleksiyonlar","en":"ESO December 2026: New Life and collectibles","de":"ESO Dezember 2026: New Life und Sammlerstücke"},
+  "druid-lightning-storm-claw-leveling-s16": {"tr":"Diablo IV S16: Lightning Storm Claw Druid Leveling","en":"Diablo IV S16: Lightning Storm Claw Druid Leveling","de":"Gewittersturm und Klaue: Druiden-Leveling, Diablo 4 S16"},
+  "eso-december-2026-events-collectibles": {"tr":"ESO New Life Festival 2026 ve Aralık Crown Store","en":"ESO New Life Festival 2026 and December Crown Store","de":"ESO Neujahrsfest 2026 und Kronen-Shop im Dezember"},
   "eso-winterhold-season-three-2027": {"tr":"ESO 2027: Winterhold ve Skyrim’in geçmişi","en":"ESO 2027: Winterhold and Skyrim’s past","de":"ESO 2027: Winterhold und Skyrims Vergangenheit"},
   "mtg-arena-november-30-2026-news": {"tr":"MTG Arena: Discord ve Aralık etkinlikleri","en":"MTG Arena: Discord and December events","de":"MTG Arena: Discord und Dezember-Events"},
   "mtg-making-magic-joy-of-others-2026": {"tr":"Making Magic: Çok oyunculu oyun tasarımı","en":"Making Magic: Multiplayer game design","de":"Making Magic: Mehrspieler-Design"},
   "poe2-full-release-death-recap-2026": {"tr":"Path of Exile 2: Tam sürümde Death Recap","en":"Path of Exile 2: Death Recap at full release","de":"Path of Exile 2: Death Recap zum Vollrelease"},
-  "sorcerer-static-field-blizzard-leveling-s16": {"tr":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","en":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","de":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling"},
-  "spiritborn-quill-volley-endgame": {"tr":"Spiritborn Quill Volley: Endgame ve Paragon","en":"Spiritborn Quill Volley: Endgame and Paragon","de":"Spiritborn Quill Volley: Endgame und Paragon"},
+  "sorcerer-static-field-blizzard-leveling-s16": {"tr":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","en":"Diablo IV S16: Static Field Blizzard Sorcerer Leveling","de":"Statisches Feld: Zauberer-Leveling, Diablo 4 S16"},
+  "spiritborn-quill-volley-endgame": {"tr":"Spiritborn Quill Volley: Endgame ve Paragon","en":"Spiritborn Quill Volley: Endgame and Paragon","de":"Stachelsalve (Quill Volley): Endgame und Paragon"},
   "warcraft-2028-2029-roadmap-gossip": {"tr":"Warcraft 2028–2029: RTS ve Arthas RPG söylentileri","en":"Warcraft 2028–2029: RTS and Arthas RPG rumors","de":"Warcraft 2028–2029: RTS- und Arthas-RPG-Gerüchte"},
   "wod-oaths-and-ashes-release-2026": {"tr":"Oaths & Ashes: Berlin’de iki vampir","en":"Oaths & Ashes: Two vampires in Berlin","de":"Oaths & Ashes: Zwei Vampire in Berlin"},
   "wod-tribes-of-gaia-courts-of-the-damned-2026": {"tr":"Tribes of Gaia ve Courts of the Damned: Basılı sürüm","en":"Tribes of Gaia and Courts of the Damned in print","de":"Tribes of Gaia und Courts of the Damned: Print"},
@@ -80,12 +81,29 @@ const articleSeoTitles: Record<string, Record<Locale, string>> = {
   "wow-new-executive-producer-ion-hazzikostas-2026": {"tr":"WoW: Ion Hazzikostas yeni executive producer","en":"WoW: Ion Hazzikostas becomes executive producer","de":"WoW: Ion Hazzikostas wird ausführender Produzent"},
 };
 
+/** German build titles carry the official and the English skill name, so they
+ * outgrow the search title limit. Keep build, class and purpose instead. */
+export function germanBuildSearchTitle(title: string): string {
+  const [, className, build, purpose] = title.match(/^Diablo IV Saison (?:\d+): (.+?)-Build (.+) – (Endgame|Leveling)/) ?? [];
+  if (!build || title.length <= 60) return title;
+  const season = title.match(/Saison (\d+)/)![1];
+  const options = [build, build.replace(/ \([^)]*\)/g, "")].flatMap(name => [
+    `${name}: ${className}-Build ${purpose}, Diablo 4 S${season}`,
+    `${name}: ${className}-${purpose}, Diablo 4 S${season}`,
+    `${name}: ${className}-${purpose}, Diablo 4`,
+  ]);
+  return options.find(option => option.length <= 60) ?? title;
+}
+
 export function searchTitle(title: string): string {
   const clean = title.replace(/\s+/g, " ").trim();
   if (clean === SITE_NAME || clean === HOME_TITLE) return clean;
   const branded = `${clean} | ${SITE_NAME}`;
   if (branded.length <= 60) return branded;
   if (clean.length <= 60) return clean;
+  // A long page name matters more than the world name behind it.
+  const world = clean.lastIndexOf(" | ");
+  if (world > 0) return searchTitle(clean.slice(0, world));
   // Fallback for future content; editorial overrides are preferred.
   const prefix = clean.slice(0, 59);
   const lastSpace = prefix.lastIndexOf(" ");
@@ -112,7 +130,7 @@ export function articleMetadata(args: PageSeo & { post: Post; authorPath: string
   const dates = articleDates(args.post.metadata);
   return {
     ...base,
-    title: searchTitle(articleSeoTitles[args.post.slug]?.[args.locale] ?? args.title),
+    title: searchTitle(articleSeoTitles[args.post.slug]?.[args.locale] ?? articleSearchTitle(args.post.slug, args.locale, args.title) ?? (args.locale === "de" ? germanBuildSearchTitle(args.title) : args.title)),
     authors: [{ name: SITE_NAME, url: absoluteUrl(args.authorPath) }],
     openGraph: {
       type: "article", siteName: SITE_NAME, title: args.title, description: args.description,
@@ -149,7 +167,7 @@ export function articleSchema({ post, title, description, locale, path, breadcru
         author: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL }, publisher: { "@id": `${SITE_URL}/#organization` },
         image: [absoluteUrl(post.metadata.coverImage || SOCIAL_IMAGE)],
         articleSection: post.metadata.category,
-        ...(post.metadata.tags?.length ? { keywords: [...new Set(post.metadata.tags.map(tag=>tagLabel(tag,locale)))] } : {}),
+        ...(post.metadata.tags?.length ? { keywords: [...new Set(post.metadata.tags.map(tag=>tagLabel(tag,locale,post.metadata.tags)))] } : {}),
         ...(dates.published ? { datePublished: dates.published } : {}),
         ...(dates.modified ? { dateModified: dates.modified } : {}),
       },

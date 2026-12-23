@@ -31,6 +31,7 @@ import {useState,useEffect,useRef,useId,useLayoutEffect,useCallback} from "react
 import {createPortal} from "react-dom";
 import Image from "next/image";
 import Link from "next/link";
+import AllPages from "./AllPages";
 import {Users,Tv,Clapperboard,Compass,Newspaper,ScrollText,BookOpen,Film,Gamepad2,Search,ArrowUpRight,ArrowRight,Castle,Shield,Crown,Map,UsersRound,BookOpenCheck,Route,TreePine,Flame,Swords,Landmark} from "lucide-react";
 import Discover from "./DuneDiscover";
 import type {Locale} from "@/lib/i18n";
@@ -129,6 +130,7 @@ export default function DuneTabs({locale,labels,keysList,rows,star=false,guide,c
 
  {!matches.length&&<div className="dd-empty">{t("Eşleşen içerik bulunamadı.","No matches.","Keine Treffer.")}</div>}
  </>}
+ <AllPages locale={locale} items={[...characterCards,...rows].map(({href,title})=>({href,title}))}/>
  </section>
 }
 function GuideDiscover({rows,labels,keysList,locale,view=""}:{guide:{name:string;intro:string};rows:Row[];labels:string[];keysList:string[];locale:Locale;view?:string}){

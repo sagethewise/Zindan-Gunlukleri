@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Rapid-Fire-Schurke ist ein Schatten-Build aus der Distanz. Mit Pfeilsalven lädst du Ziele mit **Shadow Imbuement** auf und gleitest dann mit Dash oder Evade hindurch. Er ist sicherer als die Nahkampf-Schurken, aber kein Build zum Stillstehen.
+Der Schnellfeuer-Jäger ist ein Schatten-Build aus der Distanz. Mit Pfeilsalven lädst du Ziele mit **Schatteninfusion** auf und gleitest dann mit Preschen oder Entrinnen hindurch. Er ist sicherer als die Nahkampf-Jäger, aber kein Build zum Stillstehen.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -9,78 +9,78 @@ Der Rapid-Fire-Schurke ist ein Schatten-Build aus der Distanz. Mit Pfeilsalven l
 | Stärken | Schwächen |
 |---|---|
 | Distanz und stark gegen Einzelziele | Braucht zwei Sets zugleich |
-| Robust durch Dark Shroud | Verpasster Stealth-Rhythmus kostet Schaden |
-| Nutzt alle Imbuements | Langsam gegen verstreute Gruppen |
+| Robust durch Dunkler Schleier | Verpasster Verstohlenheit-Rhythmus kostet Schaden |
+| Nutzt alle Infusionen | Langsam gegen verstreute Gruppen |
 
 ## So funktioniert der Build
 
-Rapid Fire trägt mit jedem Pfeil Shadow Imbuement auf, und **Dark Dance** greift, sobald du mit Dash oder Evade durch einen aufgeladenen Gegner gleitest. Der Ablauf lautet also: schießen, dann hindurch. Der Bonus von **Legacy of the Sightless** hängt an Stealth und hält nur kurz: Dash (Primer) und Smoke Grenade (Silhouette) erneuern ihn etwa alle sechs Sekunden. **Spellbound Steel** bringt die übrigen Imbuements ein, ohne einen Leistenplatz zu belegen.
+Schnellfeuer trägt mit jedem Pfeil Schatteninfusion auf, und **Dunkler Tanz** greift, sobald du mit Preschen oder Entrinnen durch einen aufgeladenen Gegner gleitest. Der Ablauf lautet also: schießen, dann hindurch. Der Bonus von **Vermächtnis der Verborgenen** hängt an Verstohlenheit und hält nur kurz: Preschen (Primer) und Rauchgranate (Silhouette) erneuern ihn etwa alle sechs Sekunden. **Verzauberter Stahl** bringt die übrigen Infusionen ein, ohne einen Leistenplatz zu belegen.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Shadow Imbuement** | 15 | Dark Dance |
-| **Dark Shroud** | 15 | Shadow Dancer, Critical Strike, Consume Chance |
-| **Rapid Fire** | 15 | Breakneck Quiver, Energy Gain, Additional Projectiles |
-| **Shadow Clone** | 14 | Relentless, Unstoppable, Cooldown |
-| **Dash** | 1 | Primer, Critical Strike Chance, Charges and Cooldown Reduction |
-| **Smoke Grenade** | 1 | Silhouette, Increased Duration and Damage, Charge or Energy Cost Reduction |
+| **Schatteninfusion** | 15 | Dunkler Tanz |
+| **Dunkler Schleier** | 15 | Shadow Dancer, Kritischer Treffer, Consume Chance |
+| **Schnellfeuer** | 15 | Rasender Köcher, Energiegewinn, Zusätzliche Projektile |
+| **Schattenklon** | 14 | Erbarmungslos, Unaufhaltsam, Abklingzeit |
+| **Preschen** | 1 | Primer, Kritische Trefferchance, Aufladungen und Abklingzeitreduktion |
+| **Rauchgranate** | 1 | Silhouette, Erhöhte Dauer und erhöhter Schaden, Aufladung oder Energiekostenreduktion |
 
-**Spezialisierung:** Preparation. **Fertigkeiten außerhalb der Leiste (Rang):** Concealment 1 (Calculation), Cold Imbuement 1 (Buffered Battery), Poison Imbuement 1 (Sapper).
+**Spezialisierung:** Vorbereitung. **Fertigkeiten außerhalb der Leiste (Rang):** Verschleierung 1 (Calculation), Kälteinfusion 1 (Buffered Battery), Giftinfusion 1 (Sapper).
 
 ## Rotation
 
-1. Halte Shadow Imbuement und Dark Shroud aktiv.
-2. Geh mit Dash oder Smoke Grenade in Stealth und starte den Sightless-Bonus.
-3. Rufe Shadow Clone, sobald er bereit ist.
-4. Lade das Ziel mit Rapid Fire auf.
-5. Gleite mit Dash oder Evade hindurch und schieß weiter.
+1. Halte Schatteninfusion und Dunkler Schleier aktiv.
+2. Geh mit Preschen oder Rauchgranate in Verstohlenheit und starte den Verborgenen-Bonus.
+3. Rufe Schattenklon, sobald er bereit ist.
+4. Lade das Ziel mit Schnellfeuer auf.
+5. Gleite mit Preschen oder Entrinnen hindurch und schieß weiter.
 
-**Boss:** Lass genug Platz, um von einer Seite des Bosses zur anderen zu gleiten; an der Wand löst Dark Dance nicht aus.
+**Boss:** Lass genug Platz, um von einer Seite des Bosses zur anderen zu gleiten; an der Wand löst Dunkler Tanz nicht aus.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Crown of Lucion | Dexterity, Resource Cost Reduction, Maximum Life, Ranks to Imbuement Skills | Maximum Life · Cir + Gar |
-| **Brust** | Aspect of Debilitating Toxins | Dexterity, Maximum Life, Armor, Resistance to All Elements | Maximum Life · Igni + Mot |
-| **Handschuhe** | Fists of Fate | Dexterity, Lucky Hit Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Critical Strike Damage |
-| **Hose** | Shrouded Gift | Dexterity, Movement Speed, Maximum Life, Armor | Maximum Life · 2× Grand Emerald |
-| **Stiefel** | Assassin’s Stride | Dexterity, Ranks to Shadow Imbuement, Attacks Reduce Evade’s Cooldown, Resistance to All Elements | Movement Speed |
-| **Amulett** | Aspect of Malice | Critical Strike Damage Multiplier, All Damage Multiplier, Vulnerable Damage Multiplier, Dexterity | Lucky Hit: Primary Resource · Grand Diamond |
-| **Ring 1** | Toxic Alchemist’s Aspect | Dexterity, Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Cooldown Reduction · Grand Diamond |
-| **Ring 2** | Conceited Aspect | Dexterity, Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Cooldown Reduction · Grand Diamond |
-| **Fernkampfwaffe** | Crushing Aspect | Dexterity, Maximum Life, All Damage Multiplier, Critical Strike Damage Multiplier | Critical Strike Chance · 2× Grand Sapphire |
-| **Einhandwaffe 1** | Etna’s Lost Dagger | Dexterity, Ranks to Imbuement Skills, Critical Strike Damage Multiplier, All Damage Multiplier | Critical Strike Chance · Grand Sapphire |
-| **Einhandwaffe 2** | Aspect of Imitated Imbuement | Critical Strike Damage Multiplier, All Damage Multiplier, Maximum Life, Dexterity | Critical Strike Chance · Grand Sapphire |
+| **Helm** | Krone von Lucion | Geschicklichkeit, Ressourcenkostenreduktion, Maximales Leben, Ranks to Infusion Fertigkeiten | Maximales Leben · Cir + Gar |
+| **Brust** | Aspect of Debilitating Toxins | Geschicklichkeit, Maximales Leben, Rüstung, Widerstand gegen alle Schadensarten | Maximales Leben · Igni + Mot |
+| **Handschuhe** | Fäuste des Schicksals | Geschicklichkeit, Glückstrefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Kritischer Trefferschaden |
+| **Hose** | Verhülltes Geschenk | Geschicklichkeit, Bewegungsgeschwindigkeit, Maximales Leben, Rüstung | Maximales Leben · 2× Großer Smaragd |
+| **Stiefel** | Gang des Assassinen | Geschicklichkeit, Ränge für Schatteninfusion, Angriffe verringern die Abklingzeit von Entrinnen, Widerstand gegen alle Schadensarten | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspect of Malice | Kritischer Trefferschaden-Multiplikator, Multiplikator für jeglichen Schaden, Schadensmultiplikator gegen verwundbare Ziele, Geschicklichkeit | Glückstreffer: Primärressource · Großer Diamant |
+| **Ring 1** | Toxic Alchemist's Aspect | Geschicklichkeit, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Abklingzeitreduktion · Großer Diamant |
+| **Ring 2** | Eitler Aspekt | Geschicklichkeit, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Abklingzeitreduktion · Großer Diamant |
+| **Fernkampfwaffe** | Crushing Aspect | Geschicklichkeit, Maximales Leben, Multiplikator für jeglichen Schaden, Kritischer Trefferschaden-Multiplikator | Kritische Trefferchance · 2× Großer Saphir |
+| **Einhandwaffe 1** | Etnas verlorener Dolch | Geschicklichkeit, Ranks to Infusion Fertigkeiten, Kritischer Trefferschaden-Multiplikator, Multiplikator für jeglichen Schaden | Kritische Trefferchance · Großer Saphir |
+| **Einhandwaffe 2** | Aspekt der imitierten Infusion | Kritischer Trefferschaden-Multiplikator, Multiplikator für jeglichen Schaden, Maximales Leben, Geschicklichkeit | Kritische Trefferchance · Großer Saphir |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Earthstriker’s Aspect.
+**Transfigurieren:** Amulett: Aspekt des Erdwüters.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 2× Spellbound Steel, 3× Legacy of the Sightless und Hellfire Torch.
+In das Siegel kommen diese Zauber: 2× Verzauberter Stahl, 3× Vermächtnis der Verborgenen und Höllenfeuerfackel.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Cir + Gar** | Offering entsteht durch: fünf Zauber. Beim Auslösen gilt: du erhältst bis zu 10 % Critical Strike Chance. |
-| **Igni + Mot** | Offering entsteht durch: eine Nicht-Basic-Fertigkeit nach kurzer Pause. Beim Auslösen gilt: du erhältst einen Dark-Shroud-Schatten, der Schaden senkt. |
+| **Cir + Gar** | Opfergabe entsteht durch: fünf Zauber. Beim Auslösen gilt: du erhältst bis zu 10 % kritische Trefferchance. |
+| **Igni + Mot** | Opfergabe entsteht durch: eine Nicht-Basisfertigkeit nach kurzer Pause. Beim Auslösen gilt: du erhältst einen Dunkler-Schleier-Schatten, der Schaden senkt. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Versatility |
-| 2 | Exploit Weakness | Nightstalker |
-| 3 | Eldritch Bounty | Efficacy |
+| 1 | Starttafel | Vielseitigkeit |
+| 2 | Schwäche ausnutzen | Nightstalker |
+| 3 | Unheimliches Kopfgeld | Effizienz |
 | 4 | Danse Macabre | Headhunter |
-| 5 | Cheap Shot | Canny |
+| 5 | Unter die Gürtellinie | Besonnen |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
@@ -88,12 +88,12 @@ Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe K
 
 ## Nächster Schritt
 
-Für hohe Tower-Stufen kommt [Rain of Arrows](/de/spiele/rogue-rain-of-arrows-endgame-s16) weiter und nutzt dieselben Sightless-Teile. Zum Leveln passt [Dance of Knives](/de/spiele/rogue-dance-of-knives-leveling-s16).
+Für hohe Turmstufen kommt [Pfeilhagel](/de/spiele/rogue-rain-of-arrows-endgame-s16) weiter und nutzt dieselben Verborgenen-Teile. Zum Leveln passt [Tanz der Messer](/de/spiele/rogue-dance-of-knives-leveling-s16).
 
 ## Häufige Fehler
 
 - Dauerfeuer, ohne durch das Ziel zu gleiten.
-- Dash nur zur Flucht aufheben.
+- Preschen nur zur Flucht aufheben.
 - Eines der beiden Sets unvollständig lassen.
 
 ## Offizielle Patchnotes

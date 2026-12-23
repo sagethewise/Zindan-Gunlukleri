@@ -19,12 +19,12 @@ export const dungeonTravelNotes:Record<string,LocalText>={
   "excavation-wetlands": [
     "Alliance: Lakeshire, Menethil Harbor, Ironforge. Horde: Orgrimmar, Hammerfall. Thelgen Rock yakınında yaklaşık 48, 56 bildiriliyor; kesin portal doğrulanmadı.",
     "Alliance: Lakeshire, Menethil Harbor, Ironforge. Horde: Orgrimmar, Hammerfall. Around 48, 56 near Thelgen Rock is reported; exact portal unverified.",
-    "Allianz: Lakeshire, Menethil Harbor, Ironforge. Horde: Orgrimmar, Hammerfall. Nahe Thelgen Rock etwa 48, 56 gemeldet; exaktes Portal unbestätigt."
+    "Allianz: Seenhain, Hafen von Menethil, Eisenschmiede. Horde: Orgrimmar, Hammerfall. Nahe Thelgenfelsen etwa 48, 56 gemeldet; exaktes Portal unbestätigt."
   ],
   "city-of-dalaran": [
     "Alliance: Stormwind ve Southshore; Horde: Undercity ve Tarren Mill. Giriş zincirini tamamla.",
     "Alliance: Stormwind and Southshore; Horde: Undercity and Tarren Mill. Complete access quests.",
-    "Allianz: Stormwind und Southshore; Horde: Undercity und Tarren Mill. Zugangskette abschließen."
+    "Allianz: Sturmwind und Süderstade; Horde: Unterstadt und Tarrens Mühle. Zugangskette abschließen."
   ],
   "drowned-city": [
     "Vile Reef civarında yaklaşık 21, 28; su altı yolculuğu için nefes süreni planla.",
@@ -34,12 +34,12 @@ export const dungeonTravelNotes:Record<string,LocalText>={
   "kroldok-stronghold": [
     "Riverglades ön görevlerini tamamla. Kalenin batı mağarası yaklaşık 37, 37.",
     "Finish Riverglades prerequisites. Western cave near 37, 37.",
-    "Vorquests in Riverglades abschließen. Westliche Höhle etwa 37, 37."
+    "Vorquests in den Flusslanden abschließen. Westliche Höhle etwa 37, 37."
   ],
   "alcaz-prison": [
     "Mathias Shaw (Stormwind) veya Eitrigg (Orgrimmar) ile görev zincirini kontrol et. Adadaki büyük binanın alt katı yaklaşık 75, 15.",
     "Check quest chains with Mathias Shaw (Stormwind) or Eitrigg (Orgrimmar). Basement of the large island building, around 75, 15.",
-    "Questketten bei Mathias Shaw (Stormwind) oder Eitrigg (Orgrimmar) prüfen. Keller des großen Inselgebäudes, etwa 75, 15."
+    "Questketten bei Mathias Shaw (Sturmwind) oder Eitrigg (Orgrimmar) prüfen. Keller des großen Inselgebäudes, etwa 75, 15."
   ],
   "blackmaw-hold": [
     "Ana görev için Timbermaw Neutral gerekir; bu genel giriş şartı olarak doğrulanmadı.",

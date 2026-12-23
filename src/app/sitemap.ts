@@ -6,6 +6,7 @@ import {localizedPath,locales,universePaths,type Section} from "@/lib/i18n";
 import {getAllPostsByType} from "@/lib/posts";
 import {getTranslatedContent} from "@/lib/translated-content";
 import {articleDates} from "@/lib/seo";
+import {dungeonPages,instancePath,raidPages} from "@/lib/instance-pages";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 import {categories,pairs} from "@/lib/universe-catalog";
 import {guide,worlds} from "@/lib/world-guide";
@@ -21,6 +22,10 @@ const sections:Section[]=["home","games","about","contact"];
 export const revalidate = 3600;
 export default function sitemap():MetadataRoute.Sitemap{
  const pages:MetadataRoute.Sitemap=sections.flatMap(section=>locales.map(locale=>({url:origin+localizedPath(locale,section),alternates:{languages:alternateUrls(locales,section)}})));
+ for(const [kind,slugs] of [["dungeon",dungeonPages.map(d=>d.id)],["raid",raidPages.map(r=>r.slug)]] as const)for(const slug of slugs){
+  const urls=Object.fromEntries(locales.map(l=>[l,origin+instancePath(l,kind,slug)]));
+  for(const l of locales)pages.push({url:urls[l],alternates:{languages:{...urls,"x-default":urls.tr}}});
+ }
  for(const l of locales)pages.push({url:origin+foreverAnalyticsPath(l),alternates:{languages:{...Object.fromEntries(locales.map(lang=>[lang,origin+foreverAnalyticsPath(lang)])),"x-default":origin+foreverAnalyticsPath("tr")}}});
  for(const h of allHubs)for(const l of locales)pages.push({url:origin+localizedPath(l,"games","hub/"+h.id),alternates:{languages:alternateUrls(locales,"games","hub/"+h.id)}});
  for(const p of getAllPostsByType("oyun")){

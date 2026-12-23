@@ -1,8 +1,8 @@
 Wer K'aresh nur als zerbrochene Landschaft betrachtet, übersieht leicht die Menschen, die dort einst lebten. Die bandagierten Gestalten der Astralen tragen die Folgen einer Katastrophe bis in die Gegenwart. The War Within kehrt in ihre verlorene Heimat zurück und verleiht einer kosmischen Bedrohung Warcrafts eine persönliche Dimension.
 
-Blizzards dreiteilige Hörnovelle The Doom of K'aresh, geschrieben von Adam Christopher, illustriert von Cynthia Sheppard und gelesen von Ray Porter, nähert sich dieser Vergangenheit aus der Sicht des Raumgängers. Sie verbindet Allerias Untersuchung der Bedrohung Azeroths mit dem Untergang seiner Heimat.
+Blizzards dreiteilige Hörnovelle „Das Unheil von K'aresh“, geschrieben von Adam Christopher, illustriert von Cynthia Sheppard und gelesen von Ray Porter, nähert sich dieser Vergangenheit aus der Sicht des Raumgängers. Sie verbindet Allerias Untersuchung der Bedrohung Azeroths mit dem Untergang seiner Heimat.
 
-**Spoilerwarnung:** Der Beitrag behandelt zentrale Themen der Novelle und die Kampagne Ghosts of K'aresh. Er ist eine eigenständige Einordnung und kein Ersatz für das Original.
+**Spoilerwarnung:** Der Beitrag behandelt zentrale Themen der Novelle und die Kampagne Geister von K'aresh. Er ist eine eigenständige Einordnung und kein Ersatz für das Original.
 
 ## Der Hilferuf einer Welt
 
@@ -24,7 +24,7 @@ Der Raumgänger ist für Alleria mehr als ein Lehrer der Leerenmagie. Der Verlus
 
 Doch das Überleben beweist nicht, dass jede Entscheidung eines Überlebenden richtig war. Die moralische Spannung der Novelle wirft Fragen nach den Grenzen des Opfers im Namen des Überlebens auf. Reicht Wissen, das aus einer Katastrophe hervorgegangen ist, aus, um die nächste zu verhindern?
 
-## Ghosts of K'aresh: Rückkehr in die Vergangenheit
+## Geister von K'aresh: Rückkehr in die Vergangenheit
 
 Im zweiten großen Update von The War Within folgt Alleria dem Ruf des Raumgängers nach K'aresh. Die Aktivitäten der Schattengarde und die drohende Rückkehr von Dimensius zeigen, dass der zerstörte Planet noch immer im Mittelpunkt eines aktuellen Konflikts steht. Azeroths Champions gehen ein vorübergehendes Zweckbündnis mit Xal'atath ein.
 
@@ -36,7 +36,7 @@ K'areshs Erbe zeigt, wie eine kosmische Katastrophe Kultur und Geschichte eines 
 
 Azeroths Verteidiger müssen aus dieser Vergangenheit lernen. Die Begegnung mit denselben kosmischen Kräften macht denselben Ausgang nicht unvermeidlich. Das Vergessen der Vergangenheit erhöht jedoch die Gefahr, ihre Fehler zu wiederholen.
 
-Alle drei Teile von The Doom of K'aresh bei Blizzard zu lesen oder anzuhören ist der beste Weg, den Bericht des Raumgängers selbst zu erleben.
+Alle drei Teile von „Das Unheil von K'aresh“ bei Blizzard zu lesen oder anzuhören ist der beste Weg, den Bericht des Raumgängers selbst zu erleben.
 
 ## In dieser Reihe
 
@@ -45,7 +45,7 @@ Alle drei Teile von The Doom of K'aresh bei Blizzard zu lesen oder anzuhören is
 
 ## Offizielle Blizzard-Quellen
 
-- [The Doom of K’aresh — official novella](https://news.blizzard.com/en-us/article/24213957/warcraft-audio-novella-the-doom-of-karesh)
-- [Ghosts of K’aresh](https://news.blizzard.com/en-us/article/24226730/the-war-within-ghosts-of-karesh-now-live)
+- [Das Unheil von K'aresh — offizielle Novelle](https://news.blizzard.com/en-us/article/24213957/warcraft-audio-novella-the-doom-of-karesh)
+- [Geister von K'aresh](https://news.blizzard.com/en-us/article/24226730/the-war-within-ghosts-of-karesh-now-live)
 - [Story recap](https://news.blizzard.com/en-us/article/24223575/watch-the-gamescom-2025-systems-download-panel-vod)
 - [The Warning](https://news.blizzard.com/en-us/article/24244442/the-warning-content-update-notes)

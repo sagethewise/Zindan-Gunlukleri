@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { localeFromPath, localizedPath } from "@/lib/i18n";
+import { legacyInstancePath } from "@/lib/instance-pages";
 // Exact legacy URLs reported by Search Console; never rewrite arbitrary numeric slugs.
 const legacyPaths: Record<string,string> = {
   "/de/spiele/wow-forever-road-to-eternity-blackthorne-december-2026-4": "/de/spiele/wow-forever-road-to-eternity-blackthorne-december-2026",
@@ -14,6 +15,13 @@ export function middleware(req: NextRequest) {
   if (Object.prototype.hasOwnProperty.call(legacyPaths,path)) {
     const url = req.nextUrl.clone();
     url.pathname = legacyPaths[path];
+    return NextResponse.redirect(url, 301);
+  }
+  const instance = legacyInstancePath(path, req.nextUrl.searchParams);
+  if (instance) {
+    const url = req.nextUrl.clone(), section = url.searchParams.get("section");
+    url.pathname = instance;
+    url.search = section ? "?section=" + encodeURIComponent(section) : "";
     return NextResponse.redirect(url, 301);
   }
   // Build Forge is temporarily unpublished on the public release branch.

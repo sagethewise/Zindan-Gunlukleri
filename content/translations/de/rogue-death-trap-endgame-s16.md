@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Death-Trap-Schurke wirkt eine Ultimate nach der anderen. Sind die Schwellen erreicht, geben **Beastfall Boots**, **Aspect of Aftermath** und **Preparation** Abklingzeit und Energie der Falle zurück. Darunter stockt der Build, darum ist er nichts für den ersten Tag auf Stufe 70.
+Der Todesfalle-Jäger wirkt eine ultimative Fertigkeit nach der anderen. Sind die Schwellen erreicht, geben **Bestienfall-Stiefel**, **Aspect of Aftermath** und **Vorbereitung** Abklingzeit und Energie der Falle zurück. Darunter stockt der Build, darum ist er nichts für den ersten Tag auf Stufe 70.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -9,86 +9,86 @@ Der Death-Trap-Schurke wirkt eine Ultimate nach der anderen. Sind die Schwellen 
 | Stärken | Schwächen |
 |---|---|
 | Sammelt und sprengt ganze Bildschirme | Alle drei Schwellen sind Pflicht |
-| Kein Leerlauf, sobald der Kreislauf läuft | Braucht viele Uniques |
-| Gut geschützt durch Sightless | Fallen brauchen einen Moment zum Scharfstellen |
+| Kein Leerlauf, sobald der Kreislauf läuft | Braucht viele einzigartige Gegenstände |
+| Gut geschützt durch Vermächtnis der Verborgenen | Fallen brauchen einen Moment zum Scharfstellen |
 
 ## So funktioniert der Build
 
 Der Kreislauf hängt an drei Zahlen:
 
-- **225 Maximum Energy.** Sea Lord’s Fine Gloves multiplizieren den Wert; mit perfektem Wert reichen 174 Energie (174 × 1,3 = 226).
-- **66,67 % Cooldown Reduction.** Die 45 Sekunden Abklingzeit von Death Trap sinken unter 15 Sekunden. Die Tafel Deadly Ambush liefert davon 6 %.
-- **25–40 Ränge in Death Trap.** Aspect of Aftermath gibt 200 Energie zurück, Beastfall Boots die übrigen 25. Mit perfektem Aftermath genügen 25 Ränge, mit dem schwächsten Wert brauchst du 40.
+- **225 maximale Energie.** Edle Handschuhe des Meeresfürsten multiplizieren den Wert; mit perfektem Wert reichen 174 Energie (174 × 1,3 = 226).
+- **66,67 % Abklingzeitreduktion.** Die 45 Sekunden Abklingzeit von Todesfalle sinken unter 15 Sekunden. Die Tafel Tödlicher Hinterhalt liefert davon 6 %.
+- **25–40 Ränge in Todesfalle.** Aspect of Aftermath gibt 200 Energie zurück, Bestienfall-Stiefel die übrigen 25. Mit perfektem Aftermath genügen 25 Ränge, mit dem schwächsten Wert brauchst du 40.
 
-Fehlende Ränge holst du über **Ranks to Trap Skills** auf den Charms.
+Fehlende Ränge holst du über **Ranks to Trap Fertigkeiten** auf den Zaubern.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Dark Shroud** | 15 | Shadow Dancer, Critical Strike, Consume Chance |
-| **Concealment** | 15 | Calculation |
-| **Smoke Grenade** | 15 | Silhouette, Increased Duration and Damage, Charge or Energy Cost Reduction |
-| **Death Trap** | 15 | Explosive Trigger, Resolve, Dodge |
-| **Dash** | 6 | Primer, Weaken, Charges and Cooldown Reduction |
-| **Shadow Step** | 1 | Artifice, Cooldown, Unstoppable |
+| **Dunkler Schleier** | 15 | Shadow Dancer, Kritischer Treffer, Consume Chance |
+| **Verschleierung** | 15 | Calculation |
+| **Rauchgranate** | 15 | Silhouette, Erhöhte Dauer und erhöhter Schaden, Aufladung oder Energiekostenreduktion |
+| **Todesfalle** | 15 | Explosive Trigger, Entschlossenheit, Ausweichen |
+| **Preschen** | 6 | Primer, Schwächen, Aufladungen und Abklingzeitreduktion |
+| **Schattenschritt** | 1 | Trick, Abklingzeit, Unaufhaltsam |
 
-**Spezialisierung:** Preparation.
+**Spezialisierung:** Vorbereitung.
 
 ## Rotation
 
-1. Halte Dark Shroud aktiv.
-2. Geh alle sechs Sekunden mit Dash, Concealment oder Smoke Grenade in Stealth, damit der Sightless-Bonus bleibt.
-3. Setze Death Trap mitten in die Gruppe.
+1. Halte Dunkler Schleier aktiv.
+2. Geh alle sechs Sekunden mit Preschen, Verschleierung oder Rauchgranate in Verstohlenheit, damit der Verborgenen-Bonus bleibt.
+3. Setze Todesfalle mitten in die Gruppe.
 4. Wirke die Falle sofort erneut, wenn die Abklingzeit zurückgesetzt ist.
-5. Mit Shadow Step und Dash zur nächsten Gruppe.
+5. Mit Schattenschritt und Preschen zur nächsten Gruppe.
 
-**Boss:** Bei Einzelzielen kommt die Falle direkt unter den Boss; erneuere Sightless oft mit Smoke Grenade.
+**Boss:** Bei Einzelzielen kommt die Falle direkt unter den Boss; erneuere Vermächtnis der Verborgenen oft mit Rauchgranate.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Harlequin Crest | Dexterity, Maximum Life, Cooldown Reduction, Maximum Resource | Maximum Life · Splinter of Anguish + Splinter of Pain |
-| **Brust** | Scoundrel’s Leathers | Dexterity, Ranks to Trap Skills, Maximum Life, Maximum Resource | Maximum Life · Zan + Vex |
-| **Handschuhe** | Sea Lord’s Fine Gloves | Dexterity, Attack Speed, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Traps Arm Faster |
-| **Hose** | Eyes in the Dark | Dexterity, Cooldown Reduction, Maximum Life, Resistance to All Elements | Maximum Life · Cir + Que |
-| **Stiefel** | Beastfall Boots | Dexterity, Maximum Resource, Maximum Life, Movement Speed | Movement Speed |
-| **Amulett** | Grenadier’s Aspect | Cooldown Reduction, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Dexterity | Cooldown Reduction · Grand Ruby |
-| **Ring 1** | Aspect of Aftermath | Cooldown Reduction, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Dexterity | Cooldown Reduction · Grand Emerald |
-| **Ring 2** | Trickster’s Aspect | Dexterity, Vulnerable Damage Multiplier, Critical Strike Damage Multiplier, Cooldown Reduction | Cooldown Reduction · Grand Topaz |
-| **Fernkampfwaffe** | Opportunist’s Aspect | Critical Strike Damage Multiplier, All Damage Multiplier, Dexterity, Maximum Life | Critical Strike Chance · 2× Grand Amethyst |
-| **Einhandwaffe 1** | Misericorde | All Damage Multiplier, Cooldown Reduction, Critical Strike Damage Multiplier, Dexterity | Critical Strike Chance · Grand Amethyst |
-| **Einhandwaffe 2** | Aspect of Artful Initiative | Maximum Life, Dexterity, Critical Strike Damage Multiplier, All Damage Multiplier | Critical Strike Chance · Grand Amethyst |
+| **Helm** | Harlekinskrone | Geschicklichkeit, Maximales Leben, Abklingzeitreduktion, Maximale Ressource | Maximales Leben · Splitter der Qual + Splitter des Schmerzes |
+| **Brust** | Leder des Gauners | Geschicklichkeit, Ranks to Trap Fertigkeiten, Maximales Leben, Maximale Ressource | Maximales Leben · Zan + Vex |
+| **Handschuhe** | Edle Handschuhe des Meeresfürsten | Geschicklichkeit, Angriffsgeschwindigkeit, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Fallen werden schneller scharf |
+| **Hose** | Augen in der Dunkelheit | Geschicklichkeit, Abklingzeitreduktion, Maximales Leben, Widerstand gegen alle Schadensarten | Maximales Leben · Cir + Que |
+| **Stiefel** | Bestienfall-Stiefel | Geschicklichkeit, Maximale Ressource, Maximales Leben, Bewegungsgeschwindigkeit | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspekt des Grenadiers | Abklingzeitreduktion, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Geschicklichkeit | Abklingzeitreduktion · Großer Rubin |
+| **Ring 1** | Aspect of Aftermath | Abklingzeitreduktion, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Geschicklichkeit | Abklingzeitreduktion · Großer Smaragd |
+| **Ring 2** | Aspekt „Täuschender“ | Geschicklichkeit, Schadensmultiplikator gegen verwundbare Ziele, Kritischer Trefferschaden-Multiplikator, Abklingzeitreduktion | Abklingzeitreduktion · Großer Topas |
+| **Fernkampfwaffe** | Opportunist's Aspect | Kritischer Trefferschaden-Multiplikator, Multiplikator für jeglichen Schaden, Geschicklichkeit, Maximales Leben | Kritische Trefferchance · 2× Großer Amethyst |
+| **Einhandwaffe 1** | Misericordia | Multiplikator für jeglichen Schaden, Abklingzeitreduktion, Kritischer Trefferschaden-Multiplikator, Geschicklichkeit | Kritische Trefferchance · Großer Amethyst |
+| **Einhandwaffe 2** | Aspekt der kunstvollen Initiative | Maximales Leben, Geschicklichkeit, Kritischer Trefferschaden-Multiplikator, Multiplikator für jeglichen Schaden | Kritische Trefferchance · Großer Amethyst |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Exploiter’s Aspect.
+**Transfigurieren:** Amulett: Ausbeutender Aspekt.
 
-**Horadric-Affixe:** Amulett: +1 Legacy of the Sightless; Ring 1, Ring 2: +1 Applied Alchemy.
+**Horadrische Affixe:** Amulett: +1 Vermächtnis der Verborgenen; Ring 1, Ring 2: +1 Angewandte Alchemie.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 2× Legacy of the Sightless, 2× Applied Alchemy und Hellfire Torch, Saboteur’s Signet. Set-Teile inklusive Horadric-Schmuck: **Legacy of the Sightless: 3**; **Applied Alchemy: 4**. Endziel ist, mit Seal of the Diamond Mind beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Seal vervollständigst du zuerst fünf Teile des Hauptsets.
+In das Siegel kommen diese Zauber: 2× Vermächtnis der Verborgenen, 2× Angewandte Alchemie und Höllenfeuerfackel, Siegel des Saboteurs. Set-Teile inklusive horadrischem Schmuck: **Vermächtnis der Verborgenen: 3**; **Angewandte Alchemie: 4**. Endziel ist, mit Siegel des diamantenen Geistes beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Siegel vervollständigst du zuerst fünf Teile des Hauptsets.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Zan + Vex** | Offering entsteht durch: eine Ultimate-Fertigkeit. Beim Auslösen gilt: alle Fertigkeiten erhalten 10 Sekunden +1 Rang. |
-| **Cir + Que** | Offering entsteht durch: fünf Zauber. Beim Auslösen gilt: Earthen Bulwark gibt eine Barriere. |
+| **Zan + Vex** | Opfergabe entsteht durch: eine ultimative Fertigkeit. Beim Auslösen gilt: alle Fertigkeiten erhalten 10 Sekunden +1 Rang. |
+| **Cir + Que** | Opfergabe entsteht durch: fünf Zauber. Beim Auslösen gilt: Irdenes Bollwerk gibt eine Barriere. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Explosive |
-| 2 | Deadly Ambush | Ambush |
-| 3 | Cheap Shot | Headhunter |
-| 4 | No Witnesses | Versatility |
-| 5 | Eldritch Bounty | Canny |
+| 1 | Starttafel | Explosiv |
+| 2 | Tödlicher Hinterhalt | Hinterhalt |
+| 3 | Unter die Gürtellinie | Headhunter |
+| 4 | Keine Zeugen | Vielseitigkeit |
+| 5 | Unheimliches Kopfgeld | Besonnen |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
@@ -96,13 +96,13 @@ Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe K
 
 ## Nächster Schritt
 
-Während du die Schwellen sammelst, farmst du mit [Shadow Dance of Knives](/de/spiele/rogue-shadow-dance-of-knives-endgame-s16). Denselben Kreislauf aus der Distanz bietet [Rain of Arrows](/de/spiele/rogue-rain-of-arrows-endgame-s16) mit denselben Beastfall Boots und Aftermath.
+Während du die Schwellen sammelst, farmst du mit [Schatten-Tanz-der-Messer](/de/spiele/rogue-shadow-dance-of-knives-endgame-s16). Denselben Kreislauf aus der Distanz bietet [Pfeilhagel](/de/spiele/rogue-rain-of-arrows-endgame-s16) mit denselben Bestienfall-Stiefel und Aftermath.
 
 ## Häufige Fehler
 
 - Umsteigen, obwohl eine Schwelle fehlt.
-- Den Temper Cooldown Reduction auf den Ringen auslassen.
-- Beastfall Boots für Movement Speed tauschen.
+- Die Härtung Abklingzeitreduktion auf den Ringen auslassen.
+- Bestienfall-Stiefel für Bewegungsgeschwindigkeit tauschen.
 
 ## Offizielle Patchnotes
 

@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Razor-Wings-Geistgeborene wirft seine Schwingen nicht weg, sondern lässt sie um sich kreisen. **Flock of Feathers** hält sie lange in der Luft, während du durch die Gruppe läufst. Ein beweglicher Build, der in Saison 16 viel Schaden dazugewonnen hat.
+Der Schneidschwingen-Geistgeborene wirft seine Schwingen nicht weg, sondern lässt sie um sich kreisen. **Federschwarm** hält sie lange in der Luft, während du durch die Gruppe läufst. Ein beweglicher Build, der in Saison 16 viel Schaden dazugewonnen hat.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -10,91 +10,91 @@ Der Razor-Wings-Geistgeborene wirft seine Schwingen nicht weg, sondern lässt si
 |---|---|
 | Schaden in Bewegung | Vier Effekte müssen aktiv bleiben |
 | In Saison 16 gestärkt | Du musst nah dran sein |
-| Aufladungen kehren schnell zurück | Braucht zwei Sets und zwei Uniques |
+| Aufladungen kehren schnell zurück | Braucht zwei Sets und zwei einzigartige Gegenstände |
 
 ## So funktioniert der Build
 
-Der Schaden steht auf zwei Beinen: **Rezoka’s Rage** belohnt Ferocity-Stapel, **Kwatli’s Grace** belohnt Mystic Circles; darum kommt **Aspect of Interdiction** per Transfigure auf das Amulett. **Harmony of Ebewaka** gibt deinen Fertigkeiten den Typ des zweiten Geistes; mit Jaguar profitiert Razor Wings von Ferocity-Boni. **Jacinth Shell** senkt den Schaden je aktiver Abklingzeit, deine Fertigkeiten zu nutzen macht dich also robuster. Gehen die Schwingen aus, gibt The Seeker alle Aufladungen zurück.
+Der Schaden steht auf zwei Beinen: **Rezokas Zorn** belohnt Stapel Wildheit, **Kwatlis Gnade** belohnt Mystic Circles; darum kommt **Aspect of Interdiction** per Transfiguration auf das Amulett. **Harmonie von Ebeweka** gibt deinen Fertigkeiten den Typ des zweiten Geistes; mit Jaguar profitiert Schneidschwingen von Wildheitsboni. **Hyazinthenhülle** senkt den Schaden je aktiver Abklingzeit, deine Fertigkeiten zu nutzen macht dich also robuster. Gehen die Schwingen aus, gibt Der Sucher alle Aufladungen zurück.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Ravager** | 15 | Flurry of Claws |
-| **Toxic Skin** | 15 | Skuttle Bug |
-| **Razor Wings** | 15 | Flock of Feathers, Damage Increase, Charge Cooldown |
-| **The Seeker** | 15 | Tag Team, Charge Refund, Vigor Generation |
-| **Thunderspike** | 2 | Lightning Dancer, Movement Speed, Vigor Generation |
-| **Scourge** | 1 | Hive Mind, Vigor Generation, Vulnerable |
+| **Verwüster** | 15 | Flurry of Claws |
+| **Gifthaut** | 15 | Huschkäfer |
+| **Schneidschwingen** | 15 | Federschwarm, Schadenserhöhung, Aufladungsabklingzeit |
+| **Der Sucher** | 15 | Tag Team, Aufladungsrückerstattung, Lebenskrafterzeugung |
+| **Donnerstachel** | 2 | Lightning Dancer, Bewegungsgeschwindigkeit, Lebenskrafterzeugung |
+| **Geißel** | 1 | Hive Mind, Lebenskrafterzeugung, Verwundbar |
 
-**Spirit Hall:** Centipede primär, Jaguar sekundär. **Fertigkeiten außerhalb der Leiste (Rang):** Vortex 1 (1000 Year Storm), Concussive Stomp 1 (Debilitate).
+**Geisterhalle:** Tausendfüßer primär, Jaguar sekundär. **Fertigkeiten außerhalb der Leiste (Rang):** Vortex 1 (1000 Year Storm), Erschütterndes Aufstampfen 1 (Debilitate).
 
 ## Rotation
 
-1. Halte Ravager, Toxic Skin und Scourge aktiv.
-2. Mit Evade in die Gruppe.
-3. Verbrauche die Aufladungen von Razor Wings direkt nacheinander.
-4. Stelle sie mit The Seeker wieder her.
-5. Fülle Vigor mit Thunderspike auf und zieh weiter.
+1. Halte Verwüster, Gifthaut und Geißel aktiv.
+2. Mit Entrinnen in die Gruppe.
+3. Verbrauche die Aufladungen von Schneidschwingen direkt nacheinander.
+4. Stelle sie mit Der Sucher wieder her.
+5. Fülle Lebenskraft mit Donnerstachel auf und zieh weiter.
 
 **Boss:** Bleib direkt am Boss; die Schwingen treffen dasselbe Ziel bei jeder Umdrehung erneut.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Harmony of Ebewaka | Dexterity, Maximum Life, Cooldown Reduction, Resistance to All Elements | Maximum Resolve Stacks · Cir + Tzic |
-| **Brust** | Jacinth Shell | Dexterity, Vigor per Second, Maximum Life, Armor | Maximum Resolve Stacks · Yul + Kry |
-| **Handschuhe** | Aspect of Fleet Wings | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Attack Speed | Critical Strike Damage |
-| **Hose** | Temerity | Dexterity, Maximum Life, Armor, Resistance to All Elements | Maximum Resolve Stacks · 2× Grand Emerald |
-| **Stiefel** | Aspect of Apprehension | Dexterity, Maximum Life, Movement Speed, Attacks Reduce Evade’s Cooldown | Movement Speed |
-| **Amulett** | Ferocious Aspect | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Dexterity | Cooldown Reduction · Grand Ruby |
-| **Ring 1** | Aspect of Redirected Force | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Critical Strike Chance | Cooldown Reduction · Grand Topaz |
-| **Ring 2** | Reaper’s Aspect | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, All Damage Multiplier, Critical Strike Chance | Cooldown Reduction · Grand Emerald |
-| **Waffe** | Aspect of Plains Power | Dexterity, Maximum Life, Critical Strike Damage Multiplier, All Damage Multiplier | Critical Strike Chance · 2× Grand Topaz |
+| **Helm** | Harmonie von Ebeweka | Geschicklichkeit, Maximales Leben, Abklingzeitreduktion, Widerstand gegen alle Schadensarten | Maximale Entschlossenheitsstapel · Cir + Tzic |
+| **Brust** | Hyazinthenhülle | Geschicklichkeit, Lebenskraft pro Sekunde, Maximales Leben, Rüstung | Maximale Entschlossenheitsstapel · Yul + Kry |
+| **Handschuhe** | Aspekt der flinken Flügel | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Angriffsgeschwindigkeit | Kritischer Trefferschaden |
+| **Hose** | Verwegenheit | Geschicklichkeit, Maximales Leben, Rüstung, Widerstand gegen alle Schadensarten | Maximale Entschlossenheitsstapel · 2× Großer Smaragd |
+| **Stiefel** | Aspekt der fesselnden Furcht | Geschicklichkeit, Maximales Leben, Bewegungsgeschwindigkeit, Angriffe verringern die Abklingzeit von Entrinnen | Bewegungsgeschwindigkeit |
+| **Amulett** | Ferocious Aspect | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Geschicklichkeit | Abklingzeitreduktion · Großer Rubin |
+| **Ring 1** | Aspekt der umgelenkten Macht | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Kritische Trefferchance | Abklingzeitreduktion · Großer Topas |
+| **Ring 2** | Aspekt des Ewigschnitters | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Kritische Trefferchance | Abklingzeitreduktion · Großer Smaragd |
+| **Waffe** | Aspekt der Ebenenstärke | Geschicklichkeit, Maximales Leben, Kritischer Trefferschaden-Multiplikator, Multiplikator für jeglichen Schaden | Kritische Trefferchance · 2× Großer Topas |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Aspect of Interdiction.
+**Transfigurieren:** Amulett: Aspect of Interdiction.
 
-**Horadric-Affixe:** Amulett, Ring 1: +1 Kwatli’s Grace; Ring 2: +1 Rezoka’s Rage.
+**Horadrische Affixe:** Amulett, Ring 1: +1 Kwatlis Gnade; Ring 2: +1 Rezokas Zorn.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 2× Kwatli’s Grace, 2× Rezoka’s Rage und Sunstained War-Crozier, Hellfire Torch. Set-Teile inklusive Horadric-Schmuck: **Kwatli’s Grace: 4**; **Rezoka’s Rage: 3**. Endziel ist, mit Seal of the Diamond Mind beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Seal vervollständigst du zuerst fünf Teile des Hauptsets.
+In das Siegel kommen diese Zauber: 2× Kwatlis Gnade, 2× Rezokas Zorn und Sonnenbefleckter Kriegskrummstab, Höllenfeuerfackel. Set-Teile inklusive horadrischem Schmuck: **Kwatlis Gnade: 4**; **Rezokas Zorn: 3**. Endziel ist, mit Siegel des diamantenen Geistes beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Siegel vervollständigst du zuerst fünf Teile des Hauptsets.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Cir + Tzic** | Offering entsteht durch: fünf Zauber. Beim Auslösen gilt: Concussive Stomp wirft Gegner nieder. |
-| **Yul + Kry** | Offering entsteht durch: Fertigkeiten mit Abklingzeit. Beim Auslösen gilt: Vortex zieht Gegner zusammen. |
+| **Cir + Tzic** | Opfergabe entsteht durch: fünf Zauber. Beim Auslösen gilt: Erschütterndes Aufstampfen wirft Gegner nieder. |
+| **Yul + Kry** | Opfergabe entsteht durch: Fertigkeiten mit Abklingzeit. Beim Auslösen gilt: Vortex zieht Gegner zusammen. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Fulminate |
-| 2 | Prodigy’s Tempo | Ritual |
-| 3 | Viscous Shield | Talon |
-| 4 | Convergence | Colossal |
-| 5 | In-Fighter | Spirit |
+| 1 | Starttafel | Entladen |
+| 2 | Tempo des Wunderkinds | Ritual |
+| 3 | Zäher Schild | Talon |
+| 4 | Konvergenz | Kolossal |
+| 5 | Nahkämpfer | Geisteskraft |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
-**Subo** ist der Hauptbegleiter und hält Gegner aus der Distanz fest. **Varyana** kommt als Verstärkung und gibt mit Bloodthirst Attack Speed.
+**Subo** ist der Hauptbegleiter und hält Gegner aus der Distanz fest. **Varyana** kommt als Verstärkung und gibt mit Blutdurst Angriffsgeschwindigkeit.
 
 ## Nächster Schritt
 
-Schneller und stärker ist [Evade](/de/spiele/spiritborn-evade-endgame-s16). Zum Leveln passt der [Stinger-Guide](/de/spiele/spiritborn-stinger-leveling-s16).
+Schneller und stärker ist [Entrinnen](/de/spiele/spiritborn-evade-endgame-s16). Zum Leveln passt der [Stachel-Guide](/de/spiele/spiritborn-stinger-leveling-s16).
 
 ## Häufige Fehler
 
-- Ravager auslaufen lassen: Damit geht auch Ferocity.
+- Verwüster auslaufen lassen: Damit geht auch Wildheit.
 - Die Schwingen aus der Distanz auslösen.
-- The Seeker bei vollen Aufladungen nutzen.
+- Der Sucher bei vollen Aufladungen nutzen.
 
 ## Offizielle Patchnotes
 

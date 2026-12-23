@@ -1,6 +1,15 @@
 Lockpicking is a Rogue-specific skill and does not consume a primary profession slot. Learn Pick Lock at level 16 from a Rogue trainer. Keep reusable Thieves' Tools in your bags. Use Pick Lock from your spellbook or action bar, then select the locked object or inventory box. Skill gains happen when opening the lock, not when collecting loot.
 
-Information reviewed: December 6, 2026. Suggested routes and approximate locations; spawns and skill-ups are not guaranteed.
+## Quick summary
+
+- **When it starts:** Level 16, at a Rogue trainer.
+- **What you need:** Pick Lock and Thieves' Tools. The tools come from the introductory quest and are also sold by Shady Dealers.
+- **Skill cap:** Character level × 5. That is 100 at level 20 and 300 at level 60.
+- **First 80 points:** Alther's Mill for Alliance, the Tide Razor ship for Horde.
+- **100–225:** Durnholde Keep, Angor Fortress and The Slag Pit.
+- **225–300:** The upper Slag Pit or Lost Rigger Cove; Tyr's Hand if you can handle an elite area.
+
+Information reviewed: December 23, 2026. Suggested routes and approximate locations; spawns and skill-ups are not guaranteed.
 
 ## Skill cap by character level
 
@@ -44,7 +53,9 @@ If practice boxes become gray early, check your cap first. If several attempts g
 
 ## 250–300 and dungeon doors
 
-Blackrock Depths lock thresholds are not settled yet (roughly Shadowforge Lock through 265, other doors from 280). Do not treat BRD as a guaranteed 250–300 route. Use Heavy Junkboxes and Scarlet Footlockers at Tyr's Hand; beware elite enemies. Use Pick Lock rather than a Shadowforge Key if training skill, and check whether skill increases. Remember the hourly instance limit. [Blackrock Depths guide](/en/games/hub/world-of-warcraft-forever?view=dungeon-guides&dungeon=blackrock-depths#articles).
+The Dented Footlockers in the upper Slag Pit and at Lost Rigger Cove can give points up to 300. They turn green at about 290, so the last 10 points are slower. This is the safer option if you want to avoid elites. The Scarlet Footlockers at Tyr's Hand become useful from about 265 skill, but the area is very dangerous alone.
+
+Blackrock Depths lock thresholds are not settled yet (roughly Shadowforge Lock through 265, other doors from 280). Do not treat BRD as a guaranteed 250–300 route. Use Heavy Junkboxes and Scarlet Footlockers at Tyr's Hand; beware elite enemies. Use Pick Lock rather than a Shadowforge Key if training skill, and check whether skill increases. Remember the hourly instance limit. [Blackrock Depths guide](/en/games/hub/world-of-warcraft-forever/dungeon/blackrock-depths).
 
 ## Junkbox and lockbox requirements
 
@@ -66,5 +77,23 @@ Junkboxes come from Pick Pocket; lockboxes are ordinary loot. These values are C
 ## Unlocking boxes for other players
 
 Ask the other player to put the locked box in the trade window's Will not be traded slot. Use Pick Lock on the box and complete the trade. Ownership need not change. Appropriate locks can also give skill points.
+
+## Frequently asked questions
+
+### Why is my skill not going up?
+
+Check your cap first: skill cannot exceed five times your character level. If you are below it, the box has gone gray. Move to the next area in the table.
+
+### Does Lockpicking use a profession slot?
+
+No. It is a Rogue skill that levels alongside your two primary professions.
+
+### How much Lockpicking do I need for the poison quest?
+
+Aim for 80 skill before the level 20 poison quest. The full quest and the 1–300 route for poisons are in the [Poisons guide](/en/games/wow-forever-poisons-guide).
+
+### What do I need for underwater boxes?
+
+Some Waterlogged Footlockers at Zoram Strand and in Desolace are underwater. A Draught of Water Breathing lets you stay down longer.
 
 [All profession guides](/en/games/wow-forever-professions-starter-guide) · [Legacy](/en/games/wow-forever-legacy-system-guide#legacy-calculator)

@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Hammerdin ist der bequemste Leveling-Build für neue Paladine. Die Hämmer kreisen um dich, Falling Star trägt dich von Gruppe zu Gruppe. Uniques sind nicht nötig, die Beweglichkeit ist gut; der Einzelzielschaden ist nur ordentlich.
+Der Hammerdin ist der bequemste Leveling-Build für neue Paladine. Die Hämmer kreisen um dich, Fallender Stern trägt dich von Gruppe zu Gruppe. Einzigartige Gegenstände sind nicht nötig, die Beweglichkeit ist gut; der Einzelzielschaden ist nur ordentlich.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -9,85 +9,85 @@ Der Hammerdin ist der bequemste Leveling-Build für neue Paladine. Die Hämmer k
 | Stärken | Schwächen |
 |---|---|
 | Großer Flächenschaden | Mittlerer Einzelzielschaden |
-| Gute Beweglichkeit | Langsamer ohne Arbiter-Form |
-| Keine Uniques nötig | Anfangs zu wenig Faith |
+| Gute Beweglichkeit | Langsamer ohne Gebietergestalt |
+| Keine einzigartige Gegenstände nötig | Anfangs zu wenig Glaube |
 
 ## So funktioniert der Build
 
-Unter dem **Disciple Oath** versetzt dich jede Disciple-Fertigkeit mit Abklingzeit 4,5 Sekunden in die **Arbiter**-Form, in der Disciple-Fertigkeiten 100 % mehr Schaden verursachen. Mit Falling Star und Condemn im Wechsel bleibst du in der Form. Die Aufwertung **Disciple’s Halo** lässt die Hämmer um dich kreisen, sie treffen also auch im Laufen.
+Unter dem **Eid des Jüngers** versetzt dich jede Jüngerfertigkeit mit Abklingzeit 4,5 Sekunden in die **Gebieter**-Form, in der Jüngerfertigkeiten 100 % mehr Schaden verursachen. Mit Fallender Stern und Schuldspruch im Wechsel bleibst du in der Form. Die Aufwertung **Disciple's Halo** lässt die Hämmer um dich kreisen, sie treffen also auch im Laufen.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Aufwertungen |
 |---|---|
-| **Blessed Hammer** | Disciple’s Halo |
-| **Falling Star** | Arbiter, Vulnerable |
-| **Condemn** | Gather the Guilty |
-| **Defiance Aura** | Resolve, Unstoppable |
-| **Rally** | Faith, Movement Speed |
-| **Advance** | Faith |
+| **Gesegneter Hammer** | Disciple's Halo |
+| **Fallender Stern** | Gebieter, Verwundbar |
+| **Schuldspruch** | Gather the Guilty |
+| **Aura des Trotzes** | Entschlossenheit, Unaufhaltsam |
+| **Sammeln** | Glaube, Bewegungsgeschwindigkeit |
+| **Vorstoß** | Glaube |
 
-Die zweite Spalte nennt die entscheidende Aufwertung oder die Aufgabe der Fertigkeit. Machen Bosse Probleme, nimm Arbiter of Justice statt Condemn.
+Die zweite Spalte nennt die entscheidende Aufwertung oder die Aufgabe der Fertigkeit. Machen Bosse Probleme, nimm Gebieter der Gerechtigkeit statt Schuldspruch.
 
-## Skill-Leveling-Pfad
+## Fertigkeitspfad beim Leveln
 
 Das ist ein Stufenplan, keine Verteilung Punkt für Punkt.
 
 | Stufe | Fertigkeit oder Aufwertung |
 |---|---|
-| 1–13 | Mit Advance Faith aufbauen, in Blessed Hammer investieren; Falling Star und Rally ergänzen, sobald verfügbar |
-| 14–23 | Condemn und Defiance Aura aufnehmen und mit dem Disciple Oath den Arbiter-Kreislauf starten |
-| 24 | Hauptaufwertungen sind offen: Disciple’s Halo nehmen |
-| 25–70 | Ränge in Blessed Hammer erhöhen, dann Falling Star und Condemn |
+| 1–13 | Mit Vorstoß Glaube aufbauen, in Gesegneter Hammer investieren; Fallender Stern und Sammeln ergänzen, sobald verfügbar |
+| 14–23 | Schuldspruch und Aura des Trotzes aufnehmen und mit dem Eid des Jüngers den Gebieterkreislauf starten |
+| 24 | Hauptaufwertungen sind offen: Disciple's Halo nehmen |
+| 25–70 | Ränge in Gesegneter Hammer erhöhen, dann Fallender Stern und Schuldspruch |
 
 ## Rotation
 
-1. Spring mit Falling Star hinein und geh in die Arbiter-Form.
-2. Sammle Gegner mit Condemn und mach sie Vulnerable.
-3. Wirke durchgehend Blessed Hammer.
-4. Rally gibt Faith und Tempo; nutze die nächste Disciple-Fertigkeit, bevor die Form endet.
+1. Spring mit Fallender Stern hinein und geh in die Gebietergestalt.
+2. Sammle Gegner mit Schuldspruch und mach sie verwundbar.
+3. Wirke durchgehend Gesegneter Hammer.
+4. Sammeln gibt Glaube und Tempo; nutze die nächste Jüngerfertigkeit, bevor die Form endet.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Aspect of Glynn's Anvil | Cooldown Reduction, Strength, Maximum Life, Resistance to All Elements | Arbiter Duration |
-| **Brust** | Aspect of Angelic Masterwork | Strength, Maximum Life, Armor, Resistance to All Elements | Arbiter Duration |
-| **Handschuhe** | Aspect of Holy Punishment | Attack Speed, Cooldown Reduction, Critical Strike Chance, Ranks to Core Skills | — |
-| **Hose** | Aspect of Interdiction | Strength, Maximum Life, Armor, Resistance to All Elements | Arbiter Duration |
-| **Stiefel** | Ghostwalker Aspect | Movement Speed, Strength, Maximum Life, Resistance to All Elements | Movement Speed |
-| **Amulett** | Aspect of Ascension | Strength, Cooldown Reduction, Attack Speed, Movement Speed | Movement Speed |
-| **Ring 1** | Aspect of Celestial Strife | Cooldown Reduction, Attack Speed, Critical Strike Chance, Critical Strike Damage | — |
-| **Ring 2** | Aspect of Utmost Glory | Cooldown Reduction, Attack Speed, Critical Strike Chance, Holy Damage | — |
-| **Waffe** | Aspect of Lagera's Sovereignty | Strength, Maximum Life, Critical Strike Damage | — |
-| **Schild** | Aspect of Tyrael's Jurisdiction | Damage Reduction, Maximum Life, Resistance to All Elements | — |
+| **Helm** | Aspekt von Glynns Amboss | Abklingzeitreduktion, Stärke, Maximales Leben, Widerstand gegen alle Schadensarten | Dauer der Gebietergestalt |
+| **Brust** | Aspect of Angelic Masterwork | Stärke, Maximales Leben, Rüstung, Widerstand gegen alle Schadensarten | Dauer der Gebietergestalt |
+| **Handschuhe** | Aspect of Holy Punishment | Angriffsgeschwindigkeit, Abklingzeitreduktion, Kritische Trefferchance, Ränge für Kernfertigkeiten Fertigkeiten | — |
+| **Hose** | Aspect of Interdiction | Stärke, Maximales Leben, Rüstung, Widerstand gegen alle Schadensarten | Dauer der Gebietergestalt |
+| **Stiefel** | Ghostwalker Aspect | Bewegungsgeschwindigkeit, Stärke, Maximales Leben, Widerstand gegen alle Schadensarten | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspect of Ascension | Stärke, Abklingzeitreduktion, Angriffsgeschwindigkeit, Bewegungsgeschwindigkeit | Bewegungsgeschwindigkeit |
+| **Ring 1** | Aspekt des himmlischen Zwists | Abklingzeitreduktion, Angriffsgeschwindigkeit, Kritische Trefferchance, Kritischer Trefferschaden | — |
+| **Ring 2** | Aspect of Utmost Glory | Abklingzeitreduktion, Angriffsgeschwindigkeit, Kritische Trefferchance, Heiligschaden | — |
+| **Waffe** | Aspect of Lagera's Sovereignty | Stärke, Maximales Leben, Kritischer Trefferschaden | — |
+| **Schild** | Aspect of Tyrael's Jurisdiction | Schadensreduktion, Maximales Leben, Widerstand gegen alle Schadensarten | — |
 
-Trag beim Leveln das Teil mit den besten Werten, statt auf den richtigen Aspekt zu warten. Ohne Temper-Angabe wählst du Schaden. Rubine in Waffe und Rüstung, Diamanten in Schmuck.
+Trag beim Leveln das Teil mit den besten Werten, statt auf den richtigen Aspekt zu warten. Ohne Härtungsangabe wählst du Schaden. Rubine in Waffe und Rüstung, Diamanten in Schmuck.
 
 ## Talisman und Sets
 
-Nutze das Set Practiced Technique: zwei Teile geben Attack Speed und Movement Speed, drei zusätzlich Gold und Erfahrung. Mit Stufe 70 ersetzt es dein Endgame-Set.
+Nutze das Set Versierte Technik: zwei Teile geben Angriffsgeschwindigkeit und Bewegungsgeschwindigkeit, drei zusätzlich Gold und Erfahrung. Mit Stufe 70 ersetzt es dein Endgame-Set.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Moni + Gar** | Zwei Bewegungsfertigkeiten geben Critical Strike Chance. |
-| **Cir + Thul** | Nach fünf Zaubern friert Frost Nova nahe Gegner ein. |
+| **Moni + Gar** | Zwei Bewegungsfertigkeiten geben kritische Trefferchance. |
+| **Cir + Thul** | Nach fünf Zaubern friert Frostnova nahe Gegner ein. |
 
 ## Söldner
 
-**Raheir** hält mit Ground Slam und Bastion die Front. **Varyana** gibt als Verstärkung mit Bloodthirst Angriffstempo.
+**Raheir** hält mit Bodenschmettern und Bollwerk die Front. **Varyana** gibt als Verstärkung mit Blutdurst Angriffstempo.
 
 ## Nächster Schritt
 
-Im Endgame fällt der Hammerdin diese Saison zurück. Wechsle auf Stufe 70 zu [Blessed Shield Thorns](/de/spiele/paladin-blessed-shield-thorns-endgame-s16). Wer nicht umlernen will, beginnt mit [Blessed Shield Thorns Leveling](/de/spiele/paladin-blessed-shield-thorns-leveling-s16).
+Im Endgame fällt der Hammerdin diese Saison zurück. Wechsle auf Stufe 70 zu [Dornen mit Gesegnetem Schild](/de/spiele/paladin-blessed-shield-thorns-endgame-s16). Wer nicht umlernen will, beginnt mit [Dornen mit Gesegnetem Schild Leveling](/de/spiele/paladin-blessed-shield-thorns-leveling-s16).
 
 ## Häufige Fehler
 
-- Falling Star nur zum Reisen nutzen und die Form verlieren.
-- Rally erst bei leerer Faith einsetzen.
-- Obols vor Stufe 70 ausgeben: Spar sie für eine Waffe.
+- Fallender Stern nur zum Reisen nutzen und die Form verlieren.
+- Sammeln erst bei leerem Glauben einsetzen.
+- Obolusse vor Stufe 70 ausgeben: Spar sie für eine Waffe.
 
 ## Offizielle Patchnotes
 
