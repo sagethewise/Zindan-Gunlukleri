@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Dread Claws ist der entspannteste Hexenmeister-Build der Saison. Jeder Shadowform-Stapel löst von selbst Klauen aus; wer mit Evade durch Gegner gleitet, macht bereits den Großteil des Schadens. **Litany of Sable** und **Footfalls of the Waning World** brauchst du von Anfang an.
+Grauensklauen ist der entspannteste Hexenmeister-Build der Saison. Jeder Stapel Schattengestalt löst von selbst Klauen aus; wer mit Entrinnen durch Gegner gleitet, macht bereits den Großteil des Schadens. **Litanei der Schwärze** und **Tritt der schwindenden Welt** brauchst du von Anfang an.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -8,91 +8,91 @@ Dread Claws ist der entspannteste Hexenmeister-Build der Saison. Jeder Shadowfor
 
 | Stärken | Schwächen |
 |---|---|
-| Wenige Tasten | Zwei Pflicht-Uniques |
-| Durch Evade sehr beweglich | Kurze Reichweite, du musst nah ran |
-| Harash 5 und Nameless 3 stehen früh | Voller Boss-Schaden erst beim Stagger |
+| Wenige Tasten | Zwei unverzichtbare einzigartige Gegenstände |
+| Durch Entrinnen sehr beweglich | Kurze Reichweite, du musst nah ran |
+| Harash 5 und Namenloser 3 stehen früh | Voller Boss-Schaden erst beim Stagger |
 
 ## So funktioniert der Build
 
-Litany of Sable feuert Klauen für gewonnene Shadowform-Stapel; kommen mehrere auf einmal, entsteht ein volles Dread Claws. Stapel gibt es aus drei Quellen: **Nether Step**, das Footfalls auf dein Evade legt (vier pro Einsatz), die Form **Terror Demon** (vier pro Sekunde) und die von Nether Step hinterlassene Fläche Perpetual Darkness.
+Litanei der Schwärze feuert Klauen für gewonnene Stapel Schattengestalt; kommen mehrere auf einmal, entsteht eine volle Ladung Grauensklauen. Stapel gibt es aus drei Quellen: **Tiefenschritt**, das Tritt der schwindenden Welt auf dein Entrinnen legt (vier pro Einsatz), die Form **Terrordämon** (vier pro Sekunde) und die von Tiefenschritt hinterlassene Fläche Perpetual Darkness.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Dread Claws** | 15 | Enveloping Terror, Vulnerable, Damage |
-| **Metamorphosis** | 15 | Terror Demon, Damage Scaling, Dominance |
-| **Dark Prison** | 10 | Chain Aura, Fortify, Weaken |
-| **Rampage** | 1 | Abyssal Titan, Lesser Demon Wrath, Demon Masher |
-| **Sigil of Subversion** | 1 | Infiltration Trails, Movement Speed, Slow |
-| **Summon Laalish** | — | Mastermind Shard |
+| **Grauensklauen** | 15 | Enveloping Terror, Verwundbar, Schaden |
+| **Metamorphose** | 15 | Terrordämon, Schadensskalierung, Dominanz |
+| **Finsteres Verlies** | 10 | Kettenaura, Stählung, Schwächen |
+| **Tobsucht** | 1 | Abyssaler Titan, Zorn durch Geringe Dämonen, Demon Masher |
+| **Siegel der Zersetzung** | 1 | Infiltrationsspuren, Bewegungsgeschwindigkeit, Verlangsamung |
+| **Laalish herbeirufen** | — | Drahtziehersplitter |
 
-Bring Nether Step abseits der Leiste auf Rang 15 (Perpetual Darkness, Damage Reduction, Movement Speed). Für Sigil of Chaos und Sigil of Summons reicht je ein Punkt.
+Bring Tiefenschritt abseits der Leiste auf Rang 15 (Perpetual Darkness, Schadensreduktion, Bewegungsgeschwindigkeit). Für Siegel des Chaos und Siegel der Herbeirufungen reicht je ein Punkt.
 
 ## Rotation
 
 1. Beschwöre Laalish und erneuere sie, sobald möglich.
-2. Starte mit Sigil of Subversion das Nameless-Ritual.
-3. Wechsle mit Metamorphosis in die Form Terror Demon.
-4. Beschwöre Rampage in die Gruppe.
-5. Bleib stehen und wirke Dread Claws; musst du weg, nutze Evade statt zu laufen.
-6. Öffne Dark Prison, wenn es eng wird.
+2. Starte mit Siegel der Zersetzung das Ritual des Namenlosen.
+3. Wechsle mit Metamorphose in die Form Terrordämon.
+4. Beschwöre Tobsucht in die Gruppe.
+5. Bleib stehen und wirke Grauensklauen; musst du weg, nutze Entrinnen statt zu laufen.
+6. Öffne Finsteres Verlies, wenn es eng wird.
 
-**Boss:** Fülle zuerst die Stagger-Leiste und hebe die stärksten Fertigkeiten für dieses Fenster auf.
+**Boss:** Fülle zuerst die Taumelleiste und hebe die stärksten Fertigkeiten für dieses Fenster auf.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Rictus of Terror | **Maximum Life**, Shadow Resistance | Maximum Life · 2× Grand Sapphire |
-| **Brust** | Juggernaut's Aspect | **Maximum Life**, Willpower, Armor, Wrath Regeneration | Shadow Resistance · Cem + Qua |
-| **Handschuhe** | Aspect of Inner Calm | **Vulnerable Damage**, Maximum Life, Critical Strike Damage | Abyss Damage |
-| **Hose** | Aspect of Might | **Maximum Life**, Willpower, Resistance to All Elements, Wrath Regeneration | Maximum Life · Cir + Que |
-| **Stiefel** | Footfalls of the Waning World | **Attacks Reduce Evade's Cooldown**, Maximum Life | Movement Speed |
-| **Amulett** | Ominous Aspect | **Critical Strike Damage**, Willpower, Cooldown Reduction | Movement Speed · Grand Ruby |
-| **Ring 1** | Aspect of Fathomless Dark | **Critical Strike Damage**, Maximum Life, Critical Strike Chance | Lucky Hit: Restore Primary Resource · Grand Emerald |
-| **Ring 2** | Aspect of Calamity | **Critical Strike Chance**, Maximum Life, Critical Strike Damage | Lucky Hit: Restore Primary Resource · Grand Diamond |
-| **Waffe** | Litany of Sable | **Maximum Life**, Critical Strike Damage | Critical Strike Chance · Grand Amethyst |
-| **Nebenhand** | Duelist's Aspect | **Maximum Life**, Critical Strike Chance, Critical Strike Damage | Critical Strike Chance · Grand Amethyst |
+| **Helm** | Grimasse des Schreckens | **Maximales Leben**, Schattenwiderstand | Maximales Leben · 2× Großer Saphir |
+| **Brust** | Aspekt des Molochs | **Maximales Leben**, Willenskraft, Rüstung, Zornregeneration | Schattenwiderstand · Cem + Qua |
+| **Handschuhe** | Aspekt der inneren Ruhe | **Schaden gegen verwundbare Ziele**, Maximales Leben, Kritischer Trefferschaden | Abgrundschaden |
+| **Hose** | Aspekt der Macht | **Maximales Leben**, Willenskraft, Widerstand gegen alle Schadensarten, Zornregeneration | Maximales Leben · Cir + Que |
+| **Stiefel** | Tritt der schwindenden Welt | **Angriffe verringern die Abklingzeit von Entrinnen**, Maximales Leben | Bewegungsgeschwindigkeit |
+| **Amulett** | Ominöser Aspekt | **Kritischer Trefferschaden**, Willenskraft, Abklingzeitreduktion | Bewegungsgeschwindigkeit · Großer Rubin |
+| **Ring 1** | Aspekt der unergründlichen Dunkelheit | **Kritischer Trefferschaden**, Maximales Leben, Kritische Trefferchance | Glückstreffer: Primärressource wiederherstellen · Großer Smaragd |
+| **Ring 2** | Aspect of Calamity | **Kritische Trefferchance**, Maximales Leben, Kritischer Trefferschaden | Glückstreffer: Primärressource wiederherstellen · Großer Diamant |
+| **Waffe** | Litanei der Schwärze | **Maximales Leben**, Kritischer Trefferschaden | Kritische Trefferchance · Großer Amethyst |
+| **Nebenhand** | Duelist's Aspect | **Maximales Leben**, Kritische Trefferchance, Kritischer Trefferschaden | Kritische Trefferchance · Großer Amethyst |
 
-Der fett markierte Affix ist das erste Ziel für Greater Affix und Masterworking.
+Das fett markierte Affix ist das erste Ziel für ein großes Affix und Vollendung.
 
-Insgesamt 60 % Cooldown Reduction und 60 % Critical Strike Chance sind ein gutes erstes Ziel. Bei niedrigen Resistenzen ersetzt Stone of Jordan einen Ring. Shadow Resistance wird durch Fathomless Dark auch zu Schaden.
+Insgesamt 60 % Abklingzeitreduktion und 60 % kritische Trefferchance sind ein gutes erstes Ziel. Bei niedrigen Resistenzen ersetzt Stein von Jordan einen Ring. Schattenwiderstand wird durch Aspekt der unergründlichen Dunkelheit auch zu Schaden.
 
 ## Talisman und Sets
 
-Ancestral Horadric Seal: vier Shadow of Harash, ein Rite of the Nameless und Night Terror. Das Horadric-Amulett bringt Harash auf fünf, beide Horadric-Ringe bringen Nameless auf drei Teile.
+Horadrisches Siegel der Ahnen: vier Schatten von Harash, ein Ritus des Namenlosen und Grauen der Nacht. Das horadrische Amulett bringt Harash auf fünf, beide horadrischen Ringe bringen Namenloser auf drei Teile.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Cem + Qua** | Wandelt Evade in Movement Speed um. |
-| **Cir + Que** | Nach fünf Zaubern gibt es eine Earthen-Bulwark-Barriere. |
+| **Cem + Qua** | Wandelt Entrinnen in Bewegungsgeschwindigkeit um. |
+| **Cir + Que** | Nach fünf Zaubern gibt es eine Irdenes-Bollwerk-Barriere. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Abyssal |
-| 2 | Dynamism | Unbound |
-| 3 | Overmind | Eldritch Sight |
-| 4 | Demonic Spicules | Demonologist |
-| 5 | Dominion | Mastermind |
+| 1 | Starttafel | Abyssal |
+| 2 | Dynamismus | Entfesselt |
+| 3 | Überdenken | Eldritch Sight |
+| 4 | Dämonische Nadeln | Dämonologe |
+| 5 | Herrschaft | Meisterhaft |
 
 ## Söldner
 
-**Subo** hält Gegner mit Fallen fest und erhöht mit Opening Fire den Schaden. **Raheir** gibt als Verstärkung mit Bastion kurz Unstoppable, wenn du die Kontrolle verlierst. Fehlt Heilung, probier Varyana.
+**Subo** hält Gegner mit Fallen fest und erhöht mit Opening Fire den Schaden. **Raheir** macht dich als Verstärkung mit Bollwerk kurz unaufhaltsam, wenn du die Kontrolle verlierst. Fehlt Heilung, probier Varyana.
 
 ## Nächster Schritt
 
-Seal of the Diamond Mind ermöglicht zwei 5-Teile-Boni; danach wird jedes legendäre Teil Horadric. Beim Leveln führt der [Dread-Claws-Leveling-Guide](/de/spiele/warlock-dread-claws-leveling-s16) mit denselben Fertigkeiten hierher.
+Siegel des diamantenen Geistes ermöglicht zwei 5-Teile-Boni; danach wird jedes legendäre Teil horadrisch. Beim Leveln führt der [Grauensklauen-Leveling-Guide](/de/spiele/warlock-dread-claws-leveling-s16) mit denselben Fertigkeiten hierher.
 
 ## Häufige Fehler
 
-- Zu Fuß die Position wechseln: Die Boni von Inner Calm und Ominous Aspect verfallen.
-- Ohne Litany of Sable oder Footfalls umsteigen.
-- Metamorphosis am Boss vor dem Stagger verbrauchen.
+- Zu Fuß die Position wechseln: Die Boni von Aspekt der inneren Ruhe und Ominöser Aspekt verfallen.
+- Ohne Litanei der Schwärze oder Tritt der schwindenden Welt umsteigen.
+- Metamorphose am Boss vor dem Taumeln verbrauchen.
 
 ## Offizielle Patchnotes
 

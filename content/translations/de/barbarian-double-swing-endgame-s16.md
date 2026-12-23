@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Double-Swing-Barbar steht mitten in der Gruppe und schwingt beide Waffen ohne Pause. Seine Hauptfertigkeit wurde in Saison 16 stärker. Er ist weniger beweglich als Whirlwind, trifft dafür an einer Stelle deutlich härter.
+Der Doppelschwung-Barbar steht mitten in der Gruppe und schwingt beide Waffen ohne Pause. Seine Hauptfertigkeit wurde in Saison 16 stärker. Er ist weniger beweglich als Wirbelwind, trifft dafür an einer Stelle deutlich härter.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -9,97 +9,97 @@ Der Double-Swing-Barbar steht mitten in der Gruppe und schwingt beide Waffen ohn
 | Stärken | Schwächen |
 |---|---|
 | Ausgewogen gegen Gruppen und Bosse | Schaden nur im Stehen |
-| Viel Life und Schadensreduktion | Verliert unter 100 Fury an Kraft |
-| Leichter Wechsel vom Whirlwind-Leveling | Baut neu auf, wenn Berserking abreißt |
+| Viel Leben und Schadensreduktion | Verliert unter 100 Wut an Kraft |
+| Leichter Wechsel vom Wirbelwind-Leveling | Baut neu auf, wenn Berserkermodus abreißt |
 
 ## So funktioniert der Build
 
-Die beiden Sets hängen an zwei Bedingungen. **Sescheron’s Fury** macht dich über 100 Fury Colossal, **Berserker’s Crucible** wird stärker, je länger Berserking anhält. **Anger Management**, per Transfigure auf dem Amulett, hält Berserking über 50 Fury aktiv und verbindet beides. **Flurry** ergänzt jeden Schwung um weitere Treffer. Für Aspect of Walloping und die Technik Two-Handed Mace sollte auch deine Einhandwaffe ein **Mace** sein.
+Die beiden Sets hängen an zwei Bedingungen. **Sescherons Zorn** macht dich über 100 Wut Kolossal, **Schmelztiegel des Berserkers** wird stärker, je länger Berserkermodus anhält. **Aspekt der Wutkontrolle**, per Transfiguration auf dem Amulett, hält Berserkermodus über 50 Wut aktiv und verbindet beides. **Klingensturm** ergänzt jeden Schwung um weitere Treffer. Für Aspect of Walloping und die Technik Zweihandstreitkolben sollte auch deine Einhandwaffe ein **Streitkolben** sein.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Double Swing** | 15 | Flurry, Damage Increase, Chance to Hit Twice |
-| **Challenging Shout** | 15 | Bawl, Duration Bonus, Damage Bonus |
-| **Rallying Cry** | 15 | Booming, Fortify, Potency |
-| **Wrath of the Berserker** | 15 | Full Throttle, Fury Generation, Overpower |
-| **War Cry** | 4 | Mighty Roar, Vulnerable, Ferocity |
-| **Lunging Strike** | 1 | Skewer, Healing, Fury Generation |
+| **Doppelschwung** | 15 | Klingensturm, Schadenserhöhung, Chance to Hit Twice |
+| **Herausforderungsruf** | 15 | Johlen, Dauerbonus, Schadensbonus |
+| **Schlachtruf** | 15 | Booming, Stählung, Potenz |
+| **Zorn des Berserkers** | 15 | Full Throttle, Wuterzeugung, Überwältigen |
+| **Kriegsschrei** | 4 | Erschütternder Kriegsschrei, Verwundbar, Wildheit |
+| **Sprungschlag** | 1 | Skewer, Heilung, Wuterzeugung |
 
-**Technique:** Two-Handed Mace.
+**Technik:** Zweihandstreitkolben.
 
 ## Rotation
 
-1. Nutze Rallying Cry, War Cry und Challenging Shout, sobald sie bereit sind.
-2. Geh in die Mitte der Gruppe; Lunging Strike schließt Lücken und bringt Fury.
-3. Halte Double Swing gedrückt.
-4. Nutze Wrath of the Berserker bei Elite-Gegnern und dichten Gruppen.
-5. Zieh weiter, bevor Fury unter 100 fällt.
+1. Nutze Schlachtruf, Kriegsschrei und Herausforderungsruf, sobald sie bereit sind.
+2. Geh in die Mitte der Gruppe; Sprungschlag schließt Lücken und bringt Wut.
+3. Halte Doppelschwung gedrückt.
+4. Nutze Zorn des Berserkers bei Elitegegnern und dichten Gruppen.
+5. Zieh weiter, bevor Wut unter 100 fällt.
 
-**Boss:** Steh so nah, dass beide Schwünge treffen, und starte Wrath of the Berserker mit voller Fury.
+**Boss:** Steh so nah, dass beide Schwünge treffen, und starte Zorn des Berserkers mit voller Wut.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Tuskhelm of Joritz the Mighty | Strength, Cooldown Reduction, Maximum Resource, Maximum Life | Maximum Life · Yax + Gar |
-| **Brust** | Aspect of Disobedience | Strength, Fury Regeneration, Maximum Life, Maximum Resource | Maximum Life · Cir + Kry |
-| **Handschuhe** | Twin Strikes | Critical Strike Chance, Ranks to Double Swing, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Critical Strike Damage |
-| **Hose** | Juggernaut’s Aspect | Strength, Maximum Life, Fury Regeneration, Resistance to All Elements | Maximum Life · 2× Grand Ruby |
-| **Stiefel** | Earthstriker’s Aspect | Strength, Movement Speed, Fury Regeneration, Maximum Life | Evade Cooldown Reduction |
-| **Amulett** | Crushing Aspect | Physical Damage Multiplier, Ranks to All Skills, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Cooldown Reduction · Grand Ruby |
-| **Ring 1** | Edgemaster’s Aspect | Cooldown Reduction, Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Cooldown Reduction · Grand Topaz |
-| **Ring 2** | Aspect of Inner Calm | Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Cooldown Reduction | Cooldown Reduction · Grand Sapphire |
-| **Einhandwaffe 1** | Aspect of the Warpath | Weapon Damage, Strength, Maximum Life, Critical Strike Damage Multiplier | Critical Strike Damage · Grand Skull |
-| **Einhandwaffe 2** | Ramaladni’s Magnum Opus | Weapon Damage, Maximum Resource, Strength, Critical Strike Damage Multiplier | Critical Strike Chance · Grand Skull |
-| **Zweihand (Hieb)** | Aspect of Walloping | Strength, Critical Strike Damage Multiplier, Maximum Life | Critical Strike Chance · 2× Grand Skull |
-| **Zweihand (Wucht)** | Duelist’s Aspect | All Damage Multiplier, Strength, Maximum Life, Critical Strike Damage Multiplier | Critical Strike Damage · 2× Grand Skull |
+| **Helm** | Hauerhelm von Joritz dem Mächtigen | Stärke, Abklingzeitreduktion, Maximale Ressource, Maximales Leben | Maximales Leben · Yax + Gar |
+| **Brust** | Aspect of Disobedience | Stärke, Wutregeneration, Maximales Leben, Maximale Ressource | Maximales Leben · Cir + Kry |
+| **Handschuhe** | Zwillingsschläge | Kritische Trefferchance, Ränge für Doppelschwung, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Kritischer Trefferschaden |
+| **Hose** | Aspekt des Molochs | Stärke, Maximales Leben, Wutregeneration, Widerstand gegen alle Schadensarten | Maximales Leben · 2× Großer Rubin |
+| **Stiefel** | Aspekt des Erdwüters | Stärke, Bewegungsgeschwindigkeit, Wutregeneration, Maximales Leben | Abklingzeitreduktion für Entrinnen |
+| **Amulett** | Crushing Aspect | Physischer-Schaden-Multiplikator, Ranks to All Fertigkeiten, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Abklingzeitreduktion · Großer Rubin |
+| **Ring 1** | Aspekt des Klingenmeisters | Abklingzeitreduktion, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Abklingzeitreduktion · Großer Topas |
+| **Ring 2** | Aspekt der inneren Ruhe | Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion | Abklingzeitreduktion · Großer Saphir |
+| **Einhandwaffe 1** | Aspect of the Warpath | Waffenschaden, Stärke, Maximales Leben, Kritischer Trefferschaden-Multiplikator | Kritischer Trefferschaden · Großer Schädel |
+| **Einhandwaffe 2** | Ramaladnis Opus Magnum | Waffenschaden, Maximale Ressource, Stärke, Kritischer Trefferschaden-Multiplikator | Kritische Trefferchance · Großer Schädel |
+| **Zweihand (Hieb)** | Aspect of Walloping | Stärke, Kritischer Trefferschaden-Multiplikator, Maximales Leben | Kritische Trefferchance · 2× Großer Schädel |
+| **Zweihand (Wucht)** | Duelist's Aspect | Multiplikator für jeglichen Schaden, Stärke, Maximales Leben, Kritischer Trefferschaden-Multiplikator | Kritischer Trefferschaden · 2× Großer Schädel |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Aspect of Anger Management; Zweihand (Hieb): Physical Damage.
+**Transfigurieren:** Amulett: Aspekt der Wutkontrolle; Zweihand (Hieb): Physischer Schaden.
 
-**Horadric-Affixe:** Brust, Stiefel, Einhandwaffe 1, Zweihand (Wucht): Damage Reduction while Berserking; Amulett: +1 Berserker’s Crucible; Ring 1, Ring 2: +1 Sescheron’s Fury.
+**Horadrische Affixe:** Brust, Stiefel, Einhandwaffe 1, Zweihand (Wucht): Schadensreduktion im Berserkermodus; Amulett: +1 Schmelztiegel des Berserkers; Ring 1, Ring 2: +1 Sescherons Zorn.
 
-Wenn du zu wenig aushältst, kommt statt Crushing Aspect Juggernaut’s Aspect oder Aspect of Disobedience auf das Amulett. Ein gut gerolltes The Furnace kann eine der Zweihandwaffen ersetzen.
+Wenn du zu wenig aushältst, kommt statt Crushing Aspect Aspekt des Molochs oder Aspect of Disobedience auf das Amulett. Ein gut gerollter Schmelzofen kann eine der Zweihandwaffen ersetzen.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 3× Berserker’s Crucible, 2× Sescheron’s Fury und Fists of Fate. Set-Teile inklusive Horadric-Schmuck: **Berserker’s Crucible: 4**; **Sescheron’s Fury: 4**. Endziel ist, mit Seal of the Diamond Mind beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Seal vervollständigst du zuerst fünf Teile des Hauptsets.
+In das Siegel kommen diese Zauber: 3× Schmelztiegel des Berserkers, 2× Sescherons Zorn und Fäuste des Schicksals. Set-Teile inklusive horadrischem Schmuck: **Schmelztiegel des Berserkers: 4**; **Sescherons Zorn: 4**. Endziel ist, mit Siegel des diamantenen Geistes beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Siegel vervollständigst du zuerst fünf Teile des Hauptsets.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Yax + Gar** | Offering entsteht durch: ein Heiltrank. Beim Auslösen gilt: du erhältst bis zu 10 % Critical Strike Chance. |
-| **Cir + Kry** | Offering entsteht durch: fünf Zauber. Beim Auslösen gilt: Vortex zieht Gegner zusammen. |
+| **Yax + Gar** | Opfergabe entsteht durch: ein Heiltrank. Beim Auslösen gilt: du erhältst bis zu 10 % kritische Trefferchance. |
+| **Cir + Kry** | Opfergabe entsteht durch: fünf Zauber. Beim Auslösen gilt: Vortex zieht Gegner zusammen. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Ambidextrous |
-| 2 | Warbringer | Crusher |
-| 3 | Carnage | Imbiber |
-| 4 | Weapons Master | Marshal |
-| 5 | Flawless Technique | Wrath |
+| 1 | Starttafel | Beidhändig |
+| 2 | Kriegshetzer | Zermalmer |
+| 3 | Gemetzel | Imbiber |
+| 4 | Waffenmeister | Marschall |
+| 5 | Makellose Technik | Zorn |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
-**Subo** ist der Hauptbegleiter und hält Gegner aus der Distanz fest. **Varyana** kommt als Verstärkung und gibt mit Bloodthirst Attack Speed.
+**Subo** ist der Hauptbegleiter und hält Gegner aus der Distanz fest. **Varyana** kommt als Verstärkung und gibt mit Blutdurst Angriffsgeschwindigkeit.
 
 ## Nächster Schritt
 
-Mehr Bewegung bietet [Whirlwind](/de/spiele/barbarian-whirlwind-endgame-s16), für die höchsten Stufen lohnt sich [Flay](/de/spiele/barbarian-flay-endgame-s16). Beim Leveln hilft der [Whirlwind-Leveling-Guide](/de/spiele/barbarian-whirlwind-leveling-s16).
+Mehr Bewegung bietet [Wirbelwind](/de/spiele/barbarian-whirlwind-endgame-s16), für die höchsten Stufen lohnt sich [Schinden](/de/spiele/barbarian-flay-endgame-s16). Beim Leveln hilft der [Wirbelwind-Leveling-Guide](/de/spiele/barbarian-whirlwind-leveling-s16).
 
 ## Häufige Fehler
 
-- Fury unter 100 fallen lassen.
+- Wut unter 100 fallen lassen.
 - Vom Rand der Gruppe schwingen: Die Hälfte geht daneben.
-- Eine Einhandwaffe tragen, die kein Mace ist.
+- Eine Einhandwaffe tragen, die kein Streitkolben ist.
 
 ## Offizielle Patchnotes
 

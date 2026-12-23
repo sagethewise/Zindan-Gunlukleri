@@ -1,128 +1,128 @@
 ## Build-Übersicht
 
-Seid gegrüßt, Hüter der Natur! **Leap (Trample) Druide** ist ein S-Tier-Endgame-Build in Saison 16 mit Mobilität, Flächenschaden und Widerstand. Auf dem PTR wurde Tower 143 mit der Standard-Variante geschafft; die finalen Verbesserungen von Trample und Song of the Old Mountain machen Tower 150 zum Ziel, nicht zur Garantie.
+Seid gegrüßt, Hüter der Natur! **Sprung (Niedertrampeln) Druide** ist ein S-Tier-Endgame-Build in Saison 16 mit Mobilität, Flächenschaden und Widerstand. Auf dem PTR wurde Turm 143 mit der Standard-Variante geschafft; die finalen Verbesserungen von Niedertrampeln und Lied des alten Berges machen Turm 150 zum Ziel, nicht zur Garantie.
 
 ## Kernmechanik — Fünf-Sekunden-Regel
 
-> **Insatiable Fury ist Pflicht.** Nutze Trample innerhalb von fünf Sekunden erneut. Wird das Zeitfenster verpasst, gilt die normale Abklingzeit von zwölf Sekunden. Halte den Rhythmus auch unterwegs.
+> **Unersättliche Wut ist Pflicht.** Nutze Niedertrampeln innerhalb von fünf Sekunden erneut. Wird das Zeitfenster verpasst, gilt die normale Abklingzeit von zwölf Sekunden. Halte den Rhythmus auch unterwegs.
 
-Ifeh's Dire Totem und Trample: Brunt Force unterstützen Schaden. Barrieren, Heilung und Rush of the Red Wolf Moon helfen beim Überleben.
+Ifehs Totem des Unheils und Niedertrampeln: Brunt Force unterstützen Schaden. Barrieren, Heilung und Eifer des Roten Wolfsmonds helfen beim Überleben.
 
 ## Stärken und Schwächen
 
 | Stärken | Schwächen |
 |---|---|
 | Hohe Mobilität und schnelles Farmen | Fünf-Sekunden-Rhythmus beachten |
-| Starke Trample-Skalierung | Insatiable Fury und Ifeh's Dire Totem nötig |
-| Barriere und Heilung | Ressourcen- und CDR-Schwellen |
+| Starke Niedertrampeln-Skalierung | Unersättliche Wut und Ifehs Totem des Unheils nötig |
+| Barriere und Heilung | Ressourcen- und Schwellen für Abklingzeitreduktion |
 
 ## Varianten
 
 | Variante | Ziel |
 |---|---|
-| Temu Leap Druide | Einstieg ohne Mythics, etwa 200 Paragon-Punkte; Trample: Spirit |
-| Standard | Tower 145+ |
-| Endgame | Tower 150 als Ziel; Mythics, Glyphen Stufe 150, Masterworking |
+| Temu Leap Druide | Einstieg ohne mythische Gegenstände, etwa 200 Paragonpunkte; Niedertrampeln: Geisteskraft |
+| Standard | Turm 145+ |
+| Endgame | Turm 150 als Ziel; mythische Gegenstände, Glyphen Stufe 150, Vollendung |
 | Push | Maximaler DPS für Rangliste; allgemein nicht empfohlen |
 
-Beginne mit dem [Lightning-Storm-Claw-Leveling-Guide](/de/spiele/druid-lightning-storm-claw-leveling-s16).
+Beginne mit dem [Gewittersturm-Klaue-Leveling-Guide](/de/spiele/druid-lightning-storm-claw-leveling-s16).
 
 ## Spielweise und Rotation
 
-1. Erzeuge mit Shapeshifting-Treffern 50 Inner-Beast-Stapel.
-2. Aktiviere Grizzly Rage.
-3. Springe mit Trample in Gruppen.
-4. Nutze Debilitating Roar nach Grizzly Rage (etwa 4,5 Sekunden zusätzliche Dauer); ziehe Gegner mit Cyclone Armor zusammen.
-5. Wiederhole Trample innerhalb von fünf Sekunden. Bei ausreichendem CDR kann Grizzly Rage nach Ablauf erneut aktiviert werden; bei Unterbruch Stapel neu aufbauen.
+1. Erzeuge mit Treffern mit Gestaltwandelfertigkeiten 50 Innere-Bestie-Stapel.
+2. Aktiviere Grizzlyzorn.
+3. Springe mit Niedertrampeln in Gruppen.
+4. Nutze Schwächendes Gebrüll nach Grizzlyzorn (etwa 4,5 Sekunden zusätzliche Dauer); ziehe Gegner mit Zyklonrüstung zusammen.
+5. Wiederhole Niedertrampeln innerhalb von fünf Sekunden. Bei ausreichender Abklingzeitreduktion kann Grizzlyzorn nach Ablauf erneut aktiviert werden; bei Unterbruch Stapel neu aufbauen.
 
 ## Ausrüstung und Aspekte
 
 | Platz | Gegenstand / Aspekt | Funktion |
 |---|---|---|
 | **Helm** | Aspect of Debilitating Toxins | Schutz gegen vergiftete Gegner. |
-| **Brustschutz** | Insatiable Fury | Pflicht; Trample-Zyklus. |
-| **Handschuhe** | Aspect of the Changeling's Debt | Giftschadenssynergie. |
-| **Beinschutz** | Snowveiled Aspect / Temerity | Unstoppable oder Barriere (Temerity: 4 Sekunden). |
-| **Stiefel** | Aspect of Anger Management | Berserking bei hohen Ressourcen. |
+| **Brustschutz** | Unersättliche Wut | Pflicht; Niedertrampeln-Zyklus. |
+| **Handschuhe** | Aspekt der Schuld des Wechselbalgs | Giftschadenssynergie. |
+| **Beinschutz** | Aspekt des Schneeschleiers / Verwegenheit | Unaufhaltsam oder Barriere (Verwegenheit: 4 Sekunden). |
+| **Stiefel** | Aspekt der Wutkontrolle | Berserkermodus bei hohen Ressourcen. |
 | **Amulett** | Crushing Aspect | Schadensmultiplikator. |
-| **Ring 1** | Envenomed Aspect | 45–60 % Bonusschaden gegen vergiftete Ziele; Vergiften macht Ziele verwundbar. |
-| **Ring 2** | Conceited Aspect / Malefic Crescent | Barriereschaden oder alternatives Unique. |
-| **Einhand-Axt** | Archdruid's Aspect | Natur- und Gestaltwandelunterstützung. |
-| **Nebenhand** | Ifeh's Dire Totem | Zentrales Schadensitem. |
+| **Ring 1** | Vergiftender Aspekt | 45–60 % Bonusschaden gegen vergiftete Ziele; Vergiften macht Ziele verwundbar. |
+| **Ring 2** | Eitler Aspekt / Sichel der Boshaftigkeit | Barriereschaden oder alternativer einzigartiger Gegenstand. |
+| **Einhand-Axt** | Erzdruidischer Aspekt | Natur- und Gestaltwandelunterstützung. |
+| **Nebenhand** | Ifehs Totem des Unheils | Zentrales Schadensitem. |
 
-## Schwellenwerte und Masterworking
+## Schwellenwerte und Vollendung
 
 | Wert | Ziel |
 |---|---|
-| Critical Strike Chance | 85 % angezeigt + 15 % Howling Thunder |
-| Base Toughness | Etwa 790k oder mehr in der Stadt |
-| Maximum Life | 50.000+ HP |
-| Barriere | 99 % mit Earthen Bulwark, Obergrenze 100 % |
+| Kritische Trefferchance | 85 % angezeigt + 15 % Heulender Donner |
+| Grundzähigkeit | Etwa 790k oder mehr in der Stadt |
+| Maximales Leben | 50.000+ HP |
+| Barriere | 99 % mit Irdenes Bollwerk, Obergrenze 100 % |
 
-- 1H Axe und Ifeh's Dire Totem: Critical Strike Damage bei 85 % Crit Chance, sonst Crit Chance auf Totem.
-- Handschuhe und Amulett: einmal Critical Strike Damage, einmal Vulnerable Damage.
-- Ringe und weitere geeignete Ausrüstung: Vulnerable Damage.
+- 1H Axe und Ifehs Totem des Unheils: Kritischer Trefferschaden bei 85 % kritischer Trefferchance, sonst kritische Trefferchance auf Totem.
+- Handschuhe und Amulett: einmal kritischer Trefferschaden, einmal Schaden gegen verwundbare Ziele.
+- Ringe und weitere geeignete Ausrüstung: Schaden gegen verwundbare Ziele.
 
-## Talisman und Spirit Boons
+## Talisman und Geistersegen
 
-Je nach Horadric-Ringeffekten Song of the Old Mountain (5 Teile) und Rush of the Red Wolf Moon (3 oder 5) anstreben. Charms: Ranks to Shapeshifting Skills, ein bis zwei Werewolf Skills und fehlende Widerstände.
+Je nach horadrischen Ringeffekten Lied des alten Berges (5 Teile) und Eifer des Roten Wolfsmonds (3 oder 5) anstreben. Zauber: Ranks to Shapeshifting Fertigkeiten, ein bis zwei Werwolf Fertigkeiten und fehlende Widerstände.
 
 ## Fertigkeitspunkte — Übergangsbuild
 
-Diese Tabelle umfasst die **82 sichtbaren Punkte** für den Wechsel zu Leap. Schritt 84 ist nicht sichtbar und wurde nicht ergänzt; dies ist nicht die vollständige Tower-150-Verteilung.
+Diese Tabelle umfasst die **82 sichtbaren Punkte** für den Wechsel zu Sprung. Schritt 84 ist nicht sichtbar und wurde nicht ergänzt; dies ist nicht die vollständige Turm-150-Verteilung.
 
-| Schritt | Fertigkeit / Upgrade | Hauptfertigkeit | Punkte |
+| Schritt | Fertigkeit / Aufwertung | Hauptfertigkeit | Punkte |
 |---:|---|---|---:|
-| 2–13 | **Earthen Bulwark** | — | +12 |
-| 14 | **Fortify and Healing** | Earthen Bulwark | +1 |
-| 15 | **Travertine Bulwark** | Earthen Bulwark | +1 |
-| 16 | **Overpower** | Earthen Bulwark | +1 |
-| 17–31 | **Cyclone Armor** | — | +15 |
-| 32 | **Increased Radius** | Cyclone Armor | +1 |
-| 33 | **Reversal** | Cyclone Armor | +1 |
-| 34 | **Resistance** | Cyclone Armor | +1 |
-| 35 | **Debilitating Roar** | — | +1 |
-| 36 | **Booming Roar** | Debilitating Roar | +1 |
-| 37 | **Hurricane** | — | +1 |
-| 38 | **Derecho** | Hurricane | +1 |
-| 39 | **Weaken** | Hurricane | +1 |
-| 40–51 | **Trample** | — | +12 |
-| 52 | **Spirit** | Trample | +1 |
-| 53 | **Stun** | Trample | +1 |
-| 54 | **Brunt Force** | Trample | +1 |
-| 55 | **Grizzly Rage** | — | +1 |
-| 56 | **Cornered Beast** | Grizzly Rage | +1 |
-| 57 | **Cooldown Reduction** | Grizzly Rage | +1 |
-| 58 | **Lightning Storm** | — | +1 |
-| 59 | **Hero of the Storm** | Lightning Storm | +1 |
-| 60 | **Additional Strikes** | Lightning Storm | +1 |
-| 61 | **Earthen Bulwark** | — | +1 |
-| 62–64 | **Trample** | — | +3 |
-| 65–67 | **Debilitating Roar** | — | +3 |
-| 68 | **Resolve** | Grizzly Rage | +1 |
-| 69–74 | **Debilitating Roar** | — | +6 |
-| 75 | **Minimum Strikes** | Lightning Storm | +1 |
-| 76 | **Cooldown** | Debilitating Roar | +1 |
-| 77 | **Increased Duration** | Debilitating Roar | +1 |
-| 78–79 | **Earthen Bulwark** | — | +2 |
-| 80–83 | **Debilitating Roar** | — | +4 |
+| 2–13 | **Irdenes Bollwerk** | — | +12 |
+| 14 | **Stählung und Heilung** | Irdenes Bollwerk | +1 |
+| 15 | **Kalksteinbollwerk** | Irdenes Bollwerk | +1 |
+| 16 | **Überwältigen** | Irdenes Bollwerk | +1 |
+| 17–31 | **Zyklonrüstung** | — | +15 |
+| 32 | **Erhöhter Radius** | Zyklonrüstung | +1 |
+| 33 | **Reversal** | Zyklonrüstung | +1 |
+| 34 | **Widerstand** | Zyklonrüstung | +1 |
+| 35 | **Schwächendes Gebrüll** | — | +1 |
+| 36 | **Booming Roar** | Schwächendes Gebrüll | +1 |
+| 37 | **Hurrikan** | — | +1 |
+| 38 | **Derecho** | Hurrikan | +1 |
+| 39 | **Schwächen** | Hurrikan | +1 |
+| 40–51 | **Niedertrampeln** | — | +12 |
+| 52 | **Geisteskraft** | Niedertrampeln | +1 |
+| 53 | **Betäuben** | Niedertrampeln | +1 |
+| 54 | **Brunt Force** | Niedertrampeln | +1 |
+| 55 | **Grizzlyzorn** | — | +1 |
+| 56 | **Bestie in Bedrängung** | Grizzlyzorn | +1 |
+| 57 | **Abklingzeitreduktion** | Grizzlyzorn | +1 |
+| 58 | **Gewittersturm** | — | +1 |
+| 59 | **Held des Sturms** | Gewittersturm | +1 |
+| 60 | **Zusätzliche Schläge** | Gewittersturm | +1 |
+| 61 | **Irdenes Bollwerk** | — | +1 |
+| 62–64 | **Niedertrampeln** | — | +3 |
+| 65–67 | **Schwächendes Gebrüll** | — | +3 |
+| 68 | **Entschlossenheit** | Grizzlyzorn | +1 |
+| 69–74 | **Schwächendes Gebrüll** | — | +6 |
+| 75 | **Mindestanzahl an Schlägen** | Gewittersturm | +1 |
+| 76 | **Abklingzeit** | Schwächendes Gebrüll | +1 |
+| 77 | **Erhöhte Dauer** | Schwächendes Gebrüll | +1 |
+| 78–79 | **Irdenes Bollwerk** | — | +2 |
+| 80–83 | **Schwächendes Gebrüll** | — | +4 |
 
 ### Endgame-Optimierung
 
-- Earthen Bulwark: bis 99 % Barriere investieren.
-- Debilitating Roar: Abklingzeit an aktive Dauer angleichen.
-- Grizzly Rage: Rang 25 einschließlich Charm-Boni anstreben; übrige geeignete Punkte hier investieren.
-- Lightning Storm: Hero of the Storm ist optional für Gift; Blood Howl oder Earthen Bulwark als Alternative prüfen.
+- Irdenes Bollwerk: bis 99 % Barriere investieren.
+- Schwächendes Gebrüll: Abklingzeit an aktive Dauer angleichen.
+- Grizzlyzorn: Rang 25 einschließlich Zauber-Boni anstreben; übrige geeignete Punkte hier investieren.
+- Gewittersturm: Held des Sturms ist optional für Gift; Blutgeheul oder Irdenes Bollwerk als Alternative prüfen.
 
 ## Söldner und Paragon
 
-Raheir für Tower/Push. In der offenen Welt Subo (Critical Strike Damage) mit Raheir als Verstärkung. Inner Beast, Howling Thunder, Widerstände und defensive Knoten priorisieren.
+Raheir für Turm/Push. In der offenen Welt Subo (kritischer Trefferschaden) mit Raheir als Verstärkung. Innere Bestie, Heulender Donner, Widerstände und defensive Knoten priorisieren.
 
 ## Fehlerbehebung
 
-- **Spirit:** Bei Ressourcenproblemen mit Crown of Lucion und Anger Management Trample: Spirit, Resource Cost Reduction auf geeigneten Ringen oder Gift of the Stag statt Wariness erwägen.
-- **Grizzly Rage CDR:** Cooldown Reduction auf geeignetem Schmuck; bei Bedarf Calm Before the Storm statt Iron Feather.
-- **Trample-Zyklus:** Insatiable Fury und Fünf-Sekunden-Rhythmus prüfen.
+- **Geisteskraft:** Bei Ressourcenproblemen mit Krone von Lucion und Aspekt der Wutkontrolle Niedertrampeln: Geisteskraft, Ressourcenkostenreduktion auf geeigneten Ringen oder Geschenk des Hirsches statt Argwohn erwägen.
+- **Grizzlyzorn-Abklingzeitreduktion:** Abklingzeitreduktion auf geeignetem Schmuck; bei Bedarf Ruhe vor dem Sturm statt Eisenfeder.
+- **Niedertrampeln-Zyklus:** Unersättliche Wut und Fünf-Sekunden-Rhythmus prüfen.
 
 Viel Erfolg in Sanktuario!
 

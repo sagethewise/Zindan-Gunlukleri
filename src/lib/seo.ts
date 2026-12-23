@@ -149,7 +149,7 @@ export function articleSchema({ post, title, description, locale, path, breadcru
         author: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL }, publisher: { "@id": `${SITE_URL}/#organization` },
         image: [absoluteUrl(post.metadata.coverImage || SOCIAL_IMAGE)],
         articleSection: post.metadata.category,
-        ...(post.metadata.tags?.length ? { keywords: [...new Set(post.metadata.tags.map(tag=>tagLabel(tag,locale)))] } : {}),
+        ...(post.metadata.tags?.length ? { keywords: [...new Set(post.metadata.tags.map(tag=>tagLabel(tag,locale,post.metadata.tags)))] } : {}),
         ...(dates.published ? { datePublished: dates.published } : {}),
         ...(dates.modified ? { dateModified: dates.modified } : {}),
       },

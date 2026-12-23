@@ -1,4 +1,4 @@
-Der Hotfix vom 8. Dezember erhöht die Droprate von Attuned Primordial Dust und korrigiert zu häufige Belial-Begegnungen über den War-Plans-Knoten Lair of Plenty. Eine genaue neue Droprate wurde nicht genannt.
+Der Hotfix vom 8. Dezember erhöht die Droprate von Attuned Primordial Dust und korrigiert zu häufige Belial-Begegnungen über den Kriegsplanknoten Unterschlupf der Fülle. Eine genaue neue Droprate wurde nicht genannt.
 
 ## Auswirkungen auf Guides
 

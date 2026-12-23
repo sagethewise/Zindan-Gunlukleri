@@ -6,10 +6,10 @@ In den ersten Tagen der Saison 16 berichten Spieler von Unterschieden zwischen P
 
 | Bereich | Gemeldetes Verhalten |
 | --- | --- |
-| Helltide | Beobachtungen zu häufigeren Hellworms |
-| Mythic Uniques | Häufigere Drops gemeldet; genaue Rate unbekannt |
+| Höllenflut | Beobachtungen zu häufigeren Höllenwürmer |
+| Mythische einzigartige Gegenstände | Häufigere Drops gemeldet; genaue Rate unbekannt |
 | Kritischer Trefferschaden | Einige additive PTR-Werte fehlen laut Berichten live |
-| Horadric Items | Berichte über widersprüchliche Affix-/Aspektwerte |
+| horadrische Gegenstände | Berichte über widersprüchliche Affix-/Aspektwerte |
 
 ## Einordnung
 

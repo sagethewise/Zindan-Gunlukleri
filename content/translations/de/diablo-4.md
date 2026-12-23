@@ -3,7 +3,7 @@
 ## Allgemeine Informationen
 | Merkmal | Angaben |
 |---|---|
-| Veröffentlichung | 5. Juni 2023 (Deluxe & Ultimate: 2. Juni) |
+| Veröffentlichung | 5. Juni 2023 (Deluxe & ultimative Fertigkeit: 2. Juni) |
 | Plattformen | PC, PS4, PS5, Xbox One, Xbox Series X/S |
 | Entwickler / Publisher | Blizzard Entertainment |
 | Genre | Action-RPG (Hack and Slash) |
@@ -30,29 +30,29 @@
 | Open-World-Aufgaben und Erkundung | Begrenztes Endgame-Angebot |
 
 ## 📅 Saison-Updates
-### Saison 1: Season of the Malignant (Juli 2023)
+### Saison 1: Saison der Boshaftigkeit (Juli 2023)
 Boshafte Herzen und neue Kräfte; die Pflicht, einen Saisoncharakter zu erstellen, war umstritten.
 
-### Saison 2: Season of Blood (Oktober 2023)
+### Saison 2: Saison des Blutes (Oktober 2023)
 Vampirkräfte und Bossüberarbeitungen wurden überwiegend positiv aufgenommen.
 
-### Saison 3: Season of the Construct (Januar 2024)
+### Saison 3: Saison des Konstrukts (Januar 2024)
 Ein Konstruktbegleiter und Dungeons mit Fallen; die Inhaltsvielfalt wurde kritisiert.
 
-### Saison 4: Loot Reborn (Mai 2024)
-Große Überarbeitung von Beute und Gegenständen, Tempering und Masterworking. Eine der am meisten erwarteten Saisons.
+### Saison 4: Frische Beute (Mai 2024)
+Große Überarbeitung von Beute und Gegenständen, Härtung und Vollendung. Eine der am meisten erwarteten Saisons.
 
 ## 📅 Saisons 2025
-### Saison 7: Season of Witchcraft (Januar–April)
+### Saison 7: Saison der Hexenmacht (Januar–April)
 Neue Hexereikräfte, ein Rabe als Begleiter und die Waffenkammer zum Speichern von Builds.
 
-### Saison 8: Belial's Return (April–Juli)
+### Saison 8: Belials Wiederkunft (April–Juli)
 Belial, der Herr der Lügen, als Hauptboss, Erscheinungsübergriffe und das Reliquiar-System für einen personalisierten Battle Pass.
 
-### Saison 9: Sins of the Horadrim (Juli–September)
+### Saison 9: Sünden der Horadrim (Juli–September)
 Horadrische Kräfte, Dungeon-Updates und Tastatur-/Mausunterstützung auf Konsolen.
 
-### Saison 10: Infernal Chaos (September–Dezember)
+### Saison 10: Höllenchaos (September–Dezember)
 Updates für die Höllenhorden und eine zweite IP-Kollaboration, die im Original noch als unangekündigt beschrieben wurde.
 
 ## 🔮 Zukunftspläne (2026 und danach)

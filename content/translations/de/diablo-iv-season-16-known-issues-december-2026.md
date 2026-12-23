@@ -7,7 +7,7 @@ In der ersten Woche von Saison 16 melden Spieler im offiziellen Fehlerforum vers
 | Bereich | Meldung |
 | --- | --- |
 | Loot-Filter | Importcode wird abgelehnt oder lässt sich nicht hinzufügen |
-| Horadric Items | Beschwerden über Aspektwerte und Transmutationsergebnisse |
+| horadrische Gegenstände | Beschwerden über Aspektwerte und Transmutationsergebnisse |
 | Inventar und Karte | Einfrieren und Ruckeln am PC |
 | Saisonquest | The Right Hand of Death bleibt bei 0/1 |
 

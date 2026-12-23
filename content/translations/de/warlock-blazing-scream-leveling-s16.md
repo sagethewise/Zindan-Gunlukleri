@@ -1,12 +1,12 @@
 ## Build-Übersicht
 
-Auf Stufe 15 ermöglicht Orbital Scream mobilen Schaden. Der Abodian-Aufbau funktioniert ohne Pflichtausrüstung. Nether Step und Dark Prison sind eine eigene Alternative.
+Auf Stufe 15 ermöglicht Orbital Scream mobilen Schaden. Der Abodian-Aufbau funktioniert ohne Pflichtausrüstung. Tiefenschritt und Finsteres Verlies sind eine eigene Alternative.
 
-> Season 16 · Level 1–70 · S Tier · Wrath
+> Saison 16 · Level 1–70 · S Tier · Zorn
 
-| Class | Skill | Resource |
+| Klasse | Skill | Ressource |
 |---|---|---|
-| Warlock | Blazing Scream | Wrath |
+| Hexenmeister | Sengender Schrei | Zorn |
 
 ## Stärken und Schwächen
 
@@ -18,25 +18,25 @@ Auf Stufe 15 ermöglicht Orbital Scream mobilen Schaden. Der Abodian-Aufbau funk
 
 | Hauptvariante | Alternative |
 |---|---|
-| Dread Claws | Command Fallen |
-| Molten Bomb | Blazing Scream: Orbital Scream |
-| Blazing Scream: Orbital Scream | Nether Step |
-| Summon Abodian | Dark Prison |
-| — | Terror Swarm |
+| Grauensklauen | Befehligen des Gefallenen |
+| Schmelzbombe | Sengender Schrei: Orbital Scream |
+| Sengender Schrei: Orbital Scream | Tiefenschritt |
+| Abodian herbeirufen | Finsteres Verlies |
+| — | Schreckensschwarm |
 
-Orbital Scream + Abodian / Orbital Scream + Impact Velocity
+Orbital Scream + Abodian / Orbital Scream + Einschlaggeschwindigkeit
 
-## Skill-Leveling-Pfad
+## Fertigkeitspfad beim Leveln
 
 | Stufe | Hauptvariante | Alternative |
 |---|---|---|
-| 1–14 | Dread Claws / Molten Bomb | Command Fallen → Blazing Scream (3) → Nether Step / Dark Prison (4) |
-| 15 | Orbital Scream + Summon Abodian | Orbital Scream + Impact Velocity |
-| 19–33 | Blazing Scream ranks | Terror Swarm (19) / Pull (24) |
-| 34–40 | Orbital Scream | Chain Aura (34) / Searing Infestation (40) |
-| 41–70 | Blazing Scream / support | Nether Step / Dark Prison / Command Fallen |
+| 1–14 | Grauensklauen / Schmelzbombe | Befehligen des Gefallenen → Sengender Schrei (3) → Tiefenschritt / Finsteres Verlies (4) |
+| 15 | Orbital Scream + Abodian herbeirufen | Orbital Scream + Einschlaggeschwindigkeit |
+| 19–33 | Ränge für Sengender Schrei | Schreckensschwarm (19) / Pull (24) |
+| 34–40 | Orbital Scream | Kettenaura (34) / Searing Infestation (40) |
+| 41–70 | Sengender Schrei / Unterstützung | Tiefenschritt / Finsteres Verlies / Befehligen des Gefallenen |
 
-**Sichtbare Rangziele (keine vollständige Punktreihenfolge):** Blazing Scream 15 · Nether Step 15 · Terror Swarm 15 · Dark Prison 10 · Command Fallen 14
+**Sichtbare Rangziele (keine vollständige Punktreihenfolge):** Sengender Schrei 15 · Tiefenschritt 15 · Schreckensschwarm 15 · Finsteres Verlies 10 · Befehligen des Gefallenen 14
 
 ## Ausrüstung und Aspektbelegung
 
@@ -44,75 +44,75 @@ Die Hauptvariante benötigt keinen Pflichtaspekt; aktuelle DPS- und Defensivausr
 
 ### Alternative (Saison 16)
 
-| Ausrüstungsplatz | Aspect | Zweck | Farm / Kodex |
+| Ausrüstungsplatz | Aspekt | Zweck | Farm / Kodex |
 |---|---|---|---|
-| **Helm** | Juggernaut's Aspect | Rüstung auf Kosten der Evade-Abklingzeit. | Legendary → Codex |
-| **Brust** | Sadistic Aspect | Heilungssynergie beim Tod von Dämonen. | Legendary → Codex |
-| **Handschuhe** | Aspect of Ignition | Unterstützt durch Volatility verstärkte Skills. | Legendary → Codex |
-| **Hose** | Aspect of Heavenly Strength | Defensive mit Zweihandwaffe. | Legendary → Codex |
-| **Stiefel** | Aspect of Accursed Touch | Vampiric Curse und Vulnerable. | Legendary → Codex |
-| **Amulett** | Hellbent Commander Aspect | Unterstützt Summon-Schaden. | Legendary → Codex |
-| **Ring 1** | Edgemaster's Aspect | Schaden bei voller Ressource. | Oldstones · Scosglen |
-| **Ring 2** | Aggressive Aspect | Schaden in Bewegung. | Legendary → Codex |
-| **Waffe** | Demonic Aspect | Schadensstapel durch Demonology-Treffer. | Legendary → Codex |
+| **Helm** | Aspekt des Molochs | Rüstung auf Kosten der Abklingzeit von Entrinnen. | Legendär → Kodex der Macht |
+| **Brust** | Sadistischer Aspekt | Heilungssynergie beim Tod von Dämonen. | Legendär → Kodex der Macht |
+| **Handschuhe** | Aspekt der Zündung | Unterstützt durch Volatility verstärkte Fertigkeiten. | Legendär → Kodex der Macht |
+| **Hose** | Aspekt der himmlischen Stärke | Defensive mit Zweihandwaffe. | Legendär → Kodex der Macht |
+| **Stiefel** | Aspect of Accursed Touch | Vampirischer Fluch und Verwundbarkeit. | Legendär → Kodex der Macht |
+| **Amulett** | Aspekt „Versessener Kommandant“ | Unterstützt Schaden durch Herbeirufungen. | Legendär → Kodex der Macht |
+| **Ring 1** | Aspekt des Klingenmeisters | Schaden bei voller Ressource. | Altstein · Scosglen |
+| **Ring 2** | Aggressive Aspect | Schaden in Bewegung. | Legendär → Kodex der Macht |
+| **Waffe** | Demonic Aspect | Schadensstapel durch Treffer mit Dämonenkunde. | Legendär → Kodex der Macht |
 
-## Affixe und Tempering
+## Affixe und Härtung
 
-Waffen-DPS → Maximum Life → Willpower → Rüstung/Widerstände → Blazing-Scream-Ränge → Bewegungstempo. Impact Velocity beachten.
+Waffen-DPS → maximales Leben → Willenskraft → Rüstung/Widerstände → Sengender-Schrei-Ränge → Bewegungstempo. Einschlaggeschwindigkeit beachten.
 
-## Optionale Unique-Gegenstände
+## Optionale einzigartige Gegenstände
 
 | Gegenstand | Phase |
 |---|---|
-| Elegy | Endgame target |
-| Infernal Homunculus | Endgame target |
-| Moloch's Beating Flame | Endgame target |
-| The Eightfold Idol | Endgame target |
-| Hellhound's Sabatons | Endgame target |
+| Elegie | Endgame-Ziel |
+| Infernaler Homunkulus | Endgame-Ziel |
+| Pulsierende Flamme des Molochs | Endgame-Ziel |
+| Der Götze der acht Gesichter | Endgame-Ziel |
+| Sabatons des Höllenhunds | Endgame-Ziel |
 
-Kein Pflicht-Unique. Ziele für 70+; Drop-Bedingungen noch offen.
+Kein unverzichtbarer einzigartiger Gegenstand. Ziele für 70+; Drop-Bedingungen noch offen.
 
 ## Runen und Edelsteine
 
 | Rune | Zweck |
 |---|---|
 | Cir + Kel | Mobilitätsunterstützung |
-| Poc + Qua | Tempo bei Wrath-Verbrauch; kostenloses Orbital Scream allein reicht möglicherweise nicht. |
+| Poc + Qua | Tempo bei Zornverbrauch; kostenloses Orbital Scream allein reicht möglicherweise nicht. |
 
-Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Tempering-Werte noch nicht verifiziert.
+Edelsteine für defensive und Ressourcenlücken einsetzen. Genaue Edelstein- und Härtungswerte noch nicht verifiziert.
 
 ## Söldner und Verstärkung
 
 | Rolle | Empfehlung |
 |---|---|
-| Primary | Subo – Wire Trap / Trip Mines |
-| Reinforcement | Raheir – Bastion |
-| Trigger | Injured |
+| Haupt | Subo – Drahtfalle / Trip Mines |
+| Verstärkung | Raheir – Bollwerk |
+| Auslöser | Verletzt |
 
 Hauptsöldner und Verstärkung müssen verschiedene Begleiter sein.
 
 ## Talisman und Paragon
 
-Practiced Technique ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
+Versierte Technik ist beim Leveln eine gute Option für EP und Mobilität. Paragon-Ziele passend zur Variante wählen.
 
-**Paragon (Alternative):** Dynamism → Demonic Spicules → Greater Hex → Fathomless; Wrath / Headhunter
+**Paragon (Alternative):** Dynamismus → Dämonische Nadeln → Greater Hex → Aspekt der unergründlichen Dunkelheit; Zorn / Headhunter
 
 ## Spielrotation
 
 ### Normale Gegner
 
-Orbital Scream → Summon Abodian → next pack
+Orbital Scream → Abodian herbeirufen → nächste Gruppe
 
 ### Elite und Bosse
 
-Blazing Scream → Terror Swarm (Alternative) → Nether Step / Dark Prison (alternative)
+Sengender Schrei → Schreckensschwarm (Alternative) → Tiefenschritt / Finsteres Verlies (Alternative)
 
 ## Stufe 70 und Endgame
 
-Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf Unique- und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
+Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf einzigartige und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
 ## Offizielle Informationen und letzte Prüfung
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
 
-Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythic-Ziele, Drops, Tempering- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.
+Letzte Prüfung: 2. Dezember 2026. Genaue Punktreihenfolge, Mythische Ziele, Drops, Härtungs- und Edelsteinwerte sind nicht verifiziert; der Guide wurde nicht im Spiel getestet.

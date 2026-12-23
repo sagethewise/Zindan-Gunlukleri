@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Shadow-Dance-of-Knives-Schurke wirft Messer im Laufen, der eigentliche Schaden kommt aber von **Shadow Imbuement**, das sie tragen. Der Build ist für schnelles Farmen gemacht und ein guter Endgame-Einstieg für frische Schurken auf Stufe 70.
+Der Schatten-Tanz-der-Messer-Jäger wirft Messer im Laufen, der eigentliche Schaden kommt aber von **Schatteninfusion**, das sie tragen. Der Build ist für schnelles Farmen gemacht und ein guter Endgame-Einstieg für frische Jäger auf Stufe 70.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -14,89 +14,89 @@ Der Shadow-Dance-of-Knives-Schurke wirft Messer im Laufen, der eigentliche Schad
 
 ## So funktioniert der Build
 
-**Endemic** macht aus Shadow Imbuement einen Effekt, der sekundenlang wirkt und am Ende explodiert. In Saison 16 stapeln sich diese Anwendungen, der Schaden erreicht nach rund sechs Sekunden seinen Höhepunkt. Dance of Knives ist hier nur der Träger und bleibt bei einem Punkt; die Punkte gehen in Shadow Imbuement und Shadow Clone. Ein Dolch braucht den Temper **Lucky Hit: Poison Damage**, um Etna’s Lost Dagger auszulösen.
+**Endemisch** macht aus Schatteninfusion einen Effekt, der sekundenlang wirkt und am Ende explodiert. In Saison 16 stapeln sich diese Anwendungen, der Schaden erreicht nach rund sechs Sekunden seinen Höhepunkt. Tanz der Messer ist hier nur der Träger und bleibt bei einem Punkt; die Punkte gehen in Schatteninfusion und Schattenklon. Ein Dolch braucht die Härtung **Glückstreffer: Giftschaden**, um Etnas verlorener Dolch auszulösen.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Concealment** | 15 | Calculation |
-| **Dark Shroud** | 15 | Overflow, Critical Strike, Consume Chance |
-| **Shadow Clone** | 15 | Sentry, Weaken & Vulnerable, Cooldown |
-| **Shadow Imbuement** | 15 | Endemic, Duration, Overpower |
-| **Dash** | 6 | Echo, Critical Strike Chance, Charges and Cooldown Reduction |
-| **Dance of Knives** | 1 | Fan of Knives, Slow and Movement Speed, Lucky Hit |
+| **Verschleierung** | 15 | Calculation |
+| **Dunkler Schleier** | 15 | Überschuss, Kritischer Treffer, Consume Chance |
+| **Schattenklon** | 15 | Geschützturm, Schwächen & verwundbar, Abklingzeit |
+| **Schatteninfusion** | 15 | Endemisch, Dauer, Überwältigen |
+| **Preschen** | 6 | Echo, Kritische Trefferchance, Aufladungen und Abklingzeitreduktion |
+| **Tanz der Messer** | 1 | Fan of Knives, Verlangsamung und Bewegungsgeschwindigkeit, Glückstreffer |
 
-**Spezialisierung:** Preparation.
+**Spezialisierung:** Vorbereitung.
 
 ## Rotation
 
-1. Nutze Dark Shroud, Concealment und Shadow Imbuement, sobald sie bereit sind.
-2. Mit Dash in die Gruppe; so setzt das Blurring-Blade-Set Abklingzeiten zurück.
-3. Halte Dance of Knives gedrückt und bleib in der Gruppe in Bewegung.
-4. Rufe bei Elite-Gruppen Shadow Clone.
-5. Mit Dash weiter zur nächsten Gruppe.
+1. Nutze Dunkler Schleier, Verschleierung und Schatteninfusion, sobald sie bereit sind.
+2. Mit Preschen in die Gruppe; so setzt das Blurring-Blade-Set Abklingzeiten zurück.
+3. Halte Tanz der Messer gedrückt und bleib in der Gruppe in Bewegung.
+4. Rufe bei Elitegruppen Schattenklon.
+5. Mit Preschen weiter zur nächsten Gruppe.
 
-**Boss:** Lass die Schattenstapel nicht abreißen: Bleib am Ziel und rufe Shadow Clone zu Beginn des Kampfes, nicht erst am Ende.
+**Boss:** Lass die Schattenstapel nicht abreißen: Bleib am Ziel und rufe Schattenklon zu Beginn des Kampfes, nicht erst am Ende.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Cowl of the Nameless | Dexterity, Ranks to Imbuement Skills, Maximum Life, Cooldown Reduction | Maximum Life · 2× Grand Emerald |
-| **Brust** | Aspect of Debilitating Toxins | Dexterity, Maximum Life, Armor, Energy Regeneration | Maximum Life · Igni + Gar |
-| **Handschuhe** | Sea Lord’s Fine Gloves | Dexterity, Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Imbuement Potency |
-| **Hose** | Shrouded Gift | Dexterity, Movement Speed, Maximum Life, Energy Regeneration | Maximum Life · Bac + Mot |
-| **Stiefel** | Assassin’s Stride | Dexterity, Ranks to Shadow Imbuement, Movement Speed, Maximum Life | Movement Speed |
-| **Amulett** | Aspect of Malice | Shadow Damage Multiplier, Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier | Imbuement Potency · Grand Ruby |
-| **Ring 1** | Aspect of Imitated Imbuement | Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Cooldown Reduction | Imbuement Potency · Grand Topaz |
-| **Ring 2** | Crushing Aspect | Critical Strike Chance, Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Cooldown Reduction | Imbuement Potency · Grand Skull |
-| **Fernkampfwaffe** | Duelist’s Aspect | Dexterity, Maximum Life, All Damage Multiplier, Critical Strike Damage Multiplier | Critical Strike Chance · 2× Grand Amethyst |
-| **Einhandwaffe 1** | Etna’s Lost Dagger | Weapon Damage, Ranks to Imbuement Skills, Critical Strike Damage Multiplier, Dexterity | Lucky Hit: Poison Damage · Grand Amethyst |
-| **Einhandwaffe 2** | Asheara’s Khanjar | Weapon Damage, Maximum Life, Critical Strike Damage Multiplier, Dexterity | Critical Strike Chance · Grand Amethyst |
+| **Helm** | Gugel des Namenlosen | Geschicklichkeit, Ranks to Infusion Fertigkeiten, Maximales Leben, Abklingzeitreduktion | Maximales Leben · 2× Großer Smaragd |
+| **Brust** | Aspect of Debilitating Toxins | Geschicklichkeit, Maximales Leben, Rüstung, Energieregeneration | Maximales Leben · Igni + Gar |
+| **Handschuhe** | Edle Handschuhe des Meeresfürsten | Geschicklichkeit, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Infusionspotenz |
+| **Hose** | Verhülltes Geschenk | Geschicklichkeit, Bewegungsgeschwindigkeit, Maximales Leben, Energieregeneration | Maximales Leben · Bac + Mot |
+| **Stiefel** | Gang des Assassinen | Geschicklichkeit, Ränge für Schatteninfusion, Bewegungsgeschwindigkeit, Maximales Leben | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspect of Malice | Schattenschaden-Multiplikator, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Infusionspotenz · Großer Rubin |
+| **Ring 1** | Aspekt der imitierten Infusion | Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion | Infusionspotenz · Großer Topas |
+| **Ring 2** | Crushing Aspect | Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion | Infusionspotenz · Großer Schädel |
+| **Fernkampfwaffe** | Duelist's Aspect | Geschicklichkeit, Maximales Leben, Multiplikator für jeglichen Schaden, Kritischer Trefferschaden-Multiplikator | Kritische Trefferchance · 2× Großer Amethyst |
+| **Einhandwaffe 1** | Etnas verlorener Dolch | Waffenschaden, Ranks to Infusion Fertigkeiten, Kritischer Trefferschaden-Multiplikator, Geschicklichkeit | Glückstreffer: Giftschaden · Großer Amethyst |
+| **Einhandwaffe 2** | Asharas Khanjar | Waffenschaden, Maximales Leben, Kritischer Trefferschaden-Multiplikator, Geschicklichkeit | Kritische Trefferchance · Großer Amethyst |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Aspect of Siphoning Strikes.
+**Transfigurieren:** Amulett: Aspect of Siphoning Strikes.
 
-**Horadric-Affixe:** Brust, Fernkampfwaffe: Cutthroat Skill Damage; Amulett: +1 Legacy of the Sightless; Ring 1, Ring 2: +1 Way of the Blurring Blade.
+**Horadrische Affixe:** Brust, Fernkampfwaffe: Schaden von Halsabschneider-Fertigkeiten; Amulett: +1 Vermächtnis der Verborgenen; Ring 1, Ring 2: +1 Weg der flinken Klinge.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 2× Legacy of the Sightless, 2× Way of the Blurring Blade und Hellfire Torch, Fists of Fate. Set-Teile inklusive Horadric-Schmuck: **Legacy of the Sightless: 3**; **Way of the Blurring Blade: 4**. Endziel ist, mit Seal of the Diamond Mind beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Seal vervollständigst du zuerst fünf Teile des Hauptsets.
+In das Siegel kommen diese Zauber: 2× Vermächtnis der Verborgenen, 2× Weg der flinken Klinge und Höllenfeuerfackel, Fäuste des Schicksals. Set-Teile inklusive horadrischem Schmuck: **Vermächtnis der Verborgenen: 3**; **Weg der flinken Klinge: 4**. Endziel ist, mit Siegel des diamantenen Geistes beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Siegel vervollständigst du zuerst fünf Teile des Hauptsets.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Igni + Gar** | Offering entsteht durch: eine Nicht-Basic-Fertigkeit nach kurzer Pause. Beim Auslösen gilt: du erhältst bis zu 10 % Critical Strike Chance. |
-| **Bac + Mot** | Offering entsteht durch: Zurückgelegte Strecke. Beim Auslösen gilt: du erhältst einen Dark-Shroud-Schatten, der Schaden senkt. |
+| **Igni + Gar** | Opfergabe entsteht durch: eine Nicht-Basisfertigkeit nach kurzer Pause. Beim Auslösen gilt: du erhältst bis zu 10 % kritische Trefferchance. |
+| **Bac + Mot** | Opfergabe entsteht durch: Zurückgelegte Strecke. Beim Auslösen gilt: du erhältst einen Dunkler-Schleier-Schatten, der Schaden senkt. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Versatility |
-| 2 | Exploit Weakness | Combat |
-| 3 | Eldritch Bounty | Canny |
-| 4 | Cheap Shot | Efficacy |
-| 5 | Danse Macabre | Assassin |
+| 1 | Starttafel | Vielseitigkeit |
+| 2 | Schwäche ausnutzen | Combat |
+| 3 | Unheimliches Kopfgeld | Besonnen |
+| 4 | Unter die Gürtellinie | Effizienz |
+| 5 | Danse Macabre | Assassine |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
-**Subo** ist der Hauptbegleiter und hält Gegner aus der Distanz fest. **Varyana** kommt als Verstärkung und gibt mit Bloodthirst Attack Speed.
+**Subo** ist der Hauptbegleiter und hält Gegner aus der Distanz fest. **Varyana** kommt als Verstärkung und gibt mit Blutdurst Angriffsgeschwindigkeit.
 
 ## Nächster Schritt
 
-Für höhere Stufen in Pit und Tower ist [Flurry Dance of Knives](/de/spiele/rogue-flurry-dance-of-knives-endgame-s16) stärker. Noch nicht 70? Beginne mit [Dance of Knives Leveling](/de/spiele/rogue-dance-of-knives-leveling-s16).
+Für höhere Stufen in Grube und Turm ist [Klingensturm-Tanz-der-Messer](/de/spiele/rogue-flurry-dance-of-knives-endgame-s16) stärker. Noch nicht 70? Beginne mit [Tanz der Messer Leveling](/de/spiele/rogue-dance-of-knives-leveling-s16).
 
 ## Häufige Fehler
 
-- Punkte in Dance of Knives stapeln.
+- Punkte in Tanz der Messer stapeln.
 - Die Gruppe verlassen, bevor sich der Schaden aufgebaut hat.
-- Etna’s Lost Dagger ohne Poison-Temper tragen.
+- Etnas verlorener Dolch ohne Gift-Härtung tragen.
 
 ## Offizielle Patchnotes
 

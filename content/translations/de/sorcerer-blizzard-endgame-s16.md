@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Blizzard-Zauberer überzieht den Boden mit Eis. Die Stürme suchen sich Gegner selbst, Ice Spikes bersten an eingefrorenen Zielen. Ein sicherer Distanz-Build mit viel Kontrolle, aber nicht so schnell wie die Blitz-Builds.
+Der Blizzard-Zauberer überzieht den Boden mit Eis. Die Stürme suchen sich Gegner selbst, Eisstacheln bersten an eingefrorenen Zielen. Ein sicherer Distanz-Build mit viel Kontrolle, aber nicht so schnell wie die Blitz-Builds.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -10,80 +10,80 @@ Der Blizzard-Zauberer überzieht den Boden mit Eis. Die Stürme suchen sich Gegn
 |---|---|
 | Sicher aus der Distanz | Schaden wächst erst mit den Stürmen |
 | Fast dauerhaftes Einfrieren | Beim schnellen Farmen langsamer |
-| Stürme suchen ihr Ziel selbst | Schwächer gegen Unstoppable-Gegner |
+| Stürme suchen ihr Ziel selbst | Schwächer gegen unaufhaltsame Gegner |
 
 ## So funktioniert der Build
 
-**Hailstorm** und die Aufwertung Seek lenken Blizzard zu Gegnern, ein zweiter Blizzard als Enchantment bringt weitere Stürme. **Frozen Wake** und Blue Rose erzeugen Ice Spikes. **Tal Rasha’s Threefold Way** verlangt Feuer, Kälte und Blitz zusammen: Firewall und Meteor außerhalb der Leiste liefern Feuer, Ball Lightning den Blitz. **Aspect of Biting Cold** gehört per Transfigure auf das Amulett. Vervollständige zuerst Threefold, dann Frozen Sea.
+**Hailstorm** und die Aufwertung Seek lenken Blizzard zu Gegnern, ein zweiter Blizzard als Verzauberung bringt weitere Stürme. **Aspekt des Gefrorenen Sogs** und Blaue Rose erzeugen Eisstacheln. **Tal Rashas dreifältiger Weg** verlangt Feuer, Kälte und Blitz zusammen: Feuerwand und Meteor außerhalb der Leiste liefern Feuer, Kugelblitz den Blitz. **Aspekt der Beißenden Kälte** gehört per Transfiguration auf das Amulett. Vervollständige zuerst Tal Rashas dreifältiger Weg, dann Atem der Gefrorenen See.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Ice Armor** | 15 | Permafrost, Cooldown Reduction, Duration Bonus and Barrier |
-| **Familiar** | 15 | Fast As Lightning, Charge, Bonus Effect |
-| **Blizzard** | 15 | Hailstorm, Damage Bonus, Seek and Duration Bonus |
-| **Hydra** | 6 | Frigid Hydra, Overpower, Cooldown Reduction |
-| **Deep Freeze** | 1 | Bonechill, Vulnerable and Weakened, Cooldown with Barrier |
-| **Teleport** | 1 | Blaze, Weaken, Ferocity |
+| **Eisrüstung** | 15 | Permafrost, Abklingzeitreduktion, Dauerbonus und Barriere |
+| **Vertrauter** | 15 | Fast As Lightning, Ansturm, Bonuseffekt |
+| **Blizzard** | 15 | Hailstorm, Schadensbonus, Zielsuche und Dauerbonus |
+| **Hydra** | 6 | Eiskalte Hydra, Überwältigen, Abklingzeitreduktion |
+| **Tieffrieren** | 1 | Bonechill, Verwundbar und Geschwächt, Abklingzeit mit Barriere |
+| **Teleportation** | 1 | Verbrennen, Schwächen, Wildheit |
 
-**Enchantments:** Hydra + Blizzard. **Fertigkeiten außerhalb der Leiste (Rang):** Ball Lightning 1 (Implosion), Firewall 1 (Wildfire), Meteor 1 (Comet).
+**Verzauberungen:** Hydra + Blizzard. **Fertigkeiten außerhalb der Leiste (Rang):** Kugelblitz 1 (Implosion), Feuerwand 1 (Wildfeuer), Meteor 1 (Comet).
 
 ## Rotation
 
-1. Halte Hydra aktiv und erneuere den Familiar.
-2. Nutze Ice Armor, sobald sie bereit ist.
+1. Halte Hydra aktiv und erneuere den Vertrauten.
+2. Nutze Eisrüstung, sobald sie bereit ist.
 3. Lass Blizzard immer wieder auf die Gruppe fallen.
-4. Nutze Deep Freeze gegen Unstoppable-Gegner.
-5. Halte mit Teleport Abstand.
+4. Nutze Tieffrieren gegen unaufhaltsame Gegner.
+5. Halte mit Teleportation Abstand.
 
-**Boss:** Staple die Stürme auf einer Stelle und nutze Deep Freeze, während der Boss Unstoppable ist.
+**Boss:** Staple die Stürme auf einer Stelle und nutze Tieffrieren, während der Boss unaufhaltsam ist.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Crown of Lucion | Intelligence, Resource Cost Reduction, Maximum Life, Cooldown Reduction | Maximum Life · 2× Grand Topaz |
-| **Brust** | Raiment of the Infinite | Intelligence, Maximum Life, Resistance to All Elements, Armor | Maximum Life · Cir + Vex |
-| **Handschuhe** | Blasting Aspect | Vulnerable Damage Multiplier, All Damage Multiplier, Critical Strike Damage Multiplier, Intelligence | Critical Strike Damage |
-| **Hose** | Tibault’s Will | Intelligence, Maximum Life, Armor, Mana Regeneration | Maximum Life · Igni + Lac |
-| **Stiefel** | Esu’s Heirloom | Intelligence, Movement Speed, Ranks to Mastery Skills, Maximum Life | Movement Speed |
-| **Amulett** | Aspect of Merciless Cold | Critical Strike Damage Multiplier, Vulnerable Damage Multiplier, Intelligence, All Damage Multiplier | Resource Cost Reduction · Splinter of the Black Soulstone |
-| **Ring 1** | Blue Rose | Intelligence, Ranks to Frost Skills, Critical Strike Damage Multiplier, Cooldown Reduction | Cooldown Reduction · Splinter of Sin |
-| **Ring 2** | Lingering Aspect | Vulnerable Damage Multiplier, Critical Strike Damage Multiplier, Intelligence, Cooldown Reduction | Cooldown Reduction · Splinter of the Mother |
-| **Waffe** | Sunderfrost Aspect | Critical Strike Damage Multiplier, Maximum Life, Weapon Damage, Intelligence | Critical Strike Chance · Grand Sapphire + Grand Topaz |
-| **Nebenhand** | Aspect of the Frozen Wake | Critical Strike Damage Multiplier, Weapon Damage, Cooldown Reduction, Intelligence | Critical Strike Chance · Grand Sapphire |
+| **Helm** | Krone von Lucion | Intelligenz, Ressourcenkostenreduktion, Maximales Leben, Abklingzeitreduktion | Maximales Leben · 2× Großer Topas |
+| **Brust** | Gewand des Unendlichen | Intelligenz, Maximales Leben, Widerstand gegen alle Schadensarten, Rüstung | Maximales Leben · Cir + Vex |
+| **Handschuhe** | Explodierender Aspekt | Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden, Kritischer Trefferschaden-Multiplikator, Intelligenz | Kritischer Trefferschaden |
+| **Hose** | Tibaults Wille | Intelligenz, Maximales Leben, Rüstung, Manaregeneration | Maximales Leben · Igni + Lac |
+| **Stiefel** | Esus Erbstück | Intelligenz, Bewegungsgeschwindigkeit, Ranks to Mastery Fertigkeiten, Maximales Leben | Bewegungsgeschwindigkeit |
+| **Amulett** | Aspect of Merciless Cold | Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Intelligenz, Multiplikator für jeglichen Schaden | Ressourcenkostenreduktion · Splitter des Schwarzen Seelensteins |
+| **Ring 1** | Blaue Rose | Intelligenz, Ranks to Frost Fertigkeiten, Kritischer Trefferschaden-Multiplikator, Abklingzeitreduktion | Abklingzeitreduktion · Splitter der Sünde |
+| **Ring 2** | Schwelender Aspekt | Schadensmultiplikator gegen verwundbare Ziele, Kritischer Trefferschaden-Multiplikator, Intelligenz, Abklingzeitreduktion | Abklingzeitreduktion · Splitter der Mutter |
+| **Waffe** | Sunderfrost Aspect | Kritischer Trefferschaden-Multiplikator, Maximales Leben, Waffenschaden, Intelligenz | Kritische Trefferchance · Großer Saphir + Großer Topas |
+| **Nebenhand** | Aspekt des Gefrorenen Sogs | Kritischer Trefferschaden-Multiplikator, Waffenschaden, Abklingzeitreduktion, Intelligenz | Kritische Trefferchance · Großer Saphir |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 
-**Transfigure:** Amulett: Aspect of Biting Cold.
+**Transfigurieren:** Amulett: Aspekt der Beißenden Kälte.
 
-**Horadric-Affixe:** Amulett: +1 Breath of the Frozen Sea; Ring 2: +1 Tal Rasha’s Threefold Way.
+**Horadrische Affixe:** Amulett: +1 Atem der Gefrorenen See; Ring 2: +1 Tal Rashas dreifältiger Weg.
 
-Statt Blue Rose passt auch Signet of Pelghain.
+Statt Blaue Rose passt auch Wappen von Pelghain.
 
 ## Talisman und Sets
 
-In das Seal kommen diese Charms: 3× Tal Rasha’s Threefold Way, 2× Breath of the Frozen Sea und Hellfire Torch. Set-Teile inklusive Horadric-Schmuck: **Tal Rasha’s Threefold Way: 4**; **Breath of the Frozen Sea: 3**. Endziel ist, mit Seal of the Diamond Mind beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Seal vervollständigst du zuerst fünf Teile des Hauptsets.
+In das Siegel kommen diese Zauber: 3× Tal Rashas dreifältiger Weg, 2× Atem der Gefrorenen See und Höllenfeuerfackel. Set-Teile inklusive horadrischem Schmuck: **Tal Rashas dreifältiger Weg: 4**; **Atem der Gefrorenen See: 3**. Endziel ist, mit Siegel des diamantenen Geistes beide 5-Teile-Boni gleichzeitig zu nutzen. Ohne dieses Siegel vervollständigst du zuerst fünf Teile des Hauptsets.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Cir + Vex** | Offering entsteht durch: fünf Zauber. Beim Auslösen gilt: alle Fertigkeiten erhalten 10 Sekunden +1 Rang. |
-| **Igni + Lac** | Offering entsteht durch: eine Nicht-Basic-Fertigkeit nach kurzer Pause. Beim Auslösen gilt: Challenging Shout senkt 3 Sekunden lang den erlittenen Schaden. |
+| **Cir + Vex** | Opfergabe entsteht durch: fünf Zauber. Beim Auslösen gilt: alle Fertigkeiten erhalten 10 Sekunden +1 Rang. |
+| **Igni + Lac** | Opfergabe entsteht durch: eine Nicht-Basisfertigkeit nach kurzer Pause. Beim Auslösen gilt: Herausforderungsruf senkt 3 Sekunden lang den erlittenen Schaden. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Tactician |
-| 2 | Frigid Fate | Adept |
-| 3 | Icefall | Elementalist |
-| 4 | Enchantment Master | Unleash |
-| 5 | Searing Heat | Stalagmite |
+| 1 | Starttafel | Taktiker |
+| 2 | Eiskaltes Schicksal | Adept |
+| 3 | Eisschlag | Elementarist |
+| 4 | Verzauberungsmeister | Entfesseln |
+| 5 | Sengende Hitze | Stalagmit |
 
-Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe Knoten für Schaden und Maximum Life.
+Auf jeder Tafel zuerst legendärer Knoten und Glyphensockel erreichen, danach nahe Knoten für Schaden und maximales Leben.
 
 ## Söldner
 
@@ -91,13 +91,13 @@ Auf jeder Tafel zuerst Legendary Node und Glyphensockel erreichen, danach nahe K
 
 ## Nächster Schritt
 
-Deine Tal-Rasha-Teile passen auch zu [Meteor](/de/spiele/sorcerer-meteor-endgame-s16), das auf den höchsten Stufen stärker ist. Zum Leveln beginnst du mit [Static Field Blizzard](/de/spiele/sorcerer-static-field-blizzard-leveling-s16).
+Deine Tal-Rasha-Teile passen auch zu [Meteor](/de/spiele/sorcerer-meteor-endgame-s16), das auf den höchsten Stufen stärker ist. Zum Leveln beginnst du mit [Statisches Feld mit Blizzard](/de/spiele/sorcerer-static-field-blizzard-leveling-s16).
 
 ## Häufige Fehler
 
 - Blizzard jedes Mal woanders wirken: Der Schaden stapelt sich nie.
 - Die Feuer- und Blitzpunkte für Tal Rasha auslassen.
-- Deep Freeze an kleine Gruppen verschwenden.
+- Tieffrieren an kleine Gruppen verschwenden.
 
 ## Offizielle Patchnotes
 

@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Shield-Charge-Paladin hebt den Schild und läuft durch die Gruppen. Der Schaden kommt nicht vom Sturm selbst, sondern von **Retribution**, einem Impuls, den jeder Block auslösen kann und der mit Thorns wächst. Ideal, wenn du das Whirlwind-Gefühl magst, aber mehr aushalten willst.
+Der Schildsturm-Paladin hebt den Schild und läuft durch die Gruppen. Der Schaden kommt nicht vom Sturm selbst, sondern von **Vergeltung**, einem Impuls, den jeder Block auslösen kann und der mit Dornen wächst. Ideal, wenn du das Wirbelwind-Gefühl magst, aber mehr aushalten willst.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -8,92 +8,92 @@ Der Shield-Charge-Paladin hebt den Schild und läuft durch die Gruppen. Der Scha
 
 | Stärken | Schwächen |
 |---|---|
-| Schaden bei vollem Lauftempo | Braucht Herald of Zakarum |
+| Schaden bei vollem Lauftempo | Braucht Herold der Zakarum |
 | Sehr robust | Viele Tasten im Blick |
-| Condemn sammelt Gruppen | Ohne Unstoppable versiegt Faith |
+| Schuldspruch sammelt Gruppen | Ohne unaufhaltsam versiegt Glaube |
 
 ## So funktioniert der Build
 
-**Hit Count As Blocking** wertet Treffer während des Sturms als Blocks, und jeder Block kann Retribution auslösen. **Herald of Zakarum** erhöht Block Chance und Größe des Impulses, **Mantle of the Grey** lässt den Juggernaut Oath mehr Resolve verbrauchen. **Tibault’s Will** liefert Faith, aber nur solange du Unstoppable bist; darum sind Defiance Aura und Fortress so wichtig. Der 5-Teile-Bonus von Righteous Will erhöht 20 Sekunden lang deinen Schaden, nachdem du einen Unstoppable-Gegner kontrolliert hast.
+**Treffer gilt als Blocken** wertet Treffer während des Sturms als Blocks, und jeder Block kann Vergeltung auslösen. **Herold der Zakarum** erhöht Blockchance und Größe des Impulses, **Mantel des Grauen** lässt den Eid des Molochs mehr Entschlossenheit verbrauchen. **Tibaults Wille** liefert Glaube, aber nur solange du unaufhaltsam bist; darum sind Aura des Trotzes und Festung so wichtig. Der 5-Teile-Bonus von Cathans rechtschaffener Wille erhöht 20 Sekunden lang deinen Schaden, nachdem du einen unaufhaltsamen Gegner kontrolliert hast.
 
 ## Fertigkeiten und Aufwertungen
 
 | Fertigkeit | Rang | Aufwertungen |
 |---|---|---|
-| **Condemn** | 15 | Gather the Guilty, Cooldown Reduction, Size Increase |
-| **Fortress** | 15 | Rampart of Thorns, Resolve Damage Bonus, Unstoppable |
-| **Defiance Aura** | 15 | — |
-| **Fanaticism Aura** | 15 | — |
-| **Shield Charge** | 10 | Relentless Charge, Hit Count As Blocking, Resolve |
-| **Clash** | 1 | Punishment, Crusader’s March Effectiveness, Resolve |
+| **Schuldspruch** | 15 | Gather the Guilty, Abklingzeitreduktion, Vergrößerung |
+| **Festung** | 15 | Rampart of Thorns, Schadensbonus auf Entschlossenheit, Unaufhaltsam |
+| **Aura des Trotzes** | 15 | — |
+| **Aura des Fanatismus** | 15 | — |
+| **Schildsturm** | 10 | Relentless Charge, Treffer gilt als Blocken, Entschlossenheit |
+| **Schlagabtausch** | 1 | Strafe, Effektivität von Kreuzrittermarsch, Entschlossenheit |
 
-**Oath:** Juggernaut. Ränge in Shield Charge bringen wenig Schaden; erhöhe zuerst Thorns, Strength und kritische Werte.
+**Eid:** Moloch. Ränge in Schildsturm bringen wenig Schaden; erhöhe zuerst Dornen, Stärke und kritische Werte.
 
 ## Rotation
 
-1. Aktiviere Defiance Aura und Fanaticism Aura.
-2. Schlag einmal mit Clash zu und erneuere es etwa alle sechs Sekunden.
-3. Sammle die Gruppe mit Condemn.
-4. Halte Shield Charge gedrückt und lauf durch die Gruppe.
-5. Nutze Fortress bei Elite-Gegnern und Bossen.
+1. Aktiviere Aura des Trotzes und Aura des Fanatismus.
+2. Schlag einmal mit Schlagabtausch zu und erneuere es etwa alle sechs Sekunden.
+3. Sammle die Gruppe mit Schuldspruch.
+4. Halte Schildsturm gedrückt und lauf durch die Gruppe.
+5. Nutze Festung bei Elitegegnern und Bossen.
 
-**Boss:** Zuerst Condemn und Fortress, dann mit Shield Charge um den Boss kreisen. Lass kurz los, wenn Faith knapp wird.
+**Boss:** Zuerst Schuldspruch und Festung, dann mit Schildsturm um den Boss kreisen. Lass kurz los, wenn Glaube knapp wird.
 
-## Ausrüstung, Affixe und Temper
+## Ausrüstung, Affixe und Härtung
 
-| Platz | Gegenstand oder Aspekt | Affix-Priorität | Temper · Sockel |
+| Platz | Gegenstand oder Aspekt | Affix-Priorität | Härtung · Sockel |
 |---|---|---|---|
-| **Helm** | Bulwark’s Aspect | **Cooldown Reduction**, Maximum Life, Thorns, Strength | Maximum Resolve Stacks · 2× Grand Ruby |
-| **Brust** | Mantle of the Grey | **Thorns**, Maximum Life | Maximum Resolve Stacks · Noc + Que |
-| **Handschuhe** | Aspect of Channeling | **Critical Strike Damage Multiplier**, Vulnerable Damage Multiplier, Critical Strike Chance, Physical Damage Multiplier | Critical Strike Damage |
-| **Hose** | Tibault’s Will | **Thorns**, Maximum Life, Faith Regeneration | Maximum Resolve Stacks · Poc + Gar |
-| **Stiefel** | Sticker-thought Aspect | **Maximum Life**, Movement Speed, Strength, Resistance to All Elements | Defiance Aura Potency |
-| **Amulett** | Aspect of Lapa’s Scripture | **Critical Strike Damage Multiplier**, Vulnerable Damage Multiplier, Physical Damage Multiplier, Strength | Cooldown Reduction · Grand Ruby |
-| **Ring 1** | Aspect of Redirected Force | **Critical Strike Damage Multiplier**, Vulnerable Damage Multiplier, Critical Strike Chance, Physical Damage Multiplier | Cooldown Reduction · Grand Emerald |
-| **Ring 2** | Aspect of the Juggernaut’s Covenant | **Critical Strike Damage Multiplier**, Vulnerable Damage Multiplier, Critical Strike Chance, Physical Damage Multiplier | Cooldown Reduction · Grand Diamond |
-| **Waffe** | Aspect of Chastisement | **Critical Strike Damage Multiplier**, Strength, Life On Hit, Physical Damage Multiplier | Critical Strike Damage · Grand Skull |
-| **Schild** | Herald of Zakarum | **Thorns**, Damage Reduction | Critical Strike Damage · Grand Ruby |
+| **Helm** | Bulwark's Aspect | **Abklingzeitreduktion**, Maximales Leben, Dornen, Stärke | Maximale Entschlossenheitsstapel · 2× Großer Rubin |
+| **Brust** | Mantel des Grauen | **Dornen**, Maximales Leben | Maximale Entschlossenheitsstapel · Noc + Que |
+| **Handschuhe** | Aspekt des Kanalisierens | **Kritischer Trefferschaden-Multiplikator**, Schadensmultiplikator gegen verwundbare Ziele, Kritische Trefferchance, Physischer-Schaden-Multiplikator | Kritischer Trefferschaden |
+| **Hose** | Tibaults Wille | **Dornen**, Maximales Leben, Glaubensregeneration | Maximale Entschlossenheitsstapel · Poc + Gar |
+| **Stiefel** | Dornliebe-Aspekt | **Maximales Leben**, Bewegungsgeschwindigkeit, Stärke, Widerstand gegen alle Schadensarten | Potenz von Aura des Trotzes |
+| **Amulett** | Aspekt von Lapas Schriften | **Kritischer Trefferschaden-Multiplikator**, Schadensmultiplikator gegen verwundbare Ziele, Physischer-Schaden-Multiplikator, Stärke | Abklingzeitreduktion · Großer Rubin |
+| **Ring 1** | Aspekt der umgelenkten Macht | **Kritischer Trefferschaden-Multiplikator**, Schadensmultiplikator gegen verwundbare Ziele, Kritische Trefferchance, Physischer-Schaden-Multiplikator | Abklingzeitreduktion · Großer Smaragd |
+| **Ring 2** | Aspect of the Juggernaut's Covenant | **Kritischer Trefferschaden-Multiplikator**, Schadensmultiplikator gegen verwundbare Ziele, Kritische Trefferchance, Physischer-Schaden-Multiplikator | Abklingzeitreduktion · Großer Diamant |
+| **Waffe** | Aspect of Chastisement | **Kritischer Trefferschaden-Multiplikator**, Stärke, Leben pro Treffer, Physischer-Schaden-Multiplikator | Kritischer Trefferschaden · Großer Schädel |
+| **Schild** | Herold der Zakarum | **Dornen**, Schadensreduktion | Kritischer Trefferschaden · Großer Rubin |
 
-Der fett markierte Affix ist das erste Ziel für Greater Affix und Masterworking.
+Das fett markierte Affix ist das erste Ziel für ein großes Affix und Vollendung.
 
-Amulett und Ringe sollten Horadric sein. Im Endgame kommt Aspect of Excellence auf die Stiefel und per Transfigure Exploiter’s Aspect auf das Amulett.
+Amulett und Ringe sollten horadrisch sein. Im Endgame kommt Aspect of Excellence auf die Stiefel und per Transfiguration Ausbeutender Aspekt auf das Amulett.
 
 ## Talisman und Sets
 
-In das Ancestral Horadric Seal kommen vier Charms von Righteous Will, einer von Iron Conviction und Griswold’s Opus. Das Horadric-Amulett bringt Righteous Will auf fünf Teile, die beiden Horadric-Ringe Iron Conviction auf drei. Im Endgame zielst du mit Seal of the Diamond Mind und Hellfire Torch auf beide 5-Teile-Boni.
+In das Horadrische Siegel der Ahnen kommen vier Zauber von Cathans rechtschaffener Wille, einer von Cathans eiserne Überzeugung und Griswolds Opus. Das horadrische Amulett bringt Cathans rechtschaffener Wille auf fünf Teile, die beiden horadrischen Ringe Cathans eiserne Überzeugung auf drei. Im Endgame zielst du mit Siegel des diamantenen Geistes und Höllenfeuerfackel auf beide 5-Teile-Boni.
 
 ## Runen und Edelsteine
 
 | Kombination | Wirkung |
 |---|---|
-| **Noc + Que** | Offering entsteht durch: Gegner kontrollieren. Beim Auslösen gilt: Earthen Bulwark gibt eine Barriere. |
-| **Poc + Gar** | Offering entsteht durch: Ressourcenverbrauch. Beim Auslösen gilt: du erhältst bis zu 10 % Critical Strike Chance. |
+| **Noc + Que** | Opfergabe entsteht durch: Gegner kontrollieren. Beim Auslösen gilt: Irdenes Bollwerk gibt eine Barriere. |
+| **Poc + Gar** | Opfergabe entsteht durch: Ressourcenverbrauch. Beim Auslösen gilt: du erhältst bis zu 10 % kritische Trefferchance. |
 
 ## Paragon und Glyphen
 
 | Reihenfolge | Tafel | Glyphe |
 |---|---|---|
-| 1 | Starter | Revenge |
-| 2 | Relentless | Outmatch |
-| 3 | Castle | Spirit |
-| 4 | Shield Bearer | Sentinel |
-| 5 | Beacon | Honed |
+| 1 | Starttafel | Revenge |
+| 2 | Erbarmungslos | Outmatch |
+| 3 | Schloss | Geisteskraft |
+| 4 | Schildträger | Sentinel |
+| 5 | Leuchtfeuer | Honed |
 
-Level zuerst Sentinel und Spirit. Outmatch und Sentinel brauchen 40 Strength in Reichweite, die übrigen 25 Intelligence oder Willpower.
+Level zuerst Sentinel und Geisteskraft. Outmatch und Sentinel brauchen 40 Stärke in Reichweite, die übrigen 25 Intelligenz oder Willenskraft.
 
 ## Söldner
 
-**Raheir** ist der Hauptbegleiter und sollte nah bei dir bleiben: Der Beacon-Bonus braucht einen Verbündeten in deiner Aura. **Aldkin** verlangsamt und schwächt Gegner als Verstärkung mit Field of Languish.
+**Raheir** ist der Hauptbegleiter und sollte nah bei dir bleiben: Der Leuchtfeuer-Bonus braucht einen Verbündeten in deiner Aura. **Aldkin** verlangsamt und schwächt Gegner als Verstärkung mit Field of Languish.
 
 ## Nächster Schritt
 
-Dieselbe Thorns-Idee aus der Distanz bietet [Blessed Shield Thorns](/de/spiele/paladin-blessed-shield-thorns-endgame-s16), das im Tower weiter kommt. Zum Leveln passt [Blessed Shield](/de/spiele/paladin-blessed-shield-thorns-leveling-s16).
+Dieselbe Dornen-Idee aus der Distanz bietet [Dornen mit Gesegnetem Schild](/de/spiele/paladin-blessed-shield-thorns-endgame-s16), das im Turm weiter kommt. Zum Leveln passt [Gesegneter Schild](/de/spiele/paladin-blessed-shield-thorns-leveling-s16).
 
 ## Häufige Fehler
 
-- Clash nicht erneuern.
-- Unstoppable verlieren und ohne Faith dastehen.
-- Punkte in Shield Charge stapeln.
+- Schlagabtausch nicht erneuern.
+- Nicht mehr unaufhaltsam sein und ohne Glaube dastehen.
+- Punkte in Schildsturm stapeln.
 
 ## Offizielle Patchnotes
 
