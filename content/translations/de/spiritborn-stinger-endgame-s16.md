@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Das Herz des Stachel-Geistgeborenen ist **Stab von Stab von Kepeleke**: Stachel kostet nichts und trifft bei voller Lebenskraft immer kritisch. In Saison 16 wurde er etwas abgeschwächt, bleibt aber stark für schnelles Farmen und hohe Stufen.
+Das Herz des Stachel-Geistgeborenen ist **Stab von Kepeleke**: Stachel kostet nichts und trifft bei voller Lebenskraft immer kritisch. In Saison 16 wurde er etwas abgeschwächt, bleibt aber stark für schnelles Farmen und hohe Stufen.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -14,7 +14,7 @@ Das Herz des Stachel-Geistgeborenen ist **Stab von Stab von Kepeleke**: Stachel 
 
 ## So funktioniert der Build
 
-**Stab von Stab von Kepeleke** wertet Stachel auch als Basisfertigkeit; bei voller Lebenskraft gibt er alles aus, und jeder Punkt erhöht den kritischen Trefferschaden. Ziel sind also viel maximale Ressource und schnelle Lebenskraft. **Schlag der Gewitterwolken** gibt Stachel zusätzlich den Typ Adler und hinterlässt ein Gewitter. Mit **Harmonie von Ebeweka** kommt Gorilla vom zweiten Geist dazu, eine Fertigkeit sammelt so Boni aus drei Typen, und **Segen der Vielfalt** belohnt das während einer ultimativen Fertigkeit. **Hesha e Kesungi** zieht Gegner in den Bereich von Der Beschützer, wo du unaufhaltsam bist und auch **Tibaults Wille** wirkt.
+**Stab von Kepeleke** wertet Stachel auch als Basisfertigkeit; bei voller Lebenskraft gibt er alles aus, und jeder Punkt erhöht den kritischen Trefferschaden. Ziel sind also viel maximale Ressource und schnelle Lebenskraft. **Schlag der Gewitterwolken** gibt Stachel zusätzlich den Typ Adler und hinterlässt ein Gewitter. Mit **Harmonie von Ebeweka** kommt Gorilla vom zweiten Geist dazu, eine Fertigkeit sammelt so Boni aus drei Typen, und **Segen der Vielfalt** belohnt das während einer ultimativen Fertigkeit. **Hesha e Kesungi** zieht Gegner in den Bereich von Der Beschützer, wo du unaufhaltsam bist und auch **Tibaults Wille** wirkt.
 
 ## Fertigkeiten und Aufwertungen
 
@@ -51,7 +51,7 @@ Das Herz des Stachel-Geistgeborenen ist **Stab von Stab von Kepeleke**: Stachel 
 | **Amulett** | Aspekt der Vorherrschaft | Schadensmultiplikator gegen verwundbare Ziele, Kritischer Trefferschaden-Multiplikator, Maximale Ressource, Blitzschadenmultiplikator | Abklingzeitreduktion für Entrinnen · Großer Rubin |
 | **Ring 1** | Aspekt der umgelenkten Macht | Kritische Trefferchance, Abklingzeitreduktion, Schadensmultiplikator gegen verwundbare Ziele, Kritischer Trefferschaden-Multiplikator | Ressourcenkostenreduktion · Großer Topas |
 | **Ring 2** | Ring der Sternenlosen Himmel | Geschicklichkeit, Angriffsgeschwindigkeit, Schadensmultiplikator gegen verwundbare Ziele, Kritischer Trefferschaden-Multiplikator | Ressourcenkostenreduktion · Großer Schädel |
-| **Waffe** | Stab von Stab von Kepeleke | Waffenschaden, Ränge für Kernfertigkeiten Fertigkeiten, Maximales Leben, Kritischer Trefferschaden-Multiplikator | Angriffsgeschwindigkeit · 2× Großer Topas |
+| **Waffe** | Stab von Kepeleke | Waffenschaden, Ränge für Kernfertigkeiten Fertigkeiten, Maximales Leben, Kritischer Trefferschaden-Multiplikator | Angriffsgeschwindigkeit · 2× Großer Topas |
 
 Die Affixe stehen in der Reihenfolge ihrer Priorität.
 

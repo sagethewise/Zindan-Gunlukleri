@@ -1,10 +1,10 @@
-Die ersten drei Raids von WoW Forever öffneten weltweit gleichzeitig am 9. Dezember 2026 um 23:00 Uhr UTC. Barrow Deeps ist für zehn, Hyjal Summit für zwanzig und Onyxia's Lair für vierzig Spieler ausgelegt. Die ersten Stunden lösten eine Diskussion darüber aus, wie sich Forever als Classic+ spielen soll.
+Die ersten drei Raids von WoW Forever öffneten weltweit gleichzeitig am 9. Dezember 2026 um 23:00 Uhr UTC. Die Tiefengrabhügel sind für zehn, der Hyjalgipfel für zwanzig und Onyxias Hort für vierzig Spieler ausgelegt. Die ersten Stunden lösten eine Diskussion darüber aus, wie sich Forever als Classic+ spielen soll.
 
 **Erste Einschätzung: 10. Dezember 2026.** Dieser Beitrag bewertet frühe Spielerberichte und ersetzt keine umfassende Log-Analyse.
 
 ## Zwei Seiten der Schwierigkeit
 
-Einige Spieler berichten von hohem Tankschaden in Hyjal und schwierigen Kämpfen in Barrow Deeps trotz bekannter Mechaniken. Andere begrüßen Fehlschläge und gemeinsames Lernen als Teil des Classic+-Erlebnisses. Unterschiedliche Ausrüstung, Gruppenzusammensetzung und Erfahrung erlauben noch keine endgültige Rangfolge der Schwierigkeit.
+Einige Spieler berichten von hohem Tankschaden in Hyjal und schwierigen Kämpfen in den Tiefengrabhügeln trotz bekannter Mechaniken. Andere begrüßen Fehlschläge und gemeinsames Lernen als Teil des Classic+-Erlebnisses. Unterschiedliche Ausrüstung, Gruppenzusammensetzung und Erfahrung erlauben noch keine endgültige Rangfolge der Schwierigkeit.
 
 ## Die Kosten eines Wipes
 
@@ -16,9 +16,9 @@ Der Hotfix vom 1. Dezember erhöhte die Gesundheit pro Ausdauerpunkt oberhalb vo
 
 ## Warum die erste Woche anders ist
 
-Die drei Raids öffneten gleichzeitig, unterscheiden sich aber in Gruppengröße und Fortschrittsbedingungen. Der spätere Abschnitt von Barrow Deeps ist an Watchers-Ruf und die Brooch of the Wardens gebunden. Die Anzahl besiegter Bosse in der ersten Nacht allein erlaubt daher keinen fairen Schwierigkeitsvergleich. Onyxia erfordert das Drakefire Amulet.
+Die drei Raids öffneten gleichzeitig, unterscheiden sich aber in Gruppengröße und Fortschrittsbedingungen. Der spätere Abschnitt der Tiefengrabhügel ist an Watchers-Ruf und die Brooch of the Wardens gebunden. Die Anzahl besiegter Bosse in der ersten Nacht allein erlaubt daher keinen fairen Schwierigkeitsvergleich. Onyxia erfordert das Drachenfeueramulett.
 
-Ein weiterer Spieler berichtet, dass seine überwiegend mit Pre-Raid-BiS-Ausrüstung und Flasks vorbereitete Gruppe nach rund zwanzig Wipes an den ersten beiden Barrow-Deeps-Bossen aufhörte. Das ist ein einzelner Erfahrungsbericht, keine repräsentative Statistik. Er verdeutlicht jedoch den Unterschied zwischen Ausrüstungsvorbereitung und den Kosten des Lernens neuer Begegnungen.
+Ein weiterer Spieler berichtet, dass seine überwiegend mit Pre-Raid-BiS-Ausrüstung und Flasks vorbereitete Gruppe nach rund zwanzig Wipes an den ersten beiden Tiefengrabhügel-Bossen aufhörte. Das ist ein einzelner Erfahrungsbericht, keine repräsentative Statistik. Er verdeutlicht jedoch den Unterschied zwischen Ausrüstungsvorbereitung und den Kosten des Lernens neuer Begegnungen.
 
 ## Nerfs oder nachhaltigerer Fortschritt?
 

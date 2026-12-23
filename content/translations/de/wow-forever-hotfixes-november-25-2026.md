@@ -8,7 +8,7 @@ Die Hotfixes vom 25. November betreffen in Forever besonders Klassen und Erkundu
 
 ## Erkundung und Berufe
 
-Die Änderungen vom 25. November betreffen außerdem den Altar in Blackfathom Deeps und Avatar of Hakkar. Am 23. November wurden Kochboni sowie Rezepte für Ingenieurskunst und Lederverarbeitung korrigiert.
+Die Änderungen vom 25. November betreffen außerdem den Altar in der Tiefschwarzen Grotte und Avatar of Hakkar. Am 23. November wurden Kochboni sowie Rezepte für Ingenieurskunst und Lederverarbeitung korrigiert.
 
 ## Was bedeutet das?
 

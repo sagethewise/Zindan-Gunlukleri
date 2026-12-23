@@ -6,9 +6,9 @@ Blizzards Hotfixes vom 3.–4. Dezember beheben fehlerhafte Fähigkeiten und UI-
 
 | Bereich | Korrektur |
 | --- | --- |
-| Dire Maul Tribute | Buffs bleiben nicht mehr fälschlich nach dem Tod bestehen |
-| Paladin | Eye for an Eye trifft den Angreifer |
-| Schurke | Relentless Strikes wirkt nicht mehr auf jedem Rang wie 5/5; Shank/Preparation korrigiert |
+| Düsterbruch-Tribut | Buffs bleiben nicht mehr fälschlich nach dem Tod bestehen |
+| Paladin | Auge um Auge trifft den Angreifer |
+| Schurke | Unerbittliche Stöße wirkt nicht mehr auf jedem Rang wie 5/5; Einstechen/Vorbereitung korrigiert |
 | Jäger | Unbeabsichtigte frühere Erhöhung des Hawk-Schadens angepasst |
 | UI | Zurücksetzen der Aktionsleisten beim Ausloggen mit Sekundärtalenten korrigiert |
 

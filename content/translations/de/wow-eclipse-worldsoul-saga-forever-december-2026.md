@@ -14,6 +14,6 @@ Die Verschiebung im Retail-Zeitplan bedeutet daher nicht, dass sich auch Forever
 
 ## Quellen
 
-- [Blizzard — Eclipse and the Road Ahead for The Worldsoul Saga (Europa)](https://news.blizzard.com/en-gb/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
+- [Blizzard — Die Finsternis und der weitere Weg der Weltenseelen-Saga (Europa)](https://news.blizzard.com/en-gb/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
 - [Blizzard — US-Fassung](https://news.blizzard.com/en-us/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga)
 - [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24315285)

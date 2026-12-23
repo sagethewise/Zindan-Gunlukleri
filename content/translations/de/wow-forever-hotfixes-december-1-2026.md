@@ -22,15 +22,15 @@ Die maximale Gesundheit steht im Charakterfenster. Auch die Werte der Verbrauchs
 
 ## Einkaufsliste für Berufe prüfen
 
-- **Pincer Bites und Skywall Souffle:** **Mild Spices** statt Simple Flour.
+- **Pincer Bites und Skywall Souffle:** **Milde Gewürze** statt Simple Flour.
 - **Skywall Souffle:** **Ein Small Egg**.
-- **SAF-T Tabs und SAF-T Copper Bomb:** **Linen Cloth** statt des irrtümlich verlangten Linen Cloak.
+- **SAF-T Tabs und SAF-T Copper Bomb:** **Leinenstoff** statt des irrtümlich verlangten Linen Cloak.
 
-Diese Korrekturen stehen in den [offiziellen Abschnitten zu Cooking und Engineering](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026). Das aktuelle Rezept zeigt, welche Mengen noch fehlen. Ähnliche Namen können sonst zum Kauf der falschen Zutat führen.
+Diese Korrekturen stehen in den [offiziellen Abschnitten zu Kochkunst und Ingenieurskunst](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026). Das aktuelle Rezept zeigt, welche Mengen noch fehlen. Ähnliche Namen können sonst zum Kauf der falschen Zutat führen.
 
 ## Ausgewählte Dungeon- und Klassenkorrekturen
 
-Das erneute Erscheinen mehrerer Bosse nach Resets wurde korrigiert. Jarien und Sothos gewähren ihre Beute in Stratholme der Gruppe. Fingers of Frost würfelt je Blizzard-Welle; Frigid Power gilt jetzt als bannbare Magie.
+Das erneute Erscheinen mehrerer Bosse nach Resets wurde korrigiert. Jarien und Sothos gewähren ihre Beute in Stratholme der Gruppe. Eisige Finger würfelt je Blizzard-Welle; Frigid Power gilt jetzt als bannbare Magie.
 
 Das sind [ausgewählte Änderungen vom 1. Dezember](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026). Für Dungeongruppen empfehlen wir, bei den ersten Gegnergruppen den eingehenden Schaden zu beobachten und Tank, Heilerressourcen und Kontrollfähigkeiten gemeinsam zu betrachten. Bei der Umstellung hilft eine kurze Absprache in der Gruppe.
 
@@ -41,7 +41,7 @@ Das sind [ausgewählte Änderungen vom 1. Dezember](https://news.blizzard.com/en
 3. Das Tempo des ersten Pulls in der Dungeongruppe besprechen.
 4. Für Klassendetails die offiziellen Notizen lesen.
 
-Zur Reisevorbereitung verbindet unser [Camping-Guide](https://zindangunlukleri.com/de/spiele/wow-forever-camping-guide) die Berufsbeiträge mit ihren Nutzungsbedingungen.
+Zur Reisevorbereitung verbindet unser [Lager-Guide](https://zindangunlukleri.com/de/spiele/wow-forever-camping-guide) die Berufsbeiträge mit ihren Nutzungsbedingungen.
 
 ## Quellen
 

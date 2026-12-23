@@ -94,7 +94,7 @@ Diese Tabelle umfasst die **82 sichtbaren Punkte** für den Wechsel zu Sprung. S
 | 56 | **Bestie in Bedrängung** | Grizzlyzorn | +1 |
 | 57 | **Abklingzeitreduktion** | Grizzlyzorn | +1 |
 | 58 | **Gewittersturm** | — | +1 |
-| 59 | **Held des Sturms** | Gewittersturm | +1 |
+| 59 | **Hero of the Storm** | Gewittersturm | +1 |
 | 60 | **Zusätzliche Schläge** | Gewittersturm | +1 |
 | 61 | **Irdenes Bollwerk** | — | +1 |
 | 62–64 | **Niedertrampeln** | — | +3 |
@@ -112,7 +112,7 @@ Diese Tabelle umfasst die **82 sichtbaren Punkte** für den Wechsel zu Sprung. S
 - Irdenes Bollwerk: bis 99 % Barriere investieren.
 - Schwächendes Gebrüll: Abklingzeit an aktive Dauer angleichen.
 - Grizzlyzorn: Rang 25 einschließlich Zauber-Boni anstreben; übrige geeignete Punkte hier investieren.
-- Gewittersturm: Held des Sturms ist optional für Gift; Blutgeheul oder Irdenes Bollwerk als Alternative prüfen.
+- Gewittersturm: Hero of the Storm ist optional für Gift; Blutgeheul oder Irdenes Bollwerk als Alternative prüfen.
 
 ## Söldner und Paragon
 

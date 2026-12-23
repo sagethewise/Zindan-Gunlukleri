@@ -1,39 +1,39 @@
 Kochkunst: Fertigkeitsstufen, Material- und Rezeptziele, Lehrer und Forever-Boni.
 
-**Passender Beruf:** Fishing. Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
+**Passender Beruf:** Angeln. Informationsstand: 6. Dezember 2026. Kein eigener Live-Test oder Auktionshaus-Rechner.
 
 ## Fertigkeitsplan 1–300
 
 | Fertigkeit | Materialien / Rezept- oder Gebietsziele |
 | --- | --- |
-| 1–75 | Raw Brilliant Smallfish, low-level meat · starter recipes |
-| 75–150 | Raw Longjaw Mud Snapper / Raw Bristle Whisker Catfish · fish recipes |
-| 150–225 | Fish and meat · compare learned orange/yellow recipes |
-| 225–300 | Raw Sunscale Salmon / Raw Nightfin Snapper / Raw Whitescale Salmon · late fish recipes (check patterns) |
+| 1–75 | Roher glänzender Kleinfisch, Fleisch niedriger Stufe · Einstiegsrezepte |
+| 75–150 | Roher Langzahniger Matschschnapper / Roher Stoppelfühlerwels · Fischrezepte |
+| 150–225 | Fisch und Fleisch · erlernte orange und gelbe Rezepte vergleichen |
+| 225–300 | Roher Sonnenschuppenlachs / Roher Nachtflossenschnapper / Roher Weißschuppenlachs · späte Fischrezepte (Rezeptquellen prüfen) |
 
 Dies ist ein stufenweiser Vorbereitungsplan, keine lückenlose optimierte Herstellungsroute. Rezeptanforderungen und Farben prüfen; gelbe und grüne Rezepte benötigen gegebenenfalls Wiederholungen.
 
 ## Lehrer und besondere Voraussetzungen
 
-Expert Cookbook bei Shandrina (Ashenvale) oder Wulan (Desolace). Ab Stufe 35 und Cooking 225 Clamlette Surprise bei Dirge Quikcleave in Gadgetzan abschließen. Journeyman Campfire Kit benötigt jetzt Cooking 90 zum Aufstellen. Angeln reduziert Einkäufe.
+Kochbuch für Experten (Experte Cookbook) bei Shandrina (Eschental) oder Wulan (Desolace). Ab Stufe 35 und Kochkunst 225 Clamlette Surprise bei Dirge Quikcleave in Gadgetzan abschließen. Lagerfeuerset des Gesellen benötigt jetzt Kochkunst 90 zum Aufstellen. Angeln reduziert Einkäufe.
 
 ## Materialvorbereitung
 
 Materialien abschnittsweise sammeln und Rezept- sowie Stationsanforderungen unter Berufe (K) prüfen. Mengen hängen von Rezeptfarben, Steigerungschancen und Realm-Preisen ab. Exakte Einkaufsmengen wurden noch nicht berechnet.
 
-## Legacy und Camping
+## Vermächtnis und Lager
 
-Die Meilensteine 150/225/300 dieses Berufs geben keine Legacy-Punkte; passende Boni helfen dennoch.
+Die Meilensteine 150/225/300 dieses Berufs geben keine Vermächtnispunkte; passende Boni helfen dennoch.
 
-**Lagerbeitrag:** Basic Campfire · 3 Objekte; Ausbauten 5/10. [Legacy-Rechner](/de/spiele/wow-forever-legacy-system-guide#legacy-calculator) · [Camping-Guide](/de/spiele/wow-forever-camping-guide).
+**Lagerbeitrag:** Einfaches Lagerfeuer · 3 Objekte; Ausbauten 5/10. [Vermächtnisrechner](/de/spiele/wow-forever-legacy-system-guide#legacy-calculator) · [Lager-Guide](/de/spiele/wow-forever-camping-guide).
 
-## Merchant’s Favor
+## Händlerwohlwollen
 
-Waylaid Crates füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshändler prüfen; Craftsman's Writs steigern Ruf.
+Abgefangene Kisten füllen und in Handelslagern abgeben. Neue Rezepte beim Berufshändler prüfen; Handwerksverfügungen steigern Ruf.
 
 [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Everpath](https://everpath.zindangunlukleri.com/)
 
 ## Quellen
 
-- [Blizzard — Camping and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
-- [Blizzard — December hotfixes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)
+- [Blizzard — Lagersystem and professions](https://news.blizzard.com/en-gb/article/24301516/gather-around-the-campfire-in-world-of-warcraft-forever)
+- [Blizzard — Hotfixes im Dezember](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026)

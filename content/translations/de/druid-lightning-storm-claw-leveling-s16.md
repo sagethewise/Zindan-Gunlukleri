@@ -9,8 +9,8 @@ Seid gegrüßt, Hüter der Natur! **Lightning Storm Claw** ist ein S-Tier-Startt
 | Stärken | Schwächen |
 |---|---|
 | Werwolf-Mobilität und Klaue: Preschen | Anfangs geringerer Einzelzielschaden |
-| Versorgung mit Geisteskraft durch Held des Sturms und Geistersegen | Ressourcenversorgung hängt von Ausrüstung und Upgrades ab |
-| Wechsel zwischen Held des Sturms und Omnibolt | Endgame-Wechsel kann einzigartige Gegenstände erfordern |
+| Versorgung mit Geisteskraft durch Hero of the Storm und Geistersegen | Ressourcenversorgung hängt von Ausrüstung und Upgrades ab |
+| Wechsel zwischen Hero of the Storm und Omnibolt | Endgame-Wechsel kann einzigartige Gegenstände erfordern |
 
 ## Strategie für Stufe 1–50
 
@@ -24,7 +24,7 @@ Seid gegrüßt, Hüter der Natur! **Lightning Storm Claw** ist ein S-Tier-Startt
 
 ## Spielweise und Rotation
 
-Nutze Klaue: Preschen zum Einstieg und Kataklysmus sowie Gewittersturm für Flächenschaden. Schalte Held des Sturms zwischen Gruppen aus und bei Gegnern wieder ein. Omnibolt eignet sich als Boss-Alternative. Greater Cyclone Armor und Widerstand unterstützen die Verteidigung.
+Nutze Klaue: Preschen zum Einstieg und Kataklysmus sowie Gewittersturm für Flächenschaden. Schalte Hero of the Storm zwischen Gruppen aus und bei Gegnern wieder ein. Omnibolt eignet sich als Boss-Alternative. Greater Cyclone Armor und Widerstand unterstützen die Verteidigung.
 
 ## Fertigkeitspfad beim Leveln
 
@@ -32,7 +32,7 @@ Nutze Klaue: Preschen zum Einstieg und Kataklysmus sowie Gewittersturm für Flä
 |---|---|
 | 1–20 | Klaue, Gewittersturm und Kataklysmus bei Verfügbarkeit; Geisteskraft priorisieren |
 | 21 | Nach Kataklysmus: Verwundbar bei Gewittersturm zusätzliche Schläge durch Schadensbonus ersetzen |
-| 32 | Omnibolt durch Held des Sturms ersetzen; Klaue: Preschen wählen |
+| 32 | Omnibolt durch Hero of the Storm ersetzen; Klaue: Preschen wählen |
 | 32–70 | Geistersegen und Ressourcenversorgung verbessern; Omnibolt bei Bossen erwägen |
 | 60–70 | Unterschlupfschlüssel und einzigartige Gegenstände vorbereiten |
 
@@ -79,7 +79,7 @@ Nutze Klaue: Preschen zum Einstieg und Kataklysmus sowie Gewittersturm für Flä
 | 79 | **Geistergeheul** | Blutgeheul | +1 |
 | 80–84 | **Blutgeheul** | — | +5 |
 
-Nach Schritt 28 Blitzklaue durch Preschen ersetzen; nach Schritt 30 Omnibolt zurücksetzen und den Punkt in Kataklysmus investieren. Schritt 76 stellt Omnibolt wieder her. Diese Verteilung zeigt die Omnibolt-Variante; Held des Sturms ist eine Alternative zum Flächenfarmen.
+Nach Schritt 28 Blitzklaue durch Preschen ersetzen; nach Schritt 30 Omnibolt zurücksetzen und den Punkt in Kataklysmus investieren. Schritt 76 stellt Omnibolt wieder her. Diese Verteilung zeigt die Omnibolt-Variante; Hero of the Storm ist eine Alternative zum Flächenfarmen.
 
 ## Ausrüstung und Aspekte
 
@@ -97,7 +97,7 @@ Nach Schritt 28 Blitzklaue durch Preschen ersetzen; nach Schritt 30 Omnibolt zur
 
 ## Mechanische Stolperfallen
 
-- Verlasse dich bei Held des Sturms nicht auf Aspekt des Kanalisierens; diese Variante löst ihn nicht als kanalisierte Fertigkeit aus.
+- Verlasse dich bei Hero of the Storm nicht auf Aspekt des Kanalisierens; diese Variante löst ihn nicht als kanalisierte Fertigkeit aus.
 - Duelist's Aspect kann während Shapeshifting seine Waffenbedingung verfehlen.
 - Bei niedriger Krit-Chance haben Schaden gegen verwundbare Ziele und Blitzschaden Vorrang. Ab etwa 50 % kritische Grundtrefferchance kritischen Schaden neu bewerten.
 

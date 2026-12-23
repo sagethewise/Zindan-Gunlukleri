@@ -1,4 +1,4 @@
-Wenn **Pouch of Violet Dust** bereits in deiner Sammlung liegt, lohnt sich ein Blick auf den verbleibenden Nutzungszeitraum. [Blizzards Ankündigung](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust) bindet das Spielzeug an die Startfeier von Forever, die **Anfang Dezember** endet. Ein genauer Tag oder eine Uhrzeit wird dort nicht genannt; deshalb zeigen wir keinen Countdown.
+Wenn **Beutel mit violettem Staub** bereits in deiner Sammlung liegt, lohnt sich ein Blick auf den verbleibenden Nutzungszeitraum. [Blizzards Ankündigung](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust) bindet das Spielzeug an die Startfeier von Forever, die **Anfang Dezember** endet. Ein genauer Tag oder eine Uhrzeit wird dort nicht genannt; deshalb zeigen wir keinen Countdown.
 
 ## Erhalt und Nutzung haben unterschiedliche Zeitfenster
 
@@ -23,8 +23,8 @@ Auch eine kurze Lagerszene mit der Rollenspielgruppe bietet sich an. Einen EP-Bo
 
 Informationsstand: **1. Dezember 2026**.
 
-Lageraufbau, Berufsbeiträge und Buff-Bedingungen erklärt unser [Camping-Guide](https://zindangunlukleri.com/de/spiele/wow-forever-camping-guide).
+Lageraufbau, Berufsbeiträge und Buff-Bedingungen erklärt unser [Lager-Guide](https://zindangunlukleri.com/de/spiele/wow-forever-camping-guide).
 
 ## Quelle
 
-[Blizzard: Bedingungen für Pouch of Violet Dust und offizielles Bild](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust)
+[Blizzard: Bedingungen für Beutel mit violettem Staub und offizielles Bild](https://news.blizzard.com/en-us/article/24317678/set-your-campfire-ablaze-with-the-pouch-of-violet-dust)

@@ -50,7 +50,7 @@ Die beiden Sets hängen an zwei Bedingungen. **Sescherons Zorn** macht dich übe
 | **Stiefel** | Aspekt des Erdwüters | Stärke, Bewegungsgeschwindigkeit, Wutregeneration, Maximales Leben | Abklingzeitreduktion für Entrinnen |
 | **Amulett** | Crushing Aspect | Physischer-Schaden-Multiplikator, Ranks to All Fertigkeiten, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Abklingzeitreduktion · Großer Rubin |
 | **Ring 1** | Aspekt des Klingenmeisters | Abklingzeitreduktion, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Abklingzeitreduktion · Großer Topas |
-| **Ring 2** | Aspekt der inneren Ruhe | Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion | Abklingzeitreduktion · Großer Saphir |
+| **Ring 2** | Aspect of Inner Calm | Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Abklingzeitreduktion | Abklingzeitreduktion · Großer Saphir |
 | **Einhandwaffe 1** | Aspect of the Warpath | Waffenschaden, Stärke, Maximales Leben, Kritischer Trefferschaden-Multiplikator | Kritischer Trefferschaden · Großer Schädel |
 | **Einhandwaffe 2** | Ramaladnis Opus Magnum | Waffenschaden, Maximale Ressource, Stärke, Kritischer Trefferschaden-Multiplikator | Kritische Trefferchance · Großer Schädel |
 | **Zweihand (Hieb)** | Aspect of Walloping | Stärke, Kritischer Trefferschaden-Multiplikator, Maximales Leben | Kritische Trefferchance · 2× Großer Schädel |

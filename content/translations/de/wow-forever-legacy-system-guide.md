@@ -34,31 +34,31 @@ Die Tabelle zeigt Effekte und Maximalränge der drei Bäume. Voraussetzungen im 
 
 | Baum | Bonus | Max. Ränge | Effekt |
 |---|---|---:|---|
-| Professions | Dedicated Study | 1 | Täglich +1 niedrigste passende Fertigkeit; bei allen auf 300: 2–4 zufällige Elemental Essences. |
-| Professions | Bartering | 2 | Händlerpreise −5 %/Rang (−10 %). |
-| Professions | Master Chef | 5 | Zusätzliches Kochergebnis: +10 %/Rang. |
-| Professions | Working Overtime | 5 | Fertigkeitssteigerung +4 %/Rang. |
-| Professions | Bountiful Harvest | 5 | Seltene Sammelmaterialien +20 %/Rang. |
-| Professions | Performance Bonus | 3 | 5 %/Rang Chance auf doppeltes Merchant’s Favor bei Kistenabgabe. |
-| Professions | Luremaster | 2 | 25 %/Rang Chance auf zusätzlichen Fisch mit Köder. |
-| Adventure | Thrill of Adventure | 5 | 1 %/Rang Gesundheit und Mana in 10 Sek. nach passenden Kills; außerhalb Instanzen/BGs. |
-| Adventure | Talented | 5 | Frühere Talentpunkte; insgesamt maximal 51. |
-| Adventure | Frequent Flier | 1 | Flugkosten −50 %, Flugtempo +20 %. |
-| Adventure | Well Rested | 5 | Ruhe-EP-Rate und Limit +4 %/Rang. |
-| Adventure | Field Medicine | 2 | Recently Bandaged −5 Sek./Rang; außerhalb Dungeons, Raids, BGs. |
-| Adventure | Field Guide | 3 | Lagerobjekt-Abklingzeit etwa −8/17/25 %. |
-| Adventure | High Alert | 2 | Effektive Verstohlenheitserkennung +1 Stufe/Rang; außerhalb BGs. |
-| Resourcefulness | Reagent Economy | 1 | Keine Händler-Klassenreagenzien; Lagermaterialeffekt im Spiel prüfen. Laut Spielern steigt [Poisons](/de/spiele/wow-forever-poisons-guide) danach nicht mehr (21. Dezember 2026). |
-| Resourcefulness | Gourmand | 3 | Essensbuffdauer +33/67/100 %. |
-| Resourcefulness | Diplomat | 5 | Rufgewinn +2 %/Rang (+10 %). |
-| Resourcefulness | The Quick and the Dead | 2 | Geisttempo +5 %/Rang; hilfreiche Fähigkeiten nach Wiederbelebung 1/2 Min. oder bis Kampf kostenlos. |
-| Resourcefulness | Permanence | 2 | Lange Gruppen-/Raid-Attributbuffs und Lagerruheeffekte +50 % Dauer/Rang. |
-| Resourcefulness | Reinforce | 5 | Haltbarkeitsverlust beim Tod −8 %/Rang. |
-| Resourcefulness | For Great Honor | 5 | Ehregewinn +2 %/Rang. |
+| Berufe | Konzentriertes Lernen | 1 | Täglich +1 niedrigste passende Fertigkeit; bei allen auf 300: 2–4 zufällige Elementaressenzen. |
+| Berufe | Tauschhandel | 2 | Händlerpreise −5 %/Rang (−10 %). |
+| Berufe | Meisterkoch | 5 | Zusätzliches Kochergebnis: +10 %/Rang. |
+| Berufe | Überstunden machen | 5 | Fertigkeitssteigerung +4 %/Rang. |
+| Berufe | Reiche Ernte | 5 | Seltene Sammelmaterialien +20 %/Rang. |
+| Berufe | Leistungszulage | 3 | 5 %/Rang Chance auf doppeltes Händlerwohlwollen bei Kistenabgabe. |
+| Berufe | Ködermeister | 2 | 25 %/Rang Chance auf zusätzlichen Fisch mit Köder. |
+| Abenteuer | Nervenkitzel des Abenteuers | 5 | 1 %/Rang Gesundheit und Mana in 10 Sek. nach passenden Kills; außerhalb Instanzen/Schlachtfeldern. |
+| Abenteuer | Talentiert | 5 | Frühere Talentpunkte; insgesamt maximal 51. |
+| Abenteuer | Vielflieger | 1 | Flugkosten −50 %, Flugtempo +20 %. |
+| Abenteuer | Ausgeruht | 5 | Ruhe-EP-Rate und Limit +4 %/Rang. |
+| Abenteuer | Feldmedizin | 2 | Kürzlich bandagiert −5 Sek./Rang; außerhalb Dungeons, Raids, Schlachtfeldern. |
+| Abenteuer | Feldkompendium | 3 | Lagerobjekt-Abklingzeit etwa −8/17/25 %. |
+| Abenteuer | Aufmerksamkeit | 2 | Effektive Verstohlenheitserkennung +1 Stufe/Rang; außerhalb Schlachtfeldern. |
+| Einfallsreichtum | Reagenzienwirtschaft | 1 | Keine Händler-Klassenreagenzien; Lagermaterialeffekt im Spiel prüfen. Laut Spielern steigt [Gifte](/de/spiele/wow-forever-poisons-guide) danach nicht mehr (21. Dezember 2026). |
+| Einfallsreichtum | Feinschmecker | 3 | Essensbuffdauer +33/67/100 %. |
+| Einfallsreichtum | Diplomat | 5 | Rufgewinn +2 %/Rang (+10 %). |
+| Einfallsreichtum | Schneller als der Tod | 2 | Geisttempo +5 %/Rang; hilfreiche Fähigkeiten nach Wiederbelebung 1/2 Min. oder bis Kampf kostenlos. |
+| Einfallsreichtum | Permanenz | 2 | Lange Gruppen-/Raid-Attributbuffs und Lagerruheeffekte +50 % Dauer/Rang. |
+| Einfallsreichtum | Verstärken | 5 | Haltbarkeitsverlust beim Tod −8 %/Rang. |
+| Einfallsreichtum | Große Ehre | 5 | Ehregewinn +2 %/Rang. |
 
 ### Welche Boni anstreben?
 
-Thrill of Adventure und Well Rested für den Stufenaufstieg, Working Overtime und Bartering fürs Handwerk, Diplomat für Ruf und Luremaster fürs Angeln. Das sind Zielvorschläge, keine geprüften 16-Punkte-Builds. Voraussetzungen in unserem [Legacy-Rechner](#legacy-calculator) prüfen.
+Nervenkitzel des Abenteuers und Ausgeruht für den Stufenaufstieg, Überstunden machen und Tauschhandel fürs Handwerk, Diplomat für Ruf und Ködermeister fürs Angeln. Das sind Zielvorschläge, keine geprüften 16-Punkte-Builds. Voraussetzungen in unserem [Vermächtnisrechner](#legacy-calculator) prüfen.
 
 ## Bedingungen vor der Auswahl lesen
 
@@ -83,16 +83,16 @@ So lässt sich eine allgemeine Vorliebe wie Angeln mit den tatsächlich genutzte
 
 ### Belohnungen abholen und verwenden
 
-- **NPC:** Innkeeper Wiley in Ratchet, Brachland, für beide Fraktionen.
-- **Anreise:** Horde über das Brachland, Allianz per Schiff von Booty Bay nach Ratchet.
-- **Spectral Bear Cub:** Begleiter bei 25 Gesamtpunkten, kein Reittier.
-- **Spectral Bear Tabard:** Kosmetische Belohnung bei 40 Gesamtpunkten.
-- **Reins of the Spectral Bear:** 55 Gesamtpunkte; laut Clientdaten Stufe 60, Bindung beim Aufheben und 100 % erhöhtes Bewegungstempo. Reitvoraussetzungen im Spieltooltip prüfen.
+- **NPC:** Innkeeper Wiley in Ratschet, Brachland, für beide Fraktionen.
+- **Anreise:** Horde über das Brachland, Allianz per Schiff von Beutebucht nach Ratschet.
+- **Spektralbärenjunges:** Begleiter bei 25 Gesamtpunkten, kein Reittier.
+- **Spektralbären-Wappenrock:** Kosmetische Belohnung bei 40 Gesamtpunkten.
+- **Zügel des Spektralbären:** 55 Gesamtpunkte; laut Clientdaten Stufe 60, Bindung beim Aufheben und 100 % erhöhtes Bewegungstempo. Reitvoraussetzungen im Spieltooltip prüfen.
 - Für das erste Gewehr-Spielzeug gilt hier vorläufig die Schwelle von 15 Punkten. Es gibt auch Angaben zu 10 Punkten; die tatsächliche Anforderung im Spiel prüfen.
 
-## Eigenen Legacy-Fortschritt verfolgen
+## Eigenen Vermächtnisfortschritt verfolgen
 
-Im [Legacy-Challenge-Tracker](#legacy-challenges) lassen sich Ziele für Klassen, Berufe, PvP, Abenteuer, Dungeons und Raids abhaken. Jedes zählt einen Punkt. Der Fortschritt über alle 65 Ziele und kosmetischen Belohnungen ist getrennt vom 16-Punkte-Limit pro Charakter. Die Auswahl bleibt in diesem Browser; keine Verbindung zum Spielkonto. Noch nicht freigeschaltete Raid- und Saisonziele nicht als erledigt markieren.
+Im [Tracker für Vermächtnisherausforderungen](#legacy-challenges) lassen sich Ziele für Klassen, Berufe, PvP, Abenteuer, Dungeons und Raids abhaken. Jedes zählt einen Punkt. Der Fortschritt über alle 65 Ziele und kosmetischen Belohnungen ist getrennt vom 16-Punkte-Limit pro Charakter. Die Auswahl bleibt in diesem Browser; keine Verbindung zum Spielkonto. Noch nicht freigeschaltete Raid- und Saisonziele nicht als erledigt markieren.
 
 ## Unser Ansatz für Entdecker und Handwerker
 
@@ -114,27 +114,27 @@ Nach Blizzards beschriebenen Hardcore-Regeln werden Herausforderungen anderer Re
 
 ## Die ersten 16 Punkte planen
 
-Die erstmaligen Stufen 25/45/60 zählen pro Klasse. Die sechs passenden Herstellungsberufe sind Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking und Tailoring; jeweils auf 150/225/300. Sammel- und Nebenberufe geben diese Challenge-Punkte nicht.
+Die erstmaligen Stufen 25/45/60 zählen pro Klasse. Die sechs passenden Herstellungsberufe sind Alchemie, Schmiedekunst, Verzauberkunst, Ingenieurskunst, Lederverarbeitung und Schneiderei; jeweils auf 150/225/300. Sammel- und Nebenberufe geben diese Herausforderungspunkte nicht.
 
 Beispiel mit einer Figur: Stufe 60 (3), zwei Herstellungsberufe auf 300 (6), drei Dungeon-Gruppen (3), Erkundung und Dungeon-Set-2-Kette (2), Ehrenränge 3 und 7 (2) = **16**. Das ist unser Planungsvorschlag, keine schnellste Route. Wer PvP meidet, kann stattdessen erstmalige Stufenziele anderer Klassen wählen.
 
-PvP: Ränge 3/7/10/13/14, Ehrfürchtig bei vier Schlachtfeldfraktionen und Field of Honor in Woche 4/7/10. Die Dungeon-Set-2-Kette beginnt mit An Earnest Proposition und führt über Lord Valthalak zu Saving the Best for Last.
+PvP: Ränge 3/7/10/13/14, Ehrfürchtig bei vier Schlachtfeldfraktionen und Feld der Ehre in Woche 4/7/10. Die Dungeon-Set-2-Kette beginnt mit An Earnest Proposition und führt über Lord Valthalak zu Saving the Best for Last.
 
-## Dungeon-Challenge-Gruppen
+## Dungeon-Herausforderungsgruppen
 
 Ein einzelner Dungeon gibt nicht jeweils einen Punkt; die Endbossziele der gesamten Gruppe müssen erfüllt sein. Unsere [Dungeon-Guides](/de/spiele/hub/world-of-warcraft-forever?view=dungeon-guides#articles) zeigen Anreise, Quests und Beute.
 
-- **Novice Spelunker:** Ragefire Chasm / Hall of Thanes (einer von beiden), Ruins of Lordaeron, Wailing Caverns, The Deadmines, Shadowfang Keep, Excavation Site: Wetlands.
-- **Experienced Spelunker:** City of Dalaran, Blackfathom Deeps, Gnomeregan, The Drowned City, Scarlet Monastery (Graveyard, Library, Armory, Cathedral), Razorfen Kraul, Krol’dok Stronghold.
-- **Master Spelunker:** Razorfen Downs, Uldaman, Zul’Farrak, Maraudon, Alcaz Prison, Temple of Atal’Hakkar, Blackrock Depths, Blackmaw Hold, Lower & Upper Blackrock Spire, Scholomance, Stratholme (Live & Dead), Dire Maul (East, West, North), Shaper’s Terrace.
+- **Novice Spelunker:** Flammenschlund / Halle der Thanen (einer von beiden), Ruinen von Lordaeron, Höhlen des Wehklagens, Todesminen, Burg Schattenfang, Ausgrabungsstätte: Sumpfland.
+- **Experienced Spelunker:** Stadt Dalaran, Tiefschwarze Grotte, Gnomeregan, Die Versunkene Stadt, Das Scharlachrote Kloster (Friedhof, Bibliothek, Waffenkammer, Kathedrale), Kral der Klingenhauer, Festung Krol'dok.
+- **Meister: Dungeonerforscher:** Hügel der Klingenhauer, Uldaman, Zul’Farrak, Maraudon, Alcaz-Gefängnis, Tempel von Atal'Hakkar, Schwarzfelstiefen, Schwarzschlundfeste, Untere und Obere Schwarzfelsspitze, Scholomance, Stratholme (lebende & untote Seite), Düsterbruch (Ost, West, Nord), Terrasse des Formers.
 
-Raid-Ziele: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (alle 13 Hyjal-Summit-Bosse), Conqueror of the Deeps (alle 8 Barrow-Deeps-Bosse). Starttermine in den [Raid-Guides](/de/spiele/hub/world-of-warcraft-forever?view=raid-guides#articles) prüfen.
+Raid-Ziele: Conqueror of the Lair (Onyxia), Conqueror of the Wilds (alle 13 Hyjalgipfel-Bosse), Conqueror of the Deeps (alle 8 Tiefengrabhügel-Bosse). Starttermine in den [Raid-Guides](/de/spiele/hub/world-of-warcraft-forever?view=raid-guides#articles) prüfen.
 
 ## Zurücksetzen und zukünftige Boni
 
-Legacy-Boni lassen sich beim Klassentrainer einer Hauptstadt zurücksetzen. Die angegebene Gebühr für den ersten Reset beträgt **10 Gold**. Spätere Kostenstufen und wöchentliche Preisreduzierungen sind im Live-Spiel noch nicht vollständig bestätigt; vor dem Bestätigen die angezeigte Gebühr prüfen.
+Vermächtnisboni lassen sich beim Klassentrainer einer Hauptstadt zurücksetzen. Die angegebene Gebühr für den ersten Reset beträgt **10 Gold**. Spätere Kostenstufen und wöchentliche Preisreduzierungen sind im Live-Spiel noch nicht vollständig bestätigt; vor dem Bestätigen die angezeigte Gebühr prüfen.
 
-**Talented:** Wurden vorzeitig freigeschaltete Talentpunkte ausgegeben, kann vor dem Entfernen dieses Bonus ein normaler Talent-Reset nötig sein.
+**Talentiert:** Wurden vorzeitig freigeschaltete Talentpunkte ausgegeben, kann vor dem Entfernen dieses Bonus ein normaler Talent-Reset nötig sein.
 
 Leere oder versteckte Plätze in den Bäumen sind derzeit nicht auswählbar. Diese erst nach ihrer Freischaltung im Spiel einplanen.
 
@@ -142,7 +142,7 @@ Leere oder versteckte Plätze in den Bäumen sind derzeit nicht auswählbar. Die
 
 - Für die Freischaltung über einen Beruf sind **150 Fertigkeitspunkte** in einem geeigneten Herstellungsberuf nötig. Sammel- und Nebenberufe zählen hierfür nicht.
 - Die erste kosmetische Belohnung hat noch keine vollständig bestätigte Punkteschwelle. Die übrigen Schwellen liegen bei 25, 40 und 55 Punkten.
-- Abenteuer liefert zum Start zwei Punkte; einzelne Gebietserkundungen geben keine separaten Legacy-Punkte.
+- Abenteuer liefert zum Start zwei Punkte; einzelne Gebietserkundungen geben keine separaten Vermächtnispunkte.
 
 Siehe auch: [Ruf-Einstiegsguide](/de/spiele/wow-forever-reputation-starter-guide), [Berufe-Einstiegsguide](/de/spiele/wow-forever-professions-starter-guide).
 

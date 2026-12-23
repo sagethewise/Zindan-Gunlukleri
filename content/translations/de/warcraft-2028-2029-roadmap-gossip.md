@@ -41,7 +41,7 @@ Der Text bestätigt außerdem die Entwicklung **einer Diablo-Animationsserie** m
 
 ## Dungeon Diaries' Einschätzung
 
-Neue Spielgenres und Erzählformate für Warcraft wären für Fans von Geschichten und Rollenspiel spannend. Ein belastbarer Kalender für unsere Vorbereitungen im Spiel liegt damit aber noch nicht vor. Forever-Spieler finden bereits nutzbare Informationen in unserem [Camping-Guide](/de/spiele/wow-forever-camping-guide) und im [Guide zum Legacy-System](/de/spiele/wow-forever-legacy-system-guide).
+Neue Spielgenres und Erzählformate für Warcraft wären für Fans von Geschichten und Rollenspiel spannend. Ein belastbarer Kalender für unsere Vorbereitungen im Spiel liegt damit aber noch nicht vor. Forever-Spieler finden bereits nutzbare Informationen in unserem [Lager-Guide](/de/spiele/wow-forever-camping-guide) und im [Guide zum Vermächtnissystem](/de/spiele/wow-forever-legacy-system-guide).
 
 Eine direkte Blizzard-Ankündigung, eine Erklärung eines namentlich bekannten Produktionspartners oder neue Dokumente mit überprüfbarer Herkunft würden die Bewertung verändern. Bis dahin behandeln wir das Thema als **Gossip: Gerücht mit Quellen und Einordnung**.
 

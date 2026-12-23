@@ -16,7 +16,7 @@ Das sind unsere Fragen zur Vorbereitung, keine angekündigten Teilnahmebedingung
 
 ## Der 9. Dezember gehört zum Raid-Kalender
 
-[Blizzards offizielle Raid-Ankündigung](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement) nennt den 9. Dezember für **Barrow Deeps, Hyjal Summit und Onyxia’s Lair**. Daraus ergibt sich kein PTR-Starttermin.
+[Blizzards offizielle Raid-Ankündigung](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement) nennt den 9. Dezember für **Tiefengrabhügel, Hyjalgipfel und Onyxias Hort**. Daraus ergibt sich kein PTR-Starttermin.
 
 Der nächste hilfreiche Schritt sind konkrete Zugangsinformationen und Testnotizen. Wer neue Geschichten lieber selbst entdeckt, kann dann auch entscheiden, wie viel er vorab sehen möchte.
 

@@ -46,7 +46,7 @@ Bring Tiefenschritt abseits der Leiste auf Rang 15 (Perpetual Darkness, Schadens
 |---|---|---|---|
 | **Helm** | Grimasse des Schreckens | **Maximales Leben**, Schattenwiderstand | Maximales Leben · 2× Großer Saphir |
 | **Brust** | Aspekt des Molochs | **Maximales Leben**, Willenskraft, Rüstung, Zornregeneration | Schattenwiderstand · Cem + Qua |
-| **Handschuhe** | Aspekt der inneren Ruhe | **Schaden gegen verwundbare Ziele**, Maximales Leben, Kritischer Trefferschaden | Abgrundschaden |
+| **Handschuhe** | Aspect of Inner Calm | **Schaden gegen verwundbare Ziele**, Maximales Leben, Kritischer Trefferschaden | Abgrundschaden |
 | **Hose** | Aspekt der Macht | **Maximales Leben**, Willenskraft, Widerstand gegen alle Schadensarten, Zornregeneration | Maximales Leben · Cir + Que |
 | **Stiefel** | Tritt der schwindenden Welt | **Angriffe verringern die Abklingzeit von Entrinnen**, Maximales Leben | Bewegungsgeschwindigkeit |
 | **Amulett** | Ominöser Aspekt | **Kritischer Trefferschaden**, Willenskraft, Abklingzeitreduktion | Bewegungsgeschwindigkeit · Großer Rubin |

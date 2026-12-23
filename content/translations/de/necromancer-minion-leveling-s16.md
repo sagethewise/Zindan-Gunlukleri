@@ -52,7 +52,7 @@ Plänkler / Schattenmagier / Knochengolem / Plänkler / Kältemagier / Blutgolem
 | **Stiefel** | Aspect of the Unholy Confederate | Mobilität durch Minions. | Legendär → Kodex der Macht |
 | **Amulett** | Aspekt der Reanimation | Schaden überlebender Minions. | Aldurwald · Scosglen |
 | **Ring 1** | Leichenhafter Aspekt | Schadenssynergie durch Leichennutzung. | Legendär → Kodex der Macht |
-| **Ring 2** | Aspekt der inneren Ruhe | Positionsabhängiger Schaden. | Legendär → Kodex der Macht |
+| **Ring 2** | Aspect of Inner Calm | Positionsabhängiger Schaden. | Legendär → Kodex der Macht |
 | **Waffe** | Aspekt „Versessener Kommandant“ | Unterstützt Schaden durch Herbeirufungen. | Legendär → Kodex der Macht |
 
 ### Alternative (Saison 16)

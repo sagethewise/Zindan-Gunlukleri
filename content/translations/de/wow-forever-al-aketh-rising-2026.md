@@ -1,8 +1,8 @@
-Wer WoW Forevers Welt auch außerhalb der Quests kennenlernen möchte, bekommt neuen Lesestoff. Blizzard bietet den Motion Comic **Al’Aketh Rising** über die [offizielle Ankündigung](https://news.blizzard.com/en-gb/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising) als vertontes Video und als PDF an.
+Wer WoW Forevers Welt auch außerhalb der Quests kennenlernen möchte, bekommt neuen Lesestoff. Blizzard bietet den Motion Comic **Al'Aketh erhebt sich** über die [offizielle Ankündigung](https://news.blizzard.com/en-gb/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising) als vertontes Video und als PDF an.
 
 ## Wer steht im Mittelpunkt?
 
-Laut offizieller Zusammenfassung reist **Constable Aonda** von den Skyborne in eine streng kontrollierte, abgelegene Siedlung. Gefangene, verborgene Absichten und fanatische Loyalität bilden den Rahmen ihrer Ermittlungen. Diese Beschreibung stützt sich auf die Ankündigung; wir verraten kein Ende und behaupten keine neue Freischaltung im Spiel.
+Laut offizieller Zusammenfassung reist **Wachtmeisterin Aonda** von den Skyborne in eine streng kontrollierte, abgelegene Siedlung. Gefangene, verborgene Absichten und fanatische Loyalität bilden den Rahmen ihrer Ermittlungen. Diese Beschreibung stützt sich auf die Ankündigung; wir verraten kein Ende und behaupten keine neue Freischaltung im Spiel.
 
 Geschrieben wurde der Comic von **Robert Brooks**, Zeichnungen und Cover stammen von **Stefano Porcu**. **Sam Slade** spricht Aonda.
 
@@ -24,4 +24,4 @@ Unsere Empfehlung: Nutze die Geschichte, um über die Entscheidungen deines Char
 
 Das sind unsere Rollenspielimpulse. Sie ergänzen keine kanonischen Fakten und versprechen weder Quests noch Gegenstände oder Belohnungen im Spiel. Lies zunächst die offizielle Geschichte und wähle anschließend Ideen, die zu deinem eigenen Charakterhintergrund passen.
 
-Informationsstand: **1. Dezember 2026**. Quelle und Titelbild: [Blizzards Ankündigung und offizielles Video zu Al’Aketh Rising](https://news.blizzard.com/en-gb/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising).
+Informationsstand: **1. Dezember 2026**. Quelle und Titelbild: [Blizzards Ankündigung und offizielles Video zu Al'Aketh erhebt sich](https://news.blizzard.com/en-gb/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising).

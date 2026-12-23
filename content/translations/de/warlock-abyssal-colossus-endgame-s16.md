@@ -49,7 +49,7 @@ Abyssaler Koloss ist eine Variante von **Scheusal von Abaddon**: Dein beschworen
 | **Hose** | Bindungen der Zermürbung | Willenskraft, Rüstung, Maximales Leben, Widerstand gegen alle Schadensarten | Maximales Leben · Zan + Prid |
 | **Stiefel** | Tritt der schwindenden Welt | Willenskraft, Bewegungsgeschwindigkeit, Angriffe verringern die Abklingzeit von Entrinnen, Maximales Leben | Abklingzeitreduktion für Mobilitätsfertigkeiten |
 | **Amulett** | Ominöser Aspekt | Willenskraft, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Multiplikator für jeglichen Schaden | Abklingzeitreduktion für Mobilitätsfertigkeiten · Großer Rubin |
-| **Ring 1** | Aspekt der inneren Ruhe | Willenskraft, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Kritische Trefferchance | Abklingzeitreduktion · Großer Topas |
+| **Ring 1** | Aspect of Inner Calm | Willenskraft, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Kritische Trefferchance | Abklingzeitreduktion · Großer Topas |
 | **Ring 2** | Aspekt der unergründlichen Dunkelheit | Willenskraft, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele, Kritische Trefferchance | Abklingzeitreduktion · Großer Amethyst |
 | **Waffe** | Elegie | Waffenschaden, Willenskraft, Kritischer Trefferschaden-Multiplikator, Maximales Leben | Kritische Trefferchance · 2× Großer Amethyst |
 | **Nebenhand** | Duelist's Aspect | — | Kritische Trefferchance · Großer Amethyst |

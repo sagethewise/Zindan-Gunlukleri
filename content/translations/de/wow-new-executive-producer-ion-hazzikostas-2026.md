@@ -12,5 +12,5 @@ Wir verfolgen, welche Auswirkungen der Wechsel für Forever und das moderne WoW 
 
 ## Quellen
 
-- [Blizzard – A Note from Holly Longdale and Ion Hazzikostas](https://news.blizzard.com/en-gb/article/24315284/a-note-from-holly-longdale-and-ion-hazzikostas)
+- [Blizzard – Eine Nachricht von Holly Longdale und Ion Hazzikostas](https://news.blizzard.com/en-gb/article/24315284/a-note-from-holly-longdale-and-ion-hazzikostas)
 - [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24315284)

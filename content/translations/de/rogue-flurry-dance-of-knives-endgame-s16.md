@@ -78,7 +78,7 @@ Horadrisches Siegel der Ahnen: drei Verzauberter Stahl, zwei Vermächtnis der Ve
 | 4 | Schwäche ausnutzen | Verfolger |
 | 5 | Unheimliches Kopfgeld | Verderben |
 
-Stufe zuerst Verderben und Verfolger auf. Assassine und Verderben brauchen 25 Stärke, Effizienz und Verfolger 25 Intelligenz, Vielseitigkeit 40 Geschicklichkeit.
+Stufe zuerst Verderben und Verfolger auf. Assassine und Verderben brauchen 25 Stärke, Effizienz und Tracker 25 Intelligenz, Versatility 40 Geschicklichkeit.
 
 ## Söldner
 

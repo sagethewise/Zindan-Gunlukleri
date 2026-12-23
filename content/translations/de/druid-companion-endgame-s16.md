@@ -1,6 +1,6 @@
 ## Build-Überblick
 
-Der Gefährten-Druide kämpft mit einem Wolfsrudel. **Sturmgefährte** gibt den Wölfen Blitze, **Vertrag der Wildnis** vergrößert das Rudel, und du schickst sie in Werwolfgestalt auf die Ziele. Dein Gewitter wirkt auch im Laufen weiter.
+Der Gefährten-Druide kämpft mit einem Wolfsrudel. **Storm's Companion** gibt den Wölfen Blitze, **Vertrag der Wildnis** vergrößert das Rudel, und du schickst sie in Werwolfgestalt auf die Ziele. Dein Gewitter wirkt auch im Laufen weiter.
 
 > Diablo IV Saison 16, Patch 3.3.1. Zuletzt geprüft: 22. Dezember 2026.
 
@@ -14,7 +14,7 @@ Der Gefährten-Druide kämpft mit einem Wolfsrudel. **Sturmgefährte** gibt den 
 
 ## So funktioniert der Build
 
-**Werewolf Pack** macht die Wölfe zu Werwolf-Fertigkeiten; das ist die Voraussetzung für alle Werwolf-Boni. **Sturmgefährte** fügt das Merkmal Storm hinzu, sodass Wölfe mit **Overcharged Aspect** auf Stiefeln oder Amulett Gegner verwundbar machen. **Ifehs Totem des Unheils** macht Grizzlyzorn zur Werwolf-Fertigkeit, **Dunkles Geheul** tut dasselbe für Schwächendes Gebrüll. Nafains Bestiarium erhöht den Gefährtenschaden und leitet einen Teil des erlittenen Schadens auf einen Begleiter um.
+**Werewolf Pack** macht die Wölfe zu Werwolf-Fertigkeiten; das ist die Voraussetzung für alle Werwolf-Boni. **Storm's Companion** fügt das Merkmal Storm hinzu, sodass Wölfe mit **Overcharged Aspect** auf Stiefeln oder Amulett Gegner verwundbar machen. **Ifehs Totem des Unheils** macht Grizzlyzorn zur Werwolf-Fertigkeit, **Dunkles Geheul** tut dasselbe für Schwächendes Gebrüll. Nafains Bestiarium erhöht den Gefährtenschaden und leitet einen Teil des erlittenen Schadens auf einen Begleiter um.
 
 ## Fertigkeiten und Aufwertungen
 
@@ -24,7 +24,7 @@ Der Gefährten-Druide kämpft mit einem Wolfsrudel. **Sturmgefährte** gibt den 
 | **Zyklonrüstung** | 15 | Greater Cyclone Armor, Vielseitig, Widerstand |
 | **Wölfe** | 15 | Werewolf Pack, Vielseitig |
 | **Grizzlyzorn** | 3 | Bestie in Bedrängung, Entschlossenheit, Werbär, Abklingzeitreduktion |
-| **Gewittersturm** | 1 | Held des Sturms, Bewegungsgeschwindigkeit, Werwolf, Zusätzliche Schläge |
+| **Gewittersturm** | 1 | Hero of the Storm, Bewegungsgeschwindigkeit, Werwolf, Zusätzliche Schläge |
 | **Giftranke** | 1 | Toxic Vegetation, Vielseitig |
 
 **Geistersegen:** je eine Gabe von Hirschkuh, Adler, Wolf und Schlange; die zweite geht an Schlange. **Fertigkeiten außerhalb der Leiste (Rang):** Irdenes Bollwerk 15 (Reconstruction), Raben 1 (Raven Flock).
@@ -46,7 +46,7 @@ Der Gefährten-Druide kämpft mit einem Wolfsrudel. **Sturmgefährte** gibt den 
 | **Helm** | Krone von Lucion | Willenskraft, Ressourcenkostenreduktion, Maximales Leben, Ränge für Gefährtenfertigkeiten | Maximales Leben · Nagu + Que |
 | **Brust** | Aspect of Debilitating Toxins | Willenskraft, Rüstung, Maximales Leben, Widerstand gegen alle Schadensarten | Maximales Leben · Igni + Kry |
 | **Handschuhe** | Dunkles Geheul | Willenskraft, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Kritischer Trefferschaden |
-| **Hose** | Sturmgefährte | Willenskraft, Ränge für Wölfe, Rüstung, Maximales Leben | Maximales Leben · 2× Großer Saphir |
+| **Hose** | Storm's Companion | Willenskraft, Ränge für Wölfe, Rüstung, Maximales Leben | Maximales Leben · 2× Großer Saphir |
 | **Stiefel** | Overcharged Aspect | Willenskraft, Maximales Leben, Bewegungsgeschwindigkeit, Rüstung | Bewegungsgeschwindigkeit |
 | **Amulett** | Aspekt der Reanimation | Schadensmultiplikator gegen verwundbare Ziele, Kritischer Trefferschaden-Multiplikator, Multiplikator für jeglichen Schaden, Willenskraft | Kritischer Trefferschaden · Großer Rubin |
 | **Ring 1** | Aspekt des Wildzorns | Willenskraft, Kritische Trefferchance, Kritischer Trefferschaden-Multiplikator, Schadensmultiplikator gegen verwundbare Ziele | Glückstreffer: Primärressource · Großer Topas |

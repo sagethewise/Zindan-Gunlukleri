@@ -14,7 +14,7 @@ Der Flammentod-Zauberer nimmt den Strahl aus dem Leveling mit ins Endgame. **Bra
 
 ## So funktioniert der Build
 
-**Intensität** steigt beim Kanalisieren, also halte lange Strahlen statt kurzer Stöße. **Desintegration** macht Flammentod zu einem starken Strahl, **Aspekt des Kanalisierens** und **Aspekt der inneren Ruhe** belohnen das Stehenbleiben. Während **Instabile Strömung** lösen Schockfertigkeiten von selbst aus und speisen das Set **Cains ungezügelter Blitz**. **Krone von Lucion** und Fäuste des Schicksals arbeiten am besten mit vielen kleinen Treffern.
+**Intensität** steigt beim Kanalisieren, also halte lange Strahlen statt kurzer Stöße. **Desintegration** macht Flammentod zu einem starken Strahl, **Aspekt des Kanalisierens** und **Aspect of Inner Calm** belohnen das Stehenbleiben. Während **Instabile Strömung** lösen Schockfertigkeiten von selbst aus und speisen das Set **Cains ungezügelter Blitz**. **Krone von Lucion** und Fäuste des Schicksals arbeiten am besten mit vielen kleinen Treffern.
 
 ## Fertigkeiten und Aufwertungen
 
@@ -48,7 +48,7 @@ Der Flammentod-Zauberer nimmt den Strahl aus dem Leveling mit ins Endgame. **Bra
 | **Handschuhe** | Fäuste des Schicksals | Intelligenz, Glückstrefferchance | — |
 | **Hose** | Tibaults Wille | Intelligenz, Maximales Leben | Cir + Gar |
 | **Stiefel** | Aspekt der zerfetzenden Klingen | — | — |
-| **Amulett** | Aspekt der inneren Ruhe | — | Großer Smaragd |
+| **Amulett** | Aspect of Inner Calm | — | Großer Smaragd |
 | **Ring 1** | Aspekt des Kanalisierens | — | Großer Rubin |
 | **Ring 2** | Duelist's Aspect | — | Großer Topas |
 | **Waffe** | Brandnarbe | Waffenschaden, Ränge für Flammentod, Kritischer Trefferschaden-Multiplikator, Intelligenz | Kritische Trefferchance · 2× Großer Topas |

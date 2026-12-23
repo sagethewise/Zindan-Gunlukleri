@@ -86,14 +86,14 @@ Zuerst Waffen-DPS, dann maximales Leben, Geschicklichkeit, Rüstung/Widerstände
 
 | Gegenstand | Zweck | Phase |
 |---|---|---|
-| Stab von Stab von Kepeleke | Kernfertigkeit / Ressourcen | Endgame |
+| Stab von Kepeleke | Kernfertigkeit / Ressourcen | Endgame |
 | Ring der Mitternachtssonne | Ressourcenrückgewinnung | Bedingtes Endgame |
 | Harmonie von Ebeweka | Geisterhalle-Synergie | Alternative |
 | Pfad des Gesandten | Kernfertigkeit / Mobilität | Alternative |
 | Hesha e Kesungi | Der-Beschützer-Variante | Variantenwechsel |
 | Stein von Jordan | Elementsynergie | Endgame |
 
-Vor dem Wechsel zu Stab von Stab von Kepeleke und Ring der Mitternachtssonne die aktuellen Ressourcenbedingungen prüfen. Diese Gegenstände sind keine Pflichtausrüstung und kein gemeinsames Loadout. Boss-Drops sind noch nicht verifiziert.
+Vor dem Wechsel zu Stab von Kepeleke und Ring der Mitternachtssonne die aktuellen Ressourcenbedingungen prüfen. Diese Gegenstände sind keine Pflichtausrüstung und kein gemeinsames Loadout. Boss-Drops sind noch nicht verifiziert.
 
 ## Runen und Edelsteine
 

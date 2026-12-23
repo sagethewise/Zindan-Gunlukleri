@@ -1,4 +1,4 @@
-Nach Echoes of the Worldcore meldeten Spieler veränderte UI-Einstellungen beim Wechsel zwischen Talebound und Midnight. Blizzards aktualisierte Problemliste markiert den UI-Reset als behoben. Das garantiert nicht die Wiederherstellung früher verlorener Profile.
+Nach Echos des Weltenkerns meldeten Spieler veränderte UI-Einstellungen beim Wechsel zwischen Ruf der Legenden und Midnight. Blizzards aktualisierte Problemliste markiert den UI-Reset als behoben. Das garantiert nicht die Wiederherstellung früher verlorener Profile.
 
 **Ereignisdatum: 2026-12-04 · Letzte Quellenprüfung: 2026-12-05.**
 
@@ -6,7 +6,7 @@ Nach Echoes of the Worldcore meldeten Spieler veränderte UI-Einstellungen beim 
 
 | Problem | Status |
 | --- | --- |
-| Talebound → Midnight UI-Einstellungen | Offiziell als behoben markiert |
+| Ruf der Legenden → Midnight UI-Einstellungen | Offiziell als behoben markiert |
 | Zuvor verlorene Presets | Automatische Wiederherstellung unbestätigt |
 | Verbindungsabbrüche und Desync | Spielerberichte vom 3.–4. Dezember; gemeinsame Ursache unbestätigt |
 
@@ -16,7 +16,7 @@ Edit-Mode-Profile nach Möglichkeit exportieren und Einstellungen sichern, bevor
 
 ## Dungeon Diaries empfiehlt
 
-Midnight/Talebound-Berichte nicht mit dem Forever-Client verwechseln und die aktualisierte offizielle Problemliste beachten.
+Midnight/Ruf der Legenden-Berichte nicht mit dem Forever-Client verwechseln und die aktualisierte offizielle Problemliste beachten.
 
 ## Quellen
 

@@ -2,11 +2,11 @@ Die Live-Klassenanpassungen vom 15. Dezember betreffen Krieger und Heilig-Paladi
 
 | Fähigkeit | Änderung |
 | --- | --- |
-| Arms: Mortal Strike | 100% → 150% |
-| Spearing Strike | −15 Rage → +15 Rage; 20 → 15 s |
-| Iron Will | 5 → 3 Talentpunkte |
-| Holy Shock | +100% Grundheilung |
-| Oath of Light | 345 → 600 (Holy Shock); 175 → 350 (Flash of Light) |
+| Waffen: Tödlicher Stoß | 100% → 150% |
+| Aufspießender Stoß | −15 Wut → +15 Wut; 20 → 15 s |
+| Eiserner Wille | 5 → 3 Talentpunkte |
+| Heiliger Schock | +100% Grundheilung |
+| Oath of Light | 345 → 600 (Heiliger Schock); 175 → 350 (Lichtblitz) |
 
 ## Furor: Enrage
 
@@ -14,7 +14,7 @@ Erlittener Schaden gewährt mit 30 % Wahrscheinlichkeit 2/4/6/8/10 % zusätzlich
 
 ## Priester und Schamane
 
-Die Grundheilung von Penance wurde verdoppelt; Soul Warding senkt die Manakosten um 60 %. Riptide hat acht Sekunden Abklingzeit und heilt sofort beim Wirken. Tidal Focus erreicht 10 % Manakostenreduktion.
+Die Grundheilung von Sühne wurde verdoppelt; Seelenwehr senkt die Manakosten um 60 %. Springflut hat acht Sekunden Abklingzeit und heilt sofort beim Wirken. Gezeitenfokus erreicht 10 % Manakostenreduktion.
 
 ## Auswirkungen auf Guides
 

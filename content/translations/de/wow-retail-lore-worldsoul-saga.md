@@ -4,7 +4,7 @@ Seit Jahren betrachten wir Azeroth als Schauplatz unserer Abenteuer. Die Weltens
 
 ## Die Bedrohung am Ende von Dragonflight
 
-Obwohl The War Within die Trilogie offiziell eröffnet, liegen ihre Anfänge im letzten Kapitel von Dragonflight. Khadgar untersucht die geheimnisvolle Vorbotin und das Dunkle Herz. Wegen ihrer Erfahrung mit der Leere bittet er Alleria Windrunner um Unterstützung. Xal'ataths Rückkehr etabliert eine Gegenspielerin, die Ehrgeiz und Schwächen ebenso geschickt ausnutzt wie Magie.
+Obwohl The War Within die Trilogie offiziell eröffnet, liegen ihre Anfänge im letzten Kapitel von Dragonflight. Khadgar untersucht die geheimnisvolle Vorbotin und das Dunkle Herz. Wegen ihrer Erfahrung mit der Leere bittet er Alleria Windläufer um Unterstützung. Xal'ataths Rückkehr etabliert eine Gegenspielerin, die Ehrgeiz und Schwächen ebenso geschickt ausnutzt wie Magie.
 
 Überall auf Azeroth hören Menschen den strahlenden Gesang. Seine Bedeutung bleibt zunächst unklar: eine Prophezeiung, ein Hilferuf oder eine Warnung vor einer Katastrophe? Die Reise nach Khaz Algar beginnt mit dieser Frage.
 
@@ -28,7 +28,7 @@ Midnights Gebiete verbindet mehr als ihre Geografie. Zul'Aman beleuchtet den alt
 
 ## Dezember 2026: zurück nach Dornogal
 
-Echoes of the Worldcore erschien am 1. Dezember und führt in die Ausgangsregionen der ersten Erweiterung zurück. Nachdem Xal'atath in den Weltenkern eingedrungen ist, suchen Arator, Brinthe, Dagran und Brann nach einem Weg durch den beschädigten Coreway. Die räumliche Bewegung der Saga erhält Bedeutung: zunächst in die Tiefe, dann zu den Überresten einer anderen Welt und nun zu Azeroths eigenem Herzen.
+Echos des Weltenkerns erschien am 1. Dezember und führt in die Ausgangsregionen der ersten Erweiterung zurück. Nachdem Xal'atath in den Weltenkern eingedrungen ist, suchen Arator, Brinthe, Dagran und Brann nach einem Weg durch den beschädigten Kernweg. Die räumliche Bewegung der Saga erhält Bedeutung: zunächst in die Tiefe, dann zu den Überresten einer anderen Welt und nun zu Azeroths eigenem Herzen.
 
 ## Was kommt als Nächstes?
 
@@ -46,8 +46,8 @@ Die entscheidende Frage lautet, was es eigentlich bedeutet, eine Welt zu retten.
 - [The Dark Heart](https://news.blizzard.com/en-us/article/24090236/the-dark-heart-content-update-is-now-live)
 - [The War Within](https://news.blizzard.com/en-us/article/24025826/world-of-warcraft-the-war-withintm-announced)
 - [Story recap](https://news.blizzard.com/en-us/article/24223575/watch-the-gamescom-2025-systems-download-panel-vod)
-- [Ghosts of K’aresh](https://news.blizzard.com/en-us/article/24226730/the-war-within-ghosts-of-karesh-now-live)
+- [Geister von K'aresh](https://news.blizzard.com/en-us/article/24226730/the-war-within-ghosts-of-karesh-now-live)
 - [Midnight](https://news.blizzard.com/en-us/article/24264417/world-of-warcraft-midnighttm-now-live)
-- [Echoes of the Worldcore](https://news.blizzard.com/en-us/article/24317679/midnight-echoes-of-the-worldcore-arrives-on-december-1)
+- [Echos des Weltenkerns](https://news.blizzard.com/en-us/article/24317679/midnight-echoes-of-the-worldcore-arrives-on-december-1)
 - [Eclipse](https://news.blizzard.com/en-us/article/24315285/world-of-warcraft-midnight-eclipse-overview)
 - [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24315284)

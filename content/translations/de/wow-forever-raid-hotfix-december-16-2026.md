@@ -1,6 +1,6 @@
 Der Live-Hotfix vom 16. Dezember senkt den Druck in Forever-Raids.
 
-## Barrow Deeps
+## Tiefengrabhügel
 
 | Begegnung | Wichtige Änderungen |
 | --- | --- |
@@ -12,7 +12,7 @@ Der Live-Hotfix vom 16. Dezember senkt den Druck in Forever-Raids.
 
 Crystal Revenants sind immun gegen Kontrollfähigkeiten. Fear und Subjugate wirken nicht mehr auf Hungering Felhounds.
 
-## Hyjal Summit
+## Hyjalgipfel
 
 Gesundheit und Nahkampfschaden der Trash-Gegner sinken um 15 bzw. 10 %. Die drei Hauptgegner des Time-Lost Battalion verlieren 40 % Gesundheit. Kathris' Tortured Mind trifft fünf statt sieben Ziele. Der Anfangsschaden von Elder Minderels Lucent Beam steigt um 15 %. Nicht jede Anpassung ist also ein Nerf.
 
