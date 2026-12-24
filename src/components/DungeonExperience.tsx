@@ -106,7 +106,7 @@ function EditionSharedLinks({locale}:{locale:Locale}){
 }
 function ClassicReferences({locale}:{locale:Locale}){
  const t=editionCopy[locale];
- return <section id="articles" className="dd-section dd-classic-reference"><div className="dd-section-head"><h2>{t.classicTitle}</h2></div><p className="dd-classic-note">{t.classicNote}</p><div className="dd-classic-grid">{dungeons.filter(d=>d.kind==="classic").sort((a,b)=>a.min-b.min||a.name.localeCompare(b.name)).map(d=><Link key={d.id} href={instancePath(locale,"dungeon",d.id)} className="dd-classic-card"><span className="dd-kicker">{wowName(d.zone,locale)}</span><h3>{wowName(d.name,locale)}</h3><p>{t.level}: {d.min}–{d.max}</p><span className="dd-edition-cta">{t.openReference}<ArrowUpRight size={15}/></span></Link>)}</div></section>;
+ return <section id="dungeons" className="dd-section dd-classic-reference"><div className="dd-section-head"><h2>{t.classicTitle}</h2></div><p className="dd-classic-note">{t.classicNote}</p><div className="dd-classic-grid">{dungeons.filter(d=>d.kind==="classic").sort((a,b)=>a.min-b.min||a.name.localeCompare(b.name)).map(d=><Link key={d.id} href={instancePath(locale,"dungeon",d.id)} className="dd-classic-card"><span className="dd-kicker">{wowName(d.zone,locale)}</span><h3>{wowName(d.name,locale)}</h3><p>{t.level}: {d.min}–{d.max}</p><span className="dd-edition-cta">{t.openReference}<ArrowUpRight size={15}/></span></Link>)}</div></section>;
 }
 
 export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query?:CatalogQuery}){
@@ -124,7 +124,7 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  const world:Record<string,string>={"diablo-v":"Sanctuary","path-of-exile":"Wraeclast","magic-the-gathering":label("Çoklu Evren","Multiverse","Multiversum"),divinity:"Rivellon","dungeons-dragons":"Forgotten Realms","world-of-darkness":"World of Darkness","elder-scrolls":"Tamriel"};
  const title=edition?.edition==="retail"?"WoW Midnight":hub.name;
  const latest=summaries.length>=4&&!parent&&!view?summaries.slice(0,3):[];
- const jump=parent?"#editions":"#articles";
+ const jump=parent?"#editions":classic?"#dungeons":"#articles";
  const action=parent?t.choose:classic?t.dungeons:copy.all;
  return <div id="overview" className="dd-shell hp hp-library" style={{"--tone":hub.accent} as CSSProperties}>
  <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
@@ -134,16 +134,17 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  {edition?<Link href={localizedPath(locale,"games","hub/world-of-warcraft")}>{t.choose} →</Link>:parent?<Link href="https://everpath.zindangunlukleri.com/">Everpath ↗</Link>:<Link href={localizedPath(locale,"games")}>{messages[locale].games} →</Link>}</div></div></header>
  <nav className="hp-nav" aria-label={title}><Link href={root+"#overview"} aria-current={!view?"page":undefined}>{label("Genel Bakış","Overview","Überblick")}</Link>
  {parent&&<Link href="#editions">{label("Sürümler","Editions","Versionen")}</Link>}
- {classic&&<Link href="#articles">{t.dungeons}</Link>}
+ {classic&&<Link href="#dungeons">{t.dungeons}</Link>}
  {sections.map(v=><Link key={v} aria-current={view===v?"page":undefined} href={root+"?view="+v+"#articles"}>{copy[v]}</Link>)}
  </nav>
  <div className="hp-meta"><b><small>{label("Tür","Genre","Genre")}</small>{gameType[hub.id]||"MMORPG"}</b><b><small>{label("Dünya","World","Welt")}</small>{world[hub.id]||"Azeroth"}</b>
- {parent?<b><small>{label("Sürümler","Editions","Versionen")}</small>Forever · Midnight · Classic</b>:classic?<b><small>{label("Seviye","Level","Stufe")}</small>1–60</b>:<b><small>{copy.all}</small>{posts.length}</b>}
+ {parent?<b><small>{label("Sürümler","Editions","Versionen")}</small>Forever · Midnight · Classic</b>:classic?<b><small>{label("Seviye","Level","Stufe")}</small>1–70</b>:<b><small>{copy.all}</small>{posts.length}</b>}
  <Link href={localizedPath(locale,"games")}>{messages[locale].games} →</Link></div>
  {parent&&<WowEditionCards locale={locale}/>}
  {latest.length>0&&<section><header><h2>{label("Öne çıkanlar","Highlights","Im Fokus")}</h2></header><div className="hp-news">{latest.map((p,i)=><Link key={p.slug} href={localizedPath(locale,"games",p.slug)}><span><Image src={p.metadata.coverImage||hub.image} alt="" fill sizes={i?"180px":"840px"}/></span><div><small>{copy[contentKind(p)]}</small><h3>{guideTranslation(p,locale).title}</h3><em>{t.explore} →</em></div></Link>)}</div></section>}
- {classic&&!posts.length?<ClassicReferences locale={locale}/>:posts.length>0&&<div className={special?"hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever":"dd-games-index hp-list"}>
+ {posts.length>0&&<div className={special?"hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever":"dd-games-index hp-list"}>
  <GuideCatalog key={view} posts={summaries} locale={locale} hubId={hub.id} embedded={special} compactHub={!special} query={query}/></div>}
+ {classic&&<ClassicReferences locale={locale}/>}
  {edition&&<EditionSharedLinks locale={locale}/>}
  <AllPages locale={locale} items={summaries.map(p=>({href:localizedPath(locale,"games",p.slug),title:guideTranslation(p,locale).title}))}/>
  </div>

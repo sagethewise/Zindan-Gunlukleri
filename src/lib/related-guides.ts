@@ -77,6 +77,7 @@ export const guideConnections: Record<string, readonly string[]> = {
   "barbarian-whirlwind-leveling-s16": ["barbarian-whirlwind-endgame-s16", "diablo-iv-season-16-tyraels-gambit"],
   "barbarian-whirlwind-endgame-s16": ["barbarian-whirlwind-leveling-s16", "diablo-iv-season-16-tyraels-gambit"],
   "druid-lightning-storm-claw-leveling-s16": ["druid-leap-trample-endgame-s16", "diablo-iv-season-16-tyraels-gambit"],
+  "wow-burning-crusade-pvp-season-3-end-january-2027": ["wow-retail-lore-quelthalas-sunwell"],
   "druid-leap-trample-endgame-s16": ["druid-lightning-storm-claw-leveling-s16", "diablo-iv-season-16-tyraels-gambit"],
 };
 
@@ -86,10 +87,16 @@ export function relatedGuides(current: PostSummary, posts: PostSummary[], limit 
   if (limit <= 0) return [];
   const hub = hubForGuide(current.slug)?.id;
   const season = current.metadata.tags?.find(tag => /^Season \d+$/.test(tag));
-  const candidates = Array.from(new Map(posts.map(post => [post.slug, post])).values())
-    .filter(post => post.slug !== current.slug && (!hub || hubForGuide(post.slug)?.id === hub) && (!season || post.metadata.tags?.includes(season)));
-  const tags = new Set(current.metadata.tags?.filter(tag => !genericTags.has(tag)));
   const ordered = guideConnections[current.slug] ?? [];
+  // The Classic hub is still small, so its stories also draw on general Warcraft posts.
+  const classic = hub === "world-of-warcraft-classic";
+  const inHub = (slug: string) => {
+    const other = hubForGuide(slug)?.id;
+    return !hub || other === hub || (classic && (other === "world-of-warcraft" || ordered.includes(slug)));
+  };
+  const candidates = Array.from(new Map(posts.map(post => [post.slug, post])).values())
+    .filter(post => post.slug !== current.slug && inHub(post.slug) && (!season || post.metadata.tags?.includes(season)));
+  const tags = new Set(current.metadata.tags?.filter(tag => !genericTags.has(tag)));
   function score(post: PostSummary) {
     return (post.metadata.tags ?? []).reduce((value, tag) => value + (tags.has(tag) ? 1 : 0), 0);
   }
