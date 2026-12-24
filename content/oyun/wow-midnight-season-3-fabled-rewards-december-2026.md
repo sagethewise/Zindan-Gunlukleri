@@ -1,20 +1,68 @@
 ---
-title: "WoW Midnight Sezon 3: Fabled eşyalar ve ödül sisteminin geleceği"
+title: "WoW Midnight Sezon 3 PTR: Fabled eşyalar, sekiz zindan ve sınıf ayarları"
 date: "2026-12-05"
-eventDate: "2026-12-01"
+updatedAt: "2026-12-24"
+eventDate: "2026-12-22"
 featured: true
-summary: "1 Aralık duyurusunun 4 Aralık haftalık özetinde öne çıkan Catalyst, Great Vault ve Voidcore değişiklikleri."
-tags: ["World of Warcraft","News","Midnight"]
+summary: "Güncellendi: Fabled Ember'lar Mythic raid boss'larından ve +16 anahtarlardan geliyor. 22 Aralık PTR notlarında sekiz zindan ve sınıf ayarları da var."
+tags: ["World of Warcraft","News","Retail","Midnight","PTR"]
 slug: "wow-midnight-season-3-fabled-rewards-december-2026"
 coverImage: "/images/covers/wow-midnight-season-rewards.webp"
 category: "World of Warcraft"
 ---
 
+## 22 Aralık PTR güncellemesi
+
+**Son güncelleme: 24 Aralık 2026.** Blizzard'ın 22 Aralık PTR notlarında Fabled eşyaların nasıl kazanılacağı, testteki sekiz zindan ve yeni sınıf ayarları var. Bu bilgiler test sunucusuna ait; canlıya gelene kadar değişebilir.
+
+### Fabled eşya nasıl alınacak?
+
+- **Fabled Ember**, Mythic raid boss'larından ve +16 ve üzeri Mythic Keystone zindanlarından geliyor. Haftalık bir sınır var ve bu sınır zamanla yükseliyor. Blizzard sınırın sayısını vermedi.
+- Yeterli Ember topladığında bunları Catalyst'te Fabled ekipmana dönüştürüyorsun.
+- Üst düzey içeriği düzenli bitiren oyuncular için hedef, sezon boyunca yaklaşık dört Fabled eşya.
+- Mythic raid boss'ları çok düşük ihtimalle **Resplendent Fabled Ember** düşürüyor. Bu tek başına bir Fabled eşyaya yetiyor ve takas edilemiyor.
+- Xal'atath, Mythic zorlukta her zaman bir **Fabled Titan Framework** düşürüyor. Bu ödül grup ganimetine dahil.
+
+### Testteki sekiz zindan
+
+- Magisters' Terrace
+- Maisara Caverns
+- Thraegar's Stand
+- Iron Docks
+- Sanguine Depths
+- The Stonecore
+- The Underrot
+- Uldaman: Legacy of Tyr
+
+PTR'da otomatik ölçekleme için karakterinin en az 226 eşya seviyesinde ekipman kuşanması gerekiyor. Anahtarları Stormwind, Orgrimmar veya Silvermoon'daki Keystone Vendor'dan alıp düzenleyebiliyorsun.
+
+### Öne çıkan sınıf ayarları
+
+| Uzmanlık | PTR değişikliği |
+| --- | --- |
+| Devastation Evoker | Tüm hasar +%8 |
+| Outlaw Rogue | Yetenek ve otomatik saldırı hasarı +%5 |
+| Arcane Mage | Tüm hasar +%4 |
+| Balance Druid | Tüm büyü hasarı +%3 |
+| Assassination Rogue | Yetenek ve otomatik saldırı hasarı +%3 |
+| Subtlety Rogue | Tüm hasar -%3; Black Powder ve Shuriken Storm -%8 |
+| Frost Mage | Glacial Spike, Frostbolt ve Ice Lance +%15; Frozen Orb -%10; Frostbite -%42 |
+
+Birçok Sezon 3 trinket'inin hasar ve iyileştirme etkisi de %44 arttı. Notlarda başka sınıflar ve set bonusları için de değişiklikler var.
+
+### Meslekler
+
+Eclipse'te tamamlanan Patron Order'larda Glimmer of Midnight Knowledge 2 yerine 6, Flicker ise 1 yerine 3 puan verecek. Haftalık Enchanting görevlerinin ödülü 3 puandan 10 puana çıkıyor.
+
+Eclipse'in çıkış takvimi için [erteleme haberimize](/oyun/wow-eclipse-worldsoul-saga-forever-december-2026) bakabilirsin.
+
+## 1 Aralık duyurusu
+
 Midnight’ın gelecek sezonu için Blizzard yeni Fabled ekipmanları ve mevcut ödül sistemlerinden çıkarılan dersleri paylaştı. Bu haber 1 Aralık duyurusunu 4 Aralık haftalık özeti kapsamında ele alıyor; sistemlerin tamamı bugün canlıda değil.
 
 **Gelişme tarihi: 2026-12-01 · Son kaynak kontrolü: 2026-12-05.**
 
-## Dört önemli sistem
+### Dört önemli sistem
 
 | Sistem | Plan |
 | --- | --- |
@@ -31,5 +79,7 @@ Fabled stat örnekleri haste tetiklemeleri ve savunma/iyileştirme etkileri içe
 
 ## Kaynaklar
 
+- [Blizzard: Midnight: Eclipse PTR Development Notes, 22 Aralık](https://us.forums.blizzard.com/en/wow/t/2437748/11)
+- [Blizzard: Midnight Season 3 Dungeon Testing](https://us.forums.blizzard.com/en/wow/t/2458726/1)
 - [Blizzard — Reflecting on Midnight Season 2 Rewards](https://news.blizzard.com/en-gb/article/24316984/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes)
 - [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24316984)

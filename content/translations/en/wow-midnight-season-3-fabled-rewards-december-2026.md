@@ -1,8 +1,55 @@
+## December 22 PTR update
+
+**Last updated: December 24, 2026.** Blizzard's December 22 PTR notes cover how players will earn Fabled items, the eight dungeons in testing and new class tuning. Everything here comes from the test server and can change before it goes live.
+
+### How do you get Fabled items?
+
+- **Fabled Embers** come from Mythic raid bosses and Mythic Keystone dungeons at +16 or higher. There is a weekly cap that rises over time. Blizzard has not given a number for it.
+- Once you have enough Embers, you combine them at the Catalyst into Fabled gear.
+- Players who consistently complete high-level content should end up with about four Fabled items over the season.
+- Mythic raid bosses have a very low chance to drop a **Resplendent Fabled Ember**. One is enough for a Fabled item, and it cannot be traded.
+- Xal'atath always drops one **Fabled Titan Framework** on Mythic difficulty, as part of group loot.
+
+### The eight dungeons in testing
+
+- Magisters' Terrace
+- Maisara Caverns
+- Thraegar's Stand
+- Iron Docks
+- Sanguine Depths
+- The Stonecore
+- The Underrot
+- Uldaman: Legacy of Tyr
+
+Your character needs equipped gear of at least item level 226 to scale automatically on the PTR. The Keystone Vendor in Stormwind, Orgrimmar or Silvermoon hands out and customizes keys.
+
+### Class tuning highlights
+
+| Specialization | PTR change |
+| --- | --- |
+| Devastation Evoker | All damage +8% |
+| Outlaw Rogue | Ability and auto-attack damage +5% |
+| Arcane Mage | All damage +4% |
+| Balance Druid | All spell damage +3% |
+| Assassination Rogue | Ability and auto-attack damage +3% |
+| Subtlety Rogue | All damage -3%; Black Powder and Shuriken Storm -8% |
+| Frost Mage | Glacial Spike, Frostbolt and Ice Lance +15%; Frozen Orb -10%; Frostbite -42% |
+
+Damage and healing effects on many Season 3 trinkets also went up by 44%. The notes include changes for other classes and set bonuses too.
+
+### Professions
+
+For Patron Orders completed in Eclipse, Glimmer of Midnight Knowledge will award 6 points instead of 2, and Flicker 3 instead of 1. Weekly Enchanting quests go from 3 points to 10.
+
+For the Eclipse release window, see our [delay story](/en/games/wow-eclipse-worldsoul-saga-forever-december-2026).
+
+## The December 1 announcement
+
 Blizzard has outlined new Fabled equipment and lessons from Midnight’s reward systems. The original announcement dates to December 1; this review follows the December 4 recap. These systems are not all live today.
 
 **Event date: 2026-12-01 · Last source check: 2026-12-05.**
 
-## Four systems to follow
+### Four systems to follow
 
 | System | Plan |
 | --- | --- |
@@ -19,5 +66,7 @@ Do not dismantle current gear or spend bonus-roll resources based on an assumed 
 
 ## Sources
 
+- [Blizzard: Midnight: Eclipse PTR Development Notes, December 22](https://us.forums.blizzard.com/en/wow/t/2437748/11)
+- [Blizzard: Midnight Season 3 Dungeon Testing](https://us.forums.blizzard.com/en/wow/t/2458726/1)
 - [Blizzard — Reflecting on Midnight Season 2 Rewards](https://news.blizzard.com/en-gb/article/24316984/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes)
 - [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24316984)
