@@ -11,7 +11,7 @@ function summary(v:unknown):InstanceSummary|null{
  const r=record(v),id=num(r?.id),name=str(r?.name),kind=r?.kind;
  if(!r||id===null||!Number.isSafeInteger(id)||id<=0||!name||(kind!=="dungeon"&&kind!=="raid"))return null;
  const range=list(r.levelRange),a=num(range[0]),b=num(range[1]);
- return {id,name,kind,players:num(r.players),levelRange:a!==null&&b!==null&&a<=b?[a,b]:null,zones:Array.from(new Set(list(r.entrances).map(x=>str(record(x)?.zone)).filter((s):s is string=>!!s))),status:str(r.status)||"unknown",announced:r.announced===true};
+ return {id,name,kind,players:num(r.players)||null,levelRange:a!==null&&b!==null&&a<=b?[a,b]:null,zones:Array.from(new Set(list(r.entrances).map(x=>str(record(x)?.zone)).filter((s):s is string=>!!s))),status:str(r.status)||"unknown",announced:r.announced===true};
 }
 function parseGuide(v:unknown,slug:string,kind:InstanceKind):Guide|null{
  if(!Array.isArray(v))throw new ArchiveUnavailable("Invalid guide response");
@@ -37,7 +37,7 @@ export function createInstanceService(repo=createForeverRepository()){
   if(isWing(slug)){
    const wing=wingLabel(slug);
    // Lower/upper Blackrock already have separate published guides. Other parent guides have explicit wing labels.
-   if(guide&&wing)guide={...guide,name,note:null,prep:[],quests:[],bosses:guide.bosses.filter(b=>b.wing===wing)};
+   if(guide&&wing)guide={...guide,name,note:null,prep:[],quests:[],bosses:guide.bosses.filter(b=>b.wing===wing||b.wing==="Shared")};
    if(instance&&guide){const scoped=createLootService().forWing(instance,guide.bosses.map(b=>b.name));instance=scoped.bosses.length?{...scoped,name,players:null,levelRange:null,entrances:[]}:null;}
    else instance=null;
   }

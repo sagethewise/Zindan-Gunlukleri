@@ -1,4 +1,4 @@
-.group{display:contents}
+.header :global(.dd-header-inner){position:relative;z-index:2}
 .header :global(.dd-nav-link){display:flex;align-items:center;gap:8px;cursor:pointer}
 .header :global(.dd-nav-link){padding:8px 7px}
 .header :global(.dd-liquid-nav){gap:8px}

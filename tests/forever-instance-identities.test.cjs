@@ -18,7 +18,7 @@ test("wing pages select their own bosses, not other wings' encounters",()=>{
   const d=getDungeonDetail(w.slug),p=getDungeonDetail(w.guideSlug);
   assert.ok(d && p,w.slug);
   assert.equal(d.id,w.slug);
-  assert.deepEqual(d.bosses,p.bosses.filter(b=>b.wing===w.wing),w.slug);
+  assert.deepEqual(d.bosses,p.bosses.filter(b=>b.wing===w.wing||b.wing==="Shared"),w.slug);
  }
 });
 test("dungeon guide derives wing from the page identity without a redundant selector",()=>{

@@ -4,7 +4,7 @@ Gifte ist eine Herstellungsfertigkeit nur für Schurken und belegt keinen Hauptb
 
 Informationsstand: 22. Dezember 2026. Die Route 1–300 ist aus den Rezeptschwellen berechnet.
 
-Rotation, Talentreihenfolge und Werteprioritäten je Spezialisierung findest du auf der [Schurkenseite von Everpath](https://everpath.zindangunlukleri.com/classes/rogue).
+Rotation, Talentreihenfolge und Werteprioritäten je Spezialisierung findest du auf der [Schurkenseite](/de/spiele/hub/world-of-warcraft-forever/class/rogue).
 
 ## Gifte freischalten
 
@@ -231,11 +231,11 @@ Es kommt nicht auf die Waffe, sondern ist das Reagenz für Blenden. Du lernst es
 | Venom | 1 | Nach Einstechen 6 Sekunden +30 % Giftschaden und +20 % Auftragschance |
 | Verstümmeln | 1 | 50 % mehr Schaden an vergifteten Zielen; benötigt Venom |
 
-Mit „Verbesserte Gifte“ 5/5 reicht eine Anwendung im Schnitt für doppelt so viele Auslösungen. Talentreihenfolge und Rotation findest du auf Everpath:
+Mit „Verbesserte Gifte“ 5/5 reicht eine Anwendung im Schnitt für doppelt so viele Auslösungen. Talentreihenfolge und Rotation findest du auf den Schurkenseiten:
 
-- [Assassination-Schurke](https://everpath.zindangunlukleri.com/classes/rogue/assassination): die Gift-Spezialisierung
-- [Combat-Schurke](https://everpath.zindangunlukleri.com/classes/rogue/combat)
-- [Subtlety-Schurke](https://everpath.zindangunlukleri.com/classes/rogue/subtlety)
+- [Assassination-Schurke](/de/spiele/hub/world-of-warcraft-forever/class/rogue/assassination): die Gift-Spezialisierung
+- [Combat-Schurke](/de/spiele/hub/world-of-warcraft-forever/class/rogue/combat)
+- [Subtlety-Schurke](/de/spiele/hub/world-of-warcraft-forever/class/rogue/subtlety)
 
 ## Unterschiede zu Classic und Updates
 
@@ -265,4 +265,4 @@ Derzeit nicht. Seit dem 25. November sind sie beim Aufheben gebunden, du musst s
 
 Nein. Wie Schlossknacken ist es eine Klassenfertigkeit und betrifft deine zwei Hauptberufe nicht.
 
-[Everpath Rogue](https://everpath.zindangunlukleri.com/classes/rogue) · [Schlossknacken 1–300](/de/spiele/wow-forever-lockpicking-guide) · [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Vermächtnis](/de/spiele/wow-forever-legacy-system-guide#legacy-calculator)
+[Schurken-Guides](/de/spiele/hub/world-of-warcraft-forever/class/rogue) · [Schlossknacken 1–300](/de/spiele/wow-forever-lockpicking-guide) · [Alle Berufs-Guides](/de/spiele/wow-forever-professions-starter-guide) · [Vermächtnis](/de/spiele/wow-forever-legacy-system-guide#legacy-calculator)

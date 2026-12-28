@@ -5749,9 +5749,9 @@ export function getDungeonDetail(id:string):DungeonDetail|undefined{
  const d=[...dungeonDetails,...classicDungeonDetails].find(d=>d.id===(wing?.guideSlug??id));
  if(!d)return undefined;
  if(wing?.wing){
-  const reviewed=auditedEncounters(d),bosses=reviewed.bosses.filter(b=>b.wing===wing.wing),names=new Set(bosses.map(b=>b.name));
+  const reviewed=auditedEncounters(d),bosses=reviewed.bosses.filter(b=>b.wing===wing.wing||b.wing==="Shared"),names=new Set(bosses.map(b=>b.name));
   // Parent-only quest, entrance, prep and generic loot data are not wing-specific.
-  return {...reviewed,id,name:wing.name,min:wing.min,max:wing.max,bosses,loot:reviewed.loot.filter(l=>names.has(l.boss)),quests:auditedQuests(d.id,d.quests).filter(q=>wingQuestNames(id).includes(q.name)),totalQuests:null,entry:null,clear:null,coords:"",prep:[],extra:[],note:["Kanat bazlı editoryal kayıtlar. Ana zindan rehberi ayrıca erişilebilir.","Wing-specific editorial records. The parent guide remains separately accessible.","Flügelspezifische redaktionelle Einträge. Der Hauptguide bleibt separat verfügbar."]};
+  return {...reviewed,id,name:wing.name,min:wing.min,max:wing.max,bosses,loot:reviewed.loot.filter(l=>names.has(l.boss)),quests:auditedQuests(d.id,d.quests).filter(q=>wingQuestNames(id).includes(q.name)),totalQuests:null,entry:null,clear:null,coords:"",prep:[],extra:[],note:["Bu sayfa yalnızca bu kanadı anlatır. Diğer kanatlar ve kanatlara ait olmayan görevler ana zindan sayfasında.","This page covers this wing only. The other wings and the quests that belong to none of them are on the parent dungeon page.","Diese Seite behandelt nur diesen Flügel. Die anderen Flügel und Quests ohne festen Flügel stehen auf der Seite des Dungeons."]};
  }
  const quests=auditedQuests(id,d.quests);
  return auditedEncounters(quests===d.quests?d:{...d,quests,totalQuests:null});
