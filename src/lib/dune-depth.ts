@@ -38,14 +38,86 @@ const entries:Record<string,E>={
     "sections": [
       [
         [
+          "Dune’daki baharat (melanj) nedir?",
+          "What is the spice in Dune?",
+          "Was ist das Gewürz in Dune?"
+        ],
+        [
+          "Baharat, asıl adıyla melanj, yalnızca çöl gezegeni Arrakis’te bulunan bir maddedir. Tarçın gibi kokar. Düzenli kullanan daha uzun yaşar, çevresini daha açık algılar ve bazı kişiler geleceğin parçalarını görebilir. İmparatorluğun zenginleri onu yaşlanmamak için, eğitimli zihinler ise algılarını genişletmek için kullanır.",
+          "The spice, properly called melange, is a substance found only on the desert planet Arrakis. It smells of cinnamon. People who take it regularly live longer and perceive more clearly, and some can glimpse parts of the future. The wealthy of the Imperium use it to hold off old age, and trained minds use it to widen their awareness.",
+          "Das Gewürz, eigentlich Melange genannt, gibt es nur auf dem Wüstenplaneten Arrakis. Es riecht nach Zimt. Wer es regelmäßig nimmt, lebt länger und nimmt mehr wahr, und manche sehen sogar Bruchstücke der Zukunft. Reiche im Imperium wollen damit das Alter aufhalten, geschulte Köpfe ihr Bewusstsein erweitern."
+        ]
+      ],
+      [
+        [
+          "Baharat neden mavi göz yapar?",
+          "Why does spice turn eyes blue?",
+          "Warum färbt das Gewürz die Augen blau?"
+        ],
+        [
+          "Yoğun ve sürekli kullanım kana işler, göz akını da irisi de koyu maviye boyar. Buna İbad’ın Gözleri denir. Fremenlerin havası, yemeği ve suyu baharat taşıdığı için hepsinin gözü mavidir. Başka gezegenlerdeki kullanıcılar bunu lensle saklayabilir. Mavi göz bu yüzden hem uyum hem de bağımlılık işaretidir.",
+          "Heavy, constant use saturates the blood and stains both the whites and the irises deep blue. This is known as the Eyes of Ibad. All Fremen have them because spice is in their air, food and water. Users on other planets may hide the colour with lenses. Blue eyes are therefore a sign of adaptation and of addiction.",
+          "Starker, ständiger Konsum sättigt das Blut und färbt Augenweiß und Iris tiefblau. Man spricht von den Augen des Ibad. Alle Fremen haben sie, weil Luft, Nahrung und Wasser Gewürz enthalten. Auf anderen Planeten verbergen manche die Farbe mit Linsen. Blaue Augen zeigen also Anpassung und Abhängigkeit zugleich."
+        ]
+      ],
+      [
+        [
+          "Baharat bağımlılık yapar mı?",
+          "Is spice addictive?",
+          "Macht das Gewürz süchtig?"
+        ],
+        [
+          "Evet. Büyük miktarda alan biri bir daha bırakamaz, çünkü yoksunluk ölümle sonuçlanır. Dük Leto’nun ailesi Arrakis’e taşınırken bu tehlikeyi bilir: gezegende uzun süre yaşayan herkes baharata bağlanır. Romanda Paul’ün değişimi de bu sürekli temasla hızlanır.",
+          "Yes. Anyone who takes large amounts can never stop, because withdrawal is fatal. Duke Leto’s family knows the danger when it moves to Arrakis: whoever lives there long enough comes to depend on spice. In the novel this constant exposure also speeds up the change in Paul.",
+          "Ja. Wer große Mengen nimmt, kann nicht mehr aufhören, denn der Entzug ist tödlich. Herzog Letos Familie kennt die Gefahr, als sie nach Arrakis zieht: Wer lange genug dort lebt, wird abhängig. Im Roman beschleunigt der ständige Kontakt auch Pauls Veränderung."
+        ]
+      ],
+      [
+        [
+          "Baharat nasıl oluşur?",
+          "How is spice made?",
+          "Wie entsteht das Gewürz?"
+        ],
+        [
+          "Kumsolucanlarının genç biçimi olan kum alabalıkları yeraltındaki suyu hapseder. Su, bu canlıların atıklarıyla karışınca baharat öncesi kütle oluşur. Biriken gaz bir süre sonra kütleyi patlatarak yüzeye fırlatır. Güneş ve hava da onu melanja dönüştürür. Bu olaya baharat patlaması denir. Kısacası solucan olmadan baharat, çöl olmadan da solucan olmaz.",
+          "Sandtrout, the young form of the sandworm, trap water deep underground. When the water mixes with their waste it forms a pre-spice mass. Gas builds up until it bursts and throws the mass to the surface, where sun and air turn it into melange. This is called a spice blow. In short, there is no spice without the worms and there are no worms without the desert.",
+          "Sandforellen, die Jugendform der Sandwürmer, schließen tief unter dem Sand Wasser ein. Vermischt es sich mit ihren Ausscheidungen, entsteht eine Vorgewürzmasse. Darin sammelt sich Gas, bis sie ausbricht und an die Oberfläche geschleudert wird. Sonne und Luft machen daraus Melange. Kurz gesagt: ohne Würmer kein Gewürz, ohne Wüste keine Würmer."
+        ]
+      ],
+      [
+        [
+          "Baharat nasıl toplanır?",
+          "How is spice harvested?",
+          "Wie wird das Gewürz geerntet?"
+        ],
+        [
+          "Fabrika büyüklüğündeki hasat makineleri kumun üstünü sıyırır ve baharatı ayırır. Titreşim solucanları çektiği için her hasat zamana karşı bir yarıştır. Gözcüler gökyüzünden solucan izi arar, taşıyıcı uçaklar da makineyi son anda havaya kaldırır. İlk filmde Dük Leto’nun yükü bırakıp işçileri kurtardığı sahne, bu düzenin aksadığında ne olduğunu gösterir.",
+          "Harvesters the size of factories skim the sand and separate the spice. The vibration attracts sandworms, so every harvest is a race against time. Spotters watch from the air for wormsign and a carryall lifts the machine away at the last moment. The scene in the first film where Duke Leto abandons the cargo to save the workers shows what happens when this system fails.",
+          "Erntemaschinen so groß wie Fabriken tragen den Sand ab und trennen das Gewürz heraus. Die Erschütterung lockt Sandwürmer an, jede Ernte ist deshalb ein Wettlauf gegen die Zeit. Späher halten aus der Luft nach Wurmzeichen Ausschau, ein Carryall hebt die Maschine im letzten Moment ab. Die Szene im ersten Film, in der Herzog Leto die Ladung aufgibt, um die Arbeiter zu retten, zeigt, was geschieht, wenn das misslingt."
+        ]
+      ],
+      [
+        [
+          "Uzay yolculuğu neden baharata bağlı?",
+          "Why does space travel need spice?",
+          "Warum braucht die Raumfahrt das Gewürz?"
+        ],
+        [
+          "Dune evreninde düşünen makineler yasaktır. Yıldızlar arasında güvenli bir rota bulmak bilgisayarların değil, Uzay Loncası dümencilerinin işidir. Dümenciler yoğun baharatla geleceğe kısa bir bakış atar ve geminin çarpışmayacağı yolu seçer. Gemiyi hareket ettiren baharat değildir; baharat yolu görmeyi sağlar. Üretim durursa ticaret, ordu ve imparatorluk da durur.",
+          "Thinking machines are forbidden in the Dune universe. Finding a safe course between the stars is the work of the navigators of the Spacing Guild, not of computers. Large doses of spice let them look a little way into the future and choose a path on which the ship survives. Spice does not move the ship; it makes the way visible. If production stops, so do trade, armies and the Imperium.",
+          "Denkende Maschinen sind im Dune-Universum verboten. Einen sicheren Kurs zwischen den Sternen finden deshalb nicht Computer, sondern die Navigatoren der Raumgilde. Hohe Dosen Gewürz lassen sie ein Stück in die Zukunft blicken und den Weg wählen, auf dem das Schiff heil bleibt. Das Gewürz treibt das Schiff nicht an, es macht den Weg sichtbar. Stockt die Produktion, stehen Handel, Armeen und Imperium still."
+        ]
+      ],
+      [
+        [
           "İmparatorluğu ayakta tutan madde",
           "Economic dependency",
           "Wirtschaftliche Abhängigkeit"
         ],
         [
           "Melanj, ömrü uzatır ve algının sınırlarını değiştirir. Uzay Loncası'nın yıldızlararası seyahatte dayandığı öngörü de baharata bağımlıdır. Böylece Arrakis'in çöllerinden çıkarılan tek bir madde, saraylardan ticaret yollarına kadar uzanan bir düzeni ayakta tutar. Gezegenin denetimini ele geçirmek, yalnızca bir servete sahip olmak değil, galaksinin işleyişi üzerinde söz sahibi olmaktır.",
-          "Melange extends life and alters perception, making it valuable to elites and specially trained groups. Guild navigation also depends on it. Control of Arrakis thus has political significance far beyond one planet.",
-          "Melange verlängert das Leben und verändert die Wahrnehmung. Auch die Navigation der Gilde hängt davon ab. Die Kontrolle über Arrakis hat daher politische Bedeutung weit über den Planeten hinaus."
+          "Melange extends life and alters perception. The prescience the Spacing Guild relies on for interstellar travel depends on it too. A single substance taken from the sands of Arrakis thus holds up an order that reaches from palaces to trade routes. Whoever controls the planet gains more than a fortune: they gain a say in how the galaxy works.",
+          "Melange verlängert das Leben und verändert die Wahrnehmung. Auch die Voraussicht, auf die sich die Raumgilde bei Reisen zwischen den Sternen stützt, hängt davon ab. So trägt ein einziger Stoff aus dem Sand von Arrakis eine Ordnung, die von den Palästen bis zu den Handelswegen reicht. Wer den Planeten beherrscht, gewinnt mehr als ein Vermögen: Er bestimmt mit, wie die Galaxis funktioniert."
         ]
       ],
       [
@@ -56,8 +128,56 @@ const entries:Record<string,E>={
         ],
         [
           "Melanjın ortaya çıkışı kumsolucanlarının yaşam döngüsünden ayrı düşünülemez. Arrakis'i daha yaşanabilir bir gezegene dönüştürmek isteyenlerin hayali, bu nedenle imparatorluğun baharat ihtiyacıyla çatışır. Herbert'in ekolojiye bakışı tam da burada siyasi bir anlam kazanır: Bir doğal kaynağa bağımlı uygarlığın geleceği, o kaynağın doğduğu çevrenin kaderine bağlanmıştır.",
-          "Spice production is tied to the sandworm life cycle. Dreams of transforming the desert conflict with imperial demand for spice. Herbert links environmental policy, trade and political sovereignty through resource monopoly.",
-          "Die Gewürzproduktion hängt vom Lebenszyklus der Sandwürmer ab. Die Umgestaltung der Wüste kollidiert mit dem imperialen Bedarf. Herbert verbindet Umweltpolitik, Handel und Herrschaft."
+          "Melange cannot be separated from the life cycle of the sandworm. Those who dream of making Arrakis a gentler world therefore collide with the Imperium’s need for spice. This is where Herbert’s ecology becomes political: the future of a civilisation that depends on one natural resource is tied to the fate of the place that produces it.",
+          "Melange lässt sich vom Lebenszyklus der Sandwürmer nicht trennen. Wer davon träumt, Arrakis in eine mildere Welt zu verwandeln, gerät deshalb mit dem Gewürzbedarf des Imperiums in Konflikt. Hier wird Herberts Blick auf die Ökologie politisch: Die Zukunft einer Zivilisation, die von einem einzigen Rohstoff lebt, hängt am Schicksal des Ortes, der ihn hervorbringt."
+        ]
+      ],
+      [
+        [
+          "Baharat ile Yaşam Suyu aynı şey mi?",
+          "Is spice the same as the Water of Life?",
+          "Sind Gewürz und Wasser des Lebens dasselbe?"
+        ],
+        [
+          "Hayır. Yaşam Suyu, suda boğulan genç bir kumsolucanından elde edilen zehirli bir sıvıdır. Bene Gesserit eğitimi alan bir kadın bu zehri bedeninde zararsız hâle getirebilir ve atalarının anılarına ulaşır. Baharat ise günlük yemeğe bile katılır. İkisi aynı canlıdan gelir, ama biri alışkanlık, diğeri ölümcül bir sınavdır.",
+          "No. The Water of Life is a poisonous liquid taken from a young sandworm drowned in water. A woman with Bene Gesserit training can make the poison harmless inside her body and reach the memories of her ancestors. Spice, by contrast, is even mixed into everyday food. Both come from the same creature, but one is a habit and the other a deadly trial.",
+          "Nein. Das Wasser des Lebens ist eine giftige Flüssigkeit aus einem jungen Sandwurm, der in Wasser ertränkt wurde. Eine Frau mit Bene-Gesserit-Ausbildung kann das Gift im Körper unschädlich machen und erreicht so die Erinnerungen ihrer Vorfahrinnen. Gewürz dagegen kommt sogar ins tägliche Essen. Beides stammt vom selben Wesen, doch das eine ist Gewohnheit, das andere eine tödliche Prüfung."
+        ]
+      ],
+      [
+        [
+          "Fremenler baharatı ne için kullanır?",
+          "What do the Fremen use spice for?",
+          "Wofür nutzen die Fremen das Gewürz?"
+        ],
+        [
+          "Dışarıdakiler için servet olan madde, Fremenler için gündelik hayatın parçasıdır. Onu yemeğe ve kahveye katarlar; liflerinden kumaş ve kâğıt, işlenmiş hâlinden plastik ve patlayıcı yaparlar. Loncaya düzenli olarak baharat rüşveti verip çölün üzerinde uydu bulundurulmasını da engellerler. Böylece gerçek sayıları gizli kalır.",
+          "What outsiders see as a fortune is part of daily life for the Fremen. They put it in food and coffee, make cloth and paper from its fibres, and process it into plastics and explosives. They also pay the Guild a regular bribe in spice to keep satellites away from the desert, which hides how many of them there really are.",
+          "Was für Fremde ein Vermögen ist, gehört für die Fremen zum Alltag. Sie geben es in Essen und Kaffee, stellen aus den Fasern Stoff und Papier her und verarbeiten es zu Kunststoff und Sprengstoff. Mit Gewürz bestechen sie außerdem regelmäßig die Gilde, damit keine Satelliten über der Wüste stehen. So bleibt verborgen, wie viele sie wirklich sind."
+        ]
+      ],
+      [
+        [
+          "Baharat ne kadar değerli?",
+          "How valuable is spice?",
+          "Wie wertvoll ist das Gewürz?"
+        ],
+        [
+          "Romanda bir evrak çantası dolusu baharatın bir gezegen satın almaya yetebileceği söylenir. Dük Leto da bir avuç baharatla Tupile’de bir ev alınabileceğini anlatır. Fiyatı belirleyen yalnızca azlığı değildir: baharat yapay olarak üretilemez ve tek kaynağı Arrakis’tir. Bu yüzden CHOAM şirketinin kârı da hanedanların savaşı da aynı çöle bağlanır.",
+          "In the novel a briefcase full of spice is said to be enough to buy a planet, and Duke Leto explains that a handful will buy a home on Tupile. Scarcity is only part of the price: spice cannot be made artificially and Arrakis is the only source. That is why both the profits of the CHOAM company and the wars of the great houses lead back to the same desert.",
+          "Im Roman heißt es, ein Aktenkoffer voller Gewürz könne für den Kauf eines Planeten reichen, und Herzog Leto erklärt, für eine Handvoll bekomme man ein Haus auf Tupile. Den Preis bestimmt nicht nur die Knappheit: Gewürz lässt sich nicht künstlich herstellen, und Arrakis ist die einzige Quelle. Deshalb führen die Gewinne der CHOAM ebenso wie die Kriege der Häuser in dieselbe Wüste."
+        ]
+      ],
+      [
+        [
+          "Kitapla filmler baharatı nasıl farklı anlatır?",
+          "How do the book and the films treat spice differently?",
+          "Wie unterscheiden sich Buch und Filme beim Gewürz?"
+        ],
+        [
+          "Herbert, Lonca’nın baharata ne kadar bağımlı olduğunu romanın sonuna doğru açıklar ve bunu bir sürpriz gibi kullanır. David Lynch’in 1984 filmi dümenciyi daha başta, gaz dolu tankın içinde gösterir. Denis Villeneuve’ün ilk filmi ise bu bağı kısa bir anlatımla geçer ve daha çok baharatın Paul üzerindeki etkisine odaklanır. Kum üzerinde parlayan tanecikler, görüntüden önce gelen fısıltılar bunun parçasıdır.",
+          "Herbert reveals how completely the Guild depends on spice only near the end of the novel and uses it as a surprise. David Lynch’s 1984 film shows a navigator in a tank of gas right at the beginning. Denis Villeneuve’s first film covers the link briefly and concentrates on what spice does to Paul, with glittering grains above the sand and whispers that come before the visions.",
+          "Herbert enthüllt erst gegen Ende des Romans, wie vollständig die Gilde vom Gewürz abhängt, und nutzt das als Überraschung. David Lynchs Film von 1984 zeigt gleich zu Beginn einen Navigator in einem Tank voller Gas. Denis Villeneuves erster Film streift diese Verbindung nur kurz und widmet sich der Wirkung auf Paul, mit glitzernden Körnern über dem Sand und einem Flüstern, das den Visionen vorausgeht."
         ]
       ]
     ],

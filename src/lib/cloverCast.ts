@@ -184,7 +184,7 @@ export const cloverCast = [
     "group": "Büyücü Kral ve Altın Şafak",
     "role": "Altın Şafak Yardımcı Kaptanı – Rüzgâr Büyüsü / Sylph",
     "body": "Asta'nın çocukluk arkadaşı, rakibi ve 4 yapraklı Grimoire sahibidir.",
-    "more": "Rüzgâr Ruhu Sylph ile seçilmiş olağanüstü bir dahidir; ilerleyen bölümlerde Maça Krallığı'nın kayıp prensi olduğu ortaya çıkar.",
+    "more": "Rüzgâr ruhu Sylph’in seçtiği olağanüstü bir dahidir ve Altın Şafak’ın yardımcı kaptanlığına kadar yükselir.",
     "read": [
       "grimoire-ve-buyu-sistemi",
       "buyu-sovalyesi-birlikleri",

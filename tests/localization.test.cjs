@@ -7,7 +7,8 @@ const { getTranslatedContent } = load('translated-content');
 const { tagLabel } = load('tag-translations');
 const { timelineData, timelineEvents } = load('universe-timeline');
 const posts = load('posts').getAllPostsByType('oyun');
-const slugs = new Set(posts.map(p => p.slug));
+// Guides plus the pages under /oyun that have a route of their own.
+const slugs = new Set([...posts.map(p => p.slug), 'wow-forever-analytics']);
 
 test('all articles have localized copy, metadata, tags and matching internal destinations', t => {
   let links = 0;
