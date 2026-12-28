@@ -21,7 +21,7 @@ Sezon 4, haftalık sıfırlamayla Amerika'da 19 Ocak'ta, Avrupa'da 20 Ocak'ta ba
 
 Kalan Arena Point'lerin sezon sonunda Honor Point'e dönüşüyor: 1 Arena Point, 10 Honor Point ediyor. Sezon 3 ekipmanı da Sezon 4 başlamadan hemen önce ucuzluyor ve arena reytingi istemiyor.
 
-İki sezon arasında yeni içerik de var: [Fury of the Sunwell](https://worldofwarcraft.blizzard.com/news/24316572/bcca-fury-of-the-sunwell-arrives-january-14) Türkiye saatiyle 15 Ocak 02.00'de açılıyor.
+İki sezon arasında yeni içerik de var: [Fury of the Sunwell](/oyun/wow-burning-crusade-fury-of-the-sunwell-january-2027) Türkiye saatiyle 15 Ocak 02.00'de açılıyor.
 
 ## Kaynaklar
 

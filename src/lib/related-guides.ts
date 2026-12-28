@@ -77,7 +77,8 @@ export const guideConnections: Record<string, readonly string[]> = {
   "barbarian-whirlwind-leveling-s16": ["barbarian-whirlwind-endgame-s16", "diablo-iv-season-16-tyraels-gambit"],
   "barbarian-whirlwind-endgame-s16": ["barbarian-whirlwind-leveling-s16", "diablo-iv-season-16-tyraels-gambit"],
   "druid-lightning-storm-claw-leveling-s16": ["druid-leap-trample-endgame-s16", "diablo-iv-season-16-tyraels-gambit"],
-  "wow-burning-crusade-pvp-season-3-end-january-2027": ["wow-retail-lore-quelthalas-sunwell"],
+  "wow-burning-crusade-pvp-season-3-end-january-2027": ["wow-burning-crusade-fury-of-the-sunwell-january-2027", "wow-retail-lore-quelthalas-sunwell"],
+  "wow-burning-crusade-fury-of-the-sunwell-january-2027": ["wow-retail-lore-quelthalas-sunwell", "wow-burning-crusade-pvp-season-3-end-january-2027"],
   "druid-leap-trample-endgame-s16": ["druid-lightning-storm-claw-leveling-s16", "diablo-iv-season-16-tyraels-gambit"],
 };
 

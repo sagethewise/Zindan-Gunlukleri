@@ -9,7 +9,7 @@ Saison 4 beginnt mit dem wöchentlichen Reset, in Amerika am 19. und in Europa a
 
 Übrige Arenapunkte werden am Saisonende in Ehrenpunkte umgewandelt, 10 Ehrenpunkte je Arenapunkt. Ausrüstung aus Saison 3 wird direkt vor dem Start von Saison 4 günstiger und braucht dann keine Arenawertung mehr.
 
-Zwischen den Saisons gibt es neue Inhalte: [Zorn des Sonnenbrunnens](https://worldofwarcraft.blizzard.com/de-de/news/24316572) startet am 15. Januar um 00:01 Uhr MEZ.
+Zwischen den Saisons gibt es neue Inhalte: [Zorn des Sonnenbrunnens](/de/spiele/wow-burning-crusade-fury-of-the-sunwell-january-2027) startet am 15. Januar um 00:01 Uhr MEZ.
 
 ## Quellen
 

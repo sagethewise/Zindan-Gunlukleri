@@ -1,6 +1,6 @@
 ## December 22 PTR update
 
-**Last updated: December 24, 2026.** Blizzard's December 22 PTR notes cover how players will earn Fabled items, the eight dungeons in testing and new class tuning. Everything here comes from the test server and can change before it goes live.
+**Last updated: December 28, 2026.** Blizzard's December 22 PTR notes cover how players will earn Fabled items, the eight dungeons in testing and new class tuning. Everything here comes from the test server and can change before it goes live.
 
 ### How do you get Fabled items?
 
@@ -43,6 +43,21 @@ For Patron Orders completed in Eclipse, Glimmer of Midnight Knowledge will award
 
 For the Eclipse release window, see our [delay story](/en/games/wow-eclipse-worldsoul-saga-forever-december-2026).
 
+## A new Delve challenge: Astalor's Challenge
+
+In Season 3 you can make Delves harder with four optional conditions. The system is testable on the PTR now.
+
+To unlock it, reach rank 5 of the Delver's Journey and enter a Tier 11 Bountiful Delve. You can pick up to two conditions at first; all four open at rank 8.
+
+| Condition | What changes? |
+| --- | --- |
+| Echo of Predation | Echoes fixate on players and kill on contact. They move only while their target moves or during combat. |
+| Anguish Incarnate | You must find and defeat a Raging Coalesced Anguish before finishing the Delve. |
+| One Life | Nobody may die, and extra lives cannot be gained. |
+| Delver's Trial | Your item level is capped at 324. The recommended level for Tier 11 is 354. |
+
+Rewards grow with the number of conditions you complete. Six weekly Heroic Agony Fragments combine into a random Hero 2/6 item. Each character that finishes four Tier 11 Bountiful Delves with at least one condition active earns a powerful ring. All four achievements together grant the "Anguish Incarnate" title.
+
 ## The December 1 announcement
 
 Blizzard has outlined new Fabled equipment and lessons from Midnight’s reward systems. The original announcement dates to December 1; this review follows the December 4 recap. These systems are not all live today.
@@ -68,5 +83,6 @@ Do not dismantle current gear or spend bonus-roll resources based on an assumed 
 
 - [Blizzard: Midnight: Eclipse PTR Development Notes, December 22](https://us.forums.blizzard.com/en/wow/t/2437748/11)
 - [Blizzard: Midnight Season 3 Dungeon Testing](https://us.forums.blizzard.com/en/wow/t/2458726/1)
+- [Blizzard: Take up Astalor’s Challenge in Midnight Season 3 Delves](https://news.blizzard.com/en-us/article/24316737/take-up-astalors-challenge-in-midnight-season-3-delves)
 - [Blizzard — Reflecting on Midnight Season 2 Rewards](https://news.blizzard.com/en-gb/article/24316984/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes)
 - [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24316984)

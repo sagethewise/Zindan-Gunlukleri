@@ -187,7 +187,7 @@ test('Burning Crusade Classic news belongs to the Classic hub and also shows in 
   for (const id of ['world-of-warcraft-retail','world-of-warcraft-forever']) assert.ok(!findHub(id).slugs.includes(slug));
   const related = load('related-guides').relatedGuides(post,posts);
   assert.equal(related.length,3);
-  assert.equal(related[0].slug,'wow-retail-lore-quelthalas-sunwell');
+  assert.equal(related[0].slug,'wow-burning-crusade-fury-of-the-sunwell-january-2027');
 });
 
 test('Eclipse update is a single cross-edition news article with localized coverage', () => {

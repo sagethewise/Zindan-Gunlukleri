@@ -9,7 +9,7 @@ Season 4 starts with the weekly reset on January 19 in the Americas and January 
 
 Leftover Arena Points turn into Honor Points when the season ends, at 10 Honor for each Arena Point. Season 3 gear also gets cheaper right before Season 4 starts and no longer needs an arena rating.
 
-There is new content between the two seasons: [Fury of the Sunwell](https://worldofwarcraft.blizzard.com/news/24316572/bcca-fury-of-the-sunwell-arrives-january-14) opens on January 14 at 3:00 p.m. PST (23:00 GMT).
+There is new content between the two seasons: [Fury of the Sunwell](/en/games/wow-burning-crusade-fury-of-the-sunwell-january-2027) opens on January 14 at 3:00 p.m. PST (23:00 GMT).
 
 ## Sources
 
