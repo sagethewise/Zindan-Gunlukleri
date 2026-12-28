@@ -49,3 +49,31 @@ test('German guides use the German ability names',()=>{
 test('trainer names are never in another script',()=>{
  for(const [cls,c] of Object.entries(classData))for(const {name} of c.trainers)assert.doesNotMatch(name,/[\u0400-\u04ff\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]/,cls+' '+name);
 });
+test('class quests keep every quest, once, in levels or rewards',()=>{
+ const {questLevels,questRewards}=load('class-quests');
+ for(const [cls,c] of Object.entries(classData)){
+  const levels=questLevels(c.quests),shown=[...levels.flatMap(l=>l.sides.flatMap(s=>s.chains.flat())),...questRewards(c.quests).flatMap(r=>r.lines)].flatMap(l=>l.quests.map(q=>q[0]));
+  assert.deepEqual([...shown].sort((a,b)=>a-b),c.quests.map(q=>q[0]).sort((a,b)=>a-b),cls);
+  assert.equal(new Set(shown).size,shown.length,cls);
+  const order=levels.map(l=>l.level||99);assert.deepEqual(order,[...order].sort((a,b)=>a-b),cls);
+ }
+});
+test('trainers list all six capitals and every trainer once',()=>{
+ const {trainerZones,neutralZones}=load('class-quests');
+ for(const [cls,c] of Object.entries(classData)){
+  const parts=['A','H'].map(s=>trainerZones(c.trainers,s));for(const p of parts)assert.equal(p.cities.length,3,cls);
+  const all=[...parts.flatMap(p=>[...p.cities,...p.other]),...neutralZones(c.trainers)].flatMap(z=>z.places.flatMap(p=>p.trainers));
+  assert.equal(all.length,c.trainers.length,cls);assert.equal(new Set(all.map(n=>n.name)).size,all.length,cls);
+ }
+ assert.ok(classData.druid.trainers.some(n=>n.zone==='Stormwind City'));
+});
+test('header panels lead to existing hubs and realms',()=>{
+ const {menuPanels}=load('site-menu'),{findHub,allHubs}=load('game-hubs'),{pairs,categories}=load('universe-catalog');
+ for(const locale of ['tr','en','de']){
+  const [games,realms]=menuPanels(locale),links=p=>[...p.groups.flatMap(g=>g.links),...p.quick,p.feature].map(l=>l.href);
+  const hubs=links(games).map(h=>/\/hub\/([^/?#]+)/.exec(h)?.[1]).filter(Boolean);for(const h of hubs)assert.ok(findHub(h),h);
+  for(const h of allHubs)assert.ok(hubs.includes(h.id),h.id+' is missing in the menu');
+  const worlds=links(realms).map(h=>h.split('/hub/')[1]).filter(Boolean);
+  for(const w of pairs)assert.ok(worlds.includes(w.id+'/'+w.world),w.world);for(const c of categories)assert.ok(worlds.includes(c.id),c.id);
+ }
+});

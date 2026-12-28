@@ -13,14 +13,16 @@ import type {LocalText} from "./forever/guides/classes/types";
 export type ClassTalent={name:string;tier:number;column:number;ranks:number;id:number;text:string[];requires?:[string,number][];new?:1};
 /** `ranks` lists [level, spell id]; the text, cost and times belong to the highest rank. */
 export type ClassAbility={name:string;tree:string;learned:"trainer"|"quest";ranks:[number,number][];text?:string;cost?:string;cast?:number;cooldown?:number;new?:1};
-export type ClassTrainer={name:string;side:string;zone:string;x?:number;y?:number;lessons:number};
+/** `side` is empty when both factions can use the trainer; `basic` ones teach only up to level 6; `atlas` marks those Everpath's atlas can show. */
+export type ClassTrainer={name:string;side:"A"|"H"|"";zone:string;place:string;x:number;y:number;kind?:"portal"|"pet"|"demon";basic?:1;atlas?:1};
+/** [id, name, level (0 = not recorded), side, zone it starts in, quest giver ("*" = starts from an item), chain, 1 when it follows a quest of the same name]; quests of a chain stand in play order */
+export type ClassQuest=[number,string,number,string,string,string,number,number];
 export type ClassChange={id:number;name:string;kind:string;date:string;build:string;rank?:string;about?:string;text?:string;fields?:[string,string,string|null,string|null,1?][];more?:number;dataOnly?:1};
 export type ClassData={
  trees:Record<string,ClassTalent[]>;abilities:ClassAbility[];
  /** [name, line, spell id]: Season of Discovery leftovers and entries without a known way to learn them. */
  discovery:[string,string,number][];other:[string,string,number][];
- /** [id, name, level, side, zone] */
- quests:[number,string,number,string,string][];trainers:ClassTrainer[];changes:ClassChange[];
+ quests:ClassQuest[];trainers:ClassTrainer[];changes:ClassChange[];
 };
 /** Everything saved about each class. Server only: the files are too large for the browser bundle. */
 export const classData={druid,hunter,mage,paladin,priest,rogue,shaman,warlock,warrior} as unknown as Record<string,ClassData>;
