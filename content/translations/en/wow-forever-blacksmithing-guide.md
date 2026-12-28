@@ -142,6 +142,7 @@ Brikk Keencraft in Booty Bay teaches Artisan, and every lower rank, to both fact
 - **Keys:** Silver, Golden, Truesilver and Arcanite Skeleton Keys open locked chests, which helps in groups without a Rogue.
 - **Camping:** You learn the Sharpening Wheel at 20 skill. It takes 1 Rough Stone and 1 Copper Bar and gives Strength nearby. See the [Camping guide](/en/games/wow-forever-camping-guide).
 - **Merchant's Favor plans:** For Horde, Gor'mak at the trade camp in The Barrens (49.8, 29.7) sells boot, glove, belt and helm plans from 30 Merchant's Favor. The Alliance trade camp is in Redridge Mountains.
+- **Tier 1 raid pieces:** At 300 skill you can make the shoulders, hands, legs and feet of the Paladin and Warrior sets. Recipes and materials are in the [crafted raid gear guide](/en/games/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** Reaching 150, 225 and 300 for the first time grants one Legacy Point each. Details are in the [Legacy guide](/en/games/wow-forever-legacy-system-guide).
 
 ## Frequently asked questions

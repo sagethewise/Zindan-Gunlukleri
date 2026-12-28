@@ -175,6 +175,7 @@ Für Fachmann reist die Allianz nach Theramore und die Horde nach Tarrens Mühle
 - **Stoffrüstung:** Du stellst Übergangsausrüstung für Magier, Priester und Hexenmeister her. Die Teile aus schwarzem Magiestoff helfen um Stufe 40.
 - **Lager:** Mit Fertigkeit 20 lernst du das Fraktionsbanner. Es gibt Spielern in der Nähe Willenskraft, wirkt aber nicht zusammen mit Göttlichem Willen. Mehr dazu im [Lager-Guide](/de/spiele/wow-forever-camping-guide).
 - **Muster für Händlerwohlwollen:** Mivin Shadowweave im Rotkammgebirge (10.1, 73.1) für die Allianz und Jim'bek im Brachland (49.6, 29.5) für die Horde verkaufen Muster gegen Händlerwohlwollen statt Gold.
+- **Tier-1-Teile:** Mit Fertigkeit 300 stellst du Schultern, Hände, Beine und Füße der Sets für Magier, Hexenmeister und Priester her. Rezepte und Materialien stehen im [Guide zu herstellbarer Schlachtzugsausrüstung](/de/spiele/wow-forever-crafted-raid-gear-professions-2026).
 - **Vermächtnis:** Wenn du zum ersten Mal 150, 225 und 300 erreichst, erhältst du je einen Vermächtnispunkt. Überstunden machen erhöht die Chance bei gelben und grünen Rezepten. Mehr dazu im [Vermächtnis-Guide](/de/spiele/wow-forever-legacy-system-guide).
 
 ## Häufige Fragen

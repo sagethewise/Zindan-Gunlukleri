@@ -145,6 +145,8 @@ The others:
 | Ratchet | Winklespark | The Barrens | 62.5, 37.6 |
 | Everlook | Zippie Fizzbolt | Winterspring | 61.5, 38.6 |
 
+Aisarra Nightmeadow, who sells the Tier 1 recipes, also asks for reputation with the Guardians of Hyjal. Prices and materials are in the [crafted raid gear guide](/en/games/wow-forever-crafted-raid-gear-professions-2026).
+
 The Thorium Brotherhood vendor, Lokhtos Darkbargainer, is inside Blackrock Depths. The goblin towns (Booty Bay, Gadgetzan, Ratchet, Everlook, Powderfuse) each sell their own hat at Revered.
 
 ## Common questions

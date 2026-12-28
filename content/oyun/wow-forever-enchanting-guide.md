@@ -159,6 +159,7 @@ Gruptaki diğer enchanter'larla birlikte gitmek işi kolaylaştırır. Zindanın
 - **Wand:** 10 skill'de Lesser Magic Wand, 70'te Greater Magic Wand yaparsın. Düşük level Mage, Priest ve Warlock için çok iyi bir silahtır.
 - **Kamp:** 20 skill'de Enchanted Lute öğrenirsin. 1 Simple Wood ve 1 Strange Dust ile kurulur, grupta Druid yoksa Mark of the Wild'ın yerini doldurur. Kurulum için [Camping rehberine](/oyun/wow-forever-camping-guide) bak.
 - **Merchant's Favor formülleri:** Alliance için Redridge Mountains'ta Alynsia (11.2, 71.5) kolye ve silah enchant'ları, asa ve orb formülleri satar. Fiyatlar 45, 120, 180 ve 240 Merchant's Favor'dur. Horde ticaret kampı The Barrens'tadır.
+- **Raid malzemesi:** Tier 1 üretiminde kullanılan Malleable Essence of Nature, Hyjal Summit ve Barrow Deeps eşyalarını disenchant ederek çıkar. Ayrıntılar [craft edilen raid ekipmanları rehberinde](/oyun/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** İlk kez 150, 225 ve 300'e ulaşmak birer Legacy Point verir. Ayrıntılar [Legacy rehberinde](/oyun/wow-forever-legacy-system-guide).
 
 ## Sık sorulan sorular

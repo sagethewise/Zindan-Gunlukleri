@@ -175,6 +175,7 @@ Alliance players go to Theramore for Artisan, Horde players to Tarren Mill. Both
 - **Cloth armor:** You make stopgap gear for Mages, Priests and Warlocks. The Black Mageweave pieces help around level 40.
 - **Camping:** At 20 skill you learn the Faction Banner. It gives Spirit to players nearby and does not work together with Divine Spirit. See the [Camping guide](/en/games/wow-forever-camping-guide).
 - **Merchant's Favor patterns:** Mivin Shadowweave in Redridge Mountains (10.1, 73.1) for Alliance and Jim'bek in The Barrens (49.6, 29.5) for Horde sell patterns for Merchant's Favor instead of gold.
+- **Tier 1 raid pieces:** At 300 skill you can make the shoulders, hands, legs and feet of the Mage, Warlock and Priest sets. Recipes and materials are in the [crafted raid gear guide](/en/games/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** Reaching 150, 225 and 300 for the first time grants one Legacy Point each. Working Overtime raises the skill-up chance on yellow and green recipes. Details are in the [Legacy guide](/en/games/wow-forever-legacy-system-guide).
 
 ## Frequently asked questions

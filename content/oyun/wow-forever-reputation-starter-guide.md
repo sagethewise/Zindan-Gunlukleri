@@ -157,6 +157,8 @@ Diğerleri:
 | Ratchet | Winklespark | The Barrens | 62.5, 37.6 |
 | Everlook | Zippie Fizzbolt | Winterspring | 61.5, 38.6 |
 
+Tier 1 parça tariflerini satan Aisarra Nightmeadow da Guardians of Hyjal itibarı ister. Fiyatlar ve malzemeler [craft edilen raid ekipmanları rehberinde](/oyun/wow-forever-crafted-raid-gear-professions-2026).
+
 Thorium Brotherhood'un satıcısı Lokhtos Darkbargainer, Blackrock Depths'in içindedir. Goblin şehirlerinin satıcıları (Booty Bay, Gadgetzan, Ratchet, Everlook, Powderfuse) Revered'da şehre özel birer başlık satar.
 
 ## Sık sorulan sorular

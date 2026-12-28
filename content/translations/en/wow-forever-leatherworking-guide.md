@@ -170,6 +170,7 @@ Trade vendors sell salt, thread and dye. Refined Deeprock Salt is made with a Sa
 - **Class belts:** At 150 the trainer teaches belts such as Stalker's, Skulker's and Mender's. They need a **Tanning Rack** and are no good for leveling, because they go straight to grey at 155.
 - **Merchant's Favor patterns:** Daniel Stitchsong in Redridge Mountains (10.1, 72.8) for Alliance, Pawani in The Barrens (49.6, 29.7) for Horde.
 - **Camping:** The Camp Tent, learned at 20 skill, adds rested experience worth 5% of a level. See the [Camping guide](/en/games/wow-forever-camping-guide).
+- **Tier 1 raid pieces:** At 300 skill you can make the shoulders, hands, legs and feet of the Rogue, Druid, Hunter and Shaman sets. Recipes and materials are in the [crafted raid gear guide](/en/games/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** Reaching 150, 225 and 300 for the first time grants one Legacy Point each. Details are in the [Legacy guide](/en/games/wow-forever-legacy-system-guide).
 
 ## Frequently asked questions

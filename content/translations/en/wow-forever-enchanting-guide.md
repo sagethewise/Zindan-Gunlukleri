@@ -147,6 +147,7 @@ Materials for the rods are not included.
 - **Wands:** You make the Lesser Magic Wand at 10 and the Greater Magic Wand at 70, both excellent for low-level Mages, Priests and Warlocks.
 - **Camping:** You learn the Enchanted Lute at 20 skill. It takes 1 Simple Wood and 1 Strange Dust and stands in for Mark of the Wild when your group has no Druid. See the [Camping guide](/en/games/wow-forever-camping-guide).
 - **Merchant's Favor formulas:** For Alliance, Alynsia in Redridge Mountains (11.2, 71.5) sells necklace and weapon enchants plus staff and orb formulas for 45, 120, 180 or 240 Merchant's Favor. The Horde trade camp is in The Barrens.
+- **Raid material:** Malleable Essence of Nature, needed for crafted Tier 1, comes from disenchanting items from Hyjal Summit and Barrow Deeps. Details are in the [crafted raid gear guide](/en/games/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** Reaching 150, 225 and 300 for the first time grants one Legacy Point each. Details are in the [Legacy guide](/en/games/wow-forever-legacy-system-guide).
 
 ## Frequently asked questions

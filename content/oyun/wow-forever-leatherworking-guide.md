@@ -182,6 +182,7 @@ Tuz, iplik ve boyalar meslek satıcılarında bulunur. Refined Deeprock Salt'ı 
 - **Sınıfa özel kemerler:** 150'de eğitmenden Stalker's, Skulker's, Mender's gibi kemerler öğrenirsin. Bunlar **Tanning Rack** başında üretilir ve seviye atlatmak için uygun değildir, çünkü 155'te doğrudan griye döner.
 - **Merchant's Favor planları:** Alliance için Redridge Mountains'ta Daniel Stitchsong (10.1, 72.8), Horde için The Barrens'ta Pawani (49.6, 29.7).
 - **Kamp:** 20 skill'de öğrendiğin Camp Tent, dinlenmiş deneyimi bir seviyenin %5'i kadar artırır. Kurulum [Camping rehberinde](/oyun/wow-forever-camping-guide).
+- **Tier 1 raid parçaları:** 300 skill ile Rogue, Druid, Hunter ve Shaman setlerinin omuz, el, bacak ve ayak parçalarını yaparsın. Tarifler ve malzemeler [craft edilen raid ekipmanları rehberinde](/oyun/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** İlk kez 150, 225 ve 300'e ulaşmak birer Legacy Point verir. Ayrıntılar [Legacy rehberinde](/oyun/wow-forever-legacy-system-guide).
 
 ## Sık sorulan sorular

@@ -147,6 +147,7 @@ Das Material für die Ruten ist nicht enthalten.
 - **Zauberstäbe:** Mit 10 stellst du den Geringen Magiezauberstab her, mit 70 den Großen Magiezauberstab. Beide sind für Magier, Priester und Hexenmeister auf niedriger Stufe sehr gut.
 - **Lager:** Mit Fertigkeit 20 lernst du die Enchanted Lute. Sie kostet 1 Simple Wood und 1 Seltsamen Staub und ersetzt Mal der Wildnis, wenn kein Druide dabei ist. Mehr dazu im [Lager-Guide](/de/spiele/wow-forever-camping-guide).
 - **Formeln für Händlerwohlwollen:** Für die Allianz verkauft Alynsia im Rotkammgebirge (11.2, 71.5) Verzauberungen für Halsketten und Waffen sowie Formeln für Stäbe und Kugeln, für 45, 120, 180 oder 240 Händlerwohlwollen. Das Handelslager der Horde liegt im Brachland.
+- **Schlachtzugsmaterial:** Malleable Essence of Nature für herstellbares Tier 1 gewinnst du durch Entzaubern von Beute aus dem Hyjalgipfel und den Tiefengrabhügeln. Mehr dazu im [Guide zu herstellbarer Schlachtzugsausrüstung](/de/spiele/wow-forever-crafted-raid-gear-professions-2026).
 - **Vermächtnis:** Wenn du zum ersten Mal 150, 225 und 300 erreichst, erhältst du je einen Vermächtnispunkt. Mehr dazu im [Vermächtnis-Guide](/de/spiele/wow-forever-legacy-system-guide).
 
 ## Häufige Fragen

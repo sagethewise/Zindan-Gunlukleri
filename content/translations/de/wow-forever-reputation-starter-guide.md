@@ -145,6 +145,8 @@ Alle anderen:
 | Ratschet | Winklespark | Brachland | 62.5, 37.6 |
 | Ewige Warte | Zippie Fizzbolt | Winterquell | 61.5, 38.6 |
 
+Auch Aisarra Nightmeadow, die die Tier-1-Rezepte verkauft, verlangt Ruf bei den Wächtern des Hyjal. Preise und Materialien stehen im [Guide zu herstellbarer Schlachtzugsausrüstung](/de/spiele/wow-forever-crafted-raid-gear-professions-2026).
+
 Lokhtos Darkbargainer, der Händler der Thoriumbruderschaft, steht in den Schwarzfelstiefen. Die Goblinstädte (Beutebucht, Gadgetzan, Ratschet, Ewige Warte, Powderfuse) verkaufen bei Respektvoll jeweils eine eigene Kopfbedeckung.
 
 ## Häufige Fragen

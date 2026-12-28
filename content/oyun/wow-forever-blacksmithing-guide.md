@@ -154,6 +154,7 @@ Artisan'ı Booty Bay'deki Brikk Keencraft iki tarafa da öğretir. Diğer bütü
 - **Kilitler:** Silver, Golden, Truesilver ve Arcanite Skeleton Key kilitli sandıkları açar. Rogue'suz grupta işe yarar.
 - **Kamp:** 20 skill'de Sharpening Wheel öğrenirsin. 1 Rough Stone ve 1 Copper Bar'a kurulur, yakındakilere Strength verir. Kurulum için [Camping rehberine](/oyun/wow-forever-camping-guide) bak.
 - **Merchant's Favor planları:** Horde için The Barrens'ta, ticaret kampındaki Gor'mak (49.8, 29.7) bot, eldiven, kemer ve miğfer planlarını 30 Merchant's Favor'dan başlayarak satar. Alliance ticaret kampı Redridge Mountains'tadır.
+- **Tier 1 raid parçaları:** 300 skill ile Paladin ve Warrior setlerinin omuz, el, bacak ve ayak parçalarını yaparsın. Tarifler ve malzemeler [craft edilen raid ekipmanları rehberinde](/oyun/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** İlk kez 150, 225 ve 300'e ulaşmak birer Legacy Point verir. Ayrıntılar [Legacy rehberinde](/oyun/wow-forever-legacy-system-guide).
 
 ## Sık sorulan sorular

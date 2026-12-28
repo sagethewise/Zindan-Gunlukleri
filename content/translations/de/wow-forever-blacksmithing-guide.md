@@ -142,6 +142,7 @@ Brikk Keencraft in Beutebucht lehrt beide Fraktionen Fachmann und alle Ränge da
 - **Schlüssel:** Silberne, Goldene, Echtsilberne und Arkanit-Dietriche öffnen verschlossene Truhen. Das hilft in Gruppen ohne Schurken.
 - **Lager:** Mit Fertigkeit 20 lernst du das Sharpening Wheel. Es kostet 1 Rauen Stein und 1 Kupferbarren und gibt in der Nähe Stärke. Mehr dazu im [Lager-Guide](/de/spiele/wow-forever-camping-guide).
 - **Pläne für Händlerwohlwollen:** Für die Horde verkauft Gor'mak im Handelslager im Brachland (49.8, 29.7) Pläne für Stiefel, Handschuhe, Gürtel und Helme ab 30 Händlerwohlwollen. Das Handelslager der Allianz liegt im Rotkammgebirge.
+- **Tier-1-Teile:** Mit Fertigkeit 300 stellst du Schultern, Hände, Beine und Füße der Sets für Paladine und Krieger her. Rezepte und Materialien stehen im [Guide zu herstellbarer Schlachtzugsausrüstung](/de/spiele/wow-forever-crafted-raid-gear-professions-2026).
 - **Vermächtnis:** Wenn du zum ersten Mal 150, 225 und 300 erreichst, erhältst du je einen Vermächtnispunkt. Mehr dazu im [Vermächtnis-Guide](/de/spiele/wow-forever-legacy-system-guide).
 
 ## Häufige Fragen

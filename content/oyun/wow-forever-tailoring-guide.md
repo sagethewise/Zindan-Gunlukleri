@@ -187,6 +187,7 @@ Alliance oyuncuları Artisan için Theramore'a, Horde oyuncuları Tarren Mill'e 
 - **Kumaş zırh:** Mage, Priest ve Warlock için ara ekipman üretirsin. Black Mageweave parçaları level 40 civarında iş görür.
 - **Kamp:** 20 skill'de Faction Banner öğrenirsin. Yakınındaki oyunculara Spirit verir, Divine Spirit ile birlikte çalışmaz. Kurulum için [Camping rehberine](/oyun/wow-forever-camping-guide) bak.
 - **Merchant's Favor planları:** Alliance için Redridge Mountains'ta Mivin Shadowweave (10.1, 73.1), Horde için The Barrens'ta Jim'bek (49.6, 29.5) altın yerine Merchant's Favor ile plan satar.
+- **Tier 1 raid parçaları:** 300 skill ile Mage, Warlock ve Priest setlerinin omuz, el, bacak ve ayak parçalarını yaparsın. Tarifler ve malzemeler [craft edilen raid ekipmanları rehberinde](/oyun/wow-forever-crafted-raid-gear-professions-2026).
 - **Legacy:** İlk kez 150, 225 ve 300'e ulaşmak birer Legacy Point verir. Working Overtime sarı ve yeşil tariflerde puan şansını artırır. Ayrıntılar [Legacy rehberinde](/oyun/wow-forever-legacy-system-guide).
 
 ## Sık sorulan sorular

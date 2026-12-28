@@ -170,6 +170,7 @@ Salz, Fäden und Farbstoffe gibt es bei Handwerkshändlern. Raffiniertes Tiefens
 - **Klassengürtel:** Mit 150 lehrt der Lehrer Gürtel wie Stalker's, Skulker's und Mender's Leather Belt. Sie brauchen einen **Gerbrahmen** und taugen nicht zum Skillen, weil sie bei 155 sofort grau werden.
 - **Muster für Händlerwohlwollen:** Daniel Stitchsong im Rotkammgebirge (10.1, 72.8) für die Allianz, Pawani im Brachland (49.6, 29.7) für die Horde.
 - **Lager:** Das Lagerzelt lernst du mit Fertigkeit 20. Es gibt ausgeruhte Erfahrung im Wert von 5 % einer Stufe. Mehr dazu im [Lager-Guide](/de/spiele/wow-forever-camping-guide).
+- **Tier-1-Teile:** Mit Fertigkeit 300 stellst du Schultern, Hände, Beine und Füße der Sets für Schurken, Druiden, Jäger und Schamanen her. Rezepte und Materialien stehen im [Guide zu herstellbarer Schlachtzugsausrüstung](/de/spiele/wow-forever-crafted-raid-gear-professions-2026).
 - **Vermächtnis:** Wenn du zum ersten Mal 150, 225 und 300 erreichst, erhältst du je einen Vermächtnispunkt. Mehr dazu im [Vermächtnis-Guide](/de/spiele/wow-forever-legacy-system-guide).
 
 ## Häufige Fragen

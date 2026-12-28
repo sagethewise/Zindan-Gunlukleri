@@ -4,7 +4,7 @@ In WoW Forever kannst du **Schultern, Hände, Beine und Füße** der Tier-1-Sets
 
 - **Berufe:** Schneiderei macht Stoff, Lederverarbeitung Leder und Kette, Schmiedekunst Platte. Alle brauchen Fertigkeit 300.
 - **Rezepte:** Aisarra Nightmeadow am Berg Hyjal verkauft sie, für Malleable Essence of Nature statt Gold.
-- **Ruf:** Das Beinrezept braucht Freundlich bei den Guardians of Hyjal. Die übrigen drei verlangen einen höheren Ruf.
+- **Ruf:** Das Beinrezept braucht Freundlich bei den Wächtern des Hyjal. Die übrigen drei verlangen einen höheren Ruf.
 - **Limit beim Tragen:** ein hergestelltes Setteil, mit dem Rousing Seed Pod zwei.
 - **Erstes Ziel:** die Beine. Sie brauchen den niedrigsten Ruf, und ein Boss, der das Beinteil fallen lässt, ist noch nicht bekannt.
 
@@ -35,7 +35,7 @@ Aisarra Nightmeadow steht im Lager Summit of Eternity am Berg Hyjal, neben der R
 
 | Rezept | Preis | Ruf |
 | --- | --- | --- |
-| Beine | 8 Malleable Essence of Nature | Guardians of Hyjal, Freundlich, und die Quest Friendly Advice |
+| Beine | 8 Malleable Essence of Nature | Wächter des Hyjal, Freundlich, und die Quest Friendly Advice |
 | Schultern, Hände, Füße | je 6 Malleable Essence of Nature | Höher als Freundlich, genaue Stufe nicht bestätigt |
 
 Rezepte werden beim Kauf gebunden. Achte also auf die richtige Rolle, denn Tank-, Heiler- und DPS-Sets einer Klasse sind getrennte Rezepte. Wie du den Ruf steigerst, steht im [Ruf-Guide](/de/spiele/wow-forever-reputation-starter-guide).
@@ -71,7 +71,7 @@ Innerhalb eines Berufs brauchen alle Sets dasselbe Material. Die Grovekeeper Tro
 
 ## Wie viele hergestellte Teile kannst du tragen?
 
-Normalerweise **eines**. Der Rousing Seed Pod von Rhylin Stonethorn für 10 Gold erhöht das Limit auf **zwei**. Dafür brauchst du Stufe 60 und Respektvoll bei den Guardians of Hyjal.
+Normalerweise **eines**. Der Rousing Seed Pod von Rhylin Stonethorn für 10 Gold erhöht das Limit auf **zwei**. Dafür brauchst du Stufe 60 und Respektvoll bei den Wächtern des Hyjal.
 
 Ein hergestelltes Teil und ein Teil über eine Marke geben schon den Bonus für zwei Teile. Boni gibt es bei 2, 3, 4 und 5 Teilen. Hergestellte Teile sind etwas schwächer als die aus dem Schlachtzug. Nutz sie für den Platz, der dir noch fehlt.
 
