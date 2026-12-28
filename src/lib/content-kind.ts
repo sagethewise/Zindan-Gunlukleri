@@ -17,11 +17,30 @@ export function contentKind(post: PostSummary): ContentView {
 }
 
 export const isNews = (post: PostSummary) => contentKind(post) === "news";
-/** Editorial priority shared by homepage and news catalog. Slugs also cover older tag variants. */
-export const foreverNewsPriority = (post: PostSummary) => isNews(post) && (
-  post.slug.toLowerCase().startsWith("wow-forever-") ||
-  (post.metadata.tags ?? []).some(tag => ["forever", "wow forever", "world of warcraft forever"].includes(tag.trim().toLowerCase()))
-) ? 0 : 1;
+const hasTag = (post: PostSummary, ...names: string[]) => (post.metadata.tags ?? []).some(tag => names.includes(tag.trim().toLowerCase()));
+/** Slugs also cover older tag variants. */
+const newsTier = (post: PostSummary) =>
+  post.slug.startsWith("wow-forever-") || hasTag(post, "forever", "wow forever", "world of warcraft forever") ? 0 :
+  hasTag(post, "diablo iv") ? 1 :
+  post.slug.startsWith("wow-midnight-") || hasTag(post, "midnight") ? 2 : 3;
+const DAY = 86_400_000;
+/** News this close to the latest news on the site counts as new. */
+export const NEW_NEWS_DAYS = 3;
+const published = (post: PostSummary) => Date.parse(post.metadata.date) || 0;
+/** Publication date, or the later update date. */
+export const lastChanged = (post: PostSummary) => Math.max(published(post), Date.parse(post.metadata.updatedAt || "") || 0);
+
+/**
+ * News order shared by the homepage and the catalog: new Forever, new Diablo IV, new Midnight,
+ * then everything else by date. "New" is measured from the latest entry in `posts`, not from
+ * the clock, so cached pages and the browser always agree.
+ */
+export function newsOrder(posts: PostSummary[]) {
+  const latest = posts.reduce((max, post) => isNews(post) ? Math.max(max, lastChanged(post)) : max, 0);
+  const tier = (post: PostSummary) => latest - lastChanged(post) <= NEW_NEWS_DAYS * DAY ? newsTier(post) : 3;
+  return (a: PostSummary, b: PostSummary) =>
+    tier(a) - tier(b) || lastChanged(b) - lastChanged(a) || published(b) - published(a) || a.slug.localeCompare(b.slug);
+}
 
 export const isLore = (post: PostSummary) => contentKind(post) === "lore";
 export const isGuide = (post: PostSummary) => contentKind(post) === "guides";

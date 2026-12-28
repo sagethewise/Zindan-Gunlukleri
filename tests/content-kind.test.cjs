@@ -177,6 +177,19 @@ test('Retail lore library uses the lore shelf, correct hub, localized bodies and
   }
 });
 
+test('Burning Crusade Classic news belongs to the Classic hub and also shows in the main WoW hub', () => {
+  const slug = 'wow-burning-crusade-pvp-season-3-end-january-2027';
+  const {findHub,hubForGuide} = load('game-hubs');
+  const post = posts.find(p => p.slug === slug);
+  assert.ok(post && kind.isNews(post));
+  assert.equal(hubForGuide(slug).id,'world-of-warcraft-classic');
+  for (const id of ['world-of-warcraft','world-of-warcraft-classic']) assert.ok(findHub(id).slugs.includes(slug));
+  for (const id of ['world-of-warcraft-retail','world-of-warcraft-forever']) assert.ok(!findHub(id).slugs.includes(slug));
+  const related = load('related-guides').relatedGuides(post,posts);
+  assert.equal(related.length,3);
+  assert.equal(related[0].slug,'wow-burning-crusade-fury-of-the-sunwell-january-2027');
+});
+
 test('Eclipse update is a single cross-edition news article with localized coverage', () => {
   const slug = 'wow-eclipse-worldsoul-saga-forever-december-2026';
   const {findHub,hubForGuide} = load('game-hubs');
@@ -192,4 +205,17 @@ test('Eclipse update is a single cross-edition news article with localized cover
     assert.ok(body.includes('24317870') && body.includes('The Last Titan') && body.includes('Forever'));
     assert.ok(guideTranslation(post,locale).title && guideTranslation(post,locale).summary);
   }
+});
+
+test('new Forever, Diablo IV and Midnight news lead in that order; older Forever news does not block newer stories', () => {
+  const news = (slug, date, tags = [], updatedAt) => ({slug, metadata: {title: slug, date, updatedAt, tags: ['News', ...tags]}});
+  const order = list => list.slice().sort(kind.newsOrder(list)).map(p => p.slug);
+  const list = [
+    news('wow-burning-crusade-new', '2026-12-28'),
+    news('wow-midnight-new', '2026-12-28', ['Midnight']),
+    news('diablo-iv-updated', '2026-12-13', ['Diablo IV'], '2026-12-27'),
+    news('wow-forever-old', '2026-12-23', ['WoW Forever']),
+  ];
+  assert.deepEqual(order(list), ['diablo-iv-updated', 'wow-midnight-new', 'wow-burning-crusade-new', 'wow-forever-old']);
+  assert.equal(order([...list, news('wow-forever-new', '2026-12-26')])[0], 'wow-forever-new');
 });
