@@ -1,5 +1,6 @@
 "use client";
 import {useEffect,useRef,useState,type ReactNode} from 'react';
+import {wowName} from '@/lib/wow-names-de';
 import {Maximize2,X} from 'lucide-react';
 export type MapEntrance={zone:string;x:number;y:number;scope?:string;mapPath?:string};
 export type InteriorFloor={path:string;scope?:string;title?:string;bosses?:{name:string;x:number;y:number}[]};
@@ -38,8 +39,8 @@ export function InstanceMaps({record,locale,assetBase='',section='both',interior
  return <><FactionAchievementNote record={record} locale={locale}/><div className={'instance-map-grid'+(labelled?' has-interior':'')}>
  {section!=='interior'&&entrance&&<section className="instance-map-panel"><h3>{record.kind==='raid'?t('Raid location','Baskın konumu','Schlachtzugstandort'):t('Dungeon location','Zindan konumu','Dungeonstandort')}</h3>
  {entrances.length>1&&<div className="instance-map-tabs" role="group" aria-label={t('Entrances','Girişler','Eingänge')}>{entrances.map((e,i)=><button key={i} type="button" aria-pressed={entryIndex===i} onClick={()=>setEntryIndex(i)}>{e.zone} · {e.x}, {e.y}</button>)}</div>}
- <p className="instance-map-coordinate"><strong>{entrance.zone}</strong><span>{entrance.x}, {entrance.y}{entrance.scope==='shared-approach'?' · '+t('Shared approach','Ortak giriş yolu','Gemeinsamer Zugang'):entrance.scope==='approximate'?' · '+t('Approximate','Yaklaşık','Ungefähr'):''}</span></p>
- {safePath(entrance.mapPath)&&!unavailable.includes(entrance.mapPath)&&<MapPreview src={assetBase+entrance.mapPath} alt={entrance.zone} onError={()=>failed(entrance.mapPath!)} locale={locale}><span className="instance-map-pin" style={{left:entrance.x+'%',top:entrance.y+'%'}} role="img" aria-label={record.name+' · '+entrance.x+', '+entrance.y} title={record.name}>●</span></MapPreview>}
+ <p className="instance-map-coordinate"><strong>{wowName(entrance.zone,locale)}</strong><span>{entrance.x}, {entrance.y}{entrance.scope==='shared-approach'?' · '+t('Shared approach','Ortak giriş yolu','Gemeinsamer Zugang'):entrance.scope==='approximate'?' · '+t('Approximate','Yaklaşık','Ungefähr'):''}</span></p>
+ {safePath(entrance.mapPath)&&!unavailable.includes(entrance.mapPath)&&<MapPreview src={assetBase+entrance.mapPath} alt={wowName(entrance.zone,locale)} onError={()=>failed(entrance.mapPath!)} locale={locale}><span className="instance-map-pin" style={{left:entrance.x+'%',top:entrance.y+'%'}} role="img" aria-label={record.name+' · '+entrance.x+', '+entrance.y} title={record.name}>●</span></MapPreview>}
  {unavailable.includes(entrance.mapPath??'')&&<p>{t('Map image unavailable. Coordinates remain available.','Harita görseli yüklenemedi; koordinatlar kullanılabilir.','Kartenbild nicht verfügbar. Die Koordinaten bleiben verfügbar.')}</p>}{note&&<p>{note}</p>}</section>}
  {section!=='entrance'&&<section className="instance-map-panel"><h3>{record.kind==='raid'?t('Raid interior map','Baskın iç haritası','Schlachtzug-Innenkarte'):t('Dungeon interior map','Zindan iç haritası','Dungeon-Innenkarte')}</h3>
  {floor&&!unavailable.includes(floor.path)?<>{floors.length>1&&<div className="instance-map-tabs" role="group" aria-label={t('Floors','Katlar','Ebenen')}>{floors.map((f,i)=><button key={i} type="button" aria-pressed={floorIndex===i} onClick={()=>setFloorIndex(i)}>{f.title??t('Part','Bölüm','Teil')+' '+(i+1)}</button>)}</div>}

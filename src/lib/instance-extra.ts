@@ -5,7 +5,9 @@ import {interiorMap,isDrawnMap,mapBucket,sharedInteriorMap} from "./forever/guid
 import {questPreparation} from "./forever/guides/quest-preparation";
 import saved from "./forever/guides/quest-chains.json";
 
-export type SavedQuest={id:number;name:string;side:string;minLevel:number;where:string};
+export type SavedQuest={id:number;name:string;side:string;minLevel:number;where:string;
+ /** Only for quests outside the dungeon whose details are saved: what to do, and who takes it if someone else does. */
+ objectives?:string[];turnIn?:string};
 /** One step holds several quests when each side has its own, or when any of them opens the next step. */
 export type SavedChain={steps:number[][];choice:number[];classic:number[]};
 export type InstanceQuest={id:number;name:string;level:number|null;requiredLevel:number|null;side:string;zone:string|null;npc:string;where:string;turnIn:string;objectives:string[]};
@@ -41,7 +43,8 @@ export function instanceExtra(slug:string,bossNames:string[],locale:Locale):Inst
   roles:Object.fromEntries(bosses.flatMap(name=>{const found=raidBossTactic(slug,name)??bossTactic(name);return found?[[name,found.roles.map(r=>({role:r.role,tip:local(r.tip)}))]]:[]})),
   mechanics:Object.fromEntries(bosses.flatMap(name=>{const found=raidMechanics(slug,name);return found?[[name,{section:local(found.section),summary:local(found.summary),rows:found.mechanics.map(m=>({name:m.name,text:local(m.tip)}))}]]:[]})),
   instanceQuests:own.map(id=>{const [name,side,minLevel,npc,zone,x,y]=rows[id],[level,end,objectives]=details[id];return {id,name,side,level:level||null,requiredLevel:minLevel||null,zone:zone||null,npc,where:spot(locale,zone,x,y),turnIn:end.length?place(end[0],spot(locale,end[1],end[2],end[3])):"",objectives}}),
-  quests:Object.fromEntries([...used].map(id=>{const [name,side,minLevel,npc,zone,x,y]=rows[id];return [id,{id,name,side,minLevel,where:place(npc,spot(locale,zone,x,y))}]})),
+  quests:Object.fromEntries([...used].map(id=>{const [name,side,minLevel,npc,zone,x,y]=rows[id];const detail=own.includes(id)?undefined:details[id],end=detail?.[1]??[];
+   return [id,{id,name,side,minLevel,where:place(npc,spot(locale,zone,x,y)),objectives:detail?.[2],turnIn:end.length&&end[0]!==npc?place(end[0],spot(locale,end[1],end[2],end[3])):undefined}]})),
   chains:ownChains,
   preparation:questPreparation.filter(g=>g.quests.some(id=>own.includes(id))).map(g=>({quests:g.quests,bosses:g.bosses,title:local(g.title),warning:local(g.warning),intro:local(g.intro),
    map:g.map&&{src:mapBucket+g.map.file+".webp",title:local(g.map.title),note:local(g.map.note)},

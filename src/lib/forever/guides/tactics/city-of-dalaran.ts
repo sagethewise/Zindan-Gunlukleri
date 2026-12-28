@@ -4,10 +4,10 @@ export const cityOfDalaran:DungeonTactics={
  wings:[{wing:'City of Dalaran',slug:'city-of-dalaran',
   pull:['Mana yakan ve büyü yansıtan düşman çoktur. Seeking Remnant gizlenenleri görür; yanından sessizce geçmeye çalışma.','Many enemies burn mana or reflect spells. Seeking Remnants detect stealth, so do not try to sneak past.','Viele Gegner verbrennen Mana oder reflektieren Zauber. Seeking Remnants entdecken Tarnung; nicht vorbeischleichen.'],
   trash:[
-   {name:'Dark Caster',kind:'healer',tip:['İlk hedef. Heal ve Shadow Bolt atar; heal\'ini kes.','First target. Casts Heal and Shadow Bolt; stop the heal.','Erstes Ziel. Wirkt Heal und Shadow Bolt; Heilung stoppen.']},
-   {name:'Mana Phantom',kind:'caster',tip:['Mana Burn healer\'ı kurutur; erken öldür.','Mana Burn drains the healer; kill it early.','Mana Burn leert den Heiler; früh töten.']},
-   {name:'Mana Echo',kind:'caster',tip:['Chain Lightning dört kişiye kadar sıçrar. Dağılın.','Chain Lightning jumps to as many as four players. Spread out.','Chain Lightning springt auf bis zu vier Spieler. Verteilen.']},
-   {name:'Phantasm',kind:'caster',tip:['Reflection Field açıkken büyü atma, sana döner.','Cast nothing into Reflection Field; it comes back.','Nicht in Reflection Field zaubern; es kommt zurück.']},
+   {name:'Dark Caster',kind:'healer',tip:['İlk hedef. Heal ve Shadow Bolt atar; heal\'ini kes.','First target. Casts Heal and Shadow Bolt; stop the heal.','Erstes Ziel. Wirkt Heilung und Schattenblitz; Heilung stoppen.']},
+   {name:'Mana Phantom',kind:'caster',tip:['Mana Burn healer\'ı kurutur; erken öldür.','Mana Burn drains the healer; kill it early.','Manabrand leert den Heiler; früh töten.']},
+   {name:'Mana Echo',kind:'caster',tip:['Chain Lightning dört kişiye kadar sıçrar. Dağılın.','Chain Lightning jumps to as many as four players. Spread out.','Kettenblitzschlag springt auf bis zu vier Spieler. Verteilen.']},
+   {name:'Phantasm',kind:'caster',tip:['Reflection Field açıkken büyü atma, sana döner.','Cast nothing into Reflection Field; it comes back.','Nicht ins Reflexionsfeld zaubern; es kommt zurück.']},
    {name:'Mindless Horror',kind:'melee',tip:['Terrify bir oyuncuyu kaçırır; temiz odada dövüş.','Terrify makes a player flee; fight in a cleared room.','Terrify lässt einen Spieler fliehen; in geräumtem Raum kämpfen.']}
   ]}],
  bosses:[
@@ -23,7 +23,7 @@ export const cityOfDalaran:DungeonTactics={
    null),
   boss('Mana Elemental',
    null,
-   ['Silence 10 saniye sürer; tam menzilde dur.','Silence lasts 10 seconds; stay at full range.','Silence dauert 10 Sekunden; auf voller Reichweite bleiben.'],
+   ['Silence 10 saniye sürer; tam menzilde dur.','Silence lasts 10 seconds; stay at full range.','Stille dauert 10 Sekunden; auf voller Reichweite bleiben.'],
    ['Önce iki Mana Phantom, sonra Manaling\'ler, sonra boss.','The two Mana Phantoms first, then Manalings, then the boss.','Erst die zwei Mana Phantoms, dann Manalings, dann der Boss.'],
    ['Manamorph\'a yakalanan healer\'ı hemen dispel et.','Dispel Manamorph from the healer at once.','Manamorph sofort vom Heiler bannen.']),
   boss('Unstable Sentinel',
@@ -38,18 +38,18 @@ export const cityOfDalaran:DungeonTactics={
    null),
   boss('Lyn the Ignored',
    null,
-   ['Shadow Bolt Volley herkese gelir; grubu yüksek tut.','Her Shadow Bolt Volley hits everybody; keep the group high.','Ihre Shadow Bolt Volley trifft alle; die Gruppe oben halten.'],
-   ['Curse of Thorns sendeyse vurmayı bırak, kalkınca dön.','With Curse of Thorns on you, stop attacking until it is removed.','Mit Curse of Thorns nicht angreifen, bis es entfernt ist.'],
+   ['Shadow Bolt Volley herkese gelir; grubu yüksek tut.','Her Shadow Bolt Volley hits everybody; keep the group high.','Ihre Schattenblitzsalve trifft alle; die Gruppe oben halten.'],
+   ['Curse of Thorns sendeyse vurmayı bırak, kalkınca dön.','With Curse of Thorns on you, stop attacking until it is removed.','Mit Fluch der Dornen nicht angreifen, bis er entfernt ist.'],
    ['Çağırdığı ölüleri healer\'a varmadan öldür.','Kill the dead she raises before they reach the healer.','Ihre erweckten Toten töten, bevor sie den Heiler erreichen.']),
   boss('Atrexis the Grave Knight',
-   ['Disarm 6 saniye sürer. Thrash ile Unholy Frenzy çakışınca savunma kullan.','Disarm lasts 6 seconds. Use a defensive when Thrash meets Unholy Frenzy.','Disarm dauert 6 Sekunden. Defensive nutzen, wenn Thrash und Unholy Frenzy zusammenfallen.'],
+   ['Disarm 6 saniye sürer. Thrash ile Unholy Frenzy çakışınca savunma kullan.','Disarm lasts 6 seconds. Use a defensive when Thrash meets Unholy Frenzy.','Entwaffnen dauert 6 Sekunden. Defensive nutzen, wenn Thrash und Unheilige Raserei zusammenfallen.'],
    ['Tank\'ın canı dalgalı düşer; küçük heal\'le yetinme.','The tank\'s health drops in bursts, so small heals are not enough.','Das Leben des Tanks fällt stoßweise; kleine Heilungen reichen nicht.'],
    ['Başta kaldırdığı iskeletleri bitir, sonra ona odaklan.','Finish the first skeletons he raises, then focus him.','Die ersten Skelette töten, dann ihn fokussieren.'],
-   ['Disarm sırasında hasarını azalt; tank aggro kuramaz.','Ease off during Disarm; the tank cannot build threat.','Bei Disarm Schaden senken; der Tank baut keine Bedrohung auf.']),
+   ['Disarm sırasında hasarını azalt; tank aggro kuramaz.','Ease off during Disarm; the tank cannot build threat.','Bei Entwaffnen Schaden senken; der Tank baut keine Bedrohung auf.']),
   boss('Shade of the Archmage',
    null,
-   ['Mass Polymorph\'tan önce herkes dolu olsun; sırasında kimse bir şey yapamaz.','Fill everyone before Mass Polymorph, when nobody can act.','Vor Mass Polymorph alle auffüllen; dann kann niemand handeln.'],
-   ['Bounding Mana gittiği yoldan geri döner; iki geçişten de kaç, sonra Arcane Explosion\'dan çık.','Bounding Mana returns along its path; dodge both passes, then leave Arcane Explosion.','Bounding Mana kehrt auf seinem Weg zurück; beiden ausweichen, dann Arcane Explosion verlassen.'],
-   ['Mass Polymorph bitince cooldown\'larını aç.','Use cooldowns as soon as Mass Polymorph ends.','Nach Mass Polymorph die Cooldowns zünden.'])
+   ['Mass Polymorph\'tan önce herkes dolu olsun; sırasında kimse bir şey yapamaz.','Fill everyone before Mass Polymorph, when nobody can act.','Vor Massenverwandlung alle auffüllen; dann kann niemand handeln.'],
+   ['Bounding Mana gittiği yoldan geri döner; iki geçişten de kaç, sonra Arcane Explosion\'dan çık.','Bounding Mana returns along its path; dodge both passes, then leave Arcane Explosion.','Bounding Mana kehrt auf seinem Weg zurück; beiden ausweichen, dann Arkane Explosion verlassen.'],
+   ['Mass Polymorph bitince cooldown\'larını aç.','Use cooldowns as soon as Mass Polymorph ends.','Nach Massenverwandlung die Cooldowns zünden.'])
  ]
 };

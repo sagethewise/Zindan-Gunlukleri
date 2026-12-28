@@ -772,7 +772,8 @@
 "98824":["Prehistoric Prism","alliance",24,"Prospector Whelgar","Wetlands",38.8,52.3],
 "99156":["Rear Guard Patrol","horde",10,"Deathguard Linnea","Tirisfal Glades",65.5,60.2],
 "99435":["The Great Masquerade","alliance",50,"Squire Rowe","Stormwind City",74,90.3]
-},"details":{
+},
+"details":{
 "17":[42,["Ghak Healtouch","Loch Modan",37,49.2],["Magenta Fungus Cap ×12"]],
 "166":[22,["Gryan Stoutmantle","Westfall",56.3,47.6],["Head of VanCleef"]],
 "167":[20,["Wilder Thistlenettle","Stormwind City",70.2,40.9],["Thistlenettle's Badge"]],
@@ -1024,6 +1025,12 @@
 "93314":[60,[],["Verdant Labyrinth Explored","Undergrove Explored","Southern Peaks Explored"]],
 "93404":[49,["Woodwyrd","Shen'dralas",69.5,71.7],["Vial of Earth Song Water","Woodwyrd extinguished"]],
 "93680":[33,["Magus Wordeen Voidglare","Hillsbrad Foothills",61.6,20.8],["Grimy Key"]],
+"94879":[36,["Ashe Amberhall","Riverglades",66.7,81.1],["Twilight Page ×5"]],
+"94886":[38,["Sergeant Riftan","Riverglades",30.7,49.1],[]],
+"94888":[38,["Sergeant Riftan","Riverglades",30.7,49.1],["Farholde Scouts rescued ×5"]],
+"94889":[38,["Sergeant Riftan","Riverglades",30.7,49.1],["Twilight Fanatic slain ×8","Twilight Corrupter slain ×8","Twilight Champion slain ×8"]],
+"94890":[38,["Sergeant Riftan","Riverglades",30.7,49.1],["Kilgar's Head ×1"]],
+"94924":[36,["Watcher Cornelius","Riverglades",59.5,63.9],["Rog'mar Poacher slain ×12"]],
 "94968":[45,["Krom'rosh","Riverglades",59.4,45.7],["Eye of Mugg"]],
 "94972":[44,["Tran'gul","Riverglades",59.5,44],["Tome of Twilight"]],
 "94973":[41,["Kreza Darkthorn","Riverglades",59.9,46],[]],
@@ -1035,6 +1042,8 @@
 "94983":[42,["Sergeant Riftan","Riverglades",30.7,49.1],["Twilight Bangle ×8"]],
 "94984":[44,["Ashe Amberhall","Riverglades",66.7,81.1],["Tome of Twilight"]],
 "95042":[25,["Ulric Frostveil","Ashenvale",11.9,34.4],["Objective 1"]],
+"95064":[36,["Watcher Cornelius","Riverglades",59.5,63.9],[]],
+"95066":[36,["Demar Brant","Riverglades",66.6,81],[]],
 "95189":[22,["Lady Dena Kennedy","Stormwind City",69.1,28.9],["Return the Crest of Lordaeron to Lady Dena Kennedy in Stormwind City."]],
 "95195":[22,["General Marcus Jonathan","Stormwind City",69.3,82.9],["Bloodied Insignia ×10"]],
 "95204":[22,["Oran Snakewrithe","Undercity",73.4,32.6],["Bring the Crest of Lordaeron to Oran Snakewrithe in Undercity."]],
@@ -1042,6 +1051,7 @@
 "95250":[21,[],["Head of the Baron"]],
 "95262":[53,[],["Explore Alcaz Prison"]],
 "95309":[53,[],["Find Commander Folkar"]],
+"95426":[36,["Watcher Cornelius","Riverglades",59.5,63.9],["Rog'mar Supply Crate ×8"]],
 "95483":[53,["Thrall","Orgrimmar",32,37.8],[]],
 "95646":[31,["Rethiel the Greenwarden","Wetlands",56.3,40.5],["Horrible Rootcore"]],
 "95647":[31,[],["Learn what happened to Ardin Grassman"]],
@@ -1062,6 +1072,7 @@
 "95925":[60,["Curator Thorius","Ironforge",71.5,15.7],["Pillar of Assimilation","The Achromatic Crystal","The Western Gates","The Regrowth Vestibule","The Unearthed Stone Watcher"]],
 "95926":[60,["Master Apothecary Faranell","Undercity",48.9,69.3],["Drained Crystal Fragment"]],
 "95928":[60,["Mayena Earthseeker","Mulgore",34.9,22.1],["Fiery Crystal","Charged Crystal","Noxious Crystal","Moist Crystal"]],
+"96015":[38,["Sergeant Riftan","Riverglades",30.7,49.1],[]],
 "96264":[33,["Veyric Thunderhame","Arathi Highlands",59.8,27.6],["Tattered Note"]],
 "96265":[60,["Thera Duskwhisper","Winterspring",52.9,40.4],["Corrupted Gemstone"]],
 "96332":[53,["Sergeant Ulka","Dustwallow Marsh",70.3,19],["slain ×15","slain ×8","Ca'zass's Head"]],
@@ -1097,7 +1108,8 @@
 "97327":[60,["Ekkal","Azshara",42,38.9],["Blackmaw Pouch ×5"]],
 "98423":[16,["King Magni Bronzebeard","Ironforge",39.3,55.9],["Deliver the Treaty of Understanding to Magni Bronzebeard in Ironforge."]],
 "98815":[28,["James Halloran","Wetlands",8.6,55.7],["Thicket Raptor Hide ×4"]]
-},"instances":{
+},
+"instances":{
 "alcaz-prison":[95262,95309,95483,96332,96334,96335,96337,96381,96772],
 "blackfathom-deeps":[971,1198,1199,1200,1275,1442,1740,6561,6562,6563,6565,6921,6922,95042],
 "blackmaw-hold":[92065,92066,92067,92069,92070,92343,92344,97173,97198,97327],
@@ -1142,11 +1154,13 @@
 "barrow-deeps":[96265,97267],
 "hyjal-summit":[93314],
 "onyxias-lair":[4182,4183,4184,4185,4186,4223,4224,4241,4242,4264,4282,4322,6402,6403,6501,6502,4903,4941,4974,6566,6567,6568,6569,6570,6582,6583,6584,6585,6601,6602,7509]
-},"access":{
+},
+"access":{
 "upper-blackrock":[4743],
 "city-of-dalaran":[92432,93680],
 "sunken-temple":[9053,8232,8253,8418,8257,8236,8413,8422,8425]
-},"chains":{
+},
+"chains":{
 "17":{"steps":[2500,17,2501],"classic":[2500,2501]},
 "166":{"steps":[65,132,135,141,142,155,166],"classic":[142]},
 "214":{"steps":[65,132,135,141,142,155,214],"classic":[155,142]},

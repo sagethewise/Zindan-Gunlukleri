@@ -3,7 +3,7 @@ import {useEffect,useState} from "react";
 import {allDungeonDefinitions} from "@/lib/forever-dungeons";
 import wingDefinitions from "@/lib/forever/instance-wings.json";
 import type {Locale} from "@/lib/i18n";
-import {instancePath} from "@/lib/instance-pages";
+import {instancePath,instancePathByName} from "@/lib/instance-pages";
 type Loot={instance_id:string;instance_name:string;kind:string;scope:"boss"|"trash"|"notable";boss:string|null;encounter_id:string|null;creature:string|null;evidence:string|null;wing_slug:string|null;wing_status:"wing"|"parent-unassigned"|"instance"};
 type SpellRef={spellId:number;spellName:string;spellStatus:"matched"|"pending";trigger:string|null;triggerId:string|null;recipes:{profession:string;name:string}[];classes:string[]};
 type Reward={id:string;name:string;kind:string|null;evidence:string|null;spellRefs?:SpellRef[]};
@@ -20,7 +20,7 @@ export default function ArchiveRelationshipPanel({id,kind,locale}:{id:number;kin
  useEffect(()=>{if(!open)return;const ac=new AbortController();setResult(null);setError(false);
  fetch("/api/forever/"+(kind==="loot"?"items":"quests")+"?id="+id+"&links=1",{signal:ac.signal}).then(async r=>{if(!r.ok)throw Error();return r.json() as Promise<Result>}).then(r=>{if(ac.signal.aborted)return;if(r.source!=="supabase-archive"||(kind==="loot"?r.itemId!==id||!Array.isArray(r.rows):r.questId!==id||!Array.isArray(r.rewards)||!Array.isArray(r.instances)))throw Error();setResult(r)}).catch(()=>{if(!ac.signal.aborted)setError(true)});return()=>ac.abort()
  },[id,kind,open]);
- const journal=(name:string)=>"https://everpath.zindangunlukleri.com/"+"#/dungeons?"+new URLSearchParams({instance:name});
+ const journal=(name:string)=>instancePathByName(locale,name);
  const spell=(id:number)=>"https://everpath.zindangunlukleri.com/#/spells/"+id;
  const item=(id:string)=>"https://everpath.zindangunlukleri.com/"+"#/items/"+id;
  const wingLink=(slug:string)=>instancePath(locale,"dungeon",slug);

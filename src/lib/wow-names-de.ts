@@ -10,6 +10,7 @@ const names:Record<string,string>={
  "Barrow Deeps":"Tiefengrabhügel","Hyjal Summit":"Hyjalgipfel","Onyxia's Lair":"Onyxias Hort",
  "Alterac Mountains":"Alteracgebirge","Silverpine Forest":"Silberwald","Ashenvale":"Eschental","Badlands":"Ödland","Blackrock Mountain":"Schwarzfels","Dustwallow Marsh":"Düstermarschen","Eastern Plaguelands":"Östliche Pestländer","Western Plaguelands":"Westliche Pestländer",
  "Ironforge":"Eisenschmiede","Riverglades":"Flusslande","Stormwind City":"Sturmwind","Stormwind":"Sturmwind","Stranglethorn Vale":"Schlingendorntal","Swamp of Sorrows":"Sümpfe des Elends","The Barrens":"Brachland","Tirisfal Glades":"Tirisfal","Un'Goro Crater":"Krater von Un’Goro","Wetlands":"Sumpfland","Whelgar's Excavation":"Whelgars Ausgrabungsstätte","Mount Hyjal":"Hyjal","Undercity":"Unterstadt",
+ "Elwynn Forest":"Wald von Elwynn","Redridge Mountains":"Rotkammgebirge","Hillsbrad Foothills":"Vorgebirge von Hillsbrad","Arathi Highlands":"Arathihochland","Thunder Bluff":"Donnerfels","Thousand Needles":"Tausend Nadeln","Stonetalon Mountains":"Steinkrallengebirge","Darkshore":"Dunkelküste","The Hinterlands":"Hinterland","Blasted Lands":"Verwüstete Lande","Searing Gorge":"Sengende Schlucht","Burning Steppes":"Brennende Steppe","Blackrock Spire":"Schwarzfelsspitze","Winterspring":"Winterquell","Moonglade":"Mondlichtung","Felwood":"Teufelswald","Duskwood":"Dämmerwald","Westfall":"Westfall","Zephras Isle":"Insel Zephras","Deadwind Pass":"Gebirgspass der Totenwinde","Booty Bay":"Beutebucht","Ratchet":"Ratschet",
  "Alliance":"Allianz",
  // Legacy perks, challenges and rewards.
  "Working Overtime":"Überstunden machen","Bountiful Harvest":"Reiche Ernte","Master Chef":"Meisterkoch","Bartering":"Tauschhandel","Performance Bonus":"Leistungszulage","Luremaster":"Ködermeister","Dedicated Study":"Konzentriertes Lernen","Well Rested":"Ausgeruht","Thrill of Adventure":"Nervenkitzel des Abenteuers","High Alert":"Aufmerksamkeit","Talented":"Talentiert","Field Guide":"Feldkompendium","Field Medicine":"Feldmedizin","Frequent Flier":"Vielflieger","Gourmand":"Feinschmecker","The Quick and the Dead":"Schneller als der Tod","Reinforce":"Verstärken","For Great Honor":"Große Ehre","Permanence":"Permanenz","Reagent Economy":"Reagenzienwirtschaft",
@@ -25,3 +26,6 @@ export function wowName(name:string,locale:Locale):string{
  if(locale!=="de")return name;
  return find(name)??name.split(/( \/ | · )/).map(part=>find(part)??part).join("");
 }
+const wingsDe:Record<string,string>={"Graveyard":"Friedhof","Library":"Bibliothek","Armory":"Waffenkammer","Cathedral":"Kathedrale","North":"Nord","East":"Ost","Living":"Lebende","Undead":"Untote","Main":"Hauptbereich","Shared":"Alle Flügel","Lower ring":"Unterer Ring","Upper ring":"Oberer Ring"};
+/** Part of a dungeon as shown beside a boss. */
+export const wingName=(wing:string,locale:Locale)=>locale==="de"?wingsDe[wing]??wowName(wing,locale):wing;

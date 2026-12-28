@@ -19,6 +19,12 @@ export function isInstancePage(kind:InstanceKind,slug:string){
 export function instancePath(locale:Locale,kind:InstanceKind,slug:string){
  return localizedPath(locale,"games","hub/"+foreverHubId+"/"+kind+"/"+slug);
 }
+/** Page of a dungeon, raid or wing found by its name or address part; an unknown name leads to the list. */
+export function instancePathByName(locale:Locale,value:string){
+ const key=(v:string)=>v.toLowerCase().replace(/^the[\s-]+/,"").replace(/[^a-z0-9]/g,""),wanted=key(value);
+ const raid=raidPages.find(r=>key(r.slug)===wanted||key(r.name)===wanted),dungeon=allDungeonDefinitions.find(d=>key(d.id)===wanted||key(d.name)===wanted);
+ return raid?instancePath(locale,"raid",raid.slug):dungeon?instancePath(locale,"dungeon",dungeon.id):instanceListPath(locale,"dungeon");
+}
 export function instanceLanguages(kind:InstanceKind,slug:string){
  return Object.fromEntries(locales.map(l=>[l,instancePath(l,kind,slug)]));
 }

@@ -5,15 +5,15 @@ export const deadmines:DungeonTactics={
   pull:['Grupları temizlediğin tünele geri çek. Patlayan kapıdan ve gemiden önce mananızı doldurun; arkadan devriye gelebilir.','Pull back into the tunnel you have cleared. Refill mana before the door you blow open and before the ship; a patrol may come from behind.','In den geräumten Tunnel zurückziehen. Vor dem gesprengten Tor und dem Schiff Mana auffüllen; von hinten kann eine Patrouille kommen.'],
   trash:[
    {name:'Defias Wizard',kind:'caster',tip:['Chains of Ice bir oyuncuyu 15 saniye yerine kilitler. İlk hedef, büyüsünü kes.','Chains of Ice locks a player in place for 15 seconds. First target; interrupt it.','Chains of Ice hält einen Spieler 15 Sekunden fest. Erstes Ziel; unterbrechen.']},
-   {name:'Defias Evoker',kind:'caster',tip:['Flamestrike ile yeri yakar. Kes ya da ateşten çık.','Burns the ground with Flamestrike. Interrupt it or leave the fire.','Verbrennt den Boden mit Flamestrike. Unterbrechen oder das Feuer verlassen.']},
+   {name:'Defias Evoker',kind:'caster',tip:['Flamestrike ile yeri yakar. Kes ya da ateşten çık.','Burns the ground with Flamestrike. Interrupt it or leave the fire.','Verbrennt den Boden mit Flammenstoß. Unterbrechen oder das Feuer verlassen.']},
    {name:'Defias Magician',kind:'caster',tip:['Yanına ateş elementali çağırır. Elementali değil, onu öldür.','Summons a fire elemental. Kill the caster, not the elemental.','Beschwört ein Feuerelementar. Den Zauberer töten, nicht das Elementar.']},
-   {name:'Defias Squallshaper',kind:'caster',tip:['Gemide Frost Nova ile sabitler. Melee kilitliyken yeni grup çekme.','Roots with Frost Nova on the ship. Pull nothing new while melee are stuck.','Hält auf dem Schiff mit Frost Nova fest. Nichts Neues ziehen, solange Nahkämpfer festsitzen.']},
+   {name:'Defias Squallshaper',kind:'caster',tip:['Gemide Frost Nova ile sabitler. Melee kilitliyken yeni grup çekme.','Roots with Frost Nova on the ship. Pull nothing new while melee are stuck.','Hält auf dem Schiff mit Frostnova fest. Nichts Neues ziehen, solange Nahkämpfer festsitzen.']},
    {name:'Goblin Craftsman',kind:'melee',tip:['Melt Ore yakındakileri yakar ve yavaşlatır. Ranged ve healer uzak dursun.','Melt Ore burns and slows those nearby. Ranged and healer keep away.','Melt Ore verbrennt und verlangsamt Nahe. Fernkämpfer und Heiler halten Abstand.']}
   ]}],
  bosses:[
   boss("Rhahk'Zor",
-   ['Yanındaki okçuları önce öldür; Slam seni sersemletince onlar serbest kalır.','Kill the archers beside him first; they run free while Slam stuns you.','Zuerst die Schützen neben ihm töten; sie sind frei, wenn Slam euch betäubt.'],
-   ['Slam gelmeden tank\'ın canını doldur.','Top up the tank before each Slam lands.','Vor jedem Slam den Tank auffüllen.'],
+   ['Yanındaki okçuları önce öldür; Slam seni sersemletince onlar serbest kalır.','Kill the archers beside him first; they run free while Slam stuns you.','Zuerst die Schützen neben ihm töten; sie sind frei, wenn Zerschmettern euch betäubt.'],
+   ['Slam gelmeden tank\'ın canını doldur.','Top up the tank before each Slam lands.','Vor jedem Zerschmettern den Tank auffüllen.'],
    null,
    null),
   boss('Miner Johnson',
@@ -32,7 +32,7 @@ export const deadmines:DungeonTactics={
    null,
    ['Cooldown\'larını makineye değil, Sneed\'e sakla.','Save cooldowns for Sneed, not the machine.','Cooldowns für Sneed aufheben, nicht für die Maschine.']),
   boss('Gilnid',
-   ['Molten Metal seni yavaşlatır; temiz zeminde dövüş, kaçman gerekmesin.','Molten Metal slows you, so fight on cleared floor.','Molten Metal verlangsamt euch; auf geräumtem Boden kämpfen.'],
+   ['Molten Metal seni yavaşlatır; temiz zeminde dövüş, kaçman gerekmesin.','Molten Metal slows you, so fight on cleared floor.','Geschmolzenes Metall verlangsamt euch; auf geräumtem Boden kämpfen.'],
    null,
    ['Golemleri bitirdikten sonra ona geç.','Turn to him after the golems are dead.','Erst nach den Golems zu ihm wechseln.'],
    null),
@@ -44,17 +44,17 @@ export const deadmines:DungeonTactics={
   boss('Captain Greenskin',
    ['Yanındaki korsanları da al, sonra yüzünü gruptan çevir.','Take the pirates with him, then face him away.','Auch seine Piraten übernehmen, dann wegdrehen.'],
    ['Poisoned Harpoon zehrini kaldır.','Cure the poison of Poisoned Harpoon.','Das Gift von Poisoned Harpoon heilen.'],
-   ['Cleave yüzünden tank\'ın yanında durma.','Do not stand beside the tank, because of Cleave.','Wegen Cleave nicht neben dem Tank stehen.'],
+   ['Cleave yüzünden tank\'ın yanında durma.','Do not stand beside the tank, because of Cleave.','Wegen Spalten nicht neben dem Tank stehen.'],
    null),
   boss('Edwin VanCleef',
    ['Canı azalınca muhafız çağırır. Onları topla ama VanCleef\'i bırakma.','He calls guards as his health drops. Gather them without letting go of VanCleef.','Mit sinkendem Leben ruft er Wachen. Sammeln, ohne VanCleef zu verlieren.'],
    ['Muhafızlar gelince hasar birden artar; mananın yarısını o ana sakla.','Damage jumps when the guards arrive; keep half your mana for it.','Mit den Wachen steigt der Schaden stark; halbes Mana aufheben.'],
    ['Muhafızlar gelse de VanCleef\'e vurmaya devam et, savaşı kısalt.','Keep hitting VanCleef even when guards come, to end the fight sooner.','Auch bei Wachen weiter VanCleef angreifen, um den Kampf zu verkürzen.'],
-   ['Muhafızlardan birini Polymorph veya kök ile durdur.','Stop one guard with Polymorph or roots.','Eine Wache mit Polymorph oder Wurzeln aufhalten.']),
+   ['Muhafızlardan birini Polymorph veya kök ile durdur.','Stop one guard with Polymorph or roots.','Eine Wache mit Verwandlung oder Wurzeln aufhalten.']),
   boss('Cookie',
    null,
    null,
-   ['Cooking\'i kes, yoksa canını doldurur.','Interrupt Cooking or he heals himself up.','Cooking unterbrechen, sonst heilt er sich.'],
-   ['Acid Splash\'in dışında kal.','Stay out of Acid Splash.','Außerhalb von Acid Splash bleiben.'])
+   ['Cooking\'i kes, yoksa canını doldurur.','Interrupt Cooking or he heals himself up.','Kochen unterbrechen, sonst heilt er sich.'],
+   ['Acid Splash\'in dışında kal.','Stay out of Acid Splash.','Außerhalb von Säurespritzer bleiben.'])
  ]
 };

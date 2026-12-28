@@ -1,3 +1,4 @@
+import {classIndexPath} from "@/lib/class-pages";
 import Link from "next/link";
 import Image from "next/image";
 import type {CSSProperties} from "react";
@@ -16,10 +17,12 @@ import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import "./hybrid-hub.css";
 
 /** Tabs of the WoW Forever hub; also shown on dungeon and raid pages. */
+/** Position of the class guides in the tab list below. */
+export const classTab=5;
 export function foreverTabs(locale:Locale):string[][]{
  const t=(tr:string,en:string,de:string)=>({tr,en,de}[locale]);
  const root=localizedPath(locale,"games","hub/"+foreverHubId),view=(v:string)=>root+"?view="+v+"#articles";
- return [[t("Genel Bakış","Overview","Überblick"),root+"#overview"],[t("Haberler","News","Neuigkeiten"),view("news")],[t("Rehberler","Guides","Guides"),view("guides")],["Dungeon",view("dungeon-guides")],["Raid",view("raid-guides")],[t("İncelemeler","Insights","Einblicke"),view("class-insights")],["Analytics",foreverAnalyticsPath(locale)]];
+ return [[t("Genel Bakış","Overview","Überblick"),root+"#overview"],[t("Haberler","News","Neuigkeiten"),view("news")],[t("Rehberler","Guides","Guides"),view("guides")],["Dungeon",view("dungeon-guides")],["Raid",view("raid-guides")],[t("Sınıflar","Classes","Klassen"),classIndexPath(locale)],[t("İncelemeler","Insights","Einblicke"),view("class-insights")],["Analytics",foreverAnalyticsPath(locale)]];
 }
 export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Locale;posts:PostSummary[];query:CatalogQuery}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de}[locale]);
@@ -40,7 +43,7 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  const pool=!d4||incompatible?posts:chosen?builds.filter(p=>p.slug.startsWith(chosen.toLowerCase()+"-")):query.build==="season"?builds:query.build==="archive"?posts.filter(p=>p.slug.startsWith("spiritborn-quill-volley-")):["leveling","endgame"].includes(String(query.build))?builds.filter(p=>p.slug.includes("-"+query.build+"-")):posts;
  const build=(s:string)=>root+"?build="+s+"#articles";
  const tiles=wow?[
- [t("Sınıflar ve incelemeler","Classes & insights","Klassen & Analysen"),view("class-insights"),"wow-forever-class-population-december-2026"],
+ [t("Sınıf rehberleri","Class guides","Klassen-Guides"),classIndexPath(locale),"wow-forever-class-population-december-2026"],
  [t("Meslekler","Professions","Berufe"),article("wow-forever-professions-starter-guide"),"wow-forever-professions-starter-guide"],
  [t("Dungeon rehberleri","Dungeon guides","Dungeon-Guides"),view("dungeon-guides"),"wow-forever-dungeon-overview-guide"],
  [t("Raid rehberleri","Raid guides","Raid-Guides"),view("raid-guides"),"wow-forever-raid-loot-december-14-2026"],

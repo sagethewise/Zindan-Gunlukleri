@@ -15,7 +15,7 @@ Poisons, Rogue'a özgü bir üretim becerisidir ve primary meslek hakkını kull
 
 Bilgi kontrolü: 22 Aralık 2026. 1–300 rotası, tarif eşiklerinden hesaplandı.
 
-Spec'ine göre rotasyon, yetenek sırası ve stat öncelikleri için Everpath'teki [Rogue sayfasına](https://everpath.zindangunlukleri.com/classes/rogue) geç.
+Spec'ine göre rotasyon, yetenek sırası ve stat öncelikleri için [Rogue sayfasına](/oyun/hub/world-of-warcraft-forever/class/rogue) geç.
 
 ## Poisons nasıl açılır?
 
@@ -242,11 +242,11 @@ Silaha sürülmez; Blind yeteneğinin malzemesidir. Level 34'te 150 skill ile ö
 | Venom | 1 | Shank kullanınca 6 saniye zehir hasarı +%30, uygulama şansı +%20 |
 | Mutilate | 1 | Zehirli hedefe %50 fazla hasar; Venom gerektirir |
 
-Improved Poisons 5/5 iken bir uygulama ortalama iki kat fazla tetiklenme dayanır. Yeteneklerin hangi sırayla alınacağını ve rotasyonu Everpath'te bul:
+Improved Poisons 5/5 iken bir uygulama ortalama iki kat fazla tetiklenme dayanır. Yeteneklerin hangi sırayla alınacağını ve rotasyonu Rogue sayfalarında bul:
 
-- [Assassination Rogue](https://everpath.zindangunlukleri.com/classes/rogue/assassination): zehir odaklı spec
-- [Combat Rogue](https://everpath.zindangunlukleri.com/classes/rogue/combat)
-- [Subtlety Rogue](https://everpath.zindangunlukleri.com/classes/rogue/subtlety)
+- [Assassination Rogue](/oyun/hub/world-of-warcraft-forever/class/rogue/assassination): zehir odaklı spec
+- [Combat Rogue](/oyun/hub/world-of-warcraft-forever/class/rogue/combat)
+- [Subtlety Rogue](/oyun/hub/world-of-warcraft-forever/class/rogue/subtlety)
 
 ## Classic'ten farklar ve güncellemeler
 
@@ -276,4 +276,4 @@ Professions ekranını aç; Poisons orada ayrı bir sekmedir.
 
 Hayır. Lockpicking gibi bir sınıf becerisidir, iki primary mesleğini etkilemez.
 
-[Everpath Rogue](https://everpath.zindangunlukleri.com/classes/rogue) · [Lockpicking 1–300](/oyun/wow-forever-lockpicking-guide) · [Tüm meslek rehberleri](/oyun/wow-forever-professions-starter-guide) · [Legacy](/oyun/wow-forever-legacy-system-guide#legacy-calculator)
+[Rogue rehberleri](/oyun/hub/world-of-warcraft-forever/class/rogue) · [Lockpicking 1–300](/oyun/wow-forever-lockpicking-guide) · [Tüm meslek rehberleri](/oyun/wow-forever-professions-starter-guide) · [Legacy](/oyun/wow-forever-legacy-system-guide#legacy-calculator)

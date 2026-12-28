@@ -766,6 +766,7 @@ select:focus-visible{outline:2px solid var(--dd-focus,#d8ba7e);outline-offset:2p
 .dd-edition-shared-links a:hover{text-decoration:underline}
 .dd-dungeon-catalog .dd-dungeon-back{display:inline-flex;align-items:center;justify-content:flex-start;gap:8px;width:fit-content;max-width:100%;min-height:40px;margin:0 0 10px;padding:5px 2px;color:#e5c98d;font-size:12px;font-weight:650;text-align:left;text-decoration:none}
 .dd-dungeon-catalog .dd-dungeon-back svg{flex-shrink:0}
+.dd-dungeon-catalog .dd-dungeon-wings{display:inline-flex;align-items:center;min-height:40px;color:#e5c98d;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:4px}
 .dd-dungeon-catalog .dd-dungeon-back:hover span{text-decoration:underline}
 .dd-dungeon-catalog .dd-dungeon-back:focus-visible,.dd-edition-shared-links a:focus-visible{outline:2px solid #e5c98d;outline-offset:3px;border-radius:4px}
 

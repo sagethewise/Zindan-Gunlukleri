@@ -4,7 +4,7 @@ export const wailingCaverns:DungeonTactics={
  wings:[{wing:'Wailing Caverns',slug:'wailing-caverns',
   pull:['Mağarada yol karışır, birlikte yürüyün. Birisi uyurken yeni grup çekme; bu dungeon\'da en çok uyku yüzünden wipe olunur.','The paths are confusing, so stay together. Pull nothing while someone sleeps; sleep is the main cause of wipes here.','Die Wege sind verwirrend, also zusammenbleiben. Nichts ziehen, solange jemand schläft; Schlaf ist hier die Hauptursache für Wipes.'],
   trash:[
-   {name:'Druid of the Fang',kind:'healer',tip:['Her grupta ilk hedef. Önce uykuyu (Druid\'s Slumber), sonra Healing Touch\'ı kes.','First target in every pack. Interrupt Druid\'s Slumber first, then Healing Touch.','Erstes Ziel jeder Gruppe. Zuerst Druid\'s Slumber, dann Healing Touch unterbrechen.']},
+   {name:'Druid of the Fang',kind:'healer',tip:['Her grupta ilk hedef. Önce uykuyu (Druid\'s Slumber), sonra Healing Touch\'ı kes.','First target in every pack. Interrupt Druid\'s Slumber first, then Healing Touch.','Erstes Ziel jeder Gruppe. Zuerst Druid\'s Slumber, dann Heilende Berührung unterbrechen.']},
    {name:'Deviate Shambler',kind:'melee',tip:['Wild Regeneration ile kendini iyileştirir. Kes ya da dispel et.','Heals itself with Wild Regeneration. Interrupt or dispel it.','Heilt sich mit Wild Regeneration. Unterbrechen oder bannen.']},
    {name:'Deviate Dreadfang',kind:'melee',tip:['Terrify bir oyuncuyu kaçırır. Temiz alana geri çekip orada öldür.','Terrify makes one player run. Pull it back to clear ground and kill it there.','Terrify lässt einen Spieler fliehen. Auf geräumten Boden zurückziehen und dort töten.']},
    {name:'Deviate Ravager',kind:'melee',tip:['Thrash ile art arda vurur. Healer uyurken en tehlikelisi budur; druid\'lerden ayrı çek.','Hits several times with Thrash and is deadliest while the healer sleeps. Pull it apart from the druids.','Trifft mit Thrash mehrfach und ist am gefährlichsten, wenn der Heiler schläft. Getrennt von Druiden ziehen.']}
@@ -12,8 +12,8 @@ export const wailingCaverns:DungeonTactics={
  bosses:[
   boss('Lady Anacondra',
    null,
-   ['Thorns yüzünden melee de hasar alır; onları da izle.','Thorns also hurts your melee, so watch them too.','Thorns schadet auch den Nahkämpfern; sie mit beobachten.'],
-   ['Sleep ve Healing Touch için sıra belirleyin; önce Sleep.','Share out the interrupts for Sleep and Healing Touch, Sleep first.','Unterbrechungen für Sleep und Healing Touch aufteilen, Sleep zuerst.'],
+   ['Thorns yüzünden melee de hasar alır; onları da izle.','Thorns also hurts your melee, so watch them too.','Dornen schadet auch den Nahkämpfern; sie mit beobachten.'],
+   ['Sleep ve Healing Touch için sıra belirleyin; önce Sleep.','Share out the interrupts for Sleep and Healing Touch, Sleep first.','Unterbrechungen für Schlaf und Heilende Berührung aufteilen, Schlaf zuerst.'],
    null),
   boss('Lord Cobrahn',
    ['Yılana dönüşünce daha sert vurur ve zehirler; yılanlarını önceden topla.','He hits harder and poisons you in snake form. Gather his snakes early.','In Schlangengestalt trifft er härter und vergiftet. Seine Schlangen früh sammeln.'],
@@ -29,7 +29,7 @@ export const wailingCaverns:DungeonTactics={
    ['Yanındaki druid\'i de kendine çek.','Draw in the druid at his side as well.','Auch den Druiden an seiner Seite heranziehen.'],
    null,
    ['Yanındaki druid ölsün, sonra Pythas; ikisinin de uykusunu kes.','The druid beside him dies first, then Pythas; interrupt sleep from both.','Erst der Druide neben ihm, dann Pythas; bei beiden den Schlaf unterbrechen.'],
-   ['Thunderclap\'in dışından vur.','Attack from outside Thunderclap.','Von außerhalb des Thunderclap angreifen.']),
+   ['Thunderclap\'in dışından vur.','Attack from outside Thunderclap.','Von außerhalb des Donnerknalls angreifen.']),
   boss('Skum',
    null,
    null,
@@ -38,7 +38,7 @@ export const wailingCaverns:DungeonTactics={
   boss('Lord Serpentis',
    ['Verdan\'dan uzağa çek; ikisi birden gelirse grup dayanmaz.','Pull him away from Verdan; the group will not survive both.','Von Verdan wegziehen; beide zusammen übersteht die Gruppe nicht.'],
    null,
-   ['Önce uykuyu, elinde kalırsa Healing Touch\'ı kes.','Stop his sleep first and Healing Touch with what is left.','Zuerst seinen Schlaf stoppen, mit dem Rest Healing Touch.'],
+   ['Önce uykuyu, elinde kalırsa Healing Touch\'ı kes.','Stop his sleep first and Healing Touch with what is left.','Zuerst seinen Schlaf stoppen, mit dem Rest Heilende Berührung.'],
    null),
   boss('Verdan the Everliving',
    ['Grasping Vines seni yere düşürür; başlangıçta aggro\'yu sağlam kur.','Grasping Vines knocks you down, so build solid threat at the start.','Grasping Vines wirft euch um; am Anfang solide Bedrohung aufbauen.'],

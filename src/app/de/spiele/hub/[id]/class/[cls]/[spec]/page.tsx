@@ -1,5 +1,5 @@
-import ClassGuidePage,{classGuideMetadata,classGuideParams,type ClassGuideProps} from "@/components/ClassGuidePage";
+import {ClassPage,classMetadata,classGuideParams,type ClassPageProps} from "@/components/ClassPages";
 export const dynamicParams=false;
 export function generateStaticParams(){return classGuideParams()}
-export async function generateMetadata({params}:ClassGuideProps){const {id,cls,spec}=await params;return classGuideMetadata("de",id,cls,spec)}
-export default async function Page({params}:ClassGuideProps){const {id,cls,spec}=await params;return <ClassGuidePage locale="de" id={id} cls={cls} slug={spec}/>}
+export function generateMetadata(props:ClassPageProps){return classMetadata("de",props)}
+export default function Page(props:ClassPageProps){return <ClassPage locale="de" {...props}/>}

@@ -4,7 +4,7 @@ Poisons is a Rogue-only crafting skill and does not use a primary profession slo
 
 Information reviewed: December 22, 2026. The 1–300 route is calculated from recipe thresholds.
 
-For rotation, talent order and stat priorities by specialization, visit the [Rogue page on Everpath](https://everpath.zindangunlukleri.com/classes/rogue).
+For rotation, talent order and stat priorities by specialization, visit the [Rogue page](/en/games/hub/world-of-warcraft-forever/class/rogue).
 
 ## How to unlock Poisons
 
@@ -231,11 +231,11 @@ This does not go on a weapon; it is the reagent for Blind. You learn it at level
 | Venom | 1 | After Shank, +30% poison damage and +20% chance to apply for 6 seconds |
 | Mutilate | 1 | 50% more damage to poisoned targets; requires Venom |
 
-With Improved Poisons at 5/5, one application lasts for twice as many triggers on average. Find the talent order and rotation on Everpath:
+With Improved Poisons at 5/5, one application lasts for twice as many triggers on average. Find the talent order and rotation on the Rogue pages:
 
-- [Assassination Rogue](https://everpath.zindangunlukleri.com/classes/rogue/assassination): the poison specialization
-- [Combat Rogue](https://everpath.zindangunlukleri.com/classes/rogue/combat)
-- [Subtlety Rogue](https://everpath.zindangunlukleri.com/classes/rogue/subtlety)
+- [Assassination Rogue](/en/games/hub/world-of-warcraft-forever/class/rogue/assassination): the poison specialization
+- [Combat Rogue](/en/games/hub/world-of-warcraft-forever/class/rogue/combat)
+- [Subtlety Rogue](/en/games/hub/world-of-warcraft-forever/class/rogue/subtlety)
 
 ## Changes from Classic and updates
 
@@ -265,4 +265,4 @@ Not at the moment. They have been bind-on-pickup since November 25, so you need 
 
 No. Like Lockpicking, it is a class skill and does not affect your two primary professions.
 
-[Everpath Rogue](https://everpath.zindangunlukleri.com/classes/rogue) · [Lockpicking 1–300](/en/games/wow-forever-lockpicking-guide) · [All profession guides](/en/games/wow-forever-professions-starter-guide) · [Legacy](/en/games/wow-forever-legacy-system-guide#legacy-calculator)
+[Rogue guides](/en/games/hub/world-of-warcraft-forever/class/rogue) · [Lockpicking 1–300](/en/games/wow-forever-lockpicking-guide) · [All profession guides](/en/games/wow-forever-professions-starter-guide) · [Legacy](/en/games/wow-forever-legacy-system-guide#legacy-calculator)
