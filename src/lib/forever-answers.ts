@@ -26,9 +26,9 @@ export function foreverAnswers(data:Snapshot["data"],locale:Locale):{question:st
  if(horde&&alliance){
   const even=Math.abs(horde.share-alliance.share)<0.02,lead=horde.share>=alliance.share?horde:alliance,other=lead===horde?alliance:horde;
   out.push({question:t("Horde mu Alliance mı daha kalabalık?","Are there more Horde or Alliance players?","Gibt es mehr Horde oder Allianz?"),
-   answer:t(`${named(lead)} önde, karşı tarafın payı ${pct(other.share)}. ${even?"Fark iki puandan az, yani iki taraf neredeyse eşit.":"Bu, bütün realm’lerin ortalamasıdır."} Tek bir realm’de denge çok farklı olabilir.`,
-    `${named(lead)} is ahead, and the other side has ${pct(other.share)}. ${even?"The gap is under two points, so the factions are almost even.":"This is the average across all realms."} A single realm can look very different.`,
-    `Vorn liegt ${named(lead)}, die Gegenseite kommt auf ${pct(other.share)}. ${even?"Der Abstand beträgt weniger als zwei Prozentpunkte, beide Seiten sind also fast gleich stark.":"Das ist der Durchschnitt aller Realms."} Auf einem einzelnen Realm kann es ganz anders aussehen.`)});
+   answer:t(`${named(lead)} önde, karşı tarafın payı ${pct(other.share)}. ${even?"Fark iki puandan az, yani iki taraf neredeyse eşit.":"Bu oran yalnızca veri gönderen eklenti kullanıcılarının gördüğü karakterleri sayar. Çoğu Horde ya da Alliance tarafında oynuyorsa sonuç o tarafa kayar."} Tek bir realm’de denge çok farklı olabilir.`,
+    `${named(lead)} is ahead, and the other side has ${pct(other.share)}. ${even?"The gap is under two points, so the factions are almost even.":"The share only counts characters seen by the addon users who send data. If most of them play on one side, the result leans that way."} A single realm can look very different.`,
+    `Vorn liegt ${named(lead)}, die Gegenseite kommt auf ${pct(other.share)}. ${even?"Der Abstand beträgt weniger als zwei Prozentpunkte, beide Seiten sind also fast gleich stark.":"Gezählt werden nur Charaktere, die den beitragenden Addon-Nutzern begegnet sind. Spielen die meisten von ihnen auf einer Seite, verschiebt sich das Ergebnis dorthin."} Auf einem einzelnen Realm kann es ganz anders aussehen.`)});
  }
  if(cap)out.push({question:t("Oyuncuların ne kadarı level 60?","How many players are level 60?","Wie viele Spieler sind Stufe 60?"),
   answer:t(`Örneklemdeki karakterlerin ${pct(cap.share)} kadarı level 60. Bu oran karakterleri sayar, oyuncuları değil: Yeni açılan her yan karakter oranı aşağı çeker.`,
