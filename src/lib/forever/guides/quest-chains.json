@@ -1,0 +1,295 @@
+{
+ "saved": "2026-12-28",
+ "quests": {
+  "2769": {
+   "name": "The Brassbolts Brothers",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Klockmort Spannerspan",
+   "zone": "Ironforge",
+   "x": 68.3,
+   "y": 46.2
+  },
+  "2770": {
+   "name": "Gahz'rilla",
+   "side": "Both",
+   "level": 40,
+   "npc": "Wizzle Brassbolts",
+   "zone": "Thousand Needles",
+   "x": 78.1,
+   "y": 77.1
+  },
+  "2864": {
+   "name": "Tran'rek",
+   "side": "Both",
+   "level": 40,
+   "npc": "Krazek",
+   "zone": "Stranglethorn Vale",
+   "x": 27,
+   "y": 77.2
+  },
+  "2865": {
+   "name": "Scarab Shells",
+   "side": "Both",
+   "level": 40,
+   "npc": "Tran'rek",
+   "zone": "Tanaris",
+   "x": 51.6,
+   "y": 26.8
+  },
+  "2861": {
+   "name": "Tabetha's Task",
+   "side": "Both",
+   "level": 40,
+   "npc": "Bink",
+   "zone": "Ironforge",
+   "x": 26.9,
+   "y": 8.4
+  },
+  "2846": {
+   "name": "Tiara of the Deep",
+   "side": "Both",
+   "level": 40,
+   "npc": "Tabetha",
+   "zone": "Dustwallow Marsh",
+   "x": 46,
+   "y": 57.1
+  },
+  "3520": {
+   "name": "Screecher Spirits",
+   "side": "Both",
+   "level": 40,
+   "npc": "Yeh'kinya",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 22.4
+  },
+  "3527": {
+   "name": "The Prophecy of Mosh'aru",
+   "side": "Both",
+   "level": 40,
+   "npc": "Yeh'kinya",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 22.4
+  },
+  "4787": {
+   "name": "The Ancient Egg",
+   "side": "Both",
+   "level": 40,
+   "npc": "Yeh'kinya",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 22.4
+  },
+  "3528": {
+   "name": "The God Hakkar",
+   "side": "Both",
+   "level": 40,
+   "npc": "Yeh'kinya",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 22.4
+  },
+  "5065": {
+   "name": "The Lost Tablets of Mosh'aru",
+   "side": "Both",
+   "level": 40,
+   "npc": "Prospector Ironboot",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 24
+  },
+  "4788": {
+   "name": "The Final Tablets",
+   "side": "Both",
+   "level": 40,
+   "npc": "Prospector Ironboot",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 24
+  },
+  "8181": {
+   "name": "Confront Yeh'kinya",
+   "side": "Both",
+   "level": 40,
+   "npc": "Prospector Ironboot",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 24
+  },
+  "8182": {
+   "name": "The Hand of Rastakhan",
+   "side": "Both",
+   "level": 40,
+   "npc": "Prospector Ironboot",
+   "zone": "Tanaris",
+   "x": 66.9,
+   "y": 24
+  },
+  "2988": {
+   "name": "Witherbark Cages",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Gryphon Master Talonaxe",
+   "zone": "The Hinterlands",
+   "x": 9.8,
+   "y": 44.5
+  },
+  "2989": {
+   "name": "The Altar of Zul",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Gryphon Master Talonaxe",
+   "zone": "The Hinterlands",
+   "x": 9.8,
+   "y": 44.5
+  },
+  "2990": {
+   "name": "Thadius Grimshade",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Gryphon Master Talonaxe",
+   "zone": "The Hinterlands",
+   "x": 9.8,
+   "y": 44.5
+  },
+  "2991": {
+   "name": "Nekrum's Medallion",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Thadius Grimshade",
+   "zone": "Blasted Lands",
+   "x": 67,
+   "y": 19.4
+  },
+  "2992": {
+   "name": "The Divination",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Thadius Grimshade",
+   "zone": "Blasted Lands",
+   "x": 67,
+   "y": 19.4
+  },
+  "2993": {
+   "name": "Return to the Hinterlands",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Thadius Grimshade",
+   "zone": "Blasted Lands",
+   "x": 67,
+   "y": 19.4
+  },
+  "2994": {
+   "name": "Saving Sharpbeak",
+   "side": "Alliance",
+   "level": 40,
+   "npc": "Gryphon Master Talonaxe",
+   "zone": "The Hinterlands",
+   "x": 9.8,
+   "y": 44.5
+  },
+  "2933": {
+   "name": "Venom Bottles",
+   "side": "Horde",
+   "level": 40,
+   "npc": "Venom Bottle",
+   "zone": "The Hinterlands",
+   "x": 23,
+   "y": 57.7
+  },
+  "2934": {
+   "name": "Undamaged Venom Sac",
+   "side": "Horde",
+   "level": 40,
+   "npc": "Apothecary Lydon",
+   "zone": "Hillsbrad Foothills",
+   "x": 61.5,
+   "y": 19.2
+  },
+  "2935": {
+   "name": "Consult Master Gadrin",
+   "side": "Horde",
+   "level": 40,
+   "npc": "Apothecary Lydon",
+   "zone": "Hillsbrad Foothills",
+   "x": 61.5,
+   "y": 19.2
+  },
+  "2936": {
+   "name": "The Spider God",
+   "side": "Horde",
+   "level": 40,
+   "npc": "Master Gadrin",
+   "zone": "Durotar",
+   "x": 55.9,
+   "y": 74.7
+  },
+  "2937": {
+   "name": "Summoning Shadra",
+   "side": "Horde",
+   "level": 40,
+   "npc": "Master Gadrin",
+   "zone": "Durotar",
+   "x": 55.9,
+   "y": 74.7
+  },
+  "2938": {
+   "name": "Venom to the Undercity",
+   "side": "Horde",
+   "level": 40,
+   "npc": "Apothecary Lydon",
+   "zone": "Hillsbrad Foothills",
+   "x": 61.5,
+   "y": 19.2
+  }
+ },
+ "classicLinks": [
+  5065,
+  8182
+ ],
+ "chains": {
+  "zulfarrak": {
+   "2770": [
+    2769,
+    2770
+   ],
+   "2865": [
+    2864,
+    2865
+   ],
+   "2846": [
+    2861,
+    2846
+   ],
+   "3527": [
+    3520,
+    3527,
+    4787,
+    3528,
+    5065,
+    4788,
+    8181,
+    8182
+   ],
+   "2991": [
+    2988,
+    2989,
+    2990,
+    2991,
+    2992,
+    2993,
+    2994
+   ],
+   "2936": [
+    2933,
+    2934,
+    2935,
+    2936,
+    2937,
+    2938
+   ]
+  }
+ }
+}
