@@ -89,7 +89,19 @@
 .hp-detail #articles .wing-list p{display:flex;gap:7px;margin-top:6px;font-size:14px;color:var(--ig-muted)}.wing-list p svg{flex:none;margin-top:4px}
 @media(min-width:900px){.hp-detail #articles .wing-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cg-topics{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px}.cg-topics a{min-height:36px;display:inline-flex;align-items:center;color:#e8edf2;font-weight:600;text-decoration:underline;text-decoration-color:#ffffff40;text-underline-offset:5px}.cg-topics a[aria-current]{color:var(--cg);text-decoration-color:var(--cg)}
-.cg-index nav{display:flex;flex-wrap:wrap;gap:4px 16px}.hp-detail #articles .cg-page .cg-index h2{margin:0}
+/* Class list: one card per class in its own colour, the picture on the left, the roles beside it */
+.hp-detail #articles .cg-cards{display:grid;gap:16px;margin:0;padding:0;list-style:none}
+.hp-detail #articles .cg-cards>li{position:relative;display:grid;grid-template-columns:116px minmax(0,1fr);margin:0;min-width:0;overflow:hidden;border-radius:16px;border:1px solid color-mix(in srgb,var(--cc) 38%,transparent);background:linear-gradient(100deg,color-mix(in srgb,var(--cc) 40%,#101a22),color-mix(in srgb,var(--cc) 13%,#101a22) 72%);box-shadow:inset 0 1px 0 #ffffff24,0 8px 24px #00000038;transition:border-color .15s,transform .15s}
+.hp-detail #articles .cg-cards>li:is(:hover,:focus-within){border-color:var(--cc)}
+.cg-cards img{width:100%;height:100%;min-height:172px;object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,#000 72%,transparent);mask-image:linear-gradient(90deg,#000 72%,transparent)}
+.cg-cards>li>div{display:grid;align-content:center;gap:10px;padding:16px 16px 16px 12px;min-width:0}
+.hp-detail #articles .cg-page .cg-cards h2{margin:0;font-size:24px;line-height:1.2}.cg-cards h2 a{color:color-mix(in srgb,var(--cc) 72%,#fff);text-decoration:none}.cg-cards h2 a:after{content:"";position:absolute;inset:0}
+.cg-cards nav{display:grid;gap:4px 16px}.hp-detail #articles .cg-cards nav a{position:relative;z-index:1;display:flex;align-items:center;gap:10px;min-height:40px;color:#f3eee6;font-size:16px;font-weight:600;line-height:1.25;text-decoration:none}.hp-detail #articles .cg-cards nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.cg-cards nav i{flex:none;width:36px;height:36px;border-radius:8px;background:url(/images/wow-classes/spec-icons.webp) 0 0/auto 36px no-repeat;box-shadow:0 0 0 1px #00000073}
+@media(min-width:560px){.hp-detail #articles .cg-cards>li{grid-template-columns:200px minmax(0,1fr)}.cg-cards img{min-height:200px}.cg-cards>li>div{padding:20px}}
+@media(min-width:900px){.hp-detail #articles .cg-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1180px){.cg-cards nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.hp-detail #articles .cg-cards>li{transition:none}}
 .cg-rows{margin:0;padding:0;list-style:none}.cg-rows li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-block:10px;border-top:1px solid #ffffff1f}.cg-rows li>span{color:var(--ig-muted);font-size:14px;text-align:right}
 .cg-split{display:grid;gap:28px 36px}@media(min-width:900px){.cg-split{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .hp-detail #articles .cg-page [data-side=A]>:is(h3,h4){color:#8fbdf0}.hp-detail #articles .cg-page [data-side=H]>:is(h3,h4){color:#f0938a}

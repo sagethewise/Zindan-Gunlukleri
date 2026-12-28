@@ -77,3 +77,12 @@ test('header panels lead to existing hubs and realms',()=>{
   for(const w of pairs)assert.ok(worlds.includes(w.id+'/'+w.world),w.world);for(const c of categories)assert.ok(worlds.includes(c.id),c.id);
  }
 });
+
+test("every class card has its picture and the icon strip covers all specializations",()=>{
+ const {existsSync,readFileSync}=require("node:fs"),{join}=require("node:path"),dir=join(__dirname,"..","public","images","wow-classes");
+ const {classGuides}=load("class-pages");
+ for(const cls of Object.keys(classGuides))assert.ok(existsSync(join(dir,cls+".webp")),cls);
+ // Simple lossy WebP: width and height are 14-bit values after the start code.
+ const strip=readFileSync(join(dir,"spec-icons.webp")),at=strip.indexOf(Buffer.from([0x9d,0x01,0x2a]))+3;
+ assert.deepEqual([strip.readUInt16LE(at)&0x3fff,strip.readUInt16LE(at+2)&0x3fff],[64*Object.values(classGuides).flatMap(c=>c.specs).length,64]);
+});

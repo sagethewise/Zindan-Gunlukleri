@@ -1,5 +1,7 @@
 import type {Metadata} from "next";
+import Image from "next/image";
 import Link from "next/link";
+import type {CSSProperties} from "react";
 import {notFound} from "next/navigation";
 import type {Locale} from "@/lib/i18n";
 import {findHub} from "@/lib/game-hubs";
@@ -46,10 +48,15 @@ function Name({name,locale,id}:{name:string;locale:Locale;id?:number}){
 }
 const newLabel=(locale:Locale)=>text(locale)("Forever’a yeni","New in Forever","Neu in Forever");
 
+/** Order of the icons in spec-icons.webp, one signature ability per specialization. */
+const specIcons=Object.entries(classGuides).flatMap(([cls,c])=>c.specs.map(s=>cls+"/"+s.slug));
 function ClassIndex({locale}:{locale:Locale}){
- const t=text(locale),local=pick(locale),seo=classSeo(locale)!;
+ const t=text(locale),seo=classSeo(locale)!;
  return <ClassShell locale={locale} title={seo.name} summary={t("Oynadığın sınıfı ve rolü seç. Her rolün rotation’ı, stat önceliği ve talent sırası kendi sayfasında.","Choose your class and role. Every role has its rotation, stat priority and talent order on its own page.","Wählt eure Klasse und Rolle. Rotation, Attributpriorität und Talentreihenfolge stehen für jede Rolle auf einer eigenen Seite.")}>
- <ul className="wing-list cg-index">{Object.entries(classGuides).map(([cls,c])=><li key={cls} style={{borderColor:c.color}}><h2><Link href={classPath(locale,cls)}>{wowName(c.name,locale)}</Link></h2><p>{local(classSides[cls].pros[0])}.</p><nav aria-label={wowName(c.name,locale)}>{c.specs.map(s=><Link key={s.slug} href={classGuidePath(locale,cls,s.slug)}>{treeName(s.name,locale)}</Link>)}</nav></li>)}</ul>
+ <ul className="cg-cards">{Object.entries(classGuides).map(([cls,c],i)=><li key={cls} style={{"--cc":c.color} as CSSProperties}>
+  <Image src={`/images/wow-classes/${cls}.webp`} alt="" width={440} height={440} unoptimized priority={i<4}/>
+  <div><h2><Link href={classPath(locale,cls)}>{wowName(c.name,locale)}</Link></h2><nav aria-label={wowName(c.name,locale)}>{c.specs.map(s=><Link key={s.slug} href={classGuidePath(locale,cls,s.slug)}><i aria-hidden="true" style={{backgroundPositionX:`calc(${specIcons.indexOf(cls+"/"+s.slug)} * -36px)`}}/>{treeName(s.name,locale)}</Link>)}</nav></div></li>)}</ul>
+ <p className="fg-note">{t("Sınıf çizimleri ve simgeler: ","Class art and icons: ","Klassenbilder und Symbole: ")}<a href="https://worldofwarcraft.blizzard.com/en-us/game/classes">Blizzard Entertainment</a></p>
  </ClassShell>;
 }
 
