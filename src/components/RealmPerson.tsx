@@ -19,7 +19,7 @@ export default function RealmPerson({world,locale,rows,slug,hub}:{world:string;l
  const person=characters(world,locale).find(p=>p.slug===slug);
  const sheet=sheetProfile(world,slug);
  const depth=characterDepth(world,slug,locale);
- if(sheet&&hasSheetDetails(world,slug,locale)){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} locale={locale} related={rows.filter(r=>ids.includes(r.slug))} legacy={person?[person.body,person.more]:[]}>{depth&&<><CharacterIntro depth={depth} locale={locale}/><Spoiler locale={locale} label={t("Hikâyedeki yolu","Path through the story","Weg durch die Geschichte")}><CharacterStory depth={depth} locale={locale}/></Spoiler></>}</CharacterSheetReader>;}
+ if(sheet&&hasSheetDetails(world,slug,locale)){const ids=[...(person?.links??[]),...(person?.read??[])];return <CharacterSheetReader world={world} slug={slug} hub={hub} locale={locale} related={rows.filter(r=>ids.includes(r.slug))} legacy={!person?[]:depth?[person.body]:[person.body,person.more]}>{depth&&<><CharacterIntro depth={depth} locale={locale}/><Spoiler locale={locale} label={t("Hikâyedeki yolu","Path through the story","Weg durch die Geschichte")}><CharacterStory depth={depth} locale={locale}/></Spoiler></>}</CharacterSheetReader>;}
  if(!person)return null;
  const find=(ids:string[])=>ids.flatMap(id=>rows.filter(r=>r.slug===id));
  const protect=isSpoiler(hub+"/"+slug);

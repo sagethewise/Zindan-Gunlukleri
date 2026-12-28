@@ -334,7 +334,7 @@
       "slug": "character-charmy",
       "title": "Charmy Pappitson",
       "group": "Schwarzer Stier",
-      "affiliation": "Schwarzer Stier · Mensch und Zwerg · Baumwoll- und Speisemagie",
+      "affiliation": "Schwarzer Stier · Baumwollmagie",
       "body": "Die kleine, fröhliche Charmy isst ständig.",
       "more": "Ihre Gerichte füllen die Manavorräte des Ordens rasch wieder auf. Als ihr zwergisches Erbe erwacht, kann sie feindliche Zauber verschlingen und in eigenes Mana umwandeln."
     },
@@ -574,9 +574,9 @@
       "slug": "character-patry",
       "title": "Patry / Patolli",
       "group": "Elfen und legendäre Gestalten",
-      "affiliation": "Elfen und legendäre Gestalten · Elf · Lichtmagie",
-      "body": "Der junge Elf erwacht in William Vangeances Körper und gründet das Kalte Auge der weißen Nacht, um sich an der Menschheit zu rächen.",
-      "more": "Als er die Wahrheit erfährt, kämpft er zur Wiedergutmachung auf der Seite der Lebenden."
+      "affiliation": "Elfen und legendäre Gestalten · Auge der Mitternachtssonne · Lichtmagie",
+      "body": "Der Anführer des Auges der Mitternachtssonne, bei seinen Anhängern als Licht bekannt.",
+      "more": "Ein Elf, der in William Vangeances Körper erwacht ist und sich an der Menschheit rächen will. Als er die Wahrheit erfährt, kämpft er zur Wiedergutmachung auf der Seite der Lebenden."
     },
     {
       "slug": "character-ucuncu-goz",

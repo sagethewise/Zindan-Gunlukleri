@@ -1,62 +1,157 @@
-WoW Forever’s first raid season is worth watching for profession players too. **The game's client data** lists 72 craftable Tier 1 pieces and 28 additional high-level crafts as separate groups. These records can support planning, but do not prove that every recipe can already be learned in game.
+In WoW Forever you can craft the **shoulder, hand, leg and foot** pieces of the Tier 1 sets. Crafted pieces count towards the set bonus, can be sold until worn, and all need Malleable Essence of Nature. This guide covers who sells the recipes, the exact materials and which piece to make first.
 
-Information checked: **1 December 2026**. We distinguish client records, reported developer information and our own suggestions below.
+## At a glance
 
-## How are the crafts divided between professions?
+- **Professions:** Tailoring makes cloth, Leatherworking makes leather and mail, Blacksmithing makes plate. All need 300 skill.
+- **Recipes:** sold by Aisarra Nightmeadow in Mount Hyjal, for Malleable Essence of Nature instead of gold.
+- **Reputation:** the leg recipe needs Friendly with the Guardians of Hyjal. The other three need a higher standing.
+- **Wearing limit:** one crafted set piece at a time, or two with the Rousing Seed Pod.
+- **First target:** legs. They need the lowest reputation, and no boss is known to drop the leg piece yet.
 
-The 72 Tier 1 pieces and 28 additional crafts break down as follows:
+Information checked on December 28, 2026.
 
-| Profession | Craftable Tier 1 | Other crafts |
-| --- | ---: | ---: |
-| Leatherworking | 36 | 7 |
-| Blacksmithing | 20 | 7 |
-| Tailoring | 16 | 6 |
-| Enchanting | — | 6 |
-| Engineering | — | 2 |
-| **Total** | **72** | **28** |
+## Which profession makes which set?
 
-A total of 100 records does not mean 100 new Epic items are currently obtainable. There are Rare exceptions among the additional crafts; record counts should not be treated as counts of available rewards.
+| Profession | Classes | Sets |
+| --- | --- | --- |
+| **Tailoring** | Mage, Warlock, Priest | Manaflare, Demonheart, Conviction |
+| **Leatherworking** | Rogue, Druid, Hunter, Shaman | Grimstitch, Grovekeeper, Wildstalker, Spiritcaller |
+| **Blacksmithing** | Paladin, Warrior | Justice, Glory |
 
-## Why does Malleable Essence of Nature matter?
+There are 18 role sets and 72 recipes: 36 for Leatherworking, 20 for Blacksmithing and 16 for Tailoring. Helm and chest cannot be crafted; they only come from raid tokens.
 
-Many recipes use **Malleable Essence of Nature**. Its item description identifies disenchanting gear from Hyjal Summit or Barrow Deeps as its source.
+| Slot | Craftable? | From raids? |
+| --- | --- | --- |
+| Head | No | Yes, Onyxia |
+| Shoulders | Yes | Yes, Kathris the Haunted |
+| Chest | No | Yes, The Wild King |
+| Hands | Yes | A token exists, but its boss is unknown |
+| Legs | Yes | A token exists, but its boss is unknown |
+| Feet | Yes | Yes, Tracker Stillwind |
 
-Not every additional craft requires it. **Felblood Soul Bag** and **SAF-T Ultra Precision Scope**, for example, have no essence requirement. Check your chosen recipe before building a shopping list around a general assumption.
+## Where do you get the recipes?
 
-## Recipe example: Grovekeeper Trousers
+Aisarra Nightmeadow stands in the Summit of Eternity camp in Mount Hyjal, next to the reputation vendor Rhylin Stonethorn (70.6, 51.2).
 
-The current recipe record in the client data shows a requirement of Leatherworking 300 and a **Sewing Machine**:
+| Recipe | Price | Reputation |
+| --- | --- | --- |
+| Legs | 8 Malleable Essence of Nature | Guardians of Hyjal, Friendly and the quest Friendly Advice |
+| Shoulders, hands, feet | 6 Malleable Essence of Nature each | Higher than Friendly; exact standing not confirmed |
 
-| Material | Quantity |
-| --- | ---: |
-| Malleable Essence of Nature | 5 |
-| Cured Rugged Hide | 4 |
-| Fel Leather | 24 |
-| Rune Thread | 8 |
+Recipes bind to you when you buy them, so do not pick the wrong role. The tank, healer and DPS sets of one class are separate recipes. The [Reputation guide](/en/games/wow-forever-reputation-starter-guide) shows how to raise your standing.
 
-The teaching item is **Pattern: Grovekeeper Trousers**. Knowing that a pattern teaches it does not tell us who sells the pattern or which enemy drops it. This example uses client build **1.60.1.71139**, extracted on December 1.
+## How do you get Malleable Essence of Nature?
 
-## What remains uncertain about access and set bonuses?
+By disenchanting items that drop in Hyjal Summit and Barrow Deeps, so your raid needs an enchanter. Three details matter:
 
-These sources do not yet settle whether recipes come from trainers, vendors, drops or reputation, or when they become available. A vendor offering one during beta does not establish that the same NPC sells it in the live game.
+- **Items from Onyxia’s Lair give no essence.**
+- **Since the [December 11 hotfix](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026), disenchanting a crafted raid piece gives none either.** It used to be a way to get some of the material back.
+- Crafting is not the only cost, because the recipes are paid in essence too. The four recipes of a set cost 26 and its four pieces 14. A crafter who starts from nothing needs 40.
 
-Blizzard reportedly confirmed that the crafted pieces’ visible stats were intentional, while their **set bonuses are placeholders** due to be updated. This is a developer response relayed second-hand, rather than a separate official patch note.
+For a guild, the cheapest way is to have a single crafter buy each recipe.
 
-Although the [December 9 raid opening](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement) is confirmed, it does not establish the same release date for every crafting recipe.
+## Exact materials for the set pieces
 
-## Our preparation suggestions for crafters
+### Tailoring set pieces
 
-1. Choose a piece you actually want to use.
-2. Verify how to learn its recipe and which crafting station it needs.
-3. Subtract materials you own to calculate the missing quantities.
-4. Compare **unit prices** alongside total listing prices at the Auction House.
-5. Read the current in-game tooltip before making a final decision.
+- **Shoulders, hands, feet (each)**: 3 Malleable Essence of Nature, 2 Mooncloth, 16 Bolt of Runecloth, 8 Rune Thread
+- **Legs**: 5 Malleable Essence of Nature, 3 Mooncloth, 22 Bolt of Runecloth, 8 Rune Thread
 
-This is not a prediction of guaranteed profit or rising prices. Budgeting for equipment you intend to use is a more predictable starting point than stockpiling for recipes whose availability is uncertain.
+### Leatherworking set pieces
 
-For roleplaying groups, commissions, material suppliers and artisan roles could make enjoyable projects. That is our play suggestion. You can continue researching existing professions through [Everpath](https://everpath.zindangunlukleri.com/); we are not claiming that the unresolved acquisition details in this article are verified there.
+- **Shoulders, hands, feet (each)**: 3 Malleable Essence of Nature, 2 Cured Rugged Hide, 18 Fel Leather, 8 Rune Thread
+- **Legs**: 5 Malleable Essence of Nature, 4 Cured Rugged Hide, 24 Fel Leather, 8 Rune Thread
 
-## Sources
+### Blacksmithing set pieces
 
-- [Blizzard: Raid opening](https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement)
-- [Cover artwork: Blizzard](https://news.blizzard.com/en-us/article/24301145/world-of-warcraft-at-blizzcon-2026-news-round-up)
+- **Shoulders, hands, feet (each)**: 3 Malleable Essence of Nature, 2 Arcanite Bar, 12 Heavy Thorium Bar, 1 Elemental Flux
+- **Legs**: 5 Malleable Essence of Nature, 4 Arcanite Bar, 18 Heavy Thorium Bar, 1 Elemental Flux
+
+Every set within a profession uses the same materials. Grovekeeper Trousers, for example, cost exactly the same as any other leather or mail legs.
+
+## How many crafted pieces can you wear?
+
+**One** by default. The Rousing Seed Pod, sold by Rhylin Stonethorn for 10 gold, raises the limit to **two**. It needs level 60 and Revered with the Guardians of Hyjal.
+
+One crafted piece and one token piece already give the two-piece bonus. Bonuses come at 2, 3, 4 and 5 pieces. Crafted pieces are slightly weaker than raid pieces, so use them to fill a slot you are missing.
+
+## The 28 raid recipes outside the sets
+
+Most of these are epic weapons, armor and class items. Their materials appear in the game’s own data, but **nobody knows yet where the recipes come from**. Collect materials if you like, but do not set gold aside for a recipe.
+
+### Blacksmithing
+
+| Item | Essence | Other materials |
+| --- | --- | --- |
+| Forest Defender’s Axe | 4 | 1 Legionite Bar, 20 Heavy Thorium Bar |
+| Azerothium Legplates | 3 | 1 Legionite Bar, 18 Heavy Thorium Bar |
+| Greenhammer | 2 | 1 Legionite Bar, 16 Heavy Thorium Bar |
+| Ironwood Blade | 2 | 1 Legionite Bar, 14 Heavy Thorium Bar |
+| Heavy Thorium Gauntlets | 2 | 1 Legionite Bar, 14 Heavy Thorium Bar |
+| Depleted Thorium Sabatons | 2 | 1 Legionite Bar, 12 Heavy Thorium Bar |
+| Evergreen Shield | 2 | 1 Legionite Bar, 10 Heavy Thorium Bar |
+
+### Leatherworking
+
+| Item | Essence | Other materials |
+| --- | --- | --- |
+| Outlaw’s Collar | 3 | 2 Fel Hide, 22 Fel Leather |
+| Elderwild Pants | 3 | 2 Fel Hide, 18 Fel Leather |
+| Elderwild Waistcord | 2 | 1 Fel Hide, 12 Fel Leather |
+| Eternity Pauldrons | 2 | 1 Fel Hide, 12 Fel Leather |
+| Mourning Handguards | 2 | 1 Fel Hide, 12 Fel Leather |
+| Tranquil Wristguards | 1 | 1 Fel Hide, 10 Fel Leather |
+| Wild Leather Armor Kit | 0 | 22 Fel Leather, 3 Rune Thread |
+
+### Tailoring
+
+| Item | Essence | Other materials |
+| --- | --- | --- |
+| Robes of Fiery Devastation | 3 | 3 Mooncloth, 9 Bolt of Runecloth |
+| Mana-infused Cord | 2 | 2 Mooncloth, 7 Bolt of Runecloth |
+| Rime-encrusted Boots | 2 | 2 Mooncloth, 7 Bolt of Runecloth |
+| Fel Cape | 1 | 1 Mooncloth, 5 Bolt of Runecloth |
+| Cloak of Earth and Sky | 1 | 1 Mooncloth, 5 Bolt of Runecloth |
+| Felblood Soul Bag | 0 | 8 Felcloth, 6 Bolt of Runecloth |
+
+### Enchanting
+
+| Item | Essence | Other materials |
+| --- | --- | --- |
+| Torch of Light | 2 | 1 Nexus Crystal, 6 Large Brilliant Shard, 5 Lesser Eternal Essence |
+| Idol of the Ursine Twins, Idol of Swiftness, Libram of Infusion, Steadfast Libram, Totem of Urgency | 1 | 1 Nexus Crystal, 2 Greater Eternal Essence, 12 Illusion Dust |
+
+### Engineering
+
+| Item | Essence | Other materials |
+| --- | --- | --- |
+| Hyper Deluxe Sniper Rifle Mk XVII | 4 | 2 Legionite Bar, 10 Heavy Thorium Bar, 1 Azerothian Diamond |
+| SAF-T Ultra Precision Scope | 0 | 1 Legionite Bar, 12 Heavy Thorium Bar |
+
+## Craft it or buy it?
+
+- **You have 300 skill and raid:** get the leg recipe first. After your own piece you can craft for others.
+- **You have no profession:** the pieces do not bind until worn, so check the Auction House and compare the price with the cost of the materials.
+- **You are not at 300 yet:** finish that first. Routes: [Tailoring](/en/games/wow-forever-tailoring-guide), [Leatherworking](/en/games/wow-forever-leatherworking-guide), [Blacksmithing](/en/games/wow-forever-blacksmithing-guide), [Enchanting](/en/games/wow-forever-enchanting-guide), [Engineering](/en/games/wow-forever-engineering-guide).
+
+Prices differ from realm to realm. Be careful with any calculation that promises a certain profit.
+
+## Frequently asked questions
+
+### Does the Felblood Soul Bag need essence?
+
+No. It takes 8 Felcloth and 6 Bolts of Runecloth. Do not plan on disenchanting the bag for essence either.
+
+### Do crafted pieces give set bonuses?
+
+Yes, they count together with raid pieces. The limit is how many crafted pieces you can wear at once.
+
+### Can you sell crafted Tier 1?
+
+Yes. The piece binds only when worn. The recipes bind when bought and cannot be sold.
+
+### Will there be recipes for helm and chest?
+
+There are none in the game data at the moment.
+
+[Profession choice guide](/en/games/wow-forever-professions-starter-guide) · [Everpath](https://everpath.zindangunlukleri.com/)

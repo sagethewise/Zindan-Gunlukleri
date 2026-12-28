@@ -3,7 +3,7 @@ import type {Locale} from "./i18n";
 const pick=(locale:Locale,tr:string,en:string,de:string)=>({tr,en,de})[locale];
 type Seo={title:string;description:string};
 
-/** Characters readers look for most get their own wording. */
+/** Pages readers look for most get their own wording. */
 const featured:Record<string,Record<Locale,Seo>>={
  "dune/spice":{
   tr:{title:"Dune’daki baharat (melanj) nedir, ne işe yarar?",description:"Melanj ömrü uzatır, gözleri maviye boyar ve uzay yolculuğunu mümkün kılar. Nasıl oluşur, nasıl toplanır, neden bu kadar değerli? Kitap ve film farklarıyla."},
@@ -43,6 +43,51 @@ const featured:Record<string,Record<Locale,Seo>>={
   tr:{title:"Yuno kimdir? Black Clover’daki büyüsü ve gücü",description:"Asta’nın rakibi Yuno: rüzgâr büyüsü, dört yapraklı grimoire, Sylph, Altın Şafak ve seslendirenler. Ailesi ve ikinci grimoire’ı gizli spoiler kutusunda."},
   en:{title:"Who is Yuno in Black Clover? Magic, spirit and rank",description:"Yuno, Asta’s rival: wind magic, the four-leaf grimoire, Sylph, the Golden Dawn and voice actors. His family and second grimoire are behind spoilers."},
   de:{title:"Yuno in Black Clover: Magie, Geist und Rang",description:"Yuno, Astas Rivale: Windmagie, vierblättriges Grimoire, Sylph, Goldene Morgendämmerung und Stimmen. Familie und zweites Grimoire sind verdeckt."},
+ },
+ "frieren/character-aura":{
+  tr:{title:"Aura kimdir? Frieren’deki Giyotin Aura ve terazisi",description:"Giyotin Aura: Yedi Yıkım Bilgesi’nden biri, İtaat Terazisi’nin nasıl çalıştığı, başsız askerleri ve göründüğü bölümler. Sonu gizli spoiler kutusunda."},
+  en:{title:"Who is Aura the Guillotine in Frieren? Magic explained",description:"Aura the Guillotine, one of the Seven Sages of Destruction: how the Scales of Obedience work, her headless army and her episodes. Her fate is hidden."},
+  de:{title:"Aura die Guillotine in Frieren: Magie und Folgen",description:"Aura, eine der Sieben Weisen der Zerstörung: wie die Waage des Gehorsams wirkt, ihr kopfloses Heer und ihre Folgen im Anime. Ihr Ende ist verdeckt."},
+ },
+ "frieren/character-iblis-krali":{
+  tr:{title:"Frieren’de İblis Kral kimdir, onu kim yendi?",description:"Frieren’in İblis Kral’ı: onu kim yendi, savaş kaç yıl sürdü, kalesi nerede ve neden adı yok? Mangadaki amacı gizli spoiler kutusunda."},
+  en:{title:"The Demon King in Frieren: Who defeated him?",description:"The Demon King in Frieren: who defeated him, how long the journey took, where his castle stands and why he has no name. Manga spoilers are hidden."},
+  de:{title:"Dämonenkönig in Frieren: Wer hat ihn besiegt?",description:"Der Dämonenkönig in Frieren: wer ihn besiegte, wie lange die Reise dauerte, wo seine Burg steht und warum er keinen Namen hat. Mangaspoiler verdeckt."},
+ },
+ "frieren/aureole-ve-kita-haritasi":{
+  tr:{title:"Frieren: Aureole nerede, gerçek mi? Kıta haritası",description:"Aureole nedir, Ende nerede, yolculuk ne kadar sürer ve Frieren oraya ulaştı mı? Frieren dünyasının bölgeleri ve kuzeye giden yol."},
+  en:{title:"Frieren: Where is Aureole? Map, Ende and the journey",description:"What Aureole is, where Ende lies, how long the journey takes and whether Frieren gets there. The regions of Frieren’s world and the road north."},
+  de:{title:"Frieren: Wo liegt Aureole? Karte, Ende und Reise",description:"Was Aureole ist, wo Ende liegt, wie lange die Reise dauert und ob Frieren ankommt. Die Regionen der Welt von Frieren und der Weg nach Norden."},
+ },
+ "black-clover/character-patry":{
+  tr:{title:"Patry (Patolli) kimdir? Black Clover ve Licht farkı",description:"Geceyarısı Güneşi’nin Gözü’nün lideri Patry: Licht ile farkı, ışık büyüsü ve göründüğü bölümler. Gerçek kimliği gizli spoiler kutusunda."},
+  en:{title:"Who is Patry (Patolli) in Black Clover? Licht explained",description:"Patry, leader of the Eye of the Midnight Sun: how he differs from Licht, his light magic and his episodes. His true identity is behind spoilers."},
+  de:{title:"Patry (Patolli) in Black Clover: Wer ist Licht?",description:"Patry, Anführer des Auges der Mitternachtssonne: der Unterschied zu Licht, seine Lichtmagie und seine Folgen. Seine wahre Identität ist verdeckt."},
+ },
+ "black-clover/character-charmy":{
+  tr:{title:"Charmy Pappitson kimdir? Black Clover’daki büyüsü",description:"Kara Boğalar’ın aşçısı Charmy: pamuk büyüsü, yaşı, Yuno’yu neden sevdiği ve öne çıktığı bölümler. Gizli gücü spoiler kutusunda."},
+  en:{title:"Charmy Pappitson in Black Clover: Magic and age",description:"Charmy, the Black Bulls’ cook: Cotton Magic, her age, why she likes Yuno and her key episodes. Her hidden power is behind spoilers."},
+  de:{title:"Charmy Pappitson in Black Clover: Magie und Alter",description:"Charmy, die Köchin der Schwarzen Stiere: Baumwollmagie, ihr Alter, warum sie Yuno mag und ihre wichtigsten Folgen. Ihre verborgene Kraft ist verdeckt."},
+ },
+ "black-clover/character-lolopechka":{
+  tr:{title:"Lolopechka kimdir? Kupa Krallığı’nın kraliçesi",description:"Black Clover’da Kraliçe Lolopechka: su büyüsü, Undine, Noelle ile dostluğu ve göründüğü bölümler. Başına gelenler gizli spoiler kutusunda."},
+  en:{title:"Who is Lolopechka in Black Clover? Queen of Heart",description:"Queen Lolopechka in Black Clover: water magic, the spirit Undine, her friendship with Noelle and her episodes. Her fate is behind spoilers."},
+  de:{title:"Lolopechka in Black Clover: Königin von Heart",description:"Königin Lolopechka in Black Clover: Wassermagie, der Geist Undine, ihre Freundschaft mit Noelle und ihre Folgen. Ihr Schicksal ist verdeckt."},
+ },
+ "black-clover/character-henry":{
+  tr:{title:"Henry Legolant kimdir? Black Clover’daki büyüsü",description:"Kara Boğalar’ın gizli üyesi Henry: yeniden birleştirme büyüsü, neden saklandığı ve göründüğü bölümler. Büyük anı gizli spoiler kutusunda."},
+  en:{title:"Henry Legolant in Black Clover: Magic and hideout",description:"Henry, the hidden member of the Black Bulls: Recombination Magic, why he hides and which episodes he is in. His big moment is behind spoilers."},
+  de:{title:"Henry Legolant in Black Clover: Magie und Haus",description:"Henry, das verborgene Mitglied der Schwarzen Stiere: Kombinationsmagie, warum er sich versteckt und seine Folgen. Sein großer Moment ist verdeckt."},
+ },
+ "black-clover/arc-midnight-sun":{
+  tr:{title:"Geceyarısı Güneşi’nin Gözü: Black Clover 28–39",description:"Geceyarısı Güneşi’nin Gözü nedir, Üçüncü Göz kimlerden oluşur ve bu anime arkı hangi bölümlerde? Olayların akışı gizli spoiler kutusunda."},
+  en:{title:"Eye of the Midnight Sun arc: Black Clover ep. 28–39",description:"What the Eye of the Midnight Sun is, who the Third Eye are and which Black Clover episodes cover the arc. The plot is behind spoilers."},
+  de:{title:"Auge der Mitternachtssonne: Black Clover Folge 28–39",description:"Was das Auge der Mitternachtssonne ist, wer zum Dritten Auge gehört und in welchen Folgen von Black Clover es darum geht. Die Handlung ist verdeckt."},
+ },
+ "black-clover/arc-spade":{
+  tr:{title:"Black Clover 2. sezon: Maça Krallığı, bölüm 171–183",description:"Black Clover 2. sezon kaç bölüm, 3. sezon gelecek mi, Karanlık Üçlü kim ve mangaya nereden devam etmeli? Olaylar gizli spoiler kutusunda."},
+  en:{title:"Black Clover season 2: Spade Kingdom, ep. 171–183",description:"How many episodes season two has, whether season three is coming, who the Dark Triad are and where to continue in the manga. Plot hidden."},
+  de:{title:"Black Clover Staffel 2: Spade, Folge 171–183",description:"Wie viele Folgen Staffel 2 hat, ob Staffel 3 kommt, wer die Dunkle Triade ist und wo es im Manga weitergeht. Die Handlung ist verdeckt."},
  },
 };
 

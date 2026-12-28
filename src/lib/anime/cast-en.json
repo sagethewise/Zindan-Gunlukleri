@@ -334,7 +334,7 @@
       "slug": "character-charmy",
       "title": "Charmy Pappitson",
       "group": "Black Bulls",
-      "affiliation": "Black Bulls · Human and dwarf · Cotton and Food Magic",
+      "affiliation": "Black Bulls · Cotton Magic",
       "body": "Small, cheerful Charmy is always eating.",
       "more": "Her cooking rapidly restores the squad’s mana. When her dwarven heritage awakens, she can devour enemy spells and turn them into mana of her own."
     },
@@ -574,9 +574,9 @@
       "slug": "character-patry",
       "title": "Patry / Patolli",
       "group": "Elves and figures of legend",
-      "affiliation": "Elves and figures of legend · Elf · Light Magic",
-      "body": "A young elf awakened in William Vangeance’s body, Patry founds the Eye of the Midnight Sun to take revenge on humanity.",
-      "more": "Learning the truth, he seeks atonement by fighting for the living."
+      "affiliation": "Elves and figures of legend · Eye of the Midnight Sun · Light Magic",
+      "body": "The leader of the Eye of the Midnight Sun, known to his followers as Licht.",
+      "more": "An elf awakened in William Vangeance’s body, he wants revenge on humanity. After learning the truth he seeks atonement by fighting for the living."
     },
     {
       "slug": "character-ucuncu-goz",
