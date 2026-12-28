@@ -27,7 +27,7 @@ const articles:Record<string,Partial<Record<Locale,string>>>={
  "wow-forever-raid-night-one-december-2026":{tr:"WoW Forever ilk raid gecesi: Zorluk ve loot",en:"WoW Forever Raid Night One: Difficulty and loot",de:"WoW Forever: Erste Raid-Nacht, Schwierigkeit und Beute"},
  "wow-forever-raid-podcast-9-reset-december-2026":{en:"WoW Forever raid podcast #9: Launch and lockouts"},
  "wow-forever-raid-tuning-december-10-2026":{de:"WoW Forever: Nerfs für Tiefengrabhügel und Hyjalgipfel"},
- "wow-forever-reputation-starter-guide":{tr:"WoW Forever Reputation: İtibar rehberi ve hedefler"},
+ "wow-forever-reputation-starter-guide":{tr:"WoW Forever Reputation: İtibar seviyeleri ve puanlar"},
  "wow-forever-road-to-eternity-blackthorne-december-2026":{tr:"WoW Forever: The Road to Eternity ve Blackthorne",en:"WoW Forever: The Road to Eternity and Blackthorne",de:"WoW Forever: Der Weg zur Ewigkeit und Blackthorne"},
  "wow-forever-rogue-mage-warlock-analysis":{tr:"WoW Forever: Rogue, Mage ve Warlock gözden mi düştü?"},
  "wow-forever-warrior-paladin-hotfix-december-2026":{tr:"WoW Forever 15–18 Aralık hotfix: Warrior, Mage ve healer",en:"WoW Forever December 15–18 hotfixes: Warrior and Mage",de:"WoW Forever Hotfixes 15.–18. Dezember: Krieger, Magier"},
