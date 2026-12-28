@@ -37,7 +37,7 @@ export function createInstanceService(repo=createForeverRepository()){
   if(isWing(slug)){
    const wing=wingLabel(slug);
    // Lower/upper Blackrock already have separate published guides. Other parent guides have explicit wing labels.
-   if(guide&&wing)guide={...guide,name,note:null,prep:[],quests:[],bosses:guide.bosses.filter(b=>b.wing===wing)};
+   if(guide&&wing)guide={...guide,name,note:null,prep:[],quests:[],bosses:guide.bosses.filter(b=>b.wing===wing||b.wing==="Shared")};
    if(instance&&guide){const scoped=createLootService().forWing(instance,guide.bosses.map(b=>b.name));instance=scoped.bosses.length?{...scoped,name,players:null,levelRange:null,entrances:[]}:null;}
    else instance=null;
   }

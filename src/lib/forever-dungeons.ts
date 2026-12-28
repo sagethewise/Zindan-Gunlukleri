@@ -821,6 +821,8 @@ const editorialDungeons:DungeonEntry[]=[
   }
 ];
 
-// Keep old parent links addressable but show separate wing cards in the catalogue.
-export const allDungeonDefinitions:DungeonEntry[]=[...editorialDungeons,...["scarlet-monastery","maraudon"].filter(p=>!editorialDungeons.some(d=>d.id===p)).map(p=>{const rows=wings.filter(w=>w.parentSlug===p);return {id:p,name:rows[0].parentName,min:Math.min(...rows.map(w=>w.min)),max:Math.max(...rows.map(w=>w.max)),zone:rows[0].zone,faction:"",kind:"classic" as const,group:rows[0].group}}),...wings.filter(w=>!editorialDungeons.some(d=>d.id===w.slug)).map(w=>({id:w.slug,name:w.name,min:w.min,max:w.max,zone:w.zone,faction:"",kind:"classic" as const,group:w.group}))];
+// A dungeon with wings has a parent page that leads to them; the catalogue lists the wings themselves.
+export const allDungeonDefinitions:DungeonEntry[]=[...editorialDungeons,...["scarlet-monastery","maraudon","blackrock-spire"].filter(p=>!editorialDungeons.some(d=>d.id===p)).map(p=>{const rows=wings.filter(w=>w.parentSlug===p);return {id:p,name:rows[0].parentName,min:Math.min(...rows.map(w=>w.min)),max:Math.max(...rows.map(w=>w.max)),zone:rows[0].zone,faction:"",kind:"classic" as const,group:rows[0].group}}),...wings.filter(w=>!editorialDungeons.some(d=>d.id===w.slug)).map(w=>({id:w.slug,name:w.name,min:w.min,max:w.max,zone:w.zone,faction:"",kind:"classic" as const,group:w.group}))];
 export const dungeons=allDungeonDefinitions.filter(d=>!wings.some(w=>w.parentSlug===d.id));
+/** The wings of a parent page, in play order; empty for every other dungeon. */
+export const wingsOf=(id:string)=>wings.filter(w=>w.parentSlug===id).map(w=>allDungeonDefinitions.find(d=>d.id===w.slug)!);

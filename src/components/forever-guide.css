@@ -18,6 +18,12 @@
 .fg-name .is-tested{color:#86d8a3}
 .hp-detail #articles .fg-name .fg-here{color:#e7c385}
 .hp-detail #articles .fg-block .fg-place{display:flex;align-items:flex-start;gap:6px;font-size:14px;color:var(--ig-muted)}
+.hp-detail #articles .fg-block .fg-step-note{font-size:14px;color:#9fc6e8;line-height:30px}
+.hp-detail #articles .fg-chain-ref{font-size:14px;color:var(--ig-muted)}.hp-detail #articles .fg-chain-ref a{color:#f0d59d;text-decoration:underline;text-underline-offset:4px}
+.fg-block[id]{scroll-margin-top:110px}
+.fg-roles .fg-mechanic{color:#f1dfb8;flex-wrap:wrap}.fg-mechanic small{font-size:14px;font-weight:400;color:var(--ig-muted)}
+.raid-hyjal-tactics{display:grid;gap:14px}.raid-hyjal-tactics .fg-block{margin:0}.raid-hyjal-tactics small{font-size:14px;color:var(--ig-muted)}
+.hp-detail .raid-zone .raid-boss-title{font-size:17px}
 .fg-place svg{flex:none;margin-top:4px}
 .fg-warning{display:flex;gap:10px;color:#f0d59d}.fg-warning svg{flex:none;margin-top:3px;color:#e7c385}
 .fg-roles{display:grid;gap:16px 32px;margin:0}
@@ -28,6 +34,7 @@
 .fg-map .instance-map-preview{height:auto;min-height:0;margin:0;padding:0}
 .fg-map .instance-map-preview img{max-height:none}
 @media(min-width:900px){.fg-steps--two,.fg-roles{grid-template-columns:repeat(2,minmax(0,1fr))}.fg-with-map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}}
+@media(min-width:900px){.fg-steps--long{display:block;columns:2;column-gap:36px}.fg-steps--long>li{break-inside:avoid;padding-bottom:18px}.fg-steps--long>li:not(:last-child):after{bottom:2px!important}}
 /* Entrance and interior map share one size. */
 .dd-dungeon-overview-split .instance-map-grid{max-width:none;gap:20px}
 @media(min-width:900px){.instance-map-grid.has-interior{grid-template-columns:repeat(2,minmax(0,1fr))}.instance-map-grid.has-interior .instance-map-preview{height:400px}.instance-map-grid.has-interior .instance-map-preview .instance-map-figure img{max-height:384px}}
@@ -68,3 +75,11 @@
 .cg-abilities ul{margin:8px 0 0;padding:0;list-style:none}
 .cg-abilities li{display:flex;justify-content:space-between;gap:12px;padding-block:7px;border-top:1px solid #ffffff17;font-size:15px}
 .cg-abilities li span{color:var(--ig-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* Parent page of a dungeon with wings */
+.hp-detail #articles .wing-list{display:grid;gap:4px 36px;margin:0;padding:0;list-style:none}
+.hp-detail #articles .wing-list li{list-style:none;margin:0;padding-block:14px;border-top:1px solid #ffffff1f;min-width:0}
+.hp-detail #articles .fg-block .wing-list a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;color:#f3eee6;text-decoration:none}
+.wing-list strong{display:block;font:600 19px/1.3 var(--ds-font-heading)}.wing-list a:hover strong{color:#f0d59d}
+.wing-list small{font-size:14px;color:var(--ig-muted)}
+.hp-detail #articles .wing-list p{display:flex;gap:7px;margin-top:6px;font-size:14px;color:var(--ig-muted)}.wing-list p svg{flex:none;margin-top:4px}
+@media(min-width:900px){.hp-detail #articles .wing-list{grid-template-columns:repeat(2,minmax(0,1fr))}}

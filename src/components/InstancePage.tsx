@@ -8,7 +8,7 @@ import {pageMetadata} from "@/lib/seo";
 import {dungeonPages,foreverHubId,instanceLanguages,instanceListPath,instancePageName,instancePath,instanceSeo,isInstancePage,raidPages,relatedInstances,type InstanceKind} from "@/lib/instance-pages";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import HubDock from "./HubDock";
-import {instanceExtra} from "@/lib/instance-extra";
+import {instanceExtra,raidBossNames} from "@/lib/instance-extra";
 import {getDungeonDetail} from "@/lib/dungeon-details";
 import InstanceGuide from "./InstanceGuide";
 import {foreverTabs} from "./HybridHub";
@@ -32,7 +32,7 @@ export default function InstancePage({locale,kind,id,slug}:{locale:Locale;kind:I
  <Breadcrumbs locale={locale} items={[...gameBreadcrumbs(locale,hub),{name:list,path:listPath},{name:instancePageName(locale,kind,slug)!,path:instancePath(locale,kind,slug)}]}/>
  <HubDock tabs={foreverTabs(locale)} locale={locale} active={kind==="dungeon"?3:4}/>
  <div className="hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever"><section id="articles" className="dd-section dd-content-catalog dd-warcraft-catalog">
- <InstanceGuide key={slug} kind={kind} slug={slug} locale={locale} extra={kind==="dungeon"?instanceExtra(slug,getDungeonDetail(slug)?.bosses.map(b=>b.name)??[],locale):undefined}/>
+ <InstanceGuide key={slug} kind={kind} slug={slug} locale={locale} extra={instanceExtra(slug,kind==="raid"?raidBossNames(slug):getDungeonDetail(slug)?.bosses.map(b=>b.name)??[],locale)}/>
  <nav className="ig-related" aria-label={t("Diğer rehberler","More guides","Weitere Guides")}><h2>{kind==="dungeon"?t("Yakın seviyedeki zindanlar","Dungeons at a similar level","Dungeons auf ähnlicher Stufe"):t("Diğer raid rehberleri","Other raid guides","Weitere Raid-Guides")}</h2><ul>{relatedInstances(kind,slug).map(r=>{const d=dungeonPages.find(x=>r.kind==="dungeon"&&x.id===r.slug);return <li key={r.slug}><Link href={instancePath(locale,r.kind,r.slug)}>{instancePageName(locale,r.kind,r.slug)}</Link>{d&&<span> {d.min}–{d.max}</span>}</li>})}</ul></nav>
  </section></div></div>;
 }

@@ -1,4 +1,5 @@
 import type {QuestRow} from "./catalogue-model";
+type MappedQuest=QuestRow&{npc?:string;where?:string;turnIn?:string;objectives?:string[]};
 import type {InstanceDetail,LootRow} from "./instance-model";
 import type {DungeonDetail} from "../dungeon-details";
 
@@ -8,7 +9,7 @@ export {isChainOnly,normalizeName,followupsFor} from "./instance-quest-scope";
 type GuideQuest=DungeonDetail["quests"][number];
 type GuideLoot=DungeonDetail["loot"][number]&{id?:number};
 const side=(s:string|null)=>s?.toLowerCase()??"";
-export function mergeInstanceQuests(slug:string,editorial:GuideQuest[],mapped:QuestRow[]):GuideQuest[]{
+export function mergeInstanceQuests(slug:string,editorial:GuideQuest[],mapped:MappedQuest[]):GuideQuest[]{
  // Only exact instance links returned by the instance endpoint; never follow graph edges.
  const valid=mapped.filter(q=>q.evidence==="editorial-reference"&&!isChainOnly(slug,q));
  const retained=editorial.filter(q=>!isChainOnly(slug,q)).flatMap(q=>{
@@ -27,7 +28,8 @@ export function mergeInstanceQuests(slug:string,editorial:GuideQuest[],mapped:Qu
  const extra:GuideQuest[]=valid.filter(q=>!used.has(q.id)&&!retained.some(e=>e.id===q.id||normalizeName(e.name)===normalizeName(q.name)&&(!q.side||side(e.faction)===side(q.side)))).map(q=>({
   id:q.id,name:q.name,level:q.level,minLevel:q.requiredLevel,
   faction:side(q.side)==="alliance"?"Alliance":side(q.side)==="horde"?"Horde":side(q.side)==="neutral"||side(q.side)==="both"?"Both":"Unknown",
-  npc:"—",where:q.zone??"—",goal:["Görev ayrıntılarını zincir kaydından incele.","See the quest record for details.","Details im Questeintrag ansehen."],
+  npc:q.npc||"—",where:q.where||q.zone||"—",turnIn:q.turnIn||undefined,
+  goal:q.objectives?.length?[q.objectives.join(", "),q.objectives.join(", "),q.objectives.join(", ")]:["Hedef kaydı henüz yok; ayrıntılar için görev sayfasına bak.","No objective recorded yet; see the quest page for details.","Noch kein Ziel erfasst; Details auf der Questseite."],
   source:"Supabase · editorial-reference"
  }));
  return [...merged,...extra];
@@ -46,6 +48,6 @@ export function mergeInstanceLoot(editorial:GuideLoot[],archive:LootRow[]):Guide
  const merged=editorial.map(e=>{const key=lootKey(e.name,e.boss),candidates=data.filter(q=>lootKey(q.name,q.boss)===key&&(e.id===undefined||q.id===e.id)),q=candidates.length===1?candidates[0]:undefined;if(!q)return e;used.add(archiveKey(q));const a=convert(q);if(e.type==="seen"&&a.type!=="seen")return {...e,id:a.id,slot:e.slot??a.slot,requiredLevel:e.requiredLevel??a.requiredLevel};return {...e,...a,slot:a.slot??e.slot,requiredLevel:a.requiredLevel??e.requiredLevel,sample:a.sample||e.sample}});
  return [...merged,...data.filter(q=>!used.has(archiveKey(q))).map(convert)];
 }
-export function mergeDungeonArchive(d:DungeonDetail,instance:InstanceDetail|null,mapped:QuestRow[]):Omit<DungeonDetail,"loot">&{loot:GuideLoot[]}{
+export function mergeDungeonArchive(d:DungeonDetail,instance:InstanceDetail|null,mapped:MappedQuest[]):Omit<DungeonDetail,"loot">&{loot:GuideLoot[]}{
  return {...d,quests:mergeInstanceQuests(d.id,d.quests,mapped),loot:mergeInstanceLoot(d.loot,instance?.loot??[])};
 }

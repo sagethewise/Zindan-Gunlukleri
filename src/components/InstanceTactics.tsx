@@ -1,7 +1,9 @@
+import {Fragment} from "react";
 import {AlertTriangle,Crosshair,Heart,MapPin,Shield,Swords,UserRound} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
-import type {ChainStep,InstanceExtra,Preparation} from "@/lib/instance-extra";
+import type {InstanceExtra,Preparation} from "@/lib/instance-extra";
 import {MapPreview} from "./InstanceMaps";
+import type {ChainPlan} from "@/lib/quest-chain-plan";
 import "./forever-guide.css";
 const everpath="https://everpath.zindangunlukleri.com";
 const pick=(locale:Locale)=>(tr:string,en:string,de:string)=>({tr,en,de})[locale];
@@ -17,12 +19,25 @@ const roleIcon={Tank:Shield,Healer:Heart,"Melee DPS":Swords,"Ranged DPS":Crossha
 export function BossRoles({roles,locale}:{roles:InstanceExtra["roles"][string];locale:Locale}){
  return <dl className="fg-roles">{roles.map(r=>{const Icon=roleIcon[r.role];return <div key={r.role} data-role={r.role.split(" ")[0].toLowerCase()}><dt><Icon size={16} aria-hidden="true"/>{locale==="de"?r.role.replace("Healer","Heiler"):r.role}</dt><dd>{r.tip}</dd></div>})}</dl>;
 }
-/** The whole chain in play order; the quest that leads into the dungeon is marked. */
-export function QuestSteps({steps,current,locale}:{steps:ChainStep[];current:number;locale:Locale}){
- const t=pick(locale);
- return <section className="fg-block"><h5>{t("Görev zinciri","Quest chain","Questkette")} · {steps.length} {t("görev","quests","Quests")}</h5>
-  <ol className="fg-steps fg-steps--chain">{steps.map(s=><li key={s.id} className={s.id===current?"is-current":undefined} aria-current={s.id===current?"step":undefined}><div><p className="fg-name"><a href={everpath+"/quests/"+s.id}>{s.name}</a>{s.id===current&&<span className="fg-here">{t("Bu zindanın görevi","This dungeon’s quest","Quest dieses Dungeons")}</span>}</p><p className="fg-place"><MapPin size={14} aria-hidden="true"/>{s.where}</p></div></li>)}</ol>
-  {steps.some(s=>s.classic)&&<p className="fg-note">{t("Bazı adımların sırası Classic kayıtlarına dayanıyor","The order of some steps comes from Classic records","Die Reihenfolge einiger Schritte stammt aus Classic-Daten")}: {steps.filter(s=>s.classic).map(s=>s.name).join(", ")}.</p>}</section>;
+/** What a boss does, for raids whose ability list is written by hand. */
+export function BossMechanics({mechanics,locale}:{mechanics:InstanceExtra["mechanics"][string];locale:Locale}){
+ return <section className="fg-block"><p>{mechanics.summary}</p><h4>{pick(locale)("Yetenekleri","What it does","Fähigkeiten")}</h4><dl className="fg-roles">{mechanics.rows.map(m=><div key={m.name}><dt className="fg-mechanic">{m.name}</dt><dd>{m.text}</dd></div>)}</dl></section>;
+}
+const sideName=(side:string,locale:Locale)=>side==="alliance"?pick(locale)("Alliance","Alliance","Allianz"):side==="horde"?"Horde":"";
+/** One quest's chain in play order. A chain that another quest on the page already shows is only pointed to. */
+export function QuestChain({id,plan,extra,locale}:{id:number;plan:ChainPlan;extra:InstanceExtra;locale:Locale}){
+ const t=pick(locale),own=plan[id];
+ if(!own)return null;
+ const link=(root:number)=><a href={"#chain-"+root}>{extra.quests[root].name}</a>;
+ if(own.shownAt!==undefined)return <p className="fg-note fg-chain-ref">{t("Bu görev","This quest is step","Diese Quest ist Schritt")} {own.step} {t("numaralı adım, zincir","in the chain shown at","der Kette bei")} {link(own.shownAt)}{t(" görevinde.",".",".")}</p>;
+ const {steps,choice,classic}=extra.chains[id],from=own.shared?.steps??0,here=new Set(extra.instanceQuests.map(q=>q.id));
+ const names=[...new Set(classic.map(q=>extra.quests[q].name))];
+ const quest=(q:number,withSide:boolean)=>{const row=extra.quests[q],side=withSide?sideName(row.side,locale):"";return <Fragment key={q}><p className="fg-name"><a href={everpath+"/quests/"+q}>{row.name}</a>{side&&<span>{side}</span>}{(q===id||here.has(q))&&<span className="fg-here">{t("Bu zindanın görevi","This dungeon’s quest","Quest dieses Dungeons")}</span>}</p>{row.where&&<p className="fg-place"><MapPin size={14} aria-hidden="true"/>{row.where}</p>}</Fragment>};
+ return <section className="fg-block" id={"chain-"+id}><h5>{t("Görev zinciri","Quest chain","Questkette")} · {steps.length} {t("adım","steps","Schritte")}</h5>
+  {own.shared&&<p>{t("İlk","The first","Die ersten")} {from} {t("adım, zinciri","steps are the same as in the chain at","Schritte sind dieselben wie in der Kette bei")} {link(own.shared.with)}{t(" ile aynı.",".",".")}</p>}
+  <ol className={"fg-steps fg-steps--chain"+(steps.length-from>5?" fg-steps--long":"")} start={from+1} style={{counterReset:"fg "+from}}>{steps.slice(from).map((ids,i)=>{const current=ids.includes(id),sides=new Set(ids.map(q=>extra.quests[q].side)).size>1;
+   return <li key={ids[0]} className={current?"is-current":undefined} aria-current={current?"step":undefined}><div>{ids.length>1&&<p className="fg-step-note">{choice.includes(from+i)?t("Bunlardan birini bitirmen yeterli","One of these is enough","Eine davon genügt"):sides?t("Tarafına göre","Depends on your faction","Je nach Fraktion"):t("Bu adımın görevleri","Quests in this step","Quests in diesem Schritt")}</p>}{ids.map(q=>quest(q,sides))}</div></li>})}</ol>
+  {names.length>0&&<p className="fg-note">{t("Şu adımların sırası Classic kayıtlarına dayanıyor","The order of these steps comes from Classic records","Die Reihenfolge dieser Schritte stammt aus Classic-Daten")}: {names.join(", ")}.</p>}</section>;
 }
 /** Hand-written steps for the few quests the game does not explain. */
 export function QuestGuide({guide,quest,locale}:{guide:Preparation;quest:number;locale:Locale}){

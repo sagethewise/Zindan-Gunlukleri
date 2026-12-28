@@ -14,7 +14,7 @@ function subscribe(listener:()=>void){
  return()=>{window.removeEventListener("popstate",listener);window.removeEventListener(changed,listener)};
 }
 /** One dungeon or raid guide on its own page. The open tab stays in ?section= so it can be shared. */
-export default function InstanceGuide({kind,slug,locale,extra}:{kind:InstanceKind;slug:string;locale:Locale;extra?:InstanceExtra}){
+export default function InstanceGuide({kind,slug,locale,extra}:{kind:InstanceKind;slug:string;locale:Locale;extra:InstanceExtra}){
  const search=useSyncExternalStore(subscribe,()=>window.location.search,()=>"");
  const section=useMemo(()=>Math.max(0,sections.indexOf(new URLSearchParams(search).get("section")??"overview")),[search]);
  function change(index:number){
@@ -23,5 +23,5 @@ export default function InstanceGuide({kind,slug,locale,extra}:{kind:InstanceKin
   window.history.replaceState(window.history.state,"",url.pathname+url.search+url.hash);
   window.dispatchEvent(new Event(changed));
  }
- return kind==="dungeon"?<DungeonGuides extra={extra} locale={locale} selectedId={slug} section={section} onSection={change}/>:<RaidGuides locale={locale} selectedId={slug} section={section} onSection={change}/>;
+ return kind==="dungeon"?<DungeonGuides extra={extra} locale={locale} selectedId={slug} section={section} onSection={change}/>:<RaidGuides extra={extra} locale={locale} selectedId={slug} section={section} onSection={change}/>;
 }
