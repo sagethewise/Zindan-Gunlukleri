@@ -18,3 +18,11 @@ export function planChains(ids:number[],chains:Record<number,SavedChain>):ChainP
  }
  return plan;
 }
+
+export type ChainPhase="before"|"inside"|"entrance"|"way"|"between"|"after";
+/** Splits a chain at the dungeon: what comes first, what is done inside, and what follows. Without a step inside there is nothing to split. */
+export function chainPhases(steps:number[][],inside:number[],onTheWay:number[]=[],atEntrance:number[]=[]):ChainPhase[]|null{
+ const done=steps.map(s=>s.some(id=>inside.includes(id))),first=done.indexOf(true),last=done.lastIndexOf(true);
+ if(first<0)return null;
+ return steps.map((s,i)=>done[i]?s.filter(id=>inside.includes(id)).every(id=>atEntrance.includes(id))?"entrance":"inside":s.some(id=>onTheWay.includes(id))?"way":i<first?"before":i>last?"after":"between");
+}

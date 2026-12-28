@@ -4,7 +4,8 @@ const load=require('./load-lib.cjs');
 const {allDungeonDefinitions,dungeons,wingsOf}=load('forever-dungeons');
 const {instanceExtra,raidBossNames}=load('instance-extra');
 const {getDungeonDetail}=load('dungeon-details');
-const {planChains}=load('quest-chain-plan');
+const {planChains,chainPhases}=load('quest-chain-plan');
+const {questNotes}=load('forever/guides/quest-notes');
 const {mergeInstanceQuests}=load('forever/instance-presentation');
 const {isChainOnly}=load('forever/instance-quest-scope');
 const saved=require('../src/lib/forever/guides/quest-chains.json');
@@ -63,4 +64,27 @@ test('texts exist in all three languages',()=>{
   const all=locales.map(l=>extra(d.id,l));
   for(const e of all){assert.deepEqual(Object.keys(e.chains),Object.keys(all[0].chains));assert.ok(!JSON.stringify(e).includes('undefined'),d.id)}
  }
+});
+
+test('a chain says which steps come before, inside and after the dungeon',()=>{
+ const phases=(slug,id)=>{const e=extra(slug);return chainPhases(e.chains[id].steps,e.inside,e.onTheWay,e.atEntrance)};
+ assert.deepEqual(phases('uldaman',2278),['inside',...Array(7).fill('after')]);
+ assert.deepEqual(phases('uldaman',1139),[...Array(8).fill('before'),'inside']);
+ assert.deepEqual(phases('uldaman',709),['entrance','after','after','after']);
+ assert.deepEqual(phases('blackrock-depths',4132),['inside','inside','between','between','inside']);
+ assert.deepEqual(phases('gnomeregan',2841),['inside','way','way']);
+ assert.equal(phases('scholomance',5505),null,'a chain with nothing inside is not split');
+ assert.deepEqual(phases('onyxias-lair',6502).slice(-3),['inside','after','after']);
+});
+test('every note on a hidden condition is written in all three languages and reaches a page',()=>{
+ const slugs=Object.keys(saved.instances),seen=new Set(slugs.flatMap(s=>Object.keys(extra(s).notes)));
+ for(const [id,text] of Object.entries(questNotes)){
+  assert.ok(saved.quests[id],id);assert.ok(seen.has(id),id+' is on no page');
+  assert.equal(new Set(text).size,3,id);assert.ok(text.every(x=>x.length>20&&!/wowhead|icy|tavern|foreverdb/i.test(x)),id);
+ }
+ assert.match(extra('uldaman').notes[735],/Seaworn Altar/);
+});
+test('no page names the archive the records came from',()=>{
+ const fs=require('node:fs'),dir=__dirname+'/../src/components/';
+ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.tsx')&&f!=='LegalPage.tsx'))assert.doesNotMatch(fs.readFileSync(dir+f,'utf8'),/ForeverDB|QuestieDB/,f);
 });

@@ -24,6 +24,11 @@
 .fg-roles .fg-mechanic{color:#f1dfb8;flex-wrap:wrap}.fg-mechanic small{font-size:14px;font-weight:400;color:var(--ig-muted)}
 .raid-hyjal-tactics{display:grid;gap:14px}.raid-hyjal-tactics .fg-block{margin:0}.raid-hyjal-tactics small{font-size:14px;color:var(--ig-muted)}
 .hp-detail .raid-zone .raid-boss-title{font-size:17px}
+.fg-steps.is-inside>li:before{background:#e7c385;color:#14202a}
+.hp-detail #articles .fg-block .fg-phase{margin:6px 0 0;font:600 16px/1.4 var(--ds-font-heading);color:#9fc6e8}.hp-detail #articles .fg-block .fg-phase.is-inside{color:#e7c385}
+.fg-chain-facts{display:flex;flex-wrap:wrap;gap:6px 28px}.fg-chain-facts>div{display:flex;gap:8px;font-size:15px}
+.fg-chain-facts dt{color:var(--ig-muted)}.hp-detail #articles .fg-chain-facts dd{margin:0;font-weight:600;color:#f3eee6}.hp-detail #articles .fg-chain-facts .is-inside dd{color:#e7c385}
+.hp-detail #articles .fg-quest-note{margin:4px 0;font-size:15px;line-height:1.55;max-width:78ch;color:#f0d59d}
 .fg-place svg{flex:none;margin-top:4px}
 .fg-warning{display:flex;gap:10px;color:#f0d59d}.fg-warning svg{flex:none;margin-top:3px;color:#e7c385}
 .fg-roles{display:grid;gap:16px 32px;margin:0}

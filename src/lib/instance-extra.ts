@@ -3,6 +3,7 @@ import {wowName} from "./wow-names-de";
 import {bossTactic,dungeonTactics,raidBossTactic,raidMechanics,raidMechanicsBySlug,wingTactics,type LocalText,type TacticRole,type TrashTarget} from "./forever/guides/dungeon-tactics";
 import {interiorMap,isDrawnMap,mapBucket,sharedInteriorMap} from "./forever/guides/interior-maps";
 import {questPreparation} from "./forever/guides/quest-preparation";
+import {questNotes,questsAtEntrance,questsInside,questsOnTheWay} from "./forever/guides/quest-notes";
 import saved from "./forever/guides/quest-chains.json";
 
 export type SavedQuest={id:number;name:string;side:string;minLevel:number;where:string;
@@ -17,6 +18,8 @@ export type InstanceExtra={trash:{pull:string;rows:{name:string;kind:TrashTarget
  roles:Record<string,{role:TacticRole;tip:string}[]>;mechanics:Record<string,{section:string;summary:string;rows:{name:string;text:string}[]}>;
  /** Quests of this dungeon, the quests their chains pass through, and the chains by the quest they belong to. */
  instanceQuests:InstanceQuest[];quests:Record<number,SavedQuest>;chains:Record<number,SavedChain>;
+ /** Quests done inside this dungeon, those of them whose goal is just outside the portal, follow-ups that help on the way there, and what a quest does not tell you itself. */
+ inside:number[];atEntrance:number[];onTheWay:number[];notes:Record<number,string>;raid:boolean;
  preparation:Preparation[];interior:{path:string;drawn:boolean;shared:boolean}|null};
 
 type Row=[name:string,side:string,minLevel:number,npc:string,zone:string,x?:number,y?:number];
@@ -26,6 +29,8 @@ const chains=saved.chains as Record<string,{steps:(number|number[])[];choice?:nu
 const instances=saved.instances as Record<string,number[]>,access=saved.access as Record<string,number[]>;
 const place=(...parts:(string|undefined)[])=>parts.filter(Boolean).join(" · ");
 const spot=(locale:Locale,zone:string|undefined,x?:number,y?:number)=>place(zone&&wowName(zone,locale),x!==undefined?x+", "+y:undefined);
+
+const raidSlugs=["barrow-deeps","hyjal-summit","onyxias-lair"];
 
 /** Bosses whose tactics are written by hand; the other two raids keep theirs in RaidGuides. */
 export const raidBossNames=(slug:string)=>raidMechanicsBySlug[slug]?.map(b=>b.boss)??[];
@@ -46,6 +51,8 @@ export function instanceExtra(slug:string,bossNames:string[],locale:Locale):Inst
   quests:Object.fromEntries([...used].map(id=>{const [name,side,minLevel,npc,zone,x,y]=rows[id];const detail=own.includes(id)?undefined:details[id],end=detail?.[1]??[];
    return [id,{id,name,side,minLevel,where:place(npc,spot(locale,zone,x,y)),objectives:detail?.[2],turnIn:end.length&&end[0]!==npc?place(end[0],spot(locale,end[1],end[2],end[3])):undefined}]})),
   chains:ownChains,
+  inside:questsInside(slug,own),atEntrance:questsAtEntrance.filter(id=>own.includes(id)),onTheWay:questsOnTheWay.filter(id=>used.has(id)),raid:raidSlugs.includes(slug),
+  notes:Object.fromEntries([...new Set([...own,...used])].flatMap(id=>questNotes[id]?[[id,local(questNotes[id])]]:[])),
   preparation:questPreparation.filter(g=>g.quests.some(id=>own.includes(id))).map(g=>({quests:g.quests,bosses:g.bosses,title:local(g.title),warning:local(g.warning),intro:local(g.intro),
    map:g.map&&{src:mapBucket+g.map.file+".webp",title:local(g.map.title),note:local(g.map.note)},
    steps:g.steps.map(s=>({questId:s.questId,title:local(s.title),npcs:s.npcs?.join(", ")??"",where:place(s.place,s.zone&&wowName(s.zone,locale),s.coordinates?.join(", ")),text:local(s.text),
