@@ -268,8 +268,8 @@ export const meshiCast = [
     "slug": "character-yaad",
     "group": "Altın Krallık ve Zindan Figürleri",
     "role": "Uzun İnsan",
-    "body": "Kral Delgal'ın torunu ve 5.",
-    "more": "kattaki Altın Şehir'in rehberidir. Laios ve ekibine krallığın bin yıllık gerçek tarihini anlatır.",
+    "body": "Kral Delgal'ın torunu ve 5. kattaki Altın Şehir'in rehberidir.",
+    "more": "Laios ve ekibine krallığın bin yıllık gerçek tarihini anlatır.",
     "read": [
       "zindan-katmanlari-ve-ekosistem",
       "karakterler"

@@ -44,6 +44,66 @@ const featured:Record<string,Record<Locale,Seo>>={
   en:{title:"Who is Yuno in Black Clover? Magic, spirit and rank",description:"Yuno, Asta’s rival: wind magic, the four-leaf grimoire, Sylph, the Golden Dawn and voice actors. His family and second grimoire are behind spoilers."},
   de:{title:"Yuno in Black Clover: Magie, Geist und Rang",description:"Yuno, Astas Rivale: Windmagie, vierblättriges Grimoire, Sylph, Goldene Morgendämmerung und Stimmen. Familie und zweites Grimoire sind verdeckt."},
  },
+ "black-clover/character-yami":{
+  tr:{title:"Yami Sukehiro kimdir? Karanlık büyüsü ve gücü",description:"Kara Boğalar’ın kaptanı Yami: karanlık büyüsü, Boyut Kesiği, ki tekniği, göründüğü bölümler ve seslendirenler. Geçmişi gizli spoiler kutusunda."},
+  en:{title:"Yami Sukehiro in Black Clover: Dark Magic and ki",description:"Yami, captain of the Black Bulls: Dark Magic, Dimension Slash, what ki is, his episodes and voice actors. His past and fate are behind spoilers."},
+  de:{title:"Yami Sukehiro in Black Clover: Magie, Ki und Rolle",description:"Yami, Hauptmann der Schwarzen Stiere: Dunkelmagie, Dimensionsschnitt, Ki, seine Folgen im Anime und Stimmen. Seine Vergangenheit ist verdeckt."},
+ },
+ "black-clover/character-jack":{
+  tr:{title:"Jack the Ripper kimdir? Black Clover’ın kesme büyücüsü",description:"Yeşil Peygamberdevesi kaptanı Jack: kesme büyüsü nasıl uyum sağlar, Yami ile rekabeti, göründüğü bölümler ve seslendirenler. Sonu spoiler kutusunda."},
+  en:{title:"Jack the Ripper in Black Clover: Slash Magic explained",description:"Jack, captain of the Green Praying Mantises: how his Slash Magic adapts, his rivalry with Yami, his episodes and voice actors. His fate is hidden."},
+  de:{title:"Jack the Ripper in Black Clover: Magie und Rolle",description:"Jack, Hauptmann der Grünen Gottesanbeterinnen: wie sich seine Schnittmagie anpasst, die Rivalität mit Yami und seine Folgen. Sein Ende ist verdeckt."},
+ },
+ "black-clover/character-cadi-kralicesi":{
+  tr:{title:"Cadı Kraliçesi kimdir? Black Clover’da kan büyüsü",description:"Cadılar Ormanı’nın hükümdarı Cadı Kraliçesi: kan büyüsü, Kara Boğalar’ın ona neden gittiği ve göründüğü bölümler. Hikâyesi gizli spoiler kutusunda."},
+  en:{title:"The Witch Queen in Black Clover: Blood Magic and role",description:"The Witch Queen, ruler of the Forest of Witches: what her Blood Magic can do, why the Black Bulls seek her out and her episodes. Spoilers hidden."},
+  de:{title:"Hexenkönigin in Black Clover: Blutmagie und Rolle",description:"Die Hexenkönigin herrscht über den Hexenwald: was ihre Blutmagie kann, warum die Schwarzen Stiere sie aufsuchen und ihre Folgen. Spoiler verdeckt."},
+ },
+ "black-clover/character-mimosa":{
+  tr:{title:"Mimosa Vermillion kimdir? Büyüsü ve ailesi",description:"Altın Şafak’ın şifacısı Mimosa: bitki büyüsü, Noelle ile akrabalığı, göründüğü bölümler ve seslendirenler. Hikâyesi gizli spoiler kutusunda."},
+  en:{title:"Mimosa Vermillion in Black Clover: Magic and family",description:"Mimosa, healer of the Golden Dawn: her Plant Magic, how she is related to Noelle, her episodes and voice actors. Her story is behind spoilers."},
+  de:{title:"Mimosa Vermillion in Black Clover: Magie und Familie",description:"Mimosa, Heilerin der Goldenen Morgendämmerung: Pflanzenmagie, Verwandtschaft mit Noelle, ihre Folgen und Stimmen. Ihre Geschichte ist verdeckt."},
+ },
+ "black-clover/character-luck":{
+  tr:{title:"Luck Voltia kimdir? Black Clover’daki şimşek büyüsü",description:"Kara Boğalar’ın Neşeli Savaş Delisi Luck: şimşek büyüsü, Magna ile dostluğu, göründüğü bölümler ve seslendirenler. Geçmişi spoiler kutusunda."},
+  en:{title:"Luck Voltia in Black Clover: Lightning Magic and role",description:"Luck, the Cheery Berserker of the Black Bulls: Lightning Magic, his friendship with Magna, his episodes and voice actors. His past is hidden."},
+  de:{title:"Luck Voltia in Black Clover: Blitzmagie und Rolle",description:"Luck, der fröhliche Berserker der Schwarzen Stiere: Blitzmagie, Freundschaft mit Magna, seine Folgen und Stimmen. Seine Vergangenheit ist verdeckt."},
+ },
+ "frieren/character-serie":{
+  tr:{title:"Serie kimdir? Frieren’deki en güçlü elf büyücü",description:"Frieren’de Serie: Flamme’nin ustası, Birinci Sınıf Büyücülere verdiği ödül, gücü, göründüğü bölümler ve seslendirenler. Sınav sonucu gizli."},
+  en:{title:"Who is Serie in Frieren? Power, role and episodes",description:"Serie in Frieren: Flamme’s master, the spell she grants First-Class Mages, how strong she is, her episodes and voice actors. Exam results are hidden."},
+  de:{title:"Serie in Frieren: Wer ist die Elfe und wie stark?",description:"Serie in Frieren: Flammes Lehrmeisterin, die Belohnung für Magier erster Klasse, ihre Stärke, ihre Folgen und Stimmen. Spoiler sind verdeckt."},
+ },
+ "frieren/character-edel":{
+  tr:{title:"Edel kimdir? Frieren’deki zihin büyücüsü",description:"Frieren’de Edel: zihin büyüsü nasıl işler, sınavdaki ekibi, göründüğü bölümler ve üçüncü sezondaki yeri. Hikâyesi gizli spoiler kutusunda."},
+  en:{title:"Who is Edel in Frieren? Mental magic explained",description:"Edel in Frieren: how her mental magic works, her exam team, her episodes and what to expect in season three. Her story is behind spoilers."},
+  de:{title:"Edel in Frieren: Geistesmagie, Folgen und Rolle",description:"Edel in Frieren: wie ihre Geistesmagie wirkt, ihr Team in der Prüfung, ihre Folgen und ihr Platz in Staffel 3. Ihre Geschichte ist verdeckt."},
+ },
+ "frieren/character-heiter":{
+  tr:{title:"Heiter kimdir? Frieren’deki rahip ve Fern",description:"Kahraman Partisi’nin rahibi Heiter: lakabı nereden gelir, Fern ile bağı, göründüğü bölümler ve seslendirenler. Sonu gizli spoiler kutusunda."},
+  en:{title:"Who is Heiter in Frieren? The priest who raised Fern",description:"Heiter, priest of the Hero Party in Frieren: why he is called Corrupt Priest, his bond with Fern, his episodes and voice actors. Spoilers hidden."},
+  de:{title:"Heiter in Frieren: Der Priester und Ferns Ziehvater",description:"Heiter, Priester der Heldengruppe in Frieren: woher sein Spitzname kommt, was ihn mit Fern verbindet, seine Folgen und Stimmen. Spoiler verdeckt."},
+ },
+ "delicious-in-dungeon/character-yaad":{
+  tr:{title:"Yaad kimdir? Delicious in Dungeon’da Altın Krallık",description:"Delicious in Dungeon’da Yaad: Altın Krallık nasıl bir yer, Laios’tan ne ister, hangi bölümlerde var ve kim seslendiriyor? Sonu spoiler kutusunda."},
+  en:{title:"Who is Yaad in Delicious in Dungeon? Golden Kingdom",description:"Yaad in Delicious in Dungeon: what the Golden Kingdom is like, what he wants from Laios, his episodes and voice actors. The ending is hidden."},
+  de:{title:"Yaad in Delicious in Dungeon: Das Goldene Königreich",description:"Yaad in Delicious in Dungeon: wie das Goldene Königreich aussieht, was er von Laios will, seine Folgen und Stimmen. Das Ende ist verdeckt."},
+ },
+ "delicious-in-dungeon/character-namari":{
+  tr:{title:"Namari kimdir? Laios’un ekibinden neden ayrıldı?",description:"Delicious in Dungeon’ın cüce savaşçısı Namari: ekipten neden ayrıldı, Tansu kim, hangi bölümlerde var ve kim seslendiriyor? Spoiler’lar gizli."},
+  en:{title:"Namari in Delicious in Dungeon: Why did she leave?",description:"Namari, the dwarf warrior of Delicious in Dungeon: why she left Laios’s party, who Tansu is, her episodes and voice actors. Spoilers are hidden."},
+  de:{title:"Namari in Delicious in Dungeon: Warum ging sie?",description:"Namari, die Zwergenkriegerin aus Delicious in Dungeon: warum sie Laios’ Gruppe verließ, wer Tansu ist, ihre Folgen und Stimmen. Spoiler verdeckt."},
+ },
+ "harry-potter/character-draco":{
+  tr:{title:"Draco Malfoy kimdir? Oyuncuları, asası ve rolü",description:"Harry Potter’ın rakibi Draco Malfoy: Tom Felton ve Lox Pratt, asası, Harry ile neden anlaşamadığı ve kitapla film farkı. Sonu spoiler kutusunda."},
+  en:{title:"Draco Malfoy: Actors, wand and role in Harry Potter",description:"Draco Malfoy in Harry Potter: Tom Felton and Lox Pratt, his wand, why he dislikes Harry and how book and film differ. His fate is behind spoilers."},
+  de:{title:"Draco Malfoy: Schauspieler, Zauberstab und Rolle",description:"Draco Malfoy in Harry Potter: Tom Felton und Lox Pratt, sein Zauberstab, der Streit mit Harry und was Buch und Film trennt. Spoiler verdeckt."},
+ },
+ "lord-of-the-rings/character-sam":{
+  tr:{title:"Samwise Gamgee kimdir? Frodo’nun yol arkadaşı Sam",description:"Yüzüklerin Efendisi’nde Sam: Sean Astin, Galadriel’in hediyesi, Frodo ile bağı ve kitapla film arasındaki farklar. Sonu gizli spoiler kutusunda."},
+  en:{title:"Samwise Gamgee: Role, actor and book differences",description:"Sam in The Lord of the Rings: played by Sean Astin, Galadriel’s gift, his bond with Frodo and how book and film differ. His fate is behind spoilers."},
+  de:{title:"Samweis Gamdschie: Rolle, Schauspieler, Buch und Film",description:"Sam in Der Herr der Ringe: Sean Astin, Galadriels Geschenk, die Freundschaft mit Frodo und was Buch und Film trennt. Sein Ende ist verdeckt."},
+ },
  "frieren/character-aura":{
   tr:{title:"Aura kimdir? Frieren’deki Giyotin Aura ve terazisi",description:"Giyotin Aura: Yedi Yıkım Bilgesi’nden biri, İtaat Terazisi’nin nasıl çalıştığı, başsız askerleri ve göründüğü bölümler. Sonu gizli spoiler kutusunda."},
   en:{title:"Who is Aura the Guillotine in Frieren? Magic explained",description:"Aura the Guillotine, one of the Seven Sages of Destruction: how the Scales of Obedience work, her headless army and her episodes. Her fate is hidden."},
