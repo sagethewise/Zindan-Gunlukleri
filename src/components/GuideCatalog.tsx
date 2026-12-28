@@ -8,7 +8,7 @@ import {designText,hubs,findHub,wowEditions} from "@/lib/game-hubs";
 import type {PostSummary} from "@/lib/types";
 import {tagSearchText} from "@/lib/tag-translations";
 import {guideTranslation} from "@/lib/guide-translations";
-import {catalogQueryString,contentInView,contentText,contentViews,isGossip,foreverNewsPriority,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
+import {catalogQueryString,contentInView,contentText,contentViews,isGossip,lastChanged,newsOrder,type CatalogQuery,type ContentView,hubCatalogView} from "@/lib/content-kind";
 import GuideCards from "./GuideCards";
 import {CATALOG_CARD_SIZES} from "@/lib/image-sizes";
 import dynamic from "next/dynamic";
@@ -68,7 +68,7 @@ export default function GuideCatalog({posts,locale,hubId,query={},compactHub=fal
  const requestedLoreTopic=params.get("loreTopic");
  const loreTopic=showLoreTopics?availableLoreTopics.find(topic=>topic===requestedLoreTopic)??"all":"all";
  const allGames=!portal&&!params.get("view")&&!gossipOnly;
- const filtered=useMemo(()=>(allGames?pool.slice():wow&&view==="guides"?guideKind==="insights"?contentInView(pool,"class-insights"):guideKind==="guides"?contentInView(pool,"guides"):pool.filter(p=>contentInView([p],"guides").length||contentInView([p],"class-insights").length):contentInView(pool,view,gossipOnly)).filter(p=>inGuideTopic(p,guideTopic)).filter(p=>loreTopic==="all"||p.metadata.tags?.includes(loreTopic)).filter(p=>{const t=guideTranslation(p,locale);return (t.title+" "+t.summary+" "+tagSearchText(p.metadata.tags??[],locale)).toLocaleLowerCase(locale).includes(search.toLocaleLowerCase(locale));}).sort((a,b)=>(view==="news"?foreverNewsPriority(a)-foreverNewsPriority(b):0)||(sort==="newest"?Math.max(Date.parse(b.metadata.date)||0,Date.parse(b.metadata.updatedAt||"")||0)-Math.max(Date.parse(a.metadata.date)||0,Date.parse(a.metadata.updatedAt||"")||0):Math.max(Date.parse(a.metadata.date)||0,Date.parse(a.metadata.updatedAt||"")||0)-Math.max(Date.parse(b.metadata.date)||0,Date.parse(b.metadata.updatedAt||"")||0))||a.slug.localeCompare(b.slug)),[allGames,pool,locale,view,gossipOnly,search,sort,wow,guideKind,guideTopic,loreTopic]);
+ const filtered=useMemo(()=>(allGames?pool.slice():wow&&view==="guides"?guideKind==="insights"?contentInView(pool,"class-insights"):guideKind==="guides"?contentInView(pool,"guides"):pool.filter(p=>contentInView([p],"guides").length||contentInView([p],"class-insights").length):contentInView(pool,view,gossipOnly)).filter(p=>inGuideTopic(p,guideTopic)).filter(p=>loreTopic==="all"||p.metadata.tags?.includes(loreTopic)).filter(p=>{const t=guideTranslation(p,locale);return (t.title+" "+t.summary+" "+tagSearchText(p.metadata.tags??[],locale)).toLocaleLowerCase(locale).includes(search.toLocaleLowerCase(locale));}).sort(view==="news"&&sort==="newest"?newsOrder(posts):(a,b)=>(sort==="newest"?lastChanged(b)-lastChanged(a):lastChanged(a)-lastChanged(b))||a.slug.localeCompare(b.slug)),[allGames,posts,pool,locale,view,gossipOnly,search,sort,wow,guideKind,guideTopic,loreTopic]);
  const perPage=compactHub&&!hubId?3:6;
  const pages=Math.ceil(filtered.length/perPage);
  const page=Math.min(pages,Math.max(1,parseInt(params.get("page")||"1",10)||1));

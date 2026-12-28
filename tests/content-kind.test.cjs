@@ -206,3 +206,16 @@ test('Eclipse update is a single cross-edition news article with localized cover
     assert.ok(guideTranslation(post,locale).title && guideTranslation(post,locale).summary);
   }
 });
+
+test('new Forever, Diablo IV and Midnight news lead in that order; older Forever news does not block newer stories', () => {
+  const news = (slug, date, tags = [], updatedAt) => ({slug, metadata: {title: slug, date, updatedAt, tags: ['News', ...tags]}});
+  const order = list => list.slice().sort(kind.newsOrder(list)).map(p => p.slug);
+  const list = [
+    news('wow-burning-crusade-new', '2026-12-28'),
+    news('wow-midnight-new', '2026-12-28', ['Midnight']),
+    news('diablo-iv-updated', '2026-12-13', ['Diablo IV'], '2026-12-27'),
+    news('wow-forever-old', '2026-12-23', ['WoW Forever']),
+  ];
+  assert.deepEqual(order(list), ['diablo-iv-updated', 'wow-midnight-new', 'wow-burning-crusade-new', 'wow-forever-old']);
+  assert.equal(order([...list, news('wow-forever-new', '2026-12-26')])[0], 'wow-forever-new');
+});
