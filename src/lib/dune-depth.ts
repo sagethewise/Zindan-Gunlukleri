@@ -732,9 +732,9 @@ const entries:Record<string,E>={
           "Hintergrund der Handlung"
         ],
         [
-          "Üçüncü film Paul'ün yükselişini izleyen döneme yöneliyor. Dune Mesihi, ilk romanın kahramanlık anlatısını iktidarın siyasi ve insani bedelleri üzerinden yeniden sorgular. Ancak bu edebi kaynak, henüz yayımlanmamış filmde bütün olayların aynı biçimde yer alacağının garantisi değildir.",
-          "The third film moves into the period after Paul's rise. Dune Messiah challenges the first book's heroism through the political and human costs of power. Do not assume every novel event will appear unchanged before release.",
-          "Der dritte Film führt in die Zeit nach Pauls Aufstieg. Dune Messiah hinterfragt Heldentum anhand politischer und menschlicher Kosten. Vor Veröffentlichung lässt sich keine unveränderte Übernahme aller Romanereignisse annehmen."
+          "Üçüncü film Paul'ün yükselişini izleyen döneme yöneliyor. Dune Mesihi, ilk romanın kahramanlık anlatısını iktidarın siyasi ve insani bedelleri üzerinden yeniden sorgular. Yine de film bir uyarlamadır ve romandaki her olayı aynı biçimde anlatmaz.",
+          "The third film moves into the period after Paul's rise. Dune Messiah challenges the first book's heroism through the political and human costs of power. The film is an adaptation, so do not expect every event of the novel to appear unchanged.",
+          "Der dritte Film führt in die Zeit nach Pauls Aufstieg. Dune Messiah hinterfragt Heldentum anhand politischer und menschlicher Kosten. Der Film ist eine Adaption und übernimmt nicht jedes Romanereignis unverändert."
         ]
       ],
       [
@@ -744,9 +744,9 @@ const entries:Record<string,E>={
           "Vorbereitung fürs Publikum"
         ],
         [
-          "Paul'ün kararları, Jessica'nın siyasi hedefleri ve Chani'nin Fremen özgürlüğüne dair beklentileri arasındaki ayrılıklar ikinci filmde giderek belirginleşir. Devam filmine hazırlanmak isteyenler için bu ilişkileri yeniden izlemek iyi bir başlangıç noktası. Filmin kendisine ilişkin değerlendirmelerimizi ise gösterime girdikten sonra yapabiliriz.",
-          "Revisit the divergence between Paul's choices, Jessica's goals and Chani's hopes for Fremen freedom in the first two films. They provide context for discussing the sequel; this is not yet a film review.",
-          "Achte in den ersten beiden Filmen auf Unterschiede zwischen Pauls Entscheidungen, Jessicas Zielen und Chanis Hoffnungen auf Fremenfreiheit. Sie bilden den Kontext für die Fortsetzung; dies ist noch keine Filmkritik."
+          "Paul'ün kararları, Jessica'nın siyasi hedefleri ve Chani'nin Fremen özgürlüğüne dair beklentileri arasındaki ayrılıklar ikinci filmde giderek belirginleşir. Üçüncü filme hazırlanmak isteyenler için bu ilişkileri yeniden izlemek iyi bir başlangıç noktası.",
+          "Revisit the divergence between Paul's choices, Jessica's goals and Chani's hopes for Fremen freedom in the first two films. They provide the context for the third film.",
+          "Achte in den ersten beiden Filmen auf Unterschiede zwischen Pauls Entscheidungen, Jessicas Zielen und Chanis Hoffnungen auf Fremenfreiheit. Sie bilden den Kontext für den dritten Film."
         ]
       ]
     ],

@@ -10,6 +10,9 @@ import {localizedBooks} from "@/lib/anime/books";
 import {animeHub} from "@/lib/anime/hubs";
 import AnimeArticle from "./AnimeArticle";
 import Spoiler from "./Spoiler";
+import WorkSheet from "./WorkSheet";
+import {workFacts,arcFacts,workSummary} from "@/lib/work-facts";
+import {arcPages} from "@/lib/realm-episodes";
 import MeshiArticle from "./MeshiArticle";
 import {meshiBooks} from "@/lib/meshiBooks";
 import {CloverArticle} from "./CloverLore";
@@ -79,7 +82,7 @@ export function guideInfo(locale:Locale,world:string,slug:string){
   const available=hogwartsNewSlugs.includes(slug)?(["tr"] as const):(["tr","en","de"] as const);
   return {...pageMetadata({title:hp.seo,description:isSpoiler(a.href)?spoilerSafeDescription(a.title,guide(world,locale).name,locale):hp.metaDescription,locale,path:a.href,languages:Object.fromEntries(available.map(l=>[l,guide(world,l).base+"/"+slug])),image:a.image}),title:{absolute:hp.seo}};
  }
- if(isSpoiler(a.href))a.body=spoilerSafeDescription(a.title,guide(world,locale).name,locale);
+ if(isSpoiler(a.href))a.body=workSummary(world,slug,locale)??spoilerSafeDescription(a.title,guide(world,locale).name,locale);
  const open=(arcDepth(world,slug,locale)??characterDepth(world,slug,locale))?.intro;
  if((world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&slug.startsWith("character-"))a.body=open?leadSentences(open):{tr:"Karakterin hikâyesi, yetenekleri ve bağlantıları. Spoiler içeren bilgileri kendin açabilirsin.",en:"Character story, abilities and connections. Reveal spoilers on demand.",de:"Geschichte, Fähigkeiten und Beziehungen. Du kannst Spoiler selbst einblenden."}[locale];
  const own=featuredSeo(world,slug,locale);
@@ -114,6 +117,9 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  if(slug.startsWith("character-"))return <RealmPerson locale={locale} world={world} slug={slug} hub={hub} rows={rows}/>;
  const depth=world==="lord-of-the-rings"?middleEarthDepth(slug,locale):universeDepth(world,slug,locale);
  const arc=arcDepth(world,slug,locale);
+ const range=arcPages.find(p=>p.world===world&&p.slug===slug)?.episode;
+ const sheet=range?arcFacts(world,range,locale):workFacts(world,slug,locale);
+ const openSources=!hp&&!localized&&!clover&&!book&&meshi<0&&!middleEarthArticle(locale,slug)?depth?.sources:undefined;
  const related=rows.filter(r=>r.slug!==slug).sort((x,y)=>Number(y.group===a.group)-Number(x.group===a.group)).slice(0,3);
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  return <div className={"dd-shell dd-editorial-reader "+s.reader}>
@@ -134,15 +140,18 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className="dd-reader-cover"><Image priority fill src={a.image} sizes="100vw" alt="" className="object-cover"/></div></div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
+ <WorkSheet data={sheet} locale={locale}/>
+ <RealmScreen world={world} slug={slug} locale={locale}/>
  {arc&&<><h2 id="about">{t("Bu bölümler hakkında","About these episodes","Über diese Folgen")}</h2><p>{arc.intro}</p></>}
  {readerQuestions(world,slug,locale).map((item,i)=><section key={item.question}><h2 id={"question-"+(i+1)}>{item.question}</h2><p>{item.answer}</p></section>)}
- <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0||(world==="harry-potter"&&!hp&&isSpoiler(a.href))||(world==="lord-of-the-rings"&&!middleEarthArticle(locale,slug)&&isSpoiler(a.href))||(world==="warcraft"&&isSpoiler(a.href))} locale={locale} key={slug}>
+ <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0&&isSpoiler(a.href)||(world==="harry-potter"&&!hp&&isSpoiler(a.href))||(world==="lord-of-the-rings"&&!middleEarthArticle(locale,slug)&&isSpoiler(a.href))||(world==="warcraft"&&isSpoiler(a.href))} locale={locale} key={slug}>
  {world==="lord-of-the-rings"&&middleEarthArticle(locale,slug)?<MiddleEarthArticle locale={locale} slug={slug} hub={hub}/>:hp?<HogwartsArticle slug={slug} hub={hub}/>:localized&&locale!=="tr"?<AnimeArticle key={slug} {...{locale,world,slug,hub}}/>:meshi>=0?<MeshiArticle key={slug} index={meshi} hub={hub}/>:clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
  <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
- {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
+ {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
  {arc&&<><h2 id="story">{t("Olayların akışı","What happens","Was passiert")}</h2><p>{arc.story}</p><h2 id="meaning">{t("Neden önemli?","Why it matters","Warum es wichtig ist")}</h2><p>{arc.meaning}</p><h2 id="people">{t("Öne çıkan karakterler","Main characters","Wichtige Figuren")}</h2><ul>{arc.people.flatMap(id=>rows.filter(r=>r.slug===id)).map(r=><li key={r.slug}><Link href={r.href}>{r.title}</Link></li>)}</ul></>}
  </>}
- <RealmScreen world={world} slug={slug} locale={locale}/>
+ </Spoiler>
+ {openSources&&<><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{openSources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {serial==="arcs"&&<small>{t("Bölüm aralıkları animeye göre hazırlanmış editoryal bir izleme rehberidir.","Episode ranges are an editorial guide to the anime.","Die Folgenbereiche sind eine redaktionelle Orientierung für den Anime.")}</small>}
  {sequence.length>0&&<div className={s.bookLinks} style={{marginBlock:20}}>{sequence.map((r,j)=>current<0||Math.abs(current-j)===1?<Link key={r.slug} href={r.href}>{current>j?"← ":""}{r.title}{current<j?" →":""}</Link>:null)}</div>}
  {slug==="harry-potter-series"&&<p><Link href={hub+"/hbo"}>{t("HBO’nun yayın duyurusu","HBO premiere announcement","HBO-Starttermin")} ↗</Link></p>}
@@ -150,8 +159,6 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  {slug==="hbo"&&<a href="https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas">HBO · Warner Bros. Discovery ↗</a>}
  {slug==="season-two"&&<a href="https://frieren-anime.jp/onair/">Frieren · On Air ↗</a>}
  {slug==="midnight"&&<a href="https://worldofwarcraft.blizzard.com/en-us/news/24264417">Blizzard · Midnight ↗</a>}
- 
- </Spoiler>
  </article>{lorePager?<LorePager locale={locale} items={loreSequence} slug={slug} back={back}/>:<Link className="dd-text-link" href={back}>← {name} · {a.label}</Link>}</div></div>
  {!lorePager&&<section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><div className="dd-guide-grid">{related.map(r=><Link key={r.slug} className="dd-guide-card group" href={r.href}><div className="dd-guide-image"><Image src={r.image} alt="" fill sizes="360px" className="object-cover"/></div><div className="dd-guide-info"><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,flexWrap:"wrap"}}><span className="dd-kicker">{r.label}</span>{isSpoiler(r.href)&&<SpoilerAlert locale={locale}/>}</div><h3>{r.title}</h3>{!isSpoiler(r.href)&&<p>{r.body}</p>}</div></Link>)}</div></section>}</>}</div>
 }

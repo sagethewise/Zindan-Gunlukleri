@@ -1,0 +1,27 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const load=require('./load-lib.cjs');
+const {workFacts,arcFacts,workFactPages,workSummary}=load('work-facts');
+const {isSpoiler}=load('spoilers');
+
+test('every fact sheet is complete and different in each language',()=>{
+ assert.ok(workFactPages.length>=60);
+ const seen=new Set();
+ for(const page of workFactPages){const [world,slug]=page.split('/');
+  for(const locale of ['tr','en','de']){const {facts,points}=workFacts(world,slug,locale);
+   assert.ok(facts.length>=4&&facts.length<=8,page+' '+facts.length);assert.ok(points.length>=3&&points.length<=5,page);
+   for(const [label,value] of facts)assert.ok(label&&value&&!/undefined|Invalid/.test(value),page+' '+label);
+   for(const point of points){assert.ok(point.length>=30&&point.length<=200,page+' '+point.length+' '+point);assert.doesNotMatch(point,/[—→]|https?:/);assert.ok(!seen.has(point),point);seen.add(point)}
+   assert.ok(workSummary(world,slug,locale).length<=400)}
+  if(['frieren','black-clover','delicious-in-dungeon'].includes(world))assert.doesNotMatch(JSON.stringify(workFacts(world,slug,'tr')),/\bdizi|çizgi film/i);
+ }
+});
+test('episode groups count their episodes',()=>{
+ assert.deepEqual(arcFacts('frieren','29–33','en').facts.at(-1),['Episodes','29–33 (5 in total)']);
+ assert.equal(arcFacts('dune','1–2','tr'),null);
+ assert.equal(workFacts('dune','unknown','tr'),null);
+});
+test('pages without story reveals are open, the others stay marked',()=>{
+ for(const page of ['dune/prophecy','harry-potter/films','star-wars/andor','frieren/manga'])assert.equal(isSpoiler('/x/'+page),false,page);
+ for(const page of ['dune/messiah','harry-potter/cursed-child','star-wars/rebels','star-wars/mando','frieren/season-two','frieren/arc-aura'])assert.equal(isSpoiler('/x/'+page),true,page);
+});
