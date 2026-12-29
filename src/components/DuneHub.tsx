@@ -3,6 +3,8 @@ import {characterCardsFor,characterDisplayTitle,sheetProfilesForLocale,sheetProf
 import CharacterSheetReader from "./CharacterSheetReader";
 import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
 import Spoiler from "./Spoiler";
+import WorkSheet from "./WorkSheet";
+import {workFacts,workSummary} from "@/lib/work-facts";
 import LorePager from "./LorePager";
 import DuneScreen,{duneScreenRoles} from "./DuneScreen";
 import DuneCharacterFacts from "./DuneCharacterFacts";
@@ -167,7 +169,7 @@ export function storyInfo(locale:Locale,slug:string){
  const a=reference(locale,slug)??catalog(locale).find(s=>s.slug===slug);
  if(!a)notFound();
  const own=featuredSeo("dune",slug,locale);
- return pageMetadata({title:own?.title??a.title+" | Dune",description:own?.description??(isSpoiler(base(locale)+"/"+slug)?spoilerSafeDescription(a.title,"Dune",locale):a.body.slice(0,158)),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
+ return pageMetadata({title:own?.title??a.title+" | Dune",description:own?.description??(isSpoiler(base(locale)+"/"+slug)?workSummary("dune",slug,locale)??spoilerSafeDescription(a.title,"Dune",locale):a.body.slice(0,158)),locale,path:base(locale)+"/"+slug,languages:Object.fromEntries((["tr","en","de"] as const).map(l=>[l,base(l)+"/"+slug])),image:portraitFor("dune",slug)??cover(a.i)});
 }
 export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  if(slug===reviewSlug)return <DuneReviewArticle locale={locale}/>;
@@ -216,17 +218,20 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  </div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={"dune-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
+ <WorkSheet data={workFacts("dune",slug,locale)} locale={locale}/>
+ <DuneScreen slug={slug} locale={locale}/>
  {readerQuestions("dune",slug,locale).map((item,i)=><section key={item.question}><h2 id={"question-"+(i+1)}>{item.question}</h2><p>{item.answer}</p></section>)}
  <Spoiler locale={locale} enabled={isSpoiler(hub+"/"+slug)}>
  <h2 id="intro">{[t("Caladan’dan Arrakis’e","From Caladan to Arrakis","Von Caladan nach Arrakis"),t("Duyuru","Announcement","Ankündigung"),t("Arka plan","Background","Hintergrund"),t("Okuma sırasında "+(a.pos+1)+". kitap","Book "+(a.pos+1)+" in reading order","Band "+(a.pos+1)+" der Reihe"),t("İzleme sırası","Viewing order","Reihenfolge"),t("Oynanış","Gameplay","Spielprinzip")][a.group]}</h2>
  <p>{a.body}</p>
- <DuneScreen slug={slug} locale={locale}/>
  <h2 id="focus">{[t("Leto’nun stratejisi","Leto’s strategy","Letos Strategie"),t("Hazırlık","Getting ready","Vorbereitung"),t("Bir ayrıntı","A closer look","Ein genauerer Blick"),t("Okurken aklında olsun","Reading notes","Lesenotizen"),t("İzlerken dikkat edin","What to watch for","Worauf es ankommt"),t("İlk adım","Getting started","Erste Schritte")][a.group]}</h2>
  <p>{a.more}</p>
  {a.details?.map((block,i)=><section key={block.title}><h2 id={"part-"+i}>{block.title}</h2><p>{block.body}</p></section>)}
- {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
+ {depth&&<>{depth.sections.map((section,i)=><section key={i}><h2 id={"depth-"+i}>{section.title}</h2><p>{section.body}</p></section>)}</>}
+ </Spoiler>
+ {depth&&<><h2 id="sources">{t("Kaynaklar ve ileri okuma","Sources and further reading","Quellen und weiterführende Literatur")}</h2><ul>{depth.sources.map(s=><li key={s.title}>{s.url?<a href={s.url}>{s.title} ↗</a>:s.title}</li>)}</ul></>}
  {a.href&&<p><a href={a.href}>{a.link} ↗</a></p>}
  {a.group===3&&<p>{all.filter(b=>b.group===3&&Math.abs(b.pos-a.pos)===1).map(b=><Link key={b.slug} href={hub+"/"+b.slug} className="block">{b.pos<a.pos?"← ":"→ "}{b.title}</Link>)}</p>}
- </Spoiler></article>{a.group===2&&!review?<LorePager locale={locale} items={all.filter(b=>b.group===2&&!metadataFor(b.slug).sources.includes(5)).map(b=>({slug:b.slug,title:b.title,href:hub+"/"+b.slug,body:b.body}))} slug={slug} back={hub+"#lore"}/>:<Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link>}</div></div>
+ </article>{a.group===2&&!review?<LorePager locale={locale} items={all.filter(b=>b.group===2&&!metadataFor(b.slug).sources.includes(5)).map(b=>({slug:b.slug,title:b.title,href:hub+"/"+b.slug,body:b.body}))} slug={slug} back={hub+"#lore"}/>:<Link className="dd-text-link" href={back}>← Dune · {review?t("İncelemeler","Reviews","Analysen"):meta.story?"Lore":a.label}</Link>}</div></div>
  {!(a.group===2&&!review)&&<section className="dd-section"><div className="dd-section-head"><h2>{t("İlgili içerikler","Related reading","Weiterführende Beiträge")}</h2></div><Cards locale={locale} items={related}/></section>}</div>
 }

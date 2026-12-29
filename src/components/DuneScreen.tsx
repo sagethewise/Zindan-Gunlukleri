@@ -101,6 +101,8 @@ export function duneScreenRoles(slug:string):{title:string;actor:string}[]{
  const role=duneRoleNames[slug];if(!role)return [];
  return [...films["part-three"],...films.villeneuve.toReversed(),...films.adaptations.toReversed()].flatMap(({title,cast})=>cast.split(";").map(pair=>pair.split("|")).filter(([,name])=>name===role).map(([actor])=>({title,actor})));
 }
+/* Role names that would give away the story, since the cast is shown outside the spoiler box. */
+const spoilerRoles=["Hayt"];
 export default function RealmScreen({slug,locale,world}:{slug:string;locale:Locale;world?:string}){
  const page=screenPages.find(p=>p.world===world&&p.slug===slug);
  const records=page?[productions[page.id]]:films[world?world+'/'+slug:slug];if(!records)return null;
@@ -118,7 +120,7 @@ export default function RealmScreen({slug,locale,world}:{slug:string;locale:Loca
  <a href={rt} target="_blank" rel="noopener noreferrer">Rotten Tomatoes · {t("İzleyici","Audience","Publikum")} ↗<strong>{percent(r[3])}</strong></a>
  </div><small>{t("Puan kontrolü","Ratings checked","Bewertungen geprüft am")} · {date}</small></>}
  <b>{voice==="ja"?t("Japonca seslendirme","Japanese voices","Japanische Stimmen"):voice==="en"?t("İngilizce seslendirme","English voices","Englische Stimmen"):t("Başlıca oyuncular","Principal cast","Hauptbesetzung")}</b>
- <div className={s.screenCast}>{cast.split(";").map(pair=>{const [actor,role]=pair.split("|");return <div key={actor}><b>{actor}</b><span>{role}</span></div>})}</div>
+ <div className={s.screenCast}>{cast.split(";").map(pair=>{const [actor,role]=pair.split("|");return <div key={actor}><b>{actor}</b><span>{spoilerRoles.includes(role)?t("Rolün adı spoiler içerir","Role name is a spoiler","Rollenname ist ein Spoiler"):role}</span></div>})}</div>
  <a href={imdb+"fullcredits/"} target="_blank" rel="noopener noreferrer">{t("IMDb’de tüm kadroyu gör","Full cast on IMDb","Gesamte Besetzung auf IMDb")} ↗</a>
  </div></details>})}</section>
 }

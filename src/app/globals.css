@@ -201,6 +201,7 @@ body{background:var(--dd-bg);color:var(--dd-ink);font-family:var(--ds-font-body)
 .dd-reader-cover{position:relative;width:min(100%,1180px);height:363px;overflow:hidden;margin:25px auto 0;border-radius:14px}
 .dd-reader-layout{display:grid;grid-template-columns:220px minmax(0,780px);gap:35px;justify-content:center;align-items:start}
 .dd-reader-nav{position:sticky;top:95px;padding:14px 0;max-height:75vh;overflow:auto}
+:where(.dd-reader-nav) .hp-toc-toggle{display:none}
 .dd-reader-nav nav{display:flex;flex-direction:column;gap:8px;font-size:12px;line-height:1.5;margin-top:15px;color:var(--dd-muted)}
 .dd-reader-nav nav a:hover{color:var(--dd-green);text-decoration:underline}
 .dd-progress{height:4px;background:#ded9cf;border-radius:5px;margin-top:12px}

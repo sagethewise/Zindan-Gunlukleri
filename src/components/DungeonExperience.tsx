@@ -1,3 +1,5 @@
+import RealmArchive from "./RealmArchive";
+import {gameSheet} from "@/lib/game-sheets";
 import {instancePath} from "@/lib/instance-pages";
 import Image from "next/image";
 import {type CSSProperties} from "react";
@@ -11,6 +13,7 @@ import {getAllPostsByType} from "@/lib/posts";
 import HybridHub from "./HybridHub";
 import GamesDiscovery from "./GamesDiscovery";
 import GuideCatalog from "./GuideCatalog";
+import HubNav from "./HubNav";
 import AllPages from "./AllPages";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import GuideCards from "./GuideCards";
@@ -112,6 +115,7 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  const world:Record<string,string>={"diablo-v":"Sanctuary","path-of-exile":"Wraeclast","magic-the-gathering":label("Çoklu Evren","Multiverse","Multiversum"),divinity:"Rivellon","dungeons-dragons":"Forgotten Realms","world-of-darkness":"World of Darkness","elder-scrolls":"Tamriel"};
  const title=edition?.edition==="retail"?"WoW Midnight":hub.name;
  const latest=summaries.length>=4&&!parent&&!view?summaries.slice(0,3):[];
+ const sheet=view?null:gameSheet(hub.id,locale);
  const jump=parent?"#editions":classic?"#dungeons":"#articles";
  const action=parent?t.choose:classic?t.dungeons:copy.all;
  return <div id="overview" className="dd-shell hp hp-library" style={{"--tone":hub.accent} as CSSProperties}>
@@ -120,16 +124,17 @@ export async function GameHub({locale,hub,query={}}:{locale:Locale;hub:Hub;query
  <div><small>{gameType[hub.id]||"MMORPG"} / {world[hub.id]||"Azeroth"}</small><h1>{title}</h1><p>{hub.text[locale]}</p>
  <div className="hp-actions"><Link href={jump}>{action} →</Link>
  {edition?<Link href={localizedPath(locale,"games","hub/world-of-warcraft")}>{t.choose} →</Link>:parent?<Link href="https://everpath.zindangunlukleri.com/">Everpath ↗</Link>:<Link href={localizedPath(locale,"games")}>{messages[locale].games} →</Link>}</div></div></header>
- <nav className="hp-nav" aria-label={title}><Link href={root+"#overview"} aria-current={!view?"page":undefined}>{label("Genel Bakış","Overview","Überblick")}</Link>
+ <HubNav label={title}><Link href={root+"#overview"} aria-current={!view?"page":undefined}>{label("Genel Bakış","Overview","Überblick")}</Link>
  {parent&&<Link href="#editions">{label("Sürümler","Editions","Versionen")}</Link>}
  {classic&&<Link href="#dungeons">{t.dungeons}</Link>}
  {sections.map(v=><Link key={v} aria-current={view===v?"page":undefined} href={root+"?view="+v+"#articles"}>{copy[v]}</Link>)}
- </nav>
+ </HubNav>
  <div className="hp-meta"><b><small>{label("Tür","Genre","Genre")}</small>{gameType[hub.id]||"MMORPG"}</b><b><small>{label("Dünya","World","Welt")}</small>{world[hub.id]||"Azeroth"}</b>
  {parent?<b><small>{label("Sürümler","Editions","Versionen")}</small>Forever · Midnight · Classic</b>:classic?<b><small>{label("Seviye","Level","Stufe")}</small>1–70</b>:<b><small>{copy.all}</small>{posts.length}</b>}
  <Link href={localizedPath(locale,"games")}>{messages[locale].games} →</Link></div>
  {parent&&<WowEditionCards locale={locale}/>}
  {latest.length>0&&<section><header><h2>{label("Öne çıkanlar","Highlights","Im Fokus")}</h2></header><div className="hp-news">{latest.map((p,i)=><Link key={p.slug} href={localizedPath(locale,"games",p.slug)}><span><Image src={p.metadata.coverImage||hub.image} alt="" fill sizes={i?"180px":"840px"}/></span><div><small>{copy[contentKind(p)]}</small><h3>{guideTranslation(p,locale).title}</h3><em>{t.explore} →</em></div></Link>)}</div></section>}
+ {sheet&&<RealmArchive world={hub.id} locale={locale} content={sheet} game/>}
  {posts.length>0&&<div className={special?"hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever":"dd-games-index hp-list"}>
  <GuideCatalog key={view} posts={summaries} locale={locale} hubId={hub.id} embedded={special} compactHub={!special} query={query}/></div>}
  {classic&&<ClassicReferences locale={locale}/>}
