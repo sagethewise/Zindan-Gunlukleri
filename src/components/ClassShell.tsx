@@ -11,6 +11,7 @@ import {guideTranslation} from "@/lib/guide-translations";
 import {getPostBySlug} from "@/lib/posts";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import HubDock from "./HubDock";
+import PageFaq from "./PageFaq";
 import {classTab,foreverTabs} from "./HybridHub";
 import "./hybrid-hub.css";
 import "./forever-guide.css";
@@ -32,6 +33,7 @@ export default function ClassShell({locale,cls,slug,title,kicker,summary,jumps,c
   {cls&&<nav className="cg-topics" aria-label={t("Sınıf kayıtları","Class records","Klassendaten")}>{link(classGuidePath(locale,cls,"talents"),t("Bütün talentlar","All talents","Alle Talente"),slug==="talents")}{link(classGuidePath(locale,cls,"abilities"),t("Bütün yetenekler","All abilities","Alle Fähigkeiten"),slug==="abilities")}{link(classGuidePath(locale,cls,"changes"),t("Değişiklikler","Changes","Änderungen"),slug==="changes")}</nav>}
   {jumps&&jumps.length>1&&<nav className="cg-jump" aria-label={t("Bu sayfada","On this page","Auf dieser Seite")}>{jumps.map(([anchor,label])=><a key={anchor} href={"#"+anchor}>{label}</a>)}</nav>}</header>
  {children}
+ {cls&&!slug&&<PageFaq page={"class/"+cls} locale={locale}/>}
  </article>
  {reading.length>0&&<nav className="ig-related" aria-label={t("Rehberler","Guides","Guides")}><h2>{t(`${className} için rehberler`,`Guides for your ${className}`,`Guides für ${className}`)}</h2><ul>{reading.map(p=><li key={p.slug}><Link href={localizedPath(locale,"games",p.slug)}>{guideTranslation(p,locale).title}</Link></li>)}</ul></nav>}
  <nav className="ig-related" aria-label={t("Devamı","More","Mehr")}><h2>{t("Karakterini hazırla","Get your character ready","Bereite deinen Charakter vor")}</h2><ul><li><Link href={localizedPath(locale,"games","hub/"+foreverHubId)+"?view=dungeon-guides#articles"}>{t("Dungeon rehberleri","Dungeon guides","Dungeon-Guides")}</Link></li><li><a href={everpath+"/items"}>{t("Everpath eşya kataloğu","Everpath item catalogue","Everpath-Gegenstandskatalog")}</a></li></ul></nav>

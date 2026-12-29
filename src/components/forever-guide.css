@@ -122,3 +122,8 @@
 .cg-entries p[lang]{white-space:pre-line}.fg-name em{font-style:normal;font-size:14px;color:#86d8a3}.hp-detail #articles .cg-ranks{font-size:14px;font-variant-numeric:tabular-nums}
 .cg-tier{display:grid;gap:10px}.cg-tier h3 span{font-weight:400;font-size:15px;color:var(--ig-muted)}
 .cg-diff{display:grid;gap:10px}.cg-diff dt{font-size:14px;font-weight:600;color:#9fc6e8}.cg-diff dd{font-size:14px;line-height:1.5;color:#dbe4ec;overflow-wrap:anywhere;white-space:pre-line}.cg-diff dd small{display:inline-block;min-width:62px;font-size:14px;color:var(--ig-muted)}.cg-diff .is-before{color:#94a3b0}
+/* Questions and answers at the end of a page: plain text in two columns */
+.hp-detail #articles .fg-block.pf{margin-block:36px 28px;gap:20px}
+.pf-list{display:grid;gap:24px 36px}.pf-list>div{display:grid;gap:8px;align-content:start;min-width:0;padding-top:16px;border-top:1px solid #ffffff2b}
+.hp-detail #articles .pf-list h3{font:600 18px/1.35 var(--ds-font-heading);color:#f3eee6}
+@media(min-width:900px){.pf-list{grid-template-columns:repeat(2,minmax(0,1fr))}}

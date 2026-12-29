@@ -11,8 +11,10 @@ import HubDock from "./HubDock";
 import {instanceExtra,raidBossNames} from "@/lib/instance-extra";
 import {getDungeonDetail} from "@/lib/dungeon-details";
 import InstanceGuide from "./InstanceGuide";
+import PageFaq from "./PageFaq";
 import {foreverTabs} from "./HybridHub";
 import "./hybrid-hub.css";
+import "./forever-guide.css";
 
 export type InstanceProps={params:Promise<{id:string;slug:string}>};
 export const instanceParams=(kind:InstanceKind)=>(kind==="raid"?raidPages.map(r=>r.slug as string):dungeonPages.map(d=>d.id)).map(slug=>({id:foreverHubId,slug}));
@@ -33,6 +35,7 @@ export default function InstancePage({locale,kind,id,slug}:{locale:Locale;kind:I
  <HubDock tabs={foreverTabs(locale)} locale={locale} active={kind==="dungeon"?3:4}/>
  <div className="hp-detail dd-warcraft-hub dd-game-portal dd-edition-page dd-edition-forever"><section id="articles" className="dd-section dd-content-catalog dd-warcraft-catalog">
  <InstanceGuide key={slug} kind={kind} slug={slug} locale={locale} extra={instanceExtra(slug,kind==="raid"?raidBossNames(slug):getDungeonDetail(slug)?.bosses.map(b=>b.name)??[],locale)}/>
+ <PageFaq page={kind+"/"+slug} locale={locale}/>
  <nav className="ig-related" aria-label={t("Diğer rehberler","More guides","Weitere Guides")}><h2>{kind==="dungeon"?t("Yakın seviyedeki zindanlar","Dungeons at a similar level","Dungeons auf ähnlicher Stufe"):t("Diğer raid rehberleri","Other raid guides","Weitere Raid-Guides")}</h2><ul>{relatedInstances(kind,slug).map(r=>{const d=dungeonPages.find(x=>r.kind==="dungeon"&&x.id===r.slug);return <li key={r.slug}><Link href={instancePath(locale,r.kind,r.slug)}>{instancePageName(locale,r.kind,r.slug)}</Link>{d&&<span> {d.min}–{d.max}</span>}</li>})}</ul></nav>
  </section></div></div>;
 }
