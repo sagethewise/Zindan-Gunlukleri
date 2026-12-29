@@ -10,6 +10,8 @@ import {guideTranslation} from "@/lib/guide-translations";
 import {foreverAnalyticsPath} from "@/lib/forever-analytics-seo";
 import HubDock from "./HubDock";
 import GuideCatalog from "./GuideCatalog";
+import RealmArchive from "./RealmArchive";
+import {gameSheet} from "@/lib/game-sheets";
 import AllPages from "./AllPages";
 import {dungeonPages,foreverHubId,instancePageName,instancePath,raidPages} from "@/lib/instance-pages";
 import DungeonTimer from "./DungeonTimer";
@@ -56,6 +58,7 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  const art=(src:string,size="360px")=><Image alt="" fill src={src||hub.image} sizes={size==="100vw"?"(max-width:1440px) 100vw, 1376px":size} priority={size==="100vw"}/>;
  const head=(title:string,desc:string)=><header><small>GAME PORTAL</small><h2>{title}</h2><p>{desc}</p></header>;
  const detail=wow&&typeof query.view==="string"&&["news","guides","raid-guides","dungeon-guides","class-insights","class-analytics","lore"].includes(query.view);
+ const sheet=gameSheet(hub.id,locale);
  const season=t("Sezon 16","Season 16","Saison 16");
  return <div id="overview" className={"dd-shell hp "+(wow?"hp-wow":bg?"hp-bg":"hp-d4")} style={{"--tone":wow?"#86d9b9":d4?"#ed9174":"#cfaae9"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
@@ -68,6 +71,7 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  {bg&&<section className="hp-strip"><div><b>{t("Spoiler kontrolü","Spoiler controls","Spoiler-Schutz")}</b><p>{t("Özetler açık. Yalnızca işaretli hikâye ayrıntıları gizli.","Summaries stay visible. Only marked plot details are hidden.","Kurztexte bleiben sichtbar. Nur markierte Handlungsdetails sind verborgen.")}</p></div><label><input type="checkbox" role="switch" id="hp-reveal"/> {t("Spoilerları göster","Show spoilers","Spoiler anzeigen")}</label></section>}
  <section>{head(t(world+" gündemi","Latest from "+world,"Neues aus "+world),t("Editoryal seçimler ve güncel haberler.","Editorial picks and latest news.","Redaktionstipps und aktuelle Nachrichten."))}
  <div className="hp-news">{latest.map((p,i)=><Link key={p.slug} href={article(p.slug)}><span>{art(p.metadata.coverImage||hub.image,i?"180px":"840px")}</span><div><small>{p.metadata.tags?.includes("Lore")?"Lore":isNews(p)?news:guides}</small><h3>{guideTranslation(p,locale).title}</h3><em>{open} →</em></div></Link>)}</div></section>
+ {sheet&&<RealmArchive world={hub.id} locale={locale} content={sheet} game/>}
  <section id="explore">{head(wow?t("Macerana hazırlan","Prepare for adventure","Bereite dich vor"):d4?t("Build’ini hazırla","Plan your build","Plane deinen Build"):t("Faerûn’u keşfet","Explore Faerûn","Entdecke Faerûn"),hub.text[locale])}
  <div className="hp-tiles">{tiles.map(([name,url,slug])=><Link key={name} href={url}><span>{art(posts.find(p=>p.slug===slug)?.metadata.coverImage||hub.image)}</span><b>{name} <em>→</em></b></Link>)}</div></section>
  {wow&&<section>{head(t("Azeroth yolculuğunun araçları","Tools for Azeroth","Tools für Azeroth"),t("Raid takvimi ve oyuncu araçları.","Raid calendar and player tools.","Raidkalender und Spielhilfen."))}<DungeonTimer locale={locale} initialNow={Date.now()}/><div className="hp-promos">{[["Forever Class Analytics",analytics,"wow-forever-class-population-december-2026"],["Everpath",ever,"wow-forever-dungeon-overview-guide"]].map(([name,url,slug])=><Link key={name} href={url}><div><small>{open}</small><h3>{name}</h3><em>→</em></div><span>{art(posts.find(p=>p.slug===slug)?.metadata.coverImage||hub.image)}</span></Link>)}</div></section>}
