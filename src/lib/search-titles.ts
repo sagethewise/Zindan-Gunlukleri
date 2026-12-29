@@ -3,6 +3,7 @@ import type {Locale} from "./i18n";
 /** Search titles for articles whose display title is too long for a result page. */
 const articles:Record<string,Partial<Record<Locale,string>>>={
  "blizzcon-2028-dates-blizzard-showcase-2027":{tr:"BlizzCon 2028 tarihleri ve 2027 Blizzard Showcase",en:"BlizzCon 2028 dates and Blizzard Showcase 2027",de:"BlizzCon 2028: Termin und Blizzard Showcase 2027"},
+ "diablo-ii-resurrected-22-nights-of-terror-december-2026":{tr:"Diablo II Resurrected: 22 Nights of Terror bonusları",en:"Diablo II Resurrected: 22 Nights of Terror bonuses",de:"Diablo II Resurrected: 22 Schreckensnächte, alle Boni"},
  "diablo-iv-hotfix-december-8-2026":{de:"Diablo IV 3.3.0 Hotfix 1: Horadrische Gegenstände"},
  "diablo-iv-patch-3-3-1-december-2026":{de:"Diablo IV Patch 3.3.1: Korrekturen für Saison 16"},
  "diablo-iv-season-16-three-uniques-blocklisted":{tr:"Diablo IV Sezon 16: Üç Unique geçici olarak kapatıldı",en:"Diablo IV Season 16: Three Uniques temporarily blocked",de:"Diablo IV Saison 16: Drei Unikate vorerst gesperrt"},
