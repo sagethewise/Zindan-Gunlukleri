@@ -109,6 +109,24 @@ Aşağıdaki tablo Selig varyantının hedef ekipmanıdır. Diğer varyantlarda 
 - Stone of Jordan ile Physical Resistance değerine dikkat et.
 - Paragon savunma düğümlerine öncelik ver; Selig eşikleri sağlanmadan yüksek Torment'e geçme.
 
+## Sık sorulan sorular
+
+### Selig varyantına ne zaman geçmeliyim?
+
+Beş koşulun hepsi tamamlanınca: 473 temel can, en az 550 Maximum Fury, Tibault's Will hariç 20–24 Fury Regeneration, 250 Paragon puanı ve Endurant Faith. Biri bile eksikse Mythic varyantında kal ve Maximum Life bonuslarını çıkarma.
+
+### Mythic eşyam yoksa Whirlwind Barbarian oynayabilir miyim?
+
+Evet. 70. seviyede Legendary varyantıyla başlarsın, bunun için Mythic gerekmez. Sıradaki adım Gohr's Devastating Grips, Tibault's Will veya Ramaladni's Magnum Opus gibi bir Unique bulmaktır. Mythic eşyalar üçüncü adımdır.
+
+### Selig ile oynarken neden hâlâ ölüyorum?
+
+Büyük olasılıkla Fury'n bitiyor. Bu varyantta aldığın hasarı Fury karşılar, yani havuz boşalınca savunman da gider. Fury azaldığında dönmeyi sürdürme, önce kaynağını topla. Ayrıca eşyalarında, Charm'larında ve Seal'ında Maximum Life bonusu kalmadığını kontrol et.
+
+### Iron Skin yerine ne kullanmalıyım?
+
+Selig varyantında Leap daha uygundur. Iron Skin'in verdiği ek can bu kurulumda ters etki yapabilir, Leap ise Arsenal ve Crusher sinerjisini besler. Diğer varyantlarda bu sorun yoktur.
+
 Kasırgan hiç durmasın, Sanctuary'de bol şans!
 
 [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24077223)

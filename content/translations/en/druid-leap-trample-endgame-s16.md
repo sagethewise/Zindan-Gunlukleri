@@ -124,6 +124,24 @@ Use Raheir for Tower/Push. In open world, choose Subo (Critical Strike Damage pa
 - **Grizzly Rage CDR:** Cooldown Reduction on eligible jewelry; if needed, Calm Before the Storm instead of Iron Feather.
 - **Trample loop:** Check Insatiable Fury and five-second timing.
 
+## Frequently asked questions
+
+### Which items do I need to start Leap Druid?
+
+Insatiable Fury and Ifeh's Dire Totem. You don't need Mythics, the Temu Leap Druid setup starts at around 200 Paragon points. If Insatiable Fury hasn't dropped yet, don't switch and keep playing [Lightning Storm Claw](/en/games/druid-lightning-storm-claw-leveling-s16).
+
+### Why does Trample go on a 12-second cooldown?
+
+Because you missed the five-second window. Insatiable Fury only keeps the loop going if you use Trample again within five seconds. Keep leaping while you travel between packs, that is where it breaks most easily.
+
+### Why does Critical Strike Chance stop at 85%?
+
+Howling Thunder adds the remaining 15%, so the total is already 100%. Once your character sheet shows 85%, move to Critical Strike Damage on axe and totem. Below that, get Critical Strike Chance on the totem first.
+
+### Can Leap Druid clear Tower 150?
+
+150 is a target, not a guarantee. The confirmed result is Tower 143, cleared with the Standard setup on the PTR. For 150 you need Mythic items, level 150 glyphs and Masterworking.
+
 Good luck in Sanctuary!
 
 [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24267729)

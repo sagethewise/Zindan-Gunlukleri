@@ -124,6 +124,24 @@ Raheir für Turm/Push. In der offenen Welt Subo (kritischer Trefferschaden) mit 
 - **Grizzlyzorn-Abklingzeitreduktion:** Abklingzeitreduktion auf geeignetem Schmuck; bei Bedarf Ruhe vor dem Sturm statt Eisenfeder.
 - **Niedertrampeln-Zyklus:** Unersättliche Wut und Fünf-Sekunden-Rhythmus prüfen.
 
+## Häufige Fragen
+
+### Welche Gegenstände brauche ich für den Sprung-Druiden?
+
+Unersättliche Wut und Ifehs Totem des Unheils. Mythische Gegenstände sind nicht nötig, die Variante Temu Leap Druide beginnt bei etwa 200 Paragonpunkten. Ist Unersättliche Wut noch nicht gefallen, wechsle nicht und spiele weiter [Gewittersturm-Klaue](/de/spiele/druid-lightning-storm-claw-leveling-s16).
+
+### Warum hat Niedertrampeln plötzlich 12 Sekunden Abklingzeit?
+
+Weil du das Zeitfenster von fünf Sekunden verpasst hast. Unersättliche Wut hält den Zyklus nur, wenn du Niedertrampeln innerhalb von fünf Sekunden erneut einsetzt. Springe auch auf dem Weg zwischen den Gruppen weiter, dort reißt er am leichtesten ab.
+
+### Warum reichen 85 % kritische Trefferchance?
+
+Heulender Donner liefert die restlichen 15 %, zusammen sind es also schon 100 %. Zeigt dein Charakterfenster 85 %, wechsle auf Axt und Totem zu kritischem Trefferschaden. Liegst du darunter, hole zuerst kritische Trefferchance auf dem Totem.
+
+### Schafft der Sprung-Druide Turm 150?
+
+150 ist ein Ziel, keine Garantie. Bestätigt ist Turm 143, geschafft mit der Standard-Variante auf dem PTR. Für 150 brauchst du mythische Gegenstände, Glyphen der Stufe 150 und Vollendung.
+
 Viel Erfolg in Sanktuario!
 
 [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24267729)

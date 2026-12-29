@@ -164,6 +164,24 @@ Bu parçaları düştükçe biriktir; tam seti bulmayı beklemeden seviye kasmay
 
 70\. seviyeye ulaştığında Fury sürekliliğini, canını, zırhını ve dirençlerini gözden geçir. Ardından [Whirlwind Endgame (S-tier) rehberine](/oyun/barbarian-whirlwind-endgame-s16) geçerek Legendary, Unique, Mythic ve Selig varyantlarına hazırlanabilirsin.
 
+## Sık sorulan sorular
+
+### Whirlwind Barbarian'da Fury neden hemen bitiyor?
+
+İlk 15 seviyede bu normaldir, çünkü Fury'yi Lunging Strike ile elle üretirsin. 10. seviyede Tempering açılınca kask, göğüs, pantolon ve botta Fury Regeneration ara. Yaklaşık 15. seviyeden sonra dönüş belirgin biçimde uzar.
+
+### Boss'ta Fury'm neden yetmiyor?
+
+Fury Per Kill tek hedefte neredeyse hiç işe yaramaz, çünkü ortada öldürecek başka düşman yoktur. Boss için yüzük ve kolyede Lucky Hit: Chance to Restore Primary Resources, zırhta Fury Regeneration daha değerlidir.
+
+### Leveling sırasında en iyi silah hangisi?
+
+İki elli gürz, çünkü Whirlwind hasarını ondan alır. Daha yüksek DPS'li bir gürz bulduğunda üzerindeki Aspect yüzünden bekleme, hemen tak. Diğer silahlarda ise DPS'ten çok Affix ve Aspect önemlidir.
+
+### Set parçalarını toplamadan ilerleyebilir miyim?
+
+Evet. Talisman setleri ve Aspect'ler hız kazandırır ama hiçbiri 70. seviyeye ulaşmak için şart değildir. Düştükçe tak, farm için durma. Sık ölüyorsan önce Maximum Life'ı artır, sonra Steadfast Berserker's Aspect'i dene.
+
 Sanctuary'de bol ganimetler!
 
 [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/23938288)

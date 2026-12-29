@@ -123,6 +123,24 @@ Eisrüstung → Blizzard → Instabile Strömung / Inferno (Variante) → Feuerb
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf einzigartige und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
+## Häufige Fragen
+
+### Auf welcher Stufe wird Statisches Feld freigeschaltet?
+
+Auf Stufe 38. Bis dahin ist der Build noch nicht spielbar und du levelst mit einem Feuer-Aufbau. Blizzard früher zu nehmen bringt nichts, weil erst die Aufwertung Statisches Feld den Aufbau trägt.
+
+### Welche Fertigkeit nutze ich vor Stufe 38?
+
+Du hast zwei Möglichkeiten: Flammentod mit Hydra oder Feuerball ab Stufe 3. Entscheide dich für eine und bleib bis 38 dabei. Gib in dieser Zeit keine Materialien für Schock-Aspekte aus, spare sie für die Zeit nach dem Wechsel.
+
+### Braucht der Build einzigartige Gegenstände?
+
+Nein. Bis Stufe 70 ist kein einzigartiger Gegenstand Pflicht, achte zuerst auf den DPS deines Stabs. Esadoras überfließende Kamee und Stein von Jordan sind Gegenstände für das Endgame.
+
+### Kann ich nach Stufe 70 weiter Blizzard spielen?
+
+Ja, aber mit einem eigenen, eisbasierten Aufbau statt Statisches Feld. Wenn du Einfrieren und Kontrolle magst, wechsle zu unserem [Blizzard-Endgame-Guide](/de/spiele/sorcerer-blizzard-endgame-s16). Fertigkeiten und Ausrüstung ändern sich, mische die beiden also nicht.
+
 ## Offizielle Informationen und letzte Prüfung
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

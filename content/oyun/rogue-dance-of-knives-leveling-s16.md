@@ -141,6 +141,24 @@ Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
 
 70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
+## Sık sorulan sorular
+
+### Dance of Knives için Poison mı Shadow mu daha iyi?
+
+Zorlandığın yer belirler. Boss ve dayanıklı Elite'lerde Poison, kalabalık grupları temizlerken Shadow öndedir. İkisini aynı anda takma, çünkü Aspect'leri birbirini desteklemez.
+
+### Dance of Knives'ta Energy neden bitiyor?
+
+Yetenek döndükçe Energy harcar, bu yüzden uzun süre basılı tutmak havuzu boşaltır. Inner Sight ile işaretlenen düşmanlara vur, eşyalarda Energy Regeneration ara ve boşaldığında Blade Shift ya da Puncture ile topla.
+
+### Hangi silahın DPS'i önemli?
+
+İki yakın dövüş silahının. Leveling'de en büyük hasar artışı onlardan gelir, bu yüzden ikisini de sık yenile. Yay ya da arbaletin asıl işi burada Aspect of Channeling'i taşımaktır.
+
+### 70. seviyeden sonra hangi Dance of Knives build'ine geçmeliyim?
+
+Yeni 70 olduysan [Shadow Dance of Knives Endgame](/oyun/rogue-shadow-dance-of-knives-endgame-s16). Eşyası az olan karaktere daha uygundur. Zehirle oynamayı sevdiysen hedefin [Flurry Dance of Knives Endgame](/oyun/rogue-flurry-dance-of-knives-endgame-s16) olsun, ama bunun için birkaç Unique toplaman gerekir.
+
 ## Resmi bilgi ve son kontrol
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

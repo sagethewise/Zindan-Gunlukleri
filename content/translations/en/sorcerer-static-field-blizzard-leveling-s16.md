@@ -123,6 +123,24 @@ Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt i
 
 At 70, check weapon DPS, resource uptime and defenses; transition gradually to Unique and endgame gear. Boss and difficulty targets are not guarantees.
 
+## Frequently asked questions
+
+### At what level does Static Field unlock?
+
+At level 38. Until then the build isn't playable yet and you level with a fire setup. Taking Blizzard earlier gains you nothing, because the Static Field upgrade is what carries this setup.
+
+### Which skill should I use before level 38?
+
+You have two options: Incinerate with Hydra, or Fireball from level 3. Pick one and stay with it until 38. Don't spend materials on Shock aspects during this time, save them for after the switch.
+
+### Does this build need Unique items?
+
+No. No Unique is required on the way to level 70, so look at your staff's DPS first. Esadora's Overflowing Cameo and Stone of Jordan are items to consider in the endgame.
+
+### Can I keep playing Blizzard after level 70?
+
+Yes, but with a separate, ice-focused setup instead of Static Field. If you like freezing and control, move on to our [Blizzard Endgame guide](/en/games/sorcerer-blizzard-endgame-s16). Skills and gear change, so don't mix the two.
+
 ## Official information and last check
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

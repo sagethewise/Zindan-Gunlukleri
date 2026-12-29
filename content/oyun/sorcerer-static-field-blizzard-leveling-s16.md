@@ -137,6 +137,24 @@ Ice Armor → Blizzard → Unstable Currents / Inferno (variant) → Fire Bolt i
 
 70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
+## Sık sorulan sorular
+
+### Static Field kaçıncı seviyede açılıyor?
+
+38. seviyede. O zamana kadar bu build oynanmaz, ateş kurulumuyla ilerlersin. Blizzard'ı daha erken almak da bir şey kazandırmaz, çünkü kurulumu taşıyan şey Static Field yükseltmesidir.
+
+### 38. seviyeye kadar hangi yetenekle ilerlemeliyim?
+
+İki seçeneğin var: Incinerate ile Hydra ya da 3. seviyeden itibaren Fireball. Birini seç ve 38'e kadar onda kal. Shock Aspect'lerine bu dönemde kaynak harcama, onları geçişten sonraya sakla.
+
+### Bu build için Unique eşya gerekiyor mu?
+
+Hayır. 70. seviyeye kadar hiçbir Unique zorunlu değil, önce asanın DPS'ine bak. Esadora's Overflowing Cameo ve Stone of Jordan endgame için düşünülecek eşyalardır.
+
+### 70. seviyeden sonra Blizzard ile devam edebilir miyim?
+
+Evet, ama Static Field yerine buz ağırlıklı ayrı bir kurulum gerekir. Dondurma ve kontrol seviyorsan [Blizzard Endgame rehberimize](/oyun/sorcerer-blizzard-endgame-s16) geç. Yetenek ve eşya seçimi değiştiği için ikisini karıştırma.
+
 ## Resmi bilgi ve son kontrol
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)
