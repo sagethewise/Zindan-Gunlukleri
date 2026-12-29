@@ -257,3 +257,16 @@ body:has(.hp-reader){background-image:radial-gradient(at 10% 4%,#3e729038,transp
 .ig-related li{min-height:32px;color:#aebdd1}
 .ig-related a{color:#e5c98d;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#e5c98d66}
 .hp-detail .raid-zone [hidden]{display:none!important}
+
+/* Hub tabs and site header share the top edge (HubNav.tsx): "alone" = tabs only, "joined" = one panel. */
+.dd-header{transition:transform .22s ease}
+.hp .hp-nav-shared{transition:transform .22s ease}
+body .dd-shell.hp .hp-nav-shared{top:var(--ds-game-header)}
+html[data-hub-nav] .hp .hp-nav-shared{margin-inline:0;background:#1b222cf7;border-color:var(--dd-liquid-rim,#ffffff29);border-top-color:#ffffff14;border-radius:0 0 22px 22px;box-shadow:0 10px 26px #0006}
+html[data-hub-nav=alone] .dd-header{transform:translateY(-100%)}
+html[data-hub-nav=alone] .hp .hp-nav-shared{transform:translateY(calc(-1 * var(--ds-game-header)))}
+html[data-hub-nav=joined] .hp .hp-nav-shared{transform:translateY(-8px)}
+html[data-hub-nav=joined] .dd-header .dd-header-inner{border-bottom-left-radius:0;border-bottom-right-radius:0;border-bottom-color:transparent;background:#1b222cf7}
+@media(prefers-reduced-motion:reduce){.dd-header,.hp .hp-nav-shared{transition:none}}
+/* The language suggestion hangs under the header, exactly over the tabs: show it at the page top only. */
+html[data-hub-nav] .dd-language-suggestion{display:none}
