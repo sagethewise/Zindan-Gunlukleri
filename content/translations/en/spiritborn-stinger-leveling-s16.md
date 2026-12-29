@@ -144,6 +144,24 @@ Consider Practiced Technique while leveling. The alternative plan includes Menag
 
 Review weapon damage, Vigor uptime and defenses before progressing. Switch to conditional Unique combinations only when their requirements are met. Increase difficulty only when clear speed remains comfortable.
 
+## Frequently asked questions
+
+### Which Spirit Hall should a Stinger Spiritborn pick?
+
+Eagle and Jaguar from level 30. The pair gives you speed and attack tempo. The Centipede setup is a separate variant played with Thrash, so don't mix the two.
+
+### Why do I keep running out of Vigor?
+
+Stinger spends Vigor, and Withering Fist is the skill that brings it back. Put Withering Fist in between instead of pressing Stinger back to back. If that isn't enough, look for Vigor before damage on your next items.
+
+### Does Stinger leveling need Unique items?
+
+No, your weapon's DPS is enough until level 70. If Rod of Kepeleke or Ring of the Midnight Sun drops, don't equip it right away. Both are endgame items that only work once their resource conditions are met.
+
+### Can I play Stinger after level 70?
+
+Yes, but with separate gear. The endgame revolves around Rod of Kepeleke: Stinger becomes free and, at full Vigor, always lands a Critical Strike. Once the staff drops, move on to our [Stinger Endgame guide](/en/games/spiritborn-stinger-endgame-s16).
+
 ## Official information and last check
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

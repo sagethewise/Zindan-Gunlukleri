@@ -95,6 +95,24 @@ Die Tabelle zeigt die Zielausrüstung für Selig; andere Varianten benötigen ni
 - Priorisiere physischen Widerstand mit Stein von Jordan.
 - Wähle defensive Paragonknoten zuerst und warte mit hohen Qualstufen, bis die Selig-Schwellen erfüllt sind.
 
+## Häufige Fragen
+
+### Wann sollte ich zur Selig-Variante wechseln?
+
+Sobald alle fünf Bedingungen erfüllt sind: 473 Grundleben, mindestens 550 maximale Wut, 20–24 Wutregeneration ohne Tibaults Wille, 250 Paragonpunkte und Ausdauernder Glaube. Fehlt auch nur eine, bleib bei der mythischen Variante und behalte deine Boni auf maximales Leben.
+
+### Kann ich den Wirbelwind-Barbaren ohne mythische Gegenstände spielen?
+
+Ja. Auf Stufe 70 beginnst du mit der legendären Variante, die keine mythischen Gegenstände braucht. Danach folgt ein einzigartiger Gegenstand wie Gohrs Vernichtende Greifer, Tibaults Wille oder Ramaladnis Opus Magnum. Mythische Gegenstände sind erst der dritte Schritt.
+
+### Warum sterbe ich trotz Selig?
+
+Sehr wahrscheinlich geht dir die Wut aus. In dieser Variante fängt Wut den erlittenen Schaden ab, ein leerer Vorrat bedeutet also auch keine Verteidigung. Hör bei wenig Wut auf zu wirbeln und baue sie zuerst wieder auf. Prüfe außerdem, ob auf Ausrüstung, Zaubern oder Siegel noch ein Bonus auf maximales Leben steckt.
+
+### Was nehme ich statt Iron Skin?
+
+In der Selig-Variante passt Sprung besser. Das zusätzliche Leben durch Iron Skin kann dort schaden, während Sprung die Synergie von Arsenal und Zermalmer stärkt. In den anderen Varianten besteht dieses Problem nicht.
+
 Möge dein Wirbelwind niemals enden!
 
 [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/24077223)

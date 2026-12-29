@@ -121,6 +121,24 @@ Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
 
 At 70, check weapon DPS, resource uptime and defenses; transition gradually to Unique and endgame gear. Boss and difficulty targets are not guarantees.
 
+## Frequently asked questions
+
+### Should I sacrifice my skeletons in the Book of the Dead?
+
+Don't sacrifice the type you play with. Minions deal the damage in this build, and nothing on your skill bar replaces them once they are gone. Sacrifice only makes sense for types you don't use. Our [Minion Endgame guide](/en/games/necromancer-minion-endgame-s16), for example, sacrifices Reapers.
+
+### Should I pick Skirmishers or Reapers?
+
+Skirmishers while leveling. They grow strong at levels 16–24 with Service and Sacrifice and need no special items. Deathgrip and Bloodless Scream do nothing for Skirmishers. Keep Bloodless Scream anyway, the endgame minion setup uses it.
+
+### Which Golem is better?
+
+Bone Golem if you play with Shadow Mages, because it feeds the corpse loop. Blood Golem belongs to the other setup with Cold Mages. Switch the whole setup rather than just the Golem.
+
+### What do I do when my minions die on a boss?
+
+Raise your Skeletal Warriors again right away. That takes corpses, which Bone Golem supplies. Don't hold Army of the Dead back, use it whenever it is ready. Look after your own life too, because your army is gone when you die.
+
 ## Official information and last check
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

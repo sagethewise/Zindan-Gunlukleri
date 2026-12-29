@@ -135,6 +135,24 @@ Golem → Army of the Dead → resummon Warriors → Decrepify (alternative)
 
 70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
+## Sık sorulan sorular
+
+### Book of the Dead'de iskeletleri feda etmeli miyim?
+
+Oynadığın türü feda etme. Bu build'de hasarı minion'lar verir, onlar gidince yerlerini dolduracak bir yetenek kalmaz. Sacrifice yalnızca kullanmadığın türler için mantıklıdır. Örneğin [Minion Endgame rehberimizde](/oyun/necromancer-minion-endgame-s16) Reaper'lar feda edilir.
+
+### Skirmisher mı Reaper mı seçmeliyim?
+
+Leveling'de Skirmisher. 16–24. seviyelerde Service and Sacrifice ile güçlenir ve özel eşya istemez. Deathgrip ve Bloodless Scream düşerse Skirmisher'lara katkısı olmaz. Yine de Bloodless Scream'i sakla, endgame minion kurulumunda kullanılıyor.
+
+### Hangi Golem daha iyi?
+
+Shadow Mage'lerle oynuyorsan Bone Golem, çünkü corpse döngüsünü besler. Blood Golem, Cold Mage'lerle kurulan diğer varyantın parçasıdır. Golem'i tek başına değiştirmek yerine varyantı bütün olarak değiştir.
+
+### Boss'ta minion'larım ölürse ne yapmalıyım?
+
+Skeletal Warriors'ı hemen yeniden çağır. Bunun için corpse gerekir, onu da Bone Golem sağlar. Army of the Dead'i saklama, hazır oldukça kullan. Kendi canını da ihmal etme, çünkü sen ölünce ordun da gider.
+
 ## Resmi bilgi ve son kontrol
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

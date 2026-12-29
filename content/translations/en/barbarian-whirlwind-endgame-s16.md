@@ -95,6 +95,24 @@ This table describes the Selig target setup. Other variants do not require every
 - Prioritize Physical Resistance with Stone of Jordan.
 - Take defensive Paragon nodes first and do not rush high Torment until Selig thresholds are met.
 
+## Frequently asked questions
+
+### When should I switch to the Selig setup?
+
+Once all five conditions are met: 473 base life, at least 550 Maximum Fury, 20–24 Fury Regeneration without Tibault's Will, 250 Paragon points and Endurant Faith. If even one is missing, stay on the Mythic setup and keep your Maximum Life bonuses.
+
+### Can I play Whirlwind Barbarian without Mythic items?
+
+Yes. At level 70 you start with the Legendary setup, which needs no Mythics. The next step is a Unique such as Gohr's Devastating Grips, Tibault's Will or Ramaladni's Magnum Opus. Mythic items come third.
+
+### Why do I still die with Selig?
+
+Most likely you are running out of Fury. In this setup Fury absorbs the damage you take, so an empty pool also means no defense. When Fury runs low, stop spinning and rebuild it first. Also check that no Maximum Life bonus is left on your gear, charms or seal.
+
+### What should I use instead of Iron Skin?
+
+Leap is the better fit in the Selig setup. The extra life from Iron Skin can work against you there, while Leap feeds the Arsenal and Crusher synergy. The other setups don't have this problem.
+
 May your whirlwind never stop!
 
 [Cover image: Blizzard](https://news.blizzard.com/en-us/article/24077223)

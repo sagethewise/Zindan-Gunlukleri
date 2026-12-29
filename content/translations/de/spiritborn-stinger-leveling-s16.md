@@ -144,6 +144,24 @@ Versierte Technik ist eine Leveling-Option. Der alternative Plan enthält Menage
 
 Waffenschaden, Verfügbarkeit von Lebenskraft und Defensive prüfen. Bedingte Kombinationen einzigartiger Gegenstände erst mit erfüllten Anforderungen einsetzen. Schwierigkeit nur erhöhen, wenn die Kämpfe weiterhin zügig bleiben.
 
+## Häufige Fragen
+
+### Welche Geisterhalle passt zum Stachel-Geistgeborenen?
+
+Adler und Jaguar ab Stufe 30. Das Paar bringt Tempo und Angriffsgeschwindigkeit. Der Aufbau mit Tausendfüßer ist eine eigene Variante mit Dreschen, mische die beiden nicht.
+
+### Warum geht mir ständig die Lebenskraft aus?
+
+Stachel verbraucht Lebenskraft, Verkümmernde Faust bringt sie zurück. Setze Verkümmernde Faust dazwischen ein, statt Stachel mehrmals hintereinander zu drücken. Reicht das nicht, achte bei den nächsten Gegenständen zuerst auf Lebenskraft und dann auf Schaden.
+
+### Brauche ich beim Leveln mit Stachel einzigartige Gegenstände?
+
+Nein, bis Stufe 70 genügt der DPS deiner Waffe. Fällt Stab von Kepeleke oder Ring der Mitternachtssonne, lege ihn nicht sofort an. Beide sind Endgame-Gegenstände, die erst mit erfüllten Ressourcenbedingungen wirken.
+
+### Kann ich Stachel nach Stufe 70 weiterspielen?
+
+Ja, aber mit eigener Ausrüstung. Im Endgame dreht sich alles um Stab von Kepeleke: Stachel kostet dann nichts und trifft bei voller Lebenskraft immer kritisch. Sobald der Stab fällt, wechsle zu unserem [Stachel-Endgame-Guide](/de/spiele/spiritborn-stinger-endgame-s16).
+
 ## Offizielle Informationen und letzte Prüfung
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

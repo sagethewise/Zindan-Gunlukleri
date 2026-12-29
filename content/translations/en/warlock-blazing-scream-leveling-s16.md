@@ -111,6 +111,24 @@ Blazing Scream → Terror Swarm (alternative) → Nether Step / Dark Prison (alt
 
 At 70, check weapon DPS, resource uptime and defenses; transition gradually to Unique and endgame gear. Boss and difficulty targets are not guarantees.
 
+## Frequently asked questions
+
+### When does Blazing Scream become strong?
+
+At level 15, when Orbital Scream unlocks. From then on you deal damage while walking. Before that, level with Dread Claws and Molten Bomb. Running out of Wrath is normal at this stage.
+
+### Does this build need aspects or Uniques?
+
+No, neither. For the Abodian setup it is enough to equip the highest DPS or sturdiest item in each slot. That makes it a comfortable start for a new character without gear.
+
+### Should I pick Abodian, or Nether Step and Dark Prison?
+
+Abodian if this is your first character. It needs no aspects and has fewer buttons. Nether Step and Dark Prison are a separate setup for players who like to group enemies and reposition. Don't mix the skills of the two.
+
+### Can I keep playing Blazing Scream after level 70?
+
+Yes. We have a separate [Blazing Scream Endgame guide](/en/games/warlock-blazing-scream-endgame-s16) for the same skill. That setup requires Elegy and Temerity. Until both have dropped you can stay on your leveling setup.
+
 ## Official information and last check
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

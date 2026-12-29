@@ -148,6 +148,24 @@ Start improving resources with Tempering at level 10. With the right stats, chan
 
 At level 70, review Fury sustain, life, armor and resistances. Then follow the [S-tier Whirlwind Endgame guide](/en/games/barbarian-whirlwind-endgame-s16) for Legendary, Unique, Mythic and Selig variants.
 
+## Frequently asked questions
+
+### Why does my Whirlwind Barbarian run out of Fury so quickly?
+
+For the first 15 levels that is normal, because you build Fury by hand with Lunging Strike. When Tempering unlocks at level 10, look for Fury Regeneration on helm, chest, pants and boots. From around level 15 you can spin for noticeably longer.
+
+### Why do I run dry on bosses?
+
+Fury Per Kill does almost nothing against a single target, because there is nothing else to kill. For bosses, Lucky Hit: Chance to Restore Primary Resources on rings and amulet and Fury Regeneration on armor are worth more.
+
+### What is the best weapon while leveling?
+
+A two-handed mace, because Whirlwind deals its damage with it. When you find one with higher DPS, equip it right away and don't wait for the right aspect. On your other weapons, affixes and aspects matter more than DPS.
+
+### Can I level without the set pieces?
+
+Yes. Talisman sets and aspects speed things up, but none of them is needed to reach level 70. Equip them as they drop and don't stop to farm. If you die often, raise Maximum Life first, then try Steadfast Berserker's Aspect.
+
 Good loot in Sanctuary!
 
 [Cover image: Blizzard](https://news.blizzard.com/en-us/article/23938288)

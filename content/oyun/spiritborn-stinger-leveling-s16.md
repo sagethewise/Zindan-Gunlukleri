@@ -158,6 +158,24 @@ Practiced Technique leveling için değerlendirilebilir. Alternatif planda Menag
 
 Silah hasarı, Vigor sürekliliği ve savunma açıklarını kontrol et. Unique kombinasyonlarına yalnızca gerekli koşulları sağladığında geç. Helltide ve War Plans gibi aktivitelerde temizleme hızın düşüyorsa zorluğu artırmak yerine ekipmanını güçlendir.
 
+## Sık sorulan sorular
+
+### Stinger Spiritborn için hangi Spirit Hall seçilmeli?
+
+30. seviyeden itibaren Eagle ve Jaguar. Bu ikili hız ve saldırı temposu verir. Centipede ağırlıklı kurulum ayrı bir varyanttır ve Thrash ile oynanır, ikisini karıştırma.
+
+### Vigor'um neden sürekli bitiyor?
+
+Stinger Vigor harcar, onu yerine koyan yetenek Withering Fist'tir. Arka arkaya Stinger basmak yerine araya Withering Fist koy. Sorun sürerse sonraki eşyalarında hasardan önce Vigor kazanımına bak.
+
+### Stinger leveling için Unique eşya gerekiyor mu?
+
+Hayır, 70. seviyeye kadar silahının DPS'i yeterli. Rod of Kepeleke ve Ring of the Midnight Sun düşerse hemen takma. İkisi de kaynak koşulları sağlanınca işe yarayan endgame eşyalarıdır.
+
+### 70. seviyeden sonra Stinger oynanır mı?
+
+Evet, ama ayrı ekipmanla. Endgame'in merkezinde Rod of Kepeleke var: Stinger bedava olur, Vigor doluyken de her vuruşu kritik gelir. Bu asa düşünce [Stinger Endgame rehberine](/oyun/spiritborn-stinger-endgame-s16) geç.
+
 ## Resmi bilgi ve son kontrol
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

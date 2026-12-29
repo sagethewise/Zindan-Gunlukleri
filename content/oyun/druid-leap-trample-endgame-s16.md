@@ -138,6 +138,24 @@ Tower/Push için Raheir; açık dünyada Subo (Critical Strike Damage yolu) ve R
 - **Grizzly Rage CDR:** Uygun takılarda Cooldown Reduction Temper'ı; gerekiyorsa Iron Feather yerine Calm Before the Storm.
 - **Trample döngüsü:** Insatiable Fury ve beş saniye ritmini kontrol et.
 
+## Sık sorulan sorular
+
+### Leap Druid'e başlamak için hangi eşyalar şart?
+
+Insatiable Fury ve Ifeh's Dire Totem. Mythic gerekmez, Temu Leap Druid varyantı yaklaşık 200 Paragon puanıyla başlar. Insatiable Fury henüz düşmediyse geçme, [Lightning Storm Claw](/oyun/druid-lightning-storm-claw-leveling-s16) ile oynamaya devam et.
+
+### Trample neden 12 saniye bekleme süresine giriyor?
+
+Beş saniyelik pencereyi kaçırdığın için. Insatiable Fury, Trample'ı yalnızca beş saniye içinde yeniden kullanırsan döngüde tutar. Düşman aralarında yürürken de zıpla, en sık orada kaçırılır.
+
+### Critical Strike Chance neden %85'te bırakılıyor?
+
+Kalan %15'i Howling Thunder verdiği için toplam zaten %100 olur. Ekranda %85'i gördükten sonra balta ve totemde Critical Strike Damage'a geç. Altındaysan önce totemde Critical Strike Chance topla.
+
+### Leap Druid ile Tower 150 geçilir mi?
+
+150 bir hedef, garanti değil. Doğrulanmış sonuç, PTR'da Standard varyantıyla geçilen 143. kattır. 150 için Mythic eşyalar, 150. seviye glyph'ler ve Masterworking gerekir.
+
 Sanctuary'de bol şans; zıplaman hiç kesilmesin!
 
 [Kapak görseli: Blizzard](https://news.blizzard.com/en-us/article/24267729)

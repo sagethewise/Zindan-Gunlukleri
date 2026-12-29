@@ -127,6 +127,24 @@ Giftinfusion → Tanz der Messer → Gleitklinge / Verschleierung → wiederhole
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf einzigartige und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
+## Häufige Fragen
+
+### Ist Gift oder Schatten besser für Tanz der Messer?
+
+Das hängt davon ab, wo du Mühe hast. Gegen Bosse und zähe Elitegegner liegt Gift vorn, bei großen Gruppen Schatten. Nutze nicht beide zugleich, weil sich ihre Aspekte nicht unterstützen.
+
+### Warum geht mir bei Tanz der Messer die Energie aus?
+
+Die Fertigkeit verbraucht Energie, solange sie läuft, langes Halten leert also deinen Vorrat. Triff Gegner, die Inneres Auge markiert, suche Energieregeneration auf der Ausrüstung und fülle mit Gleitklinge oder Einstich auf, wenn nichts mehr da ist.
+
+### Der DPS welcher Waffe zählt?
+
+Der deiner beiden Nahkampfwaffen. Sie bringen beim Leveln den größten Schadenszuwachs, tausche also beide oft aus. Bogen oder Armbrust tragen hier vor allem den Aspekt des Kanalisierens.
+
+### Welchen Tanz-der-Messer-Build spiele ich nach Stufe 70?
+
+Frisch auf Stufe 70 [Schatten-Tanz der Messer](/de/spiele/rogue-shadow-dance-of-knives-endgame-s16). Er passt besser zu einem Charakter mit wenig Ausrüstung. Hat dir Gift gefallen, ist [Klingensturm und Tanz der Messer](/de/spiele/rogue-flurry-dance-of-knives-endgame-s16) dein Ziel, dafür musst du aber mehrere einzigartige Gegenstände sammeln.
+
 ## Offizielle Informationen und letzte Prüfung
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

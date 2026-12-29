@@ -111,6 +111,24 @@ Sengender Schrei → Schreckensschwarm (Alternative) → Tiefenschritt / Finster
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf einzigartige und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
+## Häufige Fragen
+
+### Ab wann wird Sengender Schrei stark?
+
+Ab Stufe 15, wenn Orbital Scream verfügbar ist. Von da an verursachst du auch im Laufen Schaden. Davor levelst du mit Grauensklauen und Schmelzbombe. Dass dir in dieser Phase oft der Zorn ausgeht, ist normal.
+
+### Braucht der Build Aspekte oder einzigartige Gegenstände?
+
+Nein, beides nicht. Für den Abodian-Aufbau reicht es, auf jedem Platz den Gegenstand mit dem höchsten DPS oder der besten Verteidigung zu tragen. Damit eignet er sich gut für einen neuen Charakter ohne Ausrüstung.
+
+### Abodian oder Tiefenschritt und Finsteres Verlies?
+
+Abodian, wenn es dein erster Charakter ist. Er braucht keine Aspekte und weniger Tasten. Tiefenschritt und Finsteres Verlies sind ein eigener Aufbau für alle, die gern Gegner sammeln und die Position wechseln. Mische die Fertigkeiten der beiden nicht.
+
+### Kann ich Sengender Schrei nach Stufe 70 weiterspielen?
+
+Ja. Für dieselbe Fertigkeit gibt es unseren eigenen [Endgame-Guide zu Sengender Schrei](/de/spiele/warlock-blazing-scream-endgame-s16). Dieser Aufbau braucht Elegie und Verwegenheit. Bis beide gefallen sind, kannst du bei deinem Leveling-Aufbau bleiben.
+
 ## Offizielle Informationen und letzte Prüfung
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

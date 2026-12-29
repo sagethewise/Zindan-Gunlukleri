@@ -125,6 +125,24 @@ Blazing Scream → Terror Swarm (alternatif) → Nether Step / Dark Prison (alte
 
 70\. seviyede silah DPS, kaynak sürekliliği ve savunmayı kontrol et; Unique ve endgame ekipmanına kademeli geç. Boss ve zorluk hedefleri garanti değildir.
 
+## Sık sorulan sorular
+
+### Blazing Scream ne zaman güçleniyor?
+
+15. seviyede Orbital Scream açılınca. O andan sonra yürürken de hasar verirsin. Öncesinde Dread Claws ve Molten Bomb ile ilerle, bu dönemde Wrath'in sık bitmesi normaldir.
+
+### Bu build için Aspect veya Unique gerekiyor mu?
+
+Hayır, ikisi de gerekmiyor. Abodian kurulumunda her yuvaya en yüksek DPS'li ya da en dayanıklı eşyanı takman yeterli. Bu yüzden eşyası olmayan yeni bir karakter için rahat bir başlangıçtır.
+
+### Abodian mı, Nether Step ve Dark Prison mı seçmeliyim?
+
+İlk karakterinse Abodian. Aspect istemez ve daha az tuş kullanır. Nether Step ve Dark Prison ayrı bir kurulumdur, düşman toplamayı ve yer değiştirmeyi sevenlere uyar. İkisinin yeteneklerini karıştırma.
+
+### 70. seviyeden sonra Blazing Scream ile devam edilir mi?
+
+Evet. Aynı yeteneği kullanan ayrı bir [Blazing Scream Endgame rehberimiz](/oyun/warlock-blazing-scream-endgame-s16) var. O kurulum Elegy ve Temerity ister. İkisi düşene kadar leveling kurulumunla oynamayı sürdürebilirsin.
+
 ## Resmi bilgi ve son kontrol
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

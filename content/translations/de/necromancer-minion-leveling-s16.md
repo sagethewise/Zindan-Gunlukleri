@@ -121,6 +121,24 @@ Golem → Armee der Toten → Krieger neu beschwören → Altern (Alternative)
 
 Auf Stufe 70 Waffen-DPS, Ressourcen und Defensive prüfen; schrittweise auf einzigartige und Endgame-Ausrüstung wechseln. Boss- und Schwierigkeitsziele sind keine Garantie.
 
+## Häufige Fragen
+
+### Soll ich meine Skelette im Buch der Toten opfern?
+
+Opfere nicht die Art, mit der du spielst. In diesem Build verursachen die Diener den Schaden, und keine Fertigkeit auf deiner Leiste ersetzt sie. Die Opferung lohnt sich nur für Arten, die du nicht nutzt. Unser [Diener-Endgame-Guide](/de/spiele/necromancer-minion-endgame-s16) opfert zum Beispiel die Schnitter.
+
+### Plänkler oder Schnitter?
+
+Beim Leveln Plänkler. Sie werden auf Stufe 16–24 mit Aspekt des Dienstes und der Opfer stark und brauchen keine besonderen Gegenstände. Griff des Todes und Blutloser Schrei helfen Plänklern nicht. Hebe Blutloser Schrei trotzdem auf, der Diener-Build im Endgame nutzt ihn.
+
+### Welcher Golem ist besser?
+
+Der Knochengolem, wenn du mit Schattenmagiern spielst, weil er den Leichenkreislauf stützt. Der Blutgolem gehört zur anderen Variante mit Kältemagiern. Wechsle lieber die ganze Variante als nur den Golem.
+
+### Was tue ich, wenn meine Diener beim Boss sterben?
+
+Beschwöre deine Skelettkrieger sofort neu. Dafür brauchst du Leichen, und die liefert der Knochengolem. Halte Armee der Toten nicht zurück, sondern nutze sie, sobald sie bereit ist. Achte auch auf dein eigenes Leben, denn mit dir stirbt deine Armee.
+
 ## Offizielle Informationen und letzte Prüfung
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

@@ -127,6 +127,24 @@ Poison Imbuement → Dance of Knives → Blade Shift / Concealment → repeat
 
 At 70, check weapon DPS, resource uptime and defenses; transition gradually to Unique and endgame gear. Boss and difficulty targets are not guarantees.
 
+## Frequently asked questions
+
+### Is Poison or Shadow better for Dance of Knives?
+
+It depends on where you struggle. Poison is ahead against bosses and tough elites, Shadow when clearing large packs. Don't run both at once, because their aspects don't support each other.
+
+### Why do I run out of Energy with Dance of Knives?
+
+The skill spends Energy for as long as it spins, so holding it down empties your pool. Hit enemies marked by Inner Sight, look for Energy Regeneration on gear, and refill with Blade Shift or Puncture when you run dry.
+
+### Which weapon's DPS matters?
+
+That of your two melee weapons. They give the biggest damage gain while leveling, so replace both often. The main job of your bow or crossbow here is to carry Aspect of Channeling.
+
+### Which Dance of Knives build should I play after level 70?
+
+As a fresh level 70, [Shadow Dance of Knives Endgame](/en/games/rogue-shadow-dance-of-knives-endgame-s16). It suits a character with little gear better. If you enjoyed Poison, aim for [Flurry Dance of Knives Endgame](/en/games/rogue-flurry-dance-of-knives-endgame-s16), but you need to collect several Uniques for it.
+
 ## Official information and last check
 
 - [Blizzard – Mercenary mechanics](https://news.blizzard.com/en-gb/article/24128995/delve-deeper-into-nahantu-with-mercenaries-dark-citadel-and-more)

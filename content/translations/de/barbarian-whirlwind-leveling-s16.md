@@ -148,6 +148,24 @@ Ab Stufe 10 kannst du Härtung für die Ressourcenversorgung einsetzen. Mit pass
 
 Prüfe auf Stufe 70 Wutversorgung, Leben, Rüstung und Widerstände. Folge danach dem [S-Tier Wirbelwind-Endgame-Guide](/de/spiele/barbarian-whirlwind-endgame-s16) mit legendären, einzigartigen, mythischen und Selig-Varianten.
 
+## Häufige Fragen
+
+### Warum geht meinem Wirbelwind-Barbaren so schnell die Wut aus?
+
+In den ersten 15 Stufen ist das normal, weil du Wut von Hand mit Sprungschlag aufbaust. Sobald auf Stufe 10 die Härtung verfügbar ist, suche Wutregeneration auf Helm, Brustschutz, Beinschutz und Stiefeln. Ab etwa Stufe 15 kannst du deutlich länger wirbeln.
+
+### Warum reicht meine Wut bei Bossen nicht?
+
+Wut pro Tötung bringt gegen ein einzelnes Ziel fast nichts, weil es sonst nichts zu töten gibt. Für Bosse zählen Glückstreffer: Chance, Primärressource wiederherzustellen auf Ringen und Amulett sowie Wutregeneration auf der Rüstung mehr.
+
+### Welche Waffe ist beim Leveln am besten?
+
+Ein Zweihandstreitkolben, denn mit ihm verursacht Wirbelwind seinen Schaden. Findest du einen mit höherem DPS, lege ihn sofort an und warte nicht auf den passenden Aspekt. Bei den übrigen Waffen sind Affixe und Aspekte wichtiger als DPS.
+
+### Kann ich ohne die Setteile leveln?
+
+Ja. Talisman-Sets und Aspekte machen dich schneller, aber keines davon ist für Stufe 70 nötig. Lege sie an, wenn sie fallen, und halte nicht zum Farmen an. Stirbst du oft, erhöhe zuerst das maximale Leben und probiere danach Steadfast Berserker's Aspect.
+
 Viel gute Beute in Sanktuario!
 
 [Titelbild: Blizzard](https://news.blizzard.com/en-us/article/23938288)
