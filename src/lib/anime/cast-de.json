@@ -334,7 +334,7 @@
       "slug": "character-charmy",
       "title": "Charmy Pappitson",
       "group": "Schwarzer Stier",
-      "affiliation": "Schwarzer Stier · Mensch und Zwerg · Baumwoll- und Speisemagie",
+      "affiliation": "Schwarzer Stier · Baumwollmagie",
       "body": "Die kleine, fröhliche Charmy isst ständig.",
       "more": "Ihre Gerichte füllen die Manavorräte des Ordens rasch wieder auf. Als ihr zwergisches Erbe erwacht, kann sie feindliche Zauber verschlingen und in eigenes Mana umwandeln."
     },
@@ -392,7 +392,7 @@
       "group": "König der Magier und Goldene Morgendämmerung",
       "affiliation": "König der Magier und Goldene Morgendämmerung · Vizehauptmann der Goldenen Morgendämmerung · Windmagie und Sylph",
       "body": "Astas Jugendfreund und Rivale besitzt ein vierblättriges Grimoire.",
-      "more": "Der Windgeist Sylph erwählt den hochbegabten Magier. Später erfährt er, dass er Yuno Grinberryall ist, der verschollene Prinz von Spade."
+      "more": "Der Windgeist Sylph erwählt den hochbegabten Magier, der es bis zum Vizekapitän der Goldenen Morgendämmerung bringt."
     },
     {
       "slug": "character-william",
@@ -574,9 +574,9 @@
       "slug": "character-patry",
       "title": "Patry / Patolli",
       "group": "Elfen und legendäre Gestalten",
-      "affiliation": "Elfen und legendäre Gestalten · Elf · Lichtmagie",
-      "body": "Der junge Elf erwacht in William Vangeances Körper und gründet das Kalte Auge der weißen Nacht, um sich an der Menschheit zu rächen.",
-      "more": "Als er die Wahrheit erfährt, kämpft er zur Wiedergutmachung auf der Seite der Lebenden."
+      "affiliation": "Elfen und legendäre Gestalten · Auge der Mitternachtssonne · Lichtmagie",
+      "body": "Der Anführer des Auges der Mitternachtssonne, bei seinen Anhängern als Licht bekannt.",
+      "more": "Ein Elf, der in William Vangeances Körper erwacht ist und sich an der Menschheit rächen will. Als er die Wahrheit erfährt, kämpft er zur Wiedergutmachung auf der Seite der Lebenden."
     },
     {
       "slug": "character-ucuncu-goz",
@@ -689,7 +689,7 @@
       "title": "Namari",
       "group": "Shuros Gruppe und frühere Gefährten",
       "affiliation": "Shuros Gruppe und frühere Gefährten · Zwergin · Kriegerin",
-      "body": "Wegen der Schulden ihrer Familie verlässt Namari Laios’ Gruppe und nimmt eine bezahlte Stelle als Leibwächterin des Forschers Tansu an.",
+      "body": "Namari hat Laios’ Gruppe verlassen und arbeitet nun gegen Bezahlung als Leibwächterin des Forschers Tansu.",
       "more": "Sie kennt sich mit Waffen und Metallurgie aus."
     },
     {

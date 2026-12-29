@@ -6,6 +6,9 @@ import {foreverHubId} from "@/lib/instance-pages";
 import {wowName} from "@/lib/wow-names-de";
 import {treeName} from "@/lib/forever/class-names-de";
 import {classGuidePath,classGuides,classIndexPath,classPath,classSeo} from "@/lib/class-pages";
+import {classReading} from "@/lib/guide-series";
+import {guideTranslation} from "@/lib/guide-translations";
+import {getPostBySlug} from "@/lib/posts";
 import Breadcrumbs,{gameBreadcrumbs} from "./Breadcrumbs";
 import HubDock from "./HubDock";
 import {classTab,foreverTabs} from "./HybridHub";
@@ -18,6 +21,7 @@ export default function ClassShell({locale,cls,slug,title,kicker,summary,jumps,c
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale],hub=findHub(foreverHubId)!,guide=cls?classGuides[cls]:undefined;
  const index={name:t("Sınıflar","Classes","Klassen"),path:classIndexPath(locale)},className=guide?wowName(guide.name,locale):"";
  const trail=[...gameBreadcrumbs(locale,hub),index,...(cls?[{name:className,path:classPath(locale,cls)}]:[]),...(cls&&slug?[{name:classSeo(locale,cls,slug)!.name,path:classGuidePath(locale,cls,slug)}]:[])];
+ const reading=(cls?classReading[cls]:[]).flatMap(x=>getPostBySlug(x)??[]);
  const link=(path:string,label:string,current:boolean,note?:string)=><Link key={path} href={path} aria-current={current?"page":undefined}>{label}{note&&<small>{note}</small>}</Link>;
  return <div id="overview" className="dd-shell hp hp-wow" style={{"--tone":"#86d9b9","--cg":guide?.color??"#e7c385"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={trail}/>
@@ -29,6 +33,7 @@ export default function ClassShell({locale,cls,slug,title,kicker,summary,jumps,c
   {jumps&&jumps.length>1&&<nav className="cg-jump" aria-label={t("Bu sayfada","On this page","Auf dieser Seite")}>{jumps.map(([anchor,label])=><a key={anchor} href={"#"+anchor}>{label}</a>)}</nav>}</header>
  {children}
  </article>
+ {reading.length>0&&<nav className="ig-related" aria-label={t("Rehberler","Guides","Guides")}><h2>{t(`${className} için rehberler`,`Guides for your ${className}`,`Guides für ${className}`)}</h2><ul>{reading.map(p=><li key={p.slug}><Link href={localizedPath(locale,"games",p.slug)}>{guideTranslation(p,locale).title}</Link></li>)}</ul></nav>}
  <nav className="ig-related" aria-label={t("Devamı","More","Mehr")}><h2>{t("Karakterini hazırla","Get your character ready","Bereite deinen Charakter vor")}</h2><ul><li><Link href={localizedPath(locale,"games","hub/"+foreverHubId)+"?view=dungeon-guides#articles"}>{t("Dungeon rehberleri","Dungeon guides","Dungeon-Guides")}</Link></li><li><a href={everpath+"/items"}>{t("Everpath eşya kataloğu","Everpath item catalogue","Everpath-Gegenstandskatalog")}</a></li></ul></nav>
  </section></div></div>;
 }

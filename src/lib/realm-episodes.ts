@@ -446,7 +446,7 @@ export const arcPages=[
   "episode": "121–157",
   "slug": "arc-heart",
   "titles": [
-   "Kalp Krallığı ve hazırlık",
+   "Kupa Krallığı ve hazırlık",
    "Heart Kingdom and training",
    "Das Königreich Heart und die Vorbereitung"
   ],
@@ -473,7 +473,7 @@ export const arcPages=[
  },
  {
   "world": "black-clover",
-  "episode": "171+",
+  "episode": "171–183",
   "slug": "arc-spade",
   "titles": [
    "Maça Krallığı harekâtı",
@@ -481,9 +481,9 @@ export const arcPages=[
    "Der Aufbruch nach Spade"
   ],
   "copy": [
-   "İkinci sezonun açılışında Yami ve William’ı kurtarma görevi başlar. Nacht’ın planı ve yeraltı dünyasının kapıları hikâyenin merkezindedir.",
-   "Season two opens with a mission to rescue Yami and William. Nacht’s plan and the gates of the underworld set the pace.",
-   "Zu Beginn der zweiten Staffel sollen Yami und William gerettet werden. Nachts Plan und die Tore zur Unterwelt bestimmen den Verlauf."
+   "On üç bölümlük ikinci sezonda Yami ve William’ı kurtarma görevi başlar. Nacht’ın planı ve yeraltı dünyasının kapıları hikâyenin merkezindedir.",
+   "The thirteen episodes of season two follow the mission to rescue Yami and William. Nacht’s plan and the gates of the underworld set the pace.",
+   "In den dreizehn Folgen der zweiten Staffel sollen Yami und William gerettet werden. Nachts Plan und die Tore zur Unterwelt bestimmen den Verlauf."
   ]
  },
  {

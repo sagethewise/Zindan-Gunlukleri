@@ -19,7 +19,8 @@ import {FrierenArticle} from "./FrierenLore";
 import {books} from "@/lib/frieren-tr";
 import RealmPerson from "./RealmPerson";
 import RealmScreen from "./DuneScreen";
-import {characterSeo,spoilerSafeDescription} from "@/lib/universe-seo";
+import {characterSeo,spoilerSafeDescription,featuredSeo} from "@/lib/universe-seo";
+import {readerQuestions} from "@/lib/reader-questions";
 import {RealmLabels} from "./RealmLabels";
 import {pageMetadata} from "@/lib/seo";
 import {SpoilerAlert} from "./WorldTimeline";
@@ -81,6 +82,8 @@ export function guideInfo(locale:Locale,world:string,slug:string){
  if(isSpoiler(a.href))a.body=spoilerSafeDescription(a.title,guide(world,locale).name,locale);
  const open=(arcDepth(world,slug,locale)??characterDepth(world,slug,locale))?.intro;
  if((world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&slug.startsWith("character-"))a.body=open?leadSentences(open):{tr:"Karakterin hikâyesi, yetenekleri ve bağlantıları. Spoiler içeren bilgileri kendin açabilirsin.",en:"Character story, abilities and connections. Reveal spoilers on demand.",de:"Geschichte, Fähigkeiten und Beziehungen. Du kannst Spoiler selbst einblenden."}[locale];
+ const own=featuredSeo(world,slug,locale);
+ if(own)return {...pageMetadata({...own,locale,path:a.href,languages:Object.fromEntries(Object.entries(universePaths).map(([l,p])=>[l,p+"/hub/anime/"+world+"/"+slug])),image:a.image}),title:{absolute:own.title}};
  if((world==="frieren"||world==="black-clover"||world==="delicious-in-dungeon")){
  const b=(locale!=="tr"?localizedBooks(world,locale):world==="delicious-in-dungeon"?meshiBooks:world==="black-clover"?cloverBooks:books).find(r=>r.slug===slug);
  if(b||slug.startsWith("character-")){
@@ -132,6 +135,7 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={world+"-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
  {arc&&<><h2 id="about">{t("Bu bölümler hakkında","About these episodes","Über diese Folgen")}</h2><p>{arc.intro}</p></>}
+ {readerQuestions(world,slug,locale).map((item,i)=><section key={item.question}><h2 id={"question-"+(i+1)}>{item.question}</h2><p>{item.answer}</p></section>)}
  <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0||(world==="harry-potter"&&!hp&&isSpoiler(a.href))||(world==="lord-of-the-rings"&&!middleEarthArticle(locale,slug)&&isSpoiler(a.href))||(world==="warcraft"&&isSpoiler(a.href))} locale={locale} key={slug}>
  {world==="lord-of-the-rings"&&middleEarthArticle(locale,slug)?<MiddleEarthArticle locale={locale} slug={slug} hub={hub}/>:hp?<HogwartsArticle slug={slug} hub={hub}/>:localized&&locale!=="tr"?<AnimeArticle key={slug} {...{locale,world,slug,hub}}/>:meshi>=0?<MeshiArticle key={slug} index={meshi} hub={hub}/>:clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
  <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>

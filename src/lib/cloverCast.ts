@@ -105,9 +105,9 @@ export const cloverCast = [
     "slug": "character-charmy",
     "title": "Charmy Pappitson",
     "group": "Kara Boğalar (Black Bulls) – Ana Kadro",
-    "role": "İnsan / Cüce Melezi · Pamuk ve Yemek Büyüsü",
+    "role": "Pamuk Büyüsü",
     "body": "Sürekli yemek yiyen neşeli ve ufak tefek bir üyedir.",
-    "more": "Cüce kökeni uyandığında düşman büyüsünü yiyip kendi manasına dönüştüren korkutucu bir güce erişir; ayrıca yemekleriyle ekibin manasını hızla yeniler.",
+    "more": "Yarı cücedir. Bu kökeni uyandığında Yemek Büyüsü ortaya çıkar ve düşman büyüsünü yiyip kendi manasına dönüştüren korkutucu bir güce erişir; ayrıca yemekleriyle ekibin manasını hızla yeniler.",
     "read": [
       "buyu-sovalyesi-birlikleri"
     ]
@@ -184,7 +184,7 @@ export const cloverCast = [
     "group": "Büyücü Kral ve Altın Şafak",
     "role": "Altın Şafak Yardımcı Kaptanı – Rüzgâr Büyüsü / Sylph",
     "body": "Asta'nın çocukluk arkadaşı, rakibi ve 4 yapraklı Grimoire sahibidir.",
-    "more": "Rüzgâr Ruhu Sylph ile seçilmiş olağanüstü bir dahidir; ilerleyen bölümlerde Maça Krallığı'nın kayıp prensi olduğu ortaya çıkar.",
+    "more": "Rüzgâr ruhu Sylph’in seçtiği olağanüstü bir dahidir ve Altın Şafak’ın yardımcı kaptanlığına kadar yükselir.",
     "read": [
       "grimoire-ve-buyu-sistemi",
       "buyu-sovalyesi-birlikleri",
@@ -443,9 +443,9 @@ export const cloverCast = [
     "slug": "character-patry",
     "title": "Patry / Patolli",
     "group": "Elfler ve Kadim Tarih Figürleri",
-    "role": "Elf – Işık Büyüsü",
-    "body": "William Vangeance'ın bedeninde uyanan ve Geceyarısı Güneşinin Gözü örgütünü kurarak insanlıktan intikam almaya çalışan genç elftir.",
-    "more": "Gerçeği öğrendikten sonra kefaret ödemek için yaşayanların tarafında savaşır.",
+    "role": "Geceyarısı Güneşi'nin Gözü – Işık Büyüsü",
+    "body": "Geceyarısı Güneşi'nin Gözü örgütünün Licht adıyla tanınan lideridir.",
+    "more": "William Vangeance'ın bedeninde uyanan bir elftir ve insanlıktan intikam almak ister. Gerçeği öğrendikten sonra kefaret ödemek için yaşayanların tarafında savaşır.",
     "read": [
       "seytanlar-ve-qliphoth-agaci"
     ]

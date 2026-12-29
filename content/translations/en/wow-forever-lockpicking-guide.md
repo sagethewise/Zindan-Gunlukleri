@@ -1,99 +1,142 @@
-Lockpicking is a Rogue-specific skill and does not consume a primary profession slot. Learn Pick Lock at level 16 from a Rogue trainer. Keep reusable Thieves' Tools in your bags. Use Pick Lock from your spellbook or action bar, then select the locked object or inventory box. Skill gains happen when opening the lock, not when collecting loot.
+Lockpicking is a skill only Rogues can learn, and it does not use a profession slot. This guide takes you from 1 to 300 with separate Alliance and Horde routes and coordinates. Stuck after 150? Go straight to [150 to 300](#where-to-level-after-150).
 
-## Quick summary
+## At a glance
 
-- **When it starts:** Level 16, at a Rogue trainer.
-- **What you need:** Pick Lock and Thieves' Tools. The tools come from the introductory quest and are also sold by Shady Dealers.
-- **Skill cap:** Character level × 5. That is 100 at level 20 and 300 at level 60.
-- **First 80 points:** Alther's Mill for Alliance, the Tide Razor ship for Horde.
-- **100–225:** Durnholde Keep, Angor Fortress and The Slag Pit.
-- **225–300:** The upper Slag Pit or Lost Rigger Cove; Tyr's Hand if you can handle an elite area.
+- **Start:** level 16, Pick Lock from a Rogue trainer.
+- **You need:** Thieves’ Tools in your bags. They are not used up. The starting quest gives them, and Shady Dealers sell them.
+- **Skill cap:** character level × 5. You need level 60 for 300.
+- **1–150:** Alliance in Redridge and the Wetlands, Horde in the Barrens, Ashenvale and Stonetalon.
+- **150–225:** Angor Fortress, then The Slag Pit, for both factions.
+- **225–300:** the upper Slag Pit or Lost Rigger Cove. Tyr’s Hand is faster but full of elites.
 
-Information reviewed: December 23, 2026. Suggested routes and approximate locations; spawns and skill-ups are not guaranteed.
+Coordinates are approximate, and the full route has not been tested in game. Information checked on December 28, 2026.
 
-## Skill cap by character level
+## How lockpicking works
+
+Use Pick Lock and select a locked chest, a door or a box in your bags. The point comes from opening the lock, not from looting. The colour shows your chance: orange and yellow are quick, green is slow and gray gives nothing.
+
+At your skill cap no lock will give a point. Level up first.
 
 | Character level | Maximum skill |
 | --- | --- |
 | 16 | 80 |
 | 20 | 100 |
+| 25 | 125 |
 | 30 | 150 |
+| 35 | 175 |
 | 40 | 200 |
+| 45 | 225 |
 | 50 | 250 |
 | 60 | 300 |
 
-The cap is five times character level. At the cap, opening more locks cannot increase skill. Working Overtime in the Legacy tree grants a reported 4% skill-up chance bonus per rank (20% at 5/5), not a higher cap.
+Working Overtime in the Legacy tree raises your chance of a point by 4% per rank, 20% at 5/5. It does not raise the cap. See the [Legacy guide](/en/games/wow-forever-legacy-system-guide).
 
-## Level 16 introductory quests
+## Alliance route: 1–150
 
-### Alliance
+1. **Take the quest.** Renzik “The Shiv” in Stormwind’s Old Town (78.3, 71.1) gives Redridge Rendezvous. Go to Lucius on the Lakeshire docks (23.0, 52.0), who hands you the Thieves’ Tools.
+2. **1–80, Alther’s Mill.** Open the Practice Lockboxes in Redridge Mountains (46.9, 45.3). They respawn quickly. Lucius’s Lockbox (47.0, 44.7) needs 25 skill; bring the Token of Thievery inside back to Lucius.
+3. **70–110, Lake Everstill.** The Waterlogged Footlockers under water in the west (37.2, 61.9) and east (43.8, 60.1) of the lake open at 70.
+4. **110–150, Wetlands.** Battered Footlockers stand in the murloc camps north of Menethil Harbor (15.4, 38.4 and 17.9, 31.7). If they are busy, go to Durnholde Keep.
 
-In Stormwind Old Town, speak with Renzik “The Shiv” for Redridge Rendezvous. Meet Lucius at the Lakeshire pier and accept Alther's Mill. Collect your tools and practice at the mill east of Lakeshire. Lucius's Lockbox (approximately 47.0, 44.7) requires 25 skill; return the Token of Thievery to Lucius. Aim for around 80 skill before the level-20 poison quest.
+## Horde route: 1–150
 
-### Horde
+1. **Take the quest.** In Orgrimmar’s Cleft of Shadow, Shenthul sends you to Zando’zan (42.7, 53.0), who sends you to Wrenix the Wretched in Ratchet (63.1, 36.3). Take Thieves’ Tools and the E.C.A.C. from the Gizmotronic Apparatus beside him.
+2. **1–80, the pirate ship.** Open the Buccaneer’s Strongboxes below deck on the Tide Razor south of Ratchet (65.0, 45.5).
+3. **Watch out for Polly.** The quest chest, The Jewel of the Southsea, summons the elite parrot Polly. Use the E.C.A.C. on her first to weaken her, then kill her. Do not open this chest again afterwards, or she returns.
+4. **70–110, The Zoram Strand.** Waterlogged Footlockers under water on the coast of Ashenvale (12.8, 27.9).
+5. **90–150, Stonetalon Mountains.** Start in the Venture Co. camps of Windshear Crag (65.6, 52.9) and move into Windshear Mine (73.4, 60.3) at 110. If it is busy, go to Durnholde Keep.
 
-Mennet Carkad in Undercity or Kaplak in Razor Hill can direct you to Shenthul in Orgrimmar. Follow Zando'zan's quest to Wrenix the Wretched in Ratchet. Accept Plundering the Plunderers and collect tools and E.C.A.C. from the nearby Gizmotronic Apparatus. Open Buccaneer's Strongboxes on the lower decks of the Tide Razor south of Ratchet. Opening The Jewel of the Southsea summons Polly; weaken it with E.C.A.C., recover Southsea Treasure and return to Wrenix. Practice for the poison quest.
+## Durnholde Keep: 70–150 for both factions
 
-## 1–300 leveling route
+The keep in Hillsbrad Foothills (79.7, 44.3) has the most chests. About 30 Battered Footlockers open at 70 and another 20 or so at 110. The west side (75.5, 40.8) holds seven more. Both factions come here, so stay alert on a PvP realm.
 
-Faction columns suggest convenient travel routes, not faction-exclusive locks (except introductory quest boxes). Routes converge from 175 skill. Tyr's Hand is an elite area. These are reference locations from the existing guide, not newly field-tested routes.
+## Where to level after 150
 
-| Target skill | Alliance route | Horde route | Lock / minimum skill |
+From 150 on, the route is the same for Alliance and Horde.
+
+| Skill | Place | Chest | Good to know |
 | --- | --- | --- | --- |
-| 1–70/90 | Alther's Mill · Redridge Mountains | Tide Razor · Merchant Coast, The Barrens | Practice Lockbox / Buccaneer's Strongbox |
-| 70–110 | Lake Everstill · Redridge Mountains | Zoram Strand · Ashenvale | Waterlogged Footlocker · 70 |
-| 110–150 | Wetlands · Murloc camps; Durnholde Keep | Windshear Mine · Stonetalon Mountains; Durnholde Keep | Battered Footlocker · 70/110 |
-| 150–175 | Angor Fortress · Badlands (upper) | Desolace coast; Angor Fortress · Badlands (upper) | Battered / Waterlogged Footlocker · 150 |
-| 175–200 | Angor Fortress · Badlands (lower); Pool of Tears | Angor Fortress · Badlands (lower); Pool of Tears | Dented / Mossy Footlocker · 175 |
-| 200–225 | The Slag Pit · Searing Gorge (lower) | The Slag Pit · Searing Gorge (lower) | Dented Footlocker · 200 |
-| 225–250 | The Slag Pit (upper); Lost Rigger Cove or Bay of Storms | The Slag Pit (upper); Lost Rigger Cove or Bay of Storms | Dented / Mossy Footlocker · 225 |
-| 250–300 | High-level humanoids; Tyr's Hand | High-level humanoids; Tyr's Hand | Heavy Junkbox · 250; Scarlet Footlocker |
+| 150–175 | Angor Fortress, upper floor, Badlands (41.5, 28.3) | Battered Footlocker · 150 | Small and often busy. If it is empty, go to Desolace. |
+| 150–200 | Desolace coast, under water (35.9, 22.2) | Waterlogged Footlocker · 150 | Turns yellow at 175 and green at 200. Bring water breathing. |
+| 175–200 | Angor Fortress, lower floor | Dented Footlocker · 175 | Go down once the chests upstairs are done. |
+| 175–225 | Swamp of Sorrows, by the Pool of Tears (71.2, 58.7) | Mossy Footlocker · 175 | A quieter alternative to Angor. |
+| 200–225 | The Slag Pit, lower floor, Searing Gorge (37.1, 42.9 and 40.0, 28.4) | Dented Footlocker · 200 | Pick Pocket the enemies for extra boxes. |
+| 225–300 | The Slag Pit, upper floor (43.1, 33.1) | Dented Footlocker · 225 | No elites and works up to 300. Slow at the end. |
+| 225–300 | Lost Rigger Cove, Tanaris (73.4, 46.7) | Dented Footlocker · 225 | Come here if The Slag Pit is busy. |
+| 225–250 | Bay of Storms, Azshara | Mossy Footlocker · 225 | Harder but emptier. |
+| 250–300 | Tyr’s Hand, Eastern Plaguelands (73.0, 71.4) | Scarlet Footlocker · 250 | The best last stop, but every guard is elite. |
 
-If practice boxes become gray early, check your cap first. If several attempts give no points, try an engineered Practice Lock or a Battered Junkbox from Pick Pocket. Plan underwater breathing for coastal routes; Draught of Water Breathing can help in Desolace. Keep alternative routes in mind for the upper Slag Pit locks at 225 skill and for Tyr's Hand.
+### What to do at 150
 
-## 250–300 and dungeon doors
+You cannot pass 150 unless your character is at least level 31, so check that first. Then start on the upper floor of Angor Fortress, go downstairs at 175 and move to The Slag Pit at 200.
 
-The Dented Footlockers in the upper Slag Pit and at Lost Rigger Cove can give points up to 300. They turn green at about 290, so the last 10 points are slower. This is the safer option if you want to avoid elites. The Scarlet Footlockers at Tyr's Hand become useful from about 265 skill, but the area is very dangerous alone.
+## Reaching 300 in Tyr’s Hand without dying
 
-Blackrock Depths lock thresholds are not settled yet (roughly Shadowforge Lock through 265, other doors from 280). Do not treat BRD as a guaranteed 250–300 route. Use Heavy Junkboxes and Scarlet Footlockers at Tyr's Hand; beware elite enemies. Use Pick Lock rather than a Shadowforge Key if training skill, and check whether skill increases. Remember the hourly instance limit. [Blackrock Depths guide](/en/games/hub/world-of-warcraft-forever/dungeon/blackrock-depths).
+- Stay in Stealth all the way. Pick the gap between two patrols, open the chest and hide again.
+- The west gate (68.7, 67.9) has four chests and fewer guards. Start there on your first visit.
+- Do not go in without Vanish and Sprint ready.
+- If it is too hard alone, the upper Slag Pit gives points up to 300. The chests turn green after 290, so the last ten points take longer.
 
-## Junkbox and lockbox requirements
+Blackrock Depths no longer takes you to 300. The Shadowforge Lock turns gray around 265, so do not build your plan on it.
 
-Junkboxes come from Pick Pocket; lockboxes are ordinary loot. These values are Classic-compatible reference thresholds, not a live test of every Forever box.
+## Which box needs how much skill?
 
-| Box | Minimum skill (reference) |
+You steal junkboxes from humanoid enemies with Pick Pocket. Lockboxes drop from creatures and come from fishing.
+
+| Skill | What you can open |
 | --- | --- |
-| Battered Junkbox | 1 |
-| Worn Junkbox | 70 |
-| Sturdy Junkbox | 175 |
-| Heavy Junkbox | 250 |
-| Ornate Bronze Lockbox | 1 |
-| Heavy Bronze Lockbox | 25 |
-| Iron Lockbox | 70 |
-| Strong Iron Lockbox | 125 |
-| Steel Lockbox | 175 |
-| Reinforced Steel Lockbox / Mithril Lockbox / Thorium Lockbox | 225 |
+| 1 | Battered Junkbox, Ornate Bronze Lockbox, Small Locked Chest |
+| 25 | Heavy Bronze Lockbox |
+| 70 | Worn Junkbox, Iron Lockbox, Sturdy Locked Chest |
+| 125 | Strong Iron Lockbox |
+| 175 | Sturdy Junkbox, Steel Lockbox, Ironbound Locked Chest |
+| 225 | Reinforced Steel, Mithril, Thorium and Eternium Lockbox |
+| 250 | Heavy Junkbox, Reinforced Locked Chest |
 
-## Unlocking boxes for other players
+## Which doors can a Rogue open without a key?
 
-Ask the other player to put the locked box in the trade window's Will not be traded slot. Use Pick Lock on the box and complete the trade. Ownership need not change. Appropriate locks can also give skill points.
+| Skill | Door | Replaces |
+| --- | --- | --- |
+| 1 | Deadmines, gate to the pirate ship | No key |
+| 150 | Gnomeregan, back entrance | Workshop Key |
+| 175 | Scarlet Monastery, Armory and Cathedral | The Scarlet Key |
+| 225 | Searing Gorge, gate on the Loch Modan side | Key to Searing Gorge |
+| 250 | Blackrock Depths, inner gates | Shadowforge Key |
+| 280 | Scholomance, front door | Skeleton Key |
+| 280 | Blackrock Depths, east garrison and cells | No key |
+| 300 | Stratholme, city gates and Scarlet side | Key to the City |
+| 300 | Dire Maul, north and west wings | Crescent Key |
+
+These values match the Classic records. Not every door has been tested in Forever.
+
+## Opening boxes for other players
+
+The other player puts the box in the “Will not be traded” slot of the trade window. Use Pick Lock on it, then both of you accept. The box stays with its owner and you get the point. Offering free unlocks in a city works well when you run out of boxes.
 
 ## Frequently asked questions
 
 ### Why is my skill not going up?
 
-Check your cap first: skill cannot exceed five times your character level. If you are below it, the box has gone gray. Move to the next area in the table.
+There are two possible reasons. You have reached five times your character level, or the chest has turned gray. Level up in the first case and move to the next place in the table in the second.
 
-### Does Lockpicking use a profession slot?
+### My practice lockboxes turned gray at 30. What now?
 
-No. It is a Rogue skill that levels alongside your two primary professions.
+Some players see this between 30 and 33. Try a few more boxes. If nothing comes, take Battered Junkboxes from humanoid enemies with Pick Pocket and use them up to 70.
 
-### How much Lockpicking do I need for the poison quest?
+### How much lockpicking does the poison quest need?
 
-Aim for 80 skill before the level 20 poison quest. The full quest and the 1–300 route for poisons are in the [Poisons guide](/en/games/wow-forever-poisons-guide).
+Aim for 80 before the level 20 quest. The whole chain is in the [Poisons guide](/en/games/wow-forever-poisons-guide).
 
-### What do I need for underwater boxes?
+### How do I breathe at the underwater chests?
 
-Some Waterlogged Footlockers at Zoram Strand and in Desolace are underwater. A Draught of Water Breathing lets you stay down longer.
+Drink a Draught of Water Breathing or ask a Warlock for Unending Breath.
 
-[All profession guides](/en/games/wow-forever-professions-starter-guide) · [Legacy](/en/games/wow-forever-legacy-system-guide#legacy-calculator)
+### Are Engineering practice locks worth it?
+
+Yes, but each one works only once. They are good for the last few points before a new area. See the [Engineering guide](/en/games/wow-forever-engineering-guide).
+
+### Does lockpicking use a profession slot?
+
+No. It levels alongside your two primary professions.
+
+[Rogue class page](/en/games/hub/world-of-warcraft-forever/class/rogue) · [All profession guides](/en/games/wow-forever-professions-starter-guide)
