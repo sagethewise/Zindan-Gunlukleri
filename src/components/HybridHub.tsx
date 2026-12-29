@@ -58,7 +58,7 @@ export default function HybridHub({hub,locale,posts,query}:{hub:Hub;locale:Local
  const art=(src:string,size="360px")=><Image alt="" fill src={src||hub.image} sizes={size==="100vw"?"(max-width:1440px) 100vw, 1376px":size} priority={size==="100vw"}/>;
  const head=(title:string,desc:string)=><header><small>GAME PORTAL</small><h2>{title}</h2><p>{desc}</p></header>;
  const detail=wow&&typeof query.view==="string"&&["news","guides","raid-guides","dungeon-guides","class-insights","class-analytics","lore"].includes(query.view);
- const sheet=gameSheet(hub.id,locale);
+ const sheet=query.view?null:gameSheet(hub.id,locale);
  const season=t("Sezon 16","Season 16","Saison 16");
  return <div id="overview" className={"dd-shell hp "+(wow?"hp-wow":bg?"hp-bg":"hp-d4")} style={{"--tone":wow?"#86d9b9":d4?"#ed9174":"#cfaae9"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={gameBreadcrumbs(locale,hub)}/>
