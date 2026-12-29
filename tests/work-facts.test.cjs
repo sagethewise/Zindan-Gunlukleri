@@ -25,3 +25,12 @@ test('pages without story reveals are open, the others stay marked',()=>{
  for(const page of ['dune/prophecy','harry-potter/films','star-wars/andor','frieren/manga'])assert.equal(isSpoiler('/x/'+page),false,page);
  for(const page of ['dune/messiah','harry-potter/cursed-child','star-wars/rebels','star-wars/mando','frieren/season-two','frieren/arc-aura'])assert.equal(isSpoiler('/x/'+page),true,page);
 });
+
+test('every world overview has 3-5 spoiler-free notes in each language',()=>{
+ const {noteWorlds,worldNotes}=load('world-notes');
+ assert.equal(noteWorlds.length,7);
+ for(const world of noteWorlds){const all=['tr','en','de'].map(l=>worldNotes(world,l));
+  for(const notes of all){assert.ok(notes.length>=3&&notes.length<=5,world);for(const n of notes)assert.ok(n.length>=30&&n.length<=200&&!/[—→]|https?:/.test(n),world+' '+n.length+' '+n)}
+  assert.equal(new Set(all.flat()).size,all.flat().length,world);
+  if(['frieren','black-clover','delicious-in-dungeon'].includes(world))assert.ok(!/\bdizi|çizgi film/i.test(all[0].join(' ')),world)}
+});

@@ -4,6 +4,7 @@ import {ChevronDown, Feather, Leaf, ScrollText, Orbit, Sun, Swords, Clover, Cook
 import type {Locale} from "@/lib/i18n";
 import {middleEarthPack} from "@/lib/middle-earth-pack";
 import {hogwartsHub} from "@/lib/hogwarts-content";
+import {worldNotes} from "@/lib/world-notes";
 import s from "./RealmArchive.module.css";
 
 const hp={
@@ -15,6 +16,7 @@ export default function RealmArchive({world,locale,content}:{world:string;locale
  const middle=world==="lord-of-the-rings";
  const data=content??(middle?middleEarthPack(locale).hub:hp[locale]);
  const hogwarts=world==="harry-potter";
+ const notes=worldNotes(world,locale);
  const factsRef=useRef<HTMLDetailsElement>(null);
  useEffect(()=>{if(hogwarts&&factsRef.current)factsRef.current.open=!window.matchMedia("(max-width:767px)").matches},[hogwarts]);
  const Icon=world==="dune"?Sun:world==="star-wars"?Orbit:world==="warcraft"?Swords:world==="black-clover"?Clover:world==="delicious-in-dungeon"?CookingPot:world==="frieren"?Sparkles:ScrollText;
@@ -30,6 +32,7 @@ export default function RealmArchive({world,locale,content}:{world:string;locale
  <summary><ScrollText size={19} aria-hidden/><strong>{t("Diyar künyesi","World at a glance","Die Welt im Überblick")}</strong><ChevronDown size={19} className={s.chevron} aria-hidden/></summary>
  <dl>{data.facts.map(([name,value])=><div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}</dl>
  </details>
+ {notes.length>0&&<div className={s.notes}><h3>{t("Spoilersız kısa notlar","Good to know, spoiler-free","Gut zu wissen, ohne Spoiler")}</h3><ul>{notes.map(n=><li key={n}>{n}</li>)}</ul></div>}
  <div className={s.intro}>{data.intro.map((p,i)=><p key={i}>{p.split("*").map((part,j)=>j%2?<em key={j}>{part}</em>:part)}</p>)}</div>
  </div>
  </section>;
