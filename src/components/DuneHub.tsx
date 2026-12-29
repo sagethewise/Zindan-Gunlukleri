@@ -1,3 +1,4 @@
+import {readerQuestions} from "@/lib/reader-questions";
 import {characterCardsFor,characterDisplayTitle,sheetProfilesForLocale,sheetProfile,shortCharacterSummary,hasSheetDetails,sheetLanguages} from "@/lib/character-sheet";
 import CharacterSheetReader from "./CharacterSheetReader";
 import {portraitFor,protectedPortraitFor} from "@/lib/universe-media";
@@ -215,6 +216,7 @@ export function DuneReader({locale,slug}:{locale:Locale;slug:string}){
  </div>
  <div className="dd-reader-layout"><GuideReaderNav key={slug} label={designText[locale].contents} articleId={"dune-"+slug} locale={locale}/>
  <div className="dd-reader-body"><article className="markdown-body" id="dd-article">
+ {readerQuestions("dune",slug,locale).map((item,i)=><section key={item.question}><h2 id={"question-"+(i+1)}>{item.question}</h2><p>{item.answer}</p></section>)}
  <Spoiler locale={locale} enabled={isSpoiler(hub+"/"+slug)}>
  <h2 id="intro">{[t("Caladan’dan Arrakis’e","From Caladan to Arrakis","Von Caladan nach Arrakis"),t("Duyuru","Announcement","Ankündigung"),t("Arka plan","Background","Hintergrund"),t("Okuma sırasında "+(a.pos+1)+". kitap","Book "+(a.pos+1)+" in reading order","Band "+(a.pos+1)+" der Reihe"),t("İzleme sırası","Viewing order","Reihenfolge"),t("Oynanış","Gameplay","Spielprinzip")][a.group]}</h2>
  <p>{a.body}</p>

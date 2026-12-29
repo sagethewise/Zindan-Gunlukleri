@@ -771,14 +771,14 @@ const entries:Record<string,Entry>={
     "sections": [
       [
         [
-          "Yeni dizi ne zaman başlıyor?",
+          "Yeni dizinin yayın takvimi",
           "Release schedule",
           "Veröffentlichungsplan"
         ],
         [
-          "HBO'nun 8 Aralık 2026 tarihli fragman duyurusuna göre sekiz bölümlük ilk sezon, 25 Aralık'ta ilk iki bölümüyle başlayacak. Şimdilik elimizde duyurular ve fragman var; dizinin kendisini değerlendirebilmek için yayımlanmış bölümleri görmemiz gerekiyor.",
-          "HBO's December 8, 2026 trailer announcement confirms that the first two episodes of the eight-episode season are scheduled for December 25. As the series has not yet premiered, this is a report on the announced schedule and adaptation, not a season review.",
-          "Laut HBOs Trailer-Ankündigung vom 8. Dezember 2026 sollen die ersten beiden Folgen der achtteiligen Staffel am 25. Dezember erscheinen. Da die Serie noch nicht gestartet ist, handelt es sich um eine Meldung zum Zeitplan, nicht um eine Staffelrezension."
+          "Sekiz bölümlük ilk sezon 25 Aralık 2026'da iki bölümle başladı. Kalan altı bölüm 3 Ocak'tan 7 Şubat 2027'ye kadar haftada bir yayımlanıyor. Bu sayfa takvimi ve uyarlamanın kapsamını anlatır, sezon incelemesi değildir.",
+          "The eight-episode first season opened with two episodes on December 25, 2026. The other six follow weekly from January 3 to February 7, 2027. This page covers the schedule and the scope of the adaptation and is not a season review.",
+          "Die achtteilige erste Staffel begann am 25. Dezember 2026 mit zwei Folgen. Die übrigen sechs erscheinen wöchentlich vom 3. Januar bis zum 7. Februar 2027. Hier geht es um Zeitplan und Umfang der Adaption, nicht um eine Staffelrezension."
         ]
       ],
       [
@@ -788,9 +788,9 @@ const entries:Record<string,Entry>={
           "Was erzählt die neue Adaption?"
         ],
         [
-          "İlk sezon, Harry'nin Hogwarts'la tanıştığı Felsefe Taşı romanını anlatacak. Tek bir kitaba bütün bir sezon ayrılması, okul hayatını ve filmlerde kısa süre gördüğümüz karakterleri daha yakından tanımamıza olanak verebilir. Hangi sahnelerin gerçekten yer alacağını ise henüz bilmiyoruz.",
-          "The first season adapts Philosopher's Stone. A full season for one book may allow more time for school life and supporting characters than the film format. The treatment of individual scenes cannot be established before release.",
-          "Die erste Staffel adaptiert Stein der Weisen. Eine Staffel pro Buch könnte mehr Raum für Schulalltag und Nebenfiguren bieten. Die Umsetzung einzelner Szenen lässt sich vor der Veröffentlichung nicht abschließend beurteilen."
+          "İlk sezon, Harry'nin Hogwarts'la tanıştığı Felsefe Taşı romanını anlatıyor. Tek bir kitaba bütün bir sezon ayrılması, okul hayatını ve filmlerde kısa süre gördüğümüz karakterleri daha yakından tanımamıza olanak verebilir. Son altı bölüm yayımlanmadan hangi sahnelerin yer aldığını tam olarak söylemek mümkün değil.",
+          "The first season adapts Philosopher's Stone. A full season for one book may allow more time for school life and supporting characters than the film format. Which scenes made it in can only be said for certain once the last six episodes have aired.",
+          "Die erste Staffel adaptiert Stein der Weisen. Eine Staffel pro Buch könnte mehr Raum für Schulalltag und Nebenfiguren bieten. Welche Szenen es in die Serie geschafft haben, steht erst fest, wenn die letzten sechs Folgen gelaufen sind."
         ]
       ],
       [
