@@ -134,7 +134,7 @@ function useRaidVisitDate(){
  },[]);
  return now;
 }
-const noExtra:InstanceExtra={trash:null,roles:{},mechanics:{},instanceQuests:[],quests:{},chains:{},inside:[],atEntrance:[],onTheWay:[],notes:{},raid:true,preparation:[],interior:null};
+const noExtra:InstanceExtra={trash:[],roles:{},mechanics:{},instanceQuests:[],quests:{},chains:{},inside:[],atEntrance:[],onTheWay:[],notes:{},raid:true,preparation:[],interior:null};
 const raidSlugs:string[]=raidPages.map(r=>r.slug);
 export default function RaidGuides({extra=noExtra,locale,selectedId,section=0,onSection}:{extra?:InstanceExtra;locale:Locale;selectedId?:string;section?:number;onSection?:(index:number)=>void}){
  const archiveRows=useInstanceCatalogue();

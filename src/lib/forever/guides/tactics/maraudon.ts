@@ -2,7 +2,7 @@ import {boss,type DungeonTactics} from './types';
 export const maraudon:DungeonTactics={
  slug:'maraudon',
  wings:[
-  {wing:'Orange',slug:'maraudon-foulspore',
+  {wing:'Orange',slug:'maraudon',
    pull:['Bu bölüm zehir doludur; grupta zehir kaldıran biri olsun. Ölen slime\'ların bıraktığı gazın içinde savaşma.','This part is full of poison, so bring someone who can cure it. Do not fight in the gas that dead slimes leave.','Dieser Teil ist voller Gift; jemand sollte es heilen können. Nicht im Gas toter Schleime kämpfen.'],
    trash:[
     {name:'Barbed Lasher',kind:'melee',tip:['İlk hedef. Herkesi yere düşürür ve büyüleri keser.','First target. It knocks the group down and breaks casts.','Erstes Ziel. Wirft die Gruppe um und unterbricht Zauber.']},
@@ -10,7 +10,7 @@ export const maraudon:DungeonTactics={
     {name:'Vile Larva',kind:'melee',tip:['Sürekli çıkarlar. Önce yuvalarını (Larva Spewer) kapat, sonra alan hasarıyla temizle.','They keep coming. Shut down the Larva Spewer first, then clear them with area damage.','Sie kommen ständig nach. Erst den Larva Spewer abschalten, dann Flächenschaden.']},
     {name:'Noxious Slime',kind:'melee',tip:['Noxious Cloud çevresine zehir yayar. Tank slime\'ı buluttan dışarı çeksin.','Noxious Cloud spreads poison around it. The tank drags it out of the cloud.','Noxious Cloud verbreitet Gift. Der Tank zieht den Schleim aus der Wolke.']}
    ]},
-  {wing:'Purple',slug:'maraudon-wicked',
+  {wing:'Purple',slug:'maraudon',
    pull:['Putridus Shadowstalker görünmeden gezer. Çekmeden önce birkaç saniye bekle ve devriyenin yolunu temizle.','Putridus Shadowstalkers patrol unseen. Wait a few seconds before each pull and clear their path first.','Putridus Shadowstalkers patrouillieren unsichtbar. Vor jedem Pull kurz warten und ihren Weg räumen.'],
    trash:[
     {name:'Deeprot Tangler',kind:'caster',tip:['Entangling Roots ile healer\'ı tank\'tan uzakta bırakır. Kes ya da kökü dispel et; ilk bunu öldür.','Entangling Roots strands your healer away from the tank. Interrupt or dispel it, and kill this one first.','Wucherwurzeln trennt den Heiler vom Tank. Unterbrechen oder bannen und zuerst töten.']},
@@ -18,7 +18,7 @@ export const maraudon:DungeonTactics={
     {name:'Cavern Shambler',kind:'melee',tip:['Wild Regeneration ile iyileşir, onu kes. Yakındakileri yere düşürür, healer uzakta dursun.','Heals with Wild Regeneration, so interrupt it. It knocks nearby players down; keep the healer away.','Heilt sich mit Wild Regeneration, unterbrechen. Wirft Nahe um; Heiler fernhalten.']},
     {name:'Deeprot Stomper',kind:'melee',tip:['War Stomp yakındaki herkesi sersemletir. Sona bırak, ranged öldürsün.','War Stomp stuns everyone close. Leave it for last and let ranged kill it.','Kriegsdonner betäubt alle in der Nähe. Zuletzt töten, am besten durch Fernkämpfer.']}
    ]},
-  {wing:'Earth Song Falls',slug:'maraudon-earth',
+  {wing:'Earth Song Falls',slug:'maraudon',
    pull:['Knockback seni suya veya başka gruba atar; her pull\'dan önce arkana bak. Hydra\'ları Rotgrip\'ten önce temizle.','Knockbacks throw you into the water or another pack, so check behind you before each pull. Clear the hydras before Rotgrip.','Rückstöße werfen euch ins Wasser oder in andere Gruppen; vor jedem Pull nach hinten schauen. Hydren vor Rotgrip räumen.'],
    trash:[
     {name:'Subterranean Diemetradon',kind:'melee',tip:['Birkaçı birlikte gelir. Sonic Burst yakındaki caster\'ları susturur; healer ve ranged tam menzilde dursun.','Several come together. Sonic Burst silences casters nearby, so healer and ranged stay at full range.','Kommen zu mehreren. Sonic Burst bringt nahe Zauberer zum Schweigen; Heiler und Fernkämpfer auf voller Reichweite.']},

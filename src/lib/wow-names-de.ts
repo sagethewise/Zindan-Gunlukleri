@@ -21,7 +21,7 @@ const names:Record<string,string>={
  "Alchemy":"Alchemie","Blacksmithing":"Schmiedekunst","Enchanting":"Verzauberkunst","Engineering":"Ingenieurskunst","Leatherworking":"Lederverarbeitung","Tailoring":"Schneiderei",
 };
 const find=(name:string)=>names[name.replaceAll("’","'")];
-const wingsDe:Record<string,string>={"Graveyard":"Friedhof","Library":"Bibliothek","Armory":"Waffenkammer","Cathedral":"Kathedrale","North":"Nord","East":"Ost","West":"West","Living":"Lebende","Undead":"Untote","Main":"Hauptbereich","Shared":"Alle Flügel","Lower ring":"Unterer Ring","Upper ring":"Oberer Ring"};
+const wingsDe:Record<string,string>={"Graveyard":"Friedhof","Library":"Bibliothek","Armory":"Waffenkammer","Cathedral":"Kathedrale","North":"Nord","East":"Ost","West":"West","Living":"Lebende","Undead":"Untote","Orange":"Orange","Purple":"Violett","Main":"Hauptbereich","Shared":"Alle Flügel","Lower ring":"Unterer Ring","Upper ring":"Oberer Ring"};
 /** Shows a shared English game name in German; the other languages keep the English name. */
 export function wowName(name:string,locale:Locale):string{
  if(locale!=="de")return name;

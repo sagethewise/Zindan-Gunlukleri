@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { localeFromPath, localizedPath } from "@/lib/i18n";
-import { legacyInstancePath } from "@/lib/instance-pages";
+import { legacyInstancePath, mergedInstancePath } from "@/lib/instance-pages";
 import { warcraftLoreGuide, warcraftStorySection } from "@/lib/warcraft-stories";
 // Exact legacy URLs reported by Search Console; never rewrite arbitrary numeric slugs.
 const legacyPaths: Record<string,string> = {
@@ -26,7 +26,7 @@ export function middleware(req: NextRequest) {
     url.hash = warcraftStorySection(path, locale);
     return NextResponse.redirect(url, 301);
   }
-  const instance = legacyInstancePath(path, req.nextUrl.searchParams);
+  const instance = legacyInstancePath(path, req.nextUrl.searchParams) ?? mergedInstancePath(path);
   if (instance) {
     const url = req.nextUrl.clone(), section = url.searchParams.get("section");
     url.pathname = instance;

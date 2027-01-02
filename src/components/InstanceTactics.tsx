@@ -10,10 +10,10 @@ const pick=(locale:Locale)=>(tr:string,en:string,de:string)=>({tr,en,de})[locale
 
 /** Which trash enemy dies first, and why. */
 export function TrashOrder({trash,locale}:{trash:InstanceExtra["trash"];locale:Locale}){
- if(!trash)return null;
+ if(!trash.length)return null;
  const t=pick(locale),kind={healer:t("Healer","Healer","Heiler"),caster:t("Caster","Caster","Zauberer"),melee:t("Melee","Melee","Nahkämpfer")};
- return <section className="fg-block"><h4>{t("Trash: önce kimi öldür","Trash: who to kill first","Trash: wen zuerst töten")}</h4><p>{trash.pull}</p>
-  <ol className="fg-steps fg-steps--two">{trash.rows.map(x=><li key={x.name}><div><p className="fg-name"><strong>{x.name}</strong><span>{kind[x.kind]}</span>{x.tested&&<span className="is-tested">{t("Denendi","Tested","Erprobt")}</span>}</p><p>{x.tip}</p></div></li>)}</ol></section>;
+ return <section className="fg-block"><h4>{t("Trash: önce kimi öldür","Trash: who to kill first","Trash: wen zuerst töten")}</h4>{trash.map(w=><Fragment key={w.part??""}>{w.part&&<h5>{w.part}</h5>}<p>{w.pull}</p>
+  <ol className="fg-steps fg-steps--two">{w.rows.map(x=><li key={x.name}><div><p className="fg-name"><strong>{x.name}</strong><span>{kind[x.kind]}</span>{x.tested&&<span className="is-tested">{t("Denendi","Tested","Erprobt")}</span>}</p><p>{x.tip}</p></div></li>)}</ol></Fragment>)}</section>;
 }
 const roleIcon={Tank:Shield,Healer:Heart,"Melee DPS":Swords,"Ranged DPS":Crosshair};
 export function BossRoles({roles,locale}:{roles:InstanceExtra["roles"][string];locale:Locale}){

@@ -6,6 +6,9 @@ export type InstanceDetail=InstanceSummary&{bosses:string[];loot:LootRow[];entra
 export type Guide={name:string;note:string[]|null;prep:string[][];bosses:{name:string;tip:string[]|null;evidence:string|null;wing:string|null}[];quests:{id:number|null;name:string;goal:string[]|null;faction:string|null}[];updatedAt:string};
 export type InstanceBundle={instance:InstanceDetail|null;guide:Guide|null;instanceStatus:"available"|"missing"|"unavailable";guideStatus:"available"|"missing"|"unavailable"};
 export type InstanceCard={id:string;name:string;kind:"new"|"classic";min:number;max:number;zone:string;group:number};
+/** Maraudon is one instance with two entrances, so its three parts share one page. Old addresses and archive records still name the parts. */
+const mergedWings:Record<string,string>={"maraudon-foulspore":"maraudon","maraudon-wicked":"maraudon","maraudon-earth":"maraudon"};
+export const currentSlug=(slug:string)=>Object.hasOwn(mergedWings,slug)?mergedWings[slug]:slug;
 export const wingDefinition=(slug:string)=>wingDefinitions.find(w=>w.slug===slug);
 export const parentSlug=(slug:string)=>wingDefinition(slug)?.parentSlug??slug;
 export const wingLabel=(slug:string)=>wingDefinition(slug)?.wing??null;
