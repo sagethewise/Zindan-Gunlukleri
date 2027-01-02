@@ -27,7 +27,7 @@ Blizzard'ın 1 Aralık için duyurduğu **Echoes of the Worldcore** güncellemes
 2. Aynı karakterle dört dungeon tamamla. Buff, yüzde 30 deneyim bonusu veren Mastery of Timeways'e dönüşür.
 3. Bunu dört ayrı haftada sağla.
 
-Blizzard Watch'a göre bir kısayol da var: Dört dungeon'ı yaptığın karakterle buff üzerindeyken oyundan çıkarsan, sonraki hafta tek dungeon ile onu koruyabiliyorsun. Buff'ı kaybedersen o hafta yeniden dört dungeon yapman gerekir. Aynı kaynağa göre raid'ler Mastery'ye sayılmıyor.
+Buff'ı Timewalking dungeon'ları veriyor ve ölünce kaybolmuyor.
 
 Aşağıdaki tarihler Avrupa sunucuları için; Amerika'da her hafta bir gün önce başlıyor.
 
@@ -38,7 +38,7 @@ Aşağıdaki tarihler Avrupa sunucuları için; Amerika'da her hafta bir gün ö
 | 13 Ocak | Cataclysm | Firelands |
 | 20 Ocak | Mists of Pandaria | Yok |
 
-Avrupa'da haftalık sıfırlama, wowreset.com'a göre çarşambaları TSİ 07.00'de. Yani içinde bulunduğun Burning Crusade haftası için 6 Ocak Çarşamba sabahına kadar vaktin var. Etkinlik Avrupa'da 27 Ocak'ta bitiyor, ama son dungeon'larını son güne bırakma.
+Avrupa'da haftalık sıfırlama çarşambaları TSİ 07.00'de. Yani içinde bulunduğun Burning Crusade haftası için 6 Ocak Çarşamba sabahına kadar vaktin var. Etkinlik Avrupa'da 27 Ocak'ta bitiyor, ama son dungeon'larını son güne bırakma.
 
 Dungeon'lardan kazandığın Timewarped Badges'i de harcayabilirsin. Blizzard'ın duyurusuna göre Timewalking satıcılarındaki yeni housing dekorları 60 veya 150 badge. Spawn of Vyranoth adlı Skyriding bineği de etkinlik boyunca satılıyor.
 
@@ -53,5 +53,3 @@ Hikâye ve koleksiyon odaklı oyuncular için Lorewalking ile Talebound özellik
 - [Blizzard – Content overview](https://news.blizzard.com/en-us/article/24310659/midnight-echoes-of-the-worldcore-overview)
 - [Kapak görseli: Blizzard — World of Warcraft: Midnight](https://worldofwarcraft.blizzard.com/fr-fr/midnight)
 - [Blizzard (Avrupa): Take a Timely Ride on Turbulent Timeways, 2 December to 27 January](https://worldofwarcraft.blizzard.com/en-gb/news/24315283/take-a-timely-ride-on-turbulent-timeways-2-december-to-27-january)
-- [Blizzard Watch: Turbulent Timeways, patch 12.1.7](https://blizzardwatch.com/2026/12/29/turbulent-timeways-patch-12-1-7/)
-- [wowreset.com: Haftalık sıfırlama saatleri](https://wowreset.com/)

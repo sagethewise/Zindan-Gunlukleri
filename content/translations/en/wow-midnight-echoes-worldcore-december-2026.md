@@ -15,7 +15,7 @@ The **Echoes of the Worldcore** content update announced for December 1 brings n
 2. Complete four dungeons with the same character. The buff turns into Mastery of Timeways, which grants 30% bonus experience.
 3. Do this in four separate weeks.
 
-According to Blizzard Watch, there is also a shortcut: if you log out with the buff still active on the character you did the four dungeons with, you can keep it the following week with a single dungeon. If you lose the buff, you have to run four dungeons again that week. The same source says raids do not count towards Mastery.
+Timewalking dungeons grant the buff, and it lasts through death.
 
 The dates below are for the Americas; Europe starts each week a day later.
 
@@ -26,7 +26,7 @@ The dates below are for the Americas; Europe starts each week a day later.
 | January 12 | Cataclysm | Firelands |
 | January 19 | Mists of Pandaria | None |
 
-According to wowreset.com, the weekly reset is on Tuesdays at 7:00 a.m. PST in the Americas and on Wednesdays at 04:00 GMT in Europe. For the current Burning Crusade week, that gives you until Tuesday morning, January 5, in the Americas and early Wednesday, January 6, in Europe. The event ends on January 26 in the Americas and January 27 in Europe, but do not leave your last dungeons to the final day.
+The weekly reset is on Tuesdays at 7:00 a.m. PST in the Americas and on Wednesdays at 04:00 GMT in Europe. For the current Burning Crusade week, that gives you until Tuesday morning, January 5, in the Americas and early Wednesday, January 6, in Europe. The event ends on January 26 in the Americas and January 27 in Europe, but do not leave your last dungeons to the final day.
 
 You can also spend the Timewarped Badges you earn from the dungeons. According to Blizzard's announcement, the new housing decor at Timewalking vendors costs 60 or 150 badges. The Skyriding mount Spawn of Vyranoth is also on sale throughout the event.
 
@@ -41,5 +41,3 @@ Lore lovers and collectors have plenty to explore in Talebound and Lorewalking. 
 - [Blizzard – Content overview](https://news.blizzard.com/en-us/article/24310659/midnight-echoes-of-the-worldcore-overview)
 - [Cover artwork: Blizzard — World of Warcraft: Midnight](https://worldofwarcraft.blizzard.com/fr-fr/midnight)
 - [Blizzard (Europe): Take a Timely Ride on Turbulent Timeways, 2 December to 27 January](https://worldofwarcraft.blizzard.com/en-gb/news/24315283/take-a-timely-ride-on-turbulent-timeways-2-december-to-27-january)
-- [Blizzard Watch: Turbulent Timeways, patch 12.1.7](https://blizzardwatch.com/2026/12/29/turbulent-timeways-patch-12-1-7/)
-- [wowreset.com: Weekly reset times](https://wowreset.com/)
