@@ -7,19 +7,28 @@ Das für den 1. Dezember angekündigte Update **Echos des Weltenkerns** ergänzt
 - **Lehrensuche:** Ab Stufe 10 lassen sich mit Li Li Sturmbräu Geschichten über Jaina, Thrall, die Titanen und Tyr erkunden.
 - **Turbulente Zeitwege:** Acht Wochen Zeitwanderungsdungeons, Erfahrungsboni und die Chance auf das Reittier Markeet des Ewigen.
 
-## Turbulente Zeitwege: die restlichen Wochen
+## WoW Turbulente Zeitwege: So bekommst du das Reittier Markeet
 
-**Zuletzt aktualisiert: 28. Dezember 2026.** Das Ereignis läuft in Europa bis zum 27. Januar.
+**Zuletzt aktualisiert: 2. Januar 2027.** Das Reittier der Turbulenten Zeitwege, **Markeet des Ewigen**, erhält, wer den Stärkungseffekt „Meister der Zeitwege“ in vier beliebigen Wochen des Ereignisses aufrechterhält. Benötigt wird der Erfolg „Meister der turbulenten Zeitwege VI“. Die Wochen müssen nicht aufeinanderfolgen, aber einschließlich der Woche ab dem 30. Dezember bleiben nur noch vier. Hast du noch keine Woche abgeschlossen, musst du vor dem Reset am 6. Januar anfangen.
+
+1. Schließe einen Zeitwanderungsdungeon ab. Du erhältst den stapelbaren Effekt „Wissen der Zeitwege“ mit 5 % Erfahrungsbonus.
+2. Schließe mit demselben Charakter vier Dungeons ab. Der Effekt wird zu „Meister der Zeitwege“ mit 30 % Erfahrungsbonus.
+3. Schaffe das in vier verschiedenen Wochen.
+
+Den Effekt geben die Zeitwanderungsdungeons, und er bleibt auch nach dem Tod bestehen.
+
+Die folgenden Daten gelten für europäische Server; in Amerika beginnt jede Woche einen Tag früher.
 
 | Woche ab | Erweiterung | Schlachtzug |
 | --- | --- | --- |
-| 23. Dezember | Classic | Schwarzfelstiefen (Schlachtzugsbrowser) |
 | 30. Dezember | The Burning Crusade | Der Schwarze Tempel |
 | 6. Januar | Wrath of the Lich King | Ulduar |
 | 13. Januar | Cataclysm | Die Feuerlande |
 | 20. Januar | Mists of Pandaria | Keiner |
 
-Jeder Zeitwanderungsdungeon gibt einen Erfahrungsbonus von 5 %. Nach vier Dungeons wird daraus die Meisterschaft der Zeitwege mit 30 %. Schaffst du das in vier beliebigen Wochen des Ereignisses, erhältst du das Reittier **Markeet des Ewigen**. Wer noch nicht angefangen hat, kann es schaffen: Mit dieser Woche bleiben fünf.
+Der wöchentliche Reset ist in Europa mittwochs um 05:00 Uhr MEZ. Für die laufende Woche mit The Burning Crusade hast du also bis Mittwochmorgen, den 6. Januar, Zeit. Das Ereignis endet in Europa am 27. Januar, aber hebe dir deine letzten Dungeons nicht für den letzten Tag auf.
+
+Die in den Dungeons verdienten Zeitverzerrten Abzeichen kannst du auch ausgeben. Laut Blizzards Ankündigung kosten die neuen Behausungsdekorationen bei den Zeitwanderungshändlern 60 oder 150 Abzeichen. Auch das Himmelsreittier Brut von Vyranoth wird während des gesamten Ereignisses verkauft.
 
 ## Dungeon-Diaries-Einschätzung
 
@@ -31,3 +40,4 @@ Für Geschichts- und Sammlungsfans sind Ruf der Legenden und Lehrensuche besonde
 - [Blizzard – Echos des Weltenkerns Updatenotizen](https://news.blizzard.com/en-us/article/24317868/midnight-echoes-of-the-worldcore-content-update-notes)
 - [Blizzard – Content overview](https://news.blizzard.com/en-us/article/24310659/midnight-echoes-of-the-worldcore-overview)
 - [Titelbild: Blizzard — World of Warcraft: Midnight](https://worldofwarcraft.blizzard.com/fr-fr/midnight)
+- [Blizzard (Europa): Take a Timely Ride on Turbulent Timeways, 2 December to 27 January (Englisch)](https://worldofwarcraft.blizzard.com/en-gb/news/24315283/take-a-timely-ride-on-turbulent-timeways-2-december-to-27-january)
