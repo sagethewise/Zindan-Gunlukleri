@@ -165,7 +165,7 @@ const outside:Record<string,number[]>={
 /** Chain steps that belong inside although the dungeon's own quest list leaves them out. */
 const alsoInside:Record<string,number[]>={
  uldaman:[2200,2201,2204,2240,2284,2339],"blackrock-depths":[3982,4001,4282,4322,4342],"upper-blackrock":[4734],scholomance:[5383],gnomeregan:[2947,2949],
- "dire-maul":[7462,7877],"dire-maul-west":[7462,7877],maraudon:[7046],"maraudon-earth":[7046],"maraudon-foulspore":[7046],"maraudon-wicked":[7046],
+ "dire-maul":[7462,7877],"dire-maul-west":[7462,7877],maraudon:[7046],
  "sunken-temple":[9053,8232,8253,8418,8257,8236,8413,8422,8425],
 };
 /** These two raids are opened by long chains; only the quests named here happen inside. */

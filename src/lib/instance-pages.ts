@@ -1,3 +1,4 @@
+import {currentSlug} from "./forever/instance-model";
 import {allDungeonDefinitions,dungeons} from "./forever-dungeons";
 import {localizedPath,locales,type Locale} from "./i18n";
 import {wowName} from "./wow-names-de";
@@ -19,9 +20,14 @@ export function isInstancePage(kind:InstanceKind,slug:string){
 export function instancePath(locale:Locale,kind:InstanceKind,slug:string){
  return localizedPath(locale,"games","hub/"+foreverHubId+"/"+kind+"/"+slug);
 }
+/** New address of a part that no longer has a page of its own. */
+export function mergedInstancePath(path:string):string|undefined{
+ for(const l of locales){const base=instancePath(l,"dungeon",""),slug=path.startsWith(base)?path.slice(base.length).replace(/\/$/,""):"";if(currentSlug(slug)!==slug)return instancePath(l,"dungeon",currentSlug(slug))}
+ return undefined;
+}
 /** Page of a dungeon, raid or wing found by its name or address part; an unknown name leads to the list. */
 export function instancePathByName(locale:Locale,value:string){
- const key=(v:string)=>v.toLowerCase().replace(/^the[\s-]+/,"").replace(/[^a-z0-9]/g,""),wanted=key(value);
+ const key=(v:string)=>v.toLowerCase().replace(/^the[\s-]+/,"").replace(/[^a-z0-9]/g,""),wanted=key(currentSlug(value));
  const raid=raidPages.find(r=>key(r.slug)===wanted||key(r.name)===wanted),dungeon=allDungeonDefinitions.find(d=>key(d.id)===wanted||key(d.name)===wanted);
  return raid?instancePath(locale,"raid",raid.slug):dungeon?instancePath(locale,"dungeon",dungeon.id):instanceListPath(locale,"dungeon");
 }
@@ -36,7 +42,7 @@ export function legacyInstancePath(path:string,params:URLSearchParams):string|un
  const locale=locales.find(l=>[foreverHubId,"world-of-warcraft"].some(id=>path===localizedPath(l,"games","hub/"+id)));
  if(!locale)return undefined;
  const kind=params.get("view")==="dungeon-guides"?"dungeon":params.get("view")==="raid-guides"?"raid":undefined;
- const slug=kind&&params.get(kind);
+ const slug=kind&&currentSlug(params.get(kind)??"");
  return kind&&slug&&isInstancePage(kind,slug)?instancePath(locale,kind,slug):undefined;
 }
 export function instancePageName(locale:Locale,kind:InstanceKind,slug:string){

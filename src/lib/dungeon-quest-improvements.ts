@@ -309,7 +309,7 @@ const specificSources:Record<string,string>={
  "shapers-terrace":"https://www.wowhead.com/forever/guide/the-shapers-terrace-dungeon-overview-location-rewards"
 };
 export function auditedQuests(id:string,existing:Q[]):Q[]{
- const key=id.startsWith("maraudon-")?"maraudon":id.startsWith("sm-")?"scarlet-monastery":id;
+ const key=id.startsWith("sm-")?"scarlet-monastery":id;
  const updates=questImprovements[key]??[];
  const patches=metadata[key];
  if(!updates.length&&!patches)return existing;

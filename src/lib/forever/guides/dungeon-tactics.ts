@@ -120,8 +120,8 @@ export const dungeonTactics:DungeonTactics[]=[blackfathomDeeps,cityOfDalaran,dea
 const bossKey=(s:string)=>s.toLowerCase().replace('geilhast','gelihast').replace(/\s*\((rare|quest|summoned)\)\s*$/,'').replace(/[^a-z0-9]/g,'');
 /** Role advice for one boss, or null when the dungeon has none yet. */
 export const bossTactic=(name:string)=>dungeonTactics.flatMap(d=>d.bosses).find(b=>bossKey(b.boss)===bossKey(name))??null;
-/** The trash of one wing, or of a whole dungeon that has no wings. Every wing has its own page, so wings are never listed together. */
-export const wingTactics=(slug:string|null|undefined)=>dungeonTactics.flatMap(d=>d.wings).find(w=>w.slug===slug)??null;
+/** The trash of one page: a wing, a dungeon without wings, or every part of a dungeon whose parts share a page (Maraudon). */
+export const wingTactics=(slug:string|null|undefined)=>dungeonTactics.flatMap(d=>d.wings).filter(w=>w.slug===slug);
 /** Raids whose shared guide has no role advice of its own. */
 export const raidTactics:Record<string,BossTactic[]>={'hyjal-summit':hyjalSummit};
 export const raidBossTactic=(slug:string|null|undefined,name:string)=>raidTactics[slug??'']?.find(b=>bossKey(b.boss)===bossKey(name))??null;

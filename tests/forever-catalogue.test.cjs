@@ -42,9 +42,9 @@ test("loot keeps distinct encounter IDs even when boss names and item IDs coinci
  const loot=createLootService().parse({bosses:[{name:"Boss",encounterId:1,loot:[{itemId:42,name:"Item"}]},{name:"Boss",encounterId:2,loot:[{itemId:42,name:"Item"}]}]});
  assert.deepEqual(loot.loot.map(x=>x.encounterId),[1,2]);assert.equal(loot.loot.every(x=>x.id===42),true);
 });
-test("shared wing manifest contains 14 unique wing identities across five parents",()=>{
+test("shared wing manifest contains 11 unique wing identities across four parents",()=>{
  const definitions=require("../src/lib/forever/instance-wings.json"),{isWing,parentSlug,guideSlugFor}=require(process.env.FOREVER_TEST_OUT+"/instance-model.js");
- assert.equal(definitions.length,14);assert.equal(new Set(definitions.map(w=>w.slug)).size,14);assert.equal(new Set(definitions.map(w=>w.parentSlug)).size,5);
+ assert.equal(definitions.length,11);assert.equal(new Set(definitions.map(w=>w.slug)).size,11);assert.equal(new Set(definitions.map(w=>w.parentSlug)).size,4);
  for(const w of definitions){assert.equal(isWing(w.slug),true);assert.equal(parentSlug(w.slug),w.parentSlug);assert.equal(guideSlugFor(w.slug),w.guideSlug)}
 });
 test("ItemService exposes exact recipe links, recorded creatures and spell IDs without verified stats",async()=>{
@@ -82,4 +82,13 @@ test('reward item effects remain distinct from direct learning, recipe refs requ
  for(const bad of [{...recipe,spellId:0},{...recipe,spellStatus:"pending"},{...recipe,triggerId:"2"},{...proc,classes:[""]},{...recipe,recipes:[{name:"",profession:"cooking"}]}]){
   assert.throws(()=>parseQuestLinks({...raw,rewards:[{...raw.rewards[0],spellRefs:[bad]}]},38));
  }
+});
+
+test("archive records filed under a merged Maraudon part lead to Maraudon",()=>{
+ const {parseLoot,parseQuestLinks}=require(process.env.FOREVER_TEST_OUT+"/relationship-service.js");
+ const row={boss:"Princess Theradras",kind:"dungeon",scope:"boss",creature:null,evidence:"seen",wing_slug:"maraudon-earth",instance_id:"349",wing_status:"wing",encounter_id:"429",instance_name:"Maraudon"};
+ const loot=parseLoot({source,itemId:17715,rows:[row],total:1},17715);
+ assert.equal(loot.rows[0].wing_slug,null);assert.equal(loot.rows[0].wing_status,"instance");
+ const quest=parseQuestLinks({source,questId:7065,exists:true,rewards:[],rewardCount:0,instances:[{slug:"maraudon",evidence:"editorial-reference"},{slug:"maraudon-earth",evidence:"editorial-reference"}]},7065);
+ assert.deepEqual(quest.instances.map(i=>i.slug),["maraudon"]);
 });

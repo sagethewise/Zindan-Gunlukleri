@@ -26,3 +26,10 @@ test('old query addresses lead to the new page, unknown ones stay where they are
  assert.equal(old('/en/games/hub/world-of-warcraft-forever','view=dungeon-guides&dungeon=unknown'),undefined);
  assert.equal(old('/en/games/hub/diablo-iv','view=dungeon-guides&dungeon=deadmines'),undefined);
 });
+test('the old Maraudon part addresses lead to the one Maraudon page',()=>{
+ for(const part of ['foulspore','wicked','earth'])for(const base of ['/oyun/hub/','/en/games/hub/','/de/spiele/hub/'])
+  assert.equal(pages.mergedInstancePath(base+'world-of-warcraft-forever/dungeon/maraudon-'+part),base+'world-of-warcraft-forever/dungeon/maraudon');
+ assert.equal(pages.mergedInstancePath('/oyun/hub/world-of-warcraft-forever/dungeon/maraudon'),undefined);
+ assert.equal(pages.mergedInstancePath('/oyun/hub/world-of-warcraft-forever/dungeon/sm-library'),undefined);
+ assert.equal(pages.legacyInstancePath('/oyun/hub/world-of-warcraft-forever',new URLSearchParams('view=dungeon-guides&dungeon=maraudon-earth')),'/oyun/hub/world-of-warcraft-forever/dungeon/maraudon');
+});

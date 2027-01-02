@@ -56,48 +56,6 @@
     "levelScope": "wing"
   },
   {
-    "slug": "maraudon-foulspore",
-    "parentSlug": "maraudon",
-    "parentName": "Maraudon",
-    "guideSlug": "maraudon",
-    "wing": "Orange",
-    "name": "Maraudon: Foulspore Cavern",
-    "min": 45,
-    "max": 53,
-    "zone": "Desolace",
-    "group": 5,
-    "levelSource": "editorial-recommendation",
-    "levelScope": "wing"
-  },
-  {
-    "slug": "maraudon-wicked",
-    "parentSlug": "maraudon",
-    "parentName": "Maraudon",
-    "guideSlug": "maraudon",
-    "wing": "Purple",
-    "name": "Maraudon: Wicked Grotto",
-    "min": 45,
-    "max": 53,
-    "zone": "Desolace",
-    "group": 5,
-    "levelSource": "editorial-recommendation",
-    "levelScope": "wing"
-  },
-  {
-    "slug": "maraudon-earth",
-    "parentSlug": "maraudon",
-    "parentName": "Maraudon",
-    "guideSlug": "maraudon",
-    "wing": "Earth Song Falls",
-    "name": "Maraudon: Earth Song Falls",
-    "min": 48,
-    "max": 57,
-    "zone": "Desolace",
-    "group": 5,
-    "levelSource": "editorial-recommendation",
-    "levelScope": "wing"
-  },
-  {
     "slug": "lower-blackrock",
     "parentSlug": "blackrock-spire",
     "parentName": "Blackrock Spire",

@@ -26,7 +26,7 @@ export function MapPreview({src,alt,children,onError,locale}:{src:string;alt:str
  return <><button type="button" className="instance-map-preview" onClick={()=>setExpanded(true)} aria-label={openLabel+' · '+alt}>{map()}<span className="instance-map-expand"><Maximize2 size={15}/>{openLabel}</span></button>
  {expanded&&<dialog ref={dialog} className="instance-map-lightbox" aria-label={alt} onCancel={e=>{e.preventDefault();setExpanded(false)}} onClick={e=>{if(e.target===e.currentTarget)setExpanded(false)}}><header><strong>{alt}</strong><button type="button" onClick={()=>setExpanded(false)} aria-label={closeLabel}><X size={22}/></button></header><div className="instance-map-large">{map(true)}</div></dialog>}</>;
 }
-export function InstanceMaps({record,locale,assetBase='',section='both',interior}:{interior?:{path:string;drawn:boolean;shared:boolean}|null;record:InstanceMapRecord;locale:Locale;assetBase?:string;section?:'both'|'entrance'|'interior'}){
+export function InstanceMaps({record,locale,assetBase='',section='both',interior}:{interior?:{path:string;drawn:boolean}|null;record:InstanceMapRecord;locale:Locale;assetBase?:string;section?:'both'|'entrance'|'interior'}){
  const t=(en:string,tr:string,de:string)=>locale==='tr'?tr:locale==='de'?de:en;
  const entrances=(record.entrances??[]).filter(e=>e.zone&&validPoint(e));
  const ownFloors=(record.interiorMaps?.length?record.interiorMaps:record.interiorMap?[{path:record.interiorMap,scope:'layout'}]:[]).filter(f=>safePath(f.path)) as InteriorFloor[];
@@ -47,7 +47,7 @@ export function InstanceMaps({record,locale,assetBase='',section='both',interior
  <MapPreview src={labelled?floor.path:assetBase+floor.path} alt={record.name+' · '+t('layout','yerleşim','Grundriss')} onError={()=>failed(floor.path)} locale={locale}>{(floor.bosses??[]).filter(validPoint).map((b,i)=><span key={i} className="instance-map-boss" style={{left:b.x+'%',top:b.y+'%'}} title={b.name} aria-label={b.name}>{i+1}</span>)}</MapPreview>
  {!!floor.bosses?.length&&<ol className="instance-map-legend">{floor.bosses.filter(validPoint).map((b,i)=><li key={i}>{b.name}</li>)}</ol>}
  {labelled&&interior?.drawn&&<p className="instance-map-caption">{t('Our own drawing of the route; rooms and distances are not to scale.','Yolu gösteren kendi çizimimiz; odalar ve mesafeler ölçekli değildir.','Unsere eigene Zeichnung des Weges; Räume und Entfernungen sind nicht maßstabsgetreu.')}</p>}
- {labelled&&interior?.shared&&<p className="instance-map-caption">{t('One map shows all three wings of Maraudon.','Bu harita Maraudon’un üç kanadını birlikte gösterir.','Diese Karte zeigt alle drei Flügel von Maraudon.')}</p>}
+
  {floor.scope==='layout'&&<p className="instance-map-caption">{t('Area layout; boss positions have not been verified.','Alan yerleşimi; boss konumları henüz doğrulanmadı.','Gebietsübersicht; Bosspositionen noch nicht bestätigt.')}</p>}</>:<p className="instance-map-caption">{t('No verified interior map yet.','Doğrulanmış iç harita henüz yok.','Noch keine bestätigte Innenkarte.')}</p>}</section>}
  </div></>;
 }

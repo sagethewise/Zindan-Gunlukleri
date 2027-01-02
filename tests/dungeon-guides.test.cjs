@@ -14,18 +14,22 @@ const locales=['tr','en','de'];
 const extra=(slug,locale='en')=>instanceExtra(slug,getDungeonDetail(slug)?.bosses.map(b=>b.name)??[],locale);
 
 test('a dungeon with wings has a parent page and one page per wing',()=>{
- for(const [parent,count] of [['scarlet-monastery',4],['maraudon',3],['dire-maul',3],['stratholme',2],['blackrock-spire',2]]){
+ for(const [parent,count] of [['scarlet-monastery',4],['dire-maul',3],['stratholme',2],['blackrock-spire',2]]){
   assert.equal(wingsOf(parent).length,count,parent);
   assert.ok(allDungeonDefinitions.some(d=>d.id===parent),parent);
   assert.ok(!dungeons.some(d=>d.id===parent),parent+' is not listed next to its wings');
  }
 });
-test('a boss on the way to several wings stands on each of them',()=>{
- for(const id of ['maraudon-foulspore','maraudon-wicked','maraudon-earth'])assert.ok(getDungeonDetail(id).bosses.some(b=>b.name==='Celebras the Cursed'),id);
+test('Maraudon is one dungeon with the bosses and trash of all its parts',()=>{
+ assert.deepEqual(dungeons.filter(d=>/maraudon/i.test(d.name)).map(d=>d.id),['maraudon']);
+ assert.equal(wingsOf('maraudon').length,0);
+ assert.equal(getDungeonDetail('maraudon').bosses.length,9);
+ assert.deepEqual(extra('maraudon').trash.map(w=>[w.part,w.rows.length]),[['Orange',4],['Purple',4],['Earth Song Falls',4]]);
+ assert.ok(extra('maraudon').interior);
 });
 test('every written wing and boss tactic reaches a page',()=>{
  for(const d of dungeonTactics){
-  for(const w of d.wings)assert.ok(extra(w.slug).trash,w.slug+' trash');
+  for(const w of d.wings)assert.ok(extra(w.slug).trash.length,w.slug+' trash');
   const pages=dungeons.filter(x=>x.id===d.slug||wingsOf(d.slug).some(w=>w.id===x.id));
   const shown=new Set(pages.flatMap(p=>Object.values(extra(p.id).roles).map(r=>JSON.stringify(r))));
   for(const b of d.bosses)assert.ok(shown.has(JSON.stringify(b.roles.map(r=>({role:r.role,tip:r.tip[1]})))),d.slug+' '+b.boss);
@@ -54,7 +58,7 @@ test('every saved chain is complete and shown on its page',()=>{
 });
 test('no quest of a parent dungeon is lost between its wings and its own page',()=>{
  const names=(slug)=>mergeInstanceQuests(slug,getDungeonDetail(slug)?.quests??[],extra(slug).instanceQuests.map(q=>({...q,status:'detailed',evidence:'editorial-reference'})));
- for(const parent of ['scarlet-monastery','maraudon','dire-maul','stratholme'])for(const id of saved.instances[parent])
+ for(const parent of ['scarlet-monastery','dire-maul','stratholme'])for(const id of saved.instances[parent])
   assert.ok(names(parent).some(q=>q.id===id),parent+' '+id);
  for(const slug of Object.keys(saved.instances).filter(s=>dungeons.some(d=>d.id===s)))for(const q of extra(slug).instanceQuests)
   assert.ok(slug==='city-of-dalaran'||slug==='razorfen-downs'||names(slug).some(x=>x.id===q.id)||isChainOnly(slug,q)&&Object.values(extra(slug).chains).some(c=>c.steps.flat().includes(q.id)),slug+' '+q.id);
