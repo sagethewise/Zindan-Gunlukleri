@@ -4,7 +4,6 @@ const palettes:Record<string,string[]>={
  "lord-of-the-rings":["#f6dc9c","#486b51","#0b1b18"],
  "black-clover":["#ffb1a0","#7f263b","#180f19"],
  "delicious-in-dungeon":["#ffd696","#96502a","#221715"],
- warcraft:["#ffda88","#315c8e","#0d1628"],
  frieren:["#ccfff3","#417c80","#102231"]
 };
 export function sky(world:string){
@@ -15,8 +14,7 @@ export function sky(world:string){
  "lord-of-the-rings":"/images/universes/lord-of-the-rings.webp",
  "black-clover":"/images/universes/black-clover.webp",
  "delicious-in-dungeon":"/images/universes/delicious-in-dungeon.webp",
- frieren:"/images/universes/frieren.svg",
- warcraft:"/images/wow1.jpeg"
+ frieren:"/images/universes/frieren.svg"
  };
  return "linear-gradient(90deg,"+dark+"f5 0%,"+dark+"22 15%,"+dark+"44 38%,"+dark+"b8 61%,"+dark+"d9 85%,"+dark+" 100%), radial-gradient(ellipse at 22% 50%,"+light+"22,transparent 65%), url("+art[world]+") center 44% / cover no-repeat";
 }
@@ -37,13 +35,12 @@ export default function WorldMark({world}:{world:string}){
  <path d={({
  "harry-potter":"M0 -32L-30 22H30ZM0 -32V22M0 -12a17 17 0 1 0 .01 0",
  "lord-of-the-rings":"M-30 6Q0 -22 30 6Q0 34 -30 6ZM-30 6V-3Q0 -32 30 -3V6M-23 0Q0 19 23 0",
- warcraft:"M-27 -19L0 -28L27 -19L22 9L0 31L-22 9ZM-20 -11L-10 13L0 -8L10 13L20 -11L10 2L0 -21L-10 2Z",
  frieren:"M0 -32Q4 -5 29 0Q4 5 0 32Q-4 5 -29 0Q-4 -5 0 -32ZM-25 22Q-8 24 0 32Q8 24 25 22M-21 -20L21 20M21 -20L-21 20",
  "delicious-in-dungeon":"M-26 2H26Q21 27 0 27Q-21 27 -26 2ZM-11 -3C-22 -15 -3 -13 -12 -25M0 -3C-11 -15 8 -13 0 -29M11 -3C0 -15 19 -13 11 -25M18 2L33 -19"
  } as Record<string,string>)[world]}/>}
  </g>
  <path opacity=".6" d="M26 75Q121 74 194 45M454 75Q359 74 286 45M53 142H223L240 150L257 142H427M240 141l5 5 -5 5 -5 -5Z"/>
- <text x="240" y="123" textAnchor="middle" stroke="none" fill={ink} fontFamily="Georgia,serif" fontWeight={world==="warcraft"?800:500} fontSize={world.length>13?29:39} letterSpacing={world.length>13?1:3}>{world==="lord-of-the-rings"?"THE LORD OF THE RINGS":world.replaceAll("-"," ").toUpperCase()}</text>
+ <text x="240" y="123" textAnchor="middle" stroke="none" fill={ink} fontFamily="Georgia,serif" fontWeight={500} fontSize={world.length>13?29:39} letterSpacing={world.length>13?1:3}>{world==="lord-of-the-rings"?"THE LORD OF THE RINGS":world.replaceAll("-"," ").toUpperCase()}</text>
  </>}
  </svg></div>
 }

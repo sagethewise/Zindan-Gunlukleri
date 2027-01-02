@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import {BookOpen,ArrowUpRight,ArrowRight,WandSparkles,ScrollText,Mountain,Sparkles,Swords,FlaskConical,Newspaper,type LucideIcon} from "lucide-react";
+import {BookOpen,ArrowUpRight,ArrowRight,WandSparkles,ScrollText,Mountain,Sparkles,FlaskConical,Newspaper,type LucideIcon} from "lucide-react";
 import {SpoilerAlert} from "./WorldTimeline";
 import {isSpoiler} from "@/lib/spoilers";
 import type {Locale} from "@/lib/i18n";
@@ -11,7 +11,7 @@ type Item={href:string;title:string;image:string}&EditorialDates;
 export default function RealmGuidePreview({locale,rows,newsRows=[],title,world}:{locale:Locale;rows:Item[];newsRows?:Item[];title?:string;world?:string}){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  if(!rows.length&&!newsRows.length)return null;
- const Icon=world==="harry-potter"?WandSparkles:world==="lord-of-the-rings"?ScrollText:world==="dune"?FlaskConical:world==="star-wars"?Sparkles:world==="warcraft"?Swords:world==="delicious-in-dungeon"?Mountain:BookOpen;
+ const Icon=world==="harry-potter"?WandSparkles:world==="lord-of-the-rings"?ScrollText:world==="dune"?FlaskConical:world==="star-wars"?Sparkles:world==="delicious-in-dungeon"?Mountain:BookOpen;
  const panel=(items:Item[],heading:string,href:string,HeadingIcon:LucideIcon,limit:number)=>{
  if(!items.length)return null;
  return <section className={s.editorialColumn}>

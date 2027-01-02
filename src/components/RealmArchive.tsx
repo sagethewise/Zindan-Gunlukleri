@@ -1,6 +1,6 @@
 "use client";
 import {useEffect,useRef} from "react";
-import {ChevronDown, Feather, Leaf, ScrollText, Orbit, Sun, Swords, Clover, CookingPot, Sparkles} from "lucide-react";
+import {ChevronDown, Feather, Leaf, ScrollText, Orbit, Sun, Clover, CookingPot, Sparkles} from "lucide-react";
 import type {Locale} from "@/lib/i18n";
 import {middleEarthPack} from "@/lib/middle-earth-pack";
 import {hogwartsHub} from "@/lib/hogwarts-content";
@@ -19,7 +19,7 @@ export default function RealmArchive({world,locale,content,game=false}:{world:st
  const notes=content?.notes??worldNotes(world,locale);
  const factsRef=useRef<HTMLDetailsElement>(null);
  useEffect(()=>{if(hogwarts&&factsRef.current)factsRef.current.open=!window.matchMedia("(max-width:767px)").matches},[hogwarts]);
- const Icon=world==="dune"?Sun:world==="star-wars"?Orbit:world==="warcraft"?Swords:world==="black-clover"?Clover:world==="delicious-in-dungeon"?CookingPot:world==="frieren"?Sparkles:ScrollText;
+ const Icon=world==="dune"?Sun:world==="star-wars"?Orbit:world==="black-clover"?Clover:world==="delicious-in-dungeon"?CookingPot:world==="frieren"?Sparkles:ScrollText;
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
  return <section className={s.archive} data-theme={middle?"middle-earth":hogwarts?"hogwarts":"generic"} aria-labelledby="archive-heading">
  <div className={s.glass}>

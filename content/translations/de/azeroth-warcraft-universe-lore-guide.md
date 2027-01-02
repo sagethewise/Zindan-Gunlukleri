@@ -40,9 +40,40 @@ Mit dem **Dritten Krieg** erreichen wir *Warcraft III: Reign of Chaos*. Die Gei�
 
 **Lord of the Clans** ist ein wichtiger Figurenroman für Thralls Vergangenheit, **Arthas: Rise of the Lich King** für Arthas. Gerade *Arthas* erzählt nicht einfach zeitgleich einen einzigen Krieg nach, sondern enthält Rückblicke bis in die Kindheit. Das Erscheinungsdatum eines Buches ist nicht das Datum aller darin dargestellten Ereignisse.
 
+## Zweimal nach Stratholme
+
+In *Warcraft III* erfährt Arthas, dass verseuchtes Korn Stratholme erreicht hat. Uther verweigert den Befehl, Jaina geht. Die Spieler können die Bewohner nicht retten.
+
+Besuche nach der Mission **The Culling** die Höhlen der Zeit in World of Warcraft. Im Dungeon **Das Ausmerzen von Stratholme** begleitest du Arthas, damit der ewige Drachenschwarm die Geschichte nicht ändert. Auch wer seine Entscheidung ablehnt, muss sie hier schützen.
+
+## Sylvanas und die zwei Gesichter von Silbermond
+
+Lerne Sylvanas zuerst als Waldläufergeneralin von Quel’Thalas kennen. Sie versucht, Arthas’ Vormarsch aufzuhalten. Nach ihrem Tod zwingt er sie, für ihn zu kämpfen.
+
+Folge nach der Untoten-Kampagne von *Warcraft III* der Halskettenquest am Windläuferturm in World of Warcraft. Ein Lied erinnert an die Familie, die die Königin zurückließ.
+
+## Arthas zum Nachlesen
+
+Christie Goldens Roman **Arthas: Rise of the Lich King** erschien im April 2009 und beruht auf *Warcraft III* und *The Frozen Throne*. Er begleitet den Prinzen von Lordaeron von der Kindheit bis ins Spielgeschehen. Achte auf die erste Begegnung mit Unbesiegbar.
+
+Vergleiche die Pferdeszenen mit den Nordend-Missionen von *Warcraft III*. Der Wunsch, einen Verlust rückgängig zu machen, erklärt den Preis, den Arthas für Frostgram zahlt.
+
+Der Roman funktioniert auch ohne die Spiele. Die Kapitel über Arthas’ Kindheit und Jugend kommen dort nicht vor. Auch Jaina Prachtmeer und Uther gehören zu den wichtigen Figuren.
+
 ## Wohin gehört der Warcraft-Film?
 
 **Warcraft (2016)** unter der Regie von Duncan Jones bietet einen filmischen Einstieg in die Begegnung zwischen Menschen und Orcs. Lothar und Durotan führen in die Welten beider Seiten.
+
+Die Handlung begleitet zwei Familien, als sich das Dunkle Portal öffnet. Durotan sucht eine Heimat für sein Volk, während Anduin Lothar der Bedrohung für Sturmwind nachgeht. Damit kehrt der Film in die Zeit des ersten Warcraft-Spiels zurück. Garonas Verbindung zu Menschen und Orcs und König Llanes letzte Entscheidung zeigen, wo die Verfilmung eigene Wege geht.
+
+Der Film funktioniert ohne Vorwissen, denn er spielt Jahre vor World of Warcraft. Die geplante Fortsetzung wurde nie gedreht, einige Fäden bleiben deshalb offen.
+
+- **Kinostart:** Mai 2016
+- **Laufzeit:** 123 Minuten
+- **Drehbuch:** Charles Leavitt und Duncan Jones
+- **Musik:** Ramin Djawadi
+- **Bewertungen:** IMDb 6,7/10. Rotten Tomatoes: Kritik 29 %, Publikum 76 %
+- **Besetzung:** Travis Fimmel (Anduin Lothar), Paula Patton (Garona), Ben Foster (Medivh), Dominic Cooper (Llane Wrynn), Toby Kebbell (Durotan)
 
 Der Film folgt der Spielgeschichte nicht genau und gehört zu einer **eigenen Adaptionskontinuität**. Auch *Warcraft: Durotan* und der offizielle Filmroman gehören zu diesem Zweig. Der Film kann Figuren und Atmosphäre vermitteln; für Einzelheiten der Spielchronologie übernehmen wir seine Ereignisse jedoch nicht unmittelbar als Beleg.
 
@@ -73,6 +104,14 @@ Die Erweiterungen führen Azeroths Geschichte an neue Orte und in neue Konflikte
 Diese Bücher spielen nicht alle während der jeweils genannten Erweiterung. *Shadows Rising* ist eine Vorgeschichte; *War of the Scaleborn* kehrt zu alten Ereignissen zurück, die Dragonflight verständlicher machen. Auch der Feldzug ins alternative Draenor in *Warlords of Draenor* bleibt Teil der Hauptgeschichte der Spiele. Er ist keine eigene Adaptionskontinuität wie der Film.
 
 Für **Midnight** gewinnen Quel’Thalas, der Sonnenbrunnen und die Vergangenheit der Elfenvölker erneut an Bedeutung. [Blizzards Rückblick von The Burning Crusade bis Midnight](https://news.blizzard.com/en-us/article/24264003/explore-the-lands-legends-and-legacy-of-the-burning-crusade-to-midnight) verbindet vertraute Orte mit der neueren Erzählung. Blood Ties nähert sich der Epoche über die Familiengeschichte von Alleria, Turalyon und Arator.
+
+## Rückkehr nach Quel’Thalas in Midnight
+
+**Midnight** erschien am 2. März 2026 und ist das zweite Kapitel der Weltenseelen-Saga, zwischen The War Within und The Last Titan. Die Höchststufe steigt auf 90, und Spieler können ein eigenes Zuhause einrichten. Das aus The Burning Crusade bekannte Quel’Thalas wurde neu gestaltet.
+
+Xal’ataths Invasion führt zurück in den Immersangwald. Erinnere dich vor Silbermond an den Weg deines ersten Blutelfen.
+
+Folge Arthas in *Warcraft III* zum Sonnenbrunnen. Wer dort Kel’Thuzads Rückkehr erlebt, versteht, was die Blutelfen in Midnight verteidigen. Die ganze Vergangenheit des Königreichs erzählt unser [Beitrag zu Quel’Thalas](/de/spiele/wow-retail-lore-quelthalas-sunwell).
 
 ## Forever: ein eigener Weg in der Vanilla-Epoche
 
