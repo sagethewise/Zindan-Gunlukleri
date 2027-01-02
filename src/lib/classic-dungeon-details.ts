@@ -1341,7 +1341,8 @@ export const classicDungeonDetails:DungeonDetail[]=[
           "Celebras'ın ritüelini tamamla.",
           "Complete Celebras's ritual.",
           "Celebras' Ritual abschließen."
-        ]
+        ],
+        "rewards": ["Scepter of Celebras"]
       },
       {
         "name": "Corruption of Earth and Seed",

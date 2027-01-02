@@ -3752,7 +3752,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "level": null,
         "minLevel": 30,
         "npc": "Mazu'kon",
-        "where": "Skywatcher Plateau · 32.2, 27.8",
+        "where": "Skywatcher Plateau · 32.5, 20.7",
         "goal": [
           "Idol görevi; hedefi günlüğünden doğrula.",
           "Idol quest; verify objective in your log.",
@@ -4178,7 +4178,7 @@ export const dungeonDetails:DungeonDetail[]=[
         "level": null,
         "minLevel": 40,
         "npc": "Krom'Rosh",
-        "where": "Rog'mar · 59.4, 49.6",
+        "where": "Rog'mar · 59.4, 45.7",
         "goal": [
           "Mugg'u yen ve gözünü al.",
           "Defeat Mugg and loot the eye.",

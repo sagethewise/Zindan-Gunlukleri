@@ -92,3 +92,11 @@ test('no page names the archive the records came from',()=>{
  const fs=require('node:fs'),dir=__dirname+'/../src/components/';
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.tsx')&&f!=='LegalPage.tsx'))assert.doesNotMatch(fs.readFileSync(dir+f,'utf8'),/ForeverDB|QuestieDB/,f);
 });
+test('quest givers stand where the game data has them',()=>{
+ const roams=[7067]; // Centaur Pariah: the recorded spots differ, so neither is taken as the right one
+ for(const d of allDungeonDefinitions)for(const q of mergeInstanceQuests(d.id,getDungeonDetail(d.id)?.quests??[],[])){
+  const row=saved.quests[q.id],at=q.where.match(/(\d+(?:\.\d+)?), ?(\d+(?:\.\d+)?)/);
+  if(!row||row[5]==null||!at||roams.includes(q.id)||q.npc.includes(' / '))continue;
+  assert.ok(Math.hypot(at[1]-row[5],at[2]-row[6])<=2,d.id+' '+q.id+' '+q.name+': '+q.where+' / '+row.slice(3).join(' '));
+ }
+});
