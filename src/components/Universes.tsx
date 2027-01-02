@@ -17,15 +17,12 @@ import {notFound} from "next/navigation";
 import {realmIntro} from "@/lib/realm-intros";
 const copy={
  tr:[
- "Warcraft III’te bir şehri kurtarmak için verilen karar, yıllar sonra World of Warcraft’ta bir zindanın konusu olur. Arthas’ın hikâyesini takip etmek için The Culling bölümünden başlayıp Stratholme’a bu kez bir oyuncunun gözünden dönün.",
  "Kahramanlar dünyayı kurtardıktan sonra ne yapar? Elf büyücü Frieren için on yıllık bir macera kısa bir an. Yol arkadaşları içinse hayatlarının büyük bir kısmı. Manga ve anime, aynı yolculuğu yıllar sonra yeniden hatırlamanın ne demek olduğunu anlatıyor."
  ],
  en:[
- "A decision made to save a city in Warcraft III becomes a dungeon years later in World of Warcraft. Follow Arthas from the mission The Culling to the streets of Stratholme, this time as an adventurer.",
  "What do heroes do after saving the world? A decade on the road is a fleeting moment for the elven mage Frieren and a large part of her companions’ lives. The manga and anime revisit that journey through the memories it leaves behind."
  ],
  de:[
- "Eine Entscheidung zur Rettung einer Stadt in Warcraft III wird Jahre später zum Thema eines Dungeons in World of Warcraft. Folge Arthas in der Mission The Culling und kehre dann als Abenteurer nach Stratholme zurück.",
  "Was tun Helden, nachdem sie die Welt gerettet haben? Zehn Jahre auf Reisen sind für die Elfenmagierin Frieren ein Augenblick, für ihre Gefährten ein großer Teil ihres Lebens. Manga und Anime erzählen davon, wie sich die Erinnerung an diese Reise mit der Zeit verändert."
  ]
 };
@@ -33,13 +30,12 @@ const copy={
 
 function sections(locale:Locale,world:string,name:string){
  const t=(tr:string,en:string,de:string)=>({tr,en,de})[locale];
- const overview=t("Genel Bakış","Overview","Überblick"), games=t("Oyunlar","Games","Spiele"), books=t("Kitaplar","Books","Bücher");
+ const overview=t("Genel Bakış","Overview","Überblick"), books=t("Kitaplar","Books","Bücher");
  const first=(body:string):Entry=>({label:overview,title:name,body});
  const list=copy[locale];
  switch(world){
 
- case "warcraft":return [first(list[0]),{label:"Lore",title:"Azeroth",body:t("Azeroth’un geçmişini Karanlık Portal’ın açılışından itibaren takip edin.","Trace Azeroth’s history from the opening of the Dark Portal.","Verfolge Azeroths Geschichte ab der Öffnung des Dunklen Portals."),href:localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide"),link:"Warcraft Lore"},{label:games,title:"World of Warcraft",body:t("Azeroth maceranız için oyun sürümünü seçin.","Choose your edition of World of Warcraft.","Wähle deine Version von World of Warcraft."),href:localizedPath(locale,"games","hub/world-of-warcraft"),link:"World of Warcraft"}];
- case "frieren":return [first(list[1]),{label:t("Anime & Manga","Anime & Manga","Anime & Manga"),title:"Frieren: Beyond Journey’s End",body:t("Hikâyeyi ilk ciltte veya animenin ilk bölümünde, kahramanların başkente dönüşüyle başlatın.","Start with volume one or episode one as the heroes return to the capital.","Beginne mit Band eins oder Folge eins, wenn die Helden in die Hauptstadt zurückkehren.")}];
+ case "frieren":return [first(list[0]),{label:t("Anime & Manga","Anime & Manga","Anime & Manga"),title:"Frieren: Beyond Journey’s End",body:t("Hikâyeyi ilk ciltte veya animenin ilk bölümünde, kahramanların başkente dönüşüyle başlatın.","Start with volume one or episode one as the heroes return to the capital.","Beginne mit Band eins oder Folge eins, wenn die Helden in die Hauptstadt zurückkehren.")}];
  default:return [first(t("Uzak gelecekte insanlığın İmparatorluğu sayısız cephede savaşıyor. Masaüstü minyatür oyunlarından romanlara uzanan bu evrende her ordu aynı galaksiyi farklı bir gözle görüyor.","In the far future, the Imperium of Man fights on countless fronts. Each army offers a different view of the galaxy, from tabletop battles to novels.","In ferner Zukunft kämpft das Imperium der Menschheit an zahllosen Fronten. Jede Armee zeigt eine andere Perspektive auf die Galaxis.")),{label:books,title:"Eisenhorn · Dan Abnett",body:t("Engizisyonun izinde bir polisiye için Gregor Eisenhorn’un ilk üç romanıyla başlayın.","Explore the Inquisition through Gregor Eisenhorn’s first three investigations.","Lerne die Inquisition mit Gregor Eisenhorns ersten drei Ermittlungen kennen.")+" Xenos → Malleus → Hereticus."}];
  }
 }
@@ -48,7 +44,7 @@ function Art({slug}:{slug:string}){
  if(categories.some(category=>category.id===slug)){
    return <div aria-hidden className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)"}}/>
  }
- if(slug==="warcraft"||slug==="frieren"||slug==="black-clover")return <div className={styles.art} style={{backgroundImage:"url("+(slug==="warcraft"?"/images/wow1.jpeg":"/images/universes/"+(slug==="frieren"?"frieren":"black-clover-five")+".svg")+")"}}/>;
+ if(slug==="frieren"||slug==="black-clover")return <div className={styles.art} style={{backgroundImage:"url("+"/images/universes/"+(slug==="frieren"?"frieren":"black-clover-five")+".svg"+")"}}/>;
  if(slug==="star-wars"||worlds.includes(slug))return <div className={styles.art} style={{backgroundImage:"url(/images/universes/"+slug+".webp)",backgroundPosition:slug==="star-wars"?"27% center":slug==="lord-of-the-rings"?"85% center":"center"}}/>;
  if(slug==="dune")return <div className={styles.art} style={{backgroundImage:"url(/images/dune/20.webp)"}}/>;
  const art:Record<string,string>={dune:styles.desert,frieren:styles.forest,"star-wars":styles.stars,"warhammer-40k":styles.iron};

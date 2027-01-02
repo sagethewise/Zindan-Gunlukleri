@@ -1,6 +1,7 @@
 ---
 title: "Azeroth’un Hikâyesi: Warcraft Evrenine Giriş"
 date: "2026-12-02T14:37:09Z"
+updatedAt: "2027-01-02"
 featured: true
 summary: "Azeroth’un kadim geçmişinden Horde ve Alliance’ın doğuşuna, üç büyük savaştan World of Warcraft’a: oyunlar, kitaplar, film ve Forever için bir lore başlangıcı."
 tags: ["World of Warcraft", "Lore", "Warcraft", "Azeroth", "Books"]
@@ -51,9 +52,40 @@ Bugünkü Alliance’ın kökleri burada bulunur; yine de üyeleri ve dengeleri 
 
 Thrall’ın geçmişi için **Lord of the Clans**, Arthas için **Arthas: Rise of the Lich King** önemli karakter romanlarıdır. Özellikle *Arthas*, yalnızca tek bir savaşın eşzamanlı anlatımı değildir; çocukluğa ve geçmişe dönüşler içerir. Kitabın yayımlandığı tarih, anlatılan her olayın tarihi değildir.
 
+## Stratholme’a iki kez girmek
+
+*Warcraft III*’te Arthas, hastalıklı tahılın Stratholme’a ulaştığını öğrenir. Uther emre karşı çıkar, Jaina uzaklaşır. Oyuncuya şehirde kalan insanları kurtaracak bir seçenek sunulmaz.
+
+**The Culling** görevinden sonra World of Warcraft’ta Caverns of Time’a gidin. **The Culling of Stratholme** zindanında bu kez Arthas’a eşlik ederek Infinite Dragonflight’ın tarihi değiştirmesini engellersiniz. İlk oyundaki karara itiraz eden biri için bile zindanı bitirmenin yolu o kararı korumaktan geçer.
+
+## Sylvanas’ın iki Silvermoon’u
+
+Sylvanas’ı önce Quel’Thalas’ı savunan korucu komutan olarak tanıyın. Arthas’ın ilerleyişini geciktirmek için verdiği mücadele, ölümünden sonra onun emrinde savaşmaya zorlanmasıyla sonuçlanır.
+
+*Warcraft III*’ün ölümsüz seferinden sonra World of Warcraft’ta Windrunner Spire’daki kolye görevini takip edin. Kolye, kraliçenin geride bıraktığı aileyi bir şarkıyla hatırlatır.
+
+## Arthas’ın hikâyesi nereden okunur?
+
+Christie Golden’ın Nisan 2009’da yayımlanan **Arthas: Rise of the Lich King** romanı, *Warcraft III* ve *The Frozen Throne* oyunlarına dayanır. Lordaeron prensinin çocukluğundan başlayarak oyundaki kırılma anlarına döner. Invincible ile ilk karşılaşmasına dikkat edin.
+
+Romandaki at sahnelerini *Warcraft III*’ün Northrend görevleriyle karşılaştırın. Bir kaybı geri alma arzusu, Arthas’ın Frostmourne için ödemeye razı olduğu bedeli anlamaya yardım eder.
+
+Roman, oyunları oynamadan da okunabilir. Arthas’ın çocukluğunu ve gençliğini anlatan bölümler oyunlarda yoktur. Jaina Proudmoore ve Uther da kitabın önemli karakterleri arasındadır.
+
 ## Warcraft filmi bu anlatının neresinde?
 
 Duncan Jones’un yönettiği **Warcraft (2016)**, insanların ve orkların karşılaşmasına sinemadan giriş yapmayı sağlar. Lothar ve Durotan üzerinden iki tarafın dünyasına yaklaşır.
+
+Hikâye, Dark Portal’ın açılışını iki ailenin gözünden anlatır. Durotan halkına yeni bir yurt ararken Anduin Lothar, Stormwind’in karşılaştığı tehdidi anlamaya çalışır. Film böylece ilk Warcraft oyununun dönemine döner. Garona’nın insanlarla orklar arasında kurduğu bağ ve Kral Llane’in son kararı, filmin oyunlardan ayrılan hikâyesini anlamak için iyi bir başlangıçtır.
+
+Oyunları bilmeden izlenebilir, çünkü World of Warcraft’tan yıllar önce geçer. Planlanan devam filmi çekilmediği için bazı konular açık kalır.
+
+- **Vizyon:** Mayıs 2016
+- **Süre:** 123 dakika
+- **Senaryo:** Charles Leavitt ve Duncan Jones
+- **Müzik:** Ramin Djawadi
+- **Puanlar:** IMDb 6,7/10. Rotten Tomatoes’ta eleştirmenler %29, izleyiciler %76
+- **Oyuncular:** Travis Fimmel (Anduin Lothar), Paula Patton (Garona), Ben Foster (Medivh), Dominic Cooper (Llane Wrynn), Toby Kebbell (Durotan)
 
 Film, oyunların tarihini bire bir izlemez; **ayrı bir uyarlama sürekliliği** olarak ele alınmalıdır. *Warcraft: Durotan* ve filmin resmî roman uyarlaması da bu kola aittir. Karakterleri ve atmosferi tanımak için izlenebilir; oyun kronolojisindeki ayrıntıları doğrularken filmdeki olayları doğrudan kaynak kabul etmiyoruz.
 
@@ -84,6 +116,14 @@ Genişlemeler Azeroth’un hikâyesini yeni coğrafyalara ve çatışmalara taş
 Tablodaki kitapların hepsi, yanına yazılan genişleme sırasında geçen romanlar değildir. *Shadows Rising* bir ön hikâyedir; *War of the Scaleborn* ise Dragonflight’ı anlamlandıran kadim olaylara döner. *Warlords of Draenor*’daki alternatif Draenor seferi de ana oyun anlatısının parçasıdır; film uyarlamasıyla aynı türden ayrı bir süreklilik olarak sınıflandırılmaz.
 
 **Midnight** tarafında Quel’Thalas, Sunwell ve elf halklarının geçmişi yeniden önem kazanır. [Blizzard’ın Burning Crusade’den Midnight’a uzanan yazısı](https://news.blizzard.com/en-us/article/24264003/explore-the-lands-legends-and-legacy-of-the-burning-crusade-to-midnight), eski yerler ile yeni anlatı arasındaki bağı kurar. Blood Ties ise Alleria, Turalyon ve Arator üzerinden bu döneme bir aile hikâyesiyle yaklaşır.
+
+## Midnight’ta Quel’Thalas’a dönüş
+
+2 Mart 2026’da çıkan **Midnight**, Worldsoul Saga üçlemesinin ikinci bölümüdür. İlki The War Within, sonuncusu The Last Titan. Genişleme seviye sınırını 90’a çıkarır ve oyunculara kendi evlerini kurma imkânı verir. The Burning Crusade’den tanıdığımız Quel’Thalas bölgesi de baştan yapıldı.
+
+Xal’atath’ın istilası oyuncuları Eversong Woods’a geri getiriyor. Silvermoon’a girmeden önce bölgenin eski yollarını hatırlamak için bir Blood Elf başlangıç karakteriyle yürüdüğünüz rotayı düşünün.
+
+*Warcraft III*’te Arthas’ın Sunwell’e neden geldiğini takip edin. Kel’Thuzad’ın geri dönüşü için kullanılan kuyu, Midnight’ta savunduğunuz yerin Blood Elfler için taşıdığı anlamı açıklar. Krallığın bütün geçmişi için [Quel’Thalas yazımıza](/oyun/wow-retail-lore-quelthalas-sunwell) geçebilirsiniz.
 
 ## Forever: Vanilla döneminde açılan ayrı yol
 

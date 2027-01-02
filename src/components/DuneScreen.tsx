@@ -47,7 +47,6 @@ const productions:Record<string,Production>={
  "tt7441658":{"title":"Black Clover (2017)","id":"tt7441658","cast":"Gakuto Kajiwara|Asta;Nobunaga Shimazaki|Yuno;Junichi Suwabe|Yami Sukehiro;Kana Yūki|Noelle Silva","ratings":[8.2,"tv/black_clover",null,89],"voice":"ja"},
  "tt21621494":{"title":"Delicious in Dungeon (2024)","id":"tt21621494","cast":"Kentaro Kumagai|Laios;Sayaka Senbongi|Marcille;Asuna Tomari|Chilchuck;Hiroshi Naka|Senshi;Saori Hayami|Falin","ratings":[8.1,"tv/delicious_in_dungeon",100,94],"voice":"ja"},
  "tt22248376":{"title":"Frieren: Beyond Journey’s End (2023)","id":"tt22248376","cast":"Atsumi Tanezaki|Frieren;Nobuhiko Okamoto|Himmel;Hiroki Touchi|Heiter;Yōji Ueda|Eisen","ratings":[8.9,"tv/frieren_beyond_journeys_end",100,92],"voice":"ja"},
- "tt0803096":{"title":"Warcraft (2016)","id":"tt0803096","cast":"Travis Fimmel|Anduin Lothar;Paula Patton|Garona;Ben Foster|Medivh;Dominic Cooper|Llane Wrynn;Toby Kebbell|Durotan","ratings":[6.7,"m/warcraft",29,76]},
  "tt13668894":{"title":"The Book of Boba Fett (2021)","id":"tt13668894","cast":"Temuera Morrison|Boba Fett;Ming-Na Wen|Fennec Shand","ratings":[7.1,"tv/the_book_of_boba_fett",66,48]},
  "tt30825738":{"title":"The Mandalorian and Grogu (2026)","id":"tt30825738","cast":"Pedro Pascal|The Mandalorian;Sigourney Weaver|Ward;Jeremy Allen White|Rotta the Hutt;Jonathan Coyne|Imperial Warlord","ratings":[6.7,"m/star_wars_the_mandalorian_and_grogu",60,86]},
  "tt13918446":{"title":"Harry Potter · HBO (2026)","id":"tt13918446","cast":"Dominic McLaughlin|Harry Potter;Arabella Stanton|Hermione Granger;Alastair Stout|Ron Weasley;John Lithgow|Albus Dumbledore;Janet McTeer|Minerva McGonagall;Paapa Essiedu|Severus Snape;Nick Frost|Rubeus Hagrid"},
@@ -84,7 +83,6 @@ const films:Record<string,Production[]>={
  "black-clover/anime":[productions.tt7441658],
  "delicious-in-dungeon/anime":[productions.tt21621494],
  "frieren/season-two":[productions.tt22248376],
- "warcraft/film":[productions.tt0803096],
  villeneuve:[
  {title:"Dune (2021)",id:"tt1160419",ratings:[8,"m/dune_2021",83,90],cast:"Timothée Chalamet|Paul Atreides;Rebecca Ferguson|Jessica;Oscar Isaac|Leto Atreides;Zendaya|Chani;Jason Momoa|Duncan Idaho;Josh Brolin|Gurney Halleck;Stellan Skarsgård|Vladimir Harkonnen;Javier Bardem|Stilgar;Sharon Duncan-Brewster|Liet-Kynes;Charlotte Rampling|Gaius Helen Mohiam"},
  {title:"Dune: Part Two (2024)",id:"tt15239678",ratings:[8.4,"m/dune_part_two",92,95],cast:"Timothée Chalamet|Paul Atreides;Zendaya|Chani;Rebecca Ferguson|Jessica;Javier Bardem|Stilgar;Austin Butler|Feyd-Rautha;Florence Pugh|Irulan;Christopher Walken|Shaddam IV;Léa Seydoux|Margot Fenring;Josh Brolin|Gurney Halleck;Dave Bautista|Glossu Rabban"}],

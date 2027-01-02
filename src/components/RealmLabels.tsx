@@ -1,15 +1,15 @@
 import type {Locale} from "@/lib/i18n";
 import {sources,storyTypes} from "./dune-registry";
 export function storyType(slug:string){
- if(["republic","numenor","stratholme","eregion"].includes(slug))return 2;
+ if(["republic","numenor","eregion"].includes(slug))return 2;
  if(["beren-luthien","meteor"].includes(slug))return 4;
  if(["rebellion","ainulindale","silmarils"].includes(slug))return 3;
  return 1;
 }
 export function RealmLabels({locale,world,section,slug}:{locale:Locale;world:string;section:string;slug:string}){
  const screen=["films","series","animation","arcs","anime","news"].includes(section);
- const game=section==="games"||world==="warcraft"&&!screen&&section!=="books";
- const expanded=section==="other"||world==="star-wars"&&section==="books"||world==="warcraft"&&section==="books";
+ const game=section==="games";
+ const expanded=section==="other"||world==="star-wars"&&section==="books";
  const anime=["frieren","black-clover","delicious-in-dungeon"].includes(world);
  const animeLabel={tr:"Anime Uyarlaması",en:"Anime adaptation",de:"Anime-Adaption"};
  const ids=slug==="visions"?[2,4]:screen?[2]:game?[3]:expanded?[1]:[0];

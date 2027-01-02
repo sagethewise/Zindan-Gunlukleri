@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { localeFromPath, localizedPath } from "@/lib/i18n";
 import { legacyInstancePath } from "@/lib/instance-pages";
+import { warcraftLoreGuide, warcraftStorySection } from "@/lib/warcraft-stories";
 // Exact legacy URLs reported by Search Console; never rewrite arbitrary numeric slugs.
 const legacyPaths: Record<string,string> = {
   "/de/spiele/wow-forever-road-to-eternity-blackthorne-december-2026-4": "/de/spiele/wow-forever-road-to-eternity-blackthorne-december-2026",
@@ -15,6 +16,14 @@ export function middleware(req: NextRequest) {
   if (Object.prototype.hasOwnProperty.call(legacyPaths,path)) {
     const url = req.nextUrl.clone();
     url.pathname = legacyPaths[path];
+    return NextResponse.redirect(url, 301);
+  }
+  // The Warcraft realm was removed from the universes; its stories are sections of the Azeroth lore guide.
+  if (/^\/(?:evrenler|en\/universes|de\/welten)\/hub\/fantastik\/warcraft(?:\/|$)/.test(path)) {
+    const locale = localeFromPath(path), url = req.nextUrl.clone();
+    url.pathname = localizedPath(locale, "games", warcraftLoreGuide);
+    url.search = "";
+    url.hash = warcraftStorySection(path, locale);
     return NextResponse.redirect(url, 301);
   }
   const instance = legacyInstancePath(path, req.nextUrl.searchParams);

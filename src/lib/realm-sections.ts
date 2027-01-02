@@ -5,6 +5,5 @@ const sections:Record<string,[string,string,string,string][]>={
  "frieren":[["encyclopedia","Yolculuğun izleri","Traces of the journey","Spuren der Reise"]],
  "black-clover":[["encyclopedia","Büyü dünyası","World of magic","Welt der Magie"]],
  "delicious-in-dungeon":[["encyclopedia","Zindan ve yaratıklar","Dungeon and creatures","Dungeon und Kreaturen"]],
- "warcraft":[["powers","Topluluklar","Factions","Gruppierungen"],["atlas","Azeroth’un bölgeleri","Regions of Azeroth","Regionen Azeroths"]],
 };
 export function realmSections(world:string,locale:Locale){const index={tr:1,en:2,de:3}[locale] as 1|2|3;return (sections[world]??[]).map(row=>({key:row[0],label:row[index]}))}

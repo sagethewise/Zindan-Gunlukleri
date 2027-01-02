@@ -48,23 +48,21 @@ import DuneTabs from "./DuneTabs";
 
 export function GuideHub({locale,world,crumbs}:{locale:Locale;world:string;crumbs:{name:string;path:string}[]}){
  const {name,rows,keys,labels}=guide(world,locale);
- const i=worlds.indexOf(world),accent=["#f5ce8c","#e0d698","#ffa390","#f5c878","#ffda88","#ccfff3"][i];
+ const i=worlds.indexOf(world),accent=["#f5ce8c","#e0d698","#ffa390","#f5c878","#ccfff3"][i];
  const intro=rows[0].body;
- const themes=["#17121e","#111a13","#19111c","#1b1710","#111925","#11201e"];
- const glow=["#493044","#364a2e","#46283f","#594025","#315c8e","#31584e"];
- const art=world==="frieren"?"/images/universes/frieren.svg":world==="warcraft"?"/images/wow1.jpeg":"/images/universes/"+world+".webp";
+ const themes=["#17121e","#111a13","#19111c","#1b1710","#11201e"];
+ const glow=["#493044","#364a2e","#46283f","#594025","#31584e"];
+ const art=world==="frieren"?"/images/universes/frieren.svg":"/images/universes/"+world+".webp";
  const subtitle=[
  {tr:"Büyücülük dünyasının sırları, Hogwarts ve büyülü maceralar.",en:"Secrets of the wizarding world, Hogwarts and magical adventures.",de:"Geheimnisse der Zauberwelt, Hogwarts und magische Abenteuer."},
  {tr:"Orta Dünya’nın tarihi, halkları, güçleri ve unutulmaz hikâyeleri.",en:"The history, peoples, powers and unforgettable stories of Middle-earth.",de:"Geschichte, Völker, Mächte und unvergessliche Geschichten Mittelerdes."},
  {tr:"Büyü krallıkları, grimoires ve Büyücü Kral olma yolculuğu.",en:"Magic kingdoms, grimoires and the journey to become Wizard King.",de:"Magische Königreiche, Grimoires und der Weg zum König der Magier."},
  {tr:"Zindanın ekosistemi, yaratıkları ve lezzetli maceraları.",en:"Dungeon ecosystems, creatures and culinary adventures.",de:"Ökosysteme, Kreaturen und kulinarische Abenteuer im Dungeon."},
- {tr:"Azeroth’un tarihi ve hikâyeleri.",en:"The history and stories of Azeroth.",de:"Geschichte und Geschichten Azeroths."},
  {tr:"Bir maceranın ardından zaman, anılar ve büyüyle dolu yeni bir yolculuk.",en:"After the adventure, a new journey through time, memory and magic.",de:"Nach dem Abenteuer beginnt eine Reise durch Zeit, Erinnerungen und Magie."}
  ][i][locale];
- return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-universe-editorial "+s.cinematicGuide} data-world={world} style={{"--hub-accent":accent,"--edition-accent":accent,"--realm-bg":themes[i],"--realm-glow":glow[i],"--edition-dark":themes[i],"--edition-panel":glow[i],"--edition-glow":["#4d5181","#415c37","#68303b","#774627","#315c8e","#417c80"][i],"--edition-line":"#657489"} as CSSProperties}>
+ return <div className={"dd-shell dd-games-hub dd-warcraft-hub dd-game-portal dd-edition-page dd-universe-editorial "+s.cinematicGuide} data-world={world} style={{"--hub-accent":accent,"--edition-accent":accent,"--realm-bg":themes[i],"--realm-glow":glow[i],"--edition-dark":themes[i],"--edition-panel":glow[i],"--edition-glow":["#4d5181","#415c37","#68303b","#774627","#417c80"][i],"--edition-line":"#657489"} as CSSProperties}>
  <Breadcrumbs locale={locale} items={crumbs}/>
  <section className={s.cinematicHero+" "+s.guideHero} style={{backgroundImage:"linear-gradient(90deg,"+themes[i]+"ed,"+themes[i]+"55 57%,transparent),linear-gradient(0deg,"+themes[i]+",transparent 48%),url("+art+")"}} aria-labelledby="game-hub-title"><h1 id="game-hub-title">{world==="black-clover"&&locale==="tr"?<>Black Clover<span className="sr-only">{cloverHub.title.slice(12)}</span></>:world==="frieren"&&locale==="tr"?<>Frieren<span className="sr-only">: Beyond Journey&apos;s End Evreni – Zaman, Büyü ve Unutulmuş Hatıralar</span></>:name}</h1><p>{world==="delicious-in-dungeon"&&locale==="tr"?"Dungeon Meshi · Zindan Ekolojisi, Büyü ve Gastronomi":world==="black-clover"&&locale==="tr"?"Büyü, Sınıf Çatışması ve Şeytan Anlaşmaları":world==="frieren"&&locale==="tr"?"Zaman, Büyü ve Unutulmuş Hatıralar":animeHub(world,locale)?.subtitle??subtitle}</p></section>
- {world==="warcraft"&&<div style={{display:"flex",gap:24,justifyContent:"center",paddingTop:16}}><Link className="dd-text-link" href={localizedPath(locale,"games","azeroth-warcraft-universe-lore-guide")}>Warcraft Lore ↗</Link><Link className="dd-text-link" href={localizedPath(locale,"games","hub/world-of-warcraft")}>World of Warcraft ↗</Link></div>}
  <DuneTabs guide={{name,intro}} locale={locale} labels={labels} keysList={keys} rows={rows} characterCards={characterCardsFor(world,locale,guide(world,locale).base,characters(world,locale))}/></div>
 }
 function story(locale:Locale,world:string,slug:string){
@@ -144,7 +142,7 @@ export function GuideReader({locale,world,slug}:{locale:Locale;world:string;slug
  <RealmScreen world={world} slug={slug} locale={locale}/>
  {arc&&<><h2 id="about">{t("Bu bölümler hakkında","About these episodes","Über diese Folgen")}</h2><p>{arc.intro}</p></>}
  {readerQuestions(world,slug,locale).map((item,i)=><section key={item.question}><h2 id={"question-"+(i+1)}>{item.question}</h2><p>{item.answer}</p></section>)}
- <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0&&isSpoiler(a.href)||(world==="harry-potter"&&!hp&&isSpoiler(a.href))||(world==="lord-of-the-rings"&&!middleEarthArticle(locale,slug)&&isSpoiler(a.href))||(world==="warcraft"&&isSpoiler(a.href))} locale={locale} key={slug}>
+ <Spoiler enabled={(world==="black-clover"||world==="frieren"||world==="delicious-in-dungeon")&&!localized&&!clover&&!book&&meshi<0&&isSpoiler(a.href)||(world==="harry-potter"&&!hp&&isSpoiler(a.href))||(world==="lord-of-the-rings"&&!middleEarthArticle(locale,slug)&&isSpoiler(a.href))} locale={locale} key={slug}>
  {world==="lord-of-the-rings"&&middleEarthArticle(locale,slug)?<MiddleEarthArticle locale={locale} slug={slug} hub={hub}/>:hp?<HogwartsArticle slug={slug} hub={hub}/>:localized&&locale!=="tr"?<AnimeArticle key={slug} {...{locale,world,slug,hub}}/>:meshi>=0?<MeshiArticle key={slug} index={meshi} hub={hub}/>:clover?<CloverArticle book={clover} hub={hub}/>:book?<FrierenArticle book={book} hub={hub}/>:<>
  <h2 id="intro">{t("Genel bakış","Overview","Überblick")}</h2><p>{a.body}</p>
  {depth?<>{depth.sections.map((section,i)=><section key={i}><h2 id={"lore-"+i}>{section.title}</h2><p>{section.body}</p></section>)}<h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>:<><h2 id="focus">{t("Yakından bakış","A closer look","Ein genauerer Blick")}</h2><p>{a.more}</p></>}
